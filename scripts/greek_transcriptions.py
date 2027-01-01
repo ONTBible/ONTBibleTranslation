@@ -29,6 +29,8 @@ REPOSITORY = Path(__file__).resolve().parent.parent
 TRANSCRIPTIONS = REPOSITORY / "sources/grc-manuscripts"
 # Les manuscrits que personne n'a transcrits librement, recopiés d'une édition ancienne.
 EDITIONS = TRANSCRIPTIONS / "editions"
+# La transcription de Münster s'arrête au bas d'une page, au milieu de ces versets ; l'édition les donne entiers.
+STOPS_SHORT = {"025": {"1Jn.1.6", "1Jn.2.2"}}
 LIBRARY = Path(os.environ.get("ONT_MANUSCRIPTS", Path.home() / "ONTBible/manuscrits")) / "grec/entiers"
 SERVICE = "https://ntvmr.uni-muenster.de/community/vmr/api/"
 # Le serveur de Birmingham ne répond pas toujours : on prend la copie des archives du web.
@@ -345,6 +347,8 @@ def write() -> None:
         transcribed, from_edition = books_of(found), []
         if name in editions:
             rows = [json.loads(line) for line in (EDITIONS / f"{name}.jsonl").read_text("utf-8").splitlines()]
+            stops_short = STOPS_SHORT.get(name, set())
+            found = [row for row in found if row["ref"] not in stops_short]
             known = {row["ref"] for row in found + named}
             rows = [row for row in rows if row["ref"] not in known]
             completed = {row["ref"].split(".")[0] for row in rows if "v" in row} & set(transcribed)

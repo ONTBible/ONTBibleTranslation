@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 9. Empreinte de la section : `b6682424bd9234ab`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 9. Empreinte de la section : `6a56dc8446f7af46`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - 88 lignes lues deux fois, aucune lettre ne diffère ;
 - ses deux pages de *Marc* 2, comparées à Münster. Sur celle qu'il dit facile à lire, aucune lettre ne diffère, mais il lit `αγε`, la
@@ -12,17 +12,17 @@
 À savoir : en *Luc* 1:28, malgré le grattage, Tischendorf est sûr d'un point : « bénie es-tu entre les femmes », que d'autres
 manuscrits ajoutent là, ne peut pas y avoir été.
 
-==On ne lit pas soi-même un parchemin abîmé.== Essai du 1er janvier 2027 sur une page de 0261,
-lue à l'aveugle puis comparée à Birmingham : une ligne sur sept à peu près juste, et des
-erreurs qui ressemblaient à du vrai grec. On cherche d'abord une édition.
+Le codex Porphyrianus (025, « P », IXe siècle) est un palimpseste qui appartenait à Porphyre Ouspenski : sous un
+texte achevé en 1301, les *Actes*, les lettres catholiques, toutes les lettres de *Shaʾul*, *Hébreux* comprise, et l'*Apocalypse*.
+Münster nous en donnait *Actes*, *Apocalypse*, *Jude* et le début de *1 Jean*. Les dix-neuf autres lettres et la suite de *1 Jean*,
+2 588 versets, viennent de Tischendorf, *Monumenta sacra inedita*, *Nova collectio*, t. V, 1865, dans le domaine public.
+364 pages lues à l'œil par deux lecteurs qui ne se voyaient pas. Les contrôles :
 
-Le 1er janvier 2027 : 306 manuscrits, 94 224 versets. Chaque verset de plus de 25 lettres a
-été confronté au même verset du SBLGNT et du texte byzantin ; une vingtaine seulement ne leur
-ressemblent pas, et ce sont des variantes, des fragments trop courts ou un autre découpage.
+- 8 698 lignes lues deux fois : 22 diffèrent par des lettres, toutes tranchées sur l'image ;
+- *1 Jean* et *Jude*, comparées à Münster : 27 versets communs. 24 sont identiques lettre à lettre ; deux autres s'arrêtent chez
+  Münster au bas d'une page (*1 Jean* 1:6 et 2:2), et nous les donnons entiers ; en *Jude* 16, Münster a un `ο` de plus ;
+- les feuillets perdus que Tischendorf énumère dans sa préface tombent exactement là où notre découpage s'interrompt ;
+- son commentaire, lu en entier : il confirme les graphies surprenantes que nos lecteurs avaient signalées.
 
-**Libre, on la prend ; protégée, on fait la nôtre** — décision de l'auteur du même jour.
-Le texte d'un scribe n'appartient à personne, mais la transcription d'un savant peut
-être sous licence, surtout ce qu'il restitue. Quand elle l'est, on lit la photo et on
-transcrit soi-même, sans recopier ses lettres entre crochets. Une clause non commerciale,
-comme celle d'Abegg pour Qumrân, passe tant que l'app et le site sont gratuits : c'est le
-cas de `arc-abegg/`.
+`025-tischendorf-1865.txt` garde la lecture ligne par ligne, et `025-tischendorf-1865-notes.tsv` un choix de ses remarques : lettres
+grattées, corrections, pages difficiles. À savoir :
