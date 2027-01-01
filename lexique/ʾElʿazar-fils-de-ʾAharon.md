@@ -66,7 +66,7 @@ Neuf autres personnes le portent.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît soixante-douze fois, pour six hommes au moins ; soixante-trois fois, c'est le fils d'ʾAhăřon, dont trente-cinq dans les *Nombres*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֶלְעָזָר : « **ʾÉl** a aidé », et la liste de ceux qui portent le nom.
-- [Flavius Josèphe, *Antiquités judaïques*, VIII, 2, 5](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : l'autre ʾÈlʿāzāř, l'exorciste.
+- [Flavius Josèphe, *Antiquités juives*, VIII, 2, 5](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : l'autre ʾÈlʿāzāř, l'exorciste.
 
 ## Source
 

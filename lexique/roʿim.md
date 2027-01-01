@@ -20,7 +20,7 @@ Chez les **nəvīʾīm**, le mot passe souvent des bêtes au peuple : ==les *řo
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Au sens de berger, le pluriel y paraît 51 fois, le singulier 40. *Jérémie* a 15 de ces pluriels, *Ézéchiel* 11 : à eux deux, la moitié.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Au sens de berger, le pluriel y paraît 51 fois, le singulier 40. Quinze de ces pluriels sont dans *Jérémie*, onze dans *Ézéchiel* : à eux deux, la moitié.
 
 ## Formes
 

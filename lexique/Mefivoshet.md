@@ -19,7 +19,7 @@ Partout le même geste : ==là où le nom portait *baʿal*, le texte de *Shəmū
 
 ## Ce que le corpus en fait
 
-Il a cinq ans quand la nouvelle arrive de [[Yizreʿeʾl|YizřəʿÈʾl]] : [[Shaʾul-fils-de-Qish|Shāʾūl]] et [[Yehonatan|Yəhōnāthān]] sont morts. [[La-nourrice-de-Mefivoshet|Sa nourrice]] le prend et s'enfuit. Dans sa hâte, il tombe, et il en reste boiteux (*2 Samuel* 4:4). Le verbe est *pāsaḥ* (פָּסַח), boiter, qui a les mêmes lettres que *pèsaḥ*. Le texte place ces trois lignes au milieu d'un autre récit, comme une parenthèse : le dernier héritier de la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]] ne marchera plus.
+Il a cinq ans quand la nouvelle arrive de [[Yizreʿeʾl|YizřəʿÈʾl]] : [[Shaʾul-fils-de-Qish|Shāʾūl]] et [[Yehonatan|Yəhōnāthān]] sont morts. [[La-nourrice-de-Mefivoshet|Sa nourrice]] le prend et s'enfuit. Dans sa hâte, il tombe, et il en reste boiteux (*2 Samuel* 4:4). Le verbe est *pāsaḥ* (פָּסַח), boiter, qui a les mêmes lettres que *pèsaḥ*. Le texte place ces trois lignes au milieu d'un autre récit, comme une parenthèse : l'héritier de la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]] est un enfant boiteux.
 
 Des années plus tard, [[Dāwid]] demande : « *Reste-t-il encore quelqu'un de la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]], pour que je fasse avec lui du **ḥèsèd**, à cause de [[Yehonatan|Yəhōnāthān]] ?* » (*2 Samuel* 9:1). C'est la réponse à ce que [[Yehonatan|Yəhōnāthān]] lui avait demandé : ==ne pas retrancher son **ḥèsèd** de sa maison== (*1 Samuel* 20:15).
 

@@ -36,7 +36,7 @@ Celui dont il invoque le nom : [[Shelomoh|Shəlomoh]].
 
 ## D'où nous le savons
 
-- [Josèphe, *Antiquités judaïques*, VIII, 45-49](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0145:book=8:section=47), le texte grec de l'édition Niese, 1892 : l'anneau, la racine sous le chaton, les incantations, le bassin d'eau. C'est le seul récit que nous ayons de cet homme.
+- [Josèphe, *Antiquités juives*, VIII, 45-49](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0145:book=8:section=47), le texte grec de l'édition Niese, 1892 : l'anneau, la racine sous le chaton, les incantations, le bassin d'eau. C'est le seul récit que nous ayons de cet homme.
 - [La traduction anglaise de Whiston](https://www.gutenberg.org/ebooks/2848), VIII, 2, 5. Elle écrit « un pied » là où le grec dit *rhiza*, une racine.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *1 Rois* 5:9-14 (4:29-34) : la **ḥokhmāh** de Shəlomoh, sans un mot sur les esprits.
 

@@ -10,7 +10,7 @@
 
 ### Ne rien dire
 
-Une question est posée, et personne ne répond. (*Siōpaō* / σιωπάω), c'est rester sans parler. Dans la synagogue, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande s'il est permis, le jour du *shabbāth*, de sauver un **nèfèsh** ou de le tuer. « *Eux* esiōpōn » (*Marc* 3:4). Plus tard, ce sont ses disciples qui se taisent ainsi : ils avaient discuté en chemin pour savoir qui était le plus grand (*Marc* 9:34).
+Une question est posée, et personne ne répond. (*Siōpaō* / σιωπάω), c'est rester sans parler. Dans la synagogue, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande s'il est permis, le jour du *shabbāth*, de sauver une **nèfèsh** ou de la tuer. « *Eux* esiōpōn » (*Marc* 3:4). Plus tard, ce sont ses disciples qui se taisent ainsi : ils avaient discuté en chemin pour savoir qui était le plus grand (*Marc* 9:34).
 
 Devant le **kohén gādōl**, c'est son tour : « *lui* esiōpa, *et il ne répondit rien* » (*Marc* 14:61).
 

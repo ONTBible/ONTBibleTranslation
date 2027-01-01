@@ -33,7 +33,7 @@ Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ
 - ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît une seule fois.
 - [*L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rouleau araméen de Qumrân, traduction anglaise de John C. Reeves, colonne 21 : la forme *Shemiabad*.
 - [*Bereshit Rabbah*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5), au paragraphe 5 : le jeu sur l'aile et le vol.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 9](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : le même roi, appelé *Sumobor*.
+- [Flavius Josèphe, *Antiquités juives*, I, 9](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : le même roi, appelé *Sumobor*.
 
 ## Source
 

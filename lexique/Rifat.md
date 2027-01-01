@@ -26,7 +26,7 @@ Sa maison : [[Gomer|Gomèř]] son père, [[Yafet|Yèfèth]] son grand-père ; se
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Il écrit *Řīfath* en *Genèse* 10:3 et *Dīfath* en *1 Chroniques* 1:6.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : les descendants de Riphath « *sont maintenant appelés Paphlagoniens* ».
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : les descendants de Riphath « *sont maintenant appelés Paphlagoniens* ».
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Riphath), éditions Zondervan, à l'article « Riphath » : la trentaine de manuscrits qui portent *Řīfath* dans les *Chroniques*, et les autres identifications proposées.
 
 ## Source

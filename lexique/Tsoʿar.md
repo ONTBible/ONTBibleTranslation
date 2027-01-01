@@ -41,7 +41,7 @@ Les villes qui n'ont pas été épargnées : [[Sedom|Sədom]], [[ʿĂmořāh]], 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix fois, dans ses deux graphies.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צֹעַר : une ville au midi-orient de la mer Morte.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 308-309 : la ville au temps des Croisades et chez les géographes arabes, et son emplacement à Ghor es-Safi.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 11](https://www.gutenberg.org/ebooks/2848), dans la traduction anglaise de William Whiston : le nom encore en usage, et son explication.
+- [Flavius Josèphe, *Antiquités juives*, I, 11](https://www.gutenberg.org/ebooks/2848), dans la traduction anglaise de William Whiston : le nom encore en usage, et son explication.
 
 ## Source
 

@@ -22,7 +22,7 @@ Alors une parole est dite au peuple. S'il écoute la voix de **YHWH**, « *tout
 
 ## Une phrase, et non un nom donné
 
-==Ici, personne ne donne de nom.== **YHWH** dit qui il est, et le verset n'emploie pas le mot **shém**. Ils ne paraissent ensemble qu'une fois.
+==Ici, personne ne donne de nom.== **YHWH** dit qui il est, et le verset n'emploie pas le mot **shém**. Les deux mots ne paraissent ensemble qu'une fois.
 
 D'autres versets le disent avec le même verbe : « *celui qui guérit toutes tes maladies* » (*Psaumes* 103:3), « *celui qui guérit les brisés de* **lév** » (*Psaumes* 147:3).
 

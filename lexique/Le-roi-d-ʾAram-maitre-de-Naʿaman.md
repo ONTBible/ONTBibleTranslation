@@ -10,7 +10,7 @@ La lettre dit : « *Je t'envoie* [[Naʿaman|Naʿămān]], *mon serviteur, et tu
 
 ## Appuyé sur sa main
 
-On le revoit une fois, dans la bouche de [[Naʿaman|Naʿămān]] guéri. Son maître va se prosterner dans la maison de [[Rimmon-dieu-d-ʾAram|Řimmōn]] en s'appuyant sur sa main, et [[Naʿaman|Naʿămān]] devra s'y incliner avec lui (*2 Rois* 5:18).
+On le revoit une fois, dans la bouche de [[Naʿaman|Naʿămān]] guéri. Son maître va se prosterner dans la maison de [[Rimmon-dieu-d-ʾAram|Řimmōn]] appuyé sur la main de [[Naʿaman|Naʿămān]], qui devra s'y incliner avec lui (*2 Rois* 5:18).
 
 Le texte ne dit pas comment il s'appelle. Un peu plus loin, un roi d'[[ʾAram|ʾĂřām]] est nommé, [[Ben-Hadad-maître-de-Ḥazaʾel|Bèn-Hădad]] (*2 Rois* 6:24). C'est peut-être le même.
 

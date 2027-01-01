@@ -15,7 +15,7 @@ Le texte ne dit ni son nom, ni s'il a appris ce qu'il avait fait. Au premier si�
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ.
-- [Flavius Josèphe, *Antiquités judaïques*, livre VIII](https://www.gutenberg.org/ebooks/2848), chapitre 15, dans la traduction anglaise de Whiston : le nom Naaman.
+- [Flavius Josèphe, *Antiquités juives*, livre VIII](https://www.gutenberg.org/ebooks/2848), chapitre 15, dans la traduction anglaise de Whiston : le nom Naaman.
 - [Le même livre en grec, paragraphe 414](https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0526/tlg001/tlg0526.tlg001.perseus-grc2.xml), édition de Benedikt Niese, 1885-1890 : le nom *Amanos*.
 
 ## Source

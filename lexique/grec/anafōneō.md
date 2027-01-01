@@ -10,7 +10,7 @@ Une voix monte d'un coup. Les Grecs emploient (*anafōneō* / ἀναφωνέω)
 
 [[Miryam-mère-de-Yeshuaʿ|Miřyām]] vient d'entrer et de saluer. L'enfant bondit dans le ventre d'[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. « *Elle éleva la voix dans un grand cri et dit : Tu es bénie parmi les femmes, et béni le fruit de ton ventre* » (*Luc* 1:42).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, trois emplois seulement ont été comparés. Tous parlent des instruments qu'on fait sonner pour **YHWH** au temps de [[Dawid|Dāwid]], par exemple quand l'arche monte à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 15:28).
+Dans la Septante, la traduction grecque de la Bible hébraïque, trois emplois seulement ont été comparés. Tous parlent des instruments qu'on fait sonner pour **YHWH** au temps de [[Dawid|Dāwid]], par exemple quand le coffre monte à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 15:28).
 
 ## D'où nous le savons
 

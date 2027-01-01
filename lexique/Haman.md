@@ -41,7 +41,7 @@ Celui qui ne s'incline pas : [[Mordekhai|Mořdŏkhay]]. Celle qui le nomme : [[�
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît cinquante-quatre fois, toutes dans *Esther*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée הָמָן : l'origine est douteuse ; Jensen y voyait en 1892 le dieu élamite Humban.
-- [Flavius Josèphe, *Antiquités judaïques*, XI, 6, 5](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : Hāmān, « *fils d'Amedatha, ʿĂmāléqite de naissance* ».
+- [Flavius Josèphe, *Antiquités juives*, XI, 6, 5](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : Hāmān, « *fils d'Amedatha, ʿĂmāléqite de naissance* ».
 
 ## Source
 

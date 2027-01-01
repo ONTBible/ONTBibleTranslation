@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-Dans le chant, le plus ancien manuscrit écrit ==і҃аоилъ== (*iaoilŭ*).
+Dans le chant d'[[ʾAvraham|ʾAvřāhām]], le plus ancien manuscrit écrit ==і҃аоилъ== (*iaoilŭ*).
 
 *ya-ho-ʾÉL* — on appuie sur *ʾÉL*.
 

@@ -35,7 +35,7 @@ Avec lui chez *YəḥèzqÉʾl* : [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Go
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quatre fois : *Genèse* 10:2, *1 Chroniques* 1:5, *Ézéchiel* 38:2 et 39:6.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : ceux que Magog a fondés, les Grecs les appellent Scythes.
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : ceux que Magog a fondés, les Grecs les appellent Scythes.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/gog-and-magog), 2e éd., 2007, à l'article « Gog and Magog » : le rapprochement avec Gygès, roi de Lydie.
 - [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gog), 1911, volume 12, page 190, à l'article « Gog » : les autres noms proposés, et la prudence qu'ils demandent.
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.

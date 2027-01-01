@@ -52,7 +52,7 @@ Deux autres personnes le portent.
 - [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/tarshish), 2e éd., 2007, à l'article « Tarshish » : un lieu incertain, et les arguments pour l'Espagne. Pour le « navire de Tařshīsh » comme type de bateau : [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Tarshish), éditions Zondervan, à l'article « Tarshish ».
 - [Christine Thompson et Sheldon Skaggs, « King Solomon's Silver? », *Internet Archaeology* 35](https://intarch.ac.uk/journal/issue35/6/toc.html), 2013 : l'analyse de l'argent, la pierre de Nora en Sardaigne, et le roi assyrien Assarhaddon qui dit recevoir le tribut des îles jusqu'à Tarshish.
 - [Hérodote, *Histoires* IV, 152](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=4:chapter=152) : un bateau grec poussé par le vent au-delà des colonnes d'Héraclès, jusqu'à Tartessos.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : Tarse, en Cilicie.
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : Tarse, en Cilicie.
 
 ## Source
 

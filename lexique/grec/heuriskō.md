@@ -32,7 +32,7 @@ Avec une négation, il dit la disparition. [[Ḥanokh-qui-marche-avec-ʾElohim|�
 
 On trouve aussi une idée ou une solution. Les Grecs l'emploient pour inventer. Des chefs relâchent [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], « heuriskontes *aucun moyen de les punir* » (*Actes* 4:21).
 
-On trouve enfin ce qu'on gagne. Une parole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] retourne ce sens : « *celui qui a trouvé son* **nèfèsh** *le perdra, et celui qui a perdu son* **nèfèsh** *à cause de moi le* heurēsei » (*Matthieu* 10:39).
+On trouve enfin ce qu'on gagne. Une parole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] retourne ce sens : « *celui qui a trouvé sa* **nèfèsh** *la perdra, et celui qui a perdu sa* **nèfèsh** *à cause de moi la* heurēsei » (*Matthieu* 10:39).
 
 ## D'où nous le savons
 

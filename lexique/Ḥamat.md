@@ -29,7 +29,7 @@ Des gens de Ḥămāth sont déplacés dans les villes de [[Shomron|Shoməřōn]
 
 ## Les jours de Řivlāh
 
-[[Rivlah|Řivlāh]] est « *au pays de Ḥămāth* ». Trois fois, on y juge [[Yehudah|Yəhūdāh]]. [[Nekho|Pařʿoh Nəkhō]] y enchaîne le **mèlèkh** [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] (*2 Rois* 23:33). Le **mèlèkh** de [[Bavel|Bāvèl]] y prononce son jugement sur [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] (*2 Rois* 25:6). Puis [[Nevuzarʾadan|Nəvūzařʾădān]] y amène les chefs de [[Yerushalayim|Yəřūshālayim]], et on les met à mort (*2 Rois* 25:20-21).
+[[Rivlah|Řivlāh]] est « *au pays de Ḥămāth* ». Trois fois, on y juge [[Yehudah|Yəhūdāh]]. [[Nekho|Pařʿoh Nəkhō]] y enchaîne le **mèlèkh** [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] (*2 Rois* 23:33). [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] y est amené devant le **mèlèkh** de [[Bavel|Bāvèl]], et l'on y prononce son jugement (*2 Rois* 25:6). Puis [[Nevuzarʾadan|Nəvūzařʾădān]] y amène les chefs de [[Yerushalayim|Yəřūshālayim]], et on les met à mort (*2 Rois* 25:20-21).
 
 [[Yeshaʿyahu|YəshaʿYāhū]] la nomme aussi parmi les lieux d'où **YHWH** ramènera les siens (*Ésaïe* 11:11).
 

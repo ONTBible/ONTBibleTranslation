@@ -12,7 +12,7 @@
 
 ## Ce que le pluriel dit
 
-Aux deux bouts du couvercle de l'arche, ils sont deux, en or. Leurs ailes couvrent ce couvercle, « *et leurs faces,* **ʾīsh** *vers son* **ʾāḥ** » (*Exode* 25:20) : l'une vers l'autre, comme deux frères.
+Aux deux bouts du couvercle du coffre, ils sont deux, en or. Leurs ailes couvrent ce couvercle, « *et leurs faces,* **ʾīsh** *vers son* **ʾāḥ** » (*Exode* 25:20) : l'une vers l'autre, comme deux frères.
 
 Ailleurs, le nombre change ou se tait. À l'orient du Jardin, **YHWH** **ʾĔlohīm** « *fit demeurer* […] *les* kəřuvīm » (*Genèse* 3:24), et le verset ne dit pas combien. YəḥèzqÉʾl en voit quatre : il compte quatre roues, une à côté de chacun (*Ézéchiel* 10:9).
 

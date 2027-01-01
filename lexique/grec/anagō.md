@@ -18,7 +18,7 @@ C'est l'emploi le plus fréquent ici, quatorze fois sur vingt-trois, presque tou
 
 À terre, le verbe garde son sens de base. Des parents mènent leur enfant à [[Yerushalayim|Yəřūshālayim]] « *pour le présenter au Seigneur* » (*Luc* 2:22). On y monte toujours. La **Řūaḥ** mène [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] au désert (*Matthieu* 4:1).
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie de même : 69 fois sur 85, il rend (*ʿālāh* / עָלָה | *anagō* / ἀνάγω), « monter, faire monter ». On fait ainsi monter l'arche (*1 Chroniques* 13:6). L'hébreu fait aussi monter une offrande, et l'on retrouve cet emploi quand, au désert, ceux qui ont fabriqué le veau « *firent monter une offrande à l'idole* » (*Actes* 7:41).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie de même : 69 fois sur 85, il rend (*ʿālāh* / עָלָה | *anagō* / ἀνάγω), « monter, faire monter ». On fait ainsi monter le coffre d'**ʾĔlohīm** (*1 Chroniques* 13:6). L'hébreu fait aussi monter une offrande, et l'on retrouve cet emploi quand, au désert, ceux qui ont fabriqué le veau « *firent monter une offrande à l'idole* » (*Actes* 7:41).
 
 ### Du fond
 

@@ -40,7 +40,7 @@ De quoi est-il mort ? La question a travaillé les lecteurs.
 
 Le livre des *Jubilés* (12:12-14) raconte un incendie : [[ʾAvřām]] brûle la maison des idoles, Hāřān se jette dedans pour les sauver, et le feu le prend. Au premier siècle, Flavius Josèphe écrit qu'on montrait encore son tombeau, à Ur.
 
-Dans le *Ḥăzōn* [[ʾAvraham|ʾAvřāhām]], un livre gardé seulement en vieux-slave, son nom passe avec ses dieux. Il s'y écrit *Ora*, puis *Aron*. Son **ʾĕlohīm** à lui est [[Zucheus]], une statue d'or. Plusieurs manuscrits de ce livre ajoutent aussi l'incendie ; ==le plus ancien ne l'a pas==.
+Dans le *Ḥăzōn* [[ʾAvraham|ʾAvřāhām]], un livre gardé seulement en vieux-slave, son nom n'apparaît qu'au passage, à propos de ses dieux. Il s'y écrit *Ora*, puis *Aron*. Son **ʾĕlohīm** à lui est [[Zucheus]], une statue d'or. Plusieurs manuscrits de ce livre ajoutent aussi l'incendie ; ==le plus ancien ne l'a pas==.
 
 La *Genèse*, elle, se tait.
 
@@ -61,7 +61,7 @@ Une autre personne le porte.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît sept fois : six pour lui, et une pour un Léwī en *1 Chroniques* 23:9.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée הָרָן : « montagnard », avec un point d'interrogation.
 - [*Livre des Jubilés*, chapitre 12](https://www.pseudepigrapha.com/jubilees/12.htm), traduction anglaise de R. H. Charles : l'incendie.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), premier siècle, dans la traduction anglaise de William Whiston : le tombeau montré à Ur.
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), premier siècle, dans la traduction anglaise de William Whiston : le tombeau montré à Ur.
 - [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918 : *Oron*, sa statue d'or, et l'incendie ajouté dans certains manuscrits.
 
 ## Source

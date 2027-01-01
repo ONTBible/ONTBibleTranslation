@@ -55,7 +55,7 @@ Elle frappe : « *la main de **YHWH** pesa sur les gens d'[[ʾAshdod|ʾAshdōd]
 
 ## Le pluriel
 
-Au duel : **yādayim**.
+L'hébreu le dit au duel, la forme de ce qui va par deux : **yādayim**.
 
 ## D'où nous le savons
 
