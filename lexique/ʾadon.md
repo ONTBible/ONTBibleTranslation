@@ -25,7 +25,7 @@ Bien plus tard, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] plaide devant l'homme qu
 
 [[Yosef-fils-de-Yaʿaqov|Yōséf]] est jeté en prison par *ʾădoné [[Yosef-fils-de-Yaʿaqov|Yōséf]]* (Genèse 39:20). Le mot est au pluriel : « les maîtres de [[Yosef-fils-de-Yaʿaqov|Yōséf]] ». Or il n'en a qu'un.
 
-L'hébreu met volontiers ce mot au pluriel pour marquer le rang. Ésaïe annonce de même « *la main de maîtres dur* » (19:4) : le nom est au pluriel, l'adjectif au singulier. ==Le pluriel d'honneur n'est donc pas réservé à Dieu.== Un homme puissant y a droit aussi.
+L'hébreu met volontiers ce mot au pluriel pour marquer le rang. Ésaïe annonce de même « *la main de maîtres dur* » (19:4) : le nom est au pluriel, l'adjectif au singulier. ==Le pluriel d'honneur n'est donc pas réservé à **ʾĔlohīm**.== Un homme puissant y a droit aussi.
 
 ## Le mot tout nu
 
