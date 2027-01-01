@@ -149,12 +149,18 @@ class GreekManuscripts:
             rows = {row["ref"]: row for row in self._rows(name)}
             row = rows.get(here, {})
             if "t" in row:
-                found[name] = row["t"]
+                found[name] = row["t"] + (f"\n    attention : {row['main']}" if "main" in row else "")
             elif "omis" in row:
                 found[name] = "OMET ce verset, selon ses éditeurs"
             elif neighbour := next((ref for ref in (before, after) if "t" in rows.get(ref, {})), None):
                 found[name] = f"aucun texte, alors que {neighbour} est transcrit : omis, ou perdu à cet endroit"
         return found
+
+    def corrections(self, name: str) -> list[str]:
+        """Ce que l'éditeur dit, en latin, des mots grattés, ajoutés ou changés dans ce verset."""
+        here = f"{self.book}.{self.chapter}.{self.number}"
+        rows = (line.split("\t") for path in (REPOSITORY / "sources/grc-manuscripts/editions").glob(f"{name}-*-notes.tsv") for line in path.read_text("utf-8").splitlines())
+        return [row[3] for row in rows if len(row) == 4 and row[2] == here]
 
     @staticmethod
     def _rows(name: str) -> list[dict]:
@@ -199,6 +205,8 @@ def show_greek(book: str, verse: tuple[int, int], last_century: int) -> None:
         print(f"\n  {name} {entry['nom'] or ''} — siècle : {entry['date']}\n    {reading}".replace("  —", " —"))
         if book in entry.get("livres_de_l_edition", []):
             print(f"    recopié de : {entry['edition']}")
+            for note in greek.corrections(name):
+                print(f"    note : {note}")
         for address in photographs.get(entry["intf"], ("", "", []))[2]:
             print(f"    photo : {address}")
     for name, dating, addresses in photographs.values():

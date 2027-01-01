@@ -1851,17 +1851,44 @@
    "date": "VI",
    "siecle": 6,
    "livres": [
-    "Eph",
+    "Ro",
+    "1Co",
+    "2Co",
     "Ga",
-    "Ro"
+    "Eph",
+    "Php",
+    "Col",
+    "1Th",
+    "2Th",
+    "1Ti",
+    "2Ti",
+    "Tit",
+    "Phm",
+    "Heb"
    ],
    "igntp": [
     "Eph",
     "Ga",
     "Ro"
    ],
-   "versets": 731,
-   "omis": 6
+   "versets": 2329,
+   "omis": 6,
+   "edition": "Constantin Tischendorf, Codex Claromontanus sive Epistulae Pauli omnes Graece et Latine, Leipzig, 1852",
+   "droits": "domaine public",
+   "adresse": "https://www.digitale-sammlungen.de/en/details/bsb11427613",
+   "livres_de_l_edition": [
+    "1Co",
+    "2Co",
+    "Col",
+    "Php",
+    "1Th",
+    "2Th",
+    "1Ti",
+    "2Ti",
+    "Tit",
+    "Phm",
+    "Heb"
+   ]
   },
   "07": {
    "intf": 20007,

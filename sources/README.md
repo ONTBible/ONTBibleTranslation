@@ -651,11 +651,40 @@ latin sur les lettres grattées ou ajoutées, que les versets ne reprennent pas.
 - Cronin oublie trois numéros de versets (*Matthieu* 8:34 et 9:38, *Luc* 12:21), et en pose cinq quelques
   mots à côté (*Matthieu* 8:11, 13:42, 15:14, *Luc* 3:2, 3:5) : nos versets suivent le découpage habituel.
 
+Le codex Claromontanus (06, « D », VIe siècle) porte toutes les lettres de *Shaʾul* en grec et en latin,
+face à face, une unité de sens par ligne. Birmingham nous en donnait *Romains*, *Galates* et *Éphésiens*.
+Les onze autres, *Hébreux* comprise, 1 598 versets, viennent de l'édition de Tischendorf, 1852, dans le
+domaine public. 367 pages lues à l'œil par deux lecteurs qui ne se voyaient pas. Les contrôles :
+
+- 7 737 lignes lues deux fois. Quatre seulement différaient par des lettres, toutes coupées par notre propre
+  cadrage : elles ont été relues sur la page entière ;
+- le début de *Galates*, 1 932 lettres, comparé à Birmingham : une différence, en 1:8, où l'édition
+  imprime `εστω` et Birmingham lit `εστως` ;
+- l'appendice de Tischendorf, 2 244 notes latines, presque toutes sur un mot du grec : 2 190 citent
+  exactement ce que nous lisons à cette ligne. Presque tout le reste tient à des notes qui couvrent plusieurs lignes.
+
+`06-tischendorf-1852.txt` garde la lecture ligne par ligne, et `06-tischendorf-1852-notes.tsv` les notes, chacune
+à son verset : l'outil les affiche. Elles ont été lues une seule fois. À savoir en lisant :
+
+- ==le texte est celui de la première main==. Les notes disent ce que les correcteurs ont changé : `D**`, un Grec
+  du VIIe siècle environ ; `D***`, un autre du début du IXe ; `Dnov`, quelqu'un du XVIe. En *1 Timothée* 3:16, le scribe a écrit
+  `ο`, « ce qui a été manifesté en chair », et c'est `D***` qui en a fait `θ̅ς̅`, « Dieu » ;
+- ==*1 Corinthiens* 14:13-22 est d'une main plus tardive==, qui a refait deux feuillets : le champ `main` le dit ;
+- *1 Corinthiens* 14:34-35 vient après le verset 40, et *Colossiens* vient avant *Philippiens* ;
+- les espaces entre les mots sont de nous ; le scribe en laissait seulement autour des titres ;
+- `[..]` compte les lettres grattées que Tischendorf n'a pas pu lire, un point pour chacune ;
+- trois fautes de l'impression sont corrigées d'après ses notes (*Colossiens* 1:21 `υμας`, *Philippiens* 3:6 `ζηλος`,
+  *1 Timothée* 4:7 `γραιωδις`). Cinq fois, la note et le texte se contredisent sans qu'il dise lequel est juste :
+  nous gardons le texte imprimé (*1 Corinthiens* 15:57, *2 Corinthiens* 6:12, *1 Timothée* 2:15 et 5:8, *Hébreux* 7:5) ;
+- entre *Philémon* et *Hébreux*, deux pages portent en latin une liste des livres saints avec leur nombre de
+  lignes. Elle compte l'*Épître de Barnabé*, le *Pasteur*, les *Actes de Paul* et la *Révélation de Pierre*, et
+  ne nomme ni *Philippiens*, ni *Thessaloniciens*, ni *Hébreux*. Nous ne l'avons pas recopiée.
+
 ==On ne lit pas soi-même un parchemin abîmé.== Essai du 1er janvier 2027 sur une page de 0261,
 lue à l'aveugle puis comparée à Birmingham : une ligne sur sept à peu près juste, et des
 erreurs qui ressemblaient à du vrai grec. On cherche d'abord une édition.
 
-Le 1er janvier 2027 : 306 manuscrits, 91 950 versets. Chaque verset de plus de 25 lettres a
+Le 1er janvier 2027 : 306 manuscrits, 93 548 versets. Chaque verset de plus de 25 lettres a
 été confronté au même verset du SBLGNT et du texte byzantin ; une vingtaine seulement ne leur
 ressemblent pas, et ce sont des variantes, des fragments trop courts ou un autre découpage.
 

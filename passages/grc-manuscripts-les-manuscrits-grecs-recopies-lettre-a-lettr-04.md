@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 4. Empreinte de la section : `23c4596b0f16c88a`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 4. Empreinte de la section : `c0f243d3a9c30de9`. Régénérer : `python3 knowledge/decouper.py`.*
 
 `026-tischendorf-1860.txt` garde la lecture ligne par ligne, *Jean* compris. À savoir en lisant :
 
@@ -32,7 +32,3 @@ latin sur les lettres grattées ou ajoutées, que les versets ne reprennent pas.
 - la page saute *Luc* 22:43-44, l'ange et la sueur comme du sang, et garde *Luc* 23:34, « Père, pardonne-leur » ;
 - Cronin oublie trois numéros de versets (*Matthieu* 8:34 et 9:38, *Luc* 12:21), et en pose cinq quelques
   mots à côté (*Matthieu* 8:11, 13:42, 15:14, *Luc* 3:2, 3:5) : nos versets suivent le découpage habituel.
-
-==On ne lit pas soi-même un parchemin abîmé.== Essai du 1er janvier 2027 sur une page de 0261,
-lue à l'aveugle puis comparée à Birmingham : une ligne sur sept à peu près juste, et des
-erreurs qui ressemblaient à du vrai grec. On cherche d'abord une édition.
