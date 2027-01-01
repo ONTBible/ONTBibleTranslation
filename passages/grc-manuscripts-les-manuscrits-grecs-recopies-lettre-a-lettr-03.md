@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 3. Empreinte de la section : `8a67ad87a57e459c`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 3. Empreinte de la section : `b6682424bd9234ab`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Le codex Nitriensis (027, *Évangile de Luc*, VIIe siècle selon Münster) vient de l'édition de
 Tischendorf, 1857, dans le domaine public. C'est un palimpseste (du grec *palin*, « de nouveau », et

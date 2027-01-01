@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 8. Empreinte de la section : `8a67ad87a57e459c`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 8. Empreinte de la section : `b6682424bd9234ab`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - le texte est coupé ==en stiques== : une ligne par membre de phrase. Sa dernière page dit pourquoi : « une lecture facile à saisir » ;
 - une main plus tardive a repassé toutes les lettres à l'encre et ajouté esprits, accents et points. Les accents ne
@@ -21,10 +21,6 @@ Robinson a aussi vu ce que la première main avait écrit sous l'encre ajoutée 
 *Hébreux* 1:3, « par lui-même » est un ajout ; en *1 Timothée* 6:11, `πραυπαθειαν`, « la douceur », a été changé en
 `πραυτιτα θειαν`, « une douceur divine ».
 
-==On ne lit pas soi-même un parchemin abîmé.== Essai du 1er janvier 2027 sur une page de 0261,
-lue à l'aveugle puis comparée à Birmingham : une ligne sur sept à peu près juste, et des
-erreurs qui ressemblaient à du vrai grec. On cherche d'abord une édition.
-
-Le 1er janvier 2027 : 306 manuscrits, 94 195 versets. Chaque verset de plus de 25 lettres a
-été confronté au même verset du SBLGNT et du texte byzantin ; une vingtaine seulement ne leur
-ressemblent pas, et ce sont des variantes, des fragments trop courts ou un autre découpage.
+Le 0130 (IXe siècle) est à Saint-Gall : trois feuillets d'un livre grec et latin, effacés puis réemployés dans des livres latins.
+Münster nous en donnait *Marc* ; *Luc* 1:20-32 et 1:64-79, 29 versets, viennent de Tischendorf, *Monumenta sacra inedita*,
+*Nova collectio*, t. III, 1860, dans le domaine public. Les contrôles :
