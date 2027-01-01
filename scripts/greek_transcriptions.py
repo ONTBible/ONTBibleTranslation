@@ -169,7 +169,8 @@ def tidy(text: str) -> str:
     text = re.sub(r"(?<!…)\] \[(?!…)", " ", text)
     text = re.sub(r"(\[… perdu …\][ |]*)+(?=\[… perdu …\])", "", text)
     text = re.sub(r"\|( \|)+", "|", text)
-    text = re.sub(r" +(?=[·˙,.;:])", "", text)
+    text = re.sub(r"(?<![:;]) +(?=[·˙,.])", "", text)
+    text = re.sub(r" +", " ", text)
     return text if any(letter.isalpha() for letter in text.replace("perdu", "")) else ""
 
 
