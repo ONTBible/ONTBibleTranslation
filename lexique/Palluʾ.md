@@ -18,7 +18,7 @@ Pallūʾ est le deuxième des quatre fils de [[Reʾuven-fils-de-Yaʿaqov|Řəʾ�
 
 ## La terre qui s'ouvre
 
-« *Les fils de Pallūʾ : [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]* » (*Nombres* 26:8). [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]] a trois fils : [[Nemuʾel|Nəmūʾél]], [[Datan|Dāthān]] et [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]. Au désert, les deux derniers se dressent contre [[Mosheh|Moshèh]] et [[ʾAharon|ʾAhăřon]], avec le groupe de [[Qoraḥ|Qořaḥ]].
+« *Les fils de Pallūʾ : [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]* » (*Nombres* 26:8). [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]] a trois fils : [[Nemuʾel|NəmūʾÉl]], [[Datan|Dāthān]] et [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]. Au désert, les deux derniers se dressent contre [[Mosheh|Moshèh]] et [[ʾAharon|ʾAhăřon]], avec le groupe de [[Qoraḥ|Qořaḥ]].
 
 ==« *La terre ouvrit sa bouche et les avala* »== (*Nombres* 26:10). Le livre venait déjà de raconter la scène plus haut, au chapitre 16. Là, il disait seulement que ces hommes étaient fils d'[[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], de la tribu de [[Reʾuven|Řəʾūvén]]. C'est la liste des clans qui permet de remonter jusqu'à Pallūʾ.
 

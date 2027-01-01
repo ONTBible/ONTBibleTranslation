@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*ʾAřʾélī* / אַרְאֵלִי). On ne sait pas ce que ce nom veut dire.
+(*ʾAřʾélī* / אַרְאֵלִי). On ne sait pas au juste ce que ce nom veut dire. Il contient peut-être **ʾÉl** : on a proposé « lionne d'**ʾÉl** » et « foyer d'**ʾÉl** ».
 
 ## Le septième fils de Gād
 
@@ -28,6 +28,8 @@ Ses frères : [[Tsifyon|Tsifyōn]], [[Ḥaggi|Ḥaggī]], [[Shuni|Shūnī]], [[�
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît trois fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אַרְאֵלִי.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 692.
+- [Orr (dir.), *The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu), 1915, article « Areli », pour ces deux lectures.
+- [Cheyne et Black (dir.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, article « Areli », qui préfère y voir une forme d'ʾĂřīʾÉl ou d'ʾŪřīʾÉl.
 
 ## Source
 

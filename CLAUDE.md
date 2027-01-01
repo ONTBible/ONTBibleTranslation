@@ -2918,7 +2918,7 @@ Les titres de livres suivent, et ce qui dérive du nom aussi : *YisřəʾÉlī*.
 C'est le sens du nom qui décide, et la fiche le dit.
 `scripts/theophoric-exceptions.json` tient les noms que leur finale désignerait à
 tort, et ceux dont on ne sait pas ce qu'ils portent ; ces derniers gardent leur
-casse tant que l'auteur n'a pas tranché. `scripts/theophoric.py --ecrire` applique
+casse, décision de l'auteur du même jour, et leur fiche donne les sens proposés. `scripts/theophoric.py --ecrire` applique
 la règle, et la CI refuse un nom resté dans l'ancienne casse.
 
 ==Les clés ne changent pas== : le fichier reste `Rafaʾel.md`, et le lien

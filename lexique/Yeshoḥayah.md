@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Yəshōḥāyāh* / יְשׁוֹחָיָה). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
+(*Yəshōḥāyāh* / יְשׁוֹחָיָה). On ne sait pas ce que ce nom veut dire, et il est peut-être mal recopié. Personne d'autre ne le porte dans la Bible.
 
 ## Un chef parmi treize
 
@@ -23,6 +23,7 @@ Leur territoire est au midi, autour de [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], au
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît une fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יְשׁוֹחָיָה.
+- [Cheyne et Black (dir.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, article « Jeshohaiah », pour la faute de copie.
 
 ## Source
 

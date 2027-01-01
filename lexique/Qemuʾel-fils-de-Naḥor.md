@@ -15,7 +15,7 @@
 
 ## Le troisième des huit
 
-[[Milkah|Milkāh]] donne huit fils à [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. Pour six d'entre eux, la liste ne cite aucun enfant. QəmūʾÉl est l'une des deux exceptions : il est « *père d'[[ʾAram-fils-de-Qemuʾel|ʾĂřām]]* » (*Genèse* 22:21). L'autre est [[Betuʾel|Bəthūʾél]], père de [[Rivqah|Řivqāh]].
+[[Milkah|Milkāh]] donne huit fils à [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. Pour six d'entre eux, la liste ne cite aucun enfant. QəmūʾÉl est l'une des deux exceptions : il est « *père d'[[ʾAram-fils-de-Qemuʾel|ʾĂřām]]* » (*Genèse* 22:21). L'autre est [[Betuʾel|BəthūʾÉl]], père de [[Rivqah|Řivqāh]].
 
 La Bible n'en dit pas plus sur lui. Deux autres hommes portent son nom : l'un de la tribu d'[[ʾEfrayim|ʾÈfřayim]], l'autre de celle de [[Lewi|Léwī]].
 
@@ -23,7 +23,7 @@ La Bible n'en dit pas plus sur lui. Deux autres hommes portent son nom : l'un de
 
 Ses parents : [[Naḥor-fils-de-Teraḥ|Nāḥōř]] son père et [[Milkah|Milkāh]] sa mère.
 
-Ses frères : [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] et [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
+Ses frères : [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|BəthūʾÉl]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] et [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
 
 Son fils : [[ʾAram-fils-de-Qemuʾel|ʾĂřām]].
 
