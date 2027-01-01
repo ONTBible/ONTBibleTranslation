@@ -16,7 +16,7 @@ Très tôt, le berger a prêté son nom au chef. Homère appelle le roi Agamemno
 
 ### Celui à qui sont les brebis
 
-Devant les foules, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est ému : elles sont « *comme des brebis qui n'ont pas de* poimena » (*Matthieu* 9:36). Ailleurs, il prend le nom pour lui : « *Je suis le bon* poimēn. *Le bon* poimēn *donne sa* **nèfèsh** *pour les brebis* » (*Jean* 10:11). En face, il place l'homme payé pour garder. Les brebis ne sont pas à lui ; il voit venir le loup, et il fuit (10:12).
+Devant les foules, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est ému : elles sont « *comme des brebis qui n'ont pas de* poimena » (*Matthieu* 9:36). Ailleurs, il prend le nom pour lui : « *Je suis le bon* poimēn. *Le bon* poimēn *donne sa* **nèfèsh** *pour les brebis* » (*Jean* 10:11). En face, il place [[Le-mercenaire-qui-fuit-le-loup|l'homme payé pour garder]]. Les brebis ne sont pas à lui ; il voit venir le loup, et il fuit (10:12).
 
 ### Une charge
 

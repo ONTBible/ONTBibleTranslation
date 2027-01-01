@@ -11,7 +11,7 @@
 
 Des hommes s'approchent avec une question polie sur l'impôt dû à *Kaisar*, l'empereur. On les a envoyés. Le grec appelle (*enkathetos* / ἐγκάθετος) celui que l'on a mis en place en secret, pour jouer un rôle qu'il ne dit pas.
 
-Les scribes et les grands **kohănīm** surveillent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ils « *envoyèrent des* enkathetous *qui faisaient semblant d'être* **tsaddīqīm**, *pour le prendre sur une parole* » (*Luc* 20:20). « Espion » dit celui qui regarde en cachette. Ici, l'homme se montre et parle ; ==c'est son mandat qui est caché==.
+Les scribes et les chefs des **kohănīm** surveillent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ils « *envoyèrent des* enkathetous *qui faisaient semblant d'être* **tsaddīqīm**, *pour le prendre sur une parole* » (*Luc* 20:20). « Espion » dit celui qui regarde en cachette. Ici, l'homme se montre et parle ; ==c'est son mandat qui est caché==.
 
 ## D'où nous le savons
 

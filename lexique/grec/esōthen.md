@@ -12,7 +12,7 @@
 
 ### Une voix derrière la porte
 
-Au milieu de la nuit, un homme vient emprunter trois pains. Son ami répond « esōthen » : « *Ne me cause pas d'ennuis ; la porte est déjà fermée* » (*Luc* 11:7).
+Au milieu de la nuit, [[L-ami-qui-demande-trois-pains|un homme]] vient emprunter trois pains. [[L-ami-deja-couche|Son ami]] répond « esōthen » : « *Ne me cause pas d'ennuis ; la porte est déjà fermée* » (*Luc* 11:7).
 
 (*esōthen* / ἔσωθεν) ajoute à *esō*, « dedans », une finale qui marque le point de départ : ==du dedans==. La voix vient de l'intérieur. Mais le mot dit aussi, sans mouvement, « au-dedans ».
 

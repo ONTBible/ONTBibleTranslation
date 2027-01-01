@@ -12,7 +12,7 @@
 
 ### D'où l'on vient
 
-Une **řūaḥ** impure est sortie d'un homme. Elle ne trouve pas de repos et se dit : « *je retournerai dans ma maison,* hothen *je suis sortie* » (*Matthieu* 12:44). (*hothen* / ὅθεν) veut dire « d'où ». Il est fait de *hos*, « qui », et d'une fin de mot, *-then*, qui marque le point de départ.
+Une **řūaḥ** impure est sortie d'[[L-homme-ou-l-esprit-revient|un homme]]. Elle ne trouve pas de repos et se dit : « *je retournerai dans ma maison,* hothen *je suis sortie* » (*Matthieu* 12:44). (*hothen* / ὅθεν) veut dire « d'où ». Il est fait de *hos*, « qui », et d'une fin de mot, *-then*, qui marque le point de départ.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons font route vers [[Rome|Rōmē]] par la mer. Ils s'arrêtent trois jours dans un port, « hothen […] *nous sommes arrivés à* [[Region|Rēgion]] » (*Actes* 28:13).
 

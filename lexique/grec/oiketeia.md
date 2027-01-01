@@ -8,7 +8,7 @@
 
 L'(*oiketeia* / οἰκετεία) est l'ensemble des serviteurs d'une maison. En français, on disait « la domesticité ». Le mot vient d'*oiketēs*, le serviteur attaché à la maison.
 
-Il n'a qu'un emploi. Un maître choisit un de ses serviteurs et l'établit « *sur son* oiketeias, *pour leur donner la nourriture au bon moment* » (*Matthieu* 24:45). Celui qui commande aux autres est donc l'un d'eux, et sa charge est de les nourrir. Le texte byzantin n'a pas ce mot ici.
+Il n'a qu'un emploi. Un maître choisit [[Le-serviteur-sage-ou-mauvais|un de ses serviteurs]] et l'établit « *sur son* oiketeias, *pour leur donner la nourriture au bon moment* » (*Matthieu* 24:45). Celui qui commande aux autres est donc l'un d'eux, et sa charge est de les nourrir. Le texte byzantin n'a pas ce mot ici.
 
 ## D'où nous le savons
 

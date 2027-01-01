@@ -10,7 +10,7 @@
 
 ### Être à quelqu'un
 
-« *Voici tant d'années que je te* douleuō, *et jamais je n'ai passé outre à ton commandement* » (*Luc* 15:29). Le fils aîné parle à son père, et il choisit le verbe de l'esclave. (*douleuō* / δουλεύω) vient de *doulos*. Il ne décrit pas une tâche, mais ==une appartenance== : on est à un maître, on fait ce qu'il veut.
+« *Voici tant d'années que je te* douleuō, *et jamais je n'ai passé outre à ton commandement* » (*Luc* 15:29). [[Le-fils-aine-qui-ne-veut-pas-entrer|Le fils aîné]] parle à [[Le-pere-des-deux-fils|son père]], et il choisit le verbe de l'esclave. (*douleuō* / δουλεύω) vient de *doulos*. Il ne décrit pas une tâche, mais ==une appartenance== : on est à un maître, on fait ce qu'il veut.
 
 De là vient l'impossibilité que pose [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Personne ne peut* douleuein *deux maîtres* […]. *Vous ne pouvez* douleuein **ʾĔlohīm** *et* mamōna », l'argent (*Matthieu* 6:24).
 

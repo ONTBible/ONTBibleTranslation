@@ -24,13 +24,13 @@ Mais **tōv** n'a pas toujours reçu *agathos*. Quatre fois sur dix environ, les
 
 ### Bon envers quelqu'un
 
-*Agathos* se dit aussi de qui donne sans compter. Le maître d'une vigne a payé une journée entière à des ouvriers d'une heure. Il répond à ceux qui grondent : « *Ton œil est-il mauvais parce que moi, je suis* agathos *?* » (*Matthieu* 20:15). Le contraire du mot, ici, est le regard qui compte la part des autres.
+*Agathos* se dit aussi de qui donne sans compter. [[Le-maitre-de-la-vigne-aux-ouvriers|Le maître d'une vigne]] a payé une journée entière à des ouvriers d'une heure. Il répond à ceux qui grondent : « *Ton œil est-il mauvais parce que moi, je suis* agathos *?* » (*Matthieu* 20:15). Le contraire du mot, ici, est le regard qui compte la part des autres.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] sent une différence avec *dikaios*, le **tsaddīq** : « *À peine mourrait-on pour un* **tsaddīq** *; pour l'homme* agathos, *peut-être quelqu'un l'oserait-il* » (*Romains* 5:7). On respecte le premier. On s'attache au second.
 
 ### Les biens
 
-Au pluriel, *ta agatha* sont les biens, ce qui remplit un grenier. Un riche dit : « *J'y rassemblerai tout mon blé et mes* agatha » (*Luc* 12:18). La nuit même, on lui redemande sa **nèfèsh**. Dans le chant de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], les affamés sont « *comblés* d'agatha » (*Luc* 1:53).
+Au pluriel, *ta agatha* sont les biens, ce qui remplit un grenier. [[Le-riche-aux-greniers|Un riche]] dit : « *J'y rassemblerai tout mon blé et mes* agatha » (*Luc* 12:18). La nuit même, on lui redemande sa **nèfèsh**. Dans le chant de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], les affamés sont « *comblés* d'agatha » (*Luc* 1:53).
 
 ### Qui l'est
 

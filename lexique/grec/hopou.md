@@ -25,7 +25,7 @@ Suivi d'un petit mot qui élargit, *an* ou *ean*, il devient « partout où »
 
 L'hébreu construit souvent un lieu en deux temps : (*ʾăshèř* / אֲשֶׁר), « que », puis *shām*, « là ». *Genèse* 13:3 parle ainsi du **māqōm** où [[ʾAvraham|ʾAvřām]] avait campé, mot à mot : « *que sa tente était là* ». La Septante, la traduction grecque de la Bible hébraïque, n'offre que six emplois comparés de *hopou*, mais cinq répondent à cet *ʾăshèř*.
 
-L'*Apocalypse* garde la tournure entière, étrange en grec : la femme s'enfuit au désert, « hopou *elle a, là, un lieu préparé* » (*Apocalypse* 12:6).
+L'*Apocalypse* garde la tournure entière, étrange en grec : [[La-femme-vetue-du-soleil|la femme]] s'enfuit au désert, « hopou *elle a, là, un lieu préparé* » (*Apocalypse* 12:6).
 
 ### Un lieu qui n'en est pas un
 

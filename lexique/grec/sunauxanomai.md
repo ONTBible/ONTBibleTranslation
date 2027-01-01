@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Le blé et l'ivraie lèvent dans le même champ. Les serviteurs voudraient arracher la mauvaise herbe, et le maître refuse : on déracinerait le blé avec elle. « *Laissez les deux* sunauxanesthai *jusqu'à la moisson* » (*Matthieu* 13:30).
+Le blé et l'ivraie lèvent dans le même champ. Les serviteurs voudraient arracher la mauvaise herbe, et [[Le-maitre-du-champ-aux-ivraies|le maître]] refuse : on déracinerait le blé avec elle. « *Laissez les deux* sunauxanesthai *jusqu'à la moisson* » (*Matthieu* 13:30).
 
 *Auxanō* veut dire « faire croître » ; (*sunauxanomai* / συναυξάνομαι), ==croître ensemble==, du même pas. Les Grecs l'écrivent de l'intelligence qui grandit avec le corps.
 

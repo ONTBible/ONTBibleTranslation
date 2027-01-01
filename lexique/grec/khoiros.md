@@ -22,7 +22,7 @@ Les **řūaḥ** impures demandent à y entrer. Il le permet, et le troupeau se 
 
 ### Au bout de la route
 
-Dans une parabole, un fils a tout dépensé, et la famine arrive. Un homme du pays l'envoie « *aux champs paître des* khoirous » (*Luc* 15:15). Il voudrait se remplir le ventre des gousses que mangent les bêtes, « *et personne ne lui donnait* » (15:16).
+Dans une parabole, [[Le-fils-qui-part-au-loin|un fils]] a tout dépensé, et la famine arrive. [[Le-citoyen-du-pays-lointain|Un homme du pays]] l'envoie « *aux champs paître des* khoirous » (*Luc* 15:15). Il voudrait se remplir le ventre des gousses que mangent les bêtes, « *et personne ne lui donnait* » (15:16).
 
 Une parole met aussi ces animaux près des chiens : « *ne jetez pas vos perles devant les* khoirōn » (*Matthieu* 7:6). Ils les piétineraient.
 

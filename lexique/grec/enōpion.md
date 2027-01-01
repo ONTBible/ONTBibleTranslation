@@ -30,7 +30,7 @@ Quand [[Dawid|Dāwid]] dit « *je voyais* **YHWH** enōpion *moi sans cesse* �
 
 Être vu, c'est aussi être évalué. Des femmes racontent le tombeau vide aux **shəlīḥīm**, et leurs paroles « *parurent* enōpion *eux comme du délire* » (*Luc* 24:11). « À leurs yeux », dirait le français, qui a gardé la même image.
 
-Le fils qui rentre chez son père lui dit : « *j'ai manqué la cible contre le* **shāmayim** *et* enōpion *toi* » (*Luc* 15:21). Et [[Shaʾul-de-Tarsos|Shāʾūl]] prend **ʾĔlohīm** à témoin : « *ce que je vous écris, voici,* enōpion **ʾĔlohīm**, *je ne mens pas* » (*Galates* 1:20).
+[[Le-fils-qui-part-au-loin|Le fils]] qui rentre chez [[Le-pere-des-deux-fils|son père]] lui dit : « *j'ai manqué la cible contre le* **shāmayim** *et* enōpion *toi* » (*Luc* 15:21). Et [[Shaʾul-de-Tarsos|Shāʾūl]] prend **ʾĔlohīm** à témoin : « *ce que je vous écris, voici,* enōpion **ʾĔlohīm**, *je ne mens pas* » (*Galates* 1:20).
 
 ## D'où nous le savons
 

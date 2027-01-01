@@ -17,7 +17,7 @@ Le geste peut être très simple. « *À celui qui te frappe sur la joue,* pare
 
 ### Donner de la peine
 
-Ce qu'on procure n'est pas toujours un cadeau. Cinq fois ici, le verbe s'accompagne de *kopos*, la fatigue, l'ennui. Au milieu de la nuit, un homme répond à son ami, derrière la porte fermée : « *Ne me* parekhe *pas d'ennuis* » (*Luc* 11:7). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] défend une femme avec les mêmes mots : « *Pourquoi* parekhete *de la peine à la femme ?* » (*Matthieu* 26:10). Et [[Shaʾul-de-Tarsos|Shāʾūl]] termine une lettre ainsi : « *que personne ne me* parekhetō *de peines* » (*Galates* 6:17).
+Ce qu'on procure n'est pas toujours un cadeau. Cinq fois ici, le verbe s'accompagne de *kopos*, la fatigue, l'ennui. Au milieu de la nuit, [[L-ami-deja-couche|un homme]] répond à [[L-ami-qui-demande-trois-pains|son ami]], derrière la porte fermée : « *Ne me* parekhe *pas d'ennuis* » (*Luc* 11:7). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] défend une femme avec les mêmes mots : « *Pourquoi* parekhete *de la peine à la femme ?* » (*Matthieu* 26:10). Et [[Shaʾul-de-Tarsos|Shāʾūl]] termine une lettre ainsi : « *que personne ne me* parekhetō *de peines* » (*Galates* 6:17).
 
 ### Ce qu'on tire de soi
 

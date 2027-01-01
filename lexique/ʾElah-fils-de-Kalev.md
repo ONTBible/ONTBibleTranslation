@@ -15,7 +15,7 @@
 
 Son père [[Kalev|Kālév]] était un des douze envoyés explorer le pays. Presque tous avaient peur d'y entrer. [[Kalev|Kālév]] fit taire le peuple : « *montons !* » (*Nombres* 13:30).
 
-ʾÉlāh est le deuxième de ses trois fils (*1 Chroniques* 4:15). En [[Yehudah|Yəhūdāh]], une vallée porte le même nom, la vallée du Térébinthe. C'est là que [[Dawid|Dāwid]] affrontera [[Golyat|Golyāth]] (*1 Samuel* 17:2). Rien ne dit que la vallée tienne son nom de cet homme.
+ʾÉlāh est le deuxième de ses trois fils (*1 Chroniques* 4:15). En [[Yehudah|Yəhūdāh]], une vallée porte le même nom, [[ʿEmeq-ha-ʾElah|la vallée du Térébinthe]]. C'est là que [[Dawid|Dāwid]] affrontera [[Golyat|Golyāth]] (*1 Samuel* 17:2). Rien ne dit que la vallée tienne son nom de cet homme.
 
 ## Voir aussi
 

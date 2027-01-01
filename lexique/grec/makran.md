@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un fils revient. « *Comme il était encore* makran, *son père le vit* » (*Luc* 15:20). Et c'est le père qui court.
+[[Le-fils-qui-part-au-loin|Un fils]] revient. « *Comme il était encore* makran, *son père le vit* » (*Luc* 15:20). Et c'est [[Le-pere-des-deux-fils|le père]] qui court.
 
 Le mot (*makran* / μακράν) veut dire « loin ». C'est l'adjectif *makros*, « long », figé dans une forme où l'on sous-entend « route » : ==une longue route==. La distance est celle qu'il reste à marcher.
 

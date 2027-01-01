@@ -21,7 +21,7 @@ La mort peut aller aussi vite. [[Shappiraʾ|Shappīřāʾ]] tombe *parakhrēma* 
 
 ### Ce qui ne viendra pas si vite
 
-Une fois, le mot dit une attente trompée. On approche de [[Yerushalayim|Yəřūshālayim]], et les gens pensent « *que le règne* d'**ʾĔlohīm** *va paraître* parakhrēma » (*Luc* 19:11). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur raconte alors l'histoire d'un homme qui part pour un pays lointain, et qui doit revenir.
+Une fois, le mot dit une attente trompée. On approche de [[Yerushalayim|Yəřūshālayim]], et les gens pensent « *que le règne* d'**ʾĔlohīm** *va paraître* parakhrēma » (*Luc* 19:11). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur raconte alors l'histoire d'[[L-homme-bien-ne-qui-va-chercher-un-royaume|un homme]] qui part pour un pays lointain, et qui doit revenir.
 
 ## D'où nous le savons
 

@@ -12,7 +12,7 @@
 
 Un petit banc bas, devant un siège, pour y poser les pieds : l'(*hupopodion* / ὑποπόδιον), de *hupo*, « sous », et *pous*, « le pied ».
 
-Un seul verset parle du meuble. Dans l'assemblée, on offre une bonne place à l'homme bien vêtu, et l'on dit au pauvre : « *assieds-toi là, sous mon* hupopodion » (*Jacques* 2:3).
+Un seul verset parle du meuble. Dans l'assemblée, on offre une bonne place à [[L-homme-a-l-anneau-d-or|l'homme bien vêtu]], et l'on dit au [[Le-pauvre-qu-on-laisse-debout|pauvre]] : « *assieds-toi là, sous mon* hupopodion » (*Jacques* 2:3).
 
 Partout ailleurs, c'est celui d'un trône, et le mot vient de l'Écriture. L'hébreu y dit *hădom*, « marchepied ». Quatre fois, on cite ou l'on reprend le psaume : « *jusqu'à ce que je mette tes ennemis en* hupopodion *de tes pieds* » (*Luc* 20:43, d'après *Psaumes* 110:1). Deux fois, c'est la parole de **YHWH** chez [[Yeshaʿyahu|YəshaʿYāhū]] : « *Le* **shāmayim** *est mon trône, et* l'**ʾèřèts** l'hupopodion *de mes pieds* » (*Actes* 7:49, d'après *Ésaïe* 66:1).
 

@@ -22,7 +22,7 @@ La liste ne raconte pas des naissances. Elle suit un fil, de père en fils, depu
 
 ## Ce qui naît du verbe
 
-- *Yèlèd* (יֶלֶד), ==l'enfant==, celui qui est né. Son premier emploi est terrible : [[Lamekh-fils-de-Metoushael|Lèmèkh]] se vante d'avoir tué « [[L-homme-tue-par-Lamekh|un]] **ʾīsh** *pour ma blessure, et un yèlèd pour ma meurtrissure* » (Genèse 4:23).
+- *Yèlèd* (יֶלֶד), ==l'enfant==, celui qui est né. Son premier emploi est terrible : [[Lamekh-fils-de-Metoushael|Lèmèkh]] se vante d'avoir tué « [[L-homme-tue-par-Lamekh|un]] **ʾīsh** *pour ma blessure, et* [[Le-jeune-homme-tue-par-Lamekh|un yèlèd]] *pour ma meurtrissure* » (Genèse 4:23).
 - *Məyallèdèth*, ==la sage-femme==, celle qui aide à naître. Deux d'entre elles, en [[Mitsrayim|Mitsřayim]], désobéissent à un roi et laissent vivre les garçons (Exode 1:15-17).
 - *Tōlədōth* (תּוֹלְדוֹת), ==les engendrements==, le mot qui ouvre les grandes sections de la Genèse. Même les cieux et la terre ont les leurs (Genèse 2:4).
 

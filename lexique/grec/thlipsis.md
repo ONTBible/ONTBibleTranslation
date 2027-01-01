@@ -17,7 +17,7 @@ En grec, c'est d'abord un terme concret. La (*thlipsis* / θλῖψις) est la 
 
 La Septante, la traduction grecque de la Bible hébraïque, a donné à ce nom un grand rôle. Sur 91 emplois comparés, 48 ont (*tsāřāh* / צָרָה | *thlipsis* / θλῖψις), la détresse. Sept autres ont *tsař*, qui dit ==à la fois l'étroit et la détresse==. Le grec de la pression tombait juste.
 
-Dans le Nouveau Testament aussi, le mot parle de détresse. Quand la famine frappe [[Mitsrayim|Mitsřayim]] et [[Kenaʿan|Kənaʿan]], c'est une « *grande* thlipsis » (*Actes* 7:11). Dans la parabole du semeur, certains reçoivent la parole sans avoir de racine : que vienne la *thlipsis* à cause de cette parole, et ils tombent (*Marc* 4:17).
+Dans le Nouveau Testament aussi, le mot parle de détresse. Quand la famine frappe [[Mitsrayim|Mitsřayim]] et [[Kenaʿan|Kənaʿan]], c'est une « *grande* thlipsis » (*Actes* 7:11). Dans la parabole du [[Le-semeur|semeur]], certains reçoivent la parole sans avoir de racine : que vienne la *thlipsis* à cause de cette parole, et ils tombent (*Marc* 4:17).
 
 ### Le passage
 

@@ -11,7 +11,7 @@
 
 ## Des rois assis sous la terre
 
-Le roi de Babylone meurt. Un chant l'accompagne, et c'est un chant de moquerie. En bas, on s'agite pour le recevoir : le **Shəʾōl** « *réveille pour toi les **řəfāʾīm**, tous les chefs de la terre, il fait lever de leurs trônes tous les rois des* **gōyim** » (*Ésaïe* 14:9).
+[[Le-roi-de-Bavel-qui-descend-au-Sheʾol|Le roi de Babylone]] meurt. Un chant l'accompagne, et c'est un chant de moquerie. En bas, on s'agite pour le recevoir : le **Shəʾōl** « *réveille pour toi les **řəfāʾīm**, tous les chefs de la terre, il fait lever de leurs trônes tous les rois des* **gōyim** » (*Ésaïe* 14:9).
 
 Ils se tournent vers lui, et ils disent : « *Toi aussi, te voilà sans force comme nous !* » (14:10)
 

@@ -14,7 +14,7 @@ Il s'étend au septentrion de la Grèce. C'est de là qu'est parti Alexandre le 
 
 ## Un homme debout dans la nuit
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est à [[Troas|Trōas]], au bord de la mer. Deux fois déjà, la route qu'il voulait prendre s'est fermée. La nuit, il voit un homme de Makedonia, debout, qui le supplie : « *Passe en Makedonia, viens à notre secours* » (*Actes* 16:9).
+[[Shaʾul-de-Tarsos|Shāʾūl]] est à [[Troas|Trōas]], au bord de la mer. Deux fois déjà, la route qu'il voulait prendre s'est fermée. La nuit, il voit [[Le-Makedon-vu-en-vision|un homme]] de Makedonia, debout, qui le supplie : « *Passe en Makedonia, viens à notre secours* » (*Actes* 16:9).
 
 « *Aussitôt, nous avons cherché à partir* » (*Actes* 16:10). ==C'est ici que le récit se met à dire « nous ».== Celui qui raconte est donc du voyage.
 

@@ -18,7 +18,7 @@ Un chêne porte des grains qu'on prenait pour des baies. On en tire une teinture
 
 Les soldats dépouillent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et « *mirent sur lui un manteau* kokkinēn » (*Matthieu* 27:28), avant de le saluer comme roi, par moquerie.
 
-Dans l'*Apocalypse*, une femme « *était enveloppée de pourpre et de* kokkinon, *et dorée d'or* » (*Apocalypse* 17:4). Elle est assise sur une bête de la même couleur. Plus loin, l'écarlate figure dans la cargaison que les marchands ne vendent plus (18:12).
+Dans l'*Apocalypse*, [[La-grande-prostituee|une femme]] « *était enveloppée de pourpre et de* kokkinon, *et dorée d'or* » (*Apocalypse* 17:4). Elle est assise sur une bête de la même couleur. Plus loin, l'écarlate figure dans la cargaison que les marchands ne vendent plus (18:12).
 
 ## D'où nous le savons
 

@@ -8,7 +8,7 @@ Or le roi a peur. L'armée des [[Pelishtim|Pəlishtīm]] est là, et **YHWH** ne
 
 ## La visite de nuit
 
-Il change de vêtements et vient de nuit, avec deux hommes. Elle se méfie : « *Tu sais ce que [[Shaʾul-fils-de-Qish|Shāʾūl]] a fait. Pourquoi tends-tu un piège à ma **nèfèsh**, pour me faire mourir ?* » (*1 Samuel* 28:9). La **nèfèsh**, c'est sa vie même. Il lui jure par **YHWH** qu'il ne lui arrivera rien.
+Il change de vêtements et vient de nuit, avec [[Les-deux-compagnons-de-Shaʾul-a-ʿEn-Dor|deux hommes]]. Elle se méfie : « *Tu sais ce que [[Shaʾul-fils-de-Qish|Shāʾūl]] a fait. Pourquoi tends-tu un piège à ma **nèfèsh**, pour me faire mourir ?* » (*1 Samuel* 28:9). La **nèfèsh**, c'est sa vie même. Il lui jure par **YHWH** qu'il ne lui arrivera rien.
 
 « *Qui ferai-je monter pour toi ?* » Il répond : [[Shemuʾel|ShəmūʾÉl]]. Elle le voit, et elle crie : « *Pourquoi m'as-tu trompée ? Tu es [[Shaʾul-fils-de-Qish|Shāʾūl]] !* » (*1 Samuel* 28:12). Le texte n'explique pas comment elle le comprend à cet instant.
 

@@ -21,7 +21,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie 97 fois su
 
 ### Ceux qu'on mène
 
-Plusieurs fois, celui qu'on fait entrer a besoin qu'on le mène. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est un petit enfant quand ses parents l'introduisent dans le Temple (*Luc* 2:27). [[Shaʾul-de-Tarsos|Shāʾūl]] ne voit plus rien, et ses compagnons, « *le conduisant par la main,* eisēgagon *à* [[Dammeseq|Dammèsèq]] » (*Actes* 9:8). Dans une parabole, le maître de maison envoie chercher les pauvres, les estropiés, les aveugles et les boiteux : « eisagage *ici* » (*Luc* 14:21).
+Plusieurs fois, celui qu'on fait entrer a besoin qu'on le mène. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est un petit enfant quand ses parents l'introduisent dans le Temple (*Luc* 2:27). [[Shaʾul-de-Tarsos|Shāʾūl]] ne voit plus rien, et ses compagnons, « *le conduisant par la main,* eisēgagon *à* [[Dammeseq|Dammèsèq]] » (*Actes* 9:8). Dans une parabole, [[L-homme-au-grand-repas|le maître de maison]] envoie chercher les pauvres, les estropiés, les aveugles et les boiteux : « eisagage *ici* » (*Luc* 14:21).
 
 ## D'où nous le savons
 

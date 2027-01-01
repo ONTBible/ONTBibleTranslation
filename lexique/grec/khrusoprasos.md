@@ -15,7 +15,7 @@ Une pierre précieuse d'un vert doré. Son nom, (*khrusoprasos* / χρυσόπρ
 
 Le français a gardé le mot : « chrysoprase ». Rien ne garantit que la pierre appelée ainsi aujourd'hui soit exactement celle des anciens.
 
-Elle ne paraît que dans un verset, la liste des fondations de la nouvelle ville : « *la dixième*, khrusoprasos » (*Apocalypse* 21:20). Elle y suit la topaze et précède l'hyacinthe.
+Elle ne paraît que dans un verset, la liste des fondations de [[L-epouse-de-l-agneau|la nouvelle ville]] : « *la dixième*, khrusoprasos » (*Apocalypse* 21:20). Elle y suit la topaze et précède l'hyacinthe.
 
 ## D'où nous le savons
 

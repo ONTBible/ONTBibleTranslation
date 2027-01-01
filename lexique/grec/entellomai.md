@@ -8,7 +8,7 @@
 
 ### Dire à quelqu'un ce qu'il aura à faire
 
-Un homme part en voyage. Il laisse sa maison à ses serviteurs, à chacun son travail, « *et au portier il* eneteilato *de veiller* » (*Marc* 13:34). Le verbe (*entellomai* / ἐντέλλομαι) dit cela : charger quelqu'un d'une tâche. Un Grec l'employait dans son testament, pour ce qu'il demandait à ses amis. Il pouvait dire aussi qu'on donne à quelqu'un le pouvoir d'agir.
+[[L-homme-parti-en-voyage|Un homme]] part en voyage. Il laisse sa maison à ses serviteurs, à chacun son travail, « *et au portier il* eneteilato *de veiller* » (*Marc* 13:34). Le verbe (*entellomai* / ἐντέλλομαι) dit cela : charger quelqu'un d'une tâche. Un Grec l'employait dans son testament, pour ce qu'il demandait à ses amis. Il pouvait dire aussi qu'on donne à quelqu'un le pouvoir d'agir.
 
 Le grec a d'autres verbes pour commander. *Keleuō* est l'ordre en général, donné de vive voix, *parangellō* la consigne qu'on fait passer. *Entellomai* attire plutôt l'attention sur ==le contenu de ce qui est demandé==.
 

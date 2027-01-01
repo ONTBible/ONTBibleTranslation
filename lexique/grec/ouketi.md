@@ -10,7 +10,7 @@
 
 ### Avant, et maintenant
 
-« Ouketi *je ne suis digne d'être appelé ton fils* » (*Luc* 15:19). Le fils parti au loin prépare cette phrase avant de rentrer. Il a porté ce nom ; il ne s'en croit plus digne. (*Ouketi* / οὐκέτι) réunit *ouk*, « ne pas », et *eti*, « encore ».
+« Ouketi *je ne suis digne d'être appelé ton fils* » (*Luc* 15:19). [[Le-fils-qui-part-au-loin|Le fils parti au loin]] prépare cette phrase avant de rentrer. Il a porté ce nom ; il ne s'en croit plus digne. (*Ouketi* / οὐκέτι) réunit *ouk*, « ne pas », et *eti*, « encore ».
 
 ==Le mot raconte deux temps à la fois== : celui où la chose était, celui où elle a cessé. Les Grecs l'opposent à *oupō*, « pas encore ».
 

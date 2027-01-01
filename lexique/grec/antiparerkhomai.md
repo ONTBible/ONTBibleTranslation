@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Un homme est étendu sur la route de [[Yerushalayim|Yəřūshālayim]] à [[Yeriḥo|Yəřīḥō]], à moitié mort. Un **kohén** descend par ce chemin, « *et, l'ayant vu, il* antiparēlthen » (*Luc* 10:31).
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|Un homme]] est étendu sur la route de [[Yerushalayim|Yəřūshālayim]] à [[Yeriḥo|Yəřīḥō]], à moitié mort. Un **kohén** descend par ce chemin, « *et, l'ayant vu, il* antiparēlthen » (*Luc* 10:31).
 
 Le verbe (*antiparerkhomai* / ἀντιπαρέρχομαι) empile trois morceaux : *anti*, « en face », *para*, « le long de », *erkhomai*, « aller ». C'est passer par le côté opposé. ==L'écart est dans le mot==, et « passer son chemin » le perd.
 
-Un homme de la tribu de [[Lewi|Léwī]] arrive au même endroit, voit, et le récit reprend exactement le même verbe (*Luc* 10:32). Le troisième voyageur voit lui aussi. Pour lui, le verbe change : il est ému, et il s'approche (*Luc* 10:33-34).
+[[Le-Lewi-qui-passe-de-l-autre-cote|Un homme de la tribu]] de [[Lewi|Léwī]] arrive au même endroit, voit, et le récit reprend exactement le même verbe (*Luc* 10:32). [[Le-Samaritain-qui-s-arrete|Le troisième voyageur]] voit lui aussi. Pour lui, le verbe change : il est ému, et il s'approche (*Luc* 10:33-34).
 
 Le Nouveau Testament n'emploie ce mot que là, dans cette parabole.
 

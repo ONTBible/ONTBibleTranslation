@@ -16,7 +16,7 @@ On le lit une centaine de fois, dont près de quarante dans *Luc* et les *Actes*
 
 Un gardien de prison demande : « *Que* dei *que je fasse pour être sauvé ?* » (*Actes* 16:30). [[Kefaʾ|Kéfāʾ]] et les **shəlīḥīm** répondent à ceux qui les jugent : « Dei *obéir à* **ʾĔlohīm** *plutôt qu'aux hommes* » (*Actes* 5:29).
 
-Au passé, le mot peut être un reproche. Un maître a remis toute sa dette à un serviteur, qui n'a rien remis à son compagnon : « *Ne* edei *pas que toi aussi tu aies pitié de ton compagnon […] ?* » (*Matthieu* 18:33). Mais un père s'en sert pour défendre sa joie devant son fils aîné : « edei *faire la fête et se réjouir* » (*Luc* 15:32).
+Au passé, le mot peut être un reproche. [[Le-roi-qui-regle-ses-comptes|Un maître]] a remis toute sa dette à [[Le-serviteur-sans-pitie|un serviteur]], qui n'a rien remis à [[Le-compagnon-qui-doit-cent-deniers|son compagnon]] : « *Ne* edei *pas que toi aussi tu aies pitié de ton compagnon […] ?* » (*Matthieu* 18:33). Mais [[Le-pere-des-deux-fils|un père]] s'en sert pour défendre sa joie devant [[Le-fils-aine-qui-ne-veut-pas-entrer|son fils aîné]] : « edei *faire la fête et se réjouir* » (*Luc* 15:32).
 
 ### Ce qui doit arriver
 

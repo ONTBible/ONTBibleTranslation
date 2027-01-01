@@ -12,7 +12,7 @@ Une foule se forme. De chaque ville, des gens se sont mis en route vers [[Yeshua
 
 En grec, le verbe sert aussi à une armée qui traverse un pays, ou à celui qui se présente devant une assemblée. On peut même parcourir une chose par la pensée ou du regard.
 
-À ces gens venus de plusieurs villes, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte la parabole d'un homme qui sort, lui aussi : le semeur.
+À ces gens venus de plusieurs villes, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte la parabole d'un homme qui sort, lui aussi : [[Le-semeur|le semeur]].
 
 ## D'où nous le savons
 

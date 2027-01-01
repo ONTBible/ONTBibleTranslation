@@ -11,7 +11,7 @@
 
 ### Poser devant quelqu'un
 
-Un ami arrive de voyage au milieu de la nuit, et celui qui l'accueille n'a plus de pain : « *je n'ai rien que je* parathēsō » (*Luc* 11:6), rien à lui servir. Le verbe (*paratithēmi* / παρατίθημι) est fait de *para*, à côté, et de *tithēmi*, poser. C'est le mot du repas : on pose les plats à portée de la main.
+[[L-ami-arrive-de-voyage|Un ami]] arrive de voyage au milieu de la nuit, et [[L-ami-qui-demande-trois-pains|celui qui l'accueille]] n'a plus de pain : « *je n'ai rien que je* parathēsō » (*Luc* 11:6), rien à lui servir. Le verbe (*paratithēmi* / παρατίθημι) est fait de *para*, à côté, et de *tithēmi*, poser. C'est le mot du repas : on pose les plats à portée de la main.
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*sīm* / שִׂים | *paratithēmi* / παρατίθημι), le verbe hébreu qui dit poser, mettre : 11 emplois sur les 16 comparés. C'est ce que [[La-femme-de-ʿEn-Dor|la femme de ʿÉn-Dōř]] propose à [[Shaʾul-fils-de-Qish|Shāʾūl]] : mettre devant lui un morceau de pain (*1 Samuel* 28:22).
 

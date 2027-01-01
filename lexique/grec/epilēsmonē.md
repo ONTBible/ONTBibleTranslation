@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un homme regarde son visage dans un miroir. Il s'en va, « *et aussitôt il a oublié comment il était* » (*Jacques* 1:24). Le mot (*epilēsmonē* / ἐπιλησμονή) nomme cet oubli. Il est de la même famille que le verbe « oublier » de ce verset.
+[[L-homme-au-miroir|Un homme]] regarde son visage dans un miroir. Il s'en va, « *et aussitôt il a oublié comment il était* » (*Jacques* 1:24). Le mot (*epilēsmonē* / ἐπιλησμονή) nomme cet oubli. Il est de la même famille que le verbe « oublier » de ce verset.
 
 La phrase suivante parle de l'homme contraire. Il s'est penché sur la loi de la liberté et il y est resté. Il est devenu « *non un auditeur* d'epilēsmonēs, *mais un faiseur d'œuvre* » (*Jacques* 1:25). « Un auditeur d'oubli » : le grec met un nom là où le français mettrait un adjectif, « oublieux ».
 

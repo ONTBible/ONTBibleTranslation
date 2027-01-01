@@ -8,7 +8,7 @@
 
 ### Ce qui n'est pas droit
 
-Un juge se moque de tout le monde et fait attendre une veuve. *Luc* l'appelle « *le juge de* l'adikia » (*Luc* 18:6). Un intendant a truqué les comptes : c'est « *l'intendant de* l'adikia » (*Luc* 16:8). Le mot (*adikia* / ἀδικία) nomme ce qui va contre le droit, *dikē*. Aux courses, les Grecs le disaient d'un coup irrégulier.
+[[Le-juge-sans-crainte|Un juge]] se moque de tout le monde et fait attendre [[La-veuve-qui-insiste|une veuve]]. *Luc* l'appelle « *le juge de* l'adikia » (*Luc* 18:6). [[L-intendant-habile|Un intendant]] a truqué les comptes : c'est « *l'intendant de* l'adikia » (*Luc* 16:8). Le mot (*adikia* / ἀδικία) nomme ce qui va contre le droit, *dikē*. Aux courses, les Grecs le disaient d'un coup irrégulier.
 
 ### Sous le grec, un poids
 

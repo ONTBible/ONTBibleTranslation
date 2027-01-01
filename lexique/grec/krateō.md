@@ -10,7 +10,7 @@
 
 ### La main qui se referme
 
-Une fièvre tient une femme au lit. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la fait lever, « kratēsas *sa main* » (*Marc* 1:31). Un serviteur à qui l'on doit de l'argent attrape son compagnon : « kratēsas *lui, il l'étranglait* » (*Matthieu* 18:28). Le même verbe, (*krateō* / κρατέω), dit les deux gestes : saisir et tenir. Il vient de *kratos*, la force. Chez les Grecs, il veut surtout dire dominer, l'emporter.
+Une fièvre tient une femme au lit. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la fait lever, « kratēsas *sa main* » (*Marc* 1:31). [[Le-serviteur-sans-pitie|Un serviteur à qui l'on doit de l'argent]] attrape [[Le-compagnon-qui-doit-cent-deniers|son compagnon]] : « kratēsas *lui, il l'étranglait* » (*Matthieu* 18:28). Le même verbe, (*krateō* / κρατέω), dit les deux gestes : saisir et tenir. Il vient de *kratos*, la force. Chez les Grecs, il veut surtout dire dominer, l'emporter.
 
 C'est aussi le mot de l'arrestation. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] donne son signal : « kratēsate-*le* » (*Matthieu* 26:48).
 

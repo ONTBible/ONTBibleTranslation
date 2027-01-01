@@ -8,7 +8,7 @@
 
 ### Se jeter sur quelqu'un
 
-Un père voit de loin son fils qui revient. Il court et « epepesen *sur son cou* » (*Luc* 15:20), puis il l'embrasse. Le verbe (*epipiptō* / ἐπιπίπτω) joint *epi*, « sur », et *piptō*, « tomber ». Les malades font de même avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : il en avait guéri beaucoup, et tous ceux qui souffraient se jetaient sur lui pour le toucher (*Marc* 3:10).
+[[Le-pere-des-deux-fils|Un père]] voit de loin [[Le-fils-qui-part-au-loin|son fils]] qui revient. Il court et « epepesen *sur son cou* » (*Luc* 15:20), puis il l'embrasse. Le verbe (*epipiptō* / ἐπιπίπτω) joint *epi*, « sur », et *piptō*, « tomber ». Les malades font de même avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : il en avait guéri beaucoup, et tous ceux qui souffraient se jetaient sur lui pour le toucher (*Marc* 3:10).
 
 Chez les auteurs grecs, c'est aussi le verbe de l'attaque, de la tempête, de la maladie et du chagrin.
 

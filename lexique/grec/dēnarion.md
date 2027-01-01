@@ -17,13 +17,13 @@ Celle que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande à voir porte une image et 
 
 ### Une journée de travail
 
-==Une parabole dit ce qu'elle pouvait payer.== Le maître d'une vigne embauche des ouvriers à l'aube, « *s'étant mis d'accord avec les ouvriers sur un* dēnarion *pour la journée* » (*Matthieu* 20:2).
+==Une parabole dit ce qu'elle pouvait payer.== [[Le-maitre-de-la-vigne-aux-ouvriers|Le maître d'une vigne]] embauche des ouvriers à l'aube, « *s'étant mis d'accord avec les ouvriers sur un* dēnarion *pour la journée* » (*Matthieu* 20:2).
 
-Les autres sommes se lisent à partir de là. [[Filippos-l-un-des-Douze|Filippos]] calcule que deux cents *dēnaria* de pain ne suffiraient pas à la foule (*Jean* 6:7). Le parfum versé sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se serait vendu plus de trois cents (*Marc* 14:5). Un serviteur en étrangle un autre pour cent *dēnaria*, alors qu'on vient d'effacer sa propre dette de dix mille talents (*Matthieu* 18:28).
+Les autres sommes se lisent à partir de là. [[Filippos-l-un-des-Douze|Filippos]] calcule que deux cents *dēnaria* de pain ne suffiraient pas à la foule (*Jean* 6:7). Le parfum versé sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se serait vendu plus de trois cents (*Marc* 14:5). [[Le-serviteur-sans-pitie|Un serviteur]] en étrangle [[Le-compagnon-qui-doit-cent-deniers|un autre]] pour cent *dēnaria*, alors qu'on vient d'effacer sa propre dette de dix mille talents (*Matthieu* 18:28).
 
 ### Le prix du blé
 
-Dans l'*Apocalypse*, un cavalier, sur un cheval noir, tient une balance, et une voix annonce : « *Une mesure de blé pour un* dēnarion, *et trois mesures d'orge pour un* dēnarion » (*Apocalypse* 6:6). La mesure est un *khoinix*. Dans la parabole de la vigne, un *dēnarion* payait la journée.
+Dans l'*Apocalypse*, [[Le-cavalier-au-cheval-noir|un cavalier]], sur un cheval noir, tient une balance, et une voix annonce : « *Une mesure de blé pour un* dēnarion, *et trois mesures d'orge pour un* dēnarion » (*Apocalypse* 6:6). La mesure est un *khoinix*. Dans la parabole de la vigne, un *dēnarion* payait la journée.
 
 ## D'où nous le savons
 

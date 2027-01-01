@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Tappuaḥ* / תַּפֻּחַ). Le nom veut dire « pomme », ou « pommier ». C'est l'arbre dont une femme dit, dans le *Cantique*, que son fruit est doux à son palais (*Cantique* 2:3).
+(*Tappuaḥ* / תַּפֻּחַ). Le nom veut dire « pomme », ou « pommier ». C'est l'arbre dont [[La-Shulammit|une femme]] dit, dans le *Cantique*, que son fruit est doux à son palais (*Cantique* 2:3).
 
 ## La maison des pommes
 

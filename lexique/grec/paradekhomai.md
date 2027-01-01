@@ -11,7 +11,7 @@
 
 Quelque chose arrive de chez un autre, et on le prend chez soi. Un magistrat reçoit des objets qu'on inscrit à l'inventaire. Un élève reçoit la leçon du maître. Une ville laisse entrer quelqu'un. Le grec dit chaque fois (*paradekhomai* / παραδέχομαι), de *dekhomai*, « recevoir ».
 
-Il y a donc ==une porte, et quelqu'un qui consent à l'ouvrir==. Dans la parabole du semeur, la bonne terre, ce sont ceux qui « *entendent la parole, la* paradekhontai *et portent du fruit* » (*Marc* 4:20). D'autres l'avaient entendue aussi, et les épines l'ont étouffée.
+Il y a donc ==une porte, et quelqu'un qui consent à l'ouvrir==. Dans la parabole du [[Le-semeur|semeur]], la bonne terre, ce sont ceux qui « *entendent la parole, la* paradekhontai *et portent du fruit* » (*Marc* 4:20). D'autres l'avaient entendue aussi, et les épines l'ont étouffée.
 
 La porte peut rester fermée. « *Contre un ancien, ne* paradekhou *pas d'accusation, sauf sur deux ou trois témoins* » (*1 Timothée* 5:19).
 

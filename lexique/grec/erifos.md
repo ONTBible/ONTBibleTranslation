@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Le fils aîné n'entre pas à la fête. Il compte ses années de service et dit à son père : « *à moi, tu n'as jamais donné un* erifon *pour me réjouir avec mes amis* » (*Luc* 15:29). Pour son frère, on a tué le veau gras. L'(*erifos* / ἔριφος) est le chevreau, le petit de la chèvre : une bête bien plus modeste.
+[[Le-fils-aine-qui-ne-veut-pas-entrer|Le fils aîné]] n'entre pas à la fête. Il compte ses années de service et dit à [[Le-pere-des-deux-fils|son père]] : « *à moi, tu n'as jamais donné un* erifon *pour me réjouir avec mes amis* » (*Luc* 15:29). Pour [[Le-fils-qui-part-au-loin|son frère]], on a tué le veau gras. L'(*erifos* / ἔριφος) est le chevreau, le petit de la chèvre : une bête bien plus modeste.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 22 emplois ont été comparés. Neuf fois l'hébreu a (*gədī* / גְּדִי | *erifos* / ἔριφος), le chevreau, et neuf fois *ʿéz* (עֵז), la chèvre. Le grec sert donc parfois pour l'espèce entière.
 

@@ -11,7 +11,7 @@
 
 L'orge, la céréale. Le grec emploie d'ordinaire le pluriel, *krithai*, pour (*krithē* / κριθή). L'hébreu a *səʿořāh* (שְׂעֹרָה), et la Septante, la traduction grecque de la Bible hébraïque, le rend ainsi dans les 16 emplois comparés.
 
-Le mot vient une seule fois ici. Un cheval noir est sorti, son cavalier tient une balance. Une voix annonce des prix : « *une mesure de blé pour un denier, et trois mesures de* krithōn *pour un denier* » (*Apocalypse* 6:6). Pour la même pièce, on a trois fois plus d'orge que de blé.
+Le mot vient une seule fois ici. Un cheval noir est sorti, [[Le-cavalier-au-cheval-noir|son cavalier]] tient une balance. Une voix annonce des prix : « *une mesure de blé pour un denier, et trois mesures de* krithōn *pour un denier* » (*Apocalypse* 6:6). Pour la même pièce, on a trois fois plus d'orge que de blé.
 
 ## D'où nous le savons
 

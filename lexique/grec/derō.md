@@ -16,7 +16,7 @@ Dans la langue familière, les Grecs l'ont dit aussi des coups, un peu comme nou
 
 ### Qui frappe, et qui est frappé
 
-On bat des serviteurs. Dans la parabole de la vigne, les vignerons saisissent ceux que le maître envoie : « *l'un, ils le* edeiran, *l'autre, ils le tuèrent* » (*Matthieu* 21:35).
+On bat des serviteurs. Dans la parabole de la vigne, les vignerons saisissent ceux que [[Le-maitre-de-la-vigne-louee|le maître]] envoie : « *l'un, ils le* edeiran, *l'autre, ils le tuèrent* » (*Matthieu* 21:35).
 
 On bat aussi [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Un garde vient de le gifler devant le **kohén gādōl**. Il lui demande : « *Si j'ai mal parlé, témoigne de ce qui est mal. Mais si j'ai bien parlé, pourquoi me* dereis*-tu ?* » (*Jean* 18:23).
 

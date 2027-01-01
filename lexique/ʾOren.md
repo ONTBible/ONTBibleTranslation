@@ -14,7 +14,7 @@
 
 ## Un arbre dans la liste
 
-Le mot se lit une autre fois dans la Bible, pour l'arbre lui-même. Un homme veut du bois pour se fabriquer un dieu : « *il plante un ʾořèn, et la pluie le fait grandir* » (*Ésaïe* 44:14).
+Le mot se lit une autre fois dans la Bible, pour l'arbre lui-même. [[Le-menuisier-qui-fait-son-dieu|Un homme]] veut du bois pour se fabriquer un dieu : « *il plante un ʾořèn, et la pluie le fait grandir* » (*Ésaïe* 44:14).
 
 L'homme qui porte ce nom est le troisième fils de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], dans la tribu de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 2:25). On ne sait rien de sa vie.
 

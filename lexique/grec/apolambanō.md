@@ -16,7 +16,7 @@ Le dû peut être amer. L'un des deux hommes mis en croix à côté de [[Yeshua�
 
 ### Retrouver
 
-On peut aussi recevoir de nouveau ce qu'on avait perdu. Les Grecs le disent d'une ville reprise. Dans la parabole, un serviteur explique au frère aîné pourquoi l'on a tué le veau gras : le père « l'apelaben *en bonne santé* » (*Luc* 15:27). « L' », c'est le fils parti au loin.
+On peut aussi recevoir de nouveau ce qu'on avait perdu. Les Grecs le disent d'une ville reprise. Dans la parabole, [[Le-serviteur-qui-parle-au-fils-aine|un serviteur]] explique au [[Le-fils-aine-qui-ne-veut-pas-entrer|frère aîné]] pourquoi l'on a tué le veau gras : [[Le-pere-des-deux-fils|le père]] « l'apelaben *en bonne santé* » (*Luc* 15:27). « L' », c'est [[Le-fils-qui-part-au-loin|le fils parti au loin]].
 
 ### Prendre à part
 

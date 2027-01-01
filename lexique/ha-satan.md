@@ -32,7 +32,7 @@ Sur 27 emplois, 17 portent l'article : *ha-*, « le ». Ils sont tous dans deu
 
 En hébreu comme en français, un nom propre ne prend pas d'article. *Ha-sātān*, c'est « ==l'==adversaire », comme on dirait le procureur ou le greffier. L'article prend un mot commun et le resserre sur quelqu'un de précis : celui qui tient ce rôle-là.
 
-*Zacharie* montre le rôle à l'œuvre. Le **kohén** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] se tient devant le **malʾākh** de **YHWH**, et *ha-sātān* se tient à sa droite « *pour l'accuser* » (*lə-sitnō*, *Zacharie* 3:1). Un psaume place un *sātān* au même endroit, à la droite d'un homme (*Psaumes* 109:6). ==C'est la scène d'un jugement.==
+*Zacharie* montre le rôle à l'œuvre. Le **kohén** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] se tient devant le **malʾākh** de **YHWH**, et *ha-sātān* se tient à sa droite « *pour l'accuser* » (*lə-sitnō*, *Zacharie* 3:1). Un psaume place un *sātān* au même endroit, à la droite d'[[L-accuse-du-psaume-109|un homme]] (*Psaumes* 109:6). ==C'est la scène d'un jugement.==
 
 ## Quand le mot devient un nom
 

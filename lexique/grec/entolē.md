@@ -10,7 +10,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] est à [[Athenai|Athēnai]]. Ceux qui l'ont accompagné repartent, « *ayant reçu une* entolēn *pour* [[Silas]] *et* [[Timoteos|Timotheos]] *: qu'ils viennent à lui au plus vite* » (*Actes* 17:15). L'(*entolē* / ἐντολή) est ce qu'une personne charge une autre de faire. Le nom vient du verbe *entellomai*, « charger de ».
 
-Elle peut venir d'un père. Le fils aîné de la parabole se plaint : « *jamais je n'ai passé outre à une* entolēn *de toi* » (*Luc* 15:29). Elle peut venir de chefs qui veulent faire arrêter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 11:57). Chez les Grecs, c'était aussi l'ordonnance d'un roi.
+Elle peut venir d'un père. [[Le-fils-aine-qui-ne-veut-pas-entrer|Le fils aîné]] de la parabole se plaint : « *jamais je n'ai passé outre à une* entolēn *de toi* » (*Luc* 15:29). Elle peut venir de chefs qui veulent faire arrêter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 11:57). Chez les Grecs, c'était aussi l'ordonnance d'un roi.
 
 ### La mitswāh
 

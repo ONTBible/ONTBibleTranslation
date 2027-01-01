@@ -11,7 +11,7 @@
 
 Un souffle d'air, un peu d'eau, et la chaleur tombe. (*katapsukhō* / καταψύχω) veut dire rafraîchir, refroidir. Les Grecs l'emploient pour un corps, et même pour un élan qu'on ne laisse pas refroidir.
 
-Dans un récit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], un riche est mort et souffre. Il aperçoit de loin [[ʾAvraham|ʾAvřāhām]], et près de lui [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]]. Il demande qu'on l'envoie « *pour qu'il trempe dans l'eau le bout de son doigt et qu'il* katapsuxē *ma langue* » (*Luc* 16:24).
+Dans un récit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Le-riche-a-la-porte-d-ʾElʿazar|un riche]] est mort et souffre. Il aperçoit de loin [[ʾAvraham|ʾAvřāhām]], et près de lui [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]]. Il demande qu'on l'envoie « *pour qu'il trempe dans l'eau le bout de son doigt et qu'il* katapsuxē *ma langue* » (*Luc* 16:24).
 
 ## D'où nous le savons
 

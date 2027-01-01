@@ -12,7 +12,7 @@ Les quatre emplois parlent de partage. Du pain d'abord : [[Yeshuaʿ-de-Natsrat|Y
 
 Des biens ensuite. À un homme riche, il dit : « *Tout ce que tu as, vends-le et* diados *à des pauvres* » (*Luc* 18:22). Les premiers disciples déposaient le prix de leurs terres aux pieds des **shəlīḥīm**, « *et l'on* diedideto *à chacun selon qu'il en avait besoin* » (*Actes* 4:35).
 
-Du butin enfin, dans une image : un plus fort bat l'homme fort, lui prend ses armes « *et* diadidōsin *ses dépouilles* » (*Luc* 11:22).
+Du butin enfin, dans une image : un plus fort bat [[L-homme-fort-que-l-on-lie|l'homme fort]], lui prend ses armes « *et* diadidōsin *ses dépouilles* » (*Luc* 11:22).
 
 ## D'où nous le savons
 

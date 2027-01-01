@@ -13,7 +13,7 @@
 
 On frappe, la nuit. La servante [[Rode|Rodē]] va voir et reconnaît la voix de [[Kefaʾ|Kéfāʾ]], qu'on croyait en prison : « *dans sa* kharas, *elle n'ouvrit pas le portail, mais elle rentra en courant* » (*Actes* 12:14). La joie, (*khara* / χαρά), l'a fait courir et lui a fait oublier l'essentiel.
 
-Le nom vient de *khairō*, « se réjouir », qui servait aussi à dire bonjour. Dans une parabole, un homme trouve un trésor dans un champ. « *Dans sa* kharas, *il s'en va, vend tout ce qu'il a, et achète ce champ-là* » (*Matthieu* 13:44).
+Le nom vient de *khairō*, « se réjouir », qui servait aussi à dire bonjour. Dans une parabole, [[L-homme-au-tresor-cache|un homme]] trouve un trésor dans un champ. « *Dans sa* kharas, *il s'en va, vend tout ce qu'il a, et achète ce champ-là* » (*Matthieu* 13:44).
 
 ### Ce que l'hébreu entendait
 

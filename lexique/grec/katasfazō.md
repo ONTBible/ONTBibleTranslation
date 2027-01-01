@@ -10,7 +10,7 @@
 
 *Sfazō*, c'est égorger. (*katasfazō* / κατασφάζω) y ajoute *kata*, qui pousse le geste jusqu'au bout : abattre, massacrer.
 
-Le mot tombe à la fin d'une parabole. Un homme de haute naissance est parti recevoir la royauté. Ses concitoyens le haïssent et ont fait dire qu'ils ne voulaient pas de lui. Il revient roi, et il ordonne : « *Amenez-les ici, et* katasfaxate *-les devant moi* » (*Luc* 19:27). Le récit s'arrête sur cet ordre. Il ne dit pas s'il fut exécuté.
+Le mot tombe à la fin d'une parabole. [[L-homme-bien-ne-qui-va-chercher-un-royaume|Un homme de haute naissance]] est parti recevoir la royauté. Ses concitoyens le haïssent et ont fait dire qu'ils ne voulaient pas de lui. Il revient roi, et il ordonne : « *Amenez-les ici, et* katasfaxate *-les devant moi* » (*Luc* 19:27). Le récit s'arrête sur cet ordre. Il ne dit pas s'il fut exécuté.
 
 ## D'où nous le savons
 

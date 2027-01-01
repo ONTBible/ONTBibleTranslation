@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un homme descend vers [[Yeriḥo|Yəřīḥō]]. Il tombe sur des brigands, « *qui,* ekdusantes *cet homme et l'ayant roué de coups, s'en allèrent en le laissant à demi mort* » (*Luc* 10:30). Le verbe (*ekduō* / ἐκδύω) veut dire ôter ses vêtements à quelqu'un. Sous une autre forme, il dit qu'on se déshabille soi-même.
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|Un homme]] descend vers [[Yeriḥo|Yəřīḥō]]. Il tombe sur des brigands, « *qui,* ekdusantes *cet homme et l'ayant roué de coups, s'en allèrent en le laissant à demi mort* » (*Luc* 10:30). Le verbe (*ekduō* / ἐκδύω) veut dire ôter ses vêtements à quelqu'un. Sous une autre forme, il dit qu'on se déshabille soi-même.
 
 Quatre fois sur cinq, celui qui est dévêtu ne l'a pas voulu. Les soldats le font deux fois à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : avant de lui mettre le manteau rouge (*Matthieu* 27:28), puis pour le lui retirer (*Matthieu* 27:31). « *Ils lui* exedusan *la pourpre et lui remirent ses propres vêtements* », dit *Marc* 15:20.
 

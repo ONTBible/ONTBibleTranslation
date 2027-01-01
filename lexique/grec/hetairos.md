@@ -12,7 +12,7 @@
 
 On mange à la même table, on sert le même chef, on suit le même maître : on est (*hetairos* / ἑταῖρος), compagnon. Les Grecs l'ont dit des compagnons d'armes, des élèves de Socrate, des cavaliers des rois de [[Makedonia]]. Le mot dit qu'on partage quelque chose.
 
-*Matthieu* est seul à l'employer, trois fois, et toujours pour interpeller quelqu'un. Un maître répond à l'ouvrier qui se plaint : « Hetaire, *je ne te fais pas de tort* » (*Matthieu* 20:13). Un roi s'adresse à un convive : « Hetaire, *comment es-tu entré ici sans avoir un vêtement de noces ?* » (*Matthieu* 22:12).
+*Matthieu* est seul à l'employer, trois fois, et toujours pour interpeller quelqu'un. [[Le-maitre-de-la-vigne-aux-ouvriers|Un maître]] répond à [[L-ouvrier-qui-murmure|l'ouvrier qui se plaint]] : « Hetaire, *je ne te fais pas de tort* » (*Matthieu* 20:13). [[Le-roi-des-noces|Un roi]] s'adresse à [[L-homme-sans-habit-de-noces|un convive]] : « Hetaire, *comment es-tu entré ici sans avoir un vêtement de noces ?* » (*Matthieu* 22:12).
 
 La troisième fois, [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] vient d'embrasser [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], qui lui dit : « Hetaire, *ce pour quoi tu es là* » (*Matthieu* 26:50). La phrase grecque est coupée court. On y entend une question, « pourquoi es-tu là ? », ou un ordre, « fais-le ».
 

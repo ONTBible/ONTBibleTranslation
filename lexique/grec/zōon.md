@@ -18,7 +18,7 @@ Dans trois lettres, ce sont des animaux. Le **kohén gādōl** apporte dans le l
 
 Les vingt autres emplois sont dans l'*Apocalypse*, et ce sont toujours les mêmes êtres. Au milieu du trône et autour de lui, « *quatre* zōa *pleins d'yeux devant et derrière* » (*Apocalypse* 4:6). Le premier ressemble à un lion, le deuxième à un veau, le troisième a comme un visage d'homme, le quatrième ressemble à un aigle qui vole.
 
-« Animaux » les rabaisse, et « bêtes » trompe, car la bête qui monte de la mer porte un autre nom, *thērion* (*Apocalypse* 13:1). ==Il vaut mieux dire : les quatre vivants.==
+« Animaux » les rabaisse, et « bêtes » trompe, car [[Le-huitieme-roi-de-la-vision|la bête qui monte de la mer]] porte un autre nom, *thērion* (*Apocalypse* 13:1). ==Il vaut mieux dire : les quatre vivants.==
 
 ### Ceux de [[Yeḥezqeʾl|YəḥèzqÉʾl]]
 

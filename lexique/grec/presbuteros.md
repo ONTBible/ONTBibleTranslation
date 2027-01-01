@@ -12,7 +12,7 @@ La faute probable vient de l'ancienne graphie, *presbyteros* : un francophone y 
 
 ### Le plus âgé des deux
 
-Une ferme, un soir de fête. On entend de la musique et des danses, et quelqu'un rentre des champs : « *son fils, le plus âgé, était au champ* » (*ho huios autou ho presbuteros* / ὁ υἱὸς αὐτοῦ ὁ πρεσβύτερος), *Luc* 15:25. *Presbuteros* est ==un comparatif== : « plus âgé que ». Il vient de *presbus*, « vieux », et il dit d'abord un rapport entre deux personnes.
+Une ferme, un soir de fête. On entend de la musique et des danses, et [[Le-fils-aine-qui-ne-veut-pas-entrer|quelqu'un]] rentre des champs : « *son fils, le plus âgé, était au champ* » (*ho huios autou ho presbuteros* / ὁ υἱὸς αὐτοῦ ὁ πρεσβύτερος), *Luc* 15:25. *Presbuteros* est ==un comparatif== : « plus âgé que ». Il vient de *presbus*, « vieux », et il dit d'abord un rapport entre deux personnes.
 
 Puis le mot devient un titre. Les Évangiles nomment « *les anciens* » du peuple à côté des chefs des **kohănīm**. Et les premières communautés en établissent : « *ils leur désignèrent des anciens dans chaque communauté* » (*kat' ekklēsian presbuterous* / κατ’ ἐκκλησίαν πρεσβυτέρους), *Actes* 14:23.
 

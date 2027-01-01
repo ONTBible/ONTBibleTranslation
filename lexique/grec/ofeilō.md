@@ -8,7 +8,7 @@
 
 ### Rends ce que tu dois
 
-Un serviteur trouve un compagnon « *qui lui* ōfeilen *cent deniers* ». Il le saisit, l'étrangle et dit : « *Rends, si tu* ofeileis *quelque chose* » (*Matthieu* 18:28). (*ofeilō* / ὀφείλω), c'est devoir : avoir chez soi ce qui revient à un autre.
+[[Le-serviteur-sans-pitie|Un serviteur]] trouve [[Le-compagnon-qui-doit-cent-deniers|un compagnon]] « *qui lui* ōfeilen *cent deniers* ». Il le saisit, l'étrangle et dit : « *Rends, si tu* ofeileis *quelque chose* » (*Matthieu* 18:28). (*ofeilō* / ὀφείλω), c'est devoir : avoir chez soi ce qui revient à un autre.
 
 Les Grecs doivent ainsi de l'argent, une amende, un chant promis, un remerciement. Une de leurs formules dit même : « *nous sommes tous dus à la mort* ».
 

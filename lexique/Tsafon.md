@@ -15,7 +15,7 @@
 
 Très loin au septentrion, là où la Syrie touche aujourd'hui la Turquie, une montagne se dresse au bord de la mer. Les orages s'y rassemblent. Les gens d'Ougarit, une ville à une trentaine de kilomètres, l'appelaient Tsapunu. Dans leurs récits, le dieu de l'orage, [[Baʿal]], y avait son palais.
 
-La Bible connaît cette idée d'une montagne des dieux. *Ésaïe* fait parler le **mèlèkh** de [[Bavel|Bāvèl]], un roi qui se croit au-dessus de tout : « *Je siégerai sur la montagne de l'assemblée, aux confins du* tsāfōn » (*Ésaïe* 14:13). Un psaume donne ces mêmes mots, « *les confins du* tsāfōn », à [[Tsiyyon|Tsiyyōn]], la colline de **YHWH** (*Psaumes* 48:3 (48:2)).
+La Bible connaît cette idée d'une montagne des dieux. *Ésaïe* fait parler le **mèlèkh** de [[Bavel|Bāvèl]], [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|un roi]] qui se croit au-dessus de tout : « *Je siégerai sur la montagne de l'assemblée, aux confins du* tsāfōn » (*Ésaïe* 14:13). Un psaume donne ces mêmes mots, « *les confins du* tsāfōn », à [[Tsiyyon|Tsiyyōn]], la colline de **YHWH** (*Psaumes* 48:3 (48:2)).
 
 ## La ville
 

@@ -13,7 +13,7 @@
 
 Il bêche, il taille, il fume la terre : l'(*ampelourgos* / ἀμπελουργός) est l'ouvrier de la vigne. Le mot réunit *ampelos*, la vigne, et *ergon*, le travail.
 
-Dans une parabole, le maître d'une vigne lui montre un figuier : « *Voilà trois ans que je viens chercher du fruit sur ce figuier, et je n'en trouve pas. Coupe-le* » (*Luc* 13:7). L'ouvrier demande encore un an. Il creusera autour et mettra du fumier (*Luc* 13:8).
+Dans une parabole, [[Le-proprietaire-du-figuier|le maître d'une vigne]] lui montre un figuier : « *Voilà trois ans que je viens chercher du fruit sur ce figuier, et je n'en trouve pas. Coupe-le* » (*Luc* 13:7). [[Le-vigneron-du-figuier|L'ouvrier]] demande encore un an. Il creusera autour et mettra du fumier (*Luc* 13:8).
 
 Le maître vient voir s'il y a du fruit. L'*ampelourgos*, lui, a les mains dans la terre, et c'est lui qui parle pour l'arbre.
 

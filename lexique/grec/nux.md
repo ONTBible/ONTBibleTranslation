@@ -14,7 +14,7 @@ Des bergers passent la (*nux* / νύξ) dehors, « *montant les gardes de la* n
 
 ### Trois façons de le dire
 
-La forme du mot change selon ce qu'on veut dire. *Nuktos*, « de nuit », donne le cadre : [[Yosef-epoux-de-Miryam|Yōséf]] prend l'enfant et sa mère *nuktos* et part pour [[Mitsrayim|Mitsřayim]] (*Matthieu* 2:14). *Nukti* désigne une nuit précise : « *la* nux *où il était livré* » (*1 Corinthiens* 11:23). *Nukta* dit la durée : dans une parabole, le semeur dort et se lève « nukta *et jour* », et la semence pousse sans qu'il sache comment (*Marc* 4:27).
+La forme du mot change selon ce qu'on veut dire. *Nuktos*, « de nuit », donne le cadre : [[Yosef-epoux-de-Miryam|Yōséf]] prend l'enfant et sa mère *nuktos* et part pour [[Mitsrayim|Mitsřayim]] (*Matthieu* 2:14). *Nukti* désigne une nuit précise : « *la* nux *où il était livré* » (*1 Corinthiens* 11:23). *Nukta* dit la durée : dans une parabole, [[L-homme-qui-seme-et-qui-dort|le semeur]] dort et se lève « nukta *et jour* », et la semence pousse sans qu'il sache comment (*Marc* 4:27).
 
 ### L'hébreu derrière
 

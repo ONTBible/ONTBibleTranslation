@@ -17,7 +17,7 @@ Le français doit choisir entre « rencontrer », qui peut arriver par hasard,
 
 ### En ami ou en armes
 
-La rencontre peut être une bataille. Un roi se demande s'il est capable, « *avec dix mille,* d'hupantēsai *à celui qui vient contre lui avec vingt mille* » (*Luc* 14:31).
+La rencontre peut être une bataille. [[Le-roi-qui-compte-ses-soldats|Un roi]] se demande s'il est capable, « *avec dix mille,* d'hupantēsai *à celui qui vient contre lui avec vingt mille* » (*Luc* 14:31).
 
 Elle peut aussi être soudaine. À peine [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] descendu de la barque, « hupēntēsen *à lui, venant des tombeaux, un homme avec une* **řūaḥ** *impure* » (*Marc* 5:2).
 

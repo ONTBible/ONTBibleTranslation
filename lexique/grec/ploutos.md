@@ -13,11 +13,11 @@ De l'argent, de l'or, des biens entassés : c'est le (*ploutos* / πλοῦτο�
 
 ### Sous le mot, deux richesses hébraïques
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 26 emplois comparés sur 46 rendent (*ʿoshèř* / עֹשֶׁר | *ploutos* / πλοῦτος), la richesse. Neuf fois, l'hébreu a *ḥayil*, un mot qui dit d'abord la force : celle d'une armée, puis celle que donnent les biens.
+Dans la Septante, la traduction grecque de la Bible hébraïque, 26 emplois comparés sur 46 rendent (*ʿoshèř* / עֹשֶׁר | *ploutos* / πλοῦτος), la richesse. Neuf fois, l'hébreu a **ḥayil**, un mot qui dit d'abord la force : celle d'une armée, puis celle que donnent les biens.
 
 ### Les ronces
 
-Dans l'explication de la parabole du semeur, une part du grain tombe parmi les épines. Ce qui étouffe la parole, ce sont les soucis « *et la tromperie du* ploutos » (*Matthieu* 13:22). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] dit aux riches : « *votre* ploutos *a pourri* » (*Jacques* 5:2).
+Dans l'explication de la parabole du [[Le-semeur|semeur]], une part du grain tombe parmi les épines. Ce qui étouffe la parole, ce sont les soucis « *et la tromperie du* ploutos » (*Matthieu* 13:22). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] dit aux riches : « *votre* ploutos *a pourri* » (*Jacques* 5:2).
 
 ### Une profondeur
 

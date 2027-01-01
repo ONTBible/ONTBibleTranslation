@@ -14,7 +14,7 @@ L'idée peut être juste ou fausse, le verbe ne le dit pas. C'est la suite qui t
 
 ### « Que t'en semble ? »
 
-Tourné autrement, le verbe demande un avis. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ouvre ainsi l'histoire de la brebis égarée : « *Que vous* dokei *?* » (*Matthieu* 18:12). Mot à mot : que vous semble-t-il ? À la fin de l'histoire de l'homme tombé aux mains des brigands, il demande de même lequel des trois, à ton avis, s'est montré le prochain (*Luc* 10:36).
+Tourné autrement, le verbe demande un avis. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ouvre ainsi l'histoire de la brebis égarée : « *Que vous* dokei *?* » (*Matthieu* 18:12). Mot à mot : que vous semble-t-il ? À la fin de l'histoire de [[L-homme-blesse-sur-la-route-de-Yeriḥo|l'homme tombé aux mains des brigands]], il demande de même lequel des trois, à ton avis, s'est montré le prochain (*Luc* 10:36).
 
 ### Il a paru bon
 

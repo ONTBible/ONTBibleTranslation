@@ -12,7 +12,7 @@
 
 Un officier place ses cavaliers derrière l'infanterie. Un maître impose un travail. Le même verbe sert aux deux : (*epitassō* / ἐπιτάσσω), de *epi*, « sur », et *tassō*, « ranger, mettre à sa place ». L'ordre donné assigne une place et une tâche.
 
-Ici, seul reste le commandement. Un maître de maison envoie son serviteur, qui revient dire : « *ce que tu as* epetaxas *est fait* » (*Luc* 14:22). Le roi [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] ordonne qu'on lui apporte une tête (*Marc* 6:27).
+Ici, seul reste le commandement. [[L-homme-au-grand-repas|Un maître de maison]] envoie [[Le-serviteur-du-grand-repas|son serviteur]], qui revient dire : « *ce que tu as* epetaxas *est fait* » (*Luc* 14:22). Le roi [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] ordonne qu'on lui apporte une tête (*Marc* 6:27).
 
 ### Ceux qui obéissent
 

@@ -27,7 +27,7 @@ L'arche reçoit son repos. Les hommes de la plaine fabriquent le leur.
 
 C'est de là que part la dispersion, et c'est là que [[Bavel|Bāvèl]] reçoit son nom du *bālal*, la confusion. Les gens de la ville l'entendaient tout autrement : *bāb-ili*, « la porte du dieu ». Le récit retourne leur fierté.
 
-Le nom revient ensuite, et souvent avec une menace. Un roi de Shinʿāř marche avec la coalition de *Genèse* 14. À la prise de [[Yeriḥo|Yəřīḥō]], un homme cache sous sa tente « *un beau manteau de Shinʿāř* », et il en meurt (*Josué* 7:21). Puis vient l'empire : le roi de [[Bavel|Bāvèl]] emporte les **kélīm** du Bayith « *au pays de Shinʿāř* » (*Daniel* 1:2). *ZəkhařYāh*, lui, voit partir vers Shinʿāř, enfermée dans une mesure à grain, celle qu'on appelle *ha-řishʿāh*, « le travers », et on lui bâtit là-bas une maison (*Zacharie* 5:8-11).
+Le nom revient ensuite, et souvent avec une menace. Un roi de Shinʿāř marche avec la coalition de *Genèse* 14. À la prise de [[Yeriḥo|Yəřīḥō]], un homme cache sous sa tente « *un beau manteau de Shinʿāř* », et il en meurt (*Josué* 7:21). Puis vient l'empire : le roi de [[Bavel|Bāvèl]] emporte les **kélīm** du Bayith « *au pays de Shinʿāř* » (*Daniel* 1:2). *ZəkhařYāh*, lui, voit partir vers Shinʿāř, enfermée dans une mesure à grain, [[La-femme-dans-l-ʾefah|celle]] qu'on appelle *ha-řishʿāh*, « le travers », et on lui bâtit là-bas une maison (*Zacharie* 5:8-11).
 
 ==La tour et cette maison se bâtissent dans la même plaine.== Mais *YəshaʿYāhū* compte aussi Shinʿāř parmi les pays d'où **YHWH** ramènera son peuple (*Ésaïe* 11:11).
 

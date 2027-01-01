@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Imaginez, dit la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], qu'un homme entre dans votre synagogue, une bague d'or au doigt, « *en* esthēti *éclatant* ». Un pauvre entre aussi, « *en* esthēti *sale* » (*Jacques* 2:2). Au premier on offre une bonne place. Au second on dit de rester debout, ou de s'asseoir au bas du marchepied.
+Imaginez, dit la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], qu'[[L-homme-a-l-anneau-d-or|un homme]] entre dans votre synagogue, une bague d'or au doigt, « *en* esthēti *éclatant* ». [[Le-pauvre-qu-on-laisse-debout|Un pauvre]] entre aussi, « *en* esthēti *sale* » (*Jacques* 2:2). Au premier on offre une bonne place. Au second on dit de rester debout, ou de s'asseoir au bas du marchepied.
 
 L'(*esthēs* / ἐσθής) est l'habit, ce dont on est vêtu. Le mot vient d'un vieux verbe, « vêtir ». Il peut désigner tous les vêtements ensemble, et l'on précise alors de quelle sorte ils sont.
 

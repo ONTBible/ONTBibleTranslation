@@ -16,7 +16,7 @@ La Septante, la traduction grecque de la Bible hébraïque, le met presque toujo
 
 ### Compter, mesurer
 
-Un roi part en guerre. Il s'assied d'abord et se demande s'il peut, avec dix mille hommes, affronter celui qui vient contre lui « *avec* eikosi *mille* » (*Luc* 14:31).
+[[Le-roi-qui-compte-ses-soldats|Un roi]] part en guerre. Il s'assied d'abord et se demande s'il peut, avec dix mille hommes, affronter [[L-autre-roi-aux-vingt-mille-hommes|celui qui vient contre lui]] « *avec* eikosi *mille* » (*Luc* 14:31).
 
 En mer, la nuit, des marins jettent la sonde : « *ils trouvèrent* eikosi *brasses* ». Un peu plus loin, ils en trouvent quinze (*Actes* 27:28). Le fond remonte, et ils ont peur des rochers.
 

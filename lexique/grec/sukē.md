@@ -15,7 +15,7 @@ Le figuier est la (*sukē* / συκῆ), et la figue est le *sukon*. Le grec a d
 
 ### On y cherche des fruits
 
-Un homme avait une *sukē* plantée dans sa vigne. Il « *vint y chercher du fruit et n'en trouva pas* » (*Luc* 13:6). Cela dure depuis trois ans, et il veut la couper. Le vigneron demande encore une année, pour creuser autour et mettre du fumier.
+[[Le-proprietaire-du-figuier|Un homme]] avait une *sukē* plantée dans sa vigne. Il « *vint y chercher du fruit et n'en trouva pas* » (*Luc* 13:6). Cela dure depuis trois ans, et il veut la couper. [[Le-vigneron-du-figuier|Le vigneron]] demande encore une année, pour creuser autour et mettre du fumier.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a faim et voit de loin une *sukē* en feuilles. Il n'y trouve rien d'autre, « *car ce n'était pas la saison des figues* » (*Marc* 11:13). Il la maudit. Un matin, en repassant, on la trouve sèche depuis les racines (*Marc* 11:20).
 

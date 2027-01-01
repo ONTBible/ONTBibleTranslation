@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un serviteur doit à son roi « muriōn *talents* » (*Matthieu* 18:24). Il promet de tout rendre, et le roi lui remet sa dette. Dehors, il saisit à la gorge un compagnon qui lui doit cent deniers (18:28).
+[[Le-serviteur-sans-pitie|Un serviteur]] doit à [[Le-roi-qui-regle-ses-comptes|son roi]] « muriōn *talents* » (*Matthieu* 18:24). Il promet de tout rendre, et le roi lui remet sa dette. Dehors, il saisit à la gorge [[Le-compagnon-qui-doit-cent-deniers|un compagnon]] qui lui doit cent deniers (18:28).
 
 Au pluriel, (*murioi* / μύριοι) est le nombre dix mille. Au singulier, l'adjectif veut dire « innombrable ». Les deux sens se touchent : le nombre est rond, et très grand.
 

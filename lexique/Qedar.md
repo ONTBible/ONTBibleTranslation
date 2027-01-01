@@ -19,7 +19,7 @@ De l'homme lui-même, on ne sait rien d'autre. Partout ailleurs, Qédāř est le
 
 ## Des tentes noires
 
-Ces gens vivent sous des tentes sombres. Une jeune femme brunie par le soleil s'en sert pour se décrire : « *Je suis noire et belle, filles de [[Yerushalayim|Yəřūshālayim]], comme les tentes de Qédāř* » (*Cantique* 1:5).
+Ces gens vivent sous des tentes sombres. [[La-Shulammit|Une jeune femme]] brunie par le soleil s'en sert pour se décrire : « *Je suis noire et belle, filles de [[Yerushalayim|Yəřūshālayim]], comme les tentes de Qédāř* » (*Cantique* 1:5).
 
 Dans un psaume, un homme se plaint de vivre en étranger, « *près des tentes de Qédāř* » (*Psaumes* 120:5). Il parle de **shālōm**, de paix, dit-il, et autour de lui on veut la guerre.
 

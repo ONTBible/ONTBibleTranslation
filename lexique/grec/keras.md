@@ -19,7 +19,7 @@ L'hébreu fait de même. Dans la Septante, la traduction grecque de la Bible hé
 
 Les dix autres emplois sont dans ce livre. Le dragon a dix cornes, la bête de la mer aussi. À propos d'une bête, le texte donne la clé : « *les dix* kerata *que tu as vues sont dix rois* » (*Apocalypse* 17:12). Dans *Daniel* 7:24, dix cornes sont déjà dix rois.
 
-L'agneau en a sept (*Apocalypse* 5:6). Une autre bête en a deux, « *semblables à un agneau* », et elle parle comme un dragon (*Apocalypse* 13:11).
+L'agneau en a sept (*Apocalypse* 5:6). [[Le-faux-prophete-de-la-bete|Une autre bête]] en a deux, « *semblables à un agneau* », et elle parle comme un dragon (*Apocalypse* 13:11).
 
 ### Aux coins de l'autel
 

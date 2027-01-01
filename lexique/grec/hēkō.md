@@ -10,13 +10,13 @@
 
 ### Il est là
 
-« *Ton frère* hēkei », dit un serviteur au fils aîné qui rentre des champs (*Luc* 15:27). Il n'est pas en route : il est arrivé, il est à la maison. (*hēkō* / ἥκω) a la forme d'un présent et le sens d'une chose faite. ==C'est « je suis venu, et me voici ».==
+« *Ton frère* hēkei », dit [[Le-serviteur-qui-parle-au-fils-aine|un serviteur]] au [[Le-fils-aine-qui-ne-veut-pas-entrer|fils aîné]] qui rentre des champs (*Luc* 15:27). Il n'est pas en route : il est arrivé, il est à la maison. (*hēkō* / ἥκω) a la forme d'un présent et le sens d'une chose faite. ==C'est « je suis venu, et me voici ».==
 
 Le français a besoin de deux verbes, « venir » et « être là ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit d'une foule qui n'a plus rien à manger : « *certains d'entre eux* hēkasin *de loin* » (*Marc* 8:3). Ils ont fait la route, et ils sont là.
 
 ### L'heure aussi
 
-Un moment peut *hēkein*. À sa mère, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *mon heure* n'hēkei *pas encore* » (*Jean* 2:4). Au futur, le verbe annonce ce qui sera là un jour. « *Beaucoup* hēxousin *du levant et du couchant* » pour s'étendre à table avec [[ʾAvraham|ʾAvřāhām]] (*Matthieu* 8:11). Le maître du serviteur « hēxei *un jour où il ne s'y attend pas* » (*Luc* 12:46).
+Un moment peut *hēkein*. À sa mère, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *mon heure* n'hēkei *pas encore* » (*Jean* 2:4). Au futur, le verbe annonce ce qui sera là un jour. « *Beaucoup* hēxousin *du levant et du couchant* » pour s'étendre à table avec [[ʾAvraham|ʾAvřāhām]] (*Matthieu* 8:11). Le maître du [[Le-serviteur-sage-ou-mauvais|serviteur]] « hēxei *un jour où il ne s'y attend pas* » (*Luc* 12:46).
 
 ### L'hébreu dessous
 

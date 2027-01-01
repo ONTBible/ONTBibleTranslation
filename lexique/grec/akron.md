@@ -11,7 +11,7 @@
 
 Le bout du doigt, la cime d'une montagne, la pointe d'un cap, la frontière d'un pays : le grec dit (*akron* / ἄκρον) pour tout ce qui est au bout, en haut comme au loin.
 
-Un riche tourmenté par le feu demande qu'[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] « *trempe* l'akron *de son doigt dans l'eau* » (*Luc* 16:24). Ailleurs, le mot prend toute la largeur du monde : les élus sont rassemblés « *de* l'akron *de* l'**ʾèřèts** *jusqu'à* l'akron *du* **shāmayim** » (*Marc* 13:27).
+[[Le-riche-a-la-porte-d-ʾElʿazar|Un riche]] tourmenté par le feu demande qu'[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] « *trempe* l'akron *de son doigt dans l'eau* » (*Luc* 16:24). Ailleurs, le mot prend toute la largeur du monde : les élus sont rassemblés « *de* l'akron *de* l'**ʾèřèts** *jusqu'à* l'akron *du* **shāmayim** » (*Marc* 13:27).
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie de la même façon. Il y rend le plus souvent (*qātsèh* / קָצֶה | *akron* / ἄκρον), « l'extrémité », 14 emplois sur 44 comparés ; et 10 fois le pouce ou le gros orteil, *bohèn*, les bouts du corps.
 

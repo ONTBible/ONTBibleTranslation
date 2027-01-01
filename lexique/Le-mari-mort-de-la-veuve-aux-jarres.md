@@ -4,7 +4,7 @@
 
 On ne le connaît que par [[La-veuve-aux-jarres-d-huile|sa veuve]]. Elle crie vers [[ʾElishaʿ|ʾĔlīshāʿ]] : « *Ton serviteur, mon* **ʾīsh**, *est mort. Et toi, tu sais que ton serviteur craignait* **YHWH** » (*2 Rois* 4:1).
 
-Il faisait partie des « *fils des* **nəvīʾīm** », ces hommes qu'on voit souvent autour d'[[ʾElishaʿ|ʾĔlīshāʿ]]. Il avait une femme et deux enfants. [[ʾElishaʿ|ʾĔlīshāʿ]] le connaissait. Il laisse une dette, et [[Le-creancier-de-la-veuve-aux-jarres|le créancier]] vient prendre les deux enfants pour esclaves. Le texte ne donne pas son nom. Il ne dit ni de quoi il est mort, ni pourquoi il devait de l'argent.
+Il faisait partie des « *fils des* **nəvīʾīm** », ces hommes qu'on voit souvent autour d'[[ʾElishaʿ|ʾĔlīshāʿ]]. Il avait une femme et [[Les-deux-fils-de-la-veuve-aux-jarres|deux enfants]]. [[ʾElishaʿ|ʾĔlīshāʿ]] le connaissait. Il laisse une dette, et [[Le-creancier-de-la-veuve-aux-jarres|le créancier]] vient prendre les deux enfants pour esclaves. Le texte ne donne pas son nom. Il ne dit ni de quoi il est mort, ni pourquoi il devait de l'argent.
 
 ## Un nom qu'on lui a donné
 

@@ -12,7 +12,7 @@
 
 L'argent a travaillé. (*Prosergazomai* / προσεργάζομαι), c'est produire quelque chose en plus par son travail : *ergazomai*, « travailler », et *pros*, « en plus ».
 
-Un homme parti chercher un royaume avait confié à dix serviteurs une mine chacun, une somme d'argent, avec l'ordre de la faire valoir. Il revient et les appelle. Le premier s'avance : « *Seigneur, ta mine* prosērgasato *dix mines* » (*Luc* 19:16). ==Il ne dit pas « j'ai gagné » : le sujet du verbe est la mine.==
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|Un homme]] parti chercher un royaume avait confié à dix serviteurs une mine chacun, une somme d'argent, avec l'ordre de la faire valoir. Il revient et les appelle. [[Le-serviteur-aux-dix-mines|Le premier]] s'avance : « *Seigneur, ta mine* prosērgasato *dix mines* » (*Luc* 19:16). ==Il ne dit pas « j'ai gagné » : le sujet du verbe est la mine.==
 
 ## D'où nous le savons
 

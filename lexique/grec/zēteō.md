@@ -8,7 +8,7 @@
 
 ### Il manque, on le cherche
 
-Un enfant de douze ans n'est pas dans le convoi du retour. Ses parents le retrouvent au Temple, et sa mère lui dit : « *ton père et moi, tourmentés, nous te* ezētoumen » (*Luc* 2:48). (*Zēteō* / ζητέω), c'est chercher : une personne, un objet, un fruit sur un figuier. Un marchand *zēteō* de belles perles (*Matthieu* 13:45).
+Un enfant de douze ans n'est pas dans le convoi du retour. Ses parents le retrouvent au Temple, et sa mère lui dit : « *ton père et moi, tourmentés, nous te* ezētoumen » (*Luc* 2:48). (*Zēteō* / ζητέω), c'est chercher : une personne, un objet, un fruit sur un figuier. [[Le-marchand-de-perles|Un marchand]] *zēteō* de belles perles (*Matthieu* 13:45).
 
 Les Grecs l'emploient aussi pour le chasseur qui suit un lièvre, pour le juge qui enquête, pour le philosophe qui examine une question.
 

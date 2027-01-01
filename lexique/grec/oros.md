@@ -11,7 +11,7 @@
 
 ### Le mont et la région
 
-Une hauteur qui se dresse au-dessus du pays : (*oros* / ὄρος). Le grec ne précise pas la taille. Le mot vaut pour un grand sommet comme pour une hauteur au-dessus d'un lac. Au pluriel, ou avec un simple article, il peut dire toute une région : les hauteurs, par opposition aux terres basses. Un homme a cent brebis, l'une s'égare, il laisse les autres « *sur les* orē » (*Matthieu* 18:12).
+Une hauteur qui se dresse au-dessus du pays : (*oros* / ὄρος). Le grec ne précise pas la taille. Le mot vaut pour un grand sommet comme pour une hauteur au-dessus d'un lac. Au pluriel, ou avec un simple article, il peut dire toute une région : les hauteurs, par opposition aux terres basses. [[Le-berger-aux-cent-brebis|Un homme]] a cent brebis, l'une s'égare, il laisse les autres « *sur les* orē » (*Matthieu* 18:12).
 
 ### Le mot de l'hébreu
 

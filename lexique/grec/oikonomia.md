@@ -8,7 +8,7 @@
 
 ### La charge du gérant
 
-Un gérant va perdre sa place. « *Que ferai-je, puisque mon seigneur m'enlève* l'oikonomian *?* » (*Luc* 16:3). L'(*oikonomia* / οἰκονομία) est d'abord cela : ==la conduite d'une maison==, confiée à quelqu'un qui devra rendre des comptes. Les Grecs ont étendu le mot à l'administration d'une cité, puis à tout arrangement bien réglé. Notre « économie » en vient.
+[[L-intendant-habile|Un gérant]] va perdre sa place. « *Que ferai-je, puisque mon seigneur m'enlève* l'oikonomian *?* » (*Luc* 16:3). L'(*oikonomia* / οἰκονομία) est d'abord cela : ==la conduite d'une maison==, confiée à quelqu'un qui devra rendre des comptes. Les Grecs ont étendu le mot à l'administration d'une cité, puis à tout arrangement bien réglé. Notre « économie » en vient.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] se voit dans cette position. S'il annonce la bonne nouvelle sans l'avoir choisi, dit-il, « *c'est une* oikonomian *qui m'a été confiée* » (*1 Corinthiens* 9:17).
 

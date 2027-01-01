@@ -11,7 +11,7 @@
 
 ### D'où vient-il ?
 
-De l'ivraie pousse dans un champ semé de bon grain. Les serviteurs demandent au maître : « Pothen *a-t-il donc de l'ivraie ?* » (*Matthieu* 13:27). (*pothen* / πόθεν) cherche le point de départ : ==« d'où ? »==.
+De l'ivraie pousse dans un champ semé de bon grain. Les serviteurs demandent au [[Le-maitre-du-champ-aux-ivraies|maître]] : « Pothen *a-t-il donc de l'ivraie ?* » (*Matthieu* 13:27). (*pothen* / πόθεν) cherche le point de départ : ==« d'où ? »==.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 15 emplois comparés sur 29 ont (*ʾayin* / אַיִן | *pothen* / πόθεν), « où ? ». L'hébreu y met devant le petit mot « de » : *mé-ʾayin*. [[Yeshaʿyahu|YəshaʿYāhū]] interroge ainsi le roi sur ses visiteurs : « *et d'où viennent-ils vers toi ?* » (*2 Rois* 20:14).
 

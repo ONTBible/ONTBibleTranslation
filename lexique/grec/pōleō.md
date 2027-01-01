@@ -16,7 +16,7 @@ En grec, le mot vaut déjà quand on propose la marchandise. ==Offrir, c'est dé
 
 ### Vendre ce qu'on a
 
-Le même mot revient quand quelqu'un se défait de ses biens. Un homme découvre un trésor caché dans un champ. Dans sa joie, il « pōlei *tout ce qu'il a et achète ce champ* » (*Matthieu* 13:44).
+Le même mot revient quand quelqu'un se défait de ses biens. [[L-homme-au-tresor-cache|Un homme]] découvre un trésor caché dans un champ. Dans sa joie, il « pōlei *tout ce qu'il a et achète ce champ* » (*Matthieu* 13:44).
 
 À un homme riche, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *tout ce que tu as,* pōlēson*-le et donne aux pauvres* » (*Marc* 10:21). À [[Yerushalayim|Yəřūshālayim]], ceux qui possédaient des champs ou des maisons les vendaient et en apportaient le prix (*Actes* 4:34).
 

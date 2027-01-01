@@ -6,11 +6,11 @@
 
 ## Ce que le mot dit
 
-Un homme plante une vigne, l'entoure d'une clôture, creuse un pressoir, bâtit une tour. Il la loue à des vignerons, « *et il* apedēmēsen » (*Marc* 12:1). (*apodēmeō* / ἀποδημέω) : il est parti loin de son *dēmos*, de son peuple, de son pays.
+[[Le-maitre-de-la-vigne-louee|Un homme]] plante une vigne, l'entoure d'une clôture, creuse un pressoir, bâtit une tour. Il la loue à des vignerons, « *et il* apedēmēsen » (*Marc* 12:1). (*apodēmeō* / ἀποδημέω) : il est parti loin de son *dēmos*, de son peuple, de son pays.
 
-Les six emplois sont tous dans des paraboles, et celui qui part y laisse presque toujours quelque chose à d'autres. L'un laisse sa vigne. Un autre, « apodēmōn, *appela ses propres esclaves et leur remit ses biens* » (*Matthieu* 25:14). ==L'absence dure== : le maître des esclaves revient « *après un long temps* » (*Matthieu* 25:19).
+Les six emplois sont tous dans des paraboles, et celui qui part y laisse presque toujours quelque chose à d'autres. L'un laisse sa vigne. [[Le-maitre-des-talents|Un autre]], « apodēmōn, *appela ses propres esclaves et leur remit ses biens* » (*Matthieu* 25:14). ==L'absence dure== : le maître des esclaves revient « *après un long temps* » (*Matthieu* 25:19).
 
-Le fils cadet fait l'inverse. Il ramasse tout ce qu'il a et ne laisse rien derrière lui : « *il* apedēmēsen *vers un pays lointain, et là il dispersa son bien* » (*Luc* 15:13).
+[[Le-fils-qui-part-au-loin|Le fils cadet]] fait l'inverse. Il ramasse tout ce qu'il a et ne laisse rien derrière lui : « *il* apedēmēsen *vers un pays lointain, et là il dispersa son bien* » (*Luc* 15:13).
 
 ## D'où nous le savons
 

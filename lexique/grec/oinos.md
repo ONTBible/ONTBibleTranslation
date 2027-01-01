@@ -10,7 +10,7 @@
 
 ### Dans l'outre, sur la table, sur la plaie
 
-(*oinos* / οἶνος), c'est le vin. Le jeune se met dans des outres neuves, sinon « *les outres éclatent, et* l'oinos *se répand* » (*Matthieu* 9:17). À une noce, il vient à manquer, et la mère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le lui dit : « *Ils n'ont pas* d'oinon » (*Jean* 2:3). Sur la route, un homme de [[Shomron|Shoməřōn]] en verse avec de l'huile sur les blessures d'un inconnu (*Luc* 10:34).
+(*oinos* / οἶνος), c'est le vin. Le jeune se met dans des outres neuves, sinon « *les outres éclatent, et* l'oinos *se répand* » (*Matthieu* 9:17). À une noce, il vient à manquer, et la mère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le lui dit : « *Ils n'ont pas* d'oinon » (*Jean* 2:3). Sur la route, [[Le-Samaritain-qui-s-arrete|un homme]] de [[Shomron|Shoməřōn]] en verse avec de l'huile sur les blessures d'[[L-homme-blesse-sur-la-route-de-Yeriḥo|un inconnu]] (*Luc* 10:34).
 
 Les Grecs nomment aussi *oinos* d'autres boissons fermentées, tirées de l'orge ou du palmier.
 
@@ -22,7 +22,7 @@ L'hébreu distingue *yayin*, le vin, et *tīrōsh*, le vin nouveau. La Septante,
 
 Le vin n'est pas jugé d'un seul bloc. « *Ne vous enivrez pas* d'oinō », dit une lettre (*Éphésiens* 5:18). Une autre conseille à [[Timoteos|Timotheos]] d'en prendre un peu pour son estomac (*1 Timothée* 5:23).
 
-L'*Apocalypse* en fait une image de colère. Celui qui se prosterne devant la bête boira « *de* l'oinou *de la fureur* d'**ʾĔlohīm**, *versé pur dans la coupe de sa colère* » (*Apocalypse* 14:10).
+L'*Apocalypse* en fait une image de colère. Celui qui se prosterne devant [[Le-huitieme-roi-de-la-vision|la bête]] boira « *de* l'oinou *de la fureur* d'**ʾĔlohīm**, *versé pur dans la coupe de sa colère* » (*Apocalypse* 14:10).
 
 ## D'où nous le savons
 

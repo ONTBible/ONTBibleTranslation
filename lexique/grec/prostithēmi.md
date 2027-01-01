@@ -20,7 +20,7 @@ Dans le Nouveau Testament, c'est presque partout « ajouter ». Les **shəlī�
 
 La Septante, la traduction grecque de la Bible hébraïque, le lie fortement à un verbe : 105 des 125 emplois comparés rendent (*yāsaf* / יָסַף | *prostithēmi* / προστίθημι), « ajouter ». Or l'hébreu se sert de ce verbe pour dire « encore ». La colombe de [[Noaḥ]] « *n'ajouta plus de revenir vers lui* » (*Genèse* 8:12) : elle ne revint plus.
 
-*Luc* écrit parfois un grec qui a cette allure. Le maître de la vigne « prosetheto *d'envoyer un autre serviteur* » (*Luc* 20:11) : il en envoya encore un. De même, le roi [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]], qui vient de tuer [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]], « prosetheto *d'arrêter aussi* [[Kefaʾ|Kéfāʾ]] » (*Actes* 12:3).
+*Luc* écrit parfois un grec qui a cette allure. [[Le-maitre-de-la-vigne-louee|Le maître de la vigne]] « prosetheto *d'envoyer un autre serviteur* » (*Luc* 20:11) : il en envoya encore un. De même, le roi [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]], qui vient de tuer [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]], « prosetheto *d'arrêter aussi* [[Kefaʾ|Kéfāʾ]] » (*Actes* 12:3).
 
 ### La loi venue en plus
 

@@ -19,7 +19,7 @@ Le verbe sert aussi pour une rafle. [[Shaʾul-de-Tarsos|Shāʾūl]] ravageait le
 
 ### Ce qui entre dans l'homme
 
-Des choses entrent, elles aussi. La nourriture n'« eisporeuetai *pas dans son* **lév**, *mais dans son ventre* » (*Marc* 7:19). Dans la parabole du semeur, ce sont les soucis, la tromperie de la richesse et les autres désirs qui, « eisporeuomenai, *étouffent la parole* » (*Marc* 4:19).
+Des choses entrent, elles aussi. La nourriture n'« eisporeuetai *pas dans son* **lév**, *mais dans son ventre* » (*Marc* 7:19). Dans la parabole du [[Le-semeur|semeur]], ce sont les soucis, la tromperie de la richesse et les autres désirs qui, « eisporeuomenai, *étouffent la parole* » (*Marc* 4:19).
 
 ### L'hébreu n'a qu'un verbe
 

@@ -26,7 +26,7 @@ Puis elle redevient une ville de [[Moʾav|Mōʾāv]]. [[Yeshaʿyahu|YəshaʿYāh
 
 ## Les bassins
 
-Un homme amoureux pense à elle : « *Tes yeux sont des bassins à Ḥèshbōn, près de la porte de [[Bat-Rabbim|Bath-Řabbīm]]* » (*Cantique* 7:5 (7:4)). De l'eau calme, au bord du plateau.
+[[Le-bien-aime-du-Cantique|Un homme amoureux]] pense à elle : « *Tes yeux sont des bassins à Ḥèshbōn, près de la porte de [[Bat-Rabbim|Bath-Řabbīm]]* » (*Cantique* 7:5 (7:4)). De l'eau calme, au bord du plateau.
 
 ## Où elle se trouve
 

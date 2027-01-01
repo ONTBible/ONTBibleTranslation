@@ -17,7 +17,7 @@ La Septante, la traduction grecque de la Bible hébraïque, le met sept fois sur
 
 ### Tout vendre pour un champ
 
-Un homme trouve un trésor caché. « *Dans sa joie il s'en va, il vend tout ce qu'il a et il* agorazei *ce champ-là* » (*Matthieu* 13:44). L'achat dit ici ce que la chose vaut pour lui.
+[[L-homme-au-tresor-cache|Un homme]] trouve un trésor caché. « *Dans sa joie il s'en va, il vend tout ce qu'il a et il* agorazei *ce champ-là* » (*Matthieu* 13:44). L'achat dit ici ce que la chose vaut pour lui.
 
 ### Des gens achetés
 

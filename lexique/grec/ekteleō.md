@@ -8,7 +8,7 @@
 
 Les fondations sont posées, et le chantier s'arrête là. (*ekteleō* / ἐκτελέω), c'est mener à bout, achever. *Telos* est le terme, le but ; *ek* insiste : jusqu'au dernier morceau. Les Grecs le disent d'un grand ouvrage, d'une promesse qu'on tient, des mois et des jours qui arrivent à leur fin.
 
-Les deux emplois sont dans la même parabole, et les deux fois l'ouvrage reste en plan. Qui veut bâtir une tour s'assied d'abord et compte la dépense. S'il pose les fondations et n'a pas la force d'*ektelesai*, tous ceux qui regardent se moquent de lui (*Luc* 14:29) : « *Cet homme a commencé à bâtir, et il n'a pas eu la force d'*ektelesai » (*Luc* 14:30).
+Les deux emplois sont dans la même parabole, et les deux fois l'ouvrage reste en plan. [[L-homme-qui-batit-une-tour|Qui veut bâtir une tour]] s'assied d'abord et compte la dépense. S'il pose les fondations et n'a pas la force d'*ektelesai*, tous ceux qui regardent se moquent de lui (*Luc* 14:29) : « *Cet homme a commencé à bâtir, et il n'a pas eu la force d'*ektelesai » (*Luc* 14:30).
 
 ## D'où nous le savons
 

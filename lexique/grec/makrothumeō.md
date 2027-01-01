@@ -12,11 +12,11 @@
 
 ### Avoir l'élan long
 
-Un homme doit une somme énorme. Il tombe à genoux : « Makrothumēson *envers moi, et je te rendrai tout* » (*Matthieu* 18:26). Il demande du temps.
+[[Le-serviteur-sans-pitie|Un homme]] doit une somme énorme. Il tombe à genoux : « Makrothumēson *envers moi, et je te rendrai tout* » (*Matthieu* 18:26). Il demande du temps.
 
 Le verbe (*makrothumeō* / μακροθυμέω) est bâti sur *makros*, « long », et *thumos*, l'ardeur, la colère. Il parle de ==quelqu'un dont la colère met longtemps à venir==. « Patienter » n'en garde que la durée.
 
-Dans la parabole, le maître laisse aller cet homme. Un autre serviteur lui adresse ensuite la même prière, presque mot pour mot. Lui refuse (*Matthieu* 18:29-30).
+Dans la parabole, [[Le-roi-qui-regle-ses-comptes|le maître]] laisse aller cet homme. [[Le-compagnon-qui-doit-cent-deniers|Un autre serviteur]] lui adresse ensuite la même prière, presque mot pour mot. Lui refuse (*Matthieu* 18:29-30).
 
 ### Attendre la pluie
 

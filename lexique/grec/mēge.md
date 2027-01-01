@@ -12,7 +12,7 @@ Une phrase pose une condition. La suivante envisage le contraire. Pour passer de
 
 Les envoyés saluent une maison : « *S'il y a là un fils de* **shālōm**, *votre* **shālōm** *reposera sur lui ; ei de* mēge, *il reviendra sur vous* » (*Luc* 10:6).
 
-Un vigneron demande un an de délai pour un figuier sans fruit. « *Et s'il fait du fruit à l'avenir…* » La phrase reste en l'air. Puis vient : « *ei de* mēge, *tu le couperas* » (*Luc* 13:9).
+[[Le-vigneron-du-figuier|Un vigneron]] demande un an de délai pour un figuier sans fruit. « *Et s'il fait du fruit à l'avenir…* » La phrase reste en l'air. Puis vient : « *ei de* mēge, *tu le couperas* » (*Luc* 13:9).
 
 Après une défense, la formule annonce ce qui arrive si l'on passe outre. Personne ne met du vin nouveau dans de vieilles outres ; « *ei de* mēge, *le vin nouveau fera éclater les outres* » (*Luc* 5:37).
 

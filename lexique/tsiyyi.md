@@ -55,7 +55,7 @@ Les premiers traducteurs, ceux de la Bible grecque, ont hésité aussi. En *Ésa
 
 Un autre mot s'écrit presque pareil : *tsī* (צִי), ==le navire==. Il paraît quatre fois, et on le croit emprunté à l'égyptien. « *Et des navires, de la main de [[Kittīm]]* » (*wə-tsīm mi-yad Kittīm* / וְצִים מִיַּד כִּתִּים), *Nombres* 24:24.
 
-En *Daniel* 11:30, son pluriel s'écrit ==exactement comme le nôtre==, mêmes lettres et mêmes voyelles : « *des navires de [[Kittīm]] viendront contre lui* » (*ū-vāʾū vō tsiyyīm Kittīm* / וּבָאוּ בוֹ צִיִּים כִּתִּים). Rien dans la lettre ne sépare les deux mots. Seul le sens les sépare.
+En *Daniel* 11:30, son pluriel s'écrit ==exactement comme le nôtre==, mêmes lettres et mêmes voyelles : « *des navires de [[Kittīm]] viendront contre* [[Le-roi-meprise|lui]] » (*ū-vāʾū vō tsiyyīm Kittīm* / וּבָאוּ בוֹ צִיִּים כִּתִּים). Rien dans la lettre ne sépare les deux mots. Seul le sens les sépare.
 
 ## Le pluriel
 

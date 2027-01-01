@@ -12,7 +12,7 @@ Deux hommes marchent vers le juge. Ils ont un procès l'un contre l'autre. Chacu
 
 « *Mets-toi vite d'accord avec ton* antidikō, *tant que tu es avec lui sur la route* » (*Matthieu* 5:25). Après, ce sera le juge, le garde et la prison. *Luc* a une parole très proche (*Luc* 12:58).
 
-Chez *Luc* encore, une veuve vient trouver un juge : « *Fais-moi justice contre mon* antidikou » (*Luc* 18:3).
+Chez *Luc* encore, [[La-veuve-qui-insiste|une veuve]] vient trouver [[Le-juge-sans-crainte|un juge]] : « *Fais-moi justice contre mon* antidikou » (*Luc* 18:3).
 
 La lettre de [[Kefaʾ|Kéfāʾ]] garde peut-être cette couleur de tribunal : « *votre* antidikos, *le* diabolos, *comme un lion qui rugit, rôde en cherchant qui avaler* » (*1 Pierre* 5:8). *Diabolos* veut dire « l'accusateur ». Mais *antidikos* s'emploie aussi pour un adversaire en général, et le lion n'est pas une image de procès.
 

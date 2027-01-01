@@ -12,7 +12,7 @@
 
 Le verbe a commencé plus simplement : « être l'élève de quelqu'un ». [[Yosef-de-Harimataia|Yōséf de Harimathaia]], un homme riche, « emathēteuthē *à* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Matthieu* 27:57) : il était devenu son disciple.
 
-On peut l'être aussi d'un règne. Un scribe « mathēteutheis *au règne des* **shāmayim** » ressemble à un maître de maison qui tire de son trésor « *du neuf et du vieux* » (*Matthieu* 13:52).
+On peut l'être aussi d'un règne. Un scribe « mathēteutheis *au règne des* **shāmayim** » ressemble à [[Le-maitre-de-maison-au-tresor|un maître de maison]] qui tire de son trésor « *du neuf et du vieux* » (*Matthieu* 13:52).
 
 À [[Derbe|Derbē]], [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] annoncent la bonne nouvelle et font « *un bon nombre* » de disciples (*Actes* 14:21).
 

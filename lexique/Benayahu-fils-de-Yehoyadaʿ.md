@@ -16,7 +16,7 @@
 
 BənāYāhū, fils de [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]], vient de [[Qavtseʾel|QavtsəʾÉl]], une ville du midi de [[Yehudah|Yəhūdāh]]. Le texte raconte trois de ses exploits.
 
-Il a frappé les deux ʾĂřiʾÉl de [[Moʾav|Mōʾāv]] ; on ne sait pas bien ce que ce mot désigne. Un jour de neige, il est descendu dans une citerne et y a tué un lion (*2 Samuel* 23:20).
+Il a frappé [[Les-deux-ʾariʾel-de-Moʾav|les deux ʾĂřiʾÉl]] de [[Moʾav|Mōʾāv]] ; on ne sait pas bien ce que ce mot désigne. Un jour de neige, il est descendu dans une citerne et y a tué un lion (*2 Samuel* 23:20).
 
 Il a aussi affronté [[Le-Mitsri-tue-par-Benayahu|un homme]] de [[Mitsrayim|Mitsřayim]], un géant de cinq coudées, plus de deux mètres, armé d'une énorme lance (*1 Chroniques* 11:23). BənāYāhū n'avait qu'un bâton. ==Il lui a arraché la lance des mains et l'a tué avec.==
 

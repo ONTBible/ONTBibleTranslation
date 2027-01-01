@@ -14,7 +14,7 @@ Un pays où l'on ne trouve pas de source est (*anudros* / ἄνυδρος), « 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 18 emplois ont été comparés. Dix fois, l'hébreu a (*tsiyyāh* / צִיָּה | *anudros* / ἄνυδρος), la sécheresse. C'est ainsi que *Jérémie* nomme la terre du désert, là où personne ne passe et où aucun **ʾādām** n'habite (*Jérémie* 2:6).
 
-Une **řūaḥ** impure, sortie d'un homme, « *traverse des lieux* anudrōn *en cherchant du repos, et n'en trouve pas* » (*Matthieu* 12:43). *Luc* a la même parole (*Luc* 11:24).
+Une **řūaḥ** impure, sortie d'[[L-homme-ou-l-esprit-revient|un homme]], « *traverse des lieux* anudrōn *en cherchant du repos, et n'en trouve pas* » (*Matthieu* 12:43). *Luc* a la même parole (*Luc* 11:24).
 
 Deux lettres prennent le mot pour parler de certains hommes. L'une dit « *des sources* anudroi » (*2 Pierre* 2:17). L'autre dit « *des nuages* anudroi, *emportés par les vents* » (*Jude* 1:12).
 

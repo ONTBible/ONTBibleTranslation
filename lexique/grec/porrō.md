@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une armée arrive, deux fois plus nombreuse. Le roi qui ne peut pas l'affronter n'attend pas qu'elle soit là : « *tandis que l'autre est encore* porrō, *il envoie une ambassade* » (*Luc* 14:32). (*porrō* / πόρρω) veut dire « loin ». Le mot vient de *pro*, « devant » : chez les Grecs, il dit d'abord « en avant », puis « à distance ».
+Une armée arrive, deux fois plus nombreuse. [[Le-roi-qui-compte-ses-soldats|Le roi]] qui ne peut pas l'affronter n'attend pas qu'elle soit là : « *tandis que l'autre est encore* porrō, *il envoie une ambassade* » (*Luc* 14:32). (*porrō* / πόρρω) veut dire « loin ». Le mot vient de *pro*, « devant » : chez les Grecs, il dit d'abord « en avant », puis « à distance ».
 
 Les deux autres emplois mesurent une autre distance. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite [[Yeshaʿyahu|YəshaʿYāhū]] : « *Ce peuple m'honore des lèvres, mais leur* **lév** *se tient* porrō, *loin de moi* » (*Marc* 7:6 ; de même *Matthieu* 15:8).
 

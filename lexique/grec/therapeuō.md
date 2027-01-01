@@ -23,7 +23,7 @@ On épie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour savoir « *s'il le* therapeuse
 
 ### La plaie de la bête
 
-Une blessure peut aussi se refermer. L'*Apocalypse* montre une bête dont une tête semblait frappée à mort, « *et la plaie de sa mort* etherapeuthē » (*Apocalypse* 13:3).
+Une blessure peut aussi se refermer. L'*Apocalypse* montre [[Le-huitieme-roi-de-la-vision|une bête]] dont une tête semblait frappée à mort, « *et la plaie de sa mort* etherapeuthē » (*Apocalypse* 13:3).
 
 ## D'où nous le savons
 

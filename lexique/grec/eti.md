@@ -8,7 +8,7 @@
 
 ### Ce qui dure
 
-Un fils rentre chez son père. « *Comme il était* eti *loin, son père le vit* » (*Luc* 15:20). (*eti* / ἔτι) veut dire « encore » : une situation continue au moment où une autre chose arrive.
+[[Le-fils-qui-part-au-loin|Un fils]] rentre chez [[Le-pere-des-deux-fils|son père]]. « *Comme il était* eti *loin, son père le vit* » (*Luc* 15:20). (*eti* / ἔτι) veut dire « encore » : une situation continue au moment où une autre chose arrive.
 
 Le mot sert volontiers à cette rencontre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle *eti* quand on vient annoncer à un père que sa fille est morte (*Marc* 5:35). Et [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *nous étions* eti *de ceux qui manquent la cible, quand l'Oint est mort pour nous* » (*Romains* 5:8).
 
@@ -22,7 +22,7 @@ L'Apocalypse est le livre qui emploie le plus ce mot, 22 fois sur 93. Elle décr
 
 « Encore » peut aussi compter. Si ton frère ne t'écoute pas, prends avec toi « eti *un ou deux* » (*Matthieu* 18:16). C'est « en plus ». Devant « plus », il renforce : que votre amour abonde « eti *plus et plus* » (*Philippiens* 1:9).
 
-Il dit aussi ce qui reste. Les pauvres de la ville sont entrés au festin, et le serviteur rapporte : « eti *il y a de la place* » (*Luc* 14:22).
+Il dit aussi ce qui reste. Les pauvres de la ville sont entrés au festin, et [[Le-serviteur-du-grand-repas|le serviteur]] rapporte : « eti *il y a de la place* » (*Luc* 14:22).
 
 ### L'hébreu ʿōd
 

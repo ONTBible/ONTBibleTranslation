@@ -14,7 +14,7 @@
 
 Elle est la plus jeune des deux filles de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 14:49). Le récit la tient ==entre son père et son mari==, et il la place deux fois à une fenêtre.
 
-« *Mīkhal, fille de [[Shaʾul-fils-de-Qish|Shāʾūl]], aima [[Dawid|Dāwid]]* » (*1 Samuel* 18:20). Dans les récits de la Bible hébraïque, elle est ==la seule femme dont il soit dit qu'elle aime un homme qui n'est pas son fils==. Seule la bien-aimée du *Cantique* le dit aussi, dans un poème. [[Shaʾul-fils-de-Qish|Shāʾūl]] s'en sert : pour dot, il demande cent **ʿořlāh** de [[Pelishtim|Pəlishtīm]], en espérant que [[Dāwid]] tombera. [[Dawid|Dāwid]] en rapporte deux cents, et la reçoit (*1 Samuel* 18:25-27).
+« *Mīkhal, fille de [[Shaʾul-fils-de-Qish|Shāʾūl]], aima [[Dawid|Dāwid]]* » (*1 Samuel* 18:20). Dans les récits de la Bible hébraïque, elle est ==la seule femme dont il soit dit qu'elle aime un homme qui n'est pas son fils==. Seule [[La-Shulammit|la bien-aimée]] du *Cantique* le dit aussi, dans un poème. [[Shaʾul-fils-de-Qish|Shāʾūl]] s'en sert : pour dot, il demande cent **ʿořlāh** de [[Pelishtim|Pəlishtīm]], en espérant que [[Dāwid]] tombera. [[Dawid|Dāwid]] en rapporte deux cents, et la reçoit (*1 Samuel* 18:25-27).
 
 La première fenêtre. Les hommes de [[Shaʾul-fils-de-Qish|Shāʾūl]] gardent la maison pour tuer [[Dawid|Dāwid]] au matin. Mīkhal le fait descendre par la fenêtre, et il s'enfuit. Puis elle couche les *təřāfīm* dans le lit, pose à la tête un ouvrage de poil de chèvre — le mot hébreu n'est pas sûr —, et couvre le tout d'un vêtement (*1 Samuel* 19:12-13). Devant son père, elle ment pour couvrir son mari.
 

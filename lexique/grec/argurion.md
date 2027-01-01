@@ -13,7 +13,7 @@
 
 ### Le métal, la somme, la pièce
 
-« *Il cacha l'*argurion *de son maître* » (*Matthieu* 25:18) : ici, c'est une somme confiée à un serviteur. « *Je n'ai ni* argurion *ni or* », dit [[Kefaʾ|Kéfāʾ]] au boiteux (*Actes* 3:6) : cette fois on peut entendre le métal ou les pièces. (*argurion* / ἀργύριον) dit les deux, comme « argent » en français. Au pluriel, ce sont des pièces d'argent.
+« *Il cacha l'*argurion *de son maître* » (*Matthieu* 25:18) : ici, c'est une somme confiée à [[Le-serviteur-qui-enterre-son-talent|un serviteur]]. « *Je n'ai ni* argurion *ni or* », dit [[Kefaʾ|Kéfāʾ]] au boiteux (*Actes* 3:6) : cette fois on peut entendre le métal ou les pièces. (*argurion* / ἀργύριον) dit les deux, comme « argent » en français. Au pluriel, ce sont des pièces d'argent.
 
 ### Le *kèsèf* que l'on pèse
 

@@ -8,7 +8,7 @@
 
 De l'argent est rangé dans la maison, pour plus tard. Il est là, on n'y touche pas. Le grec dit qu'il est (*apokeimai* / ἀπόκειμαι) : posé à part, en réserve.
 
-Un serviteur rend à son maître la somme reçue : « *voici ta mine, que je gardais* apokeimenēn *dans un linge* » (*Luc* 19:20). La mine est une somme d'argent, et il n'en a rien fait.
+[[Le-serviteur-a-la-mine-dans-un-linge|Un serviteur]] rend à [[L-homme-bien-ne-qui-va-chercher-un-royaume|son maître]] la somme reçue : « *voici ta mine, que je gardais* apokeimenēn *dans un linge* » (*Luc* 19:20). La mine est une somme d'argent, et il n'en a rien fait.
 
 Ce qui est en réserve peut être promis à quelqu'un. C'est l'espérance « apokeimenēn *pour vous dans les* **shāmayim** » (*Colossiens* 1:5). C'est aussi, au bout de la course : « *désormais* apokeitai *pour moi la couronne de la* **tsədāqāh** » (*2 Timothée* 4:8).
 

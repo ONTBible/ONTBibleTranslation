@@ -20,7 +20,7 @@ Les philosophes en ont tiré un sens technique. Chez Aristote, la *dunamis* est 
 
 ### Ce que la Septante lui a fait porter
 
-Dans la Septante, ce mot répond 289 fois à un mot hébreu, et le compte surprend. Plus d'une fois sur deux, il rend *ḥayil* (חַיִל) : la vigueur, la troupe, la richesse, la valeur d'un homme. Près d'une fois sur trois, *tsāvāʾ* (צָבָא), l'armée rangée. La **gəvūřāh** ne vient qu'ensuite, onze fois.
+Dans la Septante, ce mot répond 289 fois à un mot hébreu, et le compte surprend. Plus d'une fois sur deux, il rend **ḥayil** (חַיִל) : la vigueur, la troupe, la richesse, la valeur d'un homme. Près d'une fois sur trois, *tsāvāʾ* (צָבָא), l'armée rangée. La **gəvūřāh** ne vient qu'ensuite, onze fois.
 
 Le titre divin le montre mieux que tout. *YHWH tsəvāʾōth* devient en grec *kurios tōn dunameōn*, *Psaumes* 24:10 et 46:8. Le grec a pris le sens militaire de son propre mot, celui des troupes rangées. ==L'hébreu ne dit pas de quelle armée il s'agit==, et le grec ne le dit pas davantage : il garde l'ouverture, avec un autre mot.
 
@@ -41,7 +41,7 @@ Un dernier rapprochement se constate sans se commenter. Quand [[Shaʾul-de-Tarso
 ## D'où nous le savons
 
 - ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010, et dans le texte byzantin de Robinson et Pierpont. Le mot y paraît 119 fois dans la première, 120 dans le second ; *Luc* et *1 Corinthiens* l'emploient le plus.
-- ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet MACULA. *Dunamis* y répond 147 fois à *ḥayil*, 88 à *tsāvāʾ*, onze à **gəvūřāh**. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul. Le verset de *Qohèlèth* se lit dans l'édition de Brenton, [*Ecclésiaste* 9:16](https://ebible.org/grcbrent/ECC09.htm).
+- ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet MACULA. *Dunamis* y répond 147 fois à **ḥayil**, 88 à *tsāvāʾ*, onze à **gəvūřāh**. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul. Le verset de *Qohèlèth* se lit dans l'édition de Brenton, [*Ecclésiaste* 9:16](https://ebible.org/grcbrent/ECC09.htm).
 - [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B4%CF%8D%CE%BD%CE%B1%CE%BC%CE%B9%CF%82), 1940, à l'entrée δύναμις. La force du corps, le pouvoir, les troupes, la valeur d'une monnaie ; et chez Aristote la puissance, opposée à l'acte.
 - [*Trésor de la langue française*, « miracle »](https://www.cnrtl.fr/etymologie/miracle) : du latin *miraculum*, la chose étonnante.
 

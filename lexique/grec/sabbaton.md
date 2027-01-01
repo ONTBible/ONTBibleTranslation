@@ -21,7 +21,7 @@ Le grec a pris le mot des [[Ioudaioi|Yəhūdīm]] : (*shabbāth* / שַׁבָּ�
 
 ### Une semaine entière
 
-Le jour a donné son nom aux sept. Un homme prie et dit : « *je jeûne deux fois par* sabbaton » (*Luc* 18:12), c'est-à-dire par semaine. « *Le premier des* sabbata » est le lendemain du *shabbāth*, quand [[Miryam-de-Migdal|Miřyām]] vient au tombeau, « *alors qu'il fait encore sombre* » (*Jean* 20:1).
+Le jour a donné son nom aux sept. [[Le-Farisaios-qui-prie-au-Temple|Un homme]] prie et dit : « *je jeûne deux fois par* sabbaton » (*Luc* 18:12), c'est-à-dire par semaine. « *Le premier des* sabbata » est le lendemain du *shabbāth*, quand [[Miryam-de-Migdal|Miřyām]] vient au tombeau, « *alors qu'il fait encore sombre* » (*Jean* 20:1).
 
 Même une distance se compte ainsi. Le [[Mont-des-Oliviers|mont des Oliviers]] est près de [[Yerushalayim|Yəřūshālayim]], à « *un chemin de* sabbaton » (*Actes* 1:12).
 

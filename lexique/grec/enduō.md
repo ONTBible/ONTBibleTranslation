@@ -10,7 +10,7 @@
 
 ### Entrer dans son vêtement
 
-Le verbe (*enduō* / ἐνδύω) est fait de *en*, « dans », et d'un verbe qui veut dire plonger, s'enfoncer. En français, on met un habit sur soi. En grec, on entre dedans. Le même mot sert pour la tunique et pour l'armure, et l'on peut aussi « entrer » quelqu'un dans son vêtement : « *Apportez vite la plus belle robe et* endusate-*le* », dit un père dont le fils est revenu (*Luc* 15:22).
+Le verbe (*enduō* / ἐνδύω) est fait de *en*, « dans », et d'un verbe qui veut dire plonger, s'enfoncer. En français, on met un habit sur soi. En grec, on entre dedans. Le même mot sert pour la tunique et pour l'armure, et l'on peut aussi « entrer » quelqu'un dans son vêtement : « *Apportez vite la plus belle robe et* endusate-*le* », dit [[Le-pere-des-deux-fils|un père]] dont [[Le-fils-qui-part-au-loin|le fils]] est revenu (*Luc* 15:22).
 
 L'habit peut dire l'état de celui qui le porte. Un roi, [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]], siège « endusamenos *un vêtement royal* » (*Actes* 12:21). Un homme possédé par des *daimonia* est décrit ainsi : « *depuis longtemps il n'*enedusato *pas de vêtement* » (*Luc* 8:27).
 

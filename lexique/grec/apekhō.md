@@ -18,7 +18,7 @@ Cela éclaire la parole sur ceux qui font sonner la trompette quand ils donnent 
 
 ### Être loin
 
-Le même verbe mesure une distance. Le fils revient, et « *comme il* apekhontos *encore au loin, son père le vit* » (*Luc* 15:20). Dans un verset de [[Yeshaʿyahu|YəshaʿYāhū]] que cite [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], ce qui est loin, c'est le **lév** : « *ce peuple m'honore des lèvres, mais leur* **lév** apekhei *loin de moi* » (*Marc* 7:6). L'hébreu y a le verbe s'éloigner (*Ésaïe* 29:13).
+Le même verbe mesure une distance. [[Le-fils-qui-part-au-loin|Le fils]] revient, et « *comme il* apekhontos *encore au loin, son père le vit* » (*Luc* 15:20). Dans un verset de [[Yeshaʿyahu|YəshaʿYāhū]] que cite [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], ce qui est loin, c'est le **lév** : « *ce peuple m'honore des lèvres, mais leur* **lév** apekhei *loin de moi* » (*Marc* 7:6). L'hébreu y a le verbe s'éloigner (*Ésaïe* 29:13).
 
 ### Se tenir à l'écart
 

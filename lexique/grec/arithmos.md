@@ -22,7 +22,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend pre
 
 ### Un nombre à calculer
 
-Dix des dix-huit emplois sont dans l'Apocalypse. Le plus discuté est celui de la bête : « *Que celui qui a de l'intelligence calcule le nombre de la bête, car c'est un nombre d'homme, et son nombre est six cent soixante-six* » (*Apocalypse* 13:18). Le verset précédent l'appelle « *le nombre de son nom* ». Le texte ne donne pas ce nom.
+Dix des dix-huit emplois sont dans l'Apocalypse. Le plus discuté est celui de [[Le-huitieme-roi-de-la-vision|la bête]] : « *Que celui qui a de l'intelligence calcule le nombre de la bête, car c'est un nombre d'homme, et son nombre est six cent soixante-six* » (*Apocalypse* 13:18). Le verset précédent l'appelle « *le nombre de son nom* ». Le texte ne donne pas ce nom.
 
 ## D'où nous le savons
 

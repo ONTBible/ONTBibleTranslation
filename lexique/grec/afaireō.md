@@ -14,7 +14,7 @@ La nuit de l'arrestation, un de ceux qui sont avec [[Yeshuaʿ-de-Natsrat|Yéshū
 
 ### Ce qu'on perd, ce dont on est délivré
 
-L'intendant voit son maître lui retirer sa charge (*Luc* 16:3). [[Miryam-de-Beit-Anyah|Miřyām]], elle, a choisi une part « *qui ne lui sera pas enlevée* » (*Luc* 10:42). Et l'on peut enlever un poids. Enceinte après des années de stérilité, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] dit que le Seigneur a voulu « *enlever ma honte parmi les hommes* » (*Luc* 1:25).
+[[L-intendant-habile|L'intendant]] voit [[Le-riche-a-l-intendant|son maître]] lui retirer sa charge (*Luc* 16:3). [[Miryam-de-Beit-Anyah|Miřyām]], elle, a choisi une part « *qui ne lui sera pas enlevée* » (*Luc* 10:42). Et l'on peut enlever un poids. Enceinte après des années de stérilité, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] dit que le Seigneur a voulu « *enlever ma honte parmi les hommes* » (*Luc* 1:25).
 
 ### Écarter la faute
 

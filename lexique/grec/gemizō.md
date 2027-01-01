@@ -12,7 +12,7 @@ On charge un bateau jusqu'à ce qu'il soit plein : c'est l'emploi premier de (*g
 
 Avec le temps, on a pu *gemizō* n'importe quoi. À [[Qanah-de-Galil|Qānāh]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit aux serviteurs : « Gemisate *les jarres d'eau* », et ils les remplissent jusqu'en haut (*Jean* 2:7). Quelqu'un remplit une éponge de vinaigre (*Marc* 15:36). Les disciples remplissent douze paniers avec les restes de cinq pains (*Jean* 6:13).
 
-Dans une parabole, il s'agit de gens. Des invités ne sont pas venus, il reste de la place, et le maître envoie son serviteur sur les chemins « *afin que* gemisthē *ma maison* » (*Luc* 14:23).
+Dans une parabole, il s'agit de gens. Des invités ne sont pas venus, il reste de la place, et [[L-homme-au-grand-repas|le maître]] envoie [[Le-serviteur-du-grand-repas|son serviteur]] sur les chemins « *afin que* gemisthē *ma maison* » (*Luc* 14:23).
 
 L'*Apocalypse* l'emploie pour un encensoir : le **malʾākh** « *le* egemisen *du feu de l'autel, et le jeta sur* l'**ʾèřèts** » (*Apocalypse* 8:5).
 

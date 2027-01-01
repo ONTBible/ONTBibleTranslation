@@ -16,7 +16,7 @@ Au bord de la mer, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dit à deux frères qui
 
 [[La-Samaritaine|La femme du puits]] le dit aux gens de sa ville : « Deute, *voyez un homme qui m'a dit tout ce que j'ai fait* » (*Jean* 4:29).
 
-Le mot n'a rien de tendre par lui-même. Les vignerons de la parabole, voyant arriver l'héritier, se disent entre eux : « deute, *tuons-le* » (*Marc* 12:7). Et un **malʾākh** debout dans le soleil appelle ainsi les oiseaux à un festin (*Apocalypse* 19:17).
+Le mot n'a rien de tendre par lui-même. Les vignerons de la parabole, voyant arriver [[Le-fils-du-maitre-de-la-vigne|l'héritier]], se disent entre eux : « deute, *tuons-le* » (*Marc* 12:7). Et un **malʾākh** debout dans le soleil appelle ainsi les oiseaux à un festin (*Apocalypse* 19:17).
 
 ### L'hébreu dit « allez »
 

@@ -13,7 +13,7 @@ L'anneau tient son nom du doigt : *daktulos* est le doigt, (*daktulios* / δακ
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 19 emplois sur les 24 comparés rendent (*tabbaʿath* / טַבַּעַת | *daktulios* / δακτύλιος), « anneau ». C'est une *tabbaʿath* que [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] ôte de sa main pour la mettre à celle de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Genèse* 41:42).
 
-Dans la parabole, le père dit à ses serviteurs : « *mettez un* daktulion *à sa main* » (*Luc* 15:22). ==Le fils venait de se dire indigne d'être appelé son fils.==
+Dans la parabole, [[Le-pere-des-deux-fils|le père]] dit à ses serviteurs : « *mettez un* daktulion *à sa main* » (*Luc* 15:22). ==[[Le-fils-qui-part-au-loin|Le fils]] venait de se dire indigne d'être appelé son fils.==
 
 ## D'où nous le savons
 

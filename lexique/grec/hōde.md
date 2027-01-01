@@ -26,7 +26,7 @@ Dans la Septante, *hōde* rend le plus souvent (*poh* / פֹּה | *hōde* / ὧ
 
 « Ici » n'est pas toujours un endroit. Il peut être le point où l'on en est. [[Shaʾul-de-Tarsos|Shāʾūl]] vient de parler d'intendants, et il continue : « hōde, *au reste, ce qu'on cherche chez les intendants, c'est que quelqu'un soit trouvé digne de confiance* » (*1 Corinthiens* 4:2).
 
-L'Apocalypse arrête de même son récit pour prévenir : « hōde *est la* **ḥokhmāh** », puis elle invite à calculer le nombre de la bête (*Apocalypse* 13:18).
+L'Apocalypse arrête de même son récit pour prévenir : « hōde *est la* **ḥokhmāh** », puis elle invite à calculer le nombre de [[Le-huitieme-roi-de-la-vision|la bête]] (*Apocalypse* 13:18).
 
 ### Pas ici
 

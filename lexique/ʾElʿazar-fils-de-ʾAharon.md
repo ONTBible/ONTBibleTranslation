@@ -38,7 +38,7 @@ Avec [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], il partage le pays (*Josué* 14:1)
 
 ## Voir aussi
 
-Le même **shém**, porté par d'autres : [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle hors du tombeau ; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]] couché à la porte du riche (*Luc* 16:20) ; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, l'exorciste]], que décrit *Yōséf bén MattithYāhū* (Josèphe).
+Le même **shém**, porté par d'autres : [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle hors du tombeau ; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]] couché à la porte du [[Le-riche-a-la-porte-d-ʾElʿazar|riche]] (*Luc* 16:20) ; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, l'exorciste]], que décrit *Yōséf bén MattithYāhū* (Josèphe).
 
 Les livres de *ShəmūʾÉl* le donnent encore au fils d'[[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], mis à part pour garder le coffre de **YHWH** à [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Samuel* 7:1), et à l'un des trois **gibbořīm** de [[Dāwid]], dont la main, fatiguée, ==colle à l'épée== — c'est le verbe **dāvaq** (*2 Samuel* 23:10).
 

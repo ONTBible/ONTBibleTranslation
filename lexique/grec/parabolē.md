@@ -20,7 +20,7 @@ C'est un dicton qui court : « *Est-ce que* [[Shaʾul-fils-de-Qish|Shāʾūl]] 
 
 ### De la petite phrase au récit
 
-On retrouve cette largeur dans les récits de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. « *Médecin, guéris-toi toi-même* » est une *parabolē* (*Luc* 4:23) : trois mots en grec, un proverbe. Le manteau rapiécé en est une autre (*Luc* 5:36), et aussi le semeur qui sort semer (*Matthieu* 13:3).
+On retrouve cette largeur dans les récits de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. « *Médecin, guéris-toi toi-même* » est une *parabolē* (*Luc* 4:23) : trois mots en grec, un proverbe. Le manteau rapiécé en est une autre (*Luc* 5:36), et aussi [[Le-semeur|le semeur]] qui sort semer (*Matthieu* 13:3).
 
 Le mot paraît 48 fois dans *Matthieu*, *Marc* et *Luc*. *Jean* ne l'emploie pas.
 

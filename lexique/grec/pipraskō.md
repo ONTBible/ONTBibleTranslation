@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Un marchand trouve une perle de grand prix. « *Il s'en alla,* pepraken *tout ce qu'il avait et l'acheta* » (*Matthieu* 13:46). Vendre, (*pipraskō* / πιπράσκω), c'est ici se défaire de tout pour une seule chose.
+[[Le-marchand-de-perles|Un marchand]] trouve une perle de grand prix. « *Il s'en alla,* pepraken *tout ce qu'il avait et l'acheta* » (*Matthieu* 13:46). Vendre, (*pipraskō* / πιπράσκω), c'est ici se défaire de tout pour une seule chose.
 
 Du parfum aurait pu « prathēnai *plus de trois cents deniers* » et l'argent aller aux pauvres (*Marc* 14:5). Et les premiers disciples vendaient leurs biens pour les partager « *selon que chacun en avait besoin* » (*Actes* 2:45).
 
-On vendait aussi les gens. Dans une parabole, un esclave ne peut pas rembourser. Son maître ordonne qu'il soit vendu, lui, « *et la femme et les enfants et tout ce qu'il a* » (*Matthieu* 18:25).
+On vendait aussi les gens. Dans une parabole, [[Le-serviteur-sans-pitie|un esclave]] ne peut pas rembourser. [[Le-roi-qui-regle-ses-comptes|Son maître]] ordonne qu'il soit vendu, lui, « *et* [[La-femme-du-serviteur-sans-pitie|la femme]] *et les enfants et tout ce qu'il a* » (*Matthieu* 18:25).
 
 Cette vente-là donne son image à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *moi, je suis de* **bāsāř**, pepramenos *sous la* **ḥattāʾth** » (*Romains* 7:14). ==Elle y tient la place d'un maître.==
 

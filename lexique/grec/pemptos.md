@@ -12,7 +12,7 @@ On compte des choses qui se suivent, et l'on arrive à la cinquième. (*pemptos*
 
 La Septante, la traduction grecque de la Bible hébraïque, le met dix fois sur dix pour (*ḥămīshī* / חֲמִישִׁי | *pemptos* / πέμπτος). C'est l'adjectif du cinquième jour, en *Genèse* 1:23.
 
-Les quatre emplois du mot sont dans l'Apocalypse, et chaque fois une série est en cours. Quand le *pemptos* sceau s'ouvre, sous l'autel, apparaissent les **nèfèsh** de ceux qu'on a égorgés (*Apocalypse* 6:9). Quand le *pemptos* **malʾākh** sonne de la trompette, une étoile tombée du **shāmayim** reçoit la clé du puits de l'abîme (*Apocalypse* 9:1). Un autre, *pemptos* lui aussi, verse sa coupe sur le trône de la bête (*Apocalypse* 16:10). Et la *pemptos* fondation du mur de la ville est une sardoine (*Apocalypse* 21:20).
+Les quatre emplois du mot sont dans l'Apocalypse, et chaque fois une série est en cours. Quand le *pemptos* sceau s'ouvre, sous l'autel, apparaissent les **nèfèsh** de ceux qu'on a égorgés (*Apocalypse* 6:9). Quand le *pemptos* **malʾākh** sonne de la trompette, une étoile tombée du **shāmayim** reçoit la clé du puits de l'abîme (*Apocalypse* 9:1). Un autre, *pemptos* lui aussi, verse sa coupe sur le trône de [[Le-huitieme-roi-de-la-vision|la bête]] (*Apocalypse* 16:10). Et la *pemptos* fondation du mur de la ville est une sardoine (*Apocalypse* 21:20).
 
 ## D'où nous le savons
 

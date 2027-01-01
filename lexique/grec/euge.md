@@ -10,7 +10,7 @@
 
 On approuve d'un mot : (*euge* / εὖγε), « bravo ! », « bien dit ! ». C'est *eu*, « bien », renforcé par la petite particule *ge*. Les Grecs le lançaient en réponse, parfois deux fois de suite.
 
-Dans une parabole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], un maître revient, et son serviteur a gagné dix mines avec une seule. « Euge, *bon serviteur* », dit-il, « *parce que tu as été digne de confiance en très peu de chose, reçois pouvoir sur dix villes* » (*Luc* 19:17). Des manuscrits ont ici le simple *eu*, comme dans la parabole des talents.
+Dans une parabole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[L-homme-bien-ne-qui-va-chercher-un-royaume|un maître]] revient, et [[Le-serviteur-aux-dix-mines|son serviteur]] a gagné dix mines avec une seule. « Euge, *bon serviteur* », dit-il, « *parce que tu as été digne de confiance en très peu de chose, reçois pouvoir sur dix villes* » (*Luc* 19:17). Des manuscrits ont ici le simple *eu*, comme dans la parabole des talents.
 
 ## D'où nous le savons
 

@@ -28,7 +28,7 @@ L'hébreu nomme aussi le tout par ses deux bouts, comme au premier verset de la 
 
 ### Un mot pour ne pas dire le Nom
 
-Le fils qui revient vers son père a préparé sa phrase : « *j'ai manqué la cible envers* l'ouranos *et devant toi* » (*Luc* 15:18). Envers **ʾĔlohīm**, comprend-on. De même, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande si l'immersion de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] venait « *de* l'ouranos *ou des hommes* » (*Matthieu* 21:25).
+[[Le-fils-qui-part-au-loin|Le fils]] qui revient vers [[Le-pere-des-deux-fils|son père]] a préparé sa phrase : « *j'ai manqué la cible envers* l'ouranos *et devant toi* » (*Luc* 15:18). Envers **ʾĔlohīm**, comprend-on. De même, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande si l'immersion de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] venait « *de* l'ouranos *ou des hommes* » (*Matthieu* 21:25).
 
 « *Le règne des* ouranōn *s'est approché* » (*Matthieu* 3:2) se comprend souvent ainsi : le règne d'**ʾĔlohīm**. « Royaume des cieux » a fait penser à un lieu où l'on irait. La phrase, elle, parle d'un règne qui vient.
 

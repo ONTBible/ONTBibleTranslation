@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un homme plante une vigne. « *Il lui* periethēken *une clôture* » (*Matthieu* 21:33) : il la pose tout autour. Le verbe (*peritithēmi* / περιτίθημι) réunit *peri*, « autour », et *tithēmi*, « poser ».
+[[Le-maitre-de-la-vigne-louee|Un homme]] plante une vigne. « *Il lui* periethēken *une clôture* » (*Matthieu* 21:33) : il la pose tout autour. Le verbe (*peritithēmi* / περιτίθημι) réunit *peri*, « autour », et *tithēmi*, « poser ».
 
 Il sert pour ce que l'on met sur quelqu'un. La Septante, la traduction grecque de la Bible hébraïque, l'a quand [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] passe un collier d'or au cou de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Genèse* 41:42). C'est un homme qu'on élève.
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un fils a faim dans un pays lointain. Il pense aux hommes payés qui travaillent chez son père : « *Combien de* misthioi *de mon père ont du pain en abondance, et moi, ici, je meurs de faim !* » (*Luc* 15:17). Le (*misthios* / μίσθιος) est un ouvrier à gages. Il n'est pas de la famille ; on lui doit un salaire.
+[[Le-fils-qui-part-au-loin|Un fils]] a faim dans un pays lointain. Il pense aux hommes payés qui travaillent chez [[Le-pere-des-deux-fils|son père]] : « *Combien de* misthioi *de mon père ont du pain en abondance, et moi, ici, je meurs de faim !* » (*Luc* 15:17). Le (*misthios* / μίσθιος) est un ouvrier à gages. Il n'est pas de la famille ; on lui doit un salaire.
 
 ### La phrase préparée
 

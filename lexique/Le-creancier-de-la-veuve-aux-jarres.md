@@ -2,7 +2,7 @@
 
 ## Il vient pour les enfants
 
-[[Le-mari-mort-de-la-veuve-aux-jarres|Un homme]] est mort en laissant une dette. [[La-veuve-aux-jarres-d-huile|Sa veuve]] dit à [[ʾElishaʿ|ʾĔlīshāʿ]] : « *Le créancier est venu prendre mes deux enfants pour en faire ses esclaves* » (*2 Rois* 4:1).
+[[Le-mari-mort-de-la-veuve-aux-jarres|Un homme]] est mort en laissant une dette. [[La-veuve-aux-jarres-d-huile|Sa veuve]] dit à [[ʾElishaʿ|ʾĔlīshāʿ]] : « *Le créancier est venu prendre* [[Les-deux-fils-de-la-veuve-aux-jarres|mes deux enfants]] *pour en faire ses esclaves* » (*2 Rois* 4:1).
 
 C'est tout ce qu'on sait de lui. Il ne parle pas et ne paraît pas dans la scène. Le texte ne dit pas combien on lui doit. [[ʾElishaʿ|ʾĔlīshāʿ]] ne discute pas la dette. Quand l'huile a rempli les jarres, il dit à la femme : « *Va, vends l'huile, paie ta dette* » (*2 Rois* 4:7).
 

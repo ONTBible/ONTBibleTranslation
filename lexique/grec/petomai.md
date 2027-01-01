@@ -10,7 +10,7 @@ Des ailes s'ouvrent et l'on quitte le sol : (*petomai* / πέτομαι), voler.
 
 Un des quatre vivants autour du trône est « *semblable à un aigle* petomenō » (*Apocalypse* 4:7). Plus loin, un aigle passe « petomenou *au milieu du ciel* » et crie trois fois malheur (*Apocalypse* 8:13). Un **malʾākh** y vole lui aussi, porteur d'une bonne nouvelle *aiōnios* (*Apocalypse* 14:6).
 
-La seule à voler sans être faite pour cela est une femme que le dragon poursuit. On lui donne « *les deux ailes du grand aigle, afin qu'elle* petētai *vers le désert, vers son lieu* » (*Apocalypse* 12:14).
+La seule à voler sans être faite pour cela est [[La-femme-vetue-du-soleil|une femme]] que le dragon poursuit. On lui donne « *les deux ailes du grand aigle, afin qu'elle* petētai *vers le désert, vers son lieu* » (*Apocalypse* 12:14).
 
 La Septante, la traduction grecque de la Bible hébraïque, n'offre que cinq emplois comparés. Trois rendent *ʿūf*, « voler ». C'est peu.
 

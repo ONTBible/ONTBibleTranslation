@@ -8,7 +8,7 @@
 
 On a commencé quelque chose de bon, et l'on se relâche. On laisse traîner, on laisse tomber. Un auteur grec emploie (*enkakeō* / ἐγκακέω) pour des gens qui ont négligé, par leur faute, de faire un envoi.
 
-Le Nouveau Testament l'écrit six fois, et ==chaque fois pour le nier==. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte l'histoire d'une veuve et d'un juge pour dire « *qu'il leur faut toujours prier et ne pas* enkakein » (*Luc* 18:1). La veuve, dans l'histoire, continue de venir.
+Le Nouveau Testament l'écrit six fois, et ==chaque fois pour le nier==. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte l'histoire d'[[La-veuve-qui-insiste|une veuve]] et d'[[Le-juge-sans-crainte|un juge]] pour dire « *qu'il leur faut toujours prier et ne pas* enkakein » (*Luc* 18:1). La veuve, dans l'histoire, continue de venir.
 
 « Perdre courage », la traduction habituelle, parle surtout d'un sentiment. Le verbe regarde aussi ce que l'on fait, ou ce que l'on ne fait plus. La lettre aux Galates le met à côté du travail des champs : « *En faisant le bien,* n'enkakōmen *pas, car au moment voulu nous moissonnerons, si nous ne nous relâchons pas* » (*Galates* 6:9).
 

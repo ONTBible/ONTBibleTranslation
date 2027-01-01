@@ -8,7 +8,7 @@
 
 ### Puisque
 
-Un roi rappelle à son serviteur ce qu'il a fait pour lui : « *toute cette dette, je te l'ai remise,* epei *tu m'avais supplié* » (*Matthieu* 18:32). (*epei* / ἐπεί) donne ici une raison que l'autre connaît déjà. « Puisque » le rend bien.
+[[Le-roi-qui-regle-ses-comptes|Un roi]] rappelle à [[Le-serviteur-sans-pitie|son serviteur]] ce qu'il a fait pour lui : « *toute cette dette, je te l'ai remise,* epei *tu m'avais supplié* » (*Matthieu* 18:32). (*epei* / ἐπεί) donne ici une raison que l'autre connaît déjà. « Puisque » le rend bien.
 
 [[Miryam-mère-de-Yeshuaʿ|Miřyām]] demande au **malʾākh** : « *Comment cela se fera-t-il,* epei *je ne connais pas* d'**ʾīsh** *?* » (*Luc* 1:34). Ailleurs, le mot explique une méprise : certains se trompent sur une parole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « epei [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] *avait la bourse* » (*Jean* 13:29).
 

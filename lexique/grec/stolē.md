@@ -12,7 +12,7 @@
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend 37 fois sur 53 (*bègèd* / בֶּגֶד | *stolē* / στολή), le mot hébreu courant pour un vêtement.
 
-Ici, le vêtement dit le rang. Des scribes « *aiment se promener en* stolais » et être salués sur les places (*Marc* 12:38). Pour le fils revenu, le père commande : « *Vite, apportez une* stolēn, *la première, et habillez-le* » (*Luc* 15:22).
+Ici, le vêtement dit le rang. Des scribes « *aiment se promener en* stolais » et être salués sur les places (*Marc* 12:38). Pour [[Le-fils-qui-part-au-loin|le fils revenu]], [[Le-pere-des-deux-fils|le père]] commande : « *Vite, apportez une* stolēn, *la première, et habillez-le* » (*Luc* 15:22).
 
 Cinq emplois sur neuf sont dans l'*Apocalypse*, où les *stolai* sont blanches, ou bien lavées. Une foule que personne ne peut compter les porte. Ces gens les ont blanchies « *dans le sang de l'agneau* » (*Apocalypse* 7:14).
 

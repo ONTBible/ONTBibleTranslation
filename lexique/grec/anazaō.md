@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un père voit revenir son fils, parti au loin et ruiné. Il fait tuer le veau gras et dit pourquoi : « *Mon fils que voici était mort, et il a repris vie ; il était perdu, et il a été retrouvé* » (*Luc* 15:24). Le verbe (*anazaō* / ἀναζάω) est clair : *ana*, « de nouveau », et *zaō*, « vivre ». Le garçon n'avait pas cessé de respirer. C'est pour la maison qu'il était mort.
+[[Le-pere-des-deux-fils|Un père]] voit revenir [[Le-fils-qui-part-au-loin|son fils]], parti au loin et ruiné. Il fait tuer le veau gras et dit pourquoi : « *Mon fils que voici était mort, et il a repris vie ; il était perdu, et il a été retrouvé* » (*Luc* 15:24). Le verbe (*anazaō* / ἀναζάω) est clair : *ana*, « de nouveau », et *zaō*, « vivre ». Le garçon n'avait pas cessé de respirer. C'est pour la maison qu'il était mort.
 
 L'autre emploi est plus sombre. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Moi, je vivais sans loi autrefois. Mais le commandement est venu, et la* **ḥattāʾth** *a repris vie* » (*Romains* 7:9). La **ḥattāʾth**, le manquement, était dite morte juste avant, tant qu'il n'y avait pas de loi. La phrase suivante donne la conséquence : « *et moi, je suis mort* ». ==L'un se relève, l'autre tombe.== Qui est ce « moi » ? Lui seul, ou tout homme devant le commandement : on en discute.
 

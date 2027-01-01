@@ -12,7 +12,7 @@
 
 Une veuve pauvre met deux petites pièces dans le tronc du Temple. Les autres ont donné de leur surplus. Elle, « *de son manque, a mis tout ce qu'elle avait, son* bion *tout entier* » (*Marc* 12:44). Le (*bios* / βίος), c'est à la fois la vie et de quoi vivre.
 
-Le français a gardé ce double sens dans « gagner sa vie ». Un père partage entre ses deux fils « *le* bion » (*Luc* 15:12) : il s'agit de ses biens. Une femme malade depuis douze ans avait dépensé « *tout son* bion » en médecins (*Luc* 8:43).
+Le français a gardé ce double sens dans « gagner sa vie ». [[Le-pere-des-deux-fils|Un père]] partage entre ses deux fils « *le* bion » (*Luc* 15:12) : il s'agit de ses biens. Une femme malade depuis douze ans avait dépensé « *tout son* bion » en médecins (*Luc* 8:43).
 
 ### Ce n'est pas *zōē*
 

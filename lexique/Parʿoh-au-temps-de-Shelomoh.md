@@ -34,7 +34,7 @@ Un jour, [[Hadad-adversaire-de-Shelomoh|Hădad]] apprend que [[Dawid|Dāwid]] es
 
 Le même titre sert chaque fois, et le texte ne dit pas s'il s'agit toujours du même homme. L'enfant réfugié et le mariage de [[Shelomoh|Shəlomoh]] sont séparés de bien des années. Deux rois ont pu se suivre.
 
-Le *Cantique* parle aussi des chars de Pařʿoh. Un homme compare celle qu'il aime à une jument qui les tire (*Cantique* 1:9). C'est là une image de beauté, et non un roi précis.
+Le *Cantique* parle aussi des chars de Pařʿoh. [[Le-bien-aime-du-Cantique|Un homme]] compare [[La-Shulammit|celle qu'il aime]] à une jument qui les tire (*Cantique* 1:9). C'est là une image de beauté, et non un roi précis.
 
 ## Voir aussi
 

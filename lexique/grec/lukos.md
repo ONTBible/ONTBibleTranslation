@@ -11,7 +11,7 @@
 
 Le (*lukos* / λύκος), c'est le loup, celui des bergers et des proverbes. « Vivre une vie de loup », chez les Grecs, c'était vivre de rapine.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envoie ses disciples « *comme des agneaux au milieu de* lukōn » (*Luc* 10:3) : ==ce sont les agneaux qui vont vers les loups.== Il parle aussi du salarié qui garde des brebis qui ne sont pas à lui : « *il voit le* lukon *venir, laisse les brebis et s'enfuit* » (*Jean* 10:12).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envoie ses disciples « *comme des agneaux au milieu de* lukōn » (*Luc* 10:3) : ==ce sont les agneaux qui vont vers les loups.== Il parle aussi du [[Le-mercenaire-qui-fuit-le-loup|salarié]] qui garde des brebis qui ne sont pas à lui : « *il voit le* lukon *venir, laisse les brebis et s'enfuit* » (*Jean* 10:12).
 
 ### Des loups à deux pieds
 

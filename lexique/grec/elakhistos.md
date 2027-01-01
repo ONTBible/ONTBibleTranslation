@@ -13,7 +13,7 @@
 
 Un grand bateau, poussé par des vents violents, est dirigé « *par un* elakhistou *gouvernail* » (*Jacques* 3:4). Le mot (*elakhistos* / ἐλάχιστος) est un superlatif : ==le plus petit, le moindre==. À cette époque, il veut souvent dire simplement « tout petit ».
 
-Il mesure une taille, une quantité, un rang. Le serviteur qui a été digne de confiance « *en* elakhistō » reçoit dix villes (*Luc* 19:17). Être jugé par les Corinthiens, pour [[Shaʾul-de-Tarsos|Shāʾūl]], revient à un *elakhiston*, à très peu de chose (*1 Corinthiens* 4:3).
+Il mesure une taille, une quantité, un rang. [[Le-serviteur-aux-dix-mines|Le serviteur]] qui a été digne de confiance « *en* elakhistō » reçoit dix villes (*Luc* 19:17). Être jugé par les Corinthiens, pour [[Shaʾul-de-Tarsos|Shāʾūl]], revient à un *elakhiston*, à très peu de chose (*1 Corinthiens* 4:3).
 
 ### Les petits qui comptent
 

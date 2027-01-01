@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un serviteur rentre des champs. Son maître ne lui dit pas de se mettre à table, mais : « *Prépare de quoi* deipnēsō, *mets ta ceinture et sers-moi* » (*Luc* 17:8). Le verbe (*deipneō* / δειπνέω) veut dire prendre le *deipnon*, le repas principal de la journée. Le serviteur mangera après.
+[[Le-serviteur-revenu-des-champs|Un serviteur]] rentre des champs. Son maître ne lui dit pas de se mettre à table, mais : « *Prépare de quoi* deipnēsō, *mets ta ceinture et sers-moi* » (*Luc* 17:8). Le verbe (*deipneō* / δειπνέω) veut dire prendre le *deipnon*, le repas principal de la journée. Le serviteur mangera après.
 
 L'*Apocalypse* change les places. Celui qui parle se tient à la porte et frappe. Si on lui ouvre, « *j'entrerai chez lui et je* deipnēsō *avec lui, et lui avec moi* » (*Apocalypse* 3:20). ==La phrase est dite dans les deux sens.==
 

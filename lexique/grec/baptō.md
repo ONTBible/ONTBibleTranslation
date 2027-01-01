@@ -8,7 +8,7 @@
 
 Un forgeron plonge une hache brûlante dans l'eau froide : c'est l'un des emplois grecs de (*baptō* / βάπτω). ==L'objet entre dans un liquide, puis il en ressort marqué.== Le fer en sort durci, l'étoffe en sort teinte : le verbe veut dire aussi « teindre ».
 
-Pendant un repas, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] désigne celui qui va le livrer : « *C'est celui pour qui moi je* bapsō *le morceau, et à qui je le donnerai* » (*Jean* 13:26). Dans une parabole, un riche qui souffre dans la flamme ne demande que le bout d'un doigt trempé dans l'eau, pour se rafraîchir la langue (*Luc* 16:24).
+Pendant un repas, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] désigne celui qui va le livrer : « *C'est celui pour qui moi je* bapsō *le morceau, et à qui je le donnerai* » (*Jean* 13:26). Dans une parabole, [[Le-riche-a-la-porte-d-ʾElʿazar|un riche]] qui souffre dans la flamme ne demande que le bout d'un doigt trempé dans l'eau, pour se rafraîchir la langue (*Luc* 16:24).
 
 Le cavalier de l'*Apocalypse* porte un manteau « bebammenon *de sang* » (*Apocalypse* 19:13). Trempé, ou teint : le verbe permet les deux. D'autres manuscrits ont ici un verbe qui dit « aspergé ».
 

@@ -30,7 +30,7 @@ Puis la foule est telle qu'on ne peut plus entrer : quatre hommes ouvrent le toi
 
 Et c'est à ce village, le plus favorisé, que la parole la plus dure est adressée : « et toi, Kəfař-Naḥūm, seras-tu élevée jusqu'aux **shāmayim** ? ==Tu descendras jusqu'au *Hadēs*.== » Et le verset continue : si les actes de puissance faits chez elle l'avaient été à [[Sedom|Sədom]], ==[[Sedom|Sədom]] serait encore debout== (*Matthieu* 11:23).
 
-La phrase n'est pas neuve. C'est celle qu'[[Yeshaʿyahu|YəshaʿYāhū]] adresse au roi de [[Bāvèl]] qui disait « je monterai aux **shāmayim** » : « ==c'est au **Shəʾōl** que tu descends== » (*Ésaïe* 14:13-15). Le grec des Bəsōřōth écrit *Hadēs*, le mot par lequel la Septante rend **Shəʾōl**. Les Bəsōřōth ne nomment pas le roi : ==elles reprennent seulement son verdict==.
+La phrase n'est pas neuve. C'est celle qu'[[Yeshaʿyahu|YəshaʿYāhū]] adresse [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|au roi]] de [[Bāvèl]] qui disait « je monterai aux **shāmayim** » : « ==c'est au **Shəʾōl** que tu descends== » (*Ésaïe* 14:13-15). Le grec des Bəsōřōth écrit *Hadēs*, le mot par lequel la Septante rend **Shəʾōl**. Les Bəsōřōth ne nomment pas le roi : ==elles reprennent seulement son verdict==.
 
 ### Le long discours sur le pain
 

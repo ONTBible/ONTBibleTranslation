@@ -12,9 +12,9 @@
 
 Autour d'une vigne, il faut quelque chose qui arrête : une haie, une palissade, un mur. Le grec dit (*fragmos* / φραγμός) pour tout cela, et même pour le garde-fou d'un pont. Le mot vient de *frassō*, boucher, fermer. Il dit ce que l'obstacle fait, sans dire de quoi il est bâti.
 
-Un homme « *planta une vigne, l'entoura d'un* fragmos, *y creusa un pressoir et bâtit une tour* » (*Matthieu* 21:33). La parabole reprend le chant de la vigne d'*Ésaïe* 5, où la Septante emploie déjà ce mot. Là, le maître de la vigne annonce qu'il en ôtera la haie (*Ésaïe* 5:5).
+[[Le-maitre-de-la-vigne-louee|Un homme]] « *planta une vigne, l'entoura d'un* fragmos, *y creusa un pressoir et bâtit une tour* » (*Matthieu* 21:33). La parabole reprend le chant de la vigne d'*Ésaïe* 5, où la Septante emploie déjà ce mot. Là, le maître de la vigne annonce qu'il en ôtera la haie (*Ésaïe* 5:5).
 
-Dans une autre parabole, un serviteur doit chercher des invités « *vers les chemins et les* fragmoi » (*Luc* 14:23). Il avait déjà fait les rues de la ville.
+Dans une autre parabole, [[Le-serviteur-du-grand-repas|un serviteur]] doit chercher des invités « *vers les chemins et les* fragmoi » (*Luc* 14:23). Il avait déjà fait les rues de la ville.
 
 La lettre aux Éphésiens en fait une image. L'Oint a fait des deux un seul, il a défait « *le mur du milieu, celui du* fragmos » (*Éphésiens* 2:14). ==La clôture y sépare des gens.==
 

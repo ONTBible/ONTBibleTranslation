@@ -12,7 +12,7 @@
 
 Un voleur ne force pas toujours la porte : il peut percer le mur. (*Diorussō* / διορύσσω) veut dire « creuser à travers », de *dia*, « à travers », et *orussō*, « creuser ». Les Grecs le disent d'un fossé, et d'un mur que l'on troue pour cambrioler.
 
-Les quatre emplois du Nouveau Testament parlent de voleurs. N'amassez pas de trésors sur la terre, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *là où des voleurs* diorussousin *et volent* » (*Matthieu* 6:19). Dans le **shāmayim**, au verset suivant, ils ne percent pas. Ailleurs, un maître de maison qui saurait l'heure du voleur « *n'aurait pas laissé sa maison* diorukhthēnai » (*Luc* 12:39), se faire percer.
+Les quatre emplois du Nouveau Testament parlent de voleurs. N'amassez pas de trésors sur la terre, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *là où des voleurs* diorussousin *et volent* » (*Matthieu* 6:19). Dans le **shāmayim**, au verset suivant, ils ne percent pas. Ailleurs, [[Le-maitre-de-maison-et-le-voleur|un maître de maison]] qui saurait l'heure du voleur « *n'aurait pas laissé sa maison* diorukhthēnai » (*Luc* 12:39), se faire percer.
 
 « Entrer par effraction » garde l'idée et perd le trou. *Job* 24:16 parle déjà de celui qui perce des maisons dans les ténèbres.
 

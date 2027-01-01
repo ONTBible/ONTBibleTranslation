@@ -10,7 +10,7 @@
 
 ### Renvoyer
 
-Un maître envoie un serviteur chercher sa part de la récolte. Les vignerons le battent et l'« exapesteilan *les mains vides* » (*Luc* 20:10). Dans ce verset, le maître « envoie », *apostellō* ; les vignerons, eux, renvoient : (*exapostellō* / ἐξαποστέλλω), avec *ex*, « hors de », en plus.
+[[Le-maitre-de-la-vigne-louee|Un maître]] envoie [[Le-premier-serviteur-envoye-aux-vignerons|un serviteur]] chercher sa part de la récolte. Les vignerons le battent et l'« exapesteilan *les mains vides* » (*Luc* 20:10). Dans ce verset, le maître « envoie », *apostellō* ; les vignerons, eux, renvoient : (*exapostellō* / ἐξαποστέλλω), avec *ex*, « hors de », en plus.
 
 Les Grecs le disent d'un prisonnier qu'on relâche, d'une femme qu'on répudie, d'un ambassadeur qu'on fait partir. Un chant de *Luc* dit d'**ʾĔlohīm** : « *les riches, il les* exapesteilen *vides* » (*Luc* 1:53).
 

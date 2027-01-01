@@ -14,7 +14,7 @@ Le (*trakhēlos* / τράχηλος) est le cou tout entier, avec la gorge. On y
 
 Trois versets y attachent une meule. Pour qui fait tomber un de ces petits, mieux vaudrait « *qu'une meule d'âne soit pendue à son* trakhēlon » (*Matthieu* 18:6). [[Kefaʾ|Kéfāʾ]] refuse qu'on pose sur celui des disciples un joug que « *ni nos pères ni nous* » n'avons pu porter (*Actes* 15:10). [[Priskilla|Priska]] et [[Akulas]], eux, ont risqué le leur pour [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romains* 16:4).
 
-Le père qui voit revenir son fils « *courut, se jeta sur son* trakhēlon *et l'embrassa* » (*Luc* 15:20). [[ʿEsaw|ʿÉsāw]] avait fait ces gestes pour son frère [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] : il court, tombe sur son cou et l'embrasse (*Genèse* 33:4).
+[[Le-pere-des-deux-fils|Le père]] qui voit revenir [[Le-fils-qui-part-au-loin|son fils]] « *courut, se jeta sur son* trakhēlon *et l'embrassa* » (*Luc* 15:20). [[ʿEsaw|ʿÉsāw]] avait fait ces gestes pour son frère [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] : il court, tombe sur son cou et l'embrasse (*Genèse* 33:4).
 
 L'hébreu y dit (*tsawwāʾř* / צַוָּאר | *trakhēlos* / τράχηλος). Dans la Septante, la traduction grecque de la Bible hébraïque, c'est le cas de 19 emplois sur 31. Huit autres rendent *ʿořèf*, le cou que l'on raidit (*Deutéronome* 10:16).
 

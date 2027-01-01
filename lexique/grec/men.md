@@ -16,7 +16,7 @@
 
 ### Partager une foule
 
-Le couple sert à répartir. Sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], les avis se divisent : « *les uns,* men, *disaient : Il est bon. D'autres disaient : Non, il égare la foule* » (*Jean* 7:12). À [[Korinthos]], chacun se range derrière un nom : « *Moi,* men, *je suis à* [[Shaʾul-de-Tarsos|Shāʾūl]] ; *moi, à* [[Apollos|Apollōs]] ; *moi, à* [[Kefaʾ|Kéfāʾ]] ; *moi, à l'Oint* » (*1 Corinthiens* 1:12). Le premier porte *men*, tous les suivants portent *de*. Dans la parabole du semeur, le grain rend « *l'un,* men, *cent, l'autre soixante, l'autre trente* » (*Matthieu* 13:8).
+Le couple sert à répartir. Sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], les avis se divisent : « *les uns,* men, *disaient : Il est bon. D'autres disaient : Non, il égare la foule* » (*Jean* 7:12). À [[Korinthos]], chacun se range derrière un nom : « *Moi,* men, *je suis à* [[Shaʾul-de-Tarsos|Shāʾūl]] ; *moi, à* [[Apollos|Apollōs]] ; *moi, à* [[Kefaʾ|Kéfāʾ]] ; *moi, à l'Oint* » (*1 Corinthiens* 1:12). Le premier porte *men*, tous les suivants portent *de*. Dans la parabole du [[Le-semeur|semeur]], le grain rend « *l'un,* men, *cent, l'autre soixante, l'autre trente* » (*Matthieu* 13:8).
 
 ### Quand la suite ne vient pas
 

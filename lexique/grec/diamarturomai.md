@@ -17,7 +17,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 22 emplois sur 
 
 ### Avertir
 
-Un riche, dans les tourments, pense à ses cinq frères. Il demande qu'on aille les trouver « *pour qu'il les* diamarturētai, *afin qu'ils ne viennent pas, eux aussi, dans ce lieu de tourment* » (*Luc* 16:28).
+[[Le-riche-a-la-porte-d-ʾElʿazar|Un riche]], dans les tourments, pense à ses cinq frères. Il demande qu'on aille les trouver « *pour qu'il les* diamarturētai, *afin qu'ils ne viennent pas, eux aussi, dans ce lieu de tourment* » (*Luc* 16:28).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] reçoit à son tour l'avertissement : de ville en ville, la **Řūaḥ ha-Qodèsh** *diamarturetai* que des liens l'attendent (*Actes* 20:23).
 

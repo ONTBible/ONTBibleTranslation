@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un maître envoie chercher sa part du fruit de la vigne. Le premier esclave est battu. Le deuxième est battu et humilié. Le troisième, les vignerons le blessent et le jettent dehors. C'est là que paraît (*traumatizō* / τραυματίζω) : « *eux*, traumatisantes *celui-là aussi, le jetèrent dehors* » (*Luc* 20:12). De l'un à l'autre, le mal fait au corps s'aggrave.
+[[Le-maitre-de-la-vigne-louee|Un maître]] envoie chercher sa part du fruit de la vigne. [[Le-premier-serviteur-envoye-aux-vignerons|Le premier esclave]] est battu. [[Le-deuxieme-serviteur-envoye-aux-vignerons|Le deuxième]] est battu et humilié. [[Le-troisieme-serviteur-envoye-aux-vignerons|Le troisième]], les vignerons le blessent et le jettent dehors. C'est là que paraît (*traumatizō* / τραυματίζω) : « *eux*, traumatisantes *celui-là aussi, le jetèrent dehors* » (*Luc* 20:12). De l'un à l'autre, le mal fait au corps s'aggrave.
 
 Le verbe est tiré de *trauma*, la plaie : il dit qu'on en ouvre une. Il ne revient qu'une fois ailleurs, à la fin d'une bagarre. Les sept fils de [[Skeuas]] ont voulu chasser une **řūaḥ** mauvaise au nom de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. L'homme en qui elle se trouve bondit sur eux et les maîtrise, « *au point qu'ils s'enfuirent de cette maison nus et* tetraumatismenous » (*Actes* 19:16).
 

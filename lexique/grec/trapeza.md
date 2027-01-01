@@ -20,7 +20,7 @@ L'hébreu dessous est presque toujours le même. Dans la Septante, la traduction
 
 ### La table de l'argent
 
-Le changeur aussi travaille sur une table. Au Temple, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répandit la monnaie des changeurs et « *renversa les* trapezas » (*Jean* 2:15). De là, *trapeza* veut dire « banque ». Un maître reproche à son serviteur : « *pourquoi n'as-tu pas mis mon argent à la* trapezan *?* » (*Luc* 19:23).
+Le changeur aussi travaille sur une table. Au Temple, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répandit la monnaie des changeurs et « *renversa les* trapezas » (*Jean* 2:15). De là, *trapeza* veut dire « banque ». [[L-homme-bien-ne-qui-va-chercher-un-royaume|Un maître]] reproche à [[Le-serviteur-a-la-mine-dans-un-linge|son serviteur]] : « *pourquoi n'as-tu pas mis mon argent à la* trapezan *?* » (*Luc* 19:23).
 
 Quand les Douze refusent de laisser le **dāvāř** d'**ʾĔlohīm** pour « *servir aux* trapezais » (*Actes* 6:2), on pense aux repas des veuves. Certains y ont vu les comptes.
 

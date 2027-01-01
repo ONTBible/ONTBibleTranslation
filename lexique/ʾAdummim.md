@@ -19,7 +19,7 @@ La route qui va de [[Yeriḥo|Yəřīḥō]] à [[Yerushalayim|Yəřūshālayim]
 
 Le texte s'en sert comme d'une borne. La limite entre [[Yehudah|Yəhūdāh]] et [[Binyamin|Binyāmin]] passe devant elle, près de la pierre de [[Bohan|Bohan]] (*Josué* 15:6-7 ; 18:17).
 
-Au quatrième siècle, on y montrait un village vide, avec une garnison pour protéger les voyageurs. On expliquait alors le nom par le sang des voyageurs attaqués, qui y coulait si souvent. C'est entre ces deux villes que se passe l'histoire de l'homme laissé à demi mort au bord de la route (*Luc* 10:30).
+Au quatrième siècle, on y montrait un village vide, avec une garnison pour protéger les voyageurs. On expliquait alors le nom par le sang des voyageurs attaqués, qui y coulait si souvent. C'est entre ces deux villes que se passe l'histoire de [[L-homme-blesse-sur-la-route-de-Yeriḥo|l'homme laissé à demi mort]] au bord de la route (*Luc* 10:30).
 
 ## Voir aussi
 

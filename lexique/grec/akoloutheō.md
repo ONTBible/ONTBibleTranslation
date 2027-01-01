@@ -29,7 +29,7 @@ L'un de ces cinq emplois ressemble fort à la scène des filets. [[ʾElishaʿ|ʾ
 
 ### Ce qui suit sans jambes
 
-Le verbe vaut aussi pour ce qui n'a pas de pas. Le cavalier nommé Mort avance, « *et le* **shəʾōl** *le suivait* » (*Apocalypse* 6:8). Ceux qui meurent se reposent de leurs peines, « *car leurs œuvres les suivent* » (*Apocalypse* 14:13). [[Shaʾul-de-Tarsos|Shāʾūl]] parle même d'un rocher « *qui suivait* » le peuple au désert et lui donnait à boire (*1 Corinthiens* 10:4).
+Le verbe vaut aussi pour ce qui n'a pas de pas. [[Le-cavalier-au-cheval-verdatre|Le cavalier nommé Mort]] avance, « *et le* **shəʾōl** *le suivait* » (*Apocalypse* 6:8). Ceux qui meurent se reposent de leurs peines, « *car leurs œuvres les suivent* » (*Apocalypse* 14:13). [[Shaʾul-de-Tarsos|Shāʾūl]] parle même d'un rocher « *qui suivait* » le peuple au désert et lui donnait à boire (*1 Corinthiens* 10:4).
 
 ## D'où nous le savons
 

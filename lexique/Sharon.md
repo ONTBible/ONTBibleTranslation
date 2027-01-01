@@ -20,7 +20,7 @@ C'est un pays de troupeaux. [[Dawid|Dāwid]] y fait paître ses bœufs, et il le
 
 ## Une fleur
 
-Dans le *Cantique*, la jeune femme dit : « *Je suis une fleur du Shāřōn, un lis des vallées* » (*Cantique* 2:1). Le mot hébreu est *ḥăvatstsèlèth*. Nos Bibles ont souvent mis « rose ». C'est plutôt une fleur à bulbe, peut-être le narcisse, qui couvre la plaine à la saison.
+Dans le *Cantique*, [[La-Shulammit|la jeune femme]] dit : « *Je suis une fleur du Shāřōn, un lis des vallées* » (*Cantique* 2:1). Le mot hébreu est *ḥăvatstsèlèth*. Nos Bibles ont souvent mis « rose ». C'est plutôt une fleur à bulbe, peut-être le narcisse, qui couvre la plaine à la saison.
 
 ## Quand la plaine change
 

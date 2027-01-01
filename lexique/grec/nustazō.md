@@ -11,7 +11,7 @@
 
 La tête penche, se relève, penche encore. Le verbe (*nustazō* / νυστάζω) dit ==ce moment où l'on s'assoupit==, avant le sommeil.
 
-Dix jeunes filles attendent un marié qui tarde. Matthieu distingue les deux temps : « *elles* enustaxan *toutes, et elles dormaient* » (*Matthieu* 25:5). Toutes : celles qui ont pris de l'huile comme les autres.
+Dix jeunes filles attendent [[L-epoux-des-dix-jeunes-filles|un marié]] qui tarde. Matthieu distingue les deux temps : « *elles* enustaxan *toutes, et elles dormaient* » (*Matthieu* 25:5). Toutes : celles qui ont pris de l'huile comme les autres.
 
 L'autre emploi est une menace. Des hommes trompent les croyants par des paroles inventées, et « *leur perte ne* nustazei *pas* » (*2 Pierre* 2:3).
 

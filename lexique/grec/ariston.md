@@ -14,7 +14,7 @@ C'est le premier repas, pris de bonne heure. Le nom (*ariston* / ἄριστον
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le distingue du repas du soir quand il parle à celui qui l'a invité : « *Quand tu fais un* ariston *ou un dîner, n'appelle pas tes amis* […] » (*Luc* 14:12). Ils pourraient rendre l'invitation. Il lui dit d'appeler plutôt les pauvres.
 
-Un repas de ce nom peut être somptueux. Dans une parabole, un roi fait dire aux invités de la noce : « *Voici, j'ai préparé mon* ariston ; *mes taureaux et mes bêtes grasses sont tués, tout est prêt* » (*Matthieu* 22:4). C'est que, dans le grec tardif, le mot vaut aussi pour le grand repas, que l'on appelait jusque-là *deipnon*.
+Un repas de ce nom peut être somptueux. Dans une parabole, [[Le-roi-des-noces|un roi]] fait dire aux invités de la noce : « *Voici, j'ai préparé mon* ariston ; *mes taureaux et mes bêtes grasses sont tués, tout est prêt* » (*Matthieu* 22:4). C'est que, dans le grec tardif, le mot vaut aussi pour le grand repas, que l'on appelait jusque-là *deipnon*.
 
 ## D'où nous le savons
 

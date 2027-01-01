@@ -11,7 +11,7 @@
 
 ### Ce qu'on doit à celui qui travaille
 
-Le soir vient. Le maître de la vigne dit à son intendant : « *Appelle les ouvriers et remets-leur le* misthon » (*Matthieu* 20:8). Le (*misthos* / μισθός), c'est la paie. En Grèce, le mot vaut pour l'ouvrier, pour le médecin, pour le juré, et pour le prix d'un âne ou d'un bateau qu'on loue.
+Le soir vient. [[Le-maitre-de-la-vigne-aux-ouvriers|Le maître de la vigne]] dit à [[L-intendant-de-la-vigne|son intendant]] : « *Appelle les ouvriers et remets-leur le* misthon » (*Matthieu* 20:8). Le (*misthos* / μισθός), c'est la paie. En Grèce, le mot vaut pour l'ouvrier, pour le médecin, pour le juré, et pour le prix d'un âne ou d'un bateau qu'on loue.
 
 La Septante, la traduction grecque de la Bible hébraïque, le met sous un hébreu tout aussi concret : (*sākhāř* / שָׂכָר | *misthos* / μισθός), le salaire, 21 emplois comparés sur 28.
 

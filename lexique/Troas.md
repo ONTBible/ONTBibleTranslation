@@ -15,7 +15,7 @@
 
 Trōas est un port, sur la côte occidentale de l'Asie Mineure, la Turquie d'aujourd'hui. En face, de l'autre côté de la mer, commence la [[Makedonia]].
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] y arrive sans savoir où aller ensuite. La nuit, il voit un homme de [[Makedonia]], debout, qui le supplie : « *Passe en [[Makedonia]], viens à notre secours* » (*Actes* 16:9). Ils prennent aussitôt un bateau.
+[[Shaʾul-de-Tarsos|Shāʾūl]] y arrive sans savoir où aller ensuite. La nuit, il voit [[Le-Makedon-vu-en-vision|un homme]] de [[Makedonia]], debout, qui le supplie : « *Passe en [[Makedonia]], viens à notre secours* » (*Actes* 16:9). Ils prennent aussitôt un bateau.
 
 ## La fenêtre du troisième étage
 

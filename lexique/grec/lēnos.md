@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un homme plante une vigne, l'entoure d'une clôture, « *et y creusa une* lēnon » (*Matthieu* 21:33). La (*lēnos* / ληνός) est la cuve où l'on foule le raisin. En grec, c'est d'abord une forme : tout ce qui est creux comme une auge, l'abreuvoir du bétail, le pétrin, même le cercueil.
+[[Le-maitre-de-la-vigne-louee|Un homme]] plante une vigne, l'entoure d'une clôture, « *et y creusa une* lēnon » (*Matthieu* 21:33). La (*lēnos* / ληνός) est la cuve où l'on foule le raisin. En grec, c'est d'abord une forme : tout ce qui est creux comme une auge, l'abreuvoir du bétail, le pétrin, même le cercueil.
 
 La Septante, la traduction grecque de la Bible hébraïque, n'offre que cinq emplois comparés. Quatre fois, l'hébreu a (*yèqèv* / יֶקֶב | *lēnos* / ληνός). C'est peu, mais c'est aussi le mot de la vigne d'*Ésaïe* 5:2, où le vigneron taille un *yèqèv*.
 

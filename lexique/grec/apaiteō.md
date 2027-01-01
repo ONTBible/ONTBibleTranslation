@@ -10,7 +10,7 @@ Demander, c'est *aiteō*. Avec *apo*, qui marque ici le retour, (*apaiteō* / �
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] met les deux verbes dans la même phrase : « *À quiconque te demande, donne ; et à celui qui prend ce qui est à toi, ne* apaitei *pas* » (*Luc* 6:30). Le premier verbe est une simple demande. Le second réclame ce qui est à soi.
 
-L'autre emploi est dans une parabole. Un homme riche vient de se promettre des années de repos. **ʾĔlohīm** lui dit : « *Insensé, cette nuit, ta* **nèfèsh**, *on te l'*apaitousin » (*Luc* 12:20). Le verbe est celui d'un prêt que l'on fait rendre. Le grec dit « ils réclament », sans préciser qui.
+L'autre emploi est dans une parabole. [[Le-riche-aux-greniers|Un homme riche]] vient de se promettre des années de repos. **ʾĔlohīm** lui dit : « *Insensé, cette nuit, ta* **nèfèsh**, *on te l'*apaitousin » (*Luc* 12:20). Le verbe est celui d'un prêt que l'on fait rendre. Le grec dit « ils réclament », sans préciser qui.
 
 La Septante emploie le mot pour les dettes : la septième année, le créancier ne doit pas presser son prochain (*Deutéronome* 15:2).
 

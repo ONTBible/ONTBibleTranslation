@@ -16,9 +16,9 @@ Il peut aussi joindre deux pensées. [[Felix|Fēlix]] renvoie [[Shaʾul-de-Tarso
 
 ### Dans le même mouvement
 
-Le temps peut s'effacer et laisser seulement « ensemble ». Un maître défend d'arracher les ivraies, « *de peur* […] *que vous ne déraciniez* hama *avec elles le blé* » (*Matthieu* 13:29). Devant *sun*, « avec », les deux mots se renforcent : l'Oint est mort « *afin que* […] *nous vivions* hama *avec lui* » (*1 Thessaloniciens* 5:10).
+Le temps peut s'effacer et laisser seulement « ensemble ». [[Le-maitre-du-champ-aux-ivraies|Un maître]] défend d'arracher les ivraies, « *de peur* […] *que vous ne déraciniez* hama *avec elles le blé* » (*Matthieu* 13:29). Devant *sun*, « avec », les deux mots se renforcent : l'Oint est mort « *afin que* […] *nous vivions* hama *avec lui* » (*1 Thessaloniciens* 5:10).
 
-Avec le matin, *hama* donne une heure : un maître de maison sort « hama *au matin* », dès le petit jour, pour embaucher (*Matthieu* 20:1).
+Avec le matin, *hama* donne une heure : [[Le-maitre-de-la-vigne-aux-ouvriers|un maître de maison]] sort « hama *au matin* », dès le petit jour, pour embaucher (*Matthieu* 20:1).
 
 ### L'hébreu dit « ensemble »
 

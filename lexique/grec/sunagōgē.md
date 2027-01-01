@@ -30,7 +30,7 @@ On y lit. À [[Antiokheia-de-Pisidia|Antiokheia de Pisidia]], après la *Tōřā
 
 Le sens premier n'a pas disparu. Quand « *la* sunagōgēs *fut dispersée* », beaucoup suivirent [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] (*Actes* 13:43) : ce sont des gens qui se séparent.
 
-La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] dit « *votre* sunagōgēn » à des disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Un homme à l'anneau d'or y entre, et un pauvre en habit sale (*Jacques* 2:2). Réunion ou salle, les deux se comprennent.
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] dit « *votre* sunagōgēn » à des disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[L-homme-a-l-anneau-d-or|Un homme à l'anneau d'or]] y entre, et [[Le-pauvre-qu-on-laisse-debout|un pauvre]] en habit sale (*Jacques* 2:2). Réunion ou salle, les deux se comprennent.
 
 L'*Apocalypse* s'en sert pour une accusation. Des gens « *se disent* [[Ioudaioi|Yəhūdīm]] *et ne le sont pas* » : elle les nomme « sunagōgē *de* **ha-sātān** » (*Apocalypse* 2:9). Elle vise ceux-là, à [[Smurna]], et non les synagogues en général. La lettre à une autre ville, [[Filadelfeia]], reprend la même expression (*Apocalypse* 3:9).
 

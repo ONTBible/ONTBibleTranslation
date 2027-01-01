@@ -12,7 +12,7 @@ Des bergers écoutent un **malʾākh**, « *et* exaifnēs *il y eut avec le* **
 
 *Eutheōs*, « aussitôt », attache un fait à celui d'avant. *Exaifnēs* le détache. Ainsi la lumière sur la route de [[Dammeseq|Dammèsèq]] : elle enveloppe [[Shaʾul-de-Tarsos|Shāʾūl]] *exaifnēs*, dans le récit (*Actes* 9:3) et quand il raconte lui-même (*Actes* 22:6). Un père dit aussi qu'une **řūaḥ** saisit son fils, et qu'« exaifnēs » on entend crier (*Luc* 9:39) : le grec ne dit pas si c'est la **řūaḥ** ou l'enfant.
 
-Dans la parabole du portier, les serviteurs doivent veiller, car le maître de la maison viendra à une heure inconnue : « *qu'en venant* exaifnēs *il ne vous trouve pas endormis* » (*Marc* 13:36).
+Dans la parabole du [[Le-portier-qui-doit-veiller|portier]], les serviteurs doivent veiller, car [[L-homme-parti-en-voyage|le maître de la maison]] viendra à une heure inconnue : « *qu'en venant* exaifnēs *il ne vous trouve pas endormis* » (*Marc* 13:36).
 
 ## D'où nous le savons
 

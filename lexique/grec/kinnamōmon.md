@@ -12,7 +12,7 @@ Une épice parfumée : (*kinnamōmon* / κιννάμωμον), la cannelle. Un d
 
 La Septante, la traduction grecque de la Bible hébraïque, met *kinnamōmon* dans le jardin du *Cantique* (*Cantique* 4:14).
 
-Dans l'*Apocalypse*, il ouvre la suite d'une longue liste, la cargaison que plus personne n'achète à la grande ville : « *et* kinnamōmon, *et amome, et parfums, et myrrhe* » (*Apocalypse* 18:13). La liste finit par des **nèfèsh** humaines.
+Dans l'*Apocalypse*, il ouvre la suite d'une longue liste, la cargaison que plus personne n'achète à [[La-grande-prostituee|la grande ville]] : « *et* kinnamōmon, *et amome, et parfums, et myrrhe* » (*Apocalypse* 18:13). La liste finit par des **nèfèsh** humaines.
 
 ## D'où nous le savons
 

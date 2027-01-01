@@ -17,7 +17,7 @@ Notre « vision » penche vers ce qui se passe dans la tête. Le grec laisse l
 
 ### Un homme dans la nuit
 
-Les onze autres emplois sont tous dans les *Actes*. La nuit, un homme de [[Makedonia]] se tient devant [[Shaʾul-de-Tarsos|Shāʾūl]] et l'appelle au secours. « *Quand il eut vu* l'horama, *aussitôt nous avons cherché à partir* » (*Actes* 16:10).
+Les onze autres emplois sont tous dans les *Actes*. La nuit, [[Le-Makedon-vu-en-vision|un homme]] de [[Makedonia]] se tient devant [[Shaʾul-de-Tarsos|Shāʾūl]] et l'appelle au secours. « *Quand il eut vu* l'horama, *aussitôt nous avons cherché à partir* » (*Actes* 16:10).
 
 ### L'hébreu derrière
 

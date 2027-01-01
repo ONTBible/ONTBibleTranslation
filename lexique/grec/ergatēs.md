@@ -12,7 +12,7 @@
 
 ### L'homme qu'on embauche
 
-Au petit matin, le maître d'un domaine sort « *embaucher des* ergatas *pour sa vigne* » (*Matthieu* 20:1). L'(*ergatēs* / ἐργάτης) est celui qui travaille de ses bras, et d'abord dans les champs. Le grec appelle aussi *ergatēs* le bœuf de labour. À [[Efesos]], l'orfèvre [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] réunit les artisans, puis « *les* ergatas *de ces métiers-là* » (*Actes* 19:25) : deux groupes, semble-t-il.
+Au petit matin, [[Le-maitre-de-la-vigne-aux-ouvriers|le maître d'un domaine]] sort « *embaucher des* ergatas *pour sa vigne* » (*Matthieu* 20:1). L'(*ergatēs* / ἐργάτης) est celui qui travaille de ses bras, et d'abord dans les champs. Le grec appelle aussi *ergatēs* le bœuf de labour. À [[Efesos]], l'orfèvre [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] réunit les artisans, puis « *les* ergatas *de ces métiers-là* » (*Actes* 19:25) : deux groupes, semble-t-il.
 
 Il vit de sa paie. Quand les riches la retiennent, ce salaire « *crie* », dit la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Jacques* 5:4).
 

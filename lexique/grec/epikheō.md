@@ -10,7 +10,7 @@
 
 Une servante verse l'eau d'une cruche sur des mains tendues ; on remplit une coupe ; on jette la terre sur un mort. Pour chacun de ces gestes, les Grecs ont dit (*epikheō* / ἐπιχέω), « verser sur ».
 
-Dans l'histoire que raconte [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], un homme de [[Shomron|Shoməřōn]] trouve un blessé sur la route. « *S'étant approché, il banda ses blessures,* epikheōn *de l'huile et du vin* » (*Luc* 10:34). Les deux gestes se font ensemble, bander et verser. Puis il hisse l'homme sur sa propre monture.
+Dans l'histoire que raconte [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Le-Samaritain-qui-s-arrete|un homme]] de [[Shomron|Shoməřōn]] trouve [[L-homme-blesse-sur-la-route-de-Yeriḥo|un blessé]] sur la route. « *S'étant approché, il banda ses blessures,* epikheōn *de l'huile et du vin* » (*Luc* 10:34). Les deux gestes se font ensemble, bander et verser. Puis il hisse l'homme sur sa propre monture.
 
 ## D'où nous le savons
 

@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Une femme est en train d'accoucher, et elle crie. C'est la scène de l'Apocalypse : « *elle est enceinte, et elle crie,* ōdinousa *et tourmentée pour enfanter* » (*Apocalypse* 12:2). Le verbe (*ōdinō* / ὠδίνω) dit ce travail douloureux. Les Grecs l'étendent à toute grande peine, et à la pensée qui cherche à naître.
+[[La-femme-vetue-du-soleil|Une femme]] est en train d'accoucher, et elle crie. C'est la scène de l'Apocalypse : « *elle est enceinte, et elle crie,* ōdinousa *et tourmentée pour enfanter* » (*Apocalypse* 12:2). Le verbe (*ōdinō* / ὠδίνω) dit ce travail douloureux. Les Grecs l'étendent à toute grande peine, et à la pensée qui cherche à naître.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] le prend pour lui-même. Il écrit aux gens de [[Galatia]] : « *mes enfants, pour qui de nouveau* j'ōdinō, *jusqu'à ce que l'Oint soit formé en vous* » (*Galates* 4:19). ==Un homme se dit en couches==, et pour la seconde fois.
 

@@ -14,7 +14,7 @@ Une barre de bois tient deux bêtes côte à côte, et elles tirent la même cha
 
 La Septante, la traduction grecque de la Bible hébraïque, connaît les deux objets. Sur 19 emplois comparés, neuf rendent la balance (*moʾzənayim* / מֹאזְנַיִם | *zugos* / ζυγός) et sept le joug (*ʿol* / עֹל | *zugos* / ζυγός). ==Le grec dit d'un seul mot ce que l'hébreu sépare.==
 
-Dans le Nouveau Testament, la balance ne paraît qu'une fois, dans la main du cavalier au cheval noir (*Apocalypse* 6:5). Aussitôt, quelque chose comme une voix annonce le prix du blé et de l'orge.
+Dans le Nouveau Testament, la balance ne paraît qu'une fois, dans la main du [[Le-cavalier-au-cheval-noir|cavalier au cheval noir]] (*Apocalypse* 6:5). Aussitôt, quelque chose comme une voix annonce le prix du blé et de l'orge.
 
 Ailleurs, c'est le joug, posé sur des gens. Les Galates ne doivent pas se laisser reprendre « *sous un* zugō *d'esclavage* » (*Galates* 5:1). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui, appelle ceux qui peinent : « *Prenez mon* zugon *sur vous* » (*Matthieu* 11:29).
 

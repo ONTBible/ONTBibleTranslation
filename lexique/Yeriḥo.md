@@ -29,7 +29,7 @@ Là où il y a une source, des hommes viennent vivre. Au tell es-Sultan, la butt
 
 Le peuple arrive de l'orient, et le [[Yařdén]] se traverse à des gués. En face, il y a Yəřīḥō, ses murs et sa porte, que l'on ferme le soir.
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] y envoie deux hommes en secret (*Josué* 2:1). Ensuite, pendant sept jours, on ne se bat pas : ==on tourne autour de la ville==. Au son du cor, le peuple crie, et la muraille tombe (6:20).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] y envoie [[Les-deux-espions-de-Yeriḥo|deux hommes]] en secret (*Josué* 2:1). Ensuite, pendant sept jours, on ne se bat pas : ==on tourne autour de la ville==. Au son du cor, le peuple crie, et la muraille tombe (6:20).
 
 Personne ne doit rien garder. L'argent et l'or vont au trésor de **YHWH**, le reste est brûlé (6:24). Un homme prend quand même quelque chose et le cache. ==C'est devant la ville suivante, [[ʿAi|ʿĀy]], que tout le peuple le paiera== (7:1-5).
 

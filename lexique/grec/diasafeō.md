@@ -10,9 +10,9 @@
 
 *Safēs*, en grec, c'est ce qui est clair, net. Le verbe (*diasafeō* / διασαφέω) rend la chose claire pour quelqu'un d'autre. Cela peut se faire de deux façons, et *Matthieu* emploie le mot une fois pour chacune.
 
-On éclaire une parole obscure. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a laissé la foule et il est rentré dans la maison. Ses disciples s'approchent : « Diasafēson-*nous la parabole des mauvaises herbes du champ* » (*Matthieu* 13:36). Il reprend alors l'image point par point : le semeur, le champ, la semence.
+On éclaire une parole obscure. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a laissé la foule et il est rentré dans la maison. Ses disciples s'approchent : « Diasafēson-*nous la parabole des mauvaises herbes du champ* » (*Matthieu* 13:36). Il reprend alors l'image point par point : [[Le-maitre-du-champ-aux-ivraies|le semeur]], le champ, la semence.
 
-On expose aussi des faits que l'autre ignore. Un esclave à qui l'on vient de remettre une dette énorme fait jeter en prison un compagnon qui lui devait bien moins. Les autres l'ont vu, ils en sont très attristés, et « *ils vinrent* diesafēsan *à leur seigneur tout ce qui était arrivé* » (*Matthieu* 18:31). Rien n'était obscur, cette fois. Il fallait seulement que quelqu'un le dise en entier.
+On expose aussi des faits que l'autre ignore. [[Le-serviteur-sans-pitie|Un esclave]] à qui l'on vient de remettre une dette énorme fait jeter en prison [[Le-compagnon-qui-doit-cent-deniers|un compagnon]] qui lui devait bien moins. Les autres l'ont vu, ils en sont très attristés, et « *ils vinrent* diesafēsan *à leur seigneur tout ce qui était arrivé* » (*Matthieu* 18:31). Rien n'était obscur, cette fois. Il fallait seulement que quelqu'un le dise en entier.
 
 ## D'où nous le savons
 

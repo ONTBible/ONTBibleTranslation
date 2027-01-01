@@ -11,7 +11,7 @@
 
 ### Il avait tout prévu
 
-Un homme riche a rempli ses greniers. Il se promet des années de repos et de festins. **ʾĔlohīm** lui dit : « Afrōn, *cette nuit même on te redemande ta* **nèfèsh** » (*Luc* 12:20). Il savait compter. Il avait oublié ce qui ne dépendait pas de lui.
+[[Le-riche-aux-greniers|Un homme riche]] a rempli ses greniers. Il se promet des années de repos et de festins. **ʾĔlohīm** lui dit : « Afrōn, *cette nuit même on te redemande ta* **nèfèsh** » (*Luc* 12:20). Il savait compter. Il avait oublié ce qui ne dépendait pas de lui.
 
 C'est l'(*afrōn* / ἄφρων), mot à mot « sans *frēn* », sans ce qui en nous pense et retient. Les Grecs le disaient d'une statue, qui ne sent rien, ou d'un homme hors de lui.
 

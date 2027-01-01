@@ -10,7 +10,7 @@
 
 ### Celui qui est plus loin
 
-Deux hommes sont montés au Temple pour prier. Le percepteur de taxes, dont on vient de parler, est « celui-ci » ; l'autre, nommé avant, est (*ekeinos* / ἐκεῖνος). « *Celui-ci descendit dans sa maison déclaré* **tsaddīq**, *plutôt qu'*ekeinon » (*Luc* 18:14). Le mot vient d'*ekei*, « là-bas ». ==Il montre ce qui est loin de celui qui parle== : dans l'espace, dans le temps, ou seulement dans la phrase.
+Deux hommes sont montés au Temple pour prier. [[Le-collecteur-d-impots-qui-prie-au-Temple|Le percepteur de taxes]], dont on vient de parler, est « celui-ci » ; [[Le-Farisaios-qui-prie-au-Temple|l'autre]], nommé avant, est (*ekeinos* / ἐκεῖνος). « *Celui-ci descendit dans sa maison déclaré* **tsaddīq**, *plutôt qu'*ekeinon » (*Luc* 18:14). Le mot vient d'*ekei*, « là-bas ». ==Il montre ce qui est loin de celui qui parle== : dans l'espace, dans le temps, ou seulement dans la phrase.
 
 ### Ces jours-là
 

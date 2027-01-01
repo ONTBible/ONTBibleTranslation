@@ -11,7 +11,7 @@
 
 La note de l'auberge sera peut-être plus longue que prévu. (*Prosdapanaō* / προσδαπανάω), c'est dépenser en plus de ce qui est déjà payé : *dapanaō*, « dépenser », et *pros*, « en plus ».
 
-Un homme de [[Shomron|Shoməřōn]] a conduit un blessé dans une auberge et l'a soigné. Le lendemain, il donne deux deniers à l'aubergiste : « *Prends soin de lui, et ce que tu* prosdapanēsēs, *moi, quand je reviendrai, je te le rendrai* » (*Luc* 10:35). La somme reste ouverte.
+[[Le-Samaritain-qui-s-arrete|Un homme]] de [[Shomron|Shoməřōn]] a conduit [[L-homme-blesse-sur-la-route-de-Yeriḥo|un blessé]] dans une auberge et l'a soigné. Le lendemain, il donne deux deniers à [[L-aubergiste|l'aubergiste]] : « *Prends soin de lui, et ce que tu* prosdapanēsēs, *moi, quand je reviendrai, je te le rendrai* » (*Luc* 10:35). La somme reste ouverte.
 
 ## D'où nous le savons
 

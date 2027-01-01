@@ -11,7 +11,7 @@
 
 Le grain a levé, la tige est là, et l'épi reste vide. La plante est (*akarpos* / ἄκαρπος) : *a-*, « sans », et *karpos*, « le fruit ».
 
-Dans l'explication du semeur, les épines sont les soucis et les richesses. Ils « *étouffent la parole, et elle devient* akarpos » (*Matthieu* 13:22) : ==elle ne donne rien==. On peut aussi comprendre que c'est l'homme qui reste sans fruit ; la phrase grecque permet les deux.
+Dans l'explication du [[Le-semeur|semeur]], les épines sont les soucis et les richesses. Ils « *étouffent la parole, et elle devient* akarpos » (*Matthieu* 13:22) : ==elle ne donne rien==. On peut aussi comprendre que c'est l'homme qui reste sans fruit ; la phrase grecque permet les deux.
 
 Le Nouveau Testament ne l'emploie qu'en image. Si je prie « *en langue* », écrit [[Shaʾul-de-Tarsos|Shāʾūl]], ma **řūaḥ** prie, mais mon intelligence est *akarpos* (*1 Corinthiens* 14:14). La lettre aux Éphésiens parle des « *œuvres* akarpoi *des ténèbres* » (*Éphésiens* 5:11) : on s'y active, et rien n'en sort. La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] compare des hommes à des arbres d'arrière-saison sans fruit (*Jude* 1:12).
 

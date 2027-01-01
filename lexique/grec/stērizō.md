@@ -13,7 +13,7 @@
 
 Une vigne tient sur son échalas, un toit sur ses colonnes, une pierre dans le sol où on l'a plantée. Appuyer, caler, fixer : c'est (*stērizō* / στηρίζω). On le dit même d'un malade que l'on soutient en le nourrissant.
 
-Ce qui est ainsi fixé ne bouge plus. Dans l'histoire du riche et de [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]], [[ʾAvraham|ʾAvřāhām]] parle d'un grand gouffre qui « a été fixé » entre les deux côtés, et que personne ne traverse (*Luc* 16:26).
+Ce qui est ainsi fixé ne bouge plus. Dans l'histoire du [[Le-riche-a-la-porte-d-ʾElʿazar|riche]] et de [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]], [[ʾAvraham|ʾAvřāhām]] parle d'un grand gouffre qui « a été fixé » entre les deux côtés, et que personne ne traverse (*Luc* 16:26).
 
 ### Poser sa face
 

@@ -11,7 +11,7 @@
 
 Celui qui tient l'auberge porte le même nom que sa maison : (*pandokheus* / πανδοχεύς), « celui qui reçoit tout le monde ». Certains Grecs ont même appelé ainsi le nombre dix, parce qu'il contient tout.
 
-Dans le récit, le blessé vient d'arriver à l'auberge. Le lendemain, l'homme de [[Shomron|Shoməřōn]] sort deux deniers et les donne au *pandokheus* : « *Prends soin de lui, et ce que tu dépenseras en plus, moi, à mon retour, je te le rendrai* » (*Luc* 10:35). L'aubergiste ne dit rien. Le récit s'arrête sur cette promesse.
+Dans le récit, [[L-homme-blesse-sur-la-route-de-Yeriḥo|le blessé]] vient d'arriver à l'auberge. Le lendemain, [[Le-Samaritain-qui-s-arrete|l'homme]] de [[Shomron|Shoməřōn]] sort deux deniers et les donne au *pandokheus* : « *Prends soin de lui, et ce que tu dépenseras en plus, moi, à mon retour, je te le rendrai* » (*Luc* 10:35). [[L-aubergiste|L'aubergiste]] ne dit rien. Le récit s'arrête sur cette promesse.
 
 ## D'où nous le savons
 

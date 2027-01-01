@@ -10,7 +10,7 @@
 
 ### Le coup, et ce qu'il laisse
 
-Sur la route de [[Yeriḥo|Yəřīḥō]], des brigands dépouillent un homme, le chargent de *plēgas* et s'en vont, « *le laissant à demi mort* » (*Luc* 10:30). La (*plēgē* / πληγή) est le coup reçu. Elle est aussi la marque qui reste : à [[Filippoi]], le geôlier prend [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]] et les lave « *des* plēgōn » (*Actes* 16:33). Le français doit choisir entre le coup et la plaie. Le grec garde les deux.
+Sur la route de [[Yeriḥo|Yəřīḥō]], des brigands dépouillent [[L-homme-blesse-sur-la-route-de-Yeriḥo|un homme]], le chargent de *plēgas* et s'en vont, « *le laissant à demi mort* » (*Luc* 10:30). La (*plēgē* / πληγή) est le coup reçu. Elle est aussi la marque qui reste : à [[Filippoi]], le geôlier prend [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]] et les lave « *des* plēgōn » (*Actes* 16:33). Le français doit choisir entre le coup et la plaie. Le grec garde les deux.
 
 ### Frappé par une main plus haute
 
@@ -18,7 +18,7 @@ Les Grecs parlaient déjà d'un coup venu de [[Zeus]]. La Septante, la traductio
 
 ### Les fléaux
 
-L'*Apocalypse* tient à elle seule 16 des 22 emplois. Le feu, la fumée et le soufre y sont trois *plēgai*, et le tiers des hommes en meurt (*Apocalypse* 9:18). On traduit alors par « fléau », et ==le coup ne s'entend plus==. Pourtant le même livre dit *plēgē* pour la blessure d'épée à laquelle la bête a survécu (13:14).
+L'*Apocalypse* tient à elle seule 16 des 22 emplois. Le feu, la fumée et le soufre y sont trois *plēgai*, et le tiers des hommes en meurt (*Apocalypse* 9:18). On traduit alors par « fléau », et ==le coup ne s'entend plus==. Pourtant le même livre dit *plēgē* pour la blessure d'épée à laquelle [[Le-huitieme-roi-de-la-vision|la bête]] a survécu (13:14).
 
 ## D'où nous le savons
 

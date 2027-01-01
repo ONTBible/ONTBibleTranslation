@@ -23,7 +23,7 @@ Cette façon de parler passe dans le grec des lettres. « *Dites la vérité,* 
 
 ### À chacun sa part
 
-Le mot sert à partager. Un homme qui part en voyage laisse à ses serviteurs « hekastō *son ouvrage* » (*Marc* 13:34). Devant une foule à nourrir, [[Filippos-l-un-des-Douze|Filippos]] calcule que deux cents deniers de pain ne suffisent pas « *pour que* hekastos *en reçoive un peu* » (*Jean* 6:7). Et quand des langues comme de feu se partagent, il s'en pose une « *sur* hena hekaston *d'entre eux* » (*Actes* 2:3). *Hena*, « un seul », renforce le mot : sur chacun, sans exception.
+Le mot sert à partager. [[L-homme-parti-en-voyage|Un homme qui part en voyage]] laisse à ses serviteurs « hekastō *son ouvrage* » (*Marc* 13:34). Devant une foule à nourrir, [[Filippos-l-un-des-Douze|Filippos]] calcule que deux cents deniers de pain ne suffisent pas « *pour que* hekastos *en reçoive un peu* » (*Jean* 6:7). Et quand des langues comme de feu se partagent, il s'en pose une « *sur* hena hekaston *d'entre eux* » (*Actes* 2:3). *Hena*, « un seul », renforce le mot : sur chacun, sans exception.
 
 La première lettre aux Corinthiens l'emploie vingt-deux fois, plus que tout autre livre. [[Shaʾul-de-Tarsos|Shāʾūl]] y reproche d'abord à la communauté de s'être divisée : « hekastos *de vous dit : moi, je suis de* [[Shaʾul-de-Tarsos|Shāʾūl]], *moi* d'[[Apollos|Apollōs]] » (*1 Corinthiens* 1:12). Plus loin, il l'emploie pour un don : « *à* hekastō *est donnée la manifestation de la* **Řūaḥ**, *en vue de ce qui est utile* » (*1 Corinthiens* 12:7).
 

@@ -2866,6 +2866,17 @@ devant un lieu (`# Shaʾul de Tarsos`). Le fichier, lui, garde la clé.
   Lōt, la Samaritaine. Son titre dit qui elle est, sa Source s'écrit
   `— · *(le texte ne donne pas son nom)*`, et elle n'a pas de rubrique
   Prononciation. Un nom qu'un texte plus tardif lui donne se cite avec sa source.
+- ==Une figure que quelqu'un raconte a sa fiche aussi, marquée « figure »==,
+  décision de l'auteur du 1er janvier 2027 : le fils qui part au loin, la
+  bien-aimée du Cantique, les cavaliers de l'*Apocalypse*. La fiche dit dès ses
+  premières phrases qui raconte cette figure et à qui, et sa Source s'écrit
+  `— · *(figure de parabole)*` (ou *de poème*, *de vision*, *d'exemple*,
+  *de parole prophétique*, *d'un récit inventé*). Personne ne doit la prendre pour quelqu'un qui a vécu.
+- ==Deux personnes que rien ne distingue partagent une seule fiche==, décision
+  du même jour : les deux espions de *Yəřīḥō*, les deux témoins contre *Nāvōth*.
+  C'est la seule exception à la règle, et elle ne vaut que si le texte ne donne
+  à aucun un geste ou une parole à lui. La Source s'écrit
+  `— · *(le texte ne donne pas leurs noms)*`.
 - ==Quand l'hébreu nomme quelqu'un autrement, il a sa propre fiche.== Les listes
   savantes rangent Shéshbatstsař sous Zəřubbāvèl et Bədān sous Bāřāq ; le texte
   ne le fait pas, l'ONT non plus (§4.11). La fiche présente le rapprochement et

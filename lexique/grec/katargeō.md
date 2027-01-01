@@ -11,7 +11,7 @@
 
 ### Un figuier qui prend la place
 
-Depuis trois ans, un propriétaire cherche des figues et n'en trouve pas. Il dit au vigneron : « *Coupe-le. Pourquoi* katargei *-t-il en plus la terre ?* » (*Luc* 13:7). L'arbre ne détruit pas le sol. Il l'occupe, et la terre ne donne rien.
+Depuis trois ans, [[Le-proprietaire-du-figuier|un propriétaire]] cherche des figues et n'en trouve pas. Il dit au [[Le-vigneron-du-figuier|vigneron]] : « *Coupe-le. Pourquoi* katargei *-t-il en plus la terre ?* » (*Luc* 13:7). L'arbre ne détruit pas le sol. Il l'occupe, et la terre ne donne rien.
 
 (*katargeō* / καταργέω) est fait sur *argos*, « sans travail ». ==C'est mettre une chose au repos forcé : elle n'agit plus.== Des mains, une terre, une règle peuvent être dans ce cas.
 

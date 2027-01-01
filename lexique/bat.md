@@ -8,7 +8,7 @@
 
 ## « Elle était pour lui comme une bath »
 
-Un pauvre n'a qu'une petite brebis. Il l'a achetée, il la nourrit. Elle grandit avec ses enfants. Elle mange de son pain, elle boit à sa coupe, elle dort contre lui.
+[[Le-pauvre-de-Natan|Un pauvre]] n'a qu'une petite brebis. Il l'a achetée, il la nourrit. Elle grandit avec ses enfants. Elle mange de son pain, elle boit à sa coupe, elle dort contre lui.
 
 > « *Et elle était pour lui comme une* bath. »
 

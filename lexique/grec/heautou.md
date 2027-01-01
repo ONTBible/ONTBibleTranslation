@@ -23,7 +23,7 @@ Au pluriel, il peut aussi dire « les uns aux autres ». Des femmes marchent v
 
 ### En soi, à part soi
 
-Certaines tournures sont restées proches des nôtres. Le fils parti au loin, affamé, « *étant venu à* heauton » (*Luc* 15:17), pense au pain de la maison de son père. À [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] obtient de loger « kath' heauton », à part, avec un soldat qui le garde (*Actes* 28:16).
+Certaines tournures sont restées proches des nôtres. [[Le-fils-qui-part-au-loin|Le fils]] parti au loin, affamé, « *étant venu à* heauton » (*Luc* 15:17), pense au pain de la maison de son père. À [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] obtient de loger « kath' heauton », à part, avec un soldat qui le garde (*Actes* 28:16).
 
 Devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en croix, les chefs des **kohănīm** se moquent : « *Il en a sauvé d'autres,* heauton *il ne peut le sauver* » (*Marc* 15:31). La moquerie tient dans ce mot, posé en face des « autres ». La lettre aux Philippiens le met aussi avant le verbe, à propos de l'Oint : « heauton *il a vidé* » (*Philippiens* 2:7).
 

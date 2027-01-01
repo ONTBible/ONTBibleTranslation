@@ -10,7 +10,7 @@
 
 ### Ce qui monte du feu
 
-La fumée, (*kapnos* / καπνός), est un mot de l'*Apocalypse* : 12 emplois sur 13 y sont. Elle y vient le plus souvent d'un lieu redoutable. Elle sort du puits de l'abîme et noircit le soleil (*Apocalypse* 9:2). Elle sort, avec le feu et le soufre, de la bouche des chevaux (*Apocalypse* 9:17). Elle monte de la grande ville qui brûle, sous les yeux des rois (*Apocalypse* 18:9).
+La fumée, (*kapnos* / καπνός), est un mot de l'*Apocalypse* : 12 emplois sur 13 y sont. Elle y vient le plus souvent d'un lieu redoutable. Elle sort du puits de l'abîme et noircit le soleil (*Apocalypse* 9:2). Elle sort, avec le feu et le soufre, de la bouche des chevaux (*Apocalypse* 9:17). Elle monte de [[La-grande-prostituee|la grande ville]] qui brûle, sous les yeux des rois (*Apocalypse* 18:9).
 
 ### La montagne et la Maison
 

@@ -10,7 +10,7 @@
 
 ### Celui qu'on a mis au monde
 
-« *Et ils n'avaient pas de* teknon, *parce* qu'[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] *était stérile* » (*Luc* 1:7). Le (*teknon* / τέκνον) est l'enfant, fille ou garçon. Le mot vient du verbe *tiktō*, « mettre au monde ». ==Il regarde l'enfant depuis ses parents==, et il ne dit pas son âge. Les deux fils qu'un père envoie travailler à sa vigne sont ses *tekna* (*Matthieu* 21:28).
+« *Et ils n'avaient pas de* teknon, *parce* qu'[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] *était stérile* » (*Luc* 1:7). Le (*teknon* / τέκνον) est l'enfant, fille ou garçon. Le mot vient du verbe *tiktō*, « mettre au monde ». ==Il regarde l'enfant depuis ses parents==, et il ne dit pas son âge. Les deux fils qu'[[Le-pere-qui-envoie-ses-deux-fils-a-la-vigne|un père]] envoie travailler à sa vigne sont ses *tekna* (*Matthieu* 21:28).
 
 Les poètes grecs l'aimaient surtout pour parler de la mère. Ils disaient aussi que les fleurs sont les *tekna* de la terre.
 

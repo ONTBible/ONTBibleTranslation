@@ -14,7 +14,7 @@ Elle ne prononce pas un mot, ni à ce moment, ni après.
 
 ## Ce que pense Shimʿōn
 
-[[Shimʿon-le-Farisaios|Shimʿōn]] se dit que si cet homme était un **nāvīʾ**, il saurait qui le touche. Il ne le dit pas tout haut. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui répond quand même, par une question. Deux hommes doivent de l'argent au même prêteur : l'un cinq cents deniers, l'autre cinquante. Aucun ne peut payer, et le prêteur efface les deux dettes. Lequel l'aimera le plus ? « *Celui, je suppose, à qui il a remis le plus* », dit [[Shimʿon-le-Farisaios|Shimʿōn]] (*Luc* 7:43).
+[[Shimʿon-le-Farisaios|Shimʿōn]] se dit que si cet homme était un **nāvīʾ**, il saurait qui le touche. Il ne le dit pas tout haut. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui répond quand même, par une question. Deux hommes doivent de l'argent au [[Le-preteur-aux-deux-debiteurs|même prêteur]] : [[Le-debiteur-de-cinq-cents-deniers|l'un]] cinq cents deniers, [[Le-debiteur-de-cinquante-deniers|l'autre]] cinquante. Aucun ne peut payer, et le prêteur efface les deux dettes. Lequel l'aimera le plus ? « *Celui, je suppose, à qui il a remis le plus* », dit [[Shimʿon-le-Farisaios|Shimʿōn]] (*Luc* 7:43).
 
 Alors [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se tourne vers la femme, tout en parlant à son hôte : « *Vois-tu cette femme ?* » (*Luc* 7:44). Et il compte. [[Shimʿon-le-Farisaios|Shimʿōn]] n'a pas donné d'eau pour les pieds : elle a donné ses larmes. Il n'a pas donné de baiser : elle n'a pas cessé d'en donner. Il n'a pas versé d'huile sur la tête : elle a versé du parfum sur les pieds.
 

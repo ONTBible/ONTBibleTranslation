@@ -14,7 +14,7 @@ La première fois, ce tourment a une mesure. À des sauterelles, il est donné d
 
 Puis le mot passe à [[Bavel|Bāvèl]], la grande ville qui se dit reine. « *Autant elle s'est donné de* **kāvōd** *et a vécu dans le luxe, autant donnez-lui de* basanismon *et de deuil* » (*Apocalypse* 18:7). Les rois de la terre, qui vivaient dans le luxe avec elle, se tiennent loin, « *par peur de son* basanismou » (*Apocalypse* 18:10).
 
-Pour ceux qui se prosternent devant la bête, la fumée de ce tourment monte « *aux âges des âges* » (*Apocalypse* 14:11).
+Pour ceux qui se prosternent devant [[Le-huitieme-roi-de-la-vision|la bête]], la fumée de ce tourment monte « *aux âges des âges* » (*Apocalypse* 14:11).
 
 ## D'où nous le savons
 

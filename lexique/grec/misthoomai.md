@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Le maître d'une vigne sort de chez lui « *tôt le matin* misthōsasthai *des ouvriers* » (*Matthieu* 20:1). Il les engage pour un salaire. Le verbe est (*misthoomai* / μισθόομαι).
+[[Le-maitre-de-la-vigne-aux-ouvriers|Le maître d'une vigne]] sort de chez lui « *tôt le matin* misthōsasthai *des ouvriers* » (*Matthieu* 20:1). Il les engage pour un salaire. Le verbe est (*misthoomai* / μισθόομαι).
 
 Le grec a deux faces du même verbe. À la forme active, *misthoō*, on donne en location : ses biens, ou ses propres services. À la forme employée ici, on prend à gages. On engage ainsi un homme ou des soldats, on loue un bateau, on passe même un contrat pour faire bâtir un temple.
 

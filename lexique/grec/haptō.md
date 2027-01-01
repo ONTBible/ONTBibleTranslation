@@ -10,7 +10,7 @@
 
 ### Attacher, allumer
 
-On noue une corde à une poutre, on fixe une chose à une autre : c'est le premier sens de (*haptō* / ἅπτω), « attacher ». Mettre le feu à une mèche, c'est l'y attacher aussi. Une femme a perdu une drachme : elle *haptei* une lampe, balaie la maison et cherche (*Luc* 15:8). Quatre emplois sur 39 ont ce sens, tous dans *Luc* et dans les *Actes*.
+On noue une corde à une poutre, on fixe une chose à une autre : c'est le premier sens de (*haptō* / ἅπτω), « attacher ». Mettre le feu à une mèche, c'est l'y attacher aussi. [[La-femme-aux-dix-drachmes|Une femme]] a perdu une drachme : elle *haptei* une lampe, balaie la maison et cherche (*Luc* 15:8). Quatre emplois sur 39 ont ce sens, tous dans *Luc* et dans les *Actes*.
 
 ### S'attacher à, toucher
 

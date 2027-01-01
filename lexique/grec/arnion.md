@@ -17,7 +17,7 @@ L'(*arnion* / ἀρνίον) est un agneau. Le mot est un diminutif, tiré d'un 
 
 ### Le mot de l'Apocalypse
 
-Sur trente emplois, vingt-neuf sont dans ce livre. Tous désignent cet agneau-là, sauf un : une bête qui monte de la terre a deux cornes « *semblables à un* arniō », et elle parle comme un dragon (*Apocalypse* 13:11).
+Sur trente emplois, vingt-neuf sont dans ce livre. Tous désignent cet agneau-là, sauf un : [[Le-faux-prophete-de-la-bete|une bête]] qui monte de la terre a deux cornes « *semblables à un* arniō », et elle parle comme un dragon (*Apocalypse* 13:11).
 
 ==Cet agneau agit.== Il ouvre les sceaux (*Apocalypse* 6:1). Il conduit même un troupeau : « l'arnion *qui est au milieu du trône les fera paître* » (*Apocalypse* 7:17).
 

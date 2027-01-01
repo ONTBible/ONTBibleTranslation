@@ -13,7 +13,7 @@ L'ours : (*arkos* / ἄρκος). Les Grecs disent plus anciennement *arktos* ; 
 
 La Septante, la traduction grecque de la Bible hébraïque, offre dix emplois comparés, et tous rendent (*dov* / דֹּב | *arkos* / ἄρκος). C'est l'animal que [[Dawid|Dāwid]] berger voyait venir, avec le lion, prendre un mouton du troupeau (*1 Samuel* 17:34).
 
-Dans l'Apocalypse, une bête monte de la mer. Elle ressemble à une panthère, « *ses pieds comme ceux d'un* arkou, *et sa bouche comme une bouche de lion* » (*Apocalypse* 13:2). Chez [[Daniyyeʾl|DāniyyÉʾl]], le lion, l'ours et la panthère étaient trois bêtes séparées (*Daniel* 7:4-6).
+Dans l'Apocalypse, [[Le-huitieme-roi-de-la-vision|une bête]] monte de la mer. Elle ressemble à une panthère, « *ses pieds comme ceux d'un* arkou, *et sa bouche comme une bouche de lion* » (*Apocalypse* 13:2). Chez [[Daniyyeʾl|DāniyyÉʾl]], le lion, l'ours et la panthère étaient trois bêtes séparées (*Daniel* 7:4-6).
 
 ## D'où nous le savons
 

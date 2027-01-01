@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un intendant va perdre sa place. Il cherche ce qui lui reste : « *Creuser, je n'en ai pas la force ;* epaitein, *j'en ai honte* » (*Luc* 16:3). Le verbe (*epaiteō* / ἐπαιτέω), c'est mendier.
+[[L-intendant-habile|Un intendant]] va perdre sa place. Il cherche ce qui lui reste : « *Creuser, je n'en ai pas la force ;* epaitein, *j'en ai honte* » (*Luc* 16:3). Le verbe (*epaiteō* / ἐπαιτέω), c'est mendier.
 
 Il est fait de *aiteō*, « demander », et de *epi*, qui ajoute. Chez les Grecs, il a d'abord voulu dire « demander en plus », « en réclamer encore ». Puis il a servi pour celui qui tend la main chaque jour pour vivre.
 
