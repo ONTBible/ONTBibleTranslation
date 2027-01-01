@@ -33,7 +33,7 @@ Dans la Bible, le matin est souvent l'heure des réponses.
 
 Alors ceux qui souffrent se mettent à l'attendre. « *Le soir, les pleurs viennent loger ; et au matin, un cri de joie* » (*Psaumes* 30:6 (30:5)).
 
-Dans la ville détruite, [[Le-gever-des-Lamentations|un homme]] qui a tout perdu se rappelle les **ḥèsèd** de **YHWH**. Ses compassions ne sont pas à bout, dit-il : « *ils sont neufs chaque matin* » (*ḥădāshīm la-bəqāřīm*, *Lamentations* 3:23). ==Rien n'est réparé encore. Mais le jour s'est levé, une fois de plus.==
+Dans la ville détruite, [[Le-gever-des-Lamentations|un homme]] qui a tout perdu se rappelle les **ḥèsèd** de **YHWH**. Ses compassions ne sont pas à bout, dit-il : « *elles sont neuves chaque matin* » (*ḥădāshīm la-bəqāřīm*, *Lamentations* 3:23). ==Rien n'est réparé encore. Mais le jour s'est levé, une fois de plus.==
 
 ## Un berger compte ses bêtes
 

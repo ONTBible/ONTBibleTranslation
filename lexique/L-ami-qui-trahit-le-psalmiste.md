@@ -6,7 +6,7 @@ Dans deux psaumes qui portent en tête le nom de [[Dawid|Dāwid]], celui qui pri
 
 Plus loin, le psaume parle d'un homme qui a profané sa **bəřīth**. Sa bouche est plus douce que le beurre, et la guerre est dans son **lév** (*Psaumes* 55:21-22 (55:20-21)).
 
-Dans l'autre psaume, celui qui prie est malade. Même l'homme de sa **shālōm**, qui mangeait son pain, a levé le talon contre lui (*Psaumes* 41:10 (41:9)). Est-ce le même ami ? Rien ne le dit.
+Dans l'autre psaume, celui qui prie est malade. Même l'homme de son **shālōm**, qui mangeait son pain, a levé le talon contre lui (*Psaumes* 41:10 (41:9)). Est-ce le même ami ? Rien ne le dit.
 
 ## Des noms proposés
 
@@ -15,7 +15,7 @@ Aucun des deux psaumes ne le nomme. Les *Pirqé Avoth*, un recueil de paroles de
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ.
-- [*Pirqé Avoth* 6, 3](https://www.sefaria.org/Pirkei_Avot.6.3) : *Psaumes* 55:14 appliqué à ʾĂḥīthofèl.
+- [*Pirqé Avoth* 6, 3](https://www.sefaria.org/Pirkei_Avot.6.3) : *Psaumes* 55:14 (55:13) appliqué à ʾĂḥīthofèl.
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/).
 
 ## Source

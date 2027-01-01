@@ -12,7 +12,7 @@ Puis les deux rois mangent ensemble. Leur **lév** est tourné vers le mal : «�
 
 ## Qui est-ce ?
 
-Le texte ne le nomme pas. Les historiens y reconnaissent Ptolémée VI, roi de [[Mitsrayim|Mitsřayim]], encore très jeune. Son oncle Antiochos IV, roi de Syrie, le battit en 170 avant notre ère, puis se présenta comme son protecteur. Les traîtres seraient Eulaios et Lénaios, les deux conseillers qui gouvernaient pour lui. Certains voient déjà Ptolémée VI, trois versets plus haut, dans [[Le-nagid-de-la-berit|le *nāgīd* de la **bəřīth**]].
+Le texte ne le nomme pas. Les historiens y reconnaissent Ptolémée VI, roi de [[Mitsrayim|Mitsřayim]], encore très jeune. Son oncle Antiochos IV, roi de Syrie, le battit en 170 avant notre ère, puis se présenta comme son protecteur. Les traîtres seraient Eulaios et Lénaios, les deux conseillers qui gouvernaient pour lui. Certains voient déjà Ptolémée VI, trois versets plus haut, dans [[Le-nagid-de-la-berit|le nāgīd de la bəřīth]].
 
 ## D'où nous le savons
 

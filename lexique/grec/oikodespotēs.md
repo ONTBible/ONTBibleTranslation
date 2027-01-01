@@ -16,7 +16,7 @@ Notre mot « despote » vient de *despotēs*, avec une dureté que le grec n'a
 
 ### Un homme de parabole
 
-Le mot paraît douze fois, toutes dans les récits sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et le plus souvent dans une comparaison. [[Le-maitre-de-la-vigne-aux-ouvriers|L'homme]] sort au petit jour louer des ouvriers pour sa vigne (*Matthieu* 20:1). Ses serviteurs s'étonnent de trouver de l'ivraie dans son champ (*Matthieu* 13:27). Quand ses invités se dérobent, [[L-homme-au-grand-repas|il]] envoie chercher les pauvres et les infirmes (*Luc* 14:21).
+Le mot paraît douze fois, toutes dans les récits sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et le plus souvent dans une comparaison. [[Le-maitre-de-la-vigne-aux-ouvriers|Un homme]] sort au petit jour louer des ouvriers pour sa vigne (*Matthieu* 20:1). Dans une autre histoire, les serviteurs d'[[Le-maitre-du-champ-aux-ivraies|un maître]] s'étonnent de trouver de l'ivraie dans son champ (*Matthieu* 13:27). Dans une troisième, [[L-homme-au-grand-repas|un homme]] voit ses invités se dérober, et il envoie chercher les pauvres et les infirmes (*Luc* 14:21).
 
 ### La porte
 

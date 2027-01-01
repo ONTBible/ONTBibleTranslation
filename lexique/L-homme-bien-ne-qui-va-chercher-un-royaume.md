@@ -2,7 +2,7 @@
 
 ## Il part, et on ne veut pas de lui
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte cette histoire près de [[Yerushalayim|Yəřūshālayim]]. Ceux qui l'écoutent pensent que le royaume d'**ʾĔlohīm** va paraître tout de suite (*Luc* 19:11).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte cette histoire près de [[Yerushalayim|Yəřūshālayim]]. Ceux qui l'écoutent pensent que le règne d'**ʾĔlohīm** va paraître tout de suite (*Luc* 19:11).
 
 « *Un homme bien né partit pour un pays lointain, recevoir un royaume et revenir* » (*Luc* 19:12). Avant de partir, il donne une mine à chacun de dix serviteurs : « *Faites des affaires en attendant que je vienne* » (*Luc* 19:13). Une mine vaut cent drachmes. Mais les gens de son pays le haïssent. Ils envoient dire derrière lui : « *Nous ne voulons pas que celui-ci règne sur nous* » (*Luc* 19:14).
 
