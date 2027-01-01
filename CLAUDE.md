@@ -3271,7 +3271,7 @@ Ce glossaire est **immuable**. Chaque terme hébreu a sa traduction française f
 |---|---|---|---|
 | בָּרָא | *baraʾ* | orchestrer | Inaugurer dans l'existence fonctionnelle. À cette forme (le qal), le sujet est toujours Elohim, et aucune matière première n'est mentionnée. « Inaugurer dans la fonction » est la lecture de John Walton, que l'ONT suit et que d'autres contestent. |
 | עָשָׂה | *ʿasah* | mettre en place / accomplir | Réaliser concrètement. Dimension structurelle de la parole divine. |
-| יָצַר | *yatsar* | façonner | Verbe du potier. Acte matériel et artisanal. Toujours suivi d'une matière première. |
+| יָצַר | *yatsar* | façonner | Verbe du potier. Acte matériel et artisanal. Une matière est souvent nommée (*Genèse* 2:7, 2:19), pas toujours : la lumière (*Ésaïe* 45:7), l'œil (*Psaumes* 94:9). |
 | אָמַר | *ʾamar/wa-yoʾmer* | formuler | Parole performative — qui en s'énonçant accomplit ce qu'elle énonce. |
 | דִּבֶּר | *dibber/wa-yedabber* | parla | De la même racine que **davar**. Communication relationnelle directe, adressée à quelqu'un. Non pas la parole cosmique performative de *wayomer* — la parole dans sa dimension d'adresse personnelle. Rendu "parla" pour maintenir la distinction avec "formula" (*wayomer*). |
 | רָאָה | *raʾah/wa-yarʾ* | examiner | Regard évaluateur du maître d'œuvre — inspection fonctionnelle. |
@@ -4217,6 +4217,22 @@ non que le témoin en a voulu chaque ligne.
 - La traduction est-elle cohérente avec le glossaire ?
 - Les formules fixes sont-elles respectées ?
 - Le lecteur occidental comprend-il sans connaître l'hébreu ?
+
+### Étape 5 — Noter ce qu'on a remarqué
+
+**Décision de l'auteur du 1er janvier 2027** : *« tout ce que tu remarques, tous les
+commentaires que tu me fais pendant le process, les choses que tu vois qui te trigger
+etc… note TOUT dans KB »*. Ce qu'on dit en travaillant et qu'on n'écrit pas est perdu.
+
+Toute remarque faite en chemin devient une ==observation== dans
+`knowledge/observations.json`, ==dans le travail même qui l'a fait naître== : un mot qui
+surprend, ce qu'un scribe a corrigé, deux versets qui se répondent, une erreur de
+l'assistant et ce qu'elle apprend, une question restée ouverte. La forme est dans
+`knowledge/README.md`, « Une observation ». Chacune dit son verset ou son fichier, et
+==ce qui a été vérifié et ce qui ne l'a pas été==.
+
+Ce qui touche à l'atelier ou à la personne de l'auteur va dans
+`knowledge/observations-privees.json`, qui n'existe que dans le dépôt privé.
 
 ---
 

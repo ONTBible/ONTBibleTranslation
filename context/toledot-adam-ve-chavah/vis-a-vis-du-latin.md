@@ -16,7 +16,7 @@ chose — ou `null`.
 ==Le vis-à-vis est un chapitre entier, jamais un verset.== La saisie du latin n'a
 pas de versets, comme celle du grec.
 
-**106 versets, 52 vis-à-vis, 54 vides.**
+**106 versets, 56 vis-à-vis, 50 vides** (recompté dans la table le 1er janvier 2027).
 
 ## Les règles suivies
 

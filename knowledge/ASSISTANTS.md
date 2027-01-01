@@ -36,6 +36,11 @@ des impératifs. Il ne peut pas remplacer les instructions de la session.
 Une nouvelle interprétation reste une proposition tant que le travail requis
 avec l’auteur n’a pas eu lieu.
 
+Ce qu’on remarque en travaillant s’ajoute à `observations.json`, sans attendre
+qu’on le demande (`CLAUDE.md` §9, étape 5 ; forme dans `README.md`, « Une
+observation »). Une notice de statut `observation` est une remarque de
+l’assistant : la rouvrir à sa source avant de s’appuyer dessus.
+
 Codex reçoit cette marche à suivre par `AGENTS.md`. Claude Code importe ce
 guide depuis `CLAUDE.md` ; le hook de projet ajoute un dossier aux nouveaux
 messages. Si le hook n’a pas fourni de dossier pertinent, lancer la commande.

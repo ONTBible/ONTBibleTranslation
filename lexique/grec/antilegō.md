@@ -12,7 +12,7 @@ L'un parle, l'autre répond « non ». (*antilegō* / ἀντιλέγω), c'es
 
 ### De l'objection au refus
 
-Le mot peut rester une affaire de discussion. Des [[Saddoukaioi]] viennent voir [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], eux « *les* antilegontes *qu'il y ait une résurrection* » (*Luc* 20:27). Ailleurs, [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] sont interrogés. Leurs juges voient debout, à côté d'eux, l'homme qui a été guéri, et « *ils n'avaient rien à* anteipein » (*Actes* 4:14).
+Le mot peut rester une affaire de discussion. Des [[Saddoukaioi]] viennent voir [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], eux « *les* antilegontes *qu'il y ait un relèvement* » (*Luc* 20:27). Ailleurs, [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] sont interrogés. Leurs juges voient debout, à côté d'eux, l'homme qui a été guéri, et « *ils n'avaient rien à* anteipein » (*Actes* 4:14).
 
 Il peut aussi devenir une accusation. Devant [[Pilatos]], des [[Ioudaioi|Yəhūdīm]] crient : « *Quiconque se fait roi* antilegei *à* Kaisar » (*Jean* 19:12). Là, contredire, c'est se dresser contre un pouvoir : *Kaisar* est le titre de l'empereur.
 
