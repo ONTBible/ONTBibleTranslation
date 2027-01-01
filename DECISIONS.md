@@ -99,6 +99,7 @@ désigné, et cet index n'en est qu'une table.*
 | `passages/3-1-verbes-fondamentaux-02.md` | 9 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
 | `passages/4-1-les-gloses-02.md` | 10 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
 | `passages/deux-artefacts-et-il-faut-les-deux-30-septembre-2026-01.md` | 24 | Décision de l'auteur du 30 septembre 2026 : ==le durable et l'immédiat |
+| `passages/grc-manuscripts-les-manuscrits-grecs-recopies-lettre-a-lettr-01.md` | 5 | Décision de l'auteur du 1er janvier 2027. Ce dossier porte le texte de tous les papyrus |
 | `passages/la-gemination-s-ecrit-quand-elle-separe-yamim-les-jours-yamm-01.md` | 5 | Décision de l'auteur du 12 septembre 2026. Le corpus écrivait ==la même |
 | `passages/la-reforme-du-16-decembre-2026-une-seule-graphie-pour-tout-l-02.md` | 12 | C'est la décision de l'auteur du 16 décembre 2026, l'après-midi : elle revient |
 | `passages/la-reforme-du-16-decembre-2026-une-seule-graphie-pour-tout-l-02.md` | 32 | Yeshuaʿ* suit la règle, décision de l'auteur du 16 décembre 2026, le |
@@ -693,4 +694,4 @@ se découvre pas le jour où l'ordre de lecture changera.
 
 ---
 
-*9704 fichiers parcourus · 4575 fiches dans `lexique/`.*
+*9707 fichiers parcourus · 4575 fiches dans `lexique/`.*

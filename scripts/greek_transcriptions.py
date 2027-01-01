@@ -340,7 +340,8 @@ def write() -> None:
             named += [row for row in one_row_per_verse(titles(tei, words_are_tagged=True)) if row["ref"].split(".")[0] not in from_munster]
         printed = editions.get(name) if not found else None
         if printed:
-            found = [json.loads(line) for line in (EDITIONS / f"{name}.jsonl").read_text("utf-8").splitlines()]
+            rows = [json.loads(line) for line in (EDITIONS / f"{name}.jsonl").read_text("utf-8").splitlines()]
+            named, found = [row for row in rows if "v" not in row], [row for row in rows if "v" in row]
         if not found:
             silent.append(name)
             continue
