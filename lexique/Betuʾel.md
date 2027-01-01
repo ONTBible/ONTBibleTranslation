@@ -1,4 +1,4 @@
-# Bəthūʾél
+# BəthūʾÉl
 
 ## Prononciation
 
@@ -11,23 +11,23 @@
 
 ## Le **Shém**
 
-(*Bəthūʾél* / בְּתוּאֵל). On ne sait pas ce que ce nom veut dire. Une ville de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] le porte aussi (*1 Chroniques* 4:30).
+(*BəthūʾÉl* / בְּתוּאֵל). La fin du nom est **ʾÉl**, Dieu. Le début est discuté. On a proposé « homme d'**ʾÉl** », en lisant un *m* à la place du *b*, et aussi « celui qui demeure en **ʾÉl** ». Une ville de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] le porte aussi (*1 Chroniques* 4:30).
 
 ## Le huitième fils
 
-Bəthūʾél est le dernier des huit fils de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] et de [[Milkah|Milkāh]]. C'est un [[ʾAram|ʾĂřammī]], un homme d'[[ʾAram|ʾĂřām]]. Dès la liste des naissances, le texte s'arrête sur lui pour ajouter : « *Bəthūʾél engendra [[Rivqah|Řivqāh]]* » (*Genèse* 22:23). On comprend pourquoi deux chapitres plus loin.
+BəthūʾÉl est le dernier des huit fils de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] et de [[Milkah|Milkāh]]. C'est un [[ʾAram|ʾĂřammī]], un homme d'[[ʾAram|ʾĂřām]]. Dès la liste des naissances, le texte s'arrête sur lui pour ajouter : « *BəthūʾÉl engendra [[Rivqah|Řivqāh]]* » (*Genèse* 22:23). On comprend pourquoi deux chapitres plus loin.
 
 ## La demande en mariage
 
-Le serviteur d'[[ʾAvraham|ʾAvřāhām]] cherche une **ʾishshāh** pour [[Yitsḥaq|Yitsḥāq]]. Au puits, une jeune fille lui donne à boire, à lui et à ses chameaux. Il demande de qui elle est la fille. « *Je suis la fille de Bəthūʾél* », répond [[Rivqah|Řivqāh]] (*Genèse* 24:24).
+Le serviteur d'[[ʾAvraham|ʾAvřāhām]] cherche une **ʾishshāh** pour [[Yitsḥaq|Yitsḥāq]]. Au puits, une jeune fille lui donne à boire, à lui et à ses chameaux. Il demande de qui elle est la fille. « *Je suis la fille de BəthūʾÉl* », répond [[Rivqah|Řivqāh]] (*Genèse* 24:24).
 
-À la maison, c'est surtout son frère [[Lavan|Lāvān]] qui reçoit le visiteur. ==Bəthūʾél ne parle qu'une fois, et son fils est nommé avant lui== : « *La chose vient de **YHWH**, nous ne pouvons rien te dire, ni **řaʿ** ni **tōv*** », ni en mal ni en bien (*Genèse* 24:50).
+À la maison, c'est surtout son frère [[Lavan|Lāvān]] qui reçoit le visiteur. ==BəthūʾÉl ne parle qu'une fois, et son fils est nommé avant lui== : « *La chose vient de **YHWH**, nous ne pouvons rien te dire, ni **řaʿ** ni **tōv*** », ni en mal ni en bien (*Genèse* 24:50).
 
 Ensuite, on ne le voit plus. Les cadeaux vont au frère et à la mère (*Genèse* 24:53). Ce sont eux aussi qui voudraient garder [[Rivqah|Řivqāh]] quelques jours encore. Le texte n'explique pas ce silence du père.
 
 ## Une maison où l'on revient
 
-Une génération plus tard, [[Yitsḥaq|Yitsḥāq]] envoie son fils [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] à [[Paddan-ʾAram|Paddan ʾĂřām]], « *à la maison de Bəthūʾél, père de ta mère* » (*Genèse* 28:2). Il doit y trouver une **ʾishshāh** parmi les filles de [[Lavan|Lāvān]].
+Une génération plus tard, [[Yitsḥaq|Yitsḥāq]] envoie son fils [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] à [[Paddan-ʾAram|Paddan ʾĂřām]], « *à la maison de BəthūʾÉl, père de ta mère* » (*Genèse* 28:2). Il doit y trouver une **ʾishshāh** parmi les filles de [[Lavan|Lāvān]].
 
 ## Voir aussi
 
@@ -41,6 +41,8 @@ Ses enfants : [[Rivqah|Řivqāh]] et [[Lavan|Lāvān]].
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît neuf fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בְּתוּאֵל.
+- [Cheyne et Black (dir.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, article « Bethuel » : « homme d'ʾÉl », avec un point d'interrogation.
+- [Orr (dir.), *The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu), 1915, article « Bethuel » : « qui demeure en Dieu ».
 
 ## Source
 

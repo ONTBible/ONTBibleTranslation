@@ -13,7 +13,7 @@
 
 ## Le **Shém**
 
-(*Ḥăvatstsinyāh* / חֲבַצִּנְיָה). On ne sait pas ce que ce nom veut dire.
+(*Ḥăvatstsinyāh* / חֲבַצִּנְיָה). On ne sait pas ce que ce nom veut dire. Un savant a pensé à un nom mal recopié : celui de la ville de [[Qavtseʾel|QavtsəʾÉl]].
 
 ## Une famille qui vit sous la tente
 
@@ -30,6 +30,7 @@ Son fils : [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū]].
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît une fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֲבַצִּנְיָה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 2262.
+- [Cheyne et Black (dir.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, article « Habaziniah », pour cette supposition.
 
 ## Source
 

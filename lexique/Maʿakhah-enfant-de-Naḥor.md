@@ -22,7 +22,7 @@ Un peuple porte aussi ce nom, les [[Maʿakhah-royaume-arameen|Maʿăkhāthī]], 
 
 Ses parents : [[Naḥor-fils-de-Teraḥ|Nāḥōř]] son père et [[Reʾumah|Řəʾūmāh]] sa mère.
 
-Ses frères : [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]] et [[Taḥash-fils-de-Naḥor|Taḥash]].
+Ses frères : [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|BəthūʾÉl]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]] et [[Taḥash-fils-de-Naḥor|Taḥash]].
 
 ## Le même nom
 

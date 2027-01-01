@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*ʿĂthāyāh* / עֲתָיָה). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
+(*ʿĂthāyāh* / עֲתָיָה). Son sens est obscur. On a proposé « Yāh aide », mais d'autres savants ne se prononcent pas. Yāh est une forme courte de **YHWH**. Personne d'autre ne le porte dans la Bible.
 
 ## Un des premiers habitants de la ville relevée
 
@@ -26,6 +26,8 @@ Sa maison : [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziYYāh]] son père.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît une fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֲתָיָה.
+- [Orr (dir.), *The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu), 1915, article « Athaiah » : « Yāh aide ».
+- [Cheyne et Black (dir.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, article « Athaiah » : « sens obscur ».
 
 ## Source
 

@@ -12,7 +12,7 @@
 
 ## Le **Shém**
 
-(*Tsəřūyāh* / צְרוּיָה). On ne sait pas ce que ce nom veut dire.
+(*Tsəřūyāh* / צְרוּיָה). Le nom veut peut-être dire « parfumée de baume », d'un mot hébreu pour la résine qui sent bon. Ce n'est pas certain.
 
 ## Une mère à la place du père
 
@@ -49,6 +49,7 @@ Ses enfants : [[ʾAvishay|ʾĂvīshay]], [[Yoʾav|Yōʾāv]] et [[ʿAsahʾel|ʿ�
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît 26 fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צְרוּיָה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 6870.
+- [Cheyne et Black (dir.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, article « Zeruiah », pour cette lecture, avec un point d'interrogation.
 
 ## Source
 

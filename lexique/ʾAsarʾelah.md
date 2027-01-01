@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*ʾĂsařʾélāh* / אֲשַׂרְאֵלָה) : on ne sait pas ce que ce nom veut dire.
+(*ʾĂsařʾélāh* / אֲשַׂרְאֵלָה) : on ne sait pas ce que ce nom veut dire. Il contient peut-être **ʾÉl**, Dieu, mais le début reste obscur.
 
 ## Un nom qui change en route
 
@@ -28,6 +28,7 @@ Ses frères : [[Zakkur-fils-d-ʾAsaf|Zakkūř]], [[Yosef-fils-d-ʾAsaf|Yōséf]]
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît deux fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֲשַׂרְאֵלָה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 841.
+- [Orr (dir.), *The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu), 1915, article « Asharelah », pour cette lecture.
 
 ## Source
 

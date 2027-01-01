@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Sākhəyāh* / שָׂכְיָה). On ne sait pas ce que ce nom veut dire. Il n'est écrit qu'une fois dans la Bible.
+(*Sākhəyāh* / שָׂכְיָה). Il n'est écrit qu'une fois dans la Bible, et les manuscrits hésitent sur sa deuxième lettre : *kh* ou *v*. On ne sait donc pas ce qu'il veut dire. On a proposé « Yāh a oublié », sans certitude. Yāh est une forme courte de **YHWH**.
 
 ## Entre deux frères
 
@@ -27,6 +27,7 @@ Ses frères : [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Tsivyaʾ|Tsivyāʾ]], [[
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît une fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שָׂכְיָה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 7634.
+- [Cheyne et Black (dir.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, article « Shachia », pour les variantes et pour cette lecture.
 
 ## Source
 

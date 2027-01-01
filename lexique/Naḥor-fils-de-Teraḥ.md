@@ -17,7 +17,7 @@ Ce nom était déjà celui de son grand-père, [[Naḥor-fils-de-Serug|Nāḥō�
 
 [[Tèřaḥ]] quitte [[ʾŪř Kasdīm]]. Le texte nomme ceux qu'il emmène : [[ʾAvřām]], [[Lōt]], [[Sarai|Sāřay]] (*Genèse* 11:31). ==Nāḥōř n'est pas dans la phrase.==
 
-Il ne disparaît pas pour autant. Il a pris pour **ʾishshāh** sa nièce [[Milkāh]], et la nouvelle arrive un jour chez son frère : elle lui a donné huit fils (*Genèse* 22:20-23). L'un d'eux, [[Betuʾel|Bəthūʾél]], est le père de [[Rivqah|Řivqāh]].
+Il ne disparaît pas pour autant. Il a pris pour **ʾishshāh** sa nièce [[Milkāh]], et la nouvelle arrive un jour chez son frère : elle lui a donné huit fils (*Genèse* 22:20-23). L'un d'eux, [[Betuʾel|BəthūʾÉl]], est le père de [[Rivqah|Řivqāh]].
 
 Alors on revient vers lui. Le serviteur d'[[ʾAvřāhām]] charge dix chameaux et part pour « *la ville de Nāḥōř* », chercher une **ʾishshāh** pour [[Yitsḥaq|Yitsḥāq]] (*Genèse* 24:10). Plus tard, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] demande à des bergers : « *connaissez-vous [[Lavan|Lāvān]], fils de Nāḥōř ?* » (*Genèse* 29:5).
 

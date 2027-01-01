@@ -15,7 +15,7 @@
 
 ʾĔlīʾāv est de la tribu de [[Reʾuven|Řəʾūvén]], l'aîné des fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Son père est [[Palluʾ|Pallūʾ]], et il est le seul fils que la liste lui donne (*Nombres* 26:8).
 
-Lui-même a trois fils : [[Nemuʾel|Nəmūʾél]], [[Datan|Dāthān]] et [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] (*Nombres* 26:9).
+Lui-même a trois fils : [[Nemuʾel|NəmūʾÉl]], [[Datan|Dāthān]] et [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] (*Nombres* 26:9).
 
 ## Le nom que portent les révoltés
 
@@ -29,7 +29,7 @@ Au même moment, un autre [[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]], fils de [[
 
 Sa maison : [[Palluʾ|Pallūʾ]] son père.
 
-Ses enfants : [[Datan|Dāthān]], [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] et [[Nemuʾel|Nəmūʾél]].
+Ses enfants : [[Datan|Dāthān]], [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] et [[Nemuʾel|NəmūʾÉl]].
 
 ## Le même nom
 
