@@ -15,8 +15,8 @@ Les livres prennent le nom du témoin : `sources/he-wlc/` pour l'hébreu (Gen, E
 1Sam, Isa…), `sources/grc-sblgnt/` pour le grec (Mt, Jn, Ro, 1Co…).
 Les versets prennent la numérotation du témoin.
 
-Les images et les transcriptions vont dans `~/ONTBible/manuscrits/` (ou
-`$ONT_MANUSCRIPTS`), jamais dans le dépôt : plusieurs ne se redistribuent pas.
+Les images vont dans `~/ONTBible/manuscrits/` (ou `$ONT_MANUSCRIPTS`), jamais dans le
+dépôt : plusieurs ne se redistribuent pas. Les textes viennent de `sources/`.
 """
 import argparse
 import hashlib
@@ -34,6 +34,7 @@ from greek_transcriptions import OSIS_BOOKS, TRANSCRIPTIONS, century, siglum
 
 REPOSITORY = Path(__file__).resolve().parent.parent
 CATALOG = json.loads((REPOSITORY / "sources/manuscripts/catalog.json").read_text("utf-8"))["manuscripts"]
+JUDEAN_DESERT = REPOSITORY / "sources/he-judean-desert"
 LIBRARY = Path(os.environ.get("ONT_MANUSCRIPTS", Path.home() / "ONTBible/manuscrits"))
 
 HEBREW_BOOKS = {
@@ -45,7 +46,6 @@ HEBREW_BOOKS = {
     "איוב": "Job", "משלי": "Prov", "רות": "Ruth", "שיר השירים": "Song", "שה״ש": "Song", 'שה"ש': "Song",
     "קהלת": "Eccl", "קֹהלת": "Eccl", "איכה": "Lam", "אסתר": "Esth", "דניאל": "Dan", "עזרא": "Ezra", "נחמיה": "Neh",
 }
-QUMRAN_BOOKS = {"Exod": "Ex", "Isa": "Is"}
 ALEPPO_BOOKS = {"1Sam": "1 Sam", "2Sam": "2 Sam", "1Kgs": "1 Kgs", "2Kgs": "2 Kgs", "1Chr": "1 Chron", "2Chr": "2 Chron"}
 LETTER_VALUES = dict(zip("אבגדהוזחטיכלמנסעפצקרשת", [*range(1, 10), *range(10, 100, 10), 100, 200, 300, 400]))
 
@@ -98,62 +98,16 @@ class Leningrad:
         return fetch(CATALOG["leningrad"]["image"].format(leaf=leaf), LIBRARY / f"leningrad/page-{leaf:03}.jpg")
 
 
-class Qumran:
-    """Les transcriptions d'Abegg : ce qui est lu, ce qui est restitué, et les blancs."""
-
-    def feature(self, name: str) -> dict[int, str]:
-        path = fetch(CATALOG["qumran"]["features"].format(feature=name), LIBRARY / f"qumran/{name}.tf")
-        values, node = {}, 0
-        for row in path.read_text("utf-8").split("\n\n", 1)[1].split("\n"):
-            nodes, tab, value = row.rpartition("\t")
-            span = self.nodes(nodes) if tab else [node + 1]
-            values.update(dict.fromkeys(span, value))
-            node = span[-1]
-        return values
-
-    @staticmethod
-    def nodes(text: str) -> list[int]:
-        found: list[int] = []
-        for part in text.split(","):
-            first, _, last = part.partition("-")
-            found.extend(range(int(first), int(last or first) + 1))
-        return found
-
-    def lines(self, book: str, verse: tuple[int, int], context: int) -> list[tuple[str, str, str, str]]:
-        ranges = {value: (nodes[0], nodes[-1]) for value, nodes in self._types().items()}
-        slots, glyphs, kinds = self.feature("oslots"), self.feature("glyph"), self.feature("type")
-        restored, blanks, after = self.feature("rec"), self.feature("vac"), self.feature("after")
-        books, chapters, verses = self.feature("book"), self.feature("chapter"), self.feature("verse")
-        scrolls, fragments, numbers = self.feature("scroll"), self.feature("fragment"), self.feature("line")
-        name, (chapter, number) = QUMRAN_BOOKS.get(book, book), verse
-        wanted = set()
-        for word in range(ranges["word"][0], ranges["word"][1] + 1):
-            if books.get(word) == name and chapters.get(word) == str(chapter) and verses.get(word) == str(number):
-                wanted.update(self.nodes(slots[word]))
-        rows = []
-        first, last = ranges["line"]
-        for line in range(first, last + 1):
-            if wanted.isdisjoint(self.nodes(slots[line])):
-                continue
-            for near in range(max(first, line - context), min(last, line + context) + 1):
-                if (scrolls.get(near), fragments.get(near)) != (scrolls.get(line), fragments.get(line)):
-                    continue
-                text = ""
-                for sign in self.nodes(slots[near]):
-                    if sign in blanks:
-                        text += " ▢▢▢ "
-                    elif kinds.get(sign) == "cons":
-                        text += f"[{glyphs[sign]}]" if sign in restored else glyphs.get(sign, "")
-                    text += after.get(sign) or ""
-                row = (scrolls[near], fragments[near], numbers[near], re.sub(r"\]\[", "", re.sub(r"\s+", " ", text)).strip())
-                if row not in rows:
-                    rows.append(row)
-        return rows
-
-    def _types(self) -> dict[str, list[int]]:
-        path = fetch(CATALOG["qumran"]["features"].format(feature="otype"), LIBRARY / "qumran/otype.tf")
-        rows = (row.split("\t") for row in path.read_text("utf-8").split("\n\n", 1)[1].split("\n") if "\t" in row)
-        return {value: [int(bound) for bound in nodes.split("-")] for nodes, value in rows}
+def judean_desert_rows(book: str, verse: tuple[int, int], context: int) -> dict[str, list[dict]]:
+    """Par rouleau : le verset, et les versets voisins que le rouleau a gardés."""
+    chapter, number = verse
+    found = {}
+    for path in sorted(JUDEAN_DESERT.glob("*.jsonl")):
+        rows = [json.loads(line) for line in path.read_text("utf-8").splitlines()]
+        rank = next((rank for rank, row in enumerate(rows) if row["ref"] == f"{book}.{chapter}.{number}"), None)
+        if rank is not None:
+            found[path.stem] = rows[max(0, rank - context):rank + context + 1]
+    return found
 
 
 def aleppo_pages(book: str, verse: tuple[int, int]) -> list[str]:
@@ -280,7 +234,7 @@ def main() -> None:
     parser.add_argument("book")
     parser.add_argument("verse", help="chapitre:verset, numérotation du témoin")
     parser.add_argument("--sans-image", action="store_true", help="dire où c'est, sans rien dessiner")
-    parser.add_argument("--contexte", type=int, default=2, help="lignes de Qumrân autour du verset (2)")
+    parser.add_argument("--contexte", type=int, default=1, help="versets voisins, dans les rouleaux (1)")
     parser.add_argument("--jusqu-au-siecle", type=int, default=6, dest="last_century", help="manuscrits grecs (6)")
     options = parser.parse_args()
     if options.book in GREEK_BOOKS:
@@ -302,14 +256,19 @@ def main() -> None:
     print("\nCODEX D'ALEP, vers 930")
     print("\n".join(f"  {url}" for url in aleppo_pages(options.book, verse)) or "  ce passage est perdu, ou hors de l'index")
 
-    print("\nDÉSERT DE JUDA   ▢▢▢ un blanc du scribe   [ ] une lettre restituée, non vue")
-    rows = Qumran().lines(options.book, verse, options.contexte)
-    for scroll, fragment, line, text in rows:
-        print(f"  {scroll} {fragment}, {line} : {text}")
+    print("\nDÉSERT DE JUDA — transcriptions de M. Abegg (ETCBC/dss), CC BY-NC 4.0")
+    print("▢▢▢ blanc du scribe   […] perdu   א֯ lettre incertaine   ⁽ ⁾ ajouté au-dessus de la ligne   ⟨ ⟩ corrigé   ⟦ ⟧ effacé   | fin de ligne")
+    rows = judean_desert_rows(options.book, verse, options.contexte)
+    for scroll, near in rows.items():
+        print(f"\n  {scroll}")
+        for row in near:
+            print(f"    {row['c']}:{row['v']}  ({row['ou']})  {row['t']}")
     if not rows:
-        print("  rien de conservé pour ce verset dans les rouleaux transcrits")
+        print("  rien de conservé pour ce verset")
     if not options.sans_image:
-        for column in sorted({int(fragment) for scroll, fragment, _, _ in rows if scroll == "1Qisaa"}):
+        here = f"{options.book}.{chapter}.{number}"
+        places = [row["ou"] for row in rows.get("1Qisaa", []) if row["ref"] == here]
+        for column in sorted({int(place.split(":")[0]) for spot in places for place in spot.split(" ‖ ")}):
             path, box = isaiah_column(column)
             print("  ", on_black(path, views / f"{slug}-1QIsaa-colonne-{column}.png", box))
 

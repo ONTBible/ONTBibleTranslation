@@ -469,7 +469,7 @@ dépôt==, pour deux raisons : leur poids, et leurs droits.
 |---|---|---|
 | codex de Leningrad, 1008 | les 920 pages du texte, en couleur | le site dit « domaine public », la mire sur la page dit « © Bruce E. Zuckerman » : on consulte |
 | grand rouleau d'*Ésaïe* (1QIsaᵃ) | les 54 colonnes, repérées une à une | domaine public |
-| rouleaux du désert de Juda | la transcription de Martin Abegg, lettre à lettre | CC BY-NC 4.0 : on consulte |
+| autres rouleaux du désert de Juda | le texte seul, dans `he-judean-desert/` | CC BY-NC 4.0 |
 | codex d'Alep, vers 930 | l'adresse de la page | on consulte |
 | papyrus et codex grecs à majuscules | l'adresse de la photo ; le texte est dans `grc-manuscripts/` | photos : droits des bibliothèques, on ne télécharge pas |
 
@@ -478,12 +478,41 @@ versets du témoin. ==Une fiche peut citer ce qu'on a vu== et donner le lien ; m
 une image à un lecteur demande d'abord de vérifier ses droits, et seul le rouleau
 d'*Ésaïe* est libre sans réserve.
 
-Dans la sortie, `▢▢▢` est un blanc du scribe et `[ ]` une lettre que personne n'a
-vue : l'éditeur la restitue. Un passage entre crochets ne prouve rien. La
-transcription ne note pas tous les blancs ; l'image tranche.
+La transcription des rouleaux ne note pas tous les blancs ; l'image tranche.
 
 Pour la *Berit Hadashah*, le texte vient du dossier voisin, `grc-manuscripts/`, et
 l'outil ajoute l'adresse des photos.
+
+## `he-judean-desert/` — les rouleaux bibliques du désert de Juda
+
+Décision de l'auteur du 1er janvier 2027 : reprendre la transcription de Martin Abegg.
+262 rouleaux, 11 168 versets, de Qumrân, Murabbaʿat, Massada et des grottes voisines : un
+fichier par rouleau, une ligne par verset. `scripts/judean_desert_scrolls.py` l'écrit.
+
+    {"ref":"Isa.9.1","c":9,"v":1,"ou":"8:18-19","t":"העמ ההולכים בחושך | ראו אור גדול … ▢▢▢"}
+
+`ou` dit le fragment ou la colonne, puis les lignes.
+
+| signe | ce qu'il dit |
+|---|---|
+| `▢▢▢` | un blanc laissé par le scribe |
+| `[…]` | perdu, ou restitué par un éditeur moderne |
+| `א֯` | une lettre abîmée, lue sans certitude |
+| `⁽י⁾` | une lettre ajoutée au-dessus de la ligne |
+| `⟨י⟩` | une lettre corrigée par une main ancienne |
+| `⟦י⟧` | une lettre effacée par une main ancienne |
+| `\|` | une fin de ligne ; `‖`, un autre fragment |
+
+==On ne prend que ce que le cuir porte== : ce que les éditeurs ont deviné n'y est pas.
+Un mot peut finir par la forme ordinaire de la lettre (`העמ`) : la transcription la donne ainsi.
+
+==Licence : CC BY-NC 4.0==, M. Abegg, J. Bowley, E. Cook, édités par J. Jacobs, M. Naaijer
+et D. Roorda (ETCBC/dss). La clause non commerciale est tenue : ==l'app et le site sont
+gratuits, et le resteront== (l'auteur, 1er janvier 2027). Rien de ce dossier n'entre dans
+un livre vendu. Comme `grc-manuscripts/`, il n'est pas au `MANIFEST.json`.
+
+Chaque verset assez long a été confronté au codex de Leningrad : aucun n'est rangé sous un
+faux numéro. Les écarts qui restent sont des trous du cuir ou de vraies variantes.
 
 ## `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 

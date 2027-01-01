@@ -305,8 +305,8 @@
    "name": "Les rouleaux du désert de Juda, transcrits",
    "date": "du IIIᵉ siècle avant notre ère au IIᵉ après",
    "covers": "des fragments de presque tous les livres",
-   "rights": "Martin Abegg, James Bowley et Edward Cook ; ETCBC/dss, CC BY-NC 4.0. On consulte, on ne redistribue pas.",
-   "features": "https://raw.githubusercontent.com/ETCBC/dss/10eef762bdad862305947e17e8c34b29c0a86604/tf/1.9/{feature}.tf"
+   "rights": "Martin Abegg, James Bowley et Edward Cook ; ETCBC/dss, CC BY-NC 4.0 : l'app et le site sont gratuits, et le resteront.",
+   "text": "sources/he-judean-desert/, écrit par scripts/judean_desert_scrolls.py"
   },
   "aleppo": {
    "name": "Codex d'Alep",
