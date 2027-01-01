@@ -10,7 +10,7 @@
 
 ### Un mouton, une pièce
 
-Un homme a cent moutons et il en perd un. [[La-femme-aux-dix-drachmes|Une femme]] perd une pièce d'argent, la retrouve et appelle ses voisines : « *réjouissez-vous avec moi, car j'ai trouvé la drachme que j'avais* apōlesa » (*Luc* 15:9). Le verbe est (*apollumi* / ἀπόλλυμι).
+[[Le-berger-aux-cent-brebis|Un homme]] a cent moutons et il en perd un. [[La-femme-aux-dix-drachmes|Une femme]] perd une pièce d'argent, la retrouve et appelle ses voisines : « *réjouissez-vous avec moi, car j'ai trouvé la drachme que j'avais* apōlesa » (*Luc* 15:9). Le verbe est (*apollumi* / ἀπόλλυμι).
 
 Il veut dire perdre. Il veut dire aussi ==détruire, faire périr==. Et quand le sujet subit l'action, il veut dire se perdre, être perdu, périr. En français, il faut plusieurs verbes pour rendre celui-là.
 

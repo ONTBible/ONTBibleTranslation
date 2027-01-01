@@ -10,7 +10,7 @@ Les voix répondent par deux images : « *Si elle est une muraille, nous bâtir
 
 ## Qui parle ?
 
-Le texte ne le dit pas. Ce sont peut-être des frères : plus haut, [[La-Shulammit|la jeune femme]] du poème a parlé des fils de [[La-mere-de-la-Shulammit|sa mère]] (*Cantique* 1:6). Au verset suivant, une femme répond : « *Moi, je suis une muraille* » (*Cantique* 8:10). Est-ce la petite sœur devenue grande, ou une autre ? Le poème ne le précise pas. La petite sœur n'a pas de nom.
+Le texte ne dit pas de qui sont ces voix. Ce sont peut-être des frères : plus haut, [[La-Shulammit|la jeune femme]] du poème a parlé des fils de [[La-mere-de-la-Shulammit|sa mère]] (*Cantique* 1:6). Au verset suivant, une femme répond : « *Moi, je suis une muraille* » (*Cantique* 8:10). Est-ce la petite sœur devenue grande, ou une autre ? Le poème ne le précise pas. La petite sœur n'a pas de nom.
 
 ## D'où nous le savons
 

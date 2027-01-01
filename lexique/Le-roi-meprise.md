@@ -2,7 +2,7 @@
 
 ## Une royauté prise par la ruse
 
-Au bord du [[Ḥiddeqel|Ḥiddèqèl]], un envoyé que le texte ne nomme pas annonce à [[Daniyyeʾl|DāniyyÉʾl]] les rois du Septentrion. Le dernier est « *un méprisé, à qui l'on n'aura pas donné l'éclat de la* **malkhūth** » (*Daniel* 11:21). Il la prend par des flatteries. Des armées sont brisées devant lui, et [[Le-nagid-de-la-berit|un *nāgīd* de la **bəřīth**]] avec elles (*Daniel* 11:22).
+Au bord du [[Ḥiddeqel|Ḥiddèqèl]], un envoyé que le texte ne nomme pas annonce à [[Daniyyeʾl|DāniyyÉʾl]] les rois du Septentrion. Le dernier est « *un méprisé, à qui l'on n'aura pas donné l'éclat de la* **malkhūth** » (*Daniel* 11:21). Il la prend par des flatteries. Des armées sont brisées devant lui, et [[Le-nagid-de-la-berit|un nāgīd de la bəřīth]] avec elles (*Daniel* 11:22).
 
 Il bat [[Le-roi-du-Midi-trahi-a-sa-table|le roi du Midi]], que les siens trahissent (*Daniel* 11:25-26). Les deux rois mangent à la même table, et ils se mentent (*Daniel* 11:27). Quand il revient au Midi, des navires de [[Kittim|Kittīm]] l'arrêtent (*Daniel* 11:30).
 

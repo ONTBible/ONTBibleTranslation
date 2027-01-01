@@ -2,7 +2,7 @@
 
 ## Fort, puis dépassé
 
-Au bord du [[Ḥiddeqel|Ḥiddèqèl]], un envoyé que le texte ne nomme pas annonce à [[Daniyyeʾl|DāniyyÉʾl]] les rois qui viennent. Une grande **malkhūth** vient de se briser en quatre. Le verset suivant parle d'un roi : « *Le* **mèlèkh** *du Midi sera fort* » (*Daniel* 11:5). On n'en apprend pas plus. Le même verset passe à [[Le-sar-plus-fort-que-le-roi-du-Midi|l'un de ses **sāřīm**]], qui devient plus fort que lui.
+Au bord du [[Ḥiddeqel|Ḥiddèqèl]], un envoyé que le texte ne nomme pas annonce à [[Daniyyeʾl|DāniyyÉʾl]] les rois qui viennent. Une grande **malkhūth** vient de se briser en quatre. Le verset suivant parle d'un roi : « *Le* **mèlèkh** *du Midi sera fort* » (*Daniel* 11:5). On n'en apprend pas plus. Le même verset passe à [[Le-sar-plus-fort-que-le-roi-du-Midi|l'un de ses sāřīm]], qui devient plus fort que lui.
 
 Le Midi, c'est (*nègèv* / נֶגֶב). Le mot désigne souvent le midi de [[Yehudah|Yəhūdāh]]. Ici, il va plus loin : trois versets après, le butin est emmené à [[Mitsrayim|Mitsřayim]] (*Daniel* 11:8).
 
