@@ -517,8 +517,8 @@ faux numéro. Les écarts qui restent sont des trous du cuir ou de vraies varian
 ## `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
 Décision de l'auteur du 1er janvier 2027. Ce dossier porte le texte de tous les papyrus
-et codex à majuscules de la *Berit Hadashah* que l'INTF, à Münster, a transcrits :
-un fichier par manuscrit, une ligne par verset, et `catalog.json` pour les dates et les
+et codex à majuscules de la *Berit Hadashah* que l'INTF, à Münster, a transcrits, et
+les livres que seul l'IGNTP, à Birmingham, donne (`igntp` dans le catalogue) : un fichier par manuscrit, une ligne par verset, et `catalog.json` pour les dates et les
 livres. `scripts/greek_transcriptions.py` l'écrit ; on ne le corrige pas à la main.
 
     {"ref":"Jn.1.18","c":1,"v":18,"t":"θ̅ν̅ ουδεις εωρακεν πωποται· μο̣|νογενης θ̅ς̅ …"}
@@ -532,21 +532,28 @@ livres. `scripts/greek_transcriptions.py` l'écrit ; on ne le corrige pas à la 
 | `▢▢▢` | un blanc |
 | `[… perdu …]` | un trou, ou une page perdue |
 | `⟨1re main : ος ; correcteur 3 : θεος⟩` | ce que le scribe avait écrit, puis ce qu'une autre main a mis |
-| `"omis":true` | le manuscrit saute ce verset, selon l'INTF |
+| `ημω(ν)` | des lettres que le scribe a abrégées (Birmingham) |
+| `›` | un chevron du scribe, qui signale une citation ou remplit la ligne |
+| `"omis":true` | le manuscrit saute ce verset, selon ses éditeurs |
 | `Jn.titre`, `Jn.fin` | le titre que le manuscrit donne au livre |
 
-==Licence : CC BY 4.0==, Institut für Neutestamentliche Textforschung. L'attribution est
-due partout où ce texte paraît. Nous avons changé la notation, du TEI à celle-ci, pas le
+==Licence : CC BY 4.0==, Institut für Neutestamentliche Textforschung et International
+Greek New Testament Project. L'attribution est due partout où ce texte paraît. Nous avons changé la notation, du TEI à celle-ci, pas le
 texte, sauf quelques fautes de saisie : des lettres tapées au clavier latin, et six versets
-de P41 et de 0209 rangés sous un faux numéro. ==Le dossier n'est pas au `MANIFEST.json`== : le lecteur ne le voit pas encore.
+de P41 et de 0209 rangés sous un faux numéro. Les mots écrits en marge ne sont pas
+repris, sauf quand un correcteur les y a mis. ==Le dossier n'est pas au `MANIFEST.json`== : le lecteur ne le voit pas encore.
 
 **Un manuscrit absent d'un verset ne prouve rien à lui seul** : la page peut être perdue,
 ou pas encore transcrite (`sans_transcription` dans le catalogue). Une omission se
 confirme sur la photo.
 
-Le 1er janvier 2027 : 240 manuscrits, 69 024 versets. Chaque verset de plus de 25 lettres a
-été confronté au même verset du SBLGNT et du texte byzantin ; quatre seulement ne leur
-ressemblent pas, et ce sont des variantes ou un autre découpage.
+Birmingham comble 72 manuscrits (*Jean*, *Romains*, *Galates*, *Éphésiens*), pris dans la
+copie des archives du web quand son serveur ne répond pas. Deux fichiers, 0150 et 0261 en
+*Galates*, portent encore une licence CC BY-NC-SA : on les laisse.
+
+Le 1er janvier 2027 : 302 manuscrits, 87 593 versets. Chaque verset de plus de 25 lettres a
+été confronté au même verset du SBLGNT et du texte byzantin ; dix-huit seulement ne leur
+ressemblent pas, et ce sont des variantes, des fragments trop courts ou un autre découpage.
 
 **Libre, on la prend ; protégée, on fait la nôtre** — décision de l'auteur du même jour.
 Le texte d'un scribe n'appartient à personne, mais la transcription d'un savant peut

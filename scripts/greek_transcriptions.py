@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Ranger dans le dépôt le texte des manuscrits grecs, tel que l'INTF l'a transcrit.
+"""Ranger dans le dépôt le texte des manuscrits grecs, tel que l'INTF et l'IGNTP l'ont transcrit.
 
-    python3 scripts/greek_transcriptions.py --telecharger   prendre à Münster ce qui manque
+    python3 scripts/greek_transcriptions.py --telecharger   prendre ce qui manque
     python3 scripts/greek_transcriptions.py --ecrire        en faire sources/grc-manuscripts/
 
 Un fichier par manuscrit, une ligne par verset : {"ref":"Jn.1.18","c":1,"v":18,"t":"…"}.
 Un verset que le manuscrit saute porte "omis":true ; un titre, "ref":"Jn.titre" ou "Jn.fin".
+Münster (INTF) passe d'abord ; Birmingham (IGNTP) donne les livres que Münster n'a pas.
 La notation de `t` est décrite dans sources/README.md. Les XML d'origine restent dans
 `~/ONTBible/manuscrits/grec/entiers/` (ou `$ONT_MANUSCRIPTS`).
 """
@@ -19,6 +20,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import zipfile
 from collections.abc import Iterator
 from pathlib import Path
 
@@ -26,6 +28,14 @@ REPOSITORY = Path(__file__).resolve().parent.parent
 TRANSCRIPTIONS = REPOSITORY / "sources/grc-manuscripts"
 LIBRARY = Path(os.environ.get("ONT_MANUSCRIPTS", Path.home() / "ONTBible/manuscrits")) / "grec/entiers"
 SERVICE = "https://ntvmr.uni-muenster.de/community/vmr/api/"
+# Le serveur de Birmingham ne répond pas toujours : on prend la copie des archives du web.
+WEB_ARCHIVE = "http://web.archive.org/web/"
+BIRMINGHAM = "https://itseeweb.cal.bham.ac.uk/"
+BIRMINGHAM_JOHN = f"{WEB_ARCHIVE}2024id_/{BIRMINGHAM}iohannes/downloads/IGNTP_greek_john_transcriptions.zip"
+BIRMINGHAM_PAUL = (
+    "http://web.archive.org/cdx/search/cdx?url=itseeweb.cal.bham.ac.uk/epistulae/&matchType=prefix"
+    "&collapse=urlkey&filter=statuscode:200&filter=original:.*/NT_GRC_.*xml&fl=original,timestamp"
+)
 LICENCE = "https://creativecommons.org/licenses/by/4.0/"
 SECONDS_BETWEEN_REQUESTS = 2
 
@@ -49,18 +59,21 @@ MISNUMBERED = {
     "0209": {"2Co.6.2": None, "2Pe.1.2": None, "2Pe.1.3": None},
 }
 LOST = " [… perdu …] "
+OMITTED = re.compile(r"\s*(?:&om;|om|OM)\s*(?=<|$)")  # le mot d'éditeur de Birmingham
 EMPTY_TAGS = {"lb", "cb", "pb", "gap", "space"}
-# L'INTF a parfois tapé l'omicron avec le o latin, et laissé des espaces sans largeur.
-LATIN_LOOKALIKES = str.maketrans({"o": "ο", "O": "Ο", "b": "β", "s": "ς", "\u200b": None, "↵": None})
+# Fautes de saisie : l'omicron tapé avec le o latin, des espaces sans largeur, un w égaré.
+# Le chevron du scribe (`>` chez Birmingham) marque une citation ou remplit une fin de ligne.
+LATIN_LOOKALIKES = str.maketrans({"o": "ο", "O": "Ο", "b": "β", "s": "ς", "\u200b": None, "↵": None, ">": "›", "w": None})
 ROMAN = {"I": 1, "V": 5, "X": 10}
 
 
-def read_tei(source: str) -> str:
+def read_tei(source: str, words_are_tagged: bool = False) -> str:
     """Le texte d'un bloc TEI, dans la notation du dépôt.
 
     L'INTF laisse parfois une balise ouverte, ou croise deux balises : un lecteur XML
     refuserait le verset entier. Ici, une fermeture clôt aussi ce qui restait ouvert dedans,
-    et une fermeture sans ouverture est ignorée. Les balises de mots (`w`) n'apportent rien.
+    et une fermeture sans ouverture est ignorée. Un mot écrit dans la marge n'est pas le
+    verset, sauf quand un correcteur l'y a mis.
     """
     opened: list[tuple[str, dict[str, str], str]] = [("", {}, "")]
 
@@ -69,14 +82,22 @@ def read_tei(source: str) -> str:
         opened[-1] = tag, attributes, inside + text
 
     def close() -> None:
-        write_closed = notation(*opened.pop())
-        write(write_closed)
+        tag, attributes, inside = opened.pop()
+        in_correction = any(name == "rdg" for name, *_ in opened)
+        beside_text = tag == "num" or (tag == "seg" and attributes.get("type") == "margin")
+        if in_correction or not beside_text:
+            write(notation(tag, attributes, inside))
 
     for text, markup in re.findall(r"([^<]*)(<!--.*?-->|<[^<>]*>?)?", source, re.DOTALL):
-        if "\0" not in text:  # restes d'un traitement de texte, collés dans une transcription
+        if "\0" not in text and not OMITTED.fullmatch(text):  # restes d'un traitement de texte, collés dans une transcription
             write(html.unescape(text).translate(LATIN_LOOKALIKES))
         named = re.match(r"<(/?)(\w+)", markup)
-        if not named or named[2] == "w":
+        if not named:
+            continue
+        if named[2] == "w":
+            # Birmingham n'écrit pas l'espace entre deux mots : c'est la balise qui le dit.
+            if not named[1] and words_are_tagged:
+                write(" ")
             continue
         tag = "lb" if named[2].startswith("lb") else named[2]
         if named[1]:
@@ -101,6 +122,8 @@ def notation(tag: str, attributes: dict[str, str], inside: str) -> str:
             return mark_letters(inside, "\u0323")
         case "hi" if attributes.get("rend") == "overline":
             return mark_letters(inside, "\u0305")
+        case "ex":
+            return f"({inside})"
         case "gap":
             return LOST
         case "space":
@@ -135,12 +158,14 @@ def mark_letters(text: str, mark: str) -> str:
 
 def tidy(text: str) -> str:
     text = re.sub(r"\s+", " ", text).replace("][", "").strip()
+    text = re.sub(r"\[ (?=[^…])", " [", text).replace("  ", " ").strip()
+    text = re.sub(r"(?<!…)\] \[(?!…)", " ", text)
     text = re.sub(r"(\[… perdu …\][ |]*)+(?=\[… perdu …\])", "", text)
     text = re.sub(r"\|( \|)+", "|", text)
     return text if any(letter.isalpha() for letter in text.replace("perdu", "")) else ""
 
 
-def verses(tei: str) -> Iterator[dict]:
+def verses(tei: str, words_are_tagged: bool = False) -> Iterator[dict]:
     """Chaque verset transcrit ; un bloc vide est un verset que l'INTF note omis par le manuscrit."""
     for label, attributes, block in re.findall(
         r'<ab\b[^<>]*?\bn="([^"]+)"([^<>]*)>(.*?)(?:</ab>|(?=<ab\b)|(?=</div>))', tei, re.DOTALL,
@@ -155,8 +180,10 @@ def verses(tei: str) -> Iterator[dict]:
             continue
         if attributes.endswith("/"):
             yield row | {"omis": True}
-        elif text := tidy(read_tei(block)):
+        elif text := tidy(read_tei(block, words_are_tagged)):
             yield row | {"t": text}
+        elif words_are_tagged and re.search(rf"(?:^|>){OMITTED.pattern}", block):
+            yield row | {"omis": True}
 
 
 def renumbered(rows: Iterator[dict], name: str) -> Iterator[dict]:
@@ -183,14 +210,18 @@ def one_row_per_verse(rows: Iterator[dict]) -> list[dict]:
     return list(merged.values())
 
 
-def titles(tei: str) -> Iterator[dict]:
+def books_of(rows: list[dict]) -> list[str]:
+    return list(dict.fromkeys(row["ref"].split(".")[0] for row in rows))
+
+
+def titles(tei: str, words_are_tagged: bool = False) -> Iterator[dict]:
     """Le titre qu'un manuscrit donne au livre, au début ou à la fin."""
     for place, number, block in re.findall(r'<div type="(incipit|explicit)" n="B(\d\d)\w+"[^>]*>(.*?)</div>', tei, re.DOTALL):
-        text = tidy(read_tei(block))
+        text = tidy(read_tei(block, words_are_tagged))
         if text and text != "null":
             yield {"ref": f"{BOOKS[int(number) - 1]}.{'titre' if place == 'incipit' else 'fin'}", "t": text}
     for number, chapter, block in re.findall(r'<ab\b[^<>]*n="B(\d\d)K([01])V0"[^<>]*>(.*?)</ab>', tei, re.DOTALL):
-        if text := tidy(read_tei(block)):
+        if text := tidy(read_tei(block, words_are_tagged)):
             yield {"ref": f"{BOOKS[int(number) - 1]}.{'titre' if chapter == '0' else 'fin'}", "t": text}
 
 
@@ -203,10 +234,12 @@ def century(dating: str) -> int | None:
     return sum(-value if value < max(values[place:]) else value for place, value in enumerate(values))
 
 
+def fetch(url: str) -> bytes:
+    return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=600).read()
+
+
 def request(service: str, **parameters) -> bytes:
-    url = SERVICE + service + "?" + urllib.parse.urlencode(parameters)
-    question = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    return urllib.request.urlopen(question, timeout=600).read()
+    return fetch(SERVICE + service + "?" + urllib.parse.urlencode(parameters))
 
 
 def catalogue() -> list[dict]:
@@ -242,33 +275,73 @@ def download() -> None:
         time.sleep(SECONDS_BETWEEN_REQUESTS)
 
 
+def download_birmingham() -> None:
+    shelf = LIBRARY.parent / "igntp"
+    (shelf / "paul").mkdir(parents=True, exist_ok=True)
+    if not (shelf / "john-greek.zip").exists():
+        (shelf / "john-greek.zip").write_bytes(fetch(BIRMINGHAM_JOHN))
+    for line in fetch(BIRMINGHAM_PAUL).decode().splitlines():
+        address, timestamp = line.split()
+        target = shelf / "paul" / address.rsplit("/", 1)[1]
+        if target.exists() or not re.match(r"NT_GRC_(0|P)", target.name):
+            continue
+        try:
+            target.write_bytes(fetch(f"{WEB_ARCHIVE}{timestamp}id_/{address}"))
+        except (urllib.error.URLError, TimeoutError) as error:
+            print(f"{target.name} : {error}", file=sys.stderr)
+        time.sleep(SECONDS_BETWEEN_REQUESTS)
+
+
+def birmingham_files() -> dict[str, list[str]]:
+    """Par manuscrit, les fichiers TEI de l'IGNTP dont l'en-tête dit CC BY 4.0."""
+    shelf = LIBRARY.parent / "igntp"
+    files: dict[str, list[str]] = {}
+    if (shelf / "john-greek.zip").exists():
+        with zipfile.ZipFile(shelf / "john-greek.zip") as archive:
+            for path in archive.namelist():
+                if named := re.search(r"(?:^|/)04_((?:0|P)\w*)\.xml$", path):
+                    files.setdefault(named[1], []).append(archive.read(path).decode("utf-8"))
+    for path in sorted((shelf / "paul").glob("*.xml")):
+        files.setdefault(path.stem.split("_")[2], []).append(path.read_text("utf-8"))
+    return {name: free for name, contents in files.items() if (free := [tei for tei in contents if "CC BY 4.0" in tei])}
+
+
 def write() -> None:
     TRANSCRIPTIONS.mkdir(parents=True, exist_ok=True)
     for stale in TRANSCRIPTIONS.glob("*.jsonl"):
         stale.unlink()
     written, silent, refused = {}, [], []
+    birmingham = birmingham_files()
     for manuscript in catalogue():
         name, path = siglum(manuscript), LIBRARY / f"{manuscript['docID']}.xml"
         content = path.read_text("utf-8") if path.exists() else ""
         found = one_row_per_verse(renumbered(verses(content), name))
+        if found and LICENCE not in content:
+            refused.append(name)
+            found = []
+        from_munster = books_of(found)
+        named = one_row_per_verse(titles(content)) if found else []
+        for tei in birmingham.get(name, []):
+            found += [row for row in one_row_per_verse(verses(tei, words_are_tagged=True)) if row["ref"].split(".")[0] not in from_munster]
+            named += [row for row in one_row_per_verse(titles(tei, words_are_tagged=True)) if row["ref"].split(".")[0] not in from_munster]
         if not found:
             silent.append(name)
             continue
-        if LICENCE not in content:
-            refused.append(name)
-            continue
-        named = one_row_per_verse(titles(content))
         rows = [json.dumps(row, ensure_ascii=False, separators=(",", ":")) for row in named + found]
         (TRANSCRIPTIONS / f"{name}.jsonl").write_text("\n".join(rows) + "\n", "utf-8")
         written[name] = {
             "intf": manuscript["docID"], "nom": GREAT_CODICES.get(name), "date": manuscript["orig"],
-            "siecle": century(manuscript["orig"]), "livres": list(dict.fromkeys(row["ref"].split(".")[0] for row in found)),
+            "siecle": century(manuscript["orig"]), "livres": books_of(found),
+            "igntp": [book for book in books_of(found) if book not in from_munster],
             "versets": sum("t" in row for row in found), "omis": sum("omis" in row for row in found),
         }
     (TRANSCRIPTIONS / "catalog.json").write_text(json.dumps({
-        "oeuvre": "New Testament Virtual Manuscript Room, transcriptions",
-        "attribution": "Institut für Neutestamentliche Textforschung, Münster (INTF), CC BY 4.0. Converti du TEI par l'ONT : le texte n'est pas changé, sa notation l'est.",
-        "licence": "CC BY 4.0", "url": LICENCE, "depot_amont": SERVICE + "transcript/get/",
+        "oeuvre": "Transcriptions de l'INTF (New Testament Virtual Manuscript Room) et de l'IGNTP",
+        "attribution": (
+            "Institut für Neutestamentliche Textforschung, Münster (INTF), et International Greek New Testament Project, "
+            "Birmingham (IGNTP, les livres listés sous « igntp »), CC BY 4.0. Converti du TEI par l'ONT : le texte n'est pas changé, sa notation l'est."
+        ),
+        "licence": "CC BY 4.0", "url": LICENCE, "depot_amont": SERVICE + "transcript/get/", "depot_igntp": BIRMINGHAM + "igntp/transcriptions.html",
         "manuscrits": written, "sans_transcription": silent,
     }, ensure_ascii=False, indent=1) + "\n", "utf-8")
     print(f"{len(written)} manuscrits, {sum(entry['versets'] for entry in written.values())} versets ; {len(silent)} sans transcription ; sans licence : {refused}")
@@ -283,5 +356,6 @@ if __name__ == "__main__":
         parser.error("choisir --telecharger ou --ecrire")
     if options.telecharger:
         download()
+        download_birmingham()
     if options.ecrire:
         write()

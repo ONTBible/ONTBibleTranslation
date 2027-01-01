@@ -128,7 +128,7 @@ def as_list(value) -> list:
 
 
 class GreekManuscripts:
-    """Le texte vient de sources/grc-manuscripts/ ; le service de Münster ne donne que l'adresse des photos."""
+    """Le texte vient de sources/grc-manuscripts/ ; le service de Münster n'ajoute que l'adresse des photos."""
 
     # L'INTF numérote les papyrus à partir de 10001, les majuscules de 20001, les minuscules de 30001.
     FIRST_MINUSCULE = 30000
@@ -151,7 +151,7 @@ class GreekManuscripts:
             if "t" in row:
                 found[name] = row["t"]
             elif "omis" in row:
-                found[name] = "OMET ce verset, selon l'INTF"
+                found[name] = "OMET ce verset, selon ses éditeurs"
             elif neighbour := next((ref for ref in (before, after) if "t" in rows.get(ref, {})), None):
                 found[name] = f"aucun texte, alors que {neighbour} est transcrit : omis, ou perdu à cet endroit"
         return found
@@ -190,7 +190,7 @@ class GreekManuscripts:
 
 
 def show_greek(book: str, verse: tuple[int, int], last_century: int) -> None:
-    print(f"\nMANUSCRITS GRECS, jusqu'au {last_century}e siècle — transcriptions de l'INTF, Münster, CC BY 4.0")
+    print(f"\nMANUSCRITS GRECS, jusqu'au {last_century}e siècle — transcriptions de Münster (INTF) et de Birmingham (IGNTP), CC BY 4.0")
     print("θ̅ς̅ nom sacré abrégé   [ ] lettre restituée, non vue   α̣ lettre incertaine   | fin de ligne   ‖ fin de page   ⟨ ⟩ texte corrigé")
     greek = GreekManuscripts(book, verse, last_century)
     readings, photographs = greek.readings(), greek.photographs()
