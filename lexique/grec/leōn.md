@@ -14,7 +14,7 @@ Il rugit, il rôde, il cherche qui avaler. C'est ainsi que la première lettre d
 
 ### Le lion de Yəhūdāh
 
-Un ancien annonce la victoire du « leōn *de la tribu de* [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] » (*Apocalypse* 5:5). Le verset suivant montre un agneau debout. Le titre rappelle la parole de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] à son fils : [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] est « *un petit de lion* » (*Genèse* 49:9).
+[[L-ancien-qui-explique-la-vision|Un ancien]] annonce la victoire du « leōn *de la tribu de* [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] » (*Apocalypse* 5:5). Le verset suivant montre un agneau debout. Le titre rappelle la parole de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] à son fils : [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] est « *un petit de lion* » (*Genèse* 49:9).
 
 L'hébreu de ce verset dit (*ʾařyéh* / אַרְיֵה | *leōn* / λέων). La Septante, la traduction grecque de la Bible hébraïque, a ce mot ou sa forme courte sous *leōn* 59 fois sur 77 emplois comparés. ==L'hébreu a plusieurs noms pour le lion== : *kəfīř*, 13 fois, reçoit le même mot grec.
 

@@ -11,7 +11,7 @@
 
 ### Trois pains au milieu de la nuit
 
-« *Ami, prête-moi* treis *pains* » (*Luc* 11:5). Un voyageur vient d'arriver chez l'homme qui parle, et il n'a rien à lui servir. Trois se dit (*treis* / τρεῖς), et *tria* devant les noms neutres, une troisième sorte de noms à côté du masculin et du féminin.
+« *Ami, prête-moi* treis *pains* » (*Luc* 11:5). [[L-ami-arrive-de-voyage|Un voyageur]] vient d'arriver chez [[L-ami-qui-demande-trois-pains|l'homme qui parle]], et il n'a rien à lui servir. Trois se dit (*treis* / τρεῖς), et *tria* devant les noms neutres, une troisième sorte de noms à côté du masculin et du féminin.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot répond à (*shālosh* / שָׁלֹשׁ | *treis* / τρεῖς), « trois », 246 fois sur 263.
 

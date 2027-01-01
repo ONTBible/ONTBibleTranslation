@@ -19,7 +19,7 @@ Dans une autre scène, il sert deux fois dans la même phrase : « *D'où aurio
 
 Un prix : [[Kefaʾ|Kéfāʾ]] demande à [[Shappiraʾ|Shappīřāʾ]] si le champ a été vendu « tosoutou », « tant », et elle répond : « *Oui,* tosoutou » (*Actes* 5:8). La somme n'est pas écrite.
 
-Un temps : « tosoutō *temps je suis avec vous, et tu ne me connais pas,* [[Filippos-l-un-des-Douze|Filippos]] *?* » (*Jean* 14:9). Le fils aîné compte de même devant son père : « *voilà* tosauta *années que je te sers* » (*Luc* 15:29).
+Un temps : « tosoutō *temps je suis avec vous, et tu ne me connais pas,* [[Filippos-l-un-des-Douze|Filippos]] *?* » (*Jean* 14:9). [[Le-fils-aine-qui-ne-veut-pas-entrer|Le fils aîné]] compte de même devant [[Le-pere-des-deux-fils|son père]] : « *voilà* tosauta *années que je te sers* » (*Luc* 15:29).
 
 Une confiance : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'étonne d'un centurion. « *Chez personne en* [[Yisraʾel|YisřāʾÉl]] *je n'ai trouvé* tosautēn *confiance* » (*Matthieu* 8:10).
 

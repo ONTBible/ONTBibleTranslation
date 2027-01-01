@@ -20,7 +20,7 @@ On coud une pièce neuve sur un vieux manteau. La pièce tire, « *et la déchi
 
 ### La fin comparée au début
 
-Le mot met parfois en regard un premier état et un dernier. Un homme débarrassé d'une **řūaḥ** impure la voit revenir avec sept autres, « *et les dernières choses de cet homme deviennent* kheirona *que les premières* » (*Luc* 11:26).
+Le mot met parfois en regard un premier état et un dernier. [[L-homme-ou-l-esprit-revient|Un homme débarrassé]] d'une **řūaḥ** impure la voit revenir avec sept autres, « *et les dernières choses de cet homme deviennent* kheirona *que les premières* » (*Luc* 11:26).
 
 À un homme qu'il a remis debout, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Vois, tu es devenu bien portant. Ne manque plus la cible, pour qu'il ne t'arrive pas quelque chose de* kheiron » (*Jean* 5:14). Il ne précise pas quoi.
 

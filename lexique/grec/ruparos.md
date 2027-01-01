@@ -12,7 +12,7 @@
 
 Une laine encore grasse, un blé qu'on n'a pas vanné, une pièce de mauvais métal : les Grecs les disent (*ruparos* / ῥυπαρός). C'est ce qui est sale, ou mêlé de ce qui devrait être ôté.
 
-La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagine deux hommes qui entrent dans l'assemblée. L'un a des bagues d'or et un vêtement éclatant. L'autre est « *un pauvre au vêtement* ruparos » (*Jacques* 2:2). Au premier on offre une bonne place. À l'autre on dit : « *Toi, tiens-toi debout* […] » (2:3). ==La saleté est sur l'habit, et c'est l'homme qu'on juge.==
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagine deux hommes qui entrent dans l'assemblée. [[L-homme-a-l-anneau-d-or|L'un]] a des bagues d'or et un vêtement éclatant. [[Le-pauvre-qu-on-laisse-debout|L'autre]] est « *un pauvre au vêtement* ruparos » (*Jacques* 2:2). Au premier on offre une bonne place. À l'autre on dit : « *Toi, tiens-toi debout* […] » (2:3). ==La saleté est sur l'habit, et c'est l'homme qu'on juge.==
 
 La Septante a employé ce mot pour les vêtements sales de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], le **kohén gādōl**, que l'on fait ôter dans une vision de [[Zekharyah-le-naviʾ|ZəkhařYāh]] (*Zacharie* 3:4).
 

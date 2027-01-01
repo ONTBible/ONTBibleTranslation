@@ -13,7 +13,7 @@ Une terre sèche, un bois qui résiste à la main, un vin âpre, un vent violent
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie sept fois sur treize pour (*qāshèh* / קָשֶׁה | *sklēros* / σκληρός). L'hébreu le dit de [[Naval|Nāvāl]], un **ʾīsh** dur et mauvais dans ses actes (*1 Samuel* 25:3).
 
-Dans une parabole, un esclave dit à son maître : « *je savais que tu es un* **ʾādām** sklēros, *moissonnant où tu n'as pas semé* » (*Matthieu* 25:24). Des disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] jugent sa parole *sklēros* : « *qui peut l'entendre ?* » (*Jean* 6:60). Elle est dure à recevoir.
+Dans une parabole, [[Le-serviteur-qui-enterre-son-talent|un esclave]] dit à [[Le-maitre-des-talents|son maître]] : « *je savais que tu es un* **ʾādām** sklēros, *moissonnant où tu n'as pas semé* » (*Matthieu* 25:24). Des disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] jugent sa parole *sklēros* : « *qui peut l'entendre ?* » (*Jean* 6:60). Elle est dure à recevoir.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] rapporte la voix entendue sur la route, qui lui parlait en hébreu : « *Il est* sklēron *pour toi de ruer contre des aiguillons* » (*Actes* 26:14). L'aiguillon est la pointe dont on pique une bête pour la faire avancer.
 

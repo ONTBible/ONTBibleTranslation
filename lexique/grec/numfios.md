@@ -23,9 +23,9 @@ En grec, le mot peut aussi dire le gendre. L'hébreu *ḥāthān* a les mêmes d
 
 On demande à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pourquoi ses disciples ne jeûnent pas. Il répond par une noce : on ne jeûne pas tant que le *numfios* est là. « *Mais des jours viendront où le* numfios *leur sera enlevé* » (*Marc* 2:20). Il ne dit pas en clair de qui il parle.
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], lui, se donne une autre place : l'ami du *numfios*, qui se tient là, l'écoute et se réjouit de sa voix (*Jean* 3:29).
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], lui, se donne une autre place : [[L-ami-de-l-epoux|l'ami]] du *numfios*, qui se tient là, l'écoute et se réjouit de sa voix (*Jean* 3:29).
 
-Dans la parabole des dix jeunes filles, il tarde, et l'on s'endort. Le cri vient au milieu de la nuit : « *Voici le* numfios, *sortez à sa rencontre* » (*Matthieu* 25:6).
+Dans la parabole des dix jeunes filles, [[L-epoux-des-dix-jeunes-filles|il]] tarde, et l'on s'endort. Le cri vient au milieu de la nuit : « *Voici le* numfios, *sortez à sa rencontre* » (*Matthieu* 25:6).
 
 ## D'où nous le savons
 

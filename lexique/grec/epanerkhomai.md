@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Un homme de [[Shomron|Shoməřōn]] a conduit un blessé à l'auberge. Le lendemain, il donne deux deniers à l'aubergiste et promet : « *ce que tu dépenseras en plus, moi, à mon retour, je te le rendrai* » (*Luc* 10:35). « À mon retour » se dit avec le verbe (*epanerkhomai* / ἐπανέρχομαι) : revenir sur ses pas, regagner l'endroit d'où l'on est parti.
+[[Le-Samaritain-qui-s-arrete|Un homme]] de [[Shomron|Shoməřōn]] a conduit [[L-homme-blesse-sur-la-route-de-Yeriḥo|un blessé]] à l'auberge. Le lendemain, il donne deux deniers à [[L-aubergiste|l'aubergiste]] et promet : « *ce que tu dépenseras en plus, moi, à mon retour, je te le rendrai* » (*Luc* 10:35). « À mon retour » se dit avec le verbe (*epanerkhomai* / ἐπανέρχομαι) : revenir sur ses pas, regagner l'endroit d'où l'on est parti.
 
-L'autre emploi est aussi dans une parabole. Un homme de haute naissance est allé au loin recevoir la royauté. « *À son retour, ayant reçu la royauté* », il fait appeler les serviteurs à qui il avait laissé de l'argent, pour savoir ce qu'ils en ont tiré (*Luc* 19:15).
+L'autre emploi est aussi dans une parabole. [[L-homme-bien-ne-qui-va-chercher-un-royaume|Un homme de haute naissance]] est allé au loin recevoir la royauté. « *À son retour, ayant reçu la royauté* », il fait appeler les serviteurs à qui il avait laissé de l'argent, pour savoir ce qu'ils en ont tiré (*Luc* 19:15).
 
 Dans les deux récits, ==celui qui revient règle les comptes==.
 

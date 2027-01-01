@@ -17,7 +17,7 @@
 
 ### Avec la détresse
 
-Quatre fois sur dix, le mot vient avec *thlipsis*, la détresse, ce qui presse. Dans la parabole du semeur, l'homme sans racine tient un moment. « *Vienne une détresse ou un* diōgmou *à cause de la parole, aussitôt il trébuche* » (*Matthieu* 13:21).
+Quatre fois sur dix, le mot vient avec *thlipsis*, la détresse, ce qui presse. Dans la parabole du [[Le-semeur|semeur]], l'homme sans racine tient un moment. « *Vienne une détresse ou un* diōgmou *à cause de la parole, aussitôt il trébuche* » (*Matthieu* 13:21).
 
 *Marc* 10:30 le glisse dans une promesse. Qui a quitté maison, famille ou champs à cause de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et de la bonne nouvelle en recevra cent fois plus, dès maintenant, « *avec des* diōgmōn ».
 

@@ -12,7 +12,7 @@
 
 Dans l'*Odyssée*, une femme cache son trouble et force un rire : elle rit *akhreion*, sans raison. Le mot (*akhreios* / ἀχρεῖος) se dit d'un homme sans utilité, d'un fruit qu'on ne peut pas manger, et surtout de la partie d'une armée qui n'est pas bonne pour le combat.
 
-Un esclave a enterré l'argent confié par son maître au lieu de le faire travailler. Le maître ordonne : « *l'esclave* akhreios, *jetez-le dans les ténèbres du dehors* » (*Matthieu* 25:30). Il n'a rien volé, il a rendu la somme. Mais rien n'est sorti de ses mains.
+[[Le-serviteur-qui-enterre-son-talent|Un esclave]] a enterré l'argent confié par [[Le-maitre-des-talents|son maître]] au lieu de le faire travailler. Le maître ordonne : « *l'esclave* akhreios, *jetez-le dans les ténèbres du dehors* » (*Matthieu* 25:30). Il n'a rien volé, il a rendu la somme. Mais rien n'est sorti de ses mains.
 
 L'autre emploi est plus étrange. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à ses disciples : quand ils auront fait tout ce qui leur est commandé, qu'ils disent : « *Nous sommes des esclaves* akhreioi, *nous avons fait ce que nous devions faire* » (*Luc* 17:10). « Inutiles » semble faux, puisque le travail est fait. On peut entendre que ces esclaves n'ont rien apporté de plus que leur dû, et que le maître ne leur doit donc rien. On peut entendre aussi une façon modeste de parler de soi.
 

@@ -11,7 +11,7 @@
 
 ### Mettre hors de vue
 
-Un homme trouve un trésor dans un champ, et il le cache de nouveau (*Matthieu* 13:44). Un autre a peur de son maître : « ekrupsa *ton talent dans la terre* » (*Matthieu* 25:25). Le verbe est (*kruptō* / κρύπτω). Un verbe voisin, *kaluptō*, dit seulement couvrir. *Kruptō* couvre pour que l'on ne trouve pas.
+[[L-homme-au-tresor-cache|Un homme]] trouve un trésor dans un champ, et il le cache de nouveau (*Matthieu* 13:44). [[Le-serviteur-qui-enterre-son-talent|Un autre]] a peur de [[Le-maitre-des-talents|son maître]] : « ekrupsa *ton talent dans la terre* » (*Matthieu* 25:25). Le verbe est (*kruptō* / κρύπτω). Un verbe voisin, *kaluptō*, dit seulement couvrir. *Kruptō* couvre pour que l'on ne trouve pas.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, plusieurs verbes hébreux se partagent ses 57 emplois comparés, et aucun ne domine. Le plus fréquent, *tāman*, vient 14 fois.
 
@@ -21,7 +21,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, plusieurs verbe
 
 ### Ce qui travaille caché
 
-Une femme prend du levain. On attendrait qu'elle le mélange ; le grec dit qu'elle « ekrupsen » ce levain dans trois mesures de farine, « *jusqu'à ce que tout ait levé* » (*Luc* 13:21). C'est une image du règne d'**ʾĔlohīm**.
+[[La-femme-au-levain|Une femme]] prend du levain. On attendrait qu'elle le mélange ; le grec dit qu'elle « ekrupsen » ce levain dans trois mesures de farine, « *jusqu'à ce que tout ait levé* » (*Luc* 13:21). C'est une image du règne d'**ʾĔlohīm**.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Colossiens : « *votre vie* kekruptai *avec l'Oint en* **ʾĔlohīm** » (*Colossiens* 3:3). Au verset suivant, l'Oint est lui-même cette vie : quand il paraîtra, ils paraîtront avec lui.
 

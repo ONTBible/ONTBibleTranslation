@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un père dit à son fils d'aller travailler à la vigne. « *Je ne veux pas* », répond-il ; « *mais plus tard,* metamelētheis, *il y alla* » (*Matthieu* 21:29). Le verbe (*metamelomai* / μεταμέλομαι) dit ==le regret qui vient après coup==, et parfois le changement de conduite qui le suit. Il est fait de *meta*, « après », et d'un verbe qui veut dire « se soucier ».
+[[Le-pere-qui-envoie-ses-deux-fils-a-la-vigne|Un père]] dit à [[Le-premier-fils-envoye-a-la-vigne|son fils]] d'aller travailler à la vigne. « *Je ne veux pas* », répond-il ; « *mais plus tard,* metamelētheis, *il y alla* » (*Matthieu* 21:29). Le verbe (*metamelomai* / μεταμέλομαι) dit ==le regret qui vient après coup==, et parfois le changement de conduite qui le suit. Il est fait de *meta*, « après », et d'un verbe qui veut dire « se soucier ».
 
 [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], voyant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] condamné, *metamelētheis*, rapporte les trente pièces d'argent (*Matthieu* 27:3). [[Shaʾul-de-Tarsos|Shāʾūl]] a peiné les Corinthiens par une lettre : « *je ne le* metamelomai *pas* » (*2 Corinthiens* 7:8).
 

@@ -24,7 +24,7 @@ La lettre aux Hébreux garde ce décor. Elle décrit la tente du désert et nomm
 
 Quinze emplois sont dans l'*Apocalypse*. Une ceinture d'or serre la poitrine de celui qui est « *semblable à un fils d'homme* » (*Apocalypse* 1:13). Vingt-quatre anciens portent des couronnes d'or (*Apocalypse* 4:4). L'autel est en or (*Apocalypse* 9:13), et aussi le roseau qui mesure la ville (*Apocalypse* 21:15).
 
-Le même adjectif sert à l'autre bord. Parmi les idoles que les hommes continuent d'adorer, il y en a d'or (*Apocalypse* 9:20), et la femme assise sur la bête tient « *une coupe* khrusoun *dans sa main, pleine d'abominations* » (*Apocalypse* 17:4).
+Le même adjectif sert à l'autre bord. Parmi les idoles que les hommes continuent d'adorer, il y en a d'or (*Apocalypse* 9:20), et [[La-grande-prostituee|la femme assise sur la bête]] tient « *une coupe* khrusoun *dans sa main, pleine d'abominations* » (*Apocalypse* 17:4).
 
 ## D'où nous le savons
 

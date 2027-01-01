@@ -11,7 +11,7 @@
 
 ### La joie devant quelque chose
 
-Un homme retrouve la brebis qu'il avait perdue et la met sur ses épaules, *khairōn*, « tout joyeux » (*Luc* 15:5). (*Khairō* / χαίρω), c'est se réjouir. La joie peut venir d'une chose précise : des hommes voient l'étoile et « ekharēsan *d'une très grande joie* » (*Matthieu* 2:10).
+[[Le-berger-aux-cent-brebis|Un homme]] retrouve la brebis qu'il avait perdue et la met sur ses épaules, *khairōn*, « tout joyeux » (*Luc* 15:5). (*Khairō* / χαίρω), c'est se réjouir. La joie peut venir d'une chose précise : des hommes voient l'étoile et « ekharēsan *d'une très grande joie* » (*Matthieu* 2:10).
 
 La chose peut être mauvaise. Quand [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] propose de livrer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], les chefs des **kohănīm** « ekharēsan » eux aussi (*Marc* 14:11).
 

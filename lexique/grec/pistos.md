@@ -10,7 +10,7 @@
 
 ### Celui à qui l'on confie la maison
 
-Un maître met un esclave à la tête de ses gens, pour leur donner la nourriture en temps voulu. « *Quel est donc l'esclave* pistos *et avisé ?* » (*Matthieu* 24:45). On peut compter sur lui : il est (*pistos* / πιστός).
+Un maître met [[Le-serviteur-sage-ou-mauvais|un esclave]] à la tête de ses gens, pour leur donner la nourriture en temps voulu. « *Quel est donc l'esclave* pistos *et avisé ?* » (*Matthieu* 24:45). On peut compter sur lui : il est (*pistos* / πιστός).
 
 Cela se voit dans les petites choses. « *Celui qui est* pistos *dans très peu est* pistos *aussi dans beaucoup* » (*Luc* 16:10).
 

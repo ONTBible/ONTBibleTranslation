@@ -27,7 +27,7 @@ Tu le retrouves une page plus loin, à [[Bavel|Bāvèl]] : **YHWH** *disperse* l
 
 ## Le marchand
 
-Le mot a fini par vouloir dire autre chose : ==un marchand==. La femme de *Proverbes* 31:24 tisse des ceintures et les vend « *au kənaʿănī* ». Les gens de la côte faisaient tant de commerce que leur nom était devenu un métier.
+Le mot a fini par vouloir dire autre chose : ==un marchand==. [[La-ʾeshet-ḥayil|La femme]] de *Proverbes* 31:24 tisse des ceintures et les vend « *au kənaʿănī* ». Les gens de la côte faisaient tant de commerce que leur nom était devenu un métier.
 
 ## En grec
 

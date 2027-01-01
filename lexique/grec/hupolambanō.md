@@ -13,7 +13,7 @@ Un dauphin passe dessous et soulève. Un auteur grec le dit avec (*hupolambanō*
 
 On peut aussi prendre quelqu'un en charge. Des frères sont partis sans rien recevoir des **gōyim** : « *nous devons donc, nous,* hupolambanein *de tels hommes* » (*3 Jean* 1:8).
 
-On prend enfin la parole au vol. Un homme demande : « *Et qui est mon prochain ?* » [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond, *hupolabōn*, par l'histoire de l'homme tombé aux mains des brigands (*Luc* 10:30). La Septante, la traduction grecque de la Bible hébraïque, l'emploie presque toujours ainsi, pour (*ʿānāh* / עָנָה | *hupolambanō* / ὑπολαμβάνω), « répondre » : 24 emplois comparés sur 26. *Job*, le livre des longues réponses, en est plein.
+On prend enfin la parole au vol. Un homme demande : « *Et qui est mon prochain ?* » [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond, *hupolabōn*, par l'histoire de [[L-homme-blesse-sur-la-route-de-Yeriḥo|l'homme tombé aux mains des brigands]] (*Luc* 10:30). La Septante, la traduction grecque de la Bible hébraïque, l'emploie presque toujours ainsi, pour (*ʿānāh* / עָנָה | *hupolambanō* / ὑπολαμβάνω), « répondre » : 24 emplois comparés sur 26. *Job*, le livre des longues réponses, en est plein.
 
 Et tenir une idée pour vraie, c'est supposer : « *ces gens ne sont pas ivres, comme vous l'*hupolambanete » (*Actes* 2:15).
 

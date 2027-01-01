@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un homme de [[Shomron|Shoməřōn]] trouve un blessé sur la route. Il bande ses plaies, y verse de l'huile et du vin, le met sur sa bête et l'amène à une auberge, « *et il* epemelēthē *de lui* » (*Luc* 10:34). Le lendemain, il donne deux deniers à l'aubergiste avec le même verbe : « Epimelēthēti *de lui* » (*Luc* 10:35). ==Le soin passe d'une main à l'autre.==
+[[Le-Samaritain-qui-s-arrete|Un homme]] de [[Shomron|Shoməřōn]] trouve [[L-homme-blesse-sur-la-route-de-Yeriḥo|un blessé]] sur la route. Il bande ses plaies, y verse de l'huile et du vin, le met sur sa bête et l'amène à une auberge, « *et il* epemelēthē *de lui* » (*Luc* 10:34). Le lendemain, il donne deux deniers à [[L-aubergiste|l'aubergiste]] avec le même verbe : « Epimelēthēti *de lui* » (*Luc* 10:35). ==Le soin passe d'une main à l'autre.==
 
 Le verbe (*epimeleomai* / ἐπιμελέομαι) veut dire « prendre soin », et aussi « avoir la charge ». Les Grecs le disent d'un commandement militaire. Les deux sens se touchent dans la première lettre à [[Timoteos|Timotheos]]. Elle parle de celui qui veille sur une communauté : « *si quelqu'un ne sait pas conduire sa propre maison, comment* epimelēsetai *d'un* **qāhāl** d'**ʾĔlohīm** *?* » (*1 Timothée* 3:5).
 

@@ -13,7 +13,7 @@ Deux hommes dans une même ville, « *l'un riche et l'autre pauvre* » : ainsi
 
 ### Des gens que l'on croise
 
-*Luc* a onze des vingt-huit emplois. Il y a l'homme vêtu de pourpre (*Luc* 16:19), et [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]], chef des collecteurs d'impôts, « *et lui était* plousios » (*Luc* 19:2). Il y a aussi un avertissement de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *malheur à vous, les* plousioi, *car vous tenez votre consolation* » (*Luc* 6:24).
+*Luc* a onze des vingt-huit emplois. Il y a [[Le-riche-a-la-porte-d-ʾElʿazar|l'homme vêtu de pourpre]] (*Luc* 16:19), et [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]], chef des collecteurs d'impôts, « *et lui était* plousios » (*Luc* 19:2). Il y a aussi un avertissement de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *malheur à vous, les* plousioi, *car vous tenez votre consolation* » (*Luc* 6:24).
 
 [[Yosef-de-Harimataia|Yōséf de Harimathaia]], disciple lui aussi, est également un « *homme* plousios » (*Matthieu* 27:57). Le mot décrit une situation. Il ne juge pas à lui seul.
 

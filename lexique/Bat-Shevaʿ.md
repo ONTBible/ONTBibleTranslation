@@ -23,7 +23,7 @@ C'est le soir. [[Dāwid]] est resté à [[Yerushalayim|Yəřūshālayim]] pendan
 
 Son mari, [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] le [[Ḥittī]], refuse de rentrer chez lui tant que le coffre de **YHWH** et [[Yisraʾel|YisřāʾÉl]] campent sous des huttes (2 Samuel 11:11). Il porte lui-même à [[Yoʾav|Yōʾāv]] la lettre qui ordonne sa mort. Elle le pleure, puis [[Dawid|Dāwid]] la fait venir dans sa maison.
 
-Alors [[Natan-le-naviʾ|Nāthān]] raconte au **mèlèkh** l'histoire d'un pauvre qui n'avait qu'une petite brebis. Elle mangeait de son pain, buvait de sa coupe, dormait contre lui, « *et elle était pour lui comme une fille* » — *kə-vath* (2 Samuel 12:3). La parabole ne la nomme pas. Elle dit seulement ==la première moitié de son nom==.
+Alors [[Natan-le-naviʾ|Nāthān]] raconte au **mèlèkh** l'histoire d'[[Le-pauvre-de-Natan|un pauvre]] qui n'avait qu'une petite brebis. Elle mangeait de son pain, buvait de sa coupe, dormait contre lui, « *et elle était pour lui comme une fille* » — *kə-vath* (2 Samuel 12:3). La parabole ne la nomme pas. Elle dit seulement ==la première moitié de son nom==.
 
 [[Le-premier-fils-de-Bat-Shevaʿ|L'enfant]] meurt. Le texte écrit alors, pour la première fois, « *Bath-Shèvaʿ sa femme* » : [[Dawid|Dāwid]] la console — le verbe est **nāḥam** —, et elle enfante [[Shelomoh|Shəlomoh]]. **YHWH** l'aime, et [[Natan-le-naviʾ|Nāthān]] lui donne un second nom, [[Shelomoh|YədīdəYāh]] (2 Samuel 12:24-25).
 

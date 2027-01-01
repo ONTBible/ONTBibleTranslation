@@ -11,9 +11,9 @@
 
 Un coup de balai. Le verbe (*saroō* / σαρόω) est la forme tardive d'un verbe plus ancien, *sairō*. Il dit la maison qu'on nettoie, et parfois la chose que le balai emporte.
 
-Une femme a dix drachmes et en perd une. Que fait-elle ? Elle allume une lampe, « saroi *la maison et cherche avec soin jusqu'à ce qu'elle trouve* » (*Luc* 15:8).
+[[La-femme-aux-dix-drachmes|Une femme]] a dix drachmes et en perd une. Que fait-elle ? Elle allume une lampe, « saroi *la maison et cherche avec soin jusqu'à ce qu'elle trouve* » (*Luc* 15:8).
 
-L'autre maison balayée est moins rassurante. Une **řūaḥ** impure est sortie d'un homme. Elle ne trouve pas de repos et décide de rentrer chez elle. À son retour, elle trouve la maison « *vide*, sesarōmenon *et mise en ordre* » (*Matthieu* 12:44). Elle va chercher sept autres **řūaḥ** pires qu'elle, et elles s'y installent (*Matthieu* 12:45, où le verbe n'est plus).
+L'autre maison balayée est moins rassurante. Une **řūaḥ** impure est sortie d'[[L-homme-ou-l-esprit-revient|un homme]]. Elle ne trouve pas de repos et décide de rentrer chez elle. À son retour, elle trouve la maison « *vide*, sesarōmenon *et mise en ordre* » (*Matthieu* 12:44). Elle va chercher sept autres **řūaḥ** pires qu'elle, et elles s'y installent (*Matthieu* 12:45, où le verbe n'est plus).
 
 ## D'où nous le savons
 

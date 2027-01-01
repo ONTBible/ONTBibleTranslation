@@ -10,7 +10,7 @@
 
 Un **malʾākh** parle en rêve à [[Yosef-epoux-de-Miryam|Yōséf]] : « *Fuis en* [[Mitsrayim|Mitsřayim]], *et reste* ekei *jusqu'à ce que je te parle* » (*Matthieu* 2:13). Le mot (*ekei* / ἐκεῖ) montre un endroit où celui qui parle n'est pas : « là », « là-bas ». Le français courant dit « là » pour presque tout, même pour ce qui est tout près. *Ekei* s'oppose nettement à « ici ».
 
-*Jacques* imagine deux hommes qui entrent dans une assemblée. Au riche, on dit : « *Assieds-toi ici, à la bonne place.* » Au pauvre : « *Tiens-toi debout, ou assieds-toi* ekei, *au bas de mon marchepied* » (*Jacques* 2:3).
+*Jacques* imagine deux hommes qui entrent dans une assemblée. Au [[L-homme-a-l-anneau-d-or|riche]], on dit : « *Assieds-toi ici, à la bonne place.* » Au [[Le-pauvre-qu-on-laisse-debout|pauvre]] : « *Tiens-toi debout, ou assieds-toi* ekei, *au bas de mon marchepied* » (*Jacques* 2:3).
 
 ### Avec un verbe qui bouge
 
@@ -20,7 +20,7 @@ Le grec possède un autre mot, *ekeise*, pour dire « vers là-bas ». Mais *e
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 546 emplois comparés sur 596 rendent (*shām* / שָׁם | *ekei* / ἐκεῖ). ==Les deux langues se répondent ici presque mot pour mot.==
 
-L'hébreu a pourtant une tournure à lui. Il dit « le lieu où… là », en nommant deux fois l'endroit. On l'entend dans l'*Apocalypse* : la femme s'enfuit au désert, « *où elle a* ekei *un lieu préparé par* **ʾĔlohīm** » (*Apocalypse* 12:6). En français, ce second « là » est de trop. Il ne l'est pas en hébreu.
+L'hébreu a pourtant une tournure à lui. Il dit « le lieu où… là », en nommant deux fois l'endroit. On l'entend dans l'*Apocalypse* : [[La-femme-vetue-du-soleil|la femme]] s'enfuit au désert, « *où elle a* ekei *un lieu préparé par* **ʾĔlohīm** » (*Apocalypse* 12:6). En français, ce second « là » est de trop. Il ne l'est pas en hébreu.
 
 ### Là où… là
 

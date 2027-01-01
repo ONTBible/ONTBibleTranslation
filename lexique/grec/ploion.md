@@ -28,7 +28,7 @@ Les *Actes* ont le plus grand nombre d'emplois, 19 sur 67. Le *ploion* y est un 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 16 emplois comparés sur 20 rendent (*ʾŏniyyāh* / אֳנִיָּה | *ploion* / πλοῖον). C'est le mot de [[Yonah|Yōnāh]] en fuite : il descend à [[Yafo|Yāfō]], trouve une *ʾŏniyyāh* qui va à [[Tarshish|Tařshīsh]], paie le prix et y descend (*Jonas* 1:3).
 
-L'*Apocalypse* pense aux propriétaires. Devant la grande ville qui brûle, on pleure celle « *où se sont enrichis tous ceux qui avaient les* ploia *sur la mer* » (*Apocalypse* 18:19).
+L'*Apocalypse* pense aux propriétaires. Devant [[La-grande-prostituee|la grande ville]] qui brûle, on pleure celle « *où se sont enrichis tous ceux qui avaient les* ploia *sur la mer* » (*Apocalypse* 18:19).
 
 ## D'où nous le savons
 

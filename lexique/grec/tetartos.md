@@ -21,7 +21,7 @@ La nuit se découpait en tours de garde. C'est « *à la* tetartē *garde de la
 
 ### Une série qui avance
 
-Sept emplois sur dix sont dans l'Apocalypse, où les choses viennent en ordre : vivants, sceaux, trompettes, coupes. Le « tetarton *vivant est semblable à un aigle qui vole* » (*Apocalypse* 4:7). Au sceau de même rang paraît un cheval verdâtre. Celui qui le monte s'appelle la Mort, et le séjour des morts le suit. Pouvoir leur est donné « *sur le* tetarton *de la* **ʾèřèts** » (*Apocalypse* 6:8). Cette fois, le mot veut dire « le quart ».
+Sept emplois sur dix sont dans l'Apocalypse, où les choses viennent en ordre : vivants, sceaux, trompettes, coupes. Le « tetarton *vivant est semblable à un aigle qui vole* » (*Apocalypse* 4:7). Au sceau de même rang paraît un cheval verdâtre. [[Le-cavalier-au-cheval-verdatre|Celui qui le monte]] s'appelle la Mort, et le séjour des morts le suit. Pouvoir leur est donné « *sur le* tetarton *de la* **ʾèřèts** » (*Apocalypse* 6:8). Cette fois, le mot veut dire « le quart ».
 
 ## D'où nous le savons
 

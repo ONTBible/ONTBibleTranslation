@@ -30,7 +30,7 @@ Il s'écrit ici *khén*, avec un son plus doux, parce que le mot d'avant finit p
 
 ## Presque « oui »
 
-L'hébreu biblique n'a pas de mot courant pour « oui ». *Kén* s'en approche parfois. On demande à une femme de [[Yeriḥo|Yəřīḥō]] où sont les hommes, et elle répond « kén, *ces hommes sont venus chez moi* » (Josué 2:4). Le dictionnaire de Brown, Driver et Briggs y voit un autre mot de même forme, *kén*, « juste, droit, exact ». C'est celui des frères de [[Yosef-fils-de-Yaʿaqov|Yōséf]] qui se défendent : « *nous sommes* kénīm, *des gens droits* » (Genèse 42:11).
+L'hébreu biblique n'a pas de mot courant pour « oui ». *Kén* s'en approche parfois. On demande à une femme de [[Yeriḥo|Yəřīḥō]] où sont [[Les-deux-espions-de-Yeriḥo|les hommes]], et elle répond « kén, *ces hommes sont venus chez moi* » (Josué 2:4). Le dictionnaire de Brown, Driver et Briggs y voit un autre mot de même forme, *kén*, « juste, droit, exact ». C'est celui des frères de [[Yosef-fils-de-Yaʿaqov|Yōséf]] qui se défendent : « *nous sommes* kénīm, *des gens droits* » (Genèse 42:11).
 
 C'est peut-être lui aussi qu'on entend au gué du [[Yarden|Yařdén]]. Des soldats y font dire *shibbolèth* à chaque fuyard ; l'un répond *sibbolèth*, « *et il n'arrivait pas à parler* kén » (Juges 12:6). Il ne prononçait pas juste, et cela lui coûta la vie.
 

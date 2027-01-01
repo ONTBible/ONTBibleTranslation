@@ -12,7 +12,7 @@
 
 ### En compagnie de
 
-[[Miryam-mère-de-Yeshuaʿ|Miřyām]] est chez [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], et elle « *demeura* sun *elle environ trois mois* » (*Luc* 1:56). (*sun* / σύν) veut dire « avec ». Il accompagne des personnes, le plus souvent. Il peut joindre aussi des choses : dans une parabole, le maître aurait repris son argent « sun *un intérêt* » (*Matthieu* 25:27).
+[[Miryam-mère-de-Yeshuaʿ|Miřyām]] est chez [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], et elle « *demeura* sun *elle environ trois mois* » (*Luc* 1:56). (*sun* / σύν) veut dire « avec ». Il accompagne des personnes, le plus souvent. Il peut joindre aussi des choses : dans une parabole, [[Le-maitre-des-talents|le maître]] aurait repris son argent « sun *un intérêt* » (*Matthieu* 25:27).
 
 ### Du même côté
 

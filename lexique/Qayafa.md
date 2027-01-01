@@ -26,7 +26,7 @@ Un conseil se réunit, inquiet de ce que fait [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]
 
 *Jean* ajoute aussitôt un commentaire, et c'est lui qui fait de Qayafa un cas : ==il ne l'a pas dit de lui-même==. Étant **kohén gādōl** cette année-là, il a annoncé que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] allait mourir pour la nation (*Jean* 11:51). Le texte attache la parole à la charge, non à l'homme. « *Cette année-là* » ne peut pas dire un mandat d'un an, puisqu'il est resté en charge bien plus longtemps : c'est l'année dont le récit parle.
 
-C'est dans sa cour que les grands **kohănīm** et les anciens se rassemblent (*Matthieu* 26:3), et c'est à lui que [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] envoie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], les mains liées (*Jean* 18:24). Et dans les *Gəvūřōth ha-Nəvīʾīm*, il est encore parmi ceux qui interrogent [[Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Actes des apôtres* 4:6).
+C'est dans sa cour que les chefs des **kohănīm** et les anciens se rassemblent (*Matthieu* 26:3), et c'est à lui que [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] envoie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], les mains liées (*Jean* 18:24). Et dans les *Gəvūřōth ha-Nəvīʾīm*, il est encore parmi ceux qui interrogent [[Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Actes des apôtres* 4:6).
 
 ## Voir aussi
 

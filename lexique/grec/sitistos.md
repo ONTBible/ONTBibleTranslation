@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un roi marie son fils, et les invités ne viennent pas. Il leur fait dire que tout est prêt : « *mes taureaux et les* sitista *sont tués* » (*Matthieu* 22:4).
+[[Le-roi-des-noces|Un roi]] marie [[Le-fils-du-roi-des-noces|son fils]], et les invités ne viennent pas. Il leur fait dire que tout est prêt : « *mes taureaux et les* sitista *sont tués* » (*Matthieu* 22:4).
 
 L'adjectif (*sitistos* / σιτιστός) veut dire « engraissé ». Ces *sitista* sont donc des bêtes nourries exprès pour la table. Le mot vient d'un verbe tiré de *sitos*, le blé. Il a le même sens que *siteutos*, le mot du veau gras chez [[Loukas|Lūqās]]. Dans cette phrase, il est employé seul, sans dire de quelles bêtes il s'agit.
 

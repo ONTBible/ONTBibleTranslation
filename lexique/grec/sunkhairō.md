@@ -11,7 +11,7 @@
 
 ## Ce que le mot dit
 
-Un homme a retrouvé sa brebis. Il rentre, appelle ses amis et ses voisins, et leur dit : « Sunkharēte *avec moi, car j'ai trouvé ma brebis, celle qui était perdue* » (*Luc* 15:6). Une femme dit la même chose pour une pièce d'argent (*Luc* 15:9). Le verbe (*sunkhairō* / συγχαίρω) réunit *sun*, « avec », et *khairō*, « se réjouir ».
+[[Le-berger-aux-cent-brebis|Un homme]] a retrouvé sa brebis. Il rentre, appelle ses amis et ses voisins, et leur dit : « Sunkharēte *avec moi, car j'ai trouvé ma brebis, celle qui était perdue* » (*Luc* 15:6). [[La-femme-aux-dix-drachmes|Une femme]] dit la même chose pour une pièce d'argent (*Luc* 15:9). Le verbe (*sunkhairō* / συγχαίρω) réunit *sun*, « avec », et *khairō*, « se réjouir ».
 
 Les Grecs s'en servent aussi pour féliciter quelqu'un. Les deux sens sont possibles quand [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *je me réjouis et je* sunkhairō *avec vous tous* » (*Philippiens* 2:17).
 

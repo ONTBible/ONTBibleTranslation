@@ -16,7 +16,7 @@ C'est ce sens premier quand les jeunes filles se lèvent en pleine nuit : elles 
 
 ### Parer
 
-De l'ordre, le verbe passe à la parure. On orne les tombes des **tsaddīqīm** (*Matthieu* 23:29). Le Temple est orné de belles pierres et d'offrandes (*Luc* 21:5). La ville nouvelle descend du **shāmayim**, « *préparée comme une épouse* kekosmēmenēn *pour son* **ʾīsh** » (*Apocalypse* 21:2).
+De l'ordre, le verbe passe à la parure. On orne les tombes des **tsaddīqīm** (*Matthieu* 23:29). Le Temple est orné de belles pierres et d'offrandes (*Luc* 21:5). [[L-epouse-de-l-agneau|La ville nouvelle]] descend du **shāmayim**, « *préparée comme une épouse* kekosmēmenēn *pour son* **ʾīsh** » (*Apocalypse* 21:2).
 
 ### Parer autrement
 

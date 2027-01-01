@@ -27,7 +27,7 @@ Nāthān retourne et dit tout au roi. ==Le **nāvīʾ** avait répondu de lui-m�
 
 La seconde scène est la plus connue. [[Dāwid]] a pris [[Bat-Shevaʿ|Bath-Shèvaʿ]], l'**ʾishshāh** d'[[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], et fait tuer [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]]. **YHWH** ==envoie== Nāthān — le verbe *shālaḥ*, celui du **shālīaḥ** (*2 Samuel* 12:1).
 
-Nāthān ne commence pas par l'accusation. Il raconte ==une histoire de bêtes== : un riche aux troupeaux immenses, un pauvre qui n'avait qu'une petite brebis, qu'il nourrissait de son pain et qui dormait contre lui. Un voyageur arrive ; le riche prend la brebis du pauvre.
+Nāthān ne commence pas par l'accusation. Il raconte ==une histoire de bêtes== : [[Le-riche-de-Natan|un riche]] aux troupeaux immenses, [[Le-pauvre-de-Natan|un pauvre]] qui n'avait qu'une petite brebis, qu'il nourrissait de son pain et qui dormait contre lui. [[Le-voyageur-de-Natan|Un voyageur]] arrive ; le riche prend la brebis du pauvre.
 
 [[Dāwid]] s'enflamme : cet homme mérite la mort. Nāthān dit deux mots : *ʾattāh hā-ʾīsh* — ==« tu es l'**ʾīsh** »== (*2 Samuel* 12:7). Le roi a prononcé le **mishpāt** sur lui-même avant de savoir que c'était lui.
 

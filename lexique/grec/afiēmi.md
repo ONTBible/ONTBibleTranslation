@@ -22,7 +22,7 @@ Au moment de mourir, il crie d'une voix forte et « *laissa aller la* **řūa�
 
 ### La dette qu'on ne réclame plus
 
-Un maître a un serviteur couvert de dettes. Saisi de pitié, il le relâche « *et la dette, il la lui* afēken » (*Matthieu* 18:27). Il cesse de la tenir contre lui. De là vient le sens que le français rend par « pardonner » : « Afes *nos dettes, comme nous aussi les avons laissé aller pour ceux qui nous doivent* » (*Matthieu* 6:12). Un paralysé s'entend dire de même que ses **ḥattāʾth** sont lâchés (*Marc* 2:5).
+[[Le-roi-qui-regle-ses-comptes|Un maître]] a [[Le-serviteur-sans-pitie|un serviteur]] couvert de dettes. Saisi de pitié, il le relâche « *et la dette, il la lui* afēken » (*Matthieu* 18:27). Il cesse de la tenir contre lui. De là vient le sens que le français rend par « pardonner » : « Afes *nos dettes, comme nous aussi les avons laissé aller pour ceux qui nous doivent* » (*Matthieu* 6:12). Un paralysé s'entend dire de même que ses **ḥattāʾth** sont lâchés (*Marc* 2:5).
 
 « Pardonner » fait penser à ce qu'on ressent. Le verbe grec décrit ce qu'on fait de la créance.
 

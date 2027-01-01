@@ -13,7 +13,7 @@
 
 Le grec a aussi un tour que le français n'a pas. « *Il garda,* ogdoon, [[Noaḥ]] » (*2 Pierre* 2:5) ne veut pas dire qu'il est le dernier d'une file. Cela veut dire : lui et sept autres, ==huit en tout==.
 
-Dans l'Apocalypse, la bête « *est elle-même un* ogdoos, *et elle est des sept* » (*Apocalypse* 17:11). Le verset ne résout pas l'énigme.
+Dans l'Apocalypse, [[Le-huitieme-roi-de-la-vision|la bête]] « *est elle-même un* ogdoos, *et elle est des sept* » (*Apocalypse* 17:11). Le verset ne résout pas l'énigme.
 
 ## D'où nous le savons
 

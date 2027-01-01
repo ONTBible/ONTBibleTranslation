@@ -14,7 +14,7 @@ Sur un bateau, il tient la barre : c'est le (*kubernētēs* / κυβερνήτ�
 
 Les Actes montrent les deux hommes ensemble. [[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier à bord, avertit que la traversée coûtera cher, en marchandises et en vies. Mais « *le centurion se fiait au* kubernētē *et au patron plus qu'à ce que disait* [[Shaʾul-de-Tarsos|Shāʾūl]] » (*Actes* 27:11).
 
-L'autre emploi est dans l'Apocalypse. Une grande ville marchande brûle, et ceux qui vivaient de la mer s'arrêtent au loin : « *tout* kubernētēs, *tous ceux qui naviguent vers un lieu, les marins et tous ceux qui travaillent en mer* » (*Apocalypse* 18:17).
+L'autre emploi est dans l'Apocalypse. [[La-grande-prostituee|Une grande ville marchande]] brûle, et ceux qui vivaient de la mer s'arrêtent au loin : « *tout* kubernētēs, *tous ceux qui naviguent vers un lieu, les marins et tous ceux qui travaillent en mer* » (*Apocalypse* 18:17).
 
 ## D'où nous le savons
 

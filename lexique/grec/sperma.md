@@ -11,7 +11,7 @@
 
 ### La graine et les enfants
 
-Un homme sème « *du bon* sperma *dans son champ* » (*Matthieu* 13:24). Le (*sperma* / σπέρμα) est ce que l'on sème, du verbe *speirō*. Le grec le dit de la graine, de la semence de l'homme, et aussi de ceux qui en naissent, les descendants.
+[[Le-maitre-du-champ-aux-ivraies|Un homme]] sème « *du bon* sperma *dans son champ* » (*Matthieu* 13:24). Le (*sperma* / σπέρμα) est ce que l'on sème, du verbe *speirō*. Le grec le dit de la graine, de la semence de l'homme, et aussi de ceux qui en naissent, les descendants.
 
 ### Le mot de la promesse
 

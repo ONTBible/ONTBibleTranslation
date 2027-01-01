@@ -10,13 +10,13 @@
 
 À la guerre, aux jeux, au tribunal, dans un vote : (*nikaō* / νικάω) dit qu'on l'emporte. Un athlète d'Olympie « vainc » une course, et un avis « vainc » dans une assemblée.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend l'image la plus rude. Un homme fort et armé garde sa cour ; un plus fort survient, le vainc et lui prend ses armes (*Luc* 11:22). Mais [[Shaʾul-de-Tarsos|Shāʾūl]], citant un psaume, pense au procès : « *et que tu* l'emportes *quand tu es jugé* » (*Romains* 3:4). Le psaume parle à **ʾĔlohīm**.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend l'image la plus rude. [[L-homme-fort-que-l-on-lie|Un homme fort et armé]] garde sa cour ; un plus fort survient, le vainc et lui prend ses armes (*Luc* 11:22). Mais [[Shaʾul-de-Tarsos|Shāʾūl]], citant un psaume, pense au procès : « *et que tu* l'emportes *quand tu es jugé* » (*Romains* 3:4). Le psaume parle à **ʾĔlohīm**.
 
 ### Celui qui vainc
 
 Dix-sept des vingt-huit emplois sont dans l'Apocalypse. Une promesse y revient de lettre en lettre : « *Au* vainqueur *je donnerai à manger de l'arbre de la vie* » (*Apocalypse* 2:7). Le grec dit plus exactement « à celui qui vainc », au présent.
 
-Puis un ancien annonce qu'un lion « a vaincu » (*Apocalypse* 5:5). Celui qui raconte regarde, et il voit un agneau comme égorgé. Plus loin, c'est la bête qui reçoit de vaincre les **qədōshīm** (*Apocalypse* 13:7). ==Le même verbe sert aux deux camps.==
+Puis [[L-ancien-qui-explique-la-vision|un ancien]] annonce qu'un lion « a vaincu » (*Apocalypse* 5:5). Celui qui raconte regarde, et il voit un agneau comme égorgé. Plus loin, c'est la bête qui reçoit de vaincre les **qədōshīm** (*Apocalypse* 13:7). ==Le même verbe sert aux deux camps.==
 
 ### C'est déjà fait
 

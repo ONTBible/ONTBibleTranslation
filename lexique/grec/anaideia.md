@@ -6,11 +6,11 @@
 
 ## Ce que le mot dit
 
-Il est minuit. Un homme frappe chez son ami et demande trois pains. La porte est fermée, les enfants sont couchés. « *S'il ne se lève pas pour lui en donner parce qu'il est son ami, à cause de son* anaideia *du moins il se réveillera et lui donnera tout ce qu'il lui faut* » (*Luc* 11:8).
+Il est minuit. [[L-ami-qui-demande-trois-pains|Un homme]] va chez [[L-ami-deja-couche|son ami]] et demande trois pains. La porte est fermée, les enfants sont couchés. « *S'il ne se lève pas pour lui en donner parce qu'il est son ami, à cause de son* anaideia *du moins il se réveillera et lui donnera tout ce qu'il lui faut* » (*Luc* 11:8).
 
 L'(*anaideia* / ἀναίδεια) est ==l'absence de honte==. Le mot nie l'*aidōs*, la retenue qui empêche d'aller trop loin. En grec, c'est un reproche. Beaucoup de traductions adoucissent en « insistance ».
 
-La phrase dit « son » sans préciser. On pense d'ordinaire à celui qui frappe et qui ose. La grammaire laisse pourtant une place au dormeur.
+La phrase dit « son » sans préciser. On pense d'ordinaire à celui qui vient et qui ose. La grammaire laisse pourtant une place au dormeur.
 
 ## D'où nous le savons
 

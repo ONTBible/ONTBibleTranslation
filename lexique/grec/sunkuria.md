@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Un homme dépouillé et roué de coups est laissé à demi mort. Il descendait de [[Yerushalayim|Yəřūshālayim]] à [[Yeriḥo|Yəřīḥō]]. « *Par* sunkurian, *un* **kohén** *descendait par ce chemin-là ; il le vit et passa de l'autre côté* » (*Luc* 10:31). La (*sunkuria* / συγκυρία) est la rencontre de deux choses que personne n'a arrangée : la coïncidence, le hasard. Le nom vient d'un verbe qui veut dire « se trouver arriver ».
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|Un homme dépouillé et roué de coups]] est laissé à demi mort. Il descendait de [[Yerushalayim|Yəřūshālayim]] à [[Yeriḥo|Yəřīḥō]]. « *Par* sunkurian, *un* **kohén** *descendait par ce chemin-là ; il le vit et passa de l'autre côté* » (*Luc* 10:31). La (*sunkuria* / συγκυρία) est la rencontre de deux choses que personne n'a arrangée : la coïncidence, le hasard. Le nom vient d'un verbe qui veut dire « se trouver arriver ».
 
 Le mot est rare, en grec comme ici. C'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qui raconte, et il ne dit « par hasard » que du premier passant. Un homme de la tribu de [[Lewi|Léwī]] vient ensuite et passe lui aussi. Le troisième, un homme de [[Shomron|Shoməřōn]], s'arrête.
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une femme a dix drachmes et en perd une. « *N'allume-t-elle pas une lampe, ne balaie-t-elle pas la maison, et ne cherche-t-elle pas* epimelōs *jusqu'à ce qu'elle trouve ?* » (*Luc* 15:8).
+[[La-femme-aux-dix-drachmes|Une femme]] a dix drachmes et en perd une. « *N'allume-t-elle pas une lampe, ne balaie-t-elle pas la maison, et ne cherche-t-elle pas* epimelōs *jusqu'à ce qu'elle trouve ?* » (*Luc* 15:8).
 
 L'adverbe (*epimelōs* / ἐπιμελῶς) dit la manière : avec soin, avec attention. Il vient d'un adjectif qui décrit la personne à qui une chose importe, et parfois la chose elle-même, celle dont on se soucie. La lampe et le balai montrent ce que ce soin veut dire, et le verset lui donne une seule limite : trouver.
 

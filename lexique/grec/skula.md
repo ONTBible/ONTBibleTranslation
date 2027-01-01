@@ -13,7 +13,7 @@ Le combat est fini. On retire au vaincu ses armes : ce sont les (*skula* / σκ�
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout, 24 fois sur 33 emplois comparés, pour (*shālāl* / שָׁלָל | *skula* / σκῦλα), le butin.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle d'un homme fort qui garde sa cour, bien armé. Un plus fort arrive, le vainc, « *lui enlève l'armure en laquelle il se confiait, et distribue ses* skula » (*Luc* 11:22). Juste avant, il disait chasser les *daimonia*.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle d'[[L-homme-fort-que-l-on-lie|un homme fort]] qui garde sa cour, bien armé. Un plus fort arrive, le vainc, « *lui enlève l'armure en laquelle il se confiait, et distribue ses* skula » (*Luc* 11:22). Juste avant, il disait chasser les *daimonia*.
 
 ## D'où nous le savons
 

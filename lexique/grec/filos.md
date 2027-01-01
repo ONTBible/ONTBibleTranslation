@@ -10,7 +10,7 @@
 
 ### Celui qui est cher
 
-Le mot est d'abord un adjectif : (*filos* / φίλος), « cher », « aimé ». De là vient l'ami. Une femme retrouve sa pièce perdue et appelle ses *filas*, ses amies, et ses voisines (*Luc* 15:9). Un centurion envoie des amis parler pour lui (*Luc* 7:6).
+Le mot est d'abord un adjectif : (*filos* / φίλος), « cher », « aimé ». De là vient l'ami. [[La-femme-aux-dix-drachmes|Une femme]] retrouve sa pièce perdue et appelle ses *filas*, ses amies, et ses voisines (*Luc* 15:9). Un centurion envoie des amis parler pour lui (*Luc* 7:6).
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie le plus souvent pour (*řéaʿ* / רֵעַ | *filos* / φίλος), le compagnon, le prochain : dix fois sur quarante. Huit autres fois, l'hébreu a *ʾohév*, « celui qui aime ». Les trois *řéaʿ* d'[[ʾIyyov|ʾIyyōv]] viennent chacun de chez lui pour le plaindre (*Job* 2:11).
 

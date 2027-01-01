@@ -11,7 +11,7 @@
 
 Une « petite corne » : (*keration* / κεράτιον) est le diminutif de *keras*. Au pluriel, c'est le fruit du caroubier, une gousse. Le mot a nommé aussi un tout petit poids, et Liddell, Scott et Jones le traduisent alors par « carat ».
 
-Dans une parabole, un fils a dépensé tout son bien, et la famine arrive. On l'envoie garder des porcs : « *il désirait se remplir le ventre des* keratiōn *que mangeaient les porcs, et personne ne lui en donnait* » (*Luc* 15:16). Chez son père, dit-il ensuite, les ouvriers ont du pain en abondance.
+Dans une parabole, [[Le-fils-qui-part-au-loin|un fils]] a dépensé tout son bien, et la famine arrive. On l'envoie garder des porcs : « *il désirait se remplir le ventre des* keratiōn *que mangeaient les porcs, et personne ne lui en donnait* » (*Luc* 15:16). Chez son père, dit-il ensuite, les ouvriers ont du pain en abondance.
 
 ## D'où nous le savons
 

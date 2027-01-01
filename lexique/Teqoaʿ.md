@@ -27,7 +27,7 @@ Quand on chasse [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] de [[Bet-ʾEl|Béth-�
 
 [[Yōʾāv]] veut que [[Dāwid]] rappelle son fils [[ʾAvshālōm]], banni pour avoir tué son frère. Il envoie chercher à Təqōaʿ ==une **ʾishshāh** qui a la **ḥokhmāh**== (*2 Samuel* 14:2).
 
-Elle vient en deuil, sans s'être parfumée d'huile, et raconte au roi une histoire : ses deux fils se sont battus aux champs, l'un a tué l'autre, et le clan veut maintenant le survivant. ==Ils éteindraient la dernière braise qui me reste==, et ne laisseraient à mon **ʾīsh** ni **shém** ni reste sur la face de l'**ʾădāmāh** (14:7).
+Elle vient en deuil, sans s'être parfumée d'huile, et raconte au roi une histoire : ses deux fils se sont battus aux champs, [[Le-fils-meurtrier-dans-le-recit-de-la-femme-de-Teqoaʿ|l'un]] a tué [[Le-fils-tue-dans-le-recit-de-la-femme-de-Teqoaʿ|l'autre]], et le clan veut maintenant le survivant. ==Ils éteindraient la dernière braise qui me reste==, et ne laisseraient à [[Le-mari-dans-le-recit-de-la-femme-de-Teqoaʿ|mon]] **ʾīsh** ni **shém** ni reste sur la face de l'**ʾădāmāh** (14:7).
 
 Le roi promet sa protection. Alors elle retourne l'histoire vers lui : ==pourquoi le roi ne fait-il pas revenir celui qu'il a banni ?== (14:13). Et elle dit une phrase sur la mort : ==mourir, nous mourrons== ; nous sommes comme l'eau répandue à terre, qu'on ne ramasse plus. Mais **ʾĔlohīm** ne retire pas une **nèfèsh** : ==il forme des pensées pour que le banni ne reste pas banni loin de lui== (14:14).
 

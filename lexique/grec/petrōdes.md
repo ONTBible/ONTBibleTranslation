@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Une mince couche de terre, et la roche juste dessous. C'est le terrain que la parabole du semeur appelle (*petrōdes* / πετρῶδες), « rocheux », de *petra*, la roche. En grec, l'adjectif se dit d'un sol, et même d'une tombe creusée dans la pierre.
+Une mince couche de terre, et la roche juste dessous. C'est le terrain que la parabole du [[Le-semeur|semeur]] appelle (*petrōdes* / πετρῶδες), « rocheux », de *petra*, la roche. En grec, l'adjectif se dit d'un sol, et même d'une tombe creusée dans la pierre.
 
 « Endroits pierreux » ferait imaginer un champ semé de cailloux. Le texte parle d'autre chose : le grain tombe « *sur le* petrōdes, *où il n'avait pas beaucoup de terre, et aussitôt il leva, parce qu'il n'avait pas de profondeur de terre* » (*Marc* 4:5). ==La plante sort vite parce que le sol est mince.== Le soleil se lève, elle n'a pas de racine, elle sèche (*Matthieu* 13:6).
 

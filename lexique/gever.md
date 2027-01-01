@@ -46,7 +46,7 @@ L'homme est aussi fort dans les deux phrases. ==Ce qui change est l'endroit où 
 
 ## « Moi, le gèvèř »
 
-Au milieu des Lamentations, un homme prend la parole : « *Moi, le* **gèvèř** *qui a vu le* **ʿŏnī** » (*ʾănī ha-gèvèř řāʾāh ʿŏnī* / אֲנִי הַגֶּבֶר רָאָה עֳנִי), Lamentations 3:1. **ʿŎnī** est la courbure, le poids sous lequel on ploie.
+Au milieu des Lamentations, [[Le-gever-des-Lamentations|un homme]] prend la parole : « *Moi, le* **gèvèř** *qui a vu le* **ʿŏnī** » (*ʾănī ha-gèvèř řāʾāh ʿŏnī* / אֲנִי הַגֶּבֶר רָאָה עֳנִי), Lamentations 3:1. **ʿŎnī** est la courbure, le poids sous lequel on ploie.
 
 Le fort et la courbure tiennent dans la même phrase. Le poème qu'ils ouvrent compte soixante-six versets, trois fois plus que chacun des quatre autres du livre.
 

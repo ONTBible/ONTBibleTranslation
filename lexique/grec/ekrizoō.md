@@ -10,7 +10,7 @@
 
 Tirer sur la plante jusqu'à ce que la racine vienne. *Rhiza* est la racine, *ek* veut dire « hors de » : (*ekrizoō* / ἐκριζόω), c'est déraciner.
 
-Dans un champ, l'ivraie a poussé avec le blé. Les serviteurs veulent l'arracher. Le maître refuse : « *Non, de peur qu'en ramassant l'ivraie vous n'*ekrizōsēte *le blé avec elle* » (*Matthieu* 13:29).
+Dans un champ, l'ivraie a poussé avec le blé. Les serviteurs veulent l'arracher. [[Le-maitre-du-champ-aux-ivraies|Le maître]] refuse : « *Non, de peur qu'en ramassant l'ivraie vous n'*ekrizōsēte *le blé avec elle* » (*Matthieu* 13:29).
 
 Ailleurs, la confiance suffit à déplacer un arbre. Grosse comme une graine de moutarde, elle permettrait de dire à ce mûrier : « Ekrizōthēti *et sois planté dans la mer* » (*Luc* 17:6).
 

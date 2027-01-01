@@ -26,7 +26,7 @@
 
 ## Belle comme une ville
 
-Un chant d'amour garde le souvenir de sa beauté : « *Tu es belle, mon amie, comme Tiřtsāh, charmante comme [[Yerushalayim|Yəřūshālayim]]* » (*Cantique* 6:4).
+Un chant d'amour garde le souvenir de sa beauté : « *Tu es belle,* [[La-Shulammit|mon amie]], *comme Tiřtsāh, charmante comme [[Yerushalayim|Yəřūshālayim]]* » (*Cantique* 6:4).
 
 ## Où elle était
 

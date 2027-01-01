@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un homme descend de [[Yerushalayim|Yəřūshālayim]] à [[Yeriḥo|Yəřīḥō]] « *et il tomba sur des* lēstais ». Ils le dépouillent, le rouent de coups et le laissent à demi mort (*Luc* 10:30). Le (*lēstēs* / λῃστής) est le brigand. Son nom vient d'un vieux mot pour le butin, et le grec le donnait aussi au pirate.
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|Un homme]] descend de [[Yerushalayim|Yəřūshālayim]] à [[Yeriḥo|Yəřīḥō]] « *et il tomba sur des* lēstais ». Ils le dépouillent, le rouent de coups et le laissent à demi mort (*Luc* 10:30). Le (*lēstēs* / λῃστής) est le brigand. Son nom vient d'un vieux mot pour le butin, et le grec le donnait aussi au pirate.
 
 ### Voleur ou brigand
 

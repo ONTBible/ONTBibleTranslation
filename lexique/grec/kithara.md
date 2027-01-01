@@ -17,7 +17,7 @@ La Septante, la traduction grecque de la Bible hébraïque, met ce mot surtout p
 
 ### Dans les visions
 
-Trois des quatre emplois sont dans l'*Apocalypse*. Les anciens tombent devant l'agneau, « *ayant chacun une* kithara » (*Apocalypse* 5:8), et un chant nouveau commence. Plus loin, ceux qui ont vaincu la bête se tiennent sur une mer de verre avec « *des* kitharas d'**ʾĔlohīm** » (*Apocalypse* 15:2).
+Trois des quatre emplois sont dans l'*Apocalypse*. Les anciens tombent devant l'agneau, « *ayant chacun une* kithara » (*Apocalypse* 5:8), et un chant nouveau commence. Plus loin, ceux qui ont vaincu [[Le-huitieme-roi-de-la-vision|la bête]] se tiennent sur une mer de verre avec « *des* kitharas d'**ʾĔlohīm** » (*Apocalypse* 15:2).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], lui, prend l'instrument comme exemple : si ses sons ne se distinguent pas, personne ne reconnaît l'air (*1 Corinthiens* 14:7).
 

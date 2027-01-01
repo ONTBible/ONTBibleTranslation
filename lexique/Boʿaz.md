@@ -12,7 +12,7 @@
 
 ## Ce que le corpus en fait
 
-Le texte le présente d'une formule pleine : *ʾīsh gibbōř ḥayil* — un **ʾīsh**, un **gibbōř** de force, ==de la famille d'[[ʾĔlīmèlèkh]]==, à [[Beit-Leḥem|Béth Lèḥèm]]. Il a des champs, des moissonneurs, [[Le-serviteur-de-Boʿaz-a-la-tete-des-moissonneurs|un intendant]].
+Le texte le présente d'une formule pleine : **ʾīsh** **gibbōř** **ḥayil** — un **ʾīsh**, un **gibbōř** de force, ==de la famille d'[[ʾĔlīmèlèkh]]==, à [[Beit-Leḥem|Béth Lèḥèm]]. Il a des champs, des moissonneurs, [[Le-serviteur-de-Boʿaz-a-la-tete-des-moissonneurs|un intendant]].
 
 Il arrive de la ville et salue ses moissonneurs : « **YHWH** soit avec vous ». Ils répondent : « que **YHWH** te bénisse ». Le premier mot qu'on entend de lui ==nomme **YHWH**==.
 

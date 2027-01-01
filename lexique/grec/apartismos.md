@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un homme veut bâtir une tour. Il s'assoit d'abord et compte la dépense, pour voir « *s'il a de quoi aller jusqu'à l'*apartismon » (*Luc* 14:28). L'(*apartismos* / ἀπαρτισμός), c'est ==l'achèvement==, l'ouvrage mené jusqu'au bout. Les Grecs employaient aussi le mot dans une tournure qui veut dire « avec précision ».
+[[L-homme-qui-batit-une-tour|Un homme]] veut bâtir une tour. Il s'assoit d'abord et compte la dépense, pour voir « *s'il a de quoi aller jusqu'à l'*apartismon » (*Luc* 14:28). L'(*apartismos* / ἀπαρτισμός), c'est ==l'achèvement==, l'ouvrage mené jusqu'au bout. Les Grecs employaient aussi le mot dans une tournure qui veut dire « avec précision ».
 
 La suite montre le contraire : les fondations sont là, l'homme n'a pas pu finir, et ceux qui regardent se moquent de lui.
 

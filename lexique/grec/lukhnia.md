@@ -21,7 +21,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, les 30 emplois 
 
 ### Sept, puis deux
 
-Plus de la moitié des emplois, 7 sur 12, sont dans l'*Apocalypse*. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] se retourne vers une voix : « *je vis sept* lukhnias *d'or* » (*Apocalypse* 1:12). Il apprend que ce sont sept **qāhāl** (1:20). Celui d'[[Efesos]] est averti que la sienne peut être ôtée de sa place (2:5). Plus loin, deux témoins sont appelés « *les deux oliviers et les deux* lukhniai », dressés devant le Seigneur (*Apocalypse* 11:4).
+Plus de la moitié des emplois, 7 sur 12, sont dans l'*Apocalypse*. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] se retourne vers une voix : « *je vis sept* lukhnias *d'or* » (*Apocalypse* 1:12). Il apprend que ce sont sept **qāhāl** (1:20). Celui d'[[Efesos]] est averti que la sienne peut être ôtée de sa place (2:5). Plus loin, [[Les-deux-temoins-de-la-vision|deux témoins]] sont appelés « *les deux oliviers et les deux* lukhniai », dressés devant le Seigneur (*Apocalypse* 11:4).
 
 ## D'où nous le savons
 

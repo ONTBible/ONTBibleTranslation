@@ -11,13 +11,13 @@
 
 ### Le geste
 
-« *Écoutez. Voici, le* speirōn *est sorti pour* speirai » (*Marc* 4:3). Un homme jette du grain. (*Speirō* / σπείρω), c'est semer. Une partie tombe au bord du chemin, on la piétine, les oiseaux la mangent (*Luc* 8:5). Le verbe veut dire aussi répandre, disperser : les Grecs le disaient de l'or qu'on jette autour de soi, d'une rumeur, de gens éparpillés dans un pays.
+« *Écoutez. Voici, le* speirōn *est sorti pour* speirai » (*Marc* 4:3). [[Le-semeur|Un homme]] jette du grain. (*Speirō* / σπείρω), c'est semer. Une partie tombe au bord du chemin, on la piétine, les oiseaux la mangent (*Luc* 8:5). Le verbe veut dire aussi répandre, disperser : les Grecs le disaient de l'or qu'on jette autour de soi, d'une rumeur, de gens éparpillés dans un pays.
 
 Plus de la moitié des emplois, 35 sur 52, sont dans *Matthieu*, *Marc* et *Luc*.
 
 ### Ce qui est semé
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explique lui-même l'histoire à ses disciples : « *Le* speirōn speirei *la parole* » (*Marc* 4:14). Dans *Matthieu*, une autre parabole a un autre grain. Celui qui sème est le fils de l'homme, et la bonne semence, ce sont « *les fils du règne* » (*Matthieu* 13:37-38). ==La même image sert deux fois, et ne désigne pas la même chose.==
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explique lui-même l'histoire à ses disciples : « *Le* speirōn speirei *la parole* » (*Marc* 4:14). Dans *Matthieu*, une autre parabole a un autre grain. [[Le-maitre-du-champ-aux-ivraies|Celui qui sème]] est le fils de l'homme, et la bonne semence, ce sont « *les fils du règne* » (*Matthieu* 13:37-38). ==La même image sert deux fois, et ne désigne pas la même chose.==
 
 ### Semer et moissonner
 

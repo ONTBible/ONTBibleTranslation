@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un homme de haute naissance part au loin pour recevoir la royauté. Il appelle dix esclaves, leur donne dix mines, une somme d'argent, et leur dit : « Pragmateusasthe *pendant que je viens* » (*Luc* 19:13).
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|Un homme de haute naissance]] part au loin pour recevoir la royauté. Il appelle dix esclaves, leur donne dix mines, une somme d'argent, et leur dit : « Pragmateusasthe *pendant que je viens* » (*Luc* 19:13).
 
 Le verbe (*pragmateuomai* / πραγματεύομαι) veut dire s'activer, se donner du mal pour une chose. De là : être en affaires, faire du commerce. L'ordre est donc de faire travailler l'argent. À son retour, le maître veut savoir ce qu'ils en ont tiré, et le récit reprend le même verbe, allongé d'un préfixe (*Luc* 19:15).
 

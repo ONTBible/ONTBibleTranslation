@@ -8,7 +8,7 @@
 
 ### Faire partir
 
-Un fils a tout dépensé. Il se met au service d'un homme du pays, « *et celui-ci* l'epempsen *dans ses champs garder des porcs* » (*Luc* 15:15). (*pempō* / πέμπω), c'est envoyer. Les Grecs le disent d'un messager, d'un soldat, d'un enfant qu'on met à l'école, d'une lettre. On envoie même le sommeil, les songes et les présages.
+[[Le-fils-qui-part-au-loin|Un fils]] a tout dépensé. Il se met au service d'[[Le-citoyen-du-pays-lointain|un homme du pays]], « *et celui-ci* l'epempsen *dans ses champs garder des porcs* » (*Luc* 15:15). (*pempō* / πέμπω), c'est envoyer. Les Grecs le disent d'un messager, d'un soldat, d'un enfant qu'on met à l'école, d'une lettre. On envoie même le sommeil, les songes et les présages.
 
 Ici aussi, tout peut partir. Les Philippiens ont fait parvenir de l'aide à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *à* [[Thessalonike|Thessalonikē]] *déjà, une fois et même deux, vous* m'epempsate *de quoi répondre à mon besoin* » (*Philippiens* 4:16). Un **malʾākh** crie à celui qui est assis sur la nuée : « Pempson *ta faucille et moissonne* » (*Apocalypse* 14:15).
 

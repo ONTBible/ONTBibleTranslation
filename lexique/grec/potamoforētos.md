@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un serpent crache de l'eau derrière une femme, « *comme un fleuve, afin de la rendre* potamoforētos » (*Apocalypse* 12:15). Le mot (*potamoforētos* / ποταμοφόρητος) se lit en deux morceaux : *potamos*, le fleuve, et un dérivé du verbe « porter ». C'est ce que ==le courant emporte==.
+Un serpent crache de l'eau derrière [[La-femme-vetue-du-soleil|une femme]], « *comme un fleuve, afin de la rendre* potamoforētos » (*Apocalypse* 12:15). Le mot (*potamoforētos* / ποταμοφόρητος) se lit en deux morceaux : *potamos*, le fleuve, et un dérivé du verbe « porter ». C'est ce que ==le courant emporte==.
 
 Il ne paraît que là, et la femme n'est pas emportée. Au verset suivant, l'**ʾèřèts** lui vient en aide : elle « *ouvrit sa bouche et avala le fleuve* » (*Apocalypse* 12:16).
 

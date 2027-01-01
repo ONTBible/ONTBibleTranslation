@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-On tombe jusqu'en bas : (*katapiptō* / καταπίπτω) ajoute à *piptō*, tomber, l'idée de descendre. Un grain le fait dans la parabole du semeur : « *un autre* katepesen *sur la pierre* » ; il poussa, puis il sécha, faute d'humidité (*Luc* 8:6).
+On tombe jusqu'en bas : (*katapiptō* / καταπίπτω) ajoute à *piptō*, tomber, l'idée de descendre. Un grain le fait dans la parabole du [[Le-semeur|semeur]] : « *un autre* katepesen *sur la pierre* » ; il poussa, puis il sécha, faute d'humidité (*Luc* 8:6).
 
 Des hommes tombent aussi. En plein midi, sur la route, une lumière enveloppe [[Shaʾul-de-Tarsos|Shāʾūl]] et ceux qui marchent avec lui. « *Nous* katapesontōn *tous à terre, j'entendis une voix* » (*Actes* 26:14).
 

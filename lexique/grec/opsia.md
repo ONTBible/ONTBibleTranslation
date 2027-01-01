@@ -10,7 +10,7 @@ Le soir. (*opsia* / ὀψία) était d'abord un adjectif, « tardive » ; on 
 
 ### « Le soir venu »
 
-Le mot sert à dater une scène, douze fois sur quatorze dans une formule brève : *opsias genomenēs*, « le soir venu ». À ce moment-là, on amène à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] beaucoup de gens tourmentés par des *daimonia* (*Matthieu* 8:16). Dans une parabole, le maître de la vigne fait payer ses ouvriers (*Matthieu* 20:8). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est à table avec les Douze (*Matthieu* 26:20).
+Le mot sert à dater une scène, douze fois sur quatorze dans une formule brève : *opsias genomenēs*, « le soir venu ». À ce moment-là, on amène à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] beaucoup de gens tourmentés par des *daimonia* (*Matthieu* 8:16). Dans une parabole, [[Le-maitre-de-la-vigne-aux-ouvriers|le maître de la vigne]] fait payer ses ouvriers (*Matthieu* 20:8). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est à table avec les Douze (*Matthieu* 26:20).
 
 ### Un soir qui dure
 

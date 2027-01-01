@@ -14,7 +14,7 @@
 
 *Jean* a huit des douze emplois, et six d'entre eux parlent de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. « *Ils cherchaient donc à le* piasai, *et personne ne mit la main sur lui, parce que son heure n'était pas encore venue* » (*Jean* 7:30). On envoie des gardes, on donne des ordres, il échappe encore (*Jean* 10:39).
 
-D'autres sont pris. [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] fait saisir [[Kefaʾ|Kéfāʾ]] et le met en prison (*Actes* 12:4). À [[Dammeseq|Dammèsèq]], on garde la ville pour saisir [[Shaʾul-de-Tarsos|Shāʾūl]], qui s'enfuit par le mur, dans une corbeille (*2 Corinthiens* 11:32-33). Dans l'*Apocalypse*, c'est la bête qui « epiasthē » (*Apocalypse* 19:20).
+D'autres sont pris. [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] fait saisir [[Kefaʾ|Kéfāʾ]] et le met en prison (*Actes* 12:4). À [[Dammeseq|Dammèsèq]], on garde la ville pour saisir [[Shaʾul-de-Tarsos|Shāʾūl]], qui s'enfuit par le mur, dans une corbeille (*2 Corinthiens* 11:32-33). Dans l'*Apocalypse*, c'est [[Le-huitieme-roi-de-la-vision|la bête]] qui « epiasthē » (*Apocalypse* 19:20).
 
 ### Et le poisson
 

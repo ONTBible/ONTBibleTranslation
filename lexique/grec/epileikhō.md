@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un pauvre couvert de plaies est couché devant le portail d'un riche. Il voudrait manger ce qui tombe de la table. « *Et même les chiens venaient et* epeleikhon *ses plaies* » (*Luc* 16:21).
+Un pauvre couvert de plaies est couché devant le portail d'[[Le-riche-a-la-porte-d-ʾElʿazar|un riche]]. Il voudrait manger ce qui tombe de la table. « *Et même les chiens venaient et* epeleikhon *ses plaies* » (*Luc* 16:21).
 
 Le verbe (*epileikhō* / ἐπιλείχω) veut dire « lécher », avec *epi*, « sur », devant : la langue passe sur la surface. Il est ici à un temps du passé qui dure ou se répète. Les chiens revenaient.
 

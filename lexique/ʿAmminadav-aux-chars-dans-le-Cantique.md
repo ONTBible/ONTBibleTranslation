@@ -14,7 +14,7 @@
 
 ## Peut-être personne
 
-La femme du *Cantique* descend au jardin des noyers voir si la vigne a fleuri. Tout à coup elle dit : « *Je ne savais pas ; mon désir m'a mise… les chars de ʿammī nādīv* » (*Cantique* 6:12). La phrase est difficile. Personne n'est sûr de la comprendre.
+[[La-Shulammit|La femme]] du *Cantique* descend au jardin des noyers voir si la vigne a fleuri. Tout à coup elle dit : « *Je ne savais pas ; mon désir m'a mise… les chars de ʿammī nādīv* » (*Cantique* 6:12). La phrase est difficile. Personne n'est sûr de la comprendre.
 
 Certains lisent un nom d'homme : les chars de ʿAmmīnādāv, un inconnu célèbre pour ses attelages. D'autres lisent deux mots ordinaires : les chars de mon peuple, un peuple noble. Le texte permet les deux. S'il s'agit d'un homme, on n'en sait rien de plus.
 

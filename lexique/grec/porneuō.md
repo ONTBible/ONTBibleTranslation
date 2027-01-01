@@ -12,7 +12,7 @@ C'est le verbe de la *porneia*. (*porneuō* / πορνεύω) veut dire se prost
 
 Les deux sens se touchent parfois. [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle les pères au désert : « *ne* porneuōmen *pas, comme certains d'entre eux* eporneusan » (*1 Corinthiens* 10:8). Le verset d'avant parlait des idoles.
 
-Dans l'*Apocalypse*, le verbe marche deux fois avec « *manger des viandes offertes aux idoles* » (*Apocalypse* 2:14 et 2:20). Est-ce l'acte du corps, ou l'infidélité ? On en discute. Plus loin, l'image domine : une ville est peinte en prostituée, « *avec qui les rois de la* **ʾèřèts** eporneusan » (*Apocalypse* 17:2).
+Dans l'*Apocalypse*, le verbe marche deux fois avec « *manger des viandes offertes aux idoles* » (*Apocalypse* 2:14 et 2:20). Est-ce l'acte du corps, ou l'infidélité ? On en discute. Plus loin, l'image domine : [[La-grande-prostituee|une ville]] est peinte en prostituée, « *avec qui les rois de la* **ʾèřèts** eporneusan » (*Apocalypse* 17:2).
 
 ## D'où nous le savons
 

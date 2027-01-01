@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un figuier ne donne rien depuis trois ans, et son propriétaire veut le couper. Le vigneron demande encore un an : « *jusqu'à ce que je creuse autour de lui et que j'y mette des* kopria » (*Luc* 13:8). Il parle d'engrais.
+Un figuier ne donne rien depuis trois ans, et [[Le-proprietaire-du-figuier|son propriétaire]] veut le couper. [[Le-vigneron-du-figuier|Le vigneron]] demande encore un an : « *jusqu'à ce que je creuse autour de lui et que j'y mette des* kopria » (*Luc* 13:8). Il parle d'engrais.
 
 (*koprion* / κόπριον) est ici au pluriel, comme dans la Septante, la traduction grecque de la Bible hébraïque. Il veut dire la même chose que *kopros*, le fumier. Son proche parent *kopria* nomme aussi le tas ; ici, c'est la matière qu'on met au pied de l'arbre.
 

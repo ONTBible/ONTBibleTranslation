@@ -11,7 +11,7 @@
 
 Plus dehors que le dehors : (*exōteros* / ἐξώτερος) est le comparatif d'*exō*, « dehors ». Il désigne ce qui est à l'extérieur par rapport à autre chose.
 
-*Matthieu* est seul à l'employer, trois fois, et toujours pour la même chose : « *les ténèbres* exōteron ». Deux fois, on y est jeté depuis un repas. Beaucoup viendront s'étendre à table avec [[ʾAvraham|ʾAvřāhām]], tandis que les fils du règne « *seront jetés dehors, dans les ténèbres* exōteron » (*Matthieu* 8:12). Un convive venu sans habit de noces y est mis, pieds et mains liés (*Matthieu* 22:13). Le troisième est un serviteur qui n'a rien fait gagner à son maître (*Matthieu* 25:30).
+*Matthieu* est seul à l'employer, trois fois, et toujours pour la même chose : « *les ténèbres* exōteron ». Deux fois, on y est jeté depuis un repas. Beaucoup viendront s'étendre à table avec [[ʾAvraham|ʾAvřāhām]], tandis que les fils du règne « *seront jetés dehors, dans les ténèbres* exōteron » (*Matthieu* 8:12). [[L-homme-sans-habit-de-noces|Un convive venu sans habit de noces]] y est mis, pieds et mains liés (*Matthieu* 22:13). Le troisième est [[Le-serviteur-qui-enterre-son-talent|un serviteur]] qui n'a rien fait gagner à [[Le-maitre-des-talents|son maître]] (*Matthieu* 25:30).
 
 Le texte n'en dit que l'obscurité, les pleurs et le grincement des dents.
 

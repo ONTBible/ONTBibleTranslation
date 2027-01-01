@@ -11,7 +11,7 @@
 
 « Reçoit-tout » : voilà ce que dit le nom de l'auberge grecque, (*pandokheion* / πανδοχεῖον), de *pas*, « tout », et de *dekhomai*, « recevoir ». La maison prend quiconque arrive sur la route.
 
-Dans l'histoire que raconte [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], un homme a été dépouillé et laissé à demi mort. Un voyageur de [[Shomron|Shoməřōn]] bande ses plaies : « *l'ayant fait monter sur sa propre bête, il le mena à un* pandokheion *et prit soin de lui* » (*Luc* 10:34). Les deux qui étaient passés avant lui avaient continué leur chemin.
+Dans l'histoire que raconte [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[L-homme-blesse-sur-la-route-de-Yeriḥo|un homme]] a été dépouillé et laissé à demi mort. [[Le-Samaritain-qui-s-arrete|Un voyageur]] de [[Shomron|Shoməřōn]] bande ses plaies : « *l'ayant fait monter sur sa propre bête, il le mena à un* pandokheion *et prit soin de lui* » (*Luc* 10:34). Les deux qui étaient passés avant lui avaient continué leur chemin.
 
 ## D'où nous le savons
 

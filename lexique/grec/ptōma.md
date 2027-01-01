@@ -10,7 +10,7 @@ Ce qui est tombé. Le (*ptōma* / πτῶμα) vient du verbe *piptō*, « tomb
 
 Les disciples de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] viennent chercher le sien, après qu'on lui a coupé la tête. Ils « *emportèrent son* ptōma *et le mirent dans un tombeau* » (*Marc* 6:29).
 
-L'*Apocalypse* montre l'inverse. Deux témoins sont tués dans la grande ville, et ceux qui les regardent « *ne laissent pas mettre leurs* ptōmata *dans un tombeau* » (*Apocalypse* 11:9).
+L'*Apocalypse* montre l'inverse. [[Les-deux-temoins-de-la-vision|Deux témoins]] sont tués dans la grande ville, et ceux qui les regardent « *ne laissent pas mettre leurs* ptōmata *dans un tombeau* » (*Apocalypse* 11:9).
 
 Une phrase de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ressemble à un proverbe : « *Où que soit le* ptōma, *là se rassembleront les aigles* » (*Matthieu* 24:28).
 

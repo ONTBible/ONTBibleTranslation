@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Le berger a retrouvé sa bête perdue. « *L'ayant trouvée, il la met sur ses* ōmous, *tout joyeux* » (*Luc* 15:5). L'(*ōmos* / ὦμος) est l'épaule, avec le haut du bras.
+[[Le-berger-aux-cent-brebis|Le berger]] a retrouvé sa bête perdue. « *L'ayant trouvée, il la met sur ses* ōmous, *tout joyeux* » (*Luc* 15:5). L'(*ōmos* / ὦμος) est l'épaule, avec le haut du bras.
 
 C'est là qu'on porte. L'autre emploi le montre aussi : des scribes et des [[Farisaioi|Pəřūshīm]] lient de lourds fardeaux « *et les posent sur les* ōmous *des hommes, mais eux-mêmes ne veulent pas les remuer du doigt* » (*Matthieu* 23:4).
 

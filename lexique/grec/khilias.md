@@ -11,7 +11,7 @@
 
 ### Mille en bloc
 
-Un roi a dix mille hommes, et l'autre roi vient avec vingt mille. Il s'assied d'abord, et se demande s'il peut lui tenir tête (*Luc* 14:31). Le grec dit « dix *khiliades* » : la (*khilias* / χιλιάς) est ==un paquet de mille==, un nom, comme nous disons « un millier ». L'adjectif *khilioi*, lui, se colle à la chose comptée.
+[[Le-roi-qui-compte-ses-soldats|Un roi]] a dix mille hommes, et [[L-autre-roi-aux-vingt-mille-hommes|l'autre roi]] vient avec vingt mille. Il s'assied d'abord, et se demande s'il peut lui tenir tête (*Luc* 14:31). Le grec dit « dix *khiliades* » : la (*khilias* / χιλιάς) est ==un paquet de mille==, un nom, comme nous disons « un millier ». L'adjectif *khilioi*, lui, se colle à la chose comptée.
 
 ### L'*ʾèlèf*, un nombre et un clan
 

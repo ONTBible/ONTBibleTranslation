@@ -2,7 +2,7 @@
 
 ## Un mort dans un chant
 
-On n'assiste pas à sa mort. On l'apprend par celui qui l'a tué. [[Lamekh-fils-de-Metoushael|Lèmèkh]] parle à ses deux femmes, [[ʿAdah|ʿĀdāh]] et [[Tsillah|Tsillāh]] : « *Car j'ai tué un* **ʾīsh** *pour ma blessure, et un jeune homme pour ma meurtrissure* » (*Genèse* 4:23).
+On n'assiste pas à sa mort. On l'apprend par celui qui l'a tué. [[Lamekh-fils-de-Metoushael|Lèmèkh]] parle à ses deux femmes, [[ʿAdah|ʿĀdāh]] et [[Tsillah|Tsillāh]] : « *Car j'ai tué un* **ʾīsh** *pour ma blessure, et* [[Le-jeune-homme-tue-par-Lamekh|un jeune homme]] *pour ma meurtrissure* » (*Genèse* 4:23).
 
 « *Pour ma blessure* » : [[Lamekh-fils-de-Metoushael|Lèmèkh]] laisse entendre que cet homme l'avait blessé. Le reste manque : qui il était, d'où il venait, ce qui les opposait.
 

@@ -11,7 +11,7 @@
 
 ### La table est mise
 
-Les taureaux sont abattus, le repas attend. Un roi envoie chercher ses invités pour les noces de son fils : « *tout est* hetoima, *venez* » (*Matthieu* 22:4). Est (*hetoimos* / ἕτοιμος) ce qui est là, sous la main, et dont on peut se servir tout de suite. Le grec le dit d'un repas, et aussi de l'argent comptant.
+Les taureaux sont abattus, le repas attend. [[Le-roi-des-noces|Un roi]] envoie chercher ses invités pour les noces de [[Le-fils-du-roi-des-noces|son fils]] : « *tout est* hetoima, *venez* » (*Matthieu* 22:4). Est (*hetoimos* / ἕτοιμος) ce qui est là, sous la main, et dont on peut se servir tout de suite. Le grec le dit d'un repas, et aussi de l'argent comptant.
 
 Une chose *hetoimos* n'est pas forcément finie. La salle du haut est « *grande, garnie*, hetoimon » (*Marc* 14:15), et les disciples doivent encore y préparer la *Pèsaḥ*.
 

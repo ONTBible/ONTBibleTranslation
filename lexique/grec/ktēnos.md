@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un voyageur de [[Shomron|Shoməřōn]] rencontre un homme blessé. Il panse ses plaies, le fait monter « *sur son propre* ktēnos » et le conduit à l'auberge (*Luc* 10:34). Le récit ne dit pas si c'est un âne, un mulet ou un cheval.
+[[Le-Samaritain-qui-s-arrete|Un voyageur]] de [[Shomron|Shoməřōn]] rencontre [[L-homme-blesse-sur-la-route-de-Yeriḥo|un homme blessé]]. Il panse ses plaies, le fait monter « *sur son propre* ktēnos » et le conduit à l'auberge (*Luc* 10:34). Le récit ne dit pas si c'est un âne, un mulet ou un cheval.
 
 Le (*ktēnos* / κτῆνος) est la bête qui appartient à quelqu'un. Le nom vient, comme *ktēma*, « le bien », du verbe « acquérir ». ==La bête est d'abord une richesse==, le troupeau que l'on possède. Le grec l'oppose à l'animal sauvage. Dans la langue tardive, c'est surtout la bête de somme ou la monture : deux centurions doivent en préparer pour emmener [[Shaʾul-de-Tarsos|Shāʾūl]] jusqu'au gouverneur [[Felix|Fēlix]] (*Actes* 23:24).
 

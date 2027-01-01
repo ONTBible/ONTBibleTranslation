@@ -17,7 +17,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, il a presque un
 
 À [[Dammeseq|Dammèsèq]], on surveille les portes pour tuer [[Shaʾul-de-Tarsos|Shāʾūl]]. Il sort autrement. Lui-même raconte : « *par une fenêtre, dans un panier, je fus descendu à travers le* teikhous » (*2 Corinthiens* 11:33).
 
-Les six emplois de l'*Apocalypse* décrivent tous la ville qui descend du **shāmayim** : « *elle avait un* teikhos *grand et haut, elle avait douze portes* » (*Apocalypse* 21:12).
+Les six emplois de l'*Apocalypse* décrivent tous [[L-epouse-de-l-agneau|la ville qui descend]] du **shāmayim** : « *elle avait un* teikhos *grand et haut, elle avait douze portes* » (*Apocalypse* 21:12).
 
 ## D'où nous le savons
 

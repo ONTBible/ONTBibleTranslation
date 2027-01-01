@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un intendant va perdre sa place. Il fait venir les débiteurs de son maître et rabat leur dette. L'un d'eux doit « *cent* korous *de blé* » ; il écrira quatre-vingts (*Luc* 16:7).
+[[L-intendant-habile|Un intendant]] va perdre sa place. Il fait venir les débiteurs de [[Le-riche-a-l-intendant|son maître]] et rabat leur dette. [[Le-debiteur-de-ble|L'un d'eux]] doit « *cent* korous *de blé* » ; il écrira quatre-vingts (*Luc* 16:7).
 
 Le (*koros* / κόρος) est une mesure pour le grain et les choses sèches. Le nom est hébreu : (*koř* / כֹּר | *koros* / κόρος). La Septante, la traduction grecque de la Bible hébraïque, le transcrit déjà, et s'en sert aussi pour une autre mesure, le *ḥomèř*. Un vrai mot grec s'écrit de la même façon et veut dire « satiété » ; il n'a rien à voir avec ce blé.
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un roi a remis à son serviteur une dette énorme. Ce serviteur refuse ensuite d'attendre un compagnon qui lui doit peu. Le maître, en colère, « *le livra aux* basanistais, *jusqu'à ce qu'il ait rendu tout ce qu'il devait* » (*Matthieu* 18:34).
+[[Le-roi-qui-regle-ses-comptes|Un roi]] a remis à [[Le-serviteur-sans-pitie|son serviteur]] une dette énorme. Ce serviteur refuse ensuite d'attendre [[Le-compagnon-qui-doit-cent-deniers|un compagnon]] qui lui doit peu. Le maître, en colère, « *le livra aux* basanistais, *jusqu'à ce qu'il ait rendu tout ce qu'il devait* » (*Matthieu* 18:34).
 
 Le (*basanistēs* / βασανιστής) est, chez les Grecs, celui qui interroge sous la torture. Les dictionnaires donnent ici le sens de geôlier. Mais « geôlier » efface ==la douleur que le mot contient==.
 

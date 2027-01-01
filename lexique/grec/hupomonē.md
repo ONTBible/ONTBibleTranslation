@@ -23,7 +23,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie rarement :
 
 ### Le temps du grain
 
-Dans la parabole du semeur, la bonne terre, ce sont ceux qui ont entendu la parole, la retiennent « *et portent du fruit en* hupomonē » (*Luc* 8:15). Aucune épreuve n'est nommée dans cette phrase. Il faut tenir le temps que le fruit vienne.
+Dans la parabole du [[Le-semeur|semeur]], la bonne terre, ce sont ceux qui ont entendu la parole, la retiennent « *et portent du fruit en* hupomonē » (*Luc* 8:15). Aucune épreuve n'est nommée dans cette phrase. Il faut tenir le temps que le fruit vienne.
 
 ## D'où nous le savons
 

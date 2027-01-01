@@ -13,7 +13,7 @@ Des joueurs de cithare jouent ensemble, et cela sonne juste. (*Sumfōneō* / σ�
 
 De l'oreille, le verbe passe à tout ce qui s'accorde. Une pièce neuve « *ne* sumfōnēsei *pas* » avec le vieux vêtement où on la met (*Luc* 5:36). Les paroles des **nəvīʾīm**, dit [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], « sumfōnousin » avec ce que [[Kefaʾ|Kéfāʾ]] vient de raconter (*Actes* 15:15).
 
-On s'accorde aussi sur un prix. Le maître de la vigne embauche « sumfōnēsas *avec les ouvriers pour un denier la journée* » (*Matthieu* 20:2).
+On s'accorde aussi sur un prix. [[Le-maitre-de-la-vigne-aux-ouvriers|Le maître de la vigne]] embauche « sumfōnēsas *avec les ouvriers pour un denier la journée* » (*Matthieu* 20:2).
 
 L'accord peut être bon ou mauvais. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promet que, si deux d'entre eux « sumfōnēsōsin *sur la terre au sujet de toute chose qu'ils demanderont* », cela leur viendra de son Père (*Matthieu* 18:19). [[Kefaʾ|Kéfāʾ]], lui, demande à [[Shappiraʾ|Shappīřāʾ]], la femme de [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] : « *Pourquoi* sunefōnēthē *entre vous de mettre à l'épreuve la* **Řūaḥ** *du Seigneur ?* » (*Actes* 5:9).
 

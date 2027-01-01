@@ -11,7 +11,7 @@
 
 Une montagne change de place. C'est l'image que prend [[Shaʾul-de-Tarsos|Shāʾūl]] : « *si j'ai toute la confiance, au point de* methistanai *des montagnes, mais que je n'ai pas l'amour, je ne suis rien* » (*1 Corinthiens* 13:2). Le verbe (*methistēmi* / μεθίστημι) veut dire « faire tenir ailleurs » ce qui se tenait ici.
 
-On l'emploie pour un homme qu'on retire de sa charge. Un intendant prépare le jour où il sera *metastathō*, renvoyé (*Luc* 16:4). **ʾĔlohīm** retire de même [[Shaʾul-fils-de-Qish|Shāʾūl fils de Qīsh]] pour établir [[Dawid|Dāwid]] (*Actes* 13:22). Est-ce le trône qu'on lui ôte, ou la vie ? Le grec permet les deux.
+On l'emploie pour un homme qu'on retire de sa charge. [[L-intendant-habile|Un intendant]] prépare le jour où il sera *metastathō*, renvoyé (*Luc* 16:4). **ʾĔlohīm** retire de même [[Shaʾul-fils-de-Qish|Shāʾūl fils de Qīsh]] pour établir [[Dawid|Dāwid]] (*Actes* 13:22). Est-ce le trône qu'on lui ôte, ou la vie ? Le grec permet les deux.
 
 À [[Efesos]], un artisan se plaint que [[Shaʾul-de-Tarsos|Shāʾūl]] a, par ses paroles, « metestēsen *une foule considérable* » (*Actes* 19:26). Ici, ce sont des esprits que l'on déplace.
 

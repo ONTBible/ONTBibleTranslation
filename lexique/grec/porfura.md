@@ -13,7 +13,7 @@ C'est d'abord un coquillage. La (*porfura* / πορφύρα) est le nom grec du 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, les 23 emplois comparés ont tous le même mot hébreu : (*ʾařgāmān* / אַרְגָּמָן | *porfura* / πορφύρα), « pourpre ». C'est l'une des couleurs des tentures de la Demeure (*Exode* 26:1).
 
-Un homme riche « *s'habillait de* porfura *et de lin fin* » (*Luc* 16:19). Les soldats, eux, en revêtent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], avec une couronne d'épines, et le saluent comme roi. Puis, « *quand ils se furent moqués de lui, ils lui ôtèrent la* porfura *et le revêtirent de ses vêtements à lui* » (*Marc* 15:20).
+[[Le-riche-a-la-porte-d-ʾElʿazar|Un homme riche]] « *s'habillait de* porfura *et de lin fin* » (*Luc* 16:19). Les soldats, eux, en revêtent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], avec une couronne d'épines, et le saluent comme roi. Puis, « *quand ils se furent moqués de lui, ils lui ôtèrent la* porfura *et le revêtirent de ses vêtements à lui* » (*Marc* 15:20).
 
 ## D'où nous le savons
 

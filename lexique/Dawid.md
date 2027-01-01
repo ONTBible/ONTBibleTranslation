@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Dāwid* / דָּוִד) — « David » dans les Bibles françaises. Ses trois consonnes sont celles de *dōd* (*dōd* / דּוֹד), ==le bien-aimé==. C'est le mot du Cantique : « *mon bien-aimé est à moi et je suis à lui, celui qui fait paître parmi les lis* » — *dōdī lī wa-ʾănī lō* (*Cantique* 2:16). Le même mot dit aussi, plus simplement, ==l'oncle== : c'est le *dōd* de [[Shaʾul-fils-de-Qish|Shāʾūl]] qui lui demande où il est allé (*1 Samuel* 10:14).
+(*Dāwid* / דָּוִד) — « David » dans les Bibles françaises. Ses trois consonnes sont celles de *dōd* (*dōd* / דּוֹד), ==le bien-aimé==. C'est le mot du Cantique : « [[Le-bien-aime-du-Cantique|mon bien-aimé]] *est à moi et je suis à lui, celui qui fait paître parmi les lis* » — *dōdī lī wa-ʾănī lō* (*Cantique* 2:16). Le même mot dit aussi, plus simplement, ==l'oncle== : c'est le *dōd* de [[Shaʾul-fils-de-Qish|Shāʾūl]] qui lui demande où il est allé (*1 Samuel* 10:14).
 
 ==Le texte n'explique pas ce nom.== Il raconte pourquoi on a appelé [[Moshèh]], [[Yitsḥāq]] ou [[Shelomoh|Shəlomoh]] ; de celui-ci, il ne dit rien. On le rencontre déjà nommé, le dernier des fils, avec les bêtes. Le lien avec *dōd* est vraisemblable, et il reste discuté ; le texte ne le fait pas.
 
@@ -45,7 +45,7 @@ Puis il retourne la phrase. Ce n'est pas Dāwid qui fera une maison à **YHWH** 
 
 ## Ce que la maison devient
 
-Le berger prend l'**ʾishshāh** d'un autre, [[Bat-Shevaʿ|Bath-Shèvaʿ]], et fait tuer son mari. [[Natan-le-naviʾ|Nāthān]] vient lui raconter ==une histoire de brebis== : un pauvre n'avait qu'une agnelle, elle mangeait de son pain et dormait contre lui, et le riche l'a prise (*2 Samuel* 12:3). Dāwid s'emporte contre le riche. [[Natan-le-naviʾ|Nāthān]] lui dit : « *L'**ʾīsh**, c'est toi* » (12:7).
+Le berger prend l'**ʾishshāh** d'un autre, [[Bat-Shevaʿ|Bath-Shèvaʿ]], et fait tuer son mari. [[Natan-le-naviʾ|Nāthān]] vient lui raconter ==une histoire de brebis== : [[Le-pauvre-de-Natan|un pauvre]] n'avait qu'une agnelle, elle mangeait de son pain et dormait contre lui, et [[Le-riche-de-Natan|le riche]] l'a prise (*2 Samuel* 12:3). Dāwid s'emporte contre le riche. [[Natan-le-naviʾ|Nāthān]] lui dit : « *L'**ʾīsh**, c'est toi* » (12:7).
 
 Il ne se défend pas : *ḥātāʾthī la-YHWH* (*ḥātāʾthī la-YHWH* / חָטָאתִי לַיהוָה) — ==j'ai manqué la cible envers **YHWH**==, le verbe **ḥātāʾ** (12:13). La suite du livre est l'histoire de sa maison qui se déchire — [[ʾAvshālōm]], puis [[ʾĂdoniYYāh]]. Il meurt vieux, et il est enseveli dans la ville de Dāwid (*1 Rois* 2:10). Son fils [[Shelomoh|Shəlomoh]] bâtira la maison qu'il n'a pas bâtie.
 

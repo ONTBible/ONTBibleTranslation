@@ -23,7 +23,7 @@ De sa prison, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] fait demander à [[Ye
 
 ### Le jour
 
-Dans une parabole, le maître du mauvais serviteur viendra « *un jour où il ne* prosdoka *pas* » (*Matthieu* 24:50). La seconde lettre de [[Kefaʾ|Kéfāʾ]] décrit l'attitude contraire : « prosdokōntas *et hâtant la venue du jour* d'**ʾĔlohīm** » (*2 Pierre* 3:12).
+Dans une parabole, le maître du [[Le-serviteur-sage-ou-mauvais|mauvais serviteur]] viendra « *un jour où il ne* prosdoka *pas* » (*Matthieu* 24:50). La seconde lettre de [[Kefaʾ|Kéfāʾ]] décrit l'attitude contraire : « prosdokōntas *et hâtant la venue du jour* d'**ʾĔlohīm** » (*2 Pierre* 3:12).
 
 ## D'où nous le savons
 

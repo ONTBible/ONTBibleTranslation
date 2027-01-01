@@ -10,7 +10,7 @@
 
 ### Quelqu'un part pour un autre
 
-Un homme donne un grand repas. À l'heure dite, il « apesteilen *son serviteur dire aux invités : Venez, c'est déjà prêt* » (*Luc* 14:17). Le serviteur ne parle pas en son nom. Il porte la phrase d'un autre.
+[[L-homme-au-grand-repas|Un homme]] donne un grand repas. À l'heure dite, il « apesteilen *son serviteur dire aux invités : Venez, c'est déjà prêt* » (*Luc* 14:17). [[Le-serviteur-du-grand-repas|Le serviteur]] ne parle pas en son nom. Il porte la phrase d'un autre.
 
 C'est ce que dit (*apostellō* / ἀποστέλλω) : ==faire partir avec une charge==. Les Grecs l'emploient pour des messagers et pour des troupes. Un autre verbe, *pempō*, dit l'envoi en général.
 
@@ -30,7 +30,7 @@ De ce verbe vient *apostolos*, le **shālīaḥ**, celui qu'on envoie. [[Shaʾul
 
 ### Quand l'envoyé n'est pas quelqu'un, ou n'est pas nommé
 
-Une fois, c'est un outil qui part. Quand le grain est mûr, l'homme « apostellei *la faucille, parce que la moisson est là* » (*Marc* 4:29). Et [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], qui fait tuer les enfants de [[Beit-Leḥem|Béth Lèḥèm]], « aposteilas » (*Matthieu* 2:16) : ayant envoyé. Le verset ne dit pas qui.
+Une fois, c'est un outil qui part. Quand le grain est mûr, [[L-homme-qui-seme-et-qui-dort|l'homme]] « apostellei *la faucille, parce que la moisson est là* » (*Marc* 4:29). Et [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], qui fait tuer les enfants de [[Beit-Leḥem|Béth Lèḥèm]], « aposteilas » (*Matthieu* 2:16) : ayant envoyé. Le verset ne dit pas qui.
 
 ## D'où nous le savons
 

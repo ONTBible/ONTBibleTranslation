@@ -12,7 +12,7 @@ L'or se frotte sur une pierre sombre, et la trace dit s'il est pur. Cette pierre
 
 ### Une douleur qui ne lâche pas
 
-C'est ce dernier sens que l'on trouve ici. Un centurion parle de son garçon, enfant ou serviteur, couché chez lui, paralysé, « *terriblement* basanizomenos » (*Matthieu* 8:6). Une femme crie dans les douleurs de l'accouchement, *basanizomenē* pour mettre au monde (*Apocalypse* 12:2). Deux hommes tourmentés par des *daimonia* crient à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Es-tu venu ici avant le temps pour nous* basanisai *?* » (*Matthieu* 8:29).
+C'est ce dernier sens que l'on trouve ici. Un centurion parle de son garçon, enfant ou serviteur, couché chez lui, paralysé, « *terriblement* basanizomenos » (*Matthieu* 8:6). [[La-femme-vetue-du-soleil|Une femme]] crie dans les douleurs de l'accouchement, *basanizomenē* pour mettre au monde (*Apocalypse* 12:2). Deux hommes tourmentés par des *daimonia* crient à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Es-tu venu ici avant le temps pour nous* basanisai *?* » (*Matthieu* 8:29).
 
 ### Le bateau et les rameurs
 

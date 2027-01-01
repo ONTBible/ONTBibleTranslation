@@ -21,7 +21,7 @@ Une semelle sous le pied, des lanières pour la tenir : c'est l'(*hupodēma* / �
 
 Au buisson, **YHWH** dit à [[Mosheh|Moshèh]] : « *Délie l'*hupodēma *de tes pieds, car le lieu sur lequel tu te tiens est une* **ʾèřèts** **qādōsh** » (*Actes* 7:33). Le verset reprend *Exode* 3:5, où l'hébreu dit (*naʿal* / נַעַל | *hupodēma* / ὑπόδημα). C'est aussi le mot hébreu qui revient le plus sous *hupodēma* dans la Septante, la traduction grecque de la Bible hébraïque : quatre fois sur sept emplois comparés, ce qui reste peu.
 
-Le fils qui rentre chez son père reçoit au contraire de quoi se chausser : une robe, un anneau à la main « *et des* hupodēmata *aux pieds* » (*Luc* 15:22).
+[[Le-fils-qui-part-au-loin|Le fils]] qui rentre chez [[Le-pere-des-deux-fils|son père]] reçoit au contraire de quoi se chausser : une robe, un anneau à la main « *et des* hupodēmata *aux pieds* » (*Luc* 15:22).
 
 Et les disciples envoyés sur les routes partent sans *hupodēmata* (*Luc* 10:4). Plus tard, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur demande s'ils ont manqué de quelque chose. « *De rien* », disent-ils (*Luc* 22:35).
 

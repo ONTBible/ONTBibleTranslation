@@ -19,7 +19,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie d'abord po
 
 Mais trente fois, l'hébreu a *dèvèř*, ==la peste==. Le grec n'a pas pris le nom d'une maladie. Il a écrit « la mort ».
 
-Cela éclaire peut-être un cavalier de l'*Apocalypse*. Il s'appelle *Thanatos*, le *hadēs*, domaine des morts, le suit, et ils reçoivent le pouvoir de tuer « *par l'épée, par la famine, par* thanatō *et par les bêtes* » (*Apocalypse* 6:8). Tuer par la mort est étrange. Or l'épée, la famine et la peste vont ensemble chez [[Yirmeyahu|YiřməYāhū]] (*Jérémie* 14:12). On peut donc entendre ici la peste.
+Cela éclaire peut-être [[Le-cavalier-au-cheval-verdatre|un cavalier]] de l'*Apocalypse*. Il s'appelle *Thanatos*, le *hadēs*, domaine des morts, le suit, et ils reçoivent le pouvoir de tuer « *par l'épée, par la famine, par* thanatō *et par les bêtes* » (*Apocalypse* 6:8). Tuer par la mort est étrange. Or l'épée, la famine et la peste vont ensemble chez [[Yirmeyahu|YiřməYāhū]] (*Jérémie* 14:12). On peut donc entendre ici la peste.
 
 ### Un pays, un maître
 

@@ -25,7 +25,7 @@ Pourtant les puissants en ont peur. Ils cherchent à saisir [[Yeshuaʿ-de-Natsra
 
 ### Un mot rare dans la Septante
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie peu : dix-huit emplois comparés. Six fois, l'hébreu a (**qāhāl** / קָהָל | *okhlos* / ὄχλος), l'assemblée. Mais **qāhāl** devient rarement *okhlos* : six fois sur cent. Quatre autres fois, l'hébreu a *ḥayil*, la force, qui se dit aussi des soldats.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie peu : dix-huit emplois comparés. Six fois, l'hébreu a (**qāhāl** / קָהָל | *okhlos* / ὄχλος), l'assemblée. Mais **qāhāl** devient rarement *okhlos* : six fois sur cent. Quatre autres fois, l'hébreu a **ḥayil**, la force, qui se dit aussi des soldats.
 
 ### Une foule qu'on ne peut pas compter
 

@@ -15,7 +15,7 @@
 
 ## Une porte, dans un chant d'amour
 
-Un homme décrit celle qu'il aime. Il la compare à des lieux du pays. Pour les yeux : « *Tes yeux sont des bassins à [[Ḥeshbon|Ḥèshbōn]], près de la porte de Bath-Řabbīm* » (*Cantique* 7:5 (7:4)).
+[[Le-bien-aime-du-Cantique|Un homme]] décrit [[La-Shulammit|celle qu'il aime]]. Il la compare à des lieux du pays. Pour les yeux : « *Tes yeux sont des bassins à [[Ḥeshbon|Ḥèshbōn]], près de la porte de Bath-Řabbīm* » (*Cantique* 7:5 (7:4)).
 
 La porte d'une ville est l'endroit où tout le monde passe. On y parle, on y vend, on y juge. ==À côté de tout ce bruit, il y a l'eau tranquille des bassins.==
 

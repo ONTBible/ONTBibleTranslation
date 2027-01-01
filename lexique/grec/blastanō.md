@@ -10,7 +10,7 @@
 
 Le grain est en terre, une pousse sort. C'est (*blastanō* / βλαστάνω) : bourgeonner, germer. Les poètes grecs l'ont dit aussi d'un enfant qui naît, et de l'île de [[Rodos]] sortie de la mer.
 
-Dans une parabole, un homme a jeté la semence. Il dort, il se lève, nuit et jour, « *et la semence* blasta *et s'allonge, il ne sait pas lui-même comment* » (*Marc* 4:27).
+Dans une parabole, [[L-homme-qui-seme-et-qui-dort|un homme]] a jeté la semence. Il dort, il se lève, nuit et jour, « *et la semence* blasta *et s'allonge, il ne sait pas lui-même comment* » (*Marc* 4:27).
 
 Le verbe a aussi un sens actif, plus tardif : faire pousser. Après la prière d'[[ʾEliyyahu|ʾÉliYYāhū]], « *le* **shāmayim** *donna de la pluie et la* **ʾèřèts** eblastēsen *son fruit* » (*Jacques* 5:18). Cette fois, c'est la terre qui produit.
 

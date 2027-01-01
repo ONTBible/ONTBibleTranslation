@@ -10,7 +10,7 @@
 
 Avant les horloges, la nuit se compte à l'oreille. L'(*alektorofōnia* / ἀλεκτοροφωνία) est le chant du coq : *alektōr*, « le coq », et *fōnē*, « la voix ». Le mot désigne ==une heure==, la troisième veille, entre le milieu de la nuit et le matin.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] énumère les quatre veilles : le maître de la maison peut venir « *le soir, ou au milieu de la nuit, ou à* l'alektorofōnia, *ou le matin* » (*Marc* 13:35). Le portier doit donc rester éveillé d'un bout à l'autre. Dans ce verset, aucun coq ne chante : on donne l'heure.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] énumère les quatre veilles : [[L-homme-parti-en-voyage|le maître de la maison]] peut venir « *le soir, ou au milieu de la nuit, ou à* l'alektorofōnia, *ou le matin* » (*Marc* 13:35). [[Le-portier-qui-doit-veiller|Le portier]] doit donc rester éveillé d'un bout à l'autre. Dans ce verset, aucun coq ne chante : on donne l'heure.
 
 ## D'où nous le savons
 

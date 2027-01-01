@@ -11,7 +11,7 @@
 
 ### Compter par cent
 
-Un homme a « hekaton » brebis, et il en perd une. Il laisse les quatre-vingt-dix-neuf autres au désert et va chercher celle qui manque (*Luc* 15:4). (*Hekaton* / ἑκατόν) est le nombre « cent ». Il ne change jamais de forme. LSJ le rapproche du latin *centum*, d'où vient notre « cent ».
+[[Le-berger-aux-cent-brebis|Un homme]] a « hekaton » brebis, et il en perd une. Il laisse les quatre-vingt-dix-neuf autres au désert et va chercher celle qui manque (*Luc* 15:4). (*Hekaton* / ἑκατόν) est le nombre « cent ». Il ne change jamais de forme. LSJ le rapproche du latin *centum*, d'où vient notre « cent ».
 
 Sur l'herbe, avant le repas des cinq pains, la foule s'assied « *par* hekaton *et par cinquante* » (*Marc* 6:40). Les disciples réunis après le départ de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sont « *environ* hekaton *vingt* » (*Actes* 1:15).
 

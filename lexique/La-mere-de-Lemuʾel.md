@@ -12,7 +12,7 @@ Qu'il ne donne pas sa force aux **nashim|nāshīm**. Qu'il laisse le vin et l'al
 
 ## La suite est-elle d'elle ?
 
-Un poème vient juste après, sur une **ʾishshāh** de valeur (*Proverbes* 31:10-31). Ses vingt-deux versets suivent les vingt-deux lettres de l'alphabet. « De valeur » traduit *ḥayil*, le mot que la mère vient d'employer pour la force de son fils (*Proverbes* 31:3). Est-ce encore elle qui parle ? Le texte ne le dit pas.
+Un poème vient juste après, sur [[La-ʾeshet-ḥayil|une]] **ʾishshāh** de valeur (*Proverbes* 31:10-31). Ses vingt-deux versets suivent les vingt-deux lettres de l'alphabet. « De valeur » traduit **ḥayil**, le mot que la mère vient d'employer pour la force de son fils (*Proverbes* 31:3). Est-ce encore elle qui parle ? Le texte ne le dit pas.
 
 ## D'où nous le savons
 

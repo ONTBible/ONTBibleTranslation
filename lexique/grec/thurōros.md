@@ -13,7 +13,7 @@
 
 Quelqu'un garde la *thura*, la porte. C'est le (*thurōros* / θυρωρός). Le mot joint la porte et un vieux nom du gardien. Il est le même pour un homme et pour une femme.
 
-Dans une parabole, un maître part en voyage. Il donne à chacun de ses esclaves son travail, « *et au* thurōrō *il a commandé de veiller* » (*Marc* 13:34). Dans une autre, le gardien de l'enclos ouvre au berger des brebis (*Jean* 10:3).
+Dans une parabole, [[L-homme-parti-en-voyage|un maître]] part en voyage. Il donne à chacun de ses esclaves son travail, « *et au* thurōrō *il a commandé de veiller* » (*Marc* 13:34). Dans une autre, [[Le-portier-de-l-enclos|le gardien de l'enclos]] ouvre au berger des brebis (*Jean* 10:3).
 
 Chez le **kohén gādōl**, c'est une femme. [[Kefaʾ|Kéfāʾ]] est resté dehors, près de la porte. Un autre disciple, connu du **kohén gādōl**, « *parla à la* thurōrō *et fit entrer* [[Kefaʾ|Kéfāʾ]] » (*Jean* 18:16). C'est elle qui lui demande aussitôt s'il n'est pas, lui aussi, des disciples de cet homme. Il répond : « *Je n'en suis pas* » (*Jean* 18:17).
 

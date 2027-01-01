@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Être riche, ou le devenir : (*plouteō* / πλουτέω) fait les deux, selon le temps du verbe. Les marchands qui pleurent la grande ville en flammes sont « *ceux qui sont devenus riches grâce à elle* » (*Apocalypse* 18:15).
+Être riche, ou le devenir : (*plouteō* / πλουτέω) fait les deux, selon le temps du verbe. Les marchands qui pleurent [[La-grande-prostituee|la grande ville]] en flammes sont « *ceux qui sont devenus riches grâce à elle* » (*Apocalypse* 18:15).
 
 ### Vouloir l'être
 
-« *Ceux qui veulent* ploutein *tombent dans une épreuve et un piège* » (*1 Timothée* 6:9). La phrase vise le désir. Quelques lignes plus bas, la même lettre demande aux riches de « ploutein *en belles œuvres* » (*1 Timothée* 6:18). Dans une parabole, l'homme qui amasse pour lui-même n'est pas riche « *pour* **ʾĔlohīm** » (*Luc* 12:21).
+« *Ceux qui veulent* ploutein *tombent dans une épreuve et un piège* » (*1 Timothée* 6:9). La phrase vise le désir. Quelques lignes plus bas, la même lettre demande aux riches de « ploutein *en belles œuvres* » (*1 Timothée* 6:18). Dans une parabole, [[Le-riche-aux-greniers|l'homme qui amasse pour lui-même]] n'est pas riche « *pour* **ʾĔlohīm** » (*Luc* 12:21).
 
 ### Croire qu'on l'est
 

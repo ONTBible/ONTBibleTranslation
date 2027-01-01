@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Un homme jette le (*sporos* / σπόρος) en terre. Puis il dort, il se lève, la nuit, le jour, « *et le* sporos *germe et s'allonge, il ne sait comment* » (*Marc* 4:27). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] décrit ainsi le règne d'**ʾĔlohīm**.
+[[L-homme-qui-seme-et-qui-dort|Un homme]] jette le (*sporos* / σπόρος) en terre. Puis il dort, il se lève, la nuit, le jour, « *et le* sporos *germe et s'allonge, il ne sait comment* » (*Marc* 4:27). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] décrit ainsi le règne d'**ʾĔlohīm**.
 
 Le mot vient de *speirō*, « semer ». Il a d'abord dit les semailles, le geste et la saison. Ensuite il a dit ==ce qu'on sème== : le grain dans la main. C'est ce sens qu'on trouve ici.
 
-Dans l'histoire du semeur, l'explication tient en une ligne : « *Le* sporos *est le* **dāvāř** d'**ʾĔlohīm** » (*Luc* 8:11).
+Dans l'histoire du [[Le-semeur|semeur]], l'explication tient en une ligne : « *Le* sporos *est le* **dāvāř** d'**ʾĔlohīm** » (*Luc* 8:11).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert pour parler d'une collecte. Celui qui fournit « *un* sporon *au semeur et du pain à manger* » fournira et multipliera « *votre* sporon » (*2 Corinthiens* 9:10). La seconde fois, le grain est ce qu'on donne aux pauvres.
 

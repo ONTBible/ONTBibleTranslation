@@ -10,7 +10,7 @@
 
 ### Dormir
 
-La tempête couvre la barque de vagues, « *et lui* ekatheuden » (*Matthieu* 8:24). (*katheudō* / καθεύδω), c'est se coucher et dormir. Dans la parabole de la semence, un homme peut bien « *dormir et se lever, nuit et jour* » : le grain pousse sans qu'il sache comment (*Marc* 4:27).
+La tempête couvre la barque de vagues, « *et lui* ekatheuden » (*Matthieu* 8:24). (*katheudō* / καθεύδω), c'est se coucher et dormir. Dans la parabole de la semence, [[L-homme-qui-seme-et-qui-dort|un homme]] peut bien « *dormir et se lever, nuit et jour* » : le grain pousse sans qu'il sache comment (*Marc* 4:27).
 
 ### Se coucher, en hébreu
 

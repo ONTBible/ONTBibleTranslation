@@ -8,7 +8,7 @@ Il envoie dire à [[Raḥav|Řāḥāv]] : « *Fais sortir les hommes qui sont 
 
 ## Trompé
 
-[[Raḥav|Řāḥāv]] a caché les deux hommes. Elle répond qu'ils sont partis à la nuit, au moment de fermer la porte de la ville. Elle conseille même de courir après eux. Les gens du roi partent vers les passages du [[Yarden|Yařdén]] (*Josué* 2:7). Pendant qu'ils cherchent au loin, les deux hommes sont sur le toit de [[Raḥav|Řāḥāv]], sous des tiges de lin.
+[[Raḥav|Řāḥāv]] a caché [[Les-deux-espions-de-Yeriḥo|les deux hommes]]. Elle répond qu'ils sont partis à la nuit, au moment de fermer la porte de la ville. Elle conseille même de courir après eux. Les gens du roi partent vers les passages du [[Yarden|Yařdén]] (*Josué* 2:7). Pendant qu'ils cherchent au loin, les deux hommes sont sur le toit de [[Raḥav|Řāḥāv]], sous des tiges de lin.
 
 ## Sa fin
 

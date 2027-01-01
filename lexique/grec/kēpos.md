@@ -14,7 +14,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 11 emplois sur 
 
 ### Trois jardins
 
-Dans *Luc*, un homme jette une graine de moutarde « *dans son* kēpon » (*Luc* 13:19), et elle devient un arbre.
+Dans *Luc*, [[L-homme-au-grain-de-moutarde|un homme]] jette une graine de moutarde « *dans son* kēpon » (*Luc* 13:19), et elle devient un arbre.
 
 Dans *Jean*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passe le torrent du [[Qidron|Qidřōn]] avec ses disciples et entre dans un *kēpos*. C'est là qu'on vient l'arrêter (*Jean* 18:1-3). Puis, « *à l'endroit où il avait été crucifié, il y avait un* kēpos, *et dans le* kēpō *un tombeau neuf* » (*Jean* 19:41).
 

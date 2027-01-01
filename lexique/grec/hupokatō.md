@@ -17,7 +17,7 @@ Les deux mots peuvent s'échanger. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a vu [[Net
 
 ### Sous les pieds
 
-Cinq fois sur onze, ce sont des pieds qui sont au-dessus. On secoue la poussière qui est dessous (*Marc* 6:11). Une femme a la lune sous les siens (*Apocalypse* 12:1). Et la lettre aux Hébreux cite un psaume : « *tu as tout soumis* hupokatō *de ses pieds* » (*Hébreux* 2:8). Être sous les pieds de quelqu'un, c'est lui être soumis.
+Cinq fois sur onze, ce sont des pieds qui sont au-dessus. On secoue la poussière qui est dessous (*Marc* 6:11). [[La-femme-vetue-du-soleil|Une femme]] a la lune sous les siens (*Apocalypse* 12:1). Et la lettre aux Hébreux cite un psaume : « *tu as tout soumis* hupokatō *de ses pieds* » (*Hébreux* 2:8). Être sous les pieds de quelqu'un, c'est lui être soumis.
 
 ### L'hébreu et les étages du monde
 

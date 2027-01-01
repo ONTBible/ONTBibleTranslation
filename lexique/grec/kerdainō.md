@@ -10,7 +10,7 @@
 
 ### Faire du profit
 
-Des marchands parlent de leurs projets : « *Aujourd'hui ou demain nous irons dans telle ville, nous y passerons un an, nous ferons du commerce et nous* kerdēsomen » (*Jacques* 4:13). (*Kerdainō* / κερδαίνω), c'est gagner, au sens de la boutique. L'esclave qui a reçu cinq talents « ekerdēsen *cinq autres* » (*Matthieu* 25:16).
+Des marchands parlent de leurs projets : « *Aujourd'hui ou demain nous irons dans telle ville, nous y passerons un an, nous ferons du commerce et nous* kerdēsomen » (*Jacques* 4:13). (*Kerdainō* / κερδαίνω), c'est gagner, au sens de la boutique. [[Le-serviteur-aux-cinq-talents|L'esclave qui a reçu cinq talents]] « ekerdēsen *cinq autres* » (*Matthieu* 25:16).
 
 Le contraire est *zēmioō*, subir une perte. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] met les deux colonnes face à face : à quoi sert-il à un homme de *kerdēsai* le monde entier, s'il perd sa **nèfèsh** (*Marc* 8:36) ?
 

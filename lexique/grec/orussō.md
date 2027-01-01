@@ -12,9 +12,9 @@
 
 On ouvre la terre pour y faire un trou, un fossé, un canal, une galerie de taupe : (*orussō* / ὀρύσσω). Le mot dit aussi bien creuser le trou que tirer du sol ce qui s'y trouve, une pierre ou une plante.
 
-Deux paraboles s'en servent. Un homme plante une vigne, l'entoure d'une clôture, puis il y « ōruxen *un pressoir et bâtit une tour* » (*Matthieu* 21:33). Chez [[Markos|Mařqūs]], il creuse la cuve placée sous le pressoir (*Marc* 12:1).
+Deux paraboles s'en servent. [[Le-maitre-de-la-vigne-louee|Un homme]] plante une vigne, l'entoure d'une clôture, puis il y « ōruxen *un pressoir et bâtit une tour* » (*Matthieu* 21:33). Chez [[Markos|Mařqūs]], il creuse la cuve placée sous le pressoir (*Marc* 12:1).
 
-Dans l'autre parabole, un serviteur a reçu un seul talent. Il « *s'en alla*, ōruxen *la terre et cacha l'argent de son maître* » (*Matthieu* 25:18). Les deux autres ont fait travailler le leur.
+Dans l'autre parabole, [[Le-serviteur-qui-enterre-son-talent|un serviteur]] a reçu un seul talent. Il « *s'en alla*, ōruxen *la terre et cacha l'argent de son maître* » (*Matthieu* 25:18). Les deux autres ont fait travailler le leur.
 
 La Septante, la traduction grecque de la Bible hébraïque, n'a que cinq emplois comparés. Trois rendent *ḥāfař*, le verbe des puits que [[Yitsḥaq|Yitsḥāq]] creuse à nouveau après son père (*Genèse* 26:18).
 

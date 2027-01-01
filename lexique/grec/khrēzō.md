@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Au milieu de la nuit, un homme va chez son ami. Il lui faut trois pains, un voyageur vient d'arriver. L'autre finira par se lever et « *lui donnera tout ce dont il* khrēzei » (*Luc* 11:8). (*khrēzō* / χρῄζω), c'est manquer d'une chose et en avoir besoin. Chez les Grecs, celui qui *khrēzei*, sans rien ajouter, est un pauvre. Le verbe peut aussi vouloir dire « désirer ».
+Au milieu de la nuit, [[L-ami-qui-demande-trois-pains|un homme]] va chez [[L-ami-deja-couche|son ami]]. Il lui faut trois pains, [[L-ami-arrive-de-voyage|un voyageur]] vient d'arriver. L'autre finira par se lever et « *lui donnera tout ce dont il* khrēzei » (*Luc* 11:8). (*khrēzō* / χρῄζω), c'est manquer d'une chose et en avoir besoin. Chez les Grecs, celui qui *khrēzei*, sans rien ajouter, est un pauvre. Le verbe peut aussi vouloir dire « désirer ».
 
 Manger, boire, s'habiller : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande de ne pas s'en inquiéter. « *Votre père qui est dans les* **shāmayim** *sait que vous* khrēzete *de tout cela* » (*Matthieu* 6:32).
 

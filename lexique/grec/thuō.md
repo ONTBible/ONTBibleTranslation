@@ -21,7 +21,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, il rend surtout
 
 ### Pour un fils, pour des ʾĕlohīm
 
-Un père retrouve son fils perdu : « *Amenez le veau gras*, thusate, *mangeons et réjouissons-nous* » (*Luc* 15:23). Aucun autel dans l'histoire. De même, une voix dit à [[Kefaʾ|Kéfāʾ]], devant toutes sortes de bêtes : « thuson *et mange* » (*Actes* 10:13).
+[[Le-pere-des-deux-fils|Un père]] retrouve [[Le-fils-qui-part-au-loin|son fils perdu]] : « *Amenez le veau gras*, thusate, *mangeons et réjouissons-nous* » (*Luc* 15:23). Aucun autel dans l'histoire. De même, une voix dit à [[Kefaʾ|Kéfāʾ]], devant toutes sortes de bêtes : « thuson *et mange* » (*Actes* 10:13).
 
 À [[Lustra]], c'est l'autre sens. La foule prend [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] pour des **ʾĕlohīm** descendus chez les hommes, et l'on amène des taureaux pour *thuein* (*Actes* 14:13). Les deux hommes ont de la peine à l'empêcher (*Actes* 14:18).
 

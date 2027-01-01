@@ -10,7 +10,7 @@
 
 Un troupeau broute sur une pente, des hommes le mènent. (*Boskō* / βόσκω), c'est faire paître, donner à manger aux bêtes. À la forme passive, c'est la bête elle-même qui broute.
 
-Sur neuf emplois, sept parlent de porcs. « *Il y avait là, près de la montagne, un grand troupeau de porcs en train de paître* » (*Marc* 5:11). Et le fils qui a tout dépensé est envoyé aux champs « boskein *des porcs* » (*Luc* 15:15).
+Sur neuf emplois, sept parlent de porcs. « *Il y avait là, près de la montagne, un grand troupeau de porcs en train de paître* » (*Marc* 5:11). Et [[Le-fils-qui-part-au-loin|le fils]] qui a tout dépensé est envoyé aux champs « boskein *des porcs* » (*Luc* 15:15).
 
 Les deux autres sont pour [[Kefaʾ|Kéfāʾ]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit : « Boske *mes agneaux* » (*Jean* 21:15), puis « Boske *mes brebis* » (*Jean* 21:17). Entre les deux, il emploie *poimainō*, plus large : garder le troupeau, veiller sur lui. *Boskō* s'en tient à la nourriture.
 

@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour (*sh�
 
 ### Une année de plus
 
-Au singulier, le mot est rare. Dans une parabole, un maître cherche du fruit sur son figuier depuis trois ans et veut le couper. Le vigneron demande un délai : « *laisse-le encore cet* etos, *le temps que je creuse autour et que je mette du fumier* » (*Luc* 13:8).
+Au singulier, le mot est rare. Dans une parabole, [[Le-proprietaire-du-figuier|un maître]] cherche du fruit sur son figuier depuis trois ans et veut le couper. [[Le-vigneron-du-figuier|Le vigneron]] demande un délai : « *laisse-le encore cet* etos, *le temps que je creuse autour et que je mette du fumier* » (*Luc* 13:8).
 
 La deuxième lettre de [[Kefaʾ|Kéfāʾ]] brouille le compte : « *un seul jour, auprès du Seigneur, est comme mille* etē, *et mille* etē *comme un seul jour* » (*2 Pierre* 3:8).
 

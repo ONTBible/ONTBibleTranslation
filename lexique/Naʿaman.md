@@ -13,7 +13,7 @@
 
 ## Ce que le texte en fait
 
-Le premier verset le dresse comme une statue. Chef de l'armée du [[Le-roi-d-ʾAram-maitre-de-Naʿaman|roi]] d'[[ʾĂřām]], ==grand devant son maître==, le visage haut ; et le texte ajoute une chose qu'on ne lit pas sans s'arrêter : ==c'est par lui que **YHWH** avait donné la délivrance à [[ʾAram|ʾĂřām]]==. Le mot est *təshūʿāh* — la racine même du nom d'[[ʾĔlīshāʿ]]. Puis la phrase finit sur un seul mot, qui renverse tout ce qui précède : *gibbōř ḥayil, mətsořāʿ* — un homme de valeur, ==atteint de *tsāřaʿath*==, ce mal de la peau qui rend **loʾ tāhōř**.
+Le premier verset le dresse comme une statue. Chef de l'armée du [[Le-roi-d-ʾAram-maitre-de-Naʿaman|roi]] d'[[ʾĂřām]], ==grand devant son maître==, le visage haut ; et le texte ajoute une chose qu'on ne lit pas sans s'arrêter : ==c'est par lui que **YHWH** avait donné la délivrance à [[ʾAram|ʾĂřām]]==. Le mot est *təshūʿāh* — la racine même du nom d'[[ʾĔlīshāʿ]]. Puis la phrase finit sur un seul mot, qui renverse tout ce qui précède : **gibbōř** **ḥayil**, *mətsořāʿ* — un homme de valeur, ==atteint de *tsāřaʿath*==, ce mal de la peau qui rend **loʾ tāhōř**.
 
 Le remède vient d'en bas. Une razzia araméenne a ramené de [[YisřāʾÉl]] une ==petite fille==, qui sert [[La-femme-de-Naʿaman|l'épouse]] de Naʿămān. C'est elle qui parle : « Si mon maître était devant le **nāvīʾ** qui est à [[Shomron|Shoməřōn]]… »
 

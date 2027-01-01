@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Quelqu'un va chez son ami et lui demande trois pains. L'heure est mal choisie : « mesonuktiou » (*Luc* 11:5), en pleine nuit. Le mot (*mesonuktion* / μεσονύκτιον) joint *mesos*, « au milieu », et *nux*, « la nuit ». C'est notre « minuit », bâti de la même façon.
+[[L-ami-qui-demande-trois-pains|Quelqu'un]] va chez [[L-ami-deja-couche|son ami]] et lui demande trois pains. L'heure est mal choisie : « mesonuktiou » (*Luc* 11:5), en pleine nuit. Le mot (*mesonuktion* / μεσονύκτιον) joint *mesos*, « au milieu », et *nux*, « la nuit ». C'est notre « minuit », bâti de la même façon.
 
 Le maître de maison peut revenir à quatre moments, que [[Markos|Mařqūs]] énumère : « *le soir, ou* mesonuktion, *ou au chant du coq, ou le matin* » (*Marc* 13:35). La consigne est de veiller.
 

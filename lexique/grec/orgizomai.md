@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un maître de maison a préparé un repas, et les invités s'excusent l'un après l'autre. Le serviteur revient le lui dire. « *Alors*, orgistheis, *le maître de maison dit à son serviteur : Sors vite* » (*Luc* 14:21). Se mettre en colère, c'est (*orgizomai* / ὀργίζομαι).
+[[L-homme-au-grand-repas|Un maître de maison]] a préparé un repas, et les invités s'excusent l'un après l'autre. [[Le-serviteur-du-grand-repas|Le serviteur]] revient le lui dire. « *Alors*, orgistheis, *le maître de maison dit à son serviteur : Sors vite* » (*Luc* 14:21). Se mettre en colère, c'est (*orgizomai* / ὀργίζομαι).
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*ḥāřāh* / חָרָה | *orgizomai* / ὀργίζομαι), s'enflammer de colère, 19 fois sur 32 emplois comparés.
 

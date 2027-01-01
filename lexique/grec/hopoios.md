@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un homme se regarde dans un miroir, s'en va, « *et aussitôt il a oublié* hopoios *il était* » (*Jacques* 1:24). Il n'a pas oublié qui il est. Il a oublié l'air qu'il avait. Le mot (*hopoios* / ὁποῖος) porte sur la qualité : « de quelle sorte », « tel que ».
+[[L-homme-au-miroir|Un homme]] se regarde dans un miroir, s'en va, « *et aussitôt il a oublié* hopoios *il était* » (*Jacques* 1:24). Il n'a pas oublié qui il est. Il a oublié l'air qu'il avait. Le mot (*hopoios* / ὁποῖος) porte sur la qualité : « de quelle sorte », « tel que ».
 
 Il sert surtout à poser une question à l'intérieur d'une phrase. L'ouvrage de chacun, « hopoion *il est, le feu l'éprouvera* » (*1 Corinthiens* 3:13) : or, bois ou paille, on le saura. À propos de gens réputés importants, [[Shaʾul-de-Tarsos|Shāʾūl]] coupe court : « hopoioi *ils étaient jadis, cela ne m'importe pas* » (*Galates* 2:6).
 

@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Une porte que l'on pousse, une barre que l'on met : (*kleiō* / κλείω), c'est fermer. Il est minuit, un homme demande du pain, et son ami répond de l'intérieur : « *la porte est déjà* kekleistai » (*Luc* 11:7).
+Une porte que l'on pousse, une barre que l'on met : (*kleiō* / κλείω), c'est fermer. Il est minuit, [[L-ami-qui-demande-trois-pains|un homme]] demande du pain, et [[L-ami-deja-couche|son ami]] répond de l'intérieur : « *la porte est déjà* kekleistai » (*Luc* 11:7).
 
 ### La porte
 

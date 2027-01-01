@@ -51,7 +51,7 @@ Le corpus prononce ce mot pour la première fois dans la bouche d'un homme qui s
 [[Lamekh-fils-de-Metoushael|Lèmèkh]] convoque ses deux **nāshīm** — [[ʿĀdāh]] et [[Tsillāh]] — et leur demande d'écouter (*Genèse* 4:23). Son chant est bâti comme les poèmes hébreux : deux fois la même phrase, la seconde ==montant d'un cran== sur la première.
 
 > « *J'ai tué* [[L-homme-tue-par-Lamekh|un]] **ʾīsh** *pour ma blessure,*
-> *et un* yèlèd *pour ma meurtrissure.* »
+> *et un* [[Le-jeune-homme-tue-par-Lamekh|yèlèd]] *pour ma meurtrissure.* »
 
 La seconde ligne doit renchérir, et le mot par lequel elle renchérit est celui-ci. La seconde atteinte paraît ==moindre== — une meurtrissure, non une blessure —, et celui qu'il a tué pour elle est ==plus jeune==. ==La disproportion est dans le vocabulaire avant d'être dans le récit==, et c'est lui qui l'y met.
 

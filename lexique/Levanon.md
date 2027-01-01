@@ -18,7 +18,7 @@ Peut-être de ses falaises claires. Peut-être de sa neige : « *la neige du L�
 
 ## Des arbres qui montent droit
 
-L'olivier et le figuier donnent de l'huile, des fruits, de l'ombre. Pour une longue poutre, il faut un autre arbre. Sur les pentes du Ləvānōn, les cèdres peuvent monter à quarante mètres. Leur bois est solide et il sent bon : l'aimé du *Cantique* dit que les vêtements de sa fiancée ont « *l'odeur du Ləvānōn* » (*Cantique* 4:11).
+L'olivier et le figuier donnent de l'huile, des fruits, de l'ombre. Pour une longue poutre, il faut un autre arbre. Sur les pentes du Ləvānōn, les cèdres peuvent monter à quarante mètres. Leur bois est solide et il sent bon : [[Le-bien-aime-du-Cantique|l'aimé]] du *Cantique* dit que les vêtements de [[La-Shulammit|sa fiancée]] ont « *l'odeur du Ləvānōn* » (*Cantique* 4:11).
 
 Tout l'Orient en voulait. Des bateaux en portaient en [[Mitsrayim|Mitsřayim]]. Des rois d'Assyrie racontent qu'ils sont montés eux-mêmes en couper pour leurs temples.
 

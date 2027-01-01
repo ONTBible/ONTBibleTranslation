@@ -14,7 +14,7 @@
 
 Une pierre jaune comme l'or, d'après son nom : (*khrusolithos* / χρυσόλιθος) est fait de *khrusos*, l'or, et de *lithos*, la pierre.
 
-Dans la vision de la nouvelle ville, les douze fondations de la muraille sont ornées de pierres précieuses. La septième est un *khrusolithos* (*Apocalypse* 21:20).
+Dans la vision de [[L-epouse-de-l-agneau|la nouvelle ville]], les douze fondations de la muraille sont ornées de pierres précieuses. La septième est un *khrusolithos* (*Apocalypse* 21:20).
 
 On ne sait pas bien quelle pierre c'était. Un dictionnaire dit la topaze ; mais la même liste nomme la topaze à part, au neuvième rang. Un autre écrit « chrysolithe » et prévient que l'identification se discute. Dans l'*Exode*, la Septante, la traduction grecque de la Bible hébraïque, met ce mot pour *tařshīsh*, une pierre du vêtement du **kohén** (*Exode* 28:20). C'est trop peu d'emplois pour trancher.
 

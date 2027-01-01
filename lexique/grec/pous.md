@@ -11,7 +11,7 @@
 
 ### Le pied qui avance
 
-Le (*pous* / πούς) est le pied, celui des hommes comme celui des bêtes. La bête qui monte de la mer a des pieds d'ours (*Apocalypse* 13:2). Dans l'usage grec, le mot peut prendre la jambe avec le pied.
+Le (*pous* / πούς) est le pied, celui des hommes comme celui des bêtes. [[Le-huitieme-roi-de-la-vision|La bête qui monte de la mer]] a des pieds d'ours (*Apocalypse* 13:2). Dans l'usage grec, le mot peut prendre la jambe avec le pied.
 
 Le pied, c'est aussi ==quelqu'un qui arrive==. « *Voici, les* podes *de ceux qui ont enterré ton mari sont à la porte* », dit [[Kefaʾ|Kéfāʾ]] (*Actes* 5:9). [[Shaʾul-de-Tarsos|Shāʾūl]] cite l'Écriture : « *Qu'ils sont beaux, les* podes *de ceux qui annoncent de bonnes choses !* » (*Romains* 10:15). En hébreu, ce sont les pieds d'un seul messager, le **məvasséř**, sur les montagnes (*Ésaïe* 52:7).
 

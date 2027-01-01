@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un fils a tout dépensé loin de chez lui. « *Il arriva un fort* limos *dans ce pays-là, et lui-même commença à manquer* » (*Luc* 15:14). Trois versets plus loin, il se dit : « *moi, ici, je meurs de* limō » (*Luc* 15:17).
+[[Le-fils-qui-part-au-loin|Un fils]] a tout dépensé loin de chez lui. « *Il arriva un fort* limos *dans ce pays-là, et lui-même commença à manquer* » (*Luc* 15:14). Trois versets plus loin, il se dit : « *moi, ici, je meurs de* limō » (*Luc* 15:17).
 
 Le français change de mot, famine puis faim. ==Le grec garde le même== : (*limos* / λιμός) est le manque de pain, dans un pays ou dans un ventre.
 

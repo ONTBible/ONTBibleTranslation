@@ -12,7 +12,7 @@
 
 ### Ce qui s'ouvre et se ferme
 
-« *La* thura *est déjà fermée, et mes petits enfants sont au lit avec moi* », répond un homme qu'on dérange la nuit (*Luc* 11:7). La (*thura* / θύρα) est la porte d'une maison, d'une chambre, d'une prison, d'un tombeau.
+« *La* thura *est déjà fermée, et mes petits enfants sont au lit avec moi* », répond [[L-ami-deja-couche|un homme qu'on dérange la nuit]] (*Luc* 11:7). La (*thura* / θύρα) est la porte d'une maison, d'une chambre, d'une prison, d'un tombeau.
 
 ### Le trou et le battant
 

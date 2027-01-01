@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Une main serre une gorge. Dans une parabole, un serviteur vient d'être libéré d'une dette énorme. Il sort, trouve un compagnon qui lui doit cent deniers, « *et, l'ayant saisi, il l'*epnigen *en disant : Rends ce que tu dois* » (*Matthieu* 18:28).
+Une main serre une gorge. Dans une parabole, [[Le-serviteur-sans-pitie|un serviteur]] vient d'être libéré d'une dette énorme. Il sort, trouve [[Le-compagnon-qui-doit-cent-deniers|un compagnon]] qui lui doit cent deniers, « *et, l'ayant saisi, il l'*epnigen *en disant : Rends ce que tu dois* » (*Matthieu* 18:28).
 
 (*pnigō* / πνίγω), c'est couper le souffle. Les mains le font, mais aussi l'eau, les plantes ou la chaleur : les Grecs disaient *pnigei*, « ça étouffe », d'un temps trop lourd. Ils le disaient même d'un souci : « ce qui m'étouffe le plus ».
 
-Le français change de verbe selon la cause. Dans le champ du semeur, « *les épines montèrent et les* epnixan » (*Matthieu* 13:7) : elles étouffent le grain. Dans la mer, environ deux mille porcs « epnigonto » (*Marc* 5:13) : ils se noient.
+Le français change de verbe selon la cause. Dans le champ du [[Le-semeur|semeur]], « *les épines montèrent et les* epnixan » (*Matthieu* 13:7) : elles étouffent le grain. Dans la mer, environ deux mille porcs « epnigonto » (*Marc* 5:13) : ils se noient.
 
 ## D'où nous le savons
 

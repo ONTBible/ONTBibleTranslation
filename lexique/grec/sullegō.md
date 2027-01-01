@@ -14,7 +14,7 @@ On se baisse, on ramasse, on met ensemble. (*Sullegō* / συλλέγω) est le 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il répond surtout à (*lāqat* / לָקַט | *sullegō* / συλλέγω), « ramasser » : 8 fois sur 10 emplois comparés. C'est le verbe de la manne, que chacun ramasse selon ce qu'il mange (*Exode* 16:16-18).
 
-Sept des huit emplois sont chez *Matthieu*, et cinq tiennent à la parabole de l'ivraie. Les serviteurs proposent d'aller la ramasser tout de suite. Le maître refuse : « *Non, de peur qu'en* sullegontes *l'ivraie, vous ne déraciniez le blé avec elle* » (*Matthieu* 13:29).
+Sept des huit emplois sont chez *Matthieu*, et cinq tiennent à la parabole de l'ivraie. Les serviteurs proposent d'aller la ramasser tout de suite. [[Le-maitre-du-champ-aux-ivraies|Le maître]] refuse : « *Non, de peur qu'en* sullegontes *l'ivraie, vous ne déraciniez le blé avec elle* » (*Matthieu* 13:29).
 
 À la moisson, l'ivraie sera ramassée la première. Pour le blé, la phrase passe à un autre verbe, *sunagō*, « rassembler » (*Matthieu* 13:30).
 

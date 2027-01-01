@@ -24,7 +24,7 @@ Un fléau frappe le camp. Un homme amène alors une femme de [[Midyan|Midyān]],
 
 ## Le départ
 
-C'est pourtant d'ici que l'on entre dans le pays. De Shittīm, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] envoie deux hommes regarder [[Yeriḥo|Yəřīḥō]] en secret. Ils dorment chez [[Raḥav|Řāḥāv]] (*Josué* 2:1). Puis, un matin, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] se lève tôt, et tout le peuple quitte Shittīm pour le bord du [[Yarden|Yařdén]] (*Josué* 3:1).
+C'est pourtant d'ici que l'on entre dans le pays. De Shittīm, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] envoie [[Les-deux-espions-de-Yeriḥo|deux hommes]] regarder [[Yeriḥo|Yəřīḥō]] en secret. Ils dorment chez [[Raḥav|Řāḥāv]] (*Josué* 2:1). Puis, un matin, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] se lève tôt, et tout le peuple quitte Shittīm pour le bord du [[Yarden|Yařdén]] (*Josué* 3:1).
 
 Le **nāvīʾ** [[Mikhah|Mīkhāh]] s'en souvient : « *de Shittīm jusqu'à* [[Gilgal|Gilgāl]] » (*Michée* 6:5). Ce sont les deux camps, avant et après le fleuve.
 

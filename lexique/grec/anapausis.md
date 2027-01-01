@@ -16,9 +16,9 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie 8 fois sur
 
 ### Ne pas en avoir
 
-Une **řūaḥ** chassée d'un homme erre dans des lieux sans eau. Elle cherche une *anapausis* et n'en trouve pas (*Matthieu* 12:43).
+Une **řūaḥ** chassée d'[[L-homme-ou-l-esprit-revient|un homme]] erre dans des lieux sans eau. Elle cherche une *anapausis* et n'en trouve pas (*Matthieu* 12:43).
 
-L'Apocalypse écrit deux fois presque la même phrase : « *ils n'ont pas d'*anapausis *jour et nuit* ». Il s'agit d'abord des quatre vivants, qui répètent « **qādōsh** » sans s'arrêter devant le trône (*Apocalypse* 4:8). Il s'agit ensuite de ceux qui adorent la bête (*Apocalypse* 14:11). Les mots sont les mêmes ; d'un côté une louange, de l'autre un tourment.
+L'Apocalypse écrit deux fois presque la même phrase : « *ils n'ont pas d'*anapausis *jour et nuit* ». Il s'agit d'abord des quatre vivants, qui répètent « **qādōsh** » sans s'arrêter devant le trône (*Apocalypse* 4:8). Il s'agit ensuite de ceux qui adorent [[Le-huitieme-roi-de-la-vision|la bête]] (*Apocalypse* 14:11). Les mots sont les mêmes ; d'un côté une louange, de l'autre un tourment.
 
 ## D'où nous le savons
 

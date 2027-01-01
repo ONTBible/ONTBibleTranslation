@@ -20,7 +20,7 @@ Deux plateaux, une balance. Est (*axios* / ἄξιος) ce qui pèse autant que 
 
 ### Qui l'est ?
 
-Un fils rentre chez son père avec une phrase toute prête : « *je ne suis plus* axios *d'être appelé ton fils* » (*Luc* 15:19).
+[[Le-fils-qui-part-au-loin|Un fils]] rentre chez [[Le-pere-des-deux-fils|son père]] avec une phrase toute prête : « *je ne suis plus* axios *d'être appelé ton fils* » (*Luc* 15:19).
 
 Et dans la vision, un **malʾākh** crie devant un rouleau scellé : « *Qui est* axios *d'ouvrir le livre et d'en délier les sceaux ?* » (*Apocalypse* 5:2). Personne ne peut. Puis on chante, devant l'agneau : « *Tu es* axios *de prendre le livre* » (*Apocalypse* 5:9).
 

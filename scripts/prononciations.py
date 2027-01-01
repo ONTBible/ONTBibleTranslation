@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """Écrit la rubrique « Prononciation » des fiches depuis le témoin.
 
-    python3 scripts/prononciations.py            montre ce qui changerait
-    python3 scripts/prononciations.py --ecrire   écrit les fiches
+    python3 scripts/prononciations.py [fiche …]            montre la rubrique
+    python3 scripts/prononciations.py --ecrire fiche …     écrit ces fiches-là
+    python3 scripts/prononciations.py --ecrire --toutes    les écrit toutes
+
+`--toutes` efface ce qui a été ajouté à la main dans une rubrique (le nom YHWH
+des noms composés, les graphies slavonnes) : relire le diff avant de commiter.
 
 La syllabe sur laquelle on appuie vient des accents du témoin
 (`sources/he-wlc`), jamais d'une règle : mesurée sur tout le texte, la
@@ -394,12 +398,17 @@ def hebrew_of(card):
 def main():
     stresses = read_stresses()
     write = "--ecrire" in sys.argv
+    wanted = {unicodedata.normalize("NFC", a) for a in sys.argv[1:] if not a.startswith("--")}
+    if write and not wanted and "--toutes" not in sys.argv:
+        sys.exit("--ecrire demande le nom des fiches, ou --toutes.")
     left = []
     for path in sorted((ROOT / "lexique").glob("*.md")):
         if unicodedata.normalize("NFC", path.stem) in BY_HAND:
             continue
+        if wanted and unicodedata.normalize("NFC", path.stem) not in wanted:
+            continue
         card = unicodedata.normalize("NFC", path.read_text(encoding="utf-8"))
-        section = re.search(r"## Prononciation\n\n?(.*?)(?=\n+## )", card, re.S)
+        section = re.search(r"## Prononciation\n\n(.*?)(?=\n+## |(?<=\n)## )", card, re.S)
         name = unicodedata.normalize("NFC", path.stem)
         hebrew = HEBREW.get(name) or hebrew_of(card)
         if section and name in WITHOUT_WITNESS:
@@ -417,7 +426,8 @@ def main():
         if name in NOTES:
             text += "\n\n" + NOTES[name]
         if write:
-            path.write_text(card[: section.start(1)] + text + card[section.end(1) :], encoding="utf-8")
+            rest = "\n\n" + card[section.end(1) :].lstrip("\n")
+            path.write_text(card[: section.start(1)] + text + rest, encoding="utf-8")
         else:
             print(f"## {path.stem} · {hebrew}\n{text}\n")
     print("À voir à la main :", *left, sep="\n  ", file=sys.stderr)

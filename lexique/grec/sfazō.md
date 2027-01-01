@@ -22,7 +22,7 @@ La première lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] choisit ce verb
 
 L'Apocalypse a huit des dix emplois. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] y voit « *un agneau debout, comme* esfagmenon » (*Apocalypse* 5:6). Une bête égorgée tombe ; celle-ci se tient droite. Un chant lui dit : « esfagēs, *et tu as acheté pour* **ʾĔlohīm**, *par ton sang* », des gens de toute tribu (*Apocalypse* 5:9). *Esfagēs* : tu as été égorgé.
 
-Plus loin, une bête monte de la mer. L'une de ses têtes est « *comme* esfagmenēn *à mort* », et sa plaie est guérie (*Apocalypse* 13:3). Le grec reprend les mots employés pour l'agneau, « comme égorgé ».
+Plus loin, [[Le-huitieme-roi-de-la-vision|une bête]] monte de la mer. L'une de ses têtes est « *comme* esfagmenēn *à mort* », et sa plaie est guérie (*Apocalypse* 13:3). Le grec reprend les mots employés pour l'agneau, « comme égorgé ».
 
 Le verbe sert enfin pour ceux que l'on tue : sous l'autel, les **nèfèsh** « *des* esfagmenōn *à cause de la parole* d'**ʾĔlohīm** » (*Apocalypse* 6:9).
 

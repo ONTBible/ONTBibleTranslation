@@ -12,7 +12,7 @@ Le grec écrit deux lettres, ου, et elles se disent *ou*, comme dans « loup�
 
 ### Ce qu'on a
 
-Un fils cadet s'avance devant son père et lui dit : « *donne-moi la part de l'*ousia *qui me revient* ». Le père partage ses biens, et le fils, quelques jours plus tard, rassemble tout et part pour un pays lointain, où il dissipe son *ousia* (*Luc* 15:12-13).
+[[Le-fils-qui-part-au-loin|Un fils cadet]] s'avance devant [[Le-pere-des-deux-fils|son père]] et lui dit : « *donne-moi la part de l'*ousia *qui me revient* ». Le père partage ses biens, et le fils, quelques jours plus tard, rassemble tout et part pour un pays lointain, où il dissipe son *ousia* (*Luc* 15:12-13).
 
 L'*ousia*, c'est ici ==le bien d'une maison== : la terre, les bêtes, ce qu'on a amassé. Ce sont les deux seuls emplois du mot dans la Bəřīth Ḥădāshāh, et tous deux ont ce sens concret. C'est aussi le premier sens que donnent les dictionnaires, chez Hérodote et chez les poètes d'Athènes.
 

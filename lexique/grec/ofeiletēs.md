@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un roi fait ses comptes avec ses serviteurs. On lui amène « *un* ofeiletēs *de dix mille talents* » (*Matthieu* 18:24). L'(*ofeiletēs* / ὀφειλέτης) est le débiteur, l'homme qui doit.
+[[Le-roi-qui-regle-ses-comptes|Un roi]] fait ses comptes avec ses serviteurs. On lui amène « *un* ofeiletēs *de dix mille talents* » (*Matthieu* 18:24). L'(*ofeiletēs* / ὀφειλέτης) est le débiteur, l'homme qui doit.
 
 La dette n'est pas toujours d'argent. On peut être tenu à une tâche : « *Envers les* [[Hellenes|Hellēnes]] *et les barbares, envers les sages et les insensés, je suis* ofeiletēs », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romains* 1:14). Celui qui se fait circoncire, dit-il ailleurs, est « ofeiletēs *de faire la* Tōřāh *tout entière* » (*Galates* 5:3).
 

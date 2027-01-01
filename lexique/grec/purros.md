@@ -12,7 +12,7 @@
 
 Le jaune d'œuf, le pelage du lion, les cheveux d'un roux, une première barbe : les Grecs voyaient là une même couleur, (*purros* / πυρρός). Le mot vient de *pur*, le feu. Il va du fauve au rouge vif. ==C'est le rouge des flammes==, plus chaud et plus jaune que notre rouge ordinaire.
 
-Dans l'Apocalypse, il colore deux apparitions. Au deuxième sceau sort « *un autre cheval,* purros » (*Apocalypse* 6:4). À son cavalier il est donné d'ôter le **shālōm** de l'**ʾèřèts**, et on lui remet une grande épée. Plus loin paraît dans le **shāmayim** « *un grand dragon* purros, *ayant sept têtes et dix cornes* » (*Apocalypse* 12:3).
+Dans l'Apocalypse, il colore deux apparitions. Au deuxième sceau sort « *un autre cheval,* purros » (*Apocalypse* 6:4). À [[Le-cavalier-au-cheval-roux|son cavalier]] il est donné d'ôter le **shālōm** de l'**ʾèřèts**, et on lui remet une grande épée. Plus loin paraît dans le **shāmayim** « *un grand dragon* purros, *ayant sept têtes et dix cornes* » (*Apocalypse* 12:3).
 
 Le **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] avait déjà vu, la nuit, un homme sur un cheval rouge (*Zacharie* 1:8). L'hébreu y dit *ʾādom*, et la Septante, la traduction grecque de la Bible hébraïque, *purros*.
 

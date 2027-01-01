@@ -27,7 +27,7 @@ Tout le monde n'y croyait pas. À [[Korinthos]], certains disent « *qu'il n'y 
 
 ### Mort sans l'être
 
-Un homme qui respire peut être *nekros*. « *Mon fils que voici était* nekros, *et il a repris vie* », dit le père (*Luc* 15:24) ; le fils était parti au loin. À un disciple qui veut d'abord enterrer son père, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *Laisse les* nekrous *enterrer leurs* nekrous » (*Matthieu* 8:22). Le même mot vaut deux fois, et sans doute pas dans le même sens.
+Un homme qui respire peut être *nekros*. « *Mon fils que voici était* nekros, *et il a repris vie* », dit [[Le-pere-des-deux-fils|le père]] (*Luc* 15:24) ; [[Le-fils-qui-part-au-loin|le fils]] était parti au loin. À un disciple qui veut d'abord enterrer son père, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *Laisse les* nekrous *enterrer leurs* nekrous » (*Matthieu* 8:22). Le même mot vaut deux fois, et sans doute pas dans le même sens.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] retourne l'image : être « nekrous *pour la* **ḥattāʾth**, *mais vivants pour* **ʾĔlohīm** » (*Romains* 6:11). Une chose aussi peut l'être, quand elle ne fait plus rien : « *Comme le corps sans* **řūaḥ** *est* nekron, *ainsi la confiance sans actes est* nekra » (*Jacques* 2:26).
 

@@ -8,7 +8,7 @@
 
 ### À tout moment
 
-« *Enfant, toi, tu es* pantote *avec moi* » (*Luc* 15:31). Le père le dit à l'aîné de ses fils, qui refuse d'entrer à la fête. (*pantote* / πάντοτε) est tiré de *pas*, « tout » : quel que soit le moment. C'est un mot tardif, que les auteurs classiques n'emploient presque pas.
+« *Enfant, toi, tu es* pantote *avec moi* » (*Luc* 15:31). [[Le-pere-des-deux-fils|Le père]] le dit à [[Le-fils-aine-qui-ne-veut-pas-entrer|l'aîné de ses fils]], qui refuse d'entrer à la fête. (*pantote* / πάντοτε) est tiré de *pas*, « tout » : quel que soit le moment. C'est un mot tardif, que les auteurs classiques n'emploient presque pas.
 
 ### Sans fin, ou chaque fois
 

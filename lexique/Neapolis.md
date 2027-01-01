@@ -12,7 +12,7 @@
 
 ## Deux jours de mer
 
-À [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] voit la nuit en vision un homme qui l'appelle : « *Passe en* [[Makedonia|Makedonia]]*, viens à notre secours* » (*Actes* 16:9). Il embarque avec ses compagnons. Le bateau file droit sur l'île de Samothrakē, « *et le lendemain vers Neapolis* » (16:11).
+À [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] voit la nuit en vision [[Le-Makedon-vu-en-vision|un homme]] qui l'appelle : « *Passe en* [[Makedonia|Makedonia]]*, viens à notre secours* » (*Actes* 16:9). Il embarque avec ses compagnons. Le bateau file droit sur l'île de Samothrakē, « *et le lendemain vers Neapolis* » (16:11).
 
 ==C'est là que [[Shaʾul-de-Tarsos|Shāʾūl]] pose le pied en Europe, pour la première fois dans ce récit.== Le récit n'y raconte rien. [[Shaʾul-de-Tarsos|Shāʾūl]] prend la route de [[Filippoi|Filippoi]], à une quinzaine de kilomètres, de l'autre côté d'une crête.
 

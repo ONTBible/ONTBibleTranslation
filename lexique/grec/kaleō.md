@@ -14,13 +14,13 @@ Chez les Grecs, on appelle ainsi un conseil à se réunir, un témoin, un dieu q
 
 ### Appeler à sa table
 
-C'est aussi le mot ordinaire de ==l'invitation==. Les invités sont les *keklēmenoi*, « ceux qu'on a appelés ». Un roi envoie ses serviteurs « kalesai *les* keklēmenous *à la noce, et ils ne voulaient pas venir* » (*Matthieu* 22:3). Le français perd l'écho : appeler les appelés.
+C'est aussi le mot ordinaire de ==l'invitation==. Les invités sont les *keklēmenoi*, « ceux qu'on a appelés ». [[Le-roi-des-noces|Un roi]] envoie ses serviteurs « kalesai *les* keklēmenous *à la noce, et ils ne voulaient pas venir* » (*Matthieu* 22:3). Le français perd l'écho : appeler les appelés.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] emploie le verbe pour une invitation à dîner (*1 Corinthiens* 10:27), et aussi pour ce que fait **ʾĔlohīm** : « *Il est fidèle,* **ʾĔlohīm**, *par qui vous avez été appelés à la communion de son fils* » (*1 Corinthiens* 1:9). Le français reçu en a fait une « vocation ». Le grec a le même mot que pour un repas.
 
 ### Donner un **shém**
 
-« *Tu* kaleseis *son* **shém** [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] » (*Luc* 1:13). Appeler, c'est encore nommer. Au passif, le verbe dit le titre qu'on porte. Le fils parti au loin prépare sa phrase : « *Je ne suis plus digne de* klēthēnai *ton fils* » (*Luc* 15:19).
+« *Tu* kaleseis *son* **shém** [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] » (*Luc* 1:13). Appeler, c'est encore nommer. Au passif, le verbe dit le titre qu'on porte. [[Le-fils-qui-part-au-loin|Le fils parti au loin]] prépare sa phrase : « *Je ne suis plus digne de* klēthēnai *ton fils* » (*Luc* 15:19).
 
 ### Un seul verbe en hébreu aussi
 

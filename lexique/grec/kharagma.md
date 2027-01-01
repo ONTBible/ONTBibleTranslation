@@ -14,7 +14,7 @@ Le fer rouge sur la peau d'un chameau, l'effigie frappée sur une pièce, la mor
 
 À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] refuse qu'on imagine le divin semblable « *à de l'or, de l'argent ou de la pierre,* kharagmati *de l'art et de l'imagination d'un homme* » (*Actes* 17:29). Le mot désigne là une œuvre sculptée.
 
-Les sept autres emplois sont dans l'*Apocalypse*, pour la marque de la bête. On la reçoit à la main droite ou au front, et personne ne peut « *acheter ou vendre, sinon celui qui a le* kharagma, *le nom de la bête ou le nombre de son nom* » (*Apocalypse* 13:17). Pour un Grec, le mot évoquait déjà la monnaie et les actes tamponnés. Le texte ne dit pas comment cette marque est faite.
+Les sept autres emplois sont dans l'*Apocalypse*, pour la marque de [[Le-huitieme-roi-de-la-vision|la bête]]. On la reçoit à la main droite ou au front, et personne ne peut « *acheter ou vendre, sinon celui qui a le* kharagma, *le nom de la bête ou le nombre de son nom* » (*Apocalypse* 13:17). Pour un Grec, le mot évoquait déjà la monnaie et les actes tamponnés. Le texte ne dit pas comment cette marque est faite.
 
 ## D'où nous le savons
 

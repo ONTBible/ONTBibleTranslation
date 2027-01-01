@@ -36,7 +36,7 @@ Le Targum y met deux deuils : celui du roi [[ʾAḥʾav|ʾAḥʾāv]], tué par 
 
 ### Har Məgiddō
 
-Puis un dernier texte reprend le **shém**. *Apocalypse* 16:16 rassemble les rois de toute la terre ==au lieu appelé en hébreu== Ἁρμαγεδών — *Hař Məgiddōn*, ==la montagne de Məgiddōn==. Le mot pose une question que le texte ne règle pas : Məgiddō est une butte au bord d'une plaine, non une montagne. On a donc proposé d'autres lectures, dont *hař mōʿéd*, ==la montagne de l'assemblée== d'*Ésaïe* 14:13, où le roi de [[Bāvèl]] veut s'asseoir au-dessus des étoiles.
+Puis un dernier texte reprend le **shém**. *Apocalypse* 16:16 rassemble les rois de toute la terre ==au lieu appelé en hébreu== Ἁρμαγεδών — *Hař Məgiddōn*, ==la montagne de Məgiddōn==. Le mot pose une question que le texte ne règle pas : Məgiddō est une butte au bord d'une plaine, non une montagne. On a donc proposé d'autres lectures, dont *hař mōʿéd*, ==la montagne de l'assemblée== d'*Ésaïe* 14:13, où [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|le roi]] de [[Bāvèl]] veut s'asseoir au-dessus des étoiles.
 
 La première lecture a pour elle les lettres : le grec écrit le nom presque comme *Zacharie*, avec son *n*. La seconde a pour elle la montagne, et le *g* du grec peut y rendre l'ayin de *mōʿéd*, comme il le fait dans le nom de [[ʿAzzah|ʿAzzāh]], Gaza. ==Le texte dit que le nom est hébreu, et il ne l'explique pas.==
 

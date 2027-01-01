@@ -10,7 +10,7 @@
 
 ### Demander, puis demander de ne pas
 
-Un maître de maison invite à dîner. L'heure venue, « *tous se mirent, d'un même mouvement, à* paraiteisthai » (*Luc* 14:18). Le premier a acheté un champ, le deuxième des bœufs ; l'un et l'autre prient qu'on les excuse. Le verbe (*paraiteomai* / παραιτέομαι) vient de *aiteomai*, « demander pour soi ».
+[[L-homme-au-grand-repas|Un maître de maison]] invite à dîner. L'heure venue, « *tous se mirent, d'un même mouvement, à* paraiteisthai » (*Luc* 14:18). [[L-invite-qui-a-achete-un-champ|Le premier]] a acheté un champ, [[L-invite-qui-a-achete-des-boeufs|le deuxième]] des bœufs ; l'un et l'autre prient qu'on les excuse. Le verbe (*paraiteomai* / παραιτέομαι) vient de *aiteomai*, « demander pour soi ».
 
 Il a deux versants. On demande une faveur : à la fête, on relâchait à la foule « *un prisonnier, celui qu'ils* parētounto » (*Marc* 15:6). Ou bien ==on demande qu'une chose n'arrive pas==. Au pied de la montagne en feu, ceux qui entendaient la voix « parētēsanto *qu'on ne leur adresse pas une parole de plus* » (*Hébreux* 12:19). De là, le sens de refuser.
 

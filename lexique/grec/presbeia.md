@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Un roi marche contre un autre avec dix mille hommes. Celui d'en face en a vingt mille. S'il ne peut pas tenir, « *alors que l'autre est encore loin, il envoie une* presbeia *et demande ce qui mène au* **shālōm** » (*Luc* 14:32). La (*presbeia* / πρεσβεία) est ce groupe d'hommes qui part parler au nom d'un autre : une ambassade.
+[[Le-roi-qui-compte-ses-soldats|Un roi]] marche contre un autre avec dix mille hommes. [[L-autre-roi-aux-vingt-mille-hommes|Celui d'en face]] en a vingt mille. S'il ne peut pas tenir, « *alors que l'autre est encore loin, il envoie une* presbeia *et demande ce qui mène au* **shālōm** » (*Luc* 14:32). La (*presbeia* / πρεσβεία) est ce groupe d'hommes qui part parler au nom d'un autre : une ambassade.
 
 En grec, le même nom dit aussi l'âge, l'ancienneté, et le rang. Il vient du verbe *presbeuō*, qui veut dire à la fois ==être l'aîné et être en ambassade==.
 
-L'autre emploi est aussi dans une parabole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Un homme de bonne naissance part recevoir un règne. Ses concitoyens le haïssent et envoient derrière lui une *presbeia* pour dire : « *Nous ne voulons pas que celui-ci règne sur nous* » (*Luc* 19:14).
+L'autre emploi est aussi dans une parabole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[L-homme-bien-ne-qui-va-chercher-un-royaume|Un homme de bonne naissance]] part recevoir un règne. Ses concitoyens le haïssent et envoient derrière lui une *presbeia* pour dire : « *Nous ne voulons pas que celui-ci règne sur nous* » (*Luc* 19:14).
 
 ## D'où nous le savons
 

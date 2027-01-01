@@ -12,7 +12,7 @@ Le blé est battu, vanné, et il faut le mettre à l'abri. Le lieu où on le ran
 
 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] annonce celui qui « *rassemblera son blé dans* l'apothēkēn » et brûlera la paille (*Matthieu* 3:12).
 
-Un riche a trop récolté. Il se dit : « *J'abattrai mes* apothēkas *et j'en bâtirai de plus grandes* » (*Luc* 12:18). Quelques phrases plus loin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] montre les corbeaux : ils n'ont « *ni réserve ni* apothēkē, *et* **ʾĔlohīm** *les nourrit* » (*Luc* 12:24).
+[[Le-riche-aux-greniers|Un riche]] a trop récolté. Il se dit : « *J'abattrai mes* apothēkas *et j'en bâtirai de plus grandes* » (*Luc* 12:18). Quelques phrases plus loin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] montre les corbeaux : ils n'ont « *ni réserve ni* apothēkē, *et* **ʾĔlohīm** *les nourrit* » (*Luc* 12:24).
 
 La Septante n'offre que six emplois comparés. Trois fois l'hébreu a (*ʾōtsāř* / אוֹצָר | *apothēkē* / ἀποθήκη), le trésor.
 

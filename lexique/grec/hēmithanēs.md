@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Un homme descend de [[Yerushalayim|Yəřūshālayim]] à [[Yeriḥo|Yəřīḥō]] et tombe sur des brigands. Ils le dépouillent, le frappent, « *et s'en allèrent en le laissant* hēmithanē » (*Luc* 10:30).
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|Un homme]] descend de [[Yerushalayim|Yəřūshālayim]] à [[Yeriḥo|Yəřīḥō]] et tombe sur des brigands. Ils le dépouillent, le frappent, « *et s'en allèrent en le laissant* hēmithanē » (*Luc* 10:30).
 
 (*hēmithanēs* / ἡμιθανής) réunit *hēmi-*, « à moitié », et la racine de *thnēskō*, « mourir » : à moitié mort. Notre « à demi mort » le rend sans rien perdre.
 

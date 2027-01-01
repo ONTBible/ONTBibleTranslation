@@ -14,7 +14,7 @@
 
 ## Une nuit en mer
 
-À [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] a vu, pendant la nuit, un homme de [[Makedonia]] qui l'appelait au secours (*Actes* 16:9). Ses compagnons et lui cherchent aussitôt à partir pour la [[Makedonia]]. Celui qui raconte est du voyage : il dit « nous ».
+À [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] a vu, pendant la nuit, [[Le-Makedon-vu-en-vision|un homme]] de [[Makedonia]] qui l'appelait au secours (*Actes* 16:9). Ses compagnons et lui cherchent aussitôt à partir pour la [[Makedonia]]. Celui qui raconte est du voyage : il dit « nous ».
 
 « *Nous avons navigué tout droit vers Samothrakē* » (*Actes* 16:11). ==Le lendemain, ils sont à [[Neapolis]]==, le port de [[Filippoi]]. Le texte ne dit rien d'autre de l'île. On ne sait pas s'ils sont descendus à terre.
 

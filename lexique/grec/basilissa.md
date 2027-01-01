@@ -14,7 +14,7 @@ La Septante, la traduction grecque de la Bible hébraïque, met d'ordinaire *bas
 
 [[Kandake|Kandakē]], *basilissa* de [[Koush|Kūsh]], règne elle aussi : un de ses hauts fonctionnaires garde tout son trésor (*Actes* 8:27).
 
-La dernière parle toute seule, dans son **lév**. C'est [[Bavel|Bāvèl]] : « *Je suis assise,* basilissa, *je ne suis pas veuve, et je ne verrai pas le deuil* » (*Apocalypse* 18:7).
+La [[La-grande-prostituee|dernière]] parle toute seule, dans son **lév**. C'est [[Bavel|Bāvèl]] : « *Je suis assise,* basilissa, *je ne suis pas veuve, et je ne verrai pas le deuil* » (*Apocalypse* 18:7).
 
 ## D'où nous le savons
 

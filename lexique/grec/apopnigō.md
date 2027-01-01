@@ -10,7 +10,7 @@
 
 Un homme mange des pois chiches et s'étrangle. Un autre se noie. Une plante étouffe sa voisine. Le grec dit les trois avec (*apopnigō* / ἀποπνίγω) : ==le souffle ne passe plus==, par la gorge, par l'eau ou par le manque de place.
 
-*Luc* emploie le verbe deux fois. Dans la parabole du semeur, une partie du grain tombe au milieu des épines, « *et les épines, ayant poussé avec lui,* l'apepnixan » (*Luc* 8:7).
+*Luc* emploie le verbe deux fois. Dans la parabole du [[Le-semeur|semeur]], une partie du grain tombe au milieu des épines, « *et les épines, ayant poussé avec lui,* l'apepnixan » (*Luc* 8:7).
 
 Un peu plus loin, des *daimonia* sortent d'un homme et entrent dans des porcs. « *Le troupeau s'élança du haut de la pente dans le lac et* apepnigē » (*Luc* 8:33). En français, il faut ici un second verbe : se noyer.
 

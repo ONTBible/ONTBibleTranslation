@@ -10,7 +10,7 @@
 
 Un cuir huilé, un corps qui transpire, un sol qui n'est pas sec : les trois contiennent de l'(*ikmas* / ἰκμάς), l'humidité que la matière garde en elle. Les Grecs l'ont dit aussi du vin.
 
-Le mot ne paraît qu'une fois, dans la parabole du semeur. Une partie du grain tombe sur la pierre. Il lève quand même, mais il ne tient pas : « *Ayant poussé, il se dessécha, parce qu'il n'avait pas* d'ikmada » (*Luc* 8:6).
+Le mot ne paraît qu'une fois, dans la parabole du [[Le-semeur|semeur]]. Une partie du grain tombe sur la pierre. Il lève quand même, mais il ne tient pas : « *Ayant poussé, il se dessécha, parce qu'il n'avait pas* d'ikmada » (*Luc* 8:6).
 
 ## D'où nous le savons
 

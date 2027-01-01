@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Une femme a dix pièces d'argent. Si elle en perd une, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], elle allume une lampe, balaie la maison et « *cherche avec soin jusqu'à ce qu'elle trouve* » (*Luc* 15:8). Puis elle appelle ses amies et ses voisines : « *Réjouissez-vous avec moi, car j'ai trouvé la* drakhmēn *que j'avais perdue* » (*Luc* 15:9).
+[[La-femme-aux-dix-drachmes|Une femme]] a dix pièces d'argent. Si elle en perd une, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], elle allume une lampe, balaie la maison et « *cherche avec soin jusqu'à ce qu'elle trouve* » (*Luc* 15:8). Puis elle appelle ses amies et ses voisines : « *Réjouissez-vous avec moi, car j'ai trouvé la* drakhmēn *que j'avais perdue* » (*Luc* 15:9).
 
 La (*drakhmē* / δραχμή) est la monnaie d'argent des Grecs. Elle vaut six oboles, à peu près le denier des Romains. Le mot ne paraît que dans ces deux versets.
 

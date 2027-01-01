@@ -23,7 +23,7 @@ Des armées campent dans cette plaine : [[Midyan|Midyān]] au temps de [[Gidʿon
 
 [[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], y a un palais. Un jour de pluie, après des années sèches, [[ʾEliyyahu|ʾÉliYYāhū]] court devant son char jusqu'à l'entrée de la ville (*1 Rois* 18:45-46).
 
-À côté du palais, il y a la vigne de [[Navot|Nāvōth]]. Le roi la veut. [[Navot|Nāvōth]] refuse de céder la terre de ses pères. La **malkāh** [[ʾIzevel|ʾĪzèvèl]], la reine, le fait accuser par de faux témoins, et on le tue à coups de pierres (*1 Rois* 21).
+À côté du palais, il y a la vigne de [[Navot|Nāvōth]]. Le roi la veut. [[Navot|Nāvōth]] refuse de céder la terre de ses pères. La **malkāh** [[ʾIzevel|ʾĪzèvèl]], la reine, le fait accuser par [[Les-deux-temoins-contre-Navot|de faux témoins]], et on le tue à coups de pierres (*1 Rois* 21).
 
 ## Le guetteur sur la tour
 

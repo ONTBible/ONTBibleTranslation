@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un homme de haut rang part au loin. Il laisse à dix esclaves une somme d'argent, avec un ordre : *pragmateusasthe*, « faites des affaires ». À son retour, il les appelle « *afin de savoir ce qu'ils avaient* diepragmateusanto » (*Luc* 19:15).
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|Un homme de haut rang]] part au loin. Il laisse à dix esclaves une somme d'argent, avec un ordre : *pragmateusasthe*, « faites des affaires ». À son retour, il les appelle « *afin de savoir ce qu'ils avaient* diepragmateusanto » (*Luc* 19:15).
 
 C'est presque le même verbe, avec *dia* devant : (*diapragmateuomai* / διαπραγματεύομαι). Ce petit ajout ==mène l'action jusqu'au bout==. Le premier verbe disait de commercer ; le second demande ce que le commerce a rapporté. Le premier esclave répond par un chiffre : une mine en a produit dix.
 

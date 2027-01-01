@@ -13,7 +13,7 @@ Le peuple attend dehors. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] est entr�
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, neuf emplois sur onze rendent (*ʾāḥař* / אָחַר | *khronizō* / χρονίζω), « tarder ».
 
-Dans les cinq emplois, quelqu'un est attendu. Un mauvais serviteur se dit : « *Mon maître* khronizei » (*Matthieu* 24:48), et il se met à battre ses compagnons. Des jeunes filles attendent l'époux. « *Comme l'époux* khronizontos, *toutes s'assoupirent, et elles dormaient* » (*Matthieu* 25:5).
+Dans les cinq emplois, quelqu'un est attendu. [[Le-serviteur-sage-ou-mauvais|Un mauvais serviteur]] se dit : « *Mon maître* khronizei » (*Matthieu* 24:48), et il se met à battre ses compagnons. Des jeunes filles attendent [[L-epoux-des-dix-jeunes-filles|l'époux]]. « *Comme l'époux* khronizontos, *toutes s'assoupirent, et elles dormaient* » (*Matthieu* 25:5).
 
 La lettre aux Hébreux reprend des mots de [[Ḥavaqquq|Ḥăvaqqūq]] : « *celui qui vient arrivera, et il ne* khronisei *pas* » (*Hébreux* 10:37). Dans l'hébreu, il s'agit d'abord d'une vision, dont la venue ne tardera pas (*Habacuc* 2:3).
 

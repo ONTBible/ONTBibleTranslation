@@ -11,7 +11,7 @@
 
 Un cheval de race, un bon plant, un fils de grande maison : tous sont (*eugenēs* / εὐγενής), « bien nés ». Le mot joint *eu*, « bien », et *genos*, la lignée. Il a passé de la naissance au caractère, comme notre mot « noble ».
 
-Les trois emplois gardent les deux sens. Dans une parabole, « *un certain homme* eugenēs » part au loin recevoir la royauté (*Luc* 19:12). Aux Corinthiens, [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle qui ils étaient quand ils furent appelés : pas beaucoup de sages, pas beaucoup de puissants, « *pas beaucoup* d'eugeneis » (*1 Corinthiens* 1:26). Là, il s'agit de la naissance.
+Les trois emplois gardent les deux sens. Dans une parabole, « [[L-homme-bien-ne-qui-va-chercher-un-royaume|un certain homme]] eugenēs » part au loin recevoir la royauté (*Luc* 19:12). Aux Corinthiens, [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle qui ils étaient quand ils furent appelés : pas beaucoup de sages, pas beaucoup de puissants, « *pas beaucoup* d'eugeneis » (*1 Corinthiens* 1:26). Là, il s'agit de la naissance.
 
 À [[Beroia]], il s'agit de la conduite. Les [[Ioudaioi|Yəhūdīm]] de la ville « *étaient* eugenesteroi *que ceux de* [[Thessalonike|Thessalonikē]] » (*Actes* 17:11), plus nobles qu'eux. Le verset dit à quoi on le voit : ils accueillent la parole avec empressement, et chaque jour ils examinent les Écritures pour savoir s'il en est bien ainsi.
 

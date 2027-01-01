@@ -11,7 +11,7 @@
 
 ### Demander pour savoir
 
-Un homme rentre des champs. Il entend de la musique et des danses. Il appelle un serviteur « *et lui demandait ce que cela pouvait être* » (*Luc* 15:26). Le verbe est (*punthanomai* / πυνθάνομαι).
+[[Le-fils-aine-qui-ne-veut-pas-entrer|Un homme]] rentre des champs. Il entend de la musique et des danses. Il appelle [[Le-serviteur-qui-parle-au-fils-aine|un serviteur]] « *et lui demandait ce que cela pouvait être* » (*Luc* 15:26). Le verbe est (*punthanomai* / πυνθάνομαι).
 
 En grec, il couvre deux moments que le français sépare : ==poser la question, et recevoir la réponse==. On peut le traduire par « s'informer » ou par « apprendre ».
 

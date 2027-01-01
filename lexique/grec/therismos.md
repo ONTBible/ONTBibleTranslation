@@ -12,7 +12,7 @@
 
 ### L'acte, le temps, le grain
 
-Quand le blé est mûr, l'homme « *envoie aussitôt la faucille, parce que le* therismos *est là* » (*Marc* 4:29). (*therismos* / θερισμός) vient de *therizō*, « moissonner ». Il dit le travail du moissonneur, la saison où il se fait, et la récolte elle-même. Le français « moisson » a les trois sens lui aussi.
+Quand le blé est mûr, [[L-homme-qui-seme-et-qui-dort|l'homme]] « *envoie aussitôt la faucille, parce que le* therismos *est là* » (*Marc* 4:29). (*therismos* / θερισμός) vient de *therizō*, « moissonner ». Il dit le travail du moissonneur, la saison où il se fait, et la récolte elle-même. Le français « moisson » a les trois sens lui aussi.
 
 La Septante, la traduction grecque de la Bible hébraïque, est presque unanime : vingt-cinq fois sur vingt-sept, l'hébreu a (*qātsīř* / קָצִיר | *therismos* / θερισμός), « moisson ».
 

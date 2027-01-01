@@ -16,7 +16,7 @@ L'hébreu fait la même différence entre **ʾīsh** et (*zākhāř* / זָכָ�
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite cette ligne quand on l'interroge sur le renvoi d'une épouse (*Matthieu* 19:4). Et [[Shaʾul-de-Tarsos|Shāʾūl]] semble l'avoir dans l'oreille. Il écrit qu'il n'y a « *ni* [[Ioudaioi|Yəhūdī]] *ni* [[Hellenes|Hellēn]] », « *ni esclave ni homme libre* ». Puis la tournure change : « *il n'y a pas* arsen *et femelle* » (*Galates* 3:28).
 
-Dans l'Apocalypse, l'enfant que le dragon guette est « *un fils, un* arsen » (*Apocalypse* 12:5).
+Dans l'Apocalypse, [[Le-fils-de-la-femme-vetue-du-soleil|l'enfant]] que le dragon guette est « *un fils, un* arsen » (*Apocalypse* 12:5).
 
 ## D'où nous le savons
 

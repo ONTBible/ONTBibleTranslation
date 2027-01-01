@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Le grain est mûr dans l'épi. L'homme qui a semé « *envoie aussitôt le* drepanon, *car la moisson est là* » (*Marc* 4:29).
+Le grain est mûr dans l'épi. [[L-homme-qui-seme-et-qui-dort|L'homme qui a semé]] « *envoie aussitôt le* drepanon, *car la moisson est là* » (*Marc* 4:29).
 
 Le (*drepanon* / δρέπανον) est une lame courbe, faite pour cueillir : son nom vient de *drepō*, « cueillir ». Le grec appelle ainsi la faucille, la serpe du vigneron, la faux, et même un sabre recourbé. Le français doit choisir ; le grec garde ==un seul outil pour l'épi et pour la grappe==.
 

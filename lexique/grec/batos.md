@@ -14,7 +14,7 @@ C'est pourtant là que [[Mosheh|Moshèh]] voit le feu. Un **malʾākh** lui appa
 
 ==La ronce a même servi d'adresse.== Pour renvoyer à ce passage du livre de [[Mosheh|Moshèh]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit simplement « *à la* batou » (*Marc* 12:26).
 
-Un autre mot s'écrit de la même façon : une mesure pour les liquides. Un débiteur doit « *cent* batous *d'huile* » (*Luc* 16:6).
+Un autre mot s'écrit de la même façon : une mesure pour les liquides. [[Le-debiteur-d-huile|Un débiteur]] doit « *cent* batous *d'huile* » (*Luc* 16:6).
 
 ## D'où nous le savons
 

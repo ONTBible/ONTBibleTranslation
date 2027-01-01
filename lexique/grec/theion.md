@@ -13,7 +13,7 @@ Du soufre qui brûle : les Grecs en faisaient de la fumée pour assainir et puri
 
 Dans l'Écriture, il tombe d'en haut. « *Le jour où* [[Lot|Lōt]] *sortit de* [[Sedom|Sədom]], *il plut du feu et du* theion *depuis le* **shāmayim** » (*Luc* 17:29). La *Genèse* disait déjà la chose, avec (*gofřīth* / גָּפְרִית | *theion* / θεῖον), en *Genèse* 19:24. Dans la Septante, la traduction grecque de la Bible hébraïque, les sept emplois comparés de ce mot hébreu donnent tous *theion*.
 
-Les six autres emplois sont dans l'*Apocalypse*. Le soufre y va toujours avec le feu : il sort de la gueule des chevaux (*Apocalypse* 9:17), il tourmente, avec le feu, celui qui adore la bête (*Apocalypse* 14:10).
+Les six autres emplois sont dans l'*Apocalypse*. Le soufre y va toujours avec le feu : il sort de la gueule des chevaux (*Apocalypse* 9:17), il tourmente, avec le feu, celui qui adore [[Le-huitieme-roi-de-la-vision|la bête]] (*Apocalypse* 14:10).
 
 Un autre mot s'écrit pareil : *theion*, « ce qui est divin », tiré de *theos*. Les dictionnaires ne s'accordent pas sur leur parenté.
 

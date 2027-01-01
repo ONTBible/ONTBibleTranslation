@@ -12,7 +12,7 @@
 
 ### Aller bien
 
-Un fils parti au loin rentre. Un serviteur l'annonce à son frère : le père a tué le veau gras, « *parce qu'il l'a retrouvé* hugiainonta » (*Luc* 15:27). Le verbe (*hugiainō* / ὑγιαίνω) veut dire être en bonne santé, se porter bien. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie dans une phrase connue : « *Ce ne sont pas les* hugiainontes *qui ont besoin d'un médecin, mais ceux qui vont mal* » (*Luc* 5:31).
+[[Le-fils-qui-part-au-loin|Un fils]] parti au loin rentre. [[Le-serviteur-qui-parle-au-fils-aine|Un serviteur]] l'annonce à [[Le-fils-aine-qui-ne-veut-pas-entrer|son frère]] : [[Le-pere-des-deux-fils|le père]] a tué le veau gras, « *parce qu'il l'a retrouvé* hugiainonta » (*Luc* 15:27). Le verbe (*hugiainō* / ὑγιαίνω) veut dire être en bonne santé, se porter bien. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie dans une phrase connue : « *Ce ne sont pas les* hugiainontes *qui ont besoin d'un médecin, mais ceux qui vont mal* » (*Luc* 5:31).
 
 Les Grecs en faisaient aussi un salut. *Hugiaine*, « porte-toi bien », se disait en se quittant. On l'a gravé sur des tombes.
 

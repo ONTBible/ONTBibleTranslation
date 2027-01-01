@@ -17,7 +17,7 @@ La nuit où l'on interroge [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Kefaʾ|Kéfāʾ
 
 ### Dehors, devant
 
-Un pauvre nommé [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] « *avait été jeté près de son* pulōna, *couvert d'ulcères* » (*Luc* 16:20). La maison est celle d'un riche qui festoie chaque jour.
+Un pauvre nommé [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] « *avait été jeté près de son* pulōna, *couvert d'ulcères* » (*Luc* 16:20). La maison est celle d'[[Le-riche-a-la-porte-d-ʾElʿazar|un riche]] qui festoie chaque jour.
 
 Ailleurs, [[Kefaʾ|Kéfāʾ]] frappe « *à la porte du* pulōnos », et la servante [[Rode|Rodē]] vient écouter (*Actes* 12:13). Elle reconnaît sa voix. De joie, elle rentre en courant l'annoncer et le laisse dehors.
 
@@ -25,7 +25,7 @@ Ailleurs, [[Kefaʾ|Kéfāʾ]] frappe « *à la porte du* pulōnos », et la se
 
 La Septante, la traduction grecque de la Bible hébraïque, n'offre que sept emplois comparés. Dans cinq d'entre eux, l'hébreu a (*shaʿař* / שַׁעַר | *pulōn* / πυλών), la porte. En *Ézéchiel* 40, c'est celle d'une enceinte sacrée, avec son vestibule.
 
-Onze emplois sur dix-huit sont dans l'Apocalypse, pour la ville qui descend du **shāmayim**. Cette ville en a douze, trois de chaque côté. « *Ses* pulōnes *ne seront pas fermés de jour, car il n'y aura pas de nuit là* » (*Apocalypse* 21:25).
+Onze emplois sur dix-huit sont dans l'Apocalypse, pour [[L-epouse-de-l-agneau|la ville qui descend]] du **shāmayim**. Cette ville en a douze, trois de chaque côté. « *Ses* pulōnes *ne seront pas fermés de jour, car il n'y aura pas de nuit là* » (*Apocalypse* 21:25).
 
 ## D'où nous le savons
 

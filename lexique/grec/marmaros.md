@@ -11,7 +11,7 @@
 
 Une roche dont les cristaux étincellent au soleil : voilà d'abord le (*marmaros* / μάρμαρος). Le mot est proche de *marmairō*, « briller ». Plus tard, il s'est fixé sur la pierre que nous appelons encore « marbre ».
 
-Il paraît une fois, dans la cargaison que les marchands de la terre ne vendent plus, parce que la grande ville est tombée. La liste passe de l'or aux perles, des étoffes aux bois rares, puis aux objets « *de bronze, de fer et de* marmarou » (*Apocalypse* 18:12). Le marbre vient là comme matière d'objets de luxe, non comme bloc de carrière.
+Il paraît une fois, dans la cargaison que les marchands de la terre ne vendent plus, parce que [[La-grande-prostituee|la grande ville]] est tombée. La liste passe de l'or aux perles, des étoffes aux bois rares, puis aux objets « *de bronze, de fer et de* marmarou » (*Apocalypse* 18:12). Le marbre vient là comme matière d'objets de luxe, non comme bloc de carrière.
 
 ## D'où nous le savons
 

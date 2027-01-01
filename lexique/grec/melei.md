@@ -14,7 +14,7 @@ Le français dit « tu ne t'en soucies pas », et fait de quelqu'un l'auteur d
 
 ### Ne pas s'en soucier
 
-Neuf fois sur dix, ici, le verbe est nié ou mis en question. Le berger payé s'enfuit devant le loup, parce que « ou melei autō *au sujet des brebis* » (*Jean* 10:13). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] plaide pour les pauvres, mais ce n'est pas « *que des pauvres* emelen autō » (*Jean* 12:6). On frappe [[Sostenes|Sōsthenēs]] devant le tribunal, et rien de cela n'*emelen* à [[Gallion|Galliōn]] (*Actes* 18:17).
+Neuf fois sur dix, ici, le verbe est nié ou mis en question. [[Le-mercenaire-qui-fuit-le-loup|Le berger payé]] s'enfuit devant le loup, parce que « ou melei autō *au sujet des brebis* » (*Jean* 10:13). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] plaide pour les pauvres, mais ce n'est pas « *que des pauvres* emelen autō » (*Jean* 12:6). On frappe [[Sostenes|Sōsthenēs]] devant le tribunal, et rien de cela n'*emelen* à [[Gallion|Galliōn]] (*Actes* 18:17).
 
 Ne pas se soucier peut aussi être une liberté. « *Tu as été appelé esclave ? Que cela ne te* meletō *pas* » (*1 Corinthiens* 7:21).
 

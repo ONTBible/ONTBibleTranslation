@@ -18,7 +18,7 @@ L'hébreu fait pareil. La Septante, la traduction grecque de la Bible hébraïqu
 
 « *Regardez les* peteina *du* **shāmayim** *: ils ne sèment pas, ne moissonnent pas, n'amassent pas dans des greniers, et votre père* […] *les nourrit* » (*Matthieu* 6:26). Dans une autre parole, ils ont où s'abriter, et le fils de l'homme n'a pas où poser la tête (*Matthieu* 8:20).
 
-Ils ne sont pas toujours les bienvenus. Quand le semeur passe, une partie du grain tombe au bord du chemin, « *et les* peteina *vinrent et le mangèrent* » (*Marc* 4:4).
+Ils ne sont pas toujours les bienvenus. Quand [[Le-semeur|le semeur]] passe, une partie du grain tombe au bord du chemin, « *et les* peteina *vinrent et le mangèrent* » (*Marc* 4:4).
 
 ### Une part du vivant
 

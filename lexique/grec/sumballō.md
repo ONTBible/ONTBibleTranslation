@@ -14,7 +14,7 @@ La faute probable vient de « symbole » : un francophone dit *sin-BAL-lo*, av
 
 Une nuit près de [[Beit-Leḥem|Béth Lèḥèm]]. Des bergers arrivent, racontent ce qu'on leur a dit de l'enfant, et tous s'étonnent. « *Mais [[Miryam-mère-de-Yeshuaʿ|Miřyām]] gardait toutes ces paroles, les jetant ensemble dans son cœur* » (*sunetērei ta rhēmata tauta sumballousa en tē kardia autēs* / συνετήρει τὰ ῥήματα ταῦτα συμβάλλουσα ἐν τῇ καρδίᾳ αὐτῆς), *Luc* 2:19. Le verbe est fait de *sun*, « ensemble », et de *ballō*, « jeter ».
 
-Le grec l'emploie pour ==deux choses qui se rencontrent==. Des hommes se rejoignent en chemin (*Actes des apôtres* 20:14). Un roi qui part « *se heurter à un autre roi* » s'assied d'abord pour délibérer (*Luc* 14:31). Un conseil se concerte, « *ils se consultaient entre eux* » (*suneballon pros allēlous* / συνέβαλλον πρὸς ἀλλήλους), *Actes des apôtres* 4:15. Le *sumbolon*, de la même famille, est un objet brisé en deux dont on rapproche les moitiés pour se reconnaître.
+Le grec l'emploie pour ==deux choses qui se rencontrent==. Des hommes se rejoignent en chemin (*Actes des apôtres* 20:14). [[Le-roi-qui-compte-ses-soldats|Un roi]] qui part « *se heurter à un autre roi* » s'assied d'abord pour délibérer (*Luc* 14:31). Un conseil se concerte, « *ils se consultaient entre eux* » (*suneballon pros allēlous* / συνέβαλλον πρὸς ἀλλήλους), *Actes des apôtres* 4:15. Le *sumbolon*, de la même famille, est un objet brisé en deux dont on rapproche les moitiés pour se reconnaître.
 
 ### Ce que Miřyām rassemble
 

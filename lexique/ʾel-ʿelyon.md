@@ -24,7 +24,7 @@ Il ne dit pas que [[Malki-tsedeq|Malkī-Tsèdèq]] se trompe de dieu. Il dit que
 
 ## Où il revient
 
-Les deux mots ensemble ne paraissent que cinq fois : quatre fois dans cette scène, une fois dans un psaume (Psaumes 78:35). **ʿÈlyōn** seul est plus fréquent. Il aime la poésie et les endroits d'où l'on regarde de haut. C'est **ʿÈlyōn** qui donne leur part aux **gōyim** (Deutéronome 32:8). Et c'est à **ʿÈlyōn** que le roi de [[Bavel|Bāvèl]] rêve de ressembler, avant sa chute (Ésaïe 14:14).
+Les deux mots ensemble ne paraissent que cinq fois : quatre fois dans cette scène, une fois dans un psaume (Psaumes 78:35). **ʿÈlyōn** seul est plus fréquent. Il aime la poésie et les endroits d'où l'on regarde de haut. C'est **ʿÈlyōn** qui donne leur part aux **gōyim** (Deutéronome 32:8). Et c'est à **ʿÈlyōn** que [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|le roi]] de [[Bavel|Bāvèl]] rêve de ressembler, avant sa chute (Ésaïe 14:14).
 
 L'ONT garde le nom en hébreu. « Le Très-Haut » en fait un compliment. Dans la scène, c'est ==un nom que deux hommes de deux pays reconnaissent==.
 

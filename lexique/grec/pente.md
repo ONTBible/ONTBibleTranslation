@@ -14,7 +14,7 @@ Sous ce mot, la Septante, la traduction grecque de la Bible hébraïque, a (*ḥ
 
 ### Ce que l'on compte par cinq
 
-Les cinq pains reviennent dans les quatre récits du repas. Ailleurs, le nombre sert à des choses très différentes. On vend « pente *moineaux pour deux sous* » (*Luc* 12:6). Un homme a acheté cinq paires de bœufs et veut les essayer (*Luc* 14:19). Cinq jeunes filles sont sottes, et cinq avisées (*Matthieu* 25:2).
+Les cinq pains reviennent dans les quatre récits du repas. Ailleurs, le nombre sert à des choses très différentes. On vend « pente *moineaux pour deux sous* » (*Luc* 12:6). [[L-invite-qui-a-achete-des-boeufs|Un homme]] a acheté cinq paires de bœufs et veut les essayer (*Luc* 14:19). Cinq jeunes filles sont sottes, et cinq avisées (*Matthieu* 25:2).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à une femme de [[Shomron|Shoməřōn]] : « *tu as eu* pente **ʾănāshīm**, *et celui que tu as maintenant n'est pas ton* **ʾīsh** » (*Jean* 4:18).
 

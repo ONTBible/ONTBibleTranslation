@@ -10,7 +10,7 @@
 
 *Elefas*, en grec, c'est l'éléphant, et c'est aussi sa défense. L'adjectif (*elefantinos* / ἐλεφάντινος) veut dire « en ivoire ». Les Grecs le disaient de sièges, de maisons, et d'un front blanc comme l'ivoire.
 
-Quand la grande ville tombe, les marchands pleurent leur cargaison que plus personne n'achète. La liste compte de l'or, de la pourpre, « *et tout objet* elefantinon » (*Apocalypse* 18:12).
+Quand [[La-grande-prostituee|la grande ville]] tombe, les marchands pleurent leur cargaison que plus personne n'achète. La liste compte de l'or, de la pourpre, « *et tout objet* elefantinon » (*Apocalypse* 18:12).
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour *shén*, ==la dent==, qui est aussi l'ivoire : quatre fois dans ce qui a pu être comparé. Le trône de [[Shelomoh|Shəlomoh]] en était fait (*1 Rois* 10:18).
 

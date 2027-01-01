@@ -10,7 +10,7 @@ Il se lève pour mettre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à l'épreuve : « *
 
 Il veut se montrer dans son droit. Il demande : « *Et qui est mon prochain ?* » (*Luc* 10:29).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte. Sur la route de [[Yerushalayim|Yəřūshālayim]] à [[Yeriḥo|Yəřīḥō]], des brigands laissent un homme à moitié mort. Un **kohén** passe, puis un homme de [[Lewi|Léwī]]. Ils le voient et continuent. Un homme de [[Shomron|Shoməřōn]] s'arrête, le soigne et paie pour lui. Or les gens de là et les [[Ioudaioi|Yəhūdīm]] ne se fréquentaient pas (*Jean* 4:9).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte. Sur la route de [[Yerushalayim|Yəřūshālayim]] à [[Yeriḥo|Yəřīḥō]], des brigands laissent [[L-homme-blesse-sur-la-route-de-Yeriḥo|un homme]] à moitié mort. Un **kohén** [[Le-kohen-qui-passe-de-l-autre-cote|passe]], puis [[Le-Lewi-qui-passe-de-l-autre-cote|un homme]] de [[Lewi|Léwī]]. Ils le voient et continuent. [[Le-Samaritain-qui-s-arrete|Un homme]] de [[Shomron|Shoməřōn]] s'arrête, le soigne et paie pour lui. Or les gens de là et les [[Ioudaioi|Yəhūdīm]] ne se fréquentaient pas (*Jean* 4:9).
 
 ## Il répond lui-même
 

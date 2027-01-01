@@ -9,7 +9,7 @@
 
 ## Un verbe ordinaire
 
-*Mātsāʾ* veut dire « trouver ». On trouve un bœuf égaré, et la loi défend de détourner les yeux : « *ainsi feras-tu pour toute chose perdue de ton frère, que tu auras trouvée* » (*Deutéronome* 22:3). On trouve des ânesses qu'on cherchait depuis trois jours (*1 Samuel* 9:20). On trouve « *celui que j'aime* », au bout d'une nuit dans les rues (*Cantique* 3:4).
+*Mātsāʾ* veut dire « trouver ». On trouve un bœuf égaré, et la loi défend de détourner les yeux : « *ainsi feras-tu pour toute chose perdue de ton frère, que tu auras trouvée* » (*Deutéronome* 22:3). On trouve des ânesses qu'on cherchait depuis trois jours (*1 Samuel* 9:20). On trouve « [[Le-bien-aime-du-Cantique|celui que j'aime]] », au bout d'une nuit dans les rues (*Cantique* 3:4).
 
 Il fait en hébreu ce qu'il fait en français. Ce qui mérite d'être vu, c'est ==où il tombe== dans la *Genèse*.
 

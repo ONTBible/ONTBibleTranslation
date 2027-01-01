@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un homme fort garde sa cour, bien armé. Mais un plus fort « epelthōn *le vainc* » et prend ses armes (*Luc* 11:22). (*eperkhomai* / ἐπέρχομαι), c'est venir, avec *epi*, « sur », devant : ==arriver sur quelqu'un==. Les Grecs le disent de l'assaillant, du malheur, de ce qui survient d'un coup.
+[[L-homme-fort-que-l-on-lie|Un homme fort]] garde sa cour, bien armé. Mais un plus fort « epelthōn *le vainc* » et prend ses armes (*Luc* 11:22). (*eperkhomai* / ἐπέρχομαι), c'est venir, avec *epi*, « sur », devant : ==arriver sur quelqu'un==. Les Grecs le disent de l'assaillant, du malheur, de ce qui survient d'un coup.
 
 Ce qui arrive ainsi est souvent redouté. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] écrit aux riches : « *pleurez à grands cris sur vos misères* eperkhomenais » (*Jacques* 5:1).
 

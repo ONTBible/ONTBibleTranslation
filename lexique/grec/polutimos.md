@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un marchand cherche de belles perles. Il en trouve une, une seule, (*polutimos* / πολύτιμος). Il s'en va, vend « *tout ce qu'il avait* » et l'achète (*Matthieu* 13:46).
+[[Le-marchand-de-perles|Un marchand]] cherche de belles perles. Il en trouve une, une seule, (*polutimos* / πολύτιμος). Il s'en va, vend « *tout ce qu'il avait* » et l'achète (*Matthieu* 13:46).
 
 Dans ce mot il y a *timē*, qui veut dire ==le prix et l'honneur==. Les Grecs appellent *polutimoi* leurs dieux, « très honorés », et aussi ce qui coûte cher. Son voisin *polutelēs* parle de la dépense ; celui-ci garde l'idée d'estime.
 

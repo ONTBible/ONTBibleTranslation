@@ -13,7 +13,7 @@
 
 Des gens entendent chaque parole, et rien ne se rejoint dans leur tête. Il leur manque ce que dit (*suniēmi* / συνίημι) : d'abord « mettre ensemble », puis comprendre.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explique ainsi ses paraboles : « *en voyant ils ne voient pas, et en entendant ils n'entendent pas et ne* comprennent *pas* » (*Matthieu* 13:13). Chez le semeur, la bonne terre est « *celui qui entend la parole et la* comprend » (*Matthieu* 13:23).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explique ainsi ses paraboles : « *en voyant ils ne voient pas, et en entendant ils n'entendent pas et ne* comprennent *pas* » (*Matthieu* 13:13). Chez [[Le-semeur|le semeur]], la bonne terre est « *celui qui entend la parole et la* comprend » (*Matthieu* 13:23).
 
 ### Deux verbes hébreux
 

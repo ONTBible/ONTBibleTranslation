@@ -12,7 +12,7 @@
 
 (*ge* / γέ) est un mot minuscule qui se colle à celui qui le précède et le fait ressortir. En français, nous le ferions avec la voix, ou en écrivant le mot en italique. Quand on le traduit, c'est par « du moins », « au moins », « vraiment ». Souvent, il ne se traduit pas.
 
-Un homme va demander du pain à son ami au milieu de la nuit. Celui-ci ne se lèvera peut-être pas par amitié, mais il le fera « *à cause,* ge, *de son sans-gêne* » (*Luc* 11:8). ==Le petit mot écarte l'autre raison et retient celle-ci.== [[Shaʾul-de-Tarsos|Shāʾūl]] écrit de même : « *Si pour d'autres je ne suis pas* **shālīaḥ**, *mais* ge *pour vous je le suis* » (*1 Corinthiens* 9:2).
+[[L-ami-qui-demande-trois-pains|Un homme]] va demander du pain à [[L-ami-deja-couche|son ami]] au milieu de la nuit. Celui-ci ne se lèvera peut-être pas par amitié, mais il le fera « *à cause,* ge, *de son sans-gêne* » (*Luc* 11:8). ==Le petit mot écarte l'autre raison et retient celle-ci.== [[Shaʾul-de-Tarsos|Shāʾūl]] écrit de même : « *Si pour d'autres je ne suis pas* **shālīaḥ**, *mais* ge *pour vous je le suis* » (*1 Corinthiens* 9:2).
 
 ### En compagnie
 

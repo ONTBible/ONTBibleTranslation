@@ -10,7 +10,7 @@
 
 ### Prendre femme
 
-Un invité s'excuse : « *J'ai* egēma *une femme, et à cause de cela je ne peux pas venir* » (*Luc* 14:20). En grec, (*gameō* / γαμέω) se disait d'abord de l'homme : prendre une femme chez soi. Pour elle, on employait une autre forme du verbe, « se donner en mariage ». Un auteur grec s'en amuse à propos d'un mari mené par la sienne : il n'a pas épousé, dit-il, ==il s'est fait épouser==.
+[[L-invite-qui-vient-de-se-marier|Un invité]] s'excuse : « *J'ai* egēma *une femme, et à cause de cela je ne peux pas venir* » (*Luc* 14:20). En grec, (*gameō* / γαμέω) se disait d'abord de l'homme : prendre une femme chez soi. Pour elle, on employait une autre forme du verbe, « se donner en mariage ». Un auteur grec s'en amuse à propos d'un mari mené par la sienne : il n'a pas épousé, dit-il, ==il s'est fait épouser==.
 
 ### Elle aussi
 

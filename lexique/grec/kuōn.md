@@ -13,7 +13,7 @@
 
 Le chien des bergers, celui qui garde la porte, celui de la chasse : le grec les appelle tous (*kuōn* / κύων). Les Grecs l'emploient aussi comme insulte, pour dire l'effronterie.
 
-[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], un pauvre couvert d'ulcères, est couché devant la porte d'un riche. Il voudrait manger ce qui tombe de la table. « *Et même les* kunes *venaient lécher ses plaies* » (*Luc* 16:21).
+[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], un pauvre couvert d'ulcères, est couché devant la porte d'[[Le-riche-a-la-porte-d-ʾElʿazar|un riche]]. Il voudrait manger ce qui tombe de la table. « *Et même les* kunes *venaient lécher ses plaies* » (*Luc* 16:21).
 
 ### L'injure
 

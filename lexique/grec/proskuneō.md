@@ -12,7 +12,7 @@
 
 ### Le corps à terre
 
-Un serviteur doit une somme qu'il ne peut pas rendre. Il tombe devant son maître et « prosekunei » en demandant un délai (*Matthieu* 18:26). Le verbe (*proskuneō* / προσκυνέω) dit ce geste : ==se prosterner devant plus grand que soi==.
+[[Le-serviteur-sans-pitie|Un serviteur]] doit une somme qu'il ne peut pas rendre. Il tombe devant [[Le-roi-qui-regle-ses-comptes|son maître]] et « prosekunei » en demandant un délai (*Matthieu* 18:26). Le verbe (*proskuneō* / προσκυνέω) dit ce geste : ==se prosterner devant plus grand que soi==.
 
 Il contient *kuneō*, « donner un baiser ». Peut-être envoyait-on d'abord un baiser vers le dieu, mais on n'en est pas sûr. Les Grecs l'emploient pour leurs dieux, pour les lieux sacrés, et pour la coutume orientale de se jeter à terre devant un roi. Un auteur raconte qu'on l'apprenait même aux éléphants.
 
@@ -26,7 +26,7 @@ La Septante, la traduction grecque de la Bible hébraïque, est ici d'une grande
 
 Il arrive qu'on refuse ce geste. [[Kornelios|Kornēlios]] tombe aux pieds de [[Kefaʾ|Kéfāʾ]], qui le relève : « *Lève-toi ; moi aussi, je suis un* **ʾādām** » (*Actes* 10:26). Dans l'*Apocalypse*, celui qui raconte la vision veut se prosterner devant un **malʾākh**, qui refuse : « *devant* **ʾĔlohīm** proskunēson » (*Apocalypse* 22:9).
 
-Ce livre a 24 des 60 emplois. Les vingt-quatre anciens s'y prosternent devant celui qui est assis sur le trône (*Apocalypse* 4:10). D'autres se prosternent devant la bête (*Apocalypse* 13:4).
+Ce livre a 24 des 60 emplois. Les vingt-quatre anciens s'y prosternent devant celui qui est assis sur le trône (*Apocalypse* 4:10). D'autres se prosternent devant [[Le-huitieme-roi-de-la-vision|la bête]] (*Apocalypse* 13:4).
 
 ### En quel lieu ?
 

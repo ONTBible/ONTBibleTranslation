@@ -10,7 +10,7 @@
 
 « *Déjà la hache est posée à la racine des arbres* » (*Matthieu* 3:10). L'arbre sans bon fruit *ekkoptetai*, « est coupé », et on le jette au feu. C'est [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] qui parle. (*ekkoptō* / ἐκκόπτω), c'est couper pour enlever : *koptō*, « frapper, couper », avec *ek*, « hors de ». Le grec le dit de l'arbre qu'on abat, de l'inscription qu'on efface, de ce qu'un chirurgien retire.
 
-Dans une parabole, un homme veut abattre un figuier : trois ans qu'il y cherche du fruit. « Ekkopson-*le ! Pourquoi rend-il même la terre inutile ?* » (*Luc* 13:7). Le vigneron demande encore un an.
+Dans une parabole, [[Le-proprietaire-du-figuier|un homme]] veut abattre un figuier : trois ans qu'il y cherche du fruit. « Ekkopson-*le ! Pourquoi rend-il même la terre inutile ?* » (*Luc* 13:7). [[Le-vigneron-du-figuier|Le vigneron]] demande encore un an.
 
 ### La main, la branche, le prétexte
 

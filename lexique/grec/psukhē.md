@@ -25,7 +25,7 @@ La Septante, la traduction grecque de la Bible hébraïque, a choisi ce mot pour
 
 En grec comme en hébreu, le mot peut aussi désigner quelqu'un, une personne. « *Détresse et angoisse sur toute* psukhēn *d'homme qui accomplit le mal* » (*Romains* 2:9) : sur chacun.
 
-La *psukhē* est aussi ce qui désire, se trouble ou se réjouit. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] dit : « *Ma* psukhē *proclame grand le Seigneur* » (*Luc* 1:46). Un riche parle à la sienne et l'invite au repos : « *mange, bois, réjouis-toi* » (*Luc* 12:19). La nuit même, on la lui redemande. Le mot passe ainsi, en deux versets, de l'appétit à la vie.
+La *psukhē* est aussi ce qui désire, se trouble ou se réjouit. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] dit : « *Ma* psukhē *proclame grand le Seigneur* » (*Luc* 1:46). [[Le-riche-aux-greniers|Un riche]] parle à la sienne et l'invite au repos : « *mange, bois, réjouis-toi* » (*Luc* 12:19). La nuit même, on la lui redemande. Le mot passe ainsi, en deux versets, de l'appétit à la vie.
 
 ### La poser
 

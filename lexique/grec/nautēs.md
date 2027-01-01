@@ -12,7 +12,7 @@ Quatorzième nuit de dérive. « *Vers le milieu de la nuit, les* nautai *soup�
 
 Ces marins-là cherchent à fuir le navire. Ils mettent la chaloupe à la mer, « *sous prétexte* » d'aller tendre des ancres à l'avant (*Actes* 27:30). [[Shaʾul-de-Tarsos|Shāʾūl]] prévient le centurion et les soldats qu'ils ne seront pas sauvés si ces hommes quittent le bord. Les soldats coupent les cordes de la chaloupe.
 
-Dans l'Apocalypse, les *nautai* regardent brûler la grande ville. Avec les pilotes et tous ceux qui vivent de la mer, ils « *se tinrent à distance* » (*Apocalypse* 18:17).
+Dans l'Apocalypse, les *nautai* regardent brûler [[La-grande-prostituee|la grande ville]]. Avec les pilotes et tous ceux qui vivent de la mer, ils « *se tinrent à distance* » (*Apocalypse* 18:17).
 
 ## D'où nous le savons
 

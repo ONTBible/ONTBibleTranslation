@@ -10,7 +10,7 @@
 
 Les autres emplois sont en mer. Dans les *Actes*, [[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier sur un navire pris dans la tempête. Un **malʾākh** lui a parlé pendant la nuit : « *voici,* **ʾĔlohīm** *t'a fait don de tous ceux qui* pleontas *avec toi* » (*Actes* 27:24).
 
-Quand tombe la grande ville de l'*Apocalypse*, ceux qui vivent de la mer s'arrêtent au loin : pilotes, matelots, et « *quiconque* pleōn *vers un lieu* » (*Apocalypse* 18:17). L'expression est inhabituelle ; elle vise sans doute les gens qui voyagent par mer.
+Quand tombe [[La-grande-prostituee|la grande ville]] de l'*Apocalypse*, ceux qui vivent de la mer s'arrêtent au loin : pilotes, matelots, et « *quiconque* pleōn *vers un lieu* » (*Apocalypse* 18:17). L'expression est inhabituelle ; elle vise sans doute les gens qui voyagent par mer.
 
 ## D'où nous le savons
 

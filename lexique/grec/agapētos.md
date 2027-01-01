@@ -21,7 +21,7 @@ La Septante, la traduction grecque de la Bible hébraïque, connaît les deux se
 
 Il faut y ajouter le récit de [[Yitsḥaq|Yitsḥāq]] lié sur le bois. L'hébreu y répète trois fois à [[ʾAvraham|ʾAvřāhām]] « *ton fils, ton unique* » (*Genèse* 22:2, 22:12, 22:16). Le grec met chaque fois *agapētos*.
 
-La voix au-dessus de l'eau rappelle-t-elle ce fils-là ? Beaucoup le pensent. Le texte ne le dit pas. Une parabole, en tout cas, réunit les deux sens. Le maître d'une vigne a envoyé ses serviteurs, on les a battus ou tués. « *Il en avait encore un, un fils* agapētos. *Il l'envoya le dernier* » (*Marc* 12:6).
+La voix au-dessus de l'eau rappelle-t-elle ce fils-là ? Beaucoup le pensent. Le texte ne le dit pas. Une parabole, en tout cas, réunit les deux sens. [[Le-maitre-de-la-vigne-louee|Le maître d'une vigne]] a envoyé ses serviteurs, on les a battus ou tués. « *Il en avait encore un, un fils* agapētos. *Il l'envoya le dernier* » (*Marc* 12:6).
 
 ### Le nom qu'on se donne
 

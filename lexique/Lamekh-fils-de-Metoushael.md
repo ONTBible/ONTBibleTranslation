@@ -18,7 +18,7 @@ Il est le premier dont le texte dise qu'il prend ==deux **nāshīm**== (*Genèse
 
 Et la suite parle. Le premier chant du corpus, l'**ʾĀdām** l'avait dit devant sa **ʾishshāh** : os de mes os (*Genèse* 2:23). Celui-ci aussi s'adresse à des **nāshīm**, et voici ce qu'il chante (*Genèse* 4:23-24) :
 
-> « *Car j'ai tué* [[L-homme-tue-par-Lamekh|un]] **ʾīsh** *pour ma blessure, et un jeune homme pour ma meurtrissure.* »
+> « *Car j'ai tué* [[L-homme-tue-par-Lamekh|un]] **ʾīsh** *pour ma blessure, et* [[Le-jeune-homme-tue-par-Lamekh|un jeune homme]] *pour ma meurtrissure.* »
 > « *Car [[Qayin]] sera vengé sept fois, et ==Lèmèkh== soixante-dix-sept fois.* »
 
 Il faut mesurer ce qu'il fait là. **YHWH** avait posé un signe sur son ancêtre — une ==protection==, pour que celui qui le trouverait ne le frappe pas, et la vengeance septuple en était la garantie (*Genèse* 4:15). C'était un acte de **YHWH**, reçu par un banni qui n'avait rien demandé.

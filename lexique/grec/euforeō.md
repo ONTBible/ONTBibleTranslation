@@ -10,7 +10,7 @@
 
 Une terre qui rend beaucoup, une vigne chargée de grappes : elles font (*euforeō* / εὐφορέω), « bien porter ». Les Grecs le disaient aussi d'un navire qui fait bonne route.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] commence ainsi une parabole : « *D'un certain homme riche, la terre* euforēsen » (*Luc* 12:16). ==Le sujet du verbe est la terre, non l'homme.== Lui se demande où mettre tant de fruits, et il projette d'abattre ses greniers pour en bâtir de plus grands.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] commence ainsi une parabole : « *D'un certain homme riche, la terre* euforēsen » (*Luc* 12:16). ==Le sujet du verbe est la terre, non [[Le-riche-aux-greniers|l'homme]].== Lui se demande où mettre tant de fruits, et il projette d'abattre ses greniers pour en bâtir de plus grands.
 
 ## D'où nous le savons
 

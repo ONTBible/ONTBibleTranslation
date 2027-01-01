@@ -14,7 +14,7 @@ La faute probable vient de la graphie *chous*, qu'on lit à la française : « 
 
 Le mot vient de *kheō*, « verser, répandre ». Le *khous*, c'est ==la terre qu'on a remuée et jetée en tas== : les déblais d'un fossé, le remblai d'un rempart, la poussière qui reste aux pieds après la route. Ce n'est pas le sol en place, c'est la terre déplacée, meuble, qui s'envole et se dépose.
 
-Le Nouveau Testament ne l'emploie que deux fois. Les envoyés doivent secouer « *le* khous *qui est sous vos pieds* » en quittant une ville qui ne les reçoit pas, *Marc* 6:11. Et devant la grande ville tombée, les gens de mer « *jetèrent du* khous *sur leurs têtes* », *Apocalypse* 18:19.
+Le Nouveau Testament ne l'emploie que deux fois. Les envoyés doivent secouer « *le* khous *qui est sous vos pieds* » en quittant une ville qui ne les reçoit pas, *Marc* 6:11. Et devant [[La-grande-prostituee|la grande ville]] tombée, les gens de mer « *jetèrent du* khous *sur leurs têtes* », *Apocalypse* 18:19.
 
 ### Toujours l'ʿāfāř
 

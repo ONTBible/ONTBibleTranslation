@@ -21,7 +21,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout da
 
 « *Malheur quand tous les hommes diront du bien de vous ! C'est ainsi que leurs pères faisaient aux* pseudoprofētai » (*Luc* 6:26). À [[Pafos]], le mot a un visage : [[Bar-Yeshuaʿ|Bař-Yéshūaʿ]], un mage, [[Ioudaioi|Yəhūdī]], dans l'entourage du proconsul (*Actes* 13:6). La première lettre de *Jean* demande d'éprouver les **řūaḥ**, « *parce que beaucoup de* pseudoprofētai *sont sortis dans le monde* » (*1 Jean* 4:1).
 
-Dans l'*Apocalypse*, il n'y en a plus qu'un, « *le* pseudoprofētēs », pris avec la bête, « *lui qui avait fait les signes devant elle* » (*Apocalypse* 19:20).
+Dans l'*Apocalypse*, il n'y en a plus qu'[[Le-faux-prophete-de-la-bete|un]], « *le* pseudoprofētēs », pris avec [[Le-huitieme-roi-de-la-vision|la bête]], « *lui qui avait fait les signes devant elle* » (*Apocalypse* 19:20).
 
 ## D'où nous le savons
 

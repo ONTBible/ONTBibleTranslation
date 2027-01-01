@@ -10,7 +10,7 @@
 
 Mettre le feu : à des navires, à une ville. C'est (*empimprēmi* / ἐμπίμπρημι). Au passif, le grec le dit aussi d'un corps enflammé.
 
-Dans une parabole, un roi invite à des noces. Des invités tuent ses serviteurs. Il envoie ses troupes, fait périr les meurtriers, « *et il* eneprēsen *leur ville* » (*Matthieu* 22:7).
+Dans une parabole, [[Le-roi-des-noces|un roi]] invite à des noces. Des invités tuent ses serviteurs. Il envoie ses troupes, fait périr les meurtriers, « *et il* eneprēsen *leur ville* » (*Matthieu* 22:7).
 
 La Septante, la traduction grecque de la Bible hébraïque, met ce verbe sur (*sāřaf* / שָׂרַף | *empimprēmi* / ἐμπίμπρημι), brûler, neuf fois sur onze emplois comparés. Il sert ainsi pour la maison de **YHWH** et les maisons de [[Yerushalayim|Yəřūshālayim]] livrées au feu (*2 Rois* 25:9).
 
