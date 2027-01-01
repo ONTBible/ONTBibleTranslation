@@ -2167,6 +2167,21 @@
    "versets": 38,
    "omis": 0
   },
+  "027": {
+   "intf": 20027,
+   "nom": "Nitriensis",
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Lk"
+   ],
+   "igntp": [],
+   "versets": 533,
+   "omis": 4,
+   "edition": "Constantin Tischendorf, Monumenta sacra inedita. Nova collectio, t. II, Leipzig, 1857",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/Tischendorf.iv.monumentaSacraInedita.newcollection.subscript.6vols.1857-1870"
+  },
   "028": {
    "intf": 20028,
    "nom": null,
@@ -4043,7 +4058,6 @@
   "P67",
   "P99",
   "P142",
-  "027",
   "046",
   "051",
   "052",
