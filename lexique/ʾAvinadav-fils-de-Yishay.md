@@ -17,7 +17,7 @@
 
 ## Soldat de Shāʾūl
 
-Les trois aînés de [[Yishai|Yishay]] partent à la guerre avec [[Shaʾul-fils-de-Qish|Shāʾūl]]. ʾĂvīnādāv est l'un d'eux (*1 Samuel* 17:13). Il campe donc dans la vallée où le géant des [[Pelishtim|Pəlishtīm]] vient chaque jour défier l'armée. C'est pour porter du grain grillé, des pains et des fromages à ses frères et à leur chef que le jeune [[Dawid|Dāwid]] arrive sur les lieux.
+Les trois aînés de [[Yishai|Yishay]] partent à la guerre avec [[Shaʾul-fils-de-Qish|Shāʾūl]]. ʾĂvīnādāv est l'un d'eux (*1 Samuel* 17:13). Il campe donc dans la vallée où le géant des [[Pelishtim|Pəlishtīm]] vient chaque jour défier l'armée. C'est pour porter du grain grillé, des pains et des fromages à ses frères et à [[Le-chef-de-mille-des-freres-de-Dawid|leur chef]] que le jeune [[Dawid|Dāwid]] arrive sur les lieux.
 
 ʾĂvīnādāv ne parle pas dans cette scène. La liste de la famille le range à la même place, « *le deuxième* » (*1 Chroniques* 2:13).
 

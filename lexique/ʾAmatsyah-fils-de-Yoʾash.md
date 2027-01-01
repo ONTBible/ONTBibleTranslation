@@ -22,11 +22,11 @@ Quand la **mamlākhāh** est affermie dans sa main, il frappe les serviteurs qui
 
 ## Les dieux de Séʿīř
 
-Il a pris à solde cent mille hommes de [[Yisraʾel|YisřāʾÉl]], pour cent talents d'argent. Un homme d'**ʾĔlohīm** lui dit de les renvoyer : **YHWH** n'est pas avec eux. — Et les cent talents ? — **YHWH** a de quoi te donner bien plus que cela. Il les renvoie (*2 Chroniques* 25:6-10).
+Il a pris à solde cent mille hommes de [[Yisraʾel|YisřāʾÉl]], pour cent talents d'argent. [[L-homme-d-ʾElohim-qui-avertit-ʾAmatsyahu|Un homme]] d'**ʾĔlohīm** lui dit de les renvoyer : **YHWH** n'est pas avec eux. — Et les cent talents ? — **YHWH** a de quoi te donner bien plus que cela. Il les renvoie (*2 Chroniques* 25:6-10).
 
 Il bat [[ʾĔdōm]] dans la vallée du Sel, dix mille hommes, et prend la Roche, à laquelle il donne un nom nouveau, [[Yoqteʾel|YoqthəʾÉl]] (*2 Rois* 14:7). Puis il rapporte ==les dieux des fils de [[Séʿīř]]==, les dresse pour lui en dieux, et se prosterne devant eux (*2 Chroniques* 25:14).
 
-Un **nāvīʾ** vient lui demander : pourquoi chercher les dieux d'un peuple qui n'ont pas su délivrer leur peuple de ta main ? Le roi le coupe : « *T'a-t-on fait conseiller du roi ? Arrête !* » Le **nāvīʾ** s'arrête, et dit une dernière phrase : « *Je sais qu'**ʾĔlohīm** a résolu de te détruire, parce que tu as fait cela et que tu n'as pas écouté mon* **ʿétsāh** » (25:15-16).
+[[Le-naviʾ-que-ʾAmatsyahu-fait-taire|Un]] **nāvīʾ** vient lui demander : pourquoi chercher les dieux d'un peuple qui n'ont pas su délivrer leur peuple de ta main ? Le roi le coupe : « *T'a-t-on fait conseiller du roi ? Arrête !* » Le **nāvīʾ** s'arrête, et dit une dernière phrase : « *Je sais qu'**ʾĔlohīm** a résolu de te détruire, parce que tu as fait cela et que tu n'as pas écouté mon* **ʿétsāh** » (25:15-16).
 
 ==La même racine revient trois fois== — *yōʿéts*, le conseiller ; *yāʿats*, arrêter un dessein ; *ʿétsāh*, le dessein arrêté. Le roi refuse l'**ʿétsāh** d'un homme, et **ʾĔlohīm** arrête la sienne. Et le verset suivant s'ouvre encore sur ce verbe : ʾĂmatsYāh ==prend conseil== — de qui, le texte ne le dit pas — et envoie défier le roi de [[Yisraʾel|YisřāʾÉl]] (25:17).
 

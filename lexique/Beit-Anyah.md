@@ -33,7 +33,7 @@ On roule la pierre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crie d'une voix forte : =
 
 ### Le parfum
 
-Peu avant Pèsaḥ, on lui offre un repas à Béth-ʿAnyāh. *Marc* raconte qu'une femme brise un flacon de nard pur et le répand sur sa tête (*Marc* 14:3-9). *Jean* la nomme — c'est [[Miryam-de-Beit-Anyah|Miřyām]] — et dit qu'elle oint ses pieds et les essuie de ses cheveux. ==La maison se remplit de l'odeur du parfum== (*Jean* 12:1-8).
+Peu avant Pèsaḥ, on lui offre un repas à Béth-ʿAnyāh. *Marc* raconte qu'[[La-femme-au-nard-de-Beit-ʿAnyah|une femme]] brise un flacon de nard pur et le répand sur sa tête (*Marc* 14:3-9). *Jean* raconte un repas semblable et nomme la femme : c'est [[Miryam-de-Beit-Anyah|Miřyām]]. Il dit qu'elle oint ses pieds et les essuie de ses cheveux. ==La maison se remplit de l'odeur du parfum== (*Jean* 12:1-8).
 
 Et *Luc* fait finir sa *bəsōřāh* là (*Luc* 24:50) : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] conduit les siens ==« jusque vers Béth-ʿAnyāh »==, lève les mains, et se sépare d'eux.
 

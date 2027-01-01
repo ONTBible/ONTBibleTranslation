@@ -20,7 +20,7 @@ Devant ce qui le dépasse, quelqu'un s'arrête et n'ose pas. C'est le premier se
 
 Les huit autres emplois sont dans les Actes. Six fois, le mot désigne des personnes, des femmes et des hommes, par ce qu'elles vénèrent. [[Ludia]], marchande de pourpre, est « sebomenē **ʾĔlohīm** » (*Actes* 16:14). À [[Thessalonike|Thessalonikē]], c'est « *une grande foule de* sebomenōn [[Hellenes|Hellēnes]] » (*Actes* 17:4). On y voit d'ordinaire des **gōyim** attirés par le **ʾĔlohīm** d'[[Yisraʾel|YisřāʾÉl]]. Mais un verset parle de « sebomenōn *prosélytes* » (*Actes* 13:43), et la limite entre les deux groupes n'est pas nette.
 
-Le même verbe vaut pour les autres cultes. À [[Efesos]], un orfèvre s'inquiète pour [[Artemis|Artémis]], « *que toute* l'[[Asia]] *et le monde habité* sebetai » (*Actes* 19:27).
+Le même verbe vaut pour les autres cultes. À [[Efesos]], un orfèvre s'inquiète pour [[Artemis|Artemis]], « *que toute* l'[[Asia]] *et le monde habité* sebetai » (*Actes* 19:27).
 
 ## D'où nous le savons
 

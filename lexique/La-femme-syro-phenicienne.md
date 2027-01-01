@@ -2,7 +2,7 @@
 
 ## Une mère au pays de Tsoř
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a quitté le [[Galil|Gālīl]] pour le pays de [[Tsor|Tsoř]], au bord de la mer. Il entre dans une maison et voudrait que personne ne le sache. C'est manqué. Une femme l'apprend, arrive et tombe à ses pieds (*Marc* 7:25). Chez elle, sa petite fille est tenue par une **řūaḥ**, un souffle qui n'est pas **tāhōř** et qui la tourmente.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a quitté le [[Galil|Gālīl]] pour le pays de [[Tsor|Tsoř]], au bord de la mer. Il entre dans une maison et voudrait que personne ne le sache. C'est manqué. Une femme l'apprend, arrive et tombe à ses pieds (*Marc* 7:25). Chez elle, [[La-fille-de-la-femme-syro-phenicienne|sa petite fille]] est tenue par une **řūaḥ**, un souffle qui n'est pas **tāhōř** et qui la tourmente.
 
 *Marc* 7:26 dit qu'elle est de langue grecque, née en Syrie, dans la région côtière qu'on appelait Phénicie. *Matthieu* 15:22 la dit de [[Kenaʿan|Kənaʿan]], le vieux nom du pays. Aucun des deux ne donne son nom.
 
@@ -20,7 +20,7 @@ Elle ne proteste pas contre l'image. Elle s'en sert : « *Seigneur, même les p
 
 ## « À cause de cette parole »
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit : « *À cause de cette parole, va : le mal est sorti de ta fille* » (*Marc* 7:29). ==C'est sa réponse à elle qui a tout changé.== *Matthieu* 15:28 le raconte autrement : « *Femme, ton **ʾĕmūnāh** est grande* ». L'**ʾĕmūnāh**, c'est s'appuyer sur quelqu'un et ne pas lâcher.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit : « *À cause de cette parole, va : le* daimonion *est sorti de ta fille* » (*Marc* 7:29). ==C'est sa réponse à elle qui a tout changé.== *Matthieu* 15:28 le raconte autrement : « *Femme, ton **ʾĕmūnāh** est grande* ». L'**ʾĕmūnāh**, c'est s'appuyer sur quelqu'un et ne pas lâcher.
 
 Elle rentre chez elle, sur cette parole. Elle trouve l'enfant étendue sur le lit, délivrée (*Marc* 7:30). Le récit ne dit rien de plus de la mère, ni de la fille.
 

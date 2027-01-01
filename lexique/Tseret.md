@@ -20,7 +20,7 @@ La liste donne à [[ʾAshḥur|ʾAshḥūř]] deux femmes et sépare leurs enfan
 
 Ses parents : [[ʾAshḥur|ʾAshḥūř]] son père et [[Ḥelʾah|Ḥèlʾāh]] sa mère.
 
-Ses frères : [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] et [[Qots|Qōts]].
+Ses frères : [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Yitsḥar|Yitsḥař]] et [[ʾEtnan|ʾÈthnan]] ; peut-être aussi [[Qots|Qōts]].
 
 ## D'où nous le savons
 

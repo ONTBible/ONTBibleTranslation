@@ -14,7 +14,7 @@
 
 ## Deux femmes, des fils ennemis
 
-Gilʿād a eu [[Yiftaḥ|Yiftāḥ]] d'une prostituée. Sa **ʾishshāh** lui donne d'autres fils. Quand ils sont grands, ils chassent leur demi-frère : « *Tu n'auras pas de part dans la maison de notre père, car tu es le fils d'une autre femme* » (*Juges* 11:2). Le texte ne dit pas ce que Gilʿād en pense, ni s'il vit encore.
+Gilʿād a eu [[Yiftaḥ|Yiftāḥ]] d'[[La-mere-de-Yiftaḥ|une prostituée]]. Sa **ʾishshāh** lui donne d'autres fils. Quand ils sont grands, ils chassent leur demi-frère : « *Tu n'auras pas de part dans la maison de notre père, car tu es le fils d'une autre femme* » (*Juges* 11:2). Le texte ne dit pas ce que Gilʿād en pense, ni s'il vit encore.
 
 Il porte le nom du pays où il habite. Certains se demandent donc si « Gilʿād » est ici un homme, ou une façon de dire que le père de [[Yiftaḥ|Yiftāḥ]] était quelqu'un de Gilʿād. Mais le verset lui donne une maison et une **ʾishshāh**.
 

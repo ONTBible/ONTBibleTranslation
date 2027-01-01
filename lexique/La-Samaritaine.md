@@ -14,7 +14,7 @@ Il dit que celui qui boira de son eau n'aura plus jamais soif. Elle le prend au 
 
 ## Cinq maris
 
-Il lui dit d'aller chercher son mari. « *Je n'ai pas de mari* », répond-elle. Il lui dit que c'est vrai : elle en a eu cinq, et l'homme avec qui elle vit n'est pas son mari (*Jean* 4:17-18). Le texte ne dit pas pourquoi cinq. Ils ont pu mourir, ils ont pu la renvoyer. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne lui fait aucun reproche.
+Il lui dit d'aller chercher son mari. « *Je n'ai pas de mari* », répond-elle. Il lui dit que c'est vrai : elle en a eu cinq, et [[L-homme-que-la-Samaritaine-a-maintenant|l'homme qu'elle a maintenant]] n'est pas son mari (*Jean* 4:17-18). Le texte ne dit pas pourquoi cinq. Ils ont pu mourir, ils ont pu la renvoyer. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne lui fait aucun reproche.
 
 Elle voit qu'il est un **nāvīʾ**, un homme qui porte la parole de **YHWH**. Elle lui pose alors la question qui divise leurs deux peuples : où faut-il se prosterner ? Sur la montagne d'ici, comme ses pères, ou à [[Yerushalayim|Yəřūshālayim]] ? Il répond que l'heure vient où ce ne sera ni ici, ni là-bas, mais « *en **řūaḥ** et en vérité* » (*Jean* 4:23).
 

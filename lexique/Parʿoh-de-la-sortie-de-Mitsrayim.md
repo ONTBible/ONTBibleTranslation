@@ -36,7 +36,7 @@ Pařʿoh cède par petits morceaux. Offrez des bêtes à votre **ʾĔlohīm**, m
 
 ## La nuit des premiers-nés
 
-Au milieu de la nuit, tous les premiers-nés de [[Mitsrayim|Mitsřayim]] meurent, « *depuis le premier-né de Pařʿoh, assis sur son trône, jusqu'au premier-né du captif* » (*Exode* 12:29). Pas une maison où il n'y ait un mort.
+Au milieu de la nuit, tous les premiers-nés de [[Mitsrayim|Mitsřayim]] meurent, « *depuis* [[Le-premier-ne-de-Parʿoh|le premier-né de Pařʿoh]], *assis sur son trône, jusqu'au premier-né du captif* » (*Exode* 12:29). Pas une maison où il n'y ait un mort.
 
 Pařʿoh se lève et fait appeler [[Mosheh|Moshèh]] et [[ʾAharon|ʾAhăřon]] dans le noir. Allez-vous-en, tous, avec les bêtes. ==Et l'homme qui ne connaissait pas **YHWH** ajoute : « *Bénissez-moi, moi aussi* »== (*Exode* 12:32).
 

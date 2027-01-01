@@ -16,7 +16,7 @@
 
 ## Rappelé du siège
 
-L'armée de [[Dawid|Dāwid]] assiège [[Rabbah|Řabbāh]], la ville des fils de [[ʿAmmon|ʿAmmōn]]. ʾŪřiYYāh est au combat. [[Dawid|Dāwid]], lui, est resté à [[Yerushalayim|Yəřūshālayim]]. Il a couché avec [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** d'ʾŪřiYYāh, et elle attend un enfant.
+L'armée de [[Dawid|Dāwid]] assiège [[Rabbah|Řabbāh]], la ville des fils de [[ʿAmmon|ʿAmmōn]]. ʾŪřiYYāh est au combat. [[Dawid|Dāwid]], lui, est resté à [[Yerushalayim|Yəřūshālayim]]. Il a couché avec [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** d'ʾŪřiYYāh, et elle attend [[Le-premier-fils-de-Bat-Shevaʿ|un enfant]].
 
 [[Dawid|Dāwid]] fait revenir ʾŪřiYYāh. Il lui demande des nouvelles de la guerre, puis il lui dit de descendre chez lui et de se laver les pieds. S'il dort dans sa maison, on croira que l'enfant est de lui.
 
@@ -34,7 +34,7 @@ Au matin, [[Dawid|Dāwid]] écrit à [[Yoʾav|Yōʾāv]], le chef de l'armée. =
 
 [[Yoʾav|Yōʾāv]] l'envoie là où les défenseurs sont les meilleurs. Les hommes de la ville sortent. Des soldats de [[Dawid|Dāwid]] tombent, « *et ʾŪřiYYāh le [[Ḥitti|Ḥittī]] mourut aussi* » (*2 Samuel* 11:17).
 
-Un messager apporte la nouvelle. [[Dawid|Dāwid]] fait dire à [[Yoʾav|Yōʾāv]] de ne pas s'inquiéter, car l'épée dévore tantôt l'un, tantôt l'autre. [[Bat-Shevaʿ|Bath-Shèvaʿ]] pleure son mari. Le deuil fini, [[Dawid|Dāwid]] la prend chez lui.
+[[Le-messager-de-Yoʾav-vers-Dawid|Un messager]] apporte la nouvelle. [[Dawid|Dāwid]] fait dire à [[Yoʾav|Yōʾāv]] de ne pas s'inquiéter, car l'épée dévore tantôt l'un, tantôt l'autre. [[Bat-Shevaʿ|Bath-Shèvaʿ]] pleure son mari. Le deuil fini, [[Dawid|Dāwid]] la prend chez lui.
 
 ## Son nom reste
 

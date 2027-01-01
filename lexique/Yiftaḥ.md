@@ -12,7 +12,7 @@
 
 ## Chassé par ses frères
 
-Yiftāḥ est de [[Gilʿad|Gilʿād]], à l'orient du fleuve [[Yarden|Yařdén]]. C'est un **gibbōř**, un combattant puissant, et le fils d'une prostituée. Son père s'appelle lui aussi [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]], comme le pays. Ses autres fils mettent Yiftāḥ dehors, pour qu'il n'hérite de rien (*Juges* 11:2).
+Yiftāḥ est de [[Gilʿad|Gilʿād]], à l'orient du fleuve [[Yarden|Yařdén]]. C'est un **gibbōř**, un combattant puissant, et le fils d'[[La-mere-de-Yiftaḥ|une prostituée]]. Son père s'appelle lui aussi [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]], comme le pays. Ses autres fils mettent Yiftāḥ dehors, pour qu'il n'hérite de rien (*Juges* 11:2).
 
 Il s'enfuit au pays de Tōv. Des hommes sans attaches se rassemblent autour de lui et partent en expédition avec lui.
 
@@ -24,7 +24,7 @@ Il négocie. S'il gagne, il sera leur chef. Les anciens le jurent devant **YHWH*
 
 ## Des messagers avant l'épée
 
-Yiftāḥ envoie d'abord des messagers au **mèlèkh** des fils de [[ʿAmmon|ʿAmmōn]] : « *Qu'y a-t-il entre toi et moi, pour que tu viennes vers moi combattre dans mon pays ?* » (*Juges* 11:12). L'autre réclame des terres. [[Yisraʾel|YisřāʾÉl]] les aurait prises en montant de [[Mitsrayim|Mitsřayim]].
+Yiftāḥ envoie d'abord des messagers au **mèlèkh** des fils de [[ʿAmmon|ʿAmmōn]] : « *Qu'y a-t-il entre toi et moi, pour que tu viennes vers moi combattre dans mon pays ?* » (*Juges* 11:12). [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|L'autre]] réclame des terres. [[Yisraʾel|YisřāʾÉl]] les aurait prises en montant de [[Mitsrayim|Mitsřayim]].
 
 Yiftāḥ lui raconte l'histoire du pays, point par point. [[Yisraʾel|YisřāʾÉl]] habite là depuis trois cents ans, ajoute-t-il ; pourquoi ne rien avoir repris pendant tout ce temps ? Il conclut : que **YHWH**, le juge, juge aujourd'hui entre nous (*Juges* 11:27). Le **mèlèkh** n'écoute pas.
 

@@ -27,7 +27,7 @@ Des armées campent dans cette plaine : [[Midyan|Midyān]] au temps de [[Gidʿon
 
 ## Le guetteur sur la tour
 
-Des années passent. Le fils d'[[ʾAḥʾav|ʾAḥʾāv]], [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], blessé à la guerre, se soigne à YizřəʿÈʾl. Le guetteur voit arriver une troupe. À sa tête vient [[Yehuʾ|Yéhūʾ]], un chef de l'armée qui veut prendre le trône. Le guetteur le reconnaît à sa façon de mener son char : « *il conduit comme un fou* » (*2 Rois* 9:20).
+Des années passent. Le fils d'[[ʾAḥʾav|ʾAḥʾāv]], [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], blessé à la guerre, se soigne à YizřəʿÈʾl. [[Le-guetteur-de-Yizreʿeʾl|Le guetteur]] voit arriver une troupe. À sa tête vient [[Yehuʾ|Yéhūʾ]], un chef de l'armée qui veut prendre le trône. Le guetteur le reconnaît à sa façon de mener son char : « *il conduit comme un fou* » (*2 Rois* 9:20).
 
 ==Ils se rencontrent dans le champ de [[Navot|Nāvōth]].== [[Yehuʾ|Yéhūʾ]] y tue [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] d'une flèche. Puis il entre en ville. [[ʾIzevel|ʾĪzèvèl]] est jetée par une fenêtre (*2 Rois* 9:21-33). Les têtes de soixante-dix fils de la maison d'[[ʾAḥʾav|ʾAḥʾāv]] sont mises en deux tas à la porte (*2 Rois* 10:7-8).
 

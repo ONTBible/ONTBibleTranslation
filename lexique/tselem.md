@@ -39,7 +39,7 @@ Ce qui les borne, c'est tout ce qui les entoure. La statue tient sa place d'un a
 
 ## Le sang et le métal
 
-Le mot revient après les grandes eaux, et il protège : « *Qui verse le sang de l'**ʾādām**, par l'**ʾādām** son sang sera versé, car au* tsèlèm *d'**ʾĔlohīm** il a fait l'* **ʾādām** » (*Genèse* 9:6).
+Le mot revient après les grandes eaux, et il protège : « *Qui verse le sang de l'**ʾādām**, par l'**ʾādām** son sang sera versé, car au* tsèlèm *d'**ʾĔlohīm** il a fait* l'**ʾādām** » (*Genèse* 9:6).
 
 Ailleurs, le même mot nomme les idoles, que l'on brise dans le temple de [[Baʿal]] (*2 Rois* 11:18). ==La Bible fait détruire les images de métal, et défend de toucher à l'image vivante.== Elle ne le dit pas en une phrase.
 

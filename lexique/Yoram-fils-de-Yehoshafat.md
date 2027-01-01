@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Yōřām* / יוֹרָם) — la forme brève de [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (יְהוֹרָם). En tête, *Yəhō-*, la forme que prend **YHWH** au début des noms ; puis *řūm* (רוּם), ==être élevé== : ==**YHWH** est élevé==. Le texte le nomme des deux façons : quinze fois [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]], cinq fois *Yōřām*. ==C'est un seul nom==, et un seul homme.
+(*Yōřām* / יוֹרָם) — la forme brève de *Yəhōřām* (יְהוֹרָם). En tête, *Yəhō-*, la forme que prend **YHWH** au début des noms ; puis *řūm* (רוּם), ==être élevé== : ==**YHWH** est élevé==. Le texte le nomme des deux façons : quinze fois *Yəhōřām*, cinq fois *Yōřām*. ==C'est un seul nom==, et un seul homme.
 
 ## Deux rois en même temps
 
-Il est roi de [[Yehudah|Yəhūdāh]], à [[Yerushalayim|Yəřūshālayim]] : fils de [[Yehoshafat|Yəhōshāfāt]], huit ans sur le trône. Et ==pendant ce temps, un autre [[Yoram-fils-de-ʾAḥʾav|Yōřām]] règne à [[Shomron|Shoməřōn]]== : [[Yoram-fils-de-ʾAḥʾav|Yōřām]], roi de [[YisřāʾÉl]]. Ils sont beaux-frères : le roi de [[Yehudah|Yəhūdāh]] a épousé [[ʿAtalyah|ʿĂthalYāh]], une fille de la maison d'[[ʾAḥʾav|ʾAḥʾāv]] — « *fille d'[[ʾAḥʾav|ʾAḥʾāv]]* » en *2 Rois* 8:18, « *fille d'[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]* », le père d'[[ʾAḥʾav|ʾAḥʾāv]], en 8:26. Le texte les nomme ==dans le même verset== : la cinquième année de [[Yoram-fils-de-ʾAḥʾav|Yōřām]] fils d'[[ʾAḥʾav|ʾAḥʾāv]], roi de [[Yisraʾel|YisřāʾÉl]], [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] fils de [[Yehoshafat|Yəhōshāfāt]] devient roi de [[Yehudah|Yəhūdāh]] (*2 Rois* 8:16). Le lecteur n'a que les pères pour les tenir séparés.
+Il est roi de [[Yehudah|Yəhūdāh]], à [[Yerushalayim|Yəřūshālayim]] : fils de [[Yehoshafat|Yəhōshāfāt]], huit ans sur le trône. Et ==pendant ce temps, un autre [[Yoram-fils-de-ʾAḥʾav|Yōřām]] règne à [[Shomron|Shoməřōn]]== : [[Yoram-fils-de-ʾAḥʾav|Yōřām]], roi de [[YisřāʾÉl]]. Ils sont beaux-frères : le roi de [[Yehudah|Yəhūdāh]] a épousé [[ʿAtalyah|ʿĂthalYāh]], une fille de la maison d'[[ʾAḥʾav|ʾAḥʾāv]] — « *fille d'[[ʾAḥʾav|ʾAḥʾāv]]* » en *2 Rois* 8:18, « *fille d'[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]* », le père d'[[ʾAḥʾav|ʾAḥʾāv]], en 8:26. Le texte les nomme ==dans le même verset== : la cinquième année de [[Yoram-fils-de-ʾAḥʾav|Yōřām]] fils d'[[ʾAḥʾav|ʾAḥʾāv]], roi de [[Yisraʾel|YisřāʾÉl]], Yəhōřām fils de [[Yehoshafat|Yəhōshāfāt]] devient roi de [[Yehudah|Yəhūdāh]] (*2 Rois* 8:16). Le lecteur n'a que les pères pour les tenir séparés.
 
 ## Le roi de Yəřūshālayim
 

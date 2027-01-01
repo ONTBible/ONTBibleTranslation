@@ -23,7 +23,7 @@
 
 [[ʿAtalyah|ʿĂthalYāh]] voit que son fils le roi est mort. Elle se lève et ==fait périr toute la semence de la **mamlākhāh**== (*2 Rois* 11:1).
 
-Une femme, [[Yehoshevaʿ|Yəhōshèvaʿ]], fille du roi [[Yoram-fils-de-Yehoshafat|Yōřām]] et sœur du mort, ==vole== un enfant au milieu des fils du roi qu'on égorge. Elle le cache avec sa nourrice dans la chambre des lits (11:2). Il reste six ans ==caché dans la maison de **YHWH**==, pendant qu'[[ʿAtalyah|ʿĂthalYāh]] règne sur le pays (11:3). Le verbe de *2 Chroniques* 22:11 est celui du **séthèř** : elle l'a mis à couvert.
+Une femme, [[Yehoshevaʿ|Yəhōshèvaʿ]], fille du roi [[Yoram-fils-de-Yehoshafat|Yōřām]] et sœur du mort, ==vole== un enfant au milieu des fils du roi qu'on égorge. Elle le cache avec [[La-nourrice-de-Yoʾash|sa nourrice]] dans la chambre des lits (11:2). Il reste six ans ==caché dans la maison de **YHWH**==, pendant qu'[[ʿAtalyah|ʿĂthalYāh]] règne sur le pays (11:3). Le verbe de *2 Chroniques* 22:11 est celui du **séthèř** : elle l'a mis à couvert.
 
 La septième année, le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] réunit les chefs de la garde dans la maison de **YHWH**, leur fait jurer, et ==leur montre le fils du roi== (*2 Rois* 11:4). Il fait sortir l'enfant, pose sur lui le diadème et le témoignage ; on le fait roi, on l'oint, on bat des mains : ==vive le roi !== (11:12). [[ʿAtalyah|ʿĂthalYāh]] entend le bruit, entre, voit l'enfant debout près de la colonne selon la coutume, déchire ses vêtements et crie : ==complot, complot !== (11:14).
 

@@ -11,7 +11,7 @@
 
 Le (*tekhnitēs* / τεχνίτης) a un métier dans les mains : potier ou orfèvre. Il connaît les règles de son ouvrage, à la différence de celui qui bricole. Les Grecs nommaient aussi de ce nom les gens de théâtre, acteurs et musiciens.
 
-À [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrique des temples d'[[Artemis|Artémis]] en argent et « *procurait aux* tekhnitais *un gain qui n'était pas petit* » (*Actes* 19:24). C'est lui qui les rassemble contre la Voie, le chemin des disciples.
+À [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrique des temples d'[[Artemis|Artemis]] en argent et « *procurait aux* tekhnitais *un gain qui n'était pas petit* » (*Actes* 19:24). C'est lui qui les rassemble contre la Voie, le chemin des disciples.
 
 La lettre aux Hébreux donne ce titre à **ʾĔlohīm**. [[ʾAvraham|ʾAvřāhām]], qui vit sous des tentes, attend « *la ville qui a les fondations, dont le* tekhnitēs *et le constructeur est* **ʾĔlohīm** » (*Hébreux* 11:10).
 

@@ -14,7 +14,7 @@ Devant la maison, on pleure et on crie, comme pour un deuil. Il leur dit : « *
 
 ## Talitha koum
 
-Il entre dans la chambre avec le père, la mère et ses trois disciples. Il prend la main de l'enfant et lui parle en araméen, la langue de tous les jours : « *Talitha koum* », « *Fillette, je te le dis, réveille-toi* » (*Marc* 5:41). *Marc* écrit en grec, mais il a gardé ces deux mots tels quels, avec leur traduction.
+Il entre dans la chambre avec le père, [[La-mere-de-la-fille-de-Yaʾir|la mère]] et ses trois disciples. Il prend la main de l'enfant et lui parle en araméen, la langue de tous les jours : « *Talitha koum* », « *Fillette, je te le dis, réveille-toi* » (*Marc* 5:41). *Marc* écrit en grec, mais il a gardé ces deux mots tels quels, avec leur traduction.
 
 La fillette se lève et marche. Ceux qui sont là n'en reviennent pas.
 

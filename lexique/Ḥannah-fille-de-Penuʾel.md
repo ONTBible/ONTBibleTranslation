@@ -14,7 +14,7 @@
 
 ## Au Temple
 
-Elle paraît dans la *bəsōřāh* de [[Loukas|Lūqās]]. Fille de [[Penuʾel|PənūʾÉl]], de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], elle a vécu sept ans avec son mari, puis elle est restée veuve. Le texte dit qu'elle a quatre-vingt-quatre ans — ou qu'elle est veuve depuis quatre-vingt-quatre ans : ==le grec permet les deux==, et l'ONT ne tranche pas (*Luc* 2:36-37). Il la dit ==avancée en des jours nombreux==, presque les mots que *Luc* 1:7 emploie pour [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] et [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]].
+Elle paraît dans la *bəsōřāh* de [[Loukas|Lūqās]]. Fille de [[Penuʾel|PənūʾÉl]], de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], elle a vécu sept ans avec [[Le-mari-de-Ḥannah-fille-de-Penuʾel|son mari]], puis elle est restée veuve. Le texte dit qu'elle a quatre-vingt-quatre ans — ou qu'elle est veuve depuis quatre-vingt-quatre ans : ==le grec permet les deux==, et l'ONT ne tranche pas (*Luc* 2:36-37). Il la dit ==avancée en des jours nombreux==, presque les mots que *Luc* 1:7 emploie pour [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] et [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]].
 
 Elle ne quitte plus la maison de **YHWH**, jeûnant et priant nuit et jour. Elle survient à l'heure où l'on y présente un enfant de quarante jours (*Luc* 2:22 ; *Lévitique* 12:2-4), [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Elle loue, et elle parle de lui à tous ceux qui attendent la délivrance de [[Yerushalayim|Yəřūshālayim]] (*Luc* 2:38). [[Loukas|Lūqās]] lui donne le titre (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις) — le féminin de **nāvīʾ**.
 

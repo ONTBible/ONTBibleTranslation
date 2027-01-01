@@ -31,7 +31,7 @@ Pourquoi cette loi ? Il n'entendra rien. Il ne sera même pas blessé. Mais ==on
 
 ## Après les eaux
 
-[[Noaḥ]] est sorti de l'arche. **YHWH** respire l'odeur de l'offrande et se dit : « *Je ne recommencerai plus à* qallél *l'**ʾădāmāh** à cause de l'* **ʾādām** » (*Genèse* 8:21).
+[[Noaḥ]] est sorti de l'arche. **YHWH** respire l'odeur de l'offrande et se dit : « *Je ne recommencerai plus à* qallél *l'**ʾădāmāh** à cause de* l'**ʾādām** » (*Genèse* 8:21).
 
 Au Jardin, le sol avait été frappé, mais avec un autre mot : il était *ʾāřūř* (*Genèse* 3:17). Le texte ne dit donc pas que l'**ʾădāmāh** ait été « allégée » ce jour-là. On ne sait pas s'il regarde vers le Jardin ou vers les eaux qui viennent de tout couvrir. La fin du verset parle des eaux : « *je ne frapperai plus tout vivant* ».
 

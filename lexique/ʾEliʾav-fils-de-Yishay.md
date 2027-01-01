@@ -19,7 +19,7 @@
 
 ## La colère du grand frère
 
-Quelque temps après, ʾĔlīʾāv est à la guerre avec [[Shaʾul-fils-de-Qish|Shāʾūl]], face au géant des [[Pelishtim|Pəlishtīm]]. [[Dawid|Dāwid]] arrive au camp avec des vivres et pose des questions aux soldats. ʾĔlīʾāv l'entend et se fâche : à qui a-t-il laissé ses quelques moutons ? « *Je connais ton arrogance et le mal de ton **lév*** », lui lance-t-il (*1 Samuel* 17:28).
+Quelque temps après, ʾĔlīʾāv est à la guerre avec [[Shaʾul-fils-de-Qish|Shāʾūl]], face au géant des [[Pelishtim|Pəlishtīm]]. [[Dawid|Dāwid]] arrive au camp avec des vivres et pose des questions aux soldats. ʾĔlīʾāv l'entend et se fâche : [[Le-gardien-des-brebis-de-Dawid|à qui]] a-t-il laissé ses quelques moutons ? « *Je connais ton arrogance et le mal de ton **lév*** », lui lance-t-il (*1 Samuel* 17:28).
 
 « *Qu'ai-je fait, maintenant ?* » répond [[Dawid|Dāwid]]. Puis il se tourne vers quelqu'un d'autre.
 

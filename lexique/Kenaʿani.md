@@ -35,7 +35,7 @@ Le mot a fini par vouloir dire autre chose : ==un marchand==. La femme de *Prove
 
 En grec, l'habitant de [[Kenaʿan|Kənaʿan]] est un (*Khananaios* / Χαναναῖος). Le *k* est devenu *kh*, et le *ʿ* a disparu. La fin *-aios* est grecque : *Galilaios*, l'homme de [[Galil|Gālīl]], a la même.
 
-*Matthieu* 15:22 emploie la forme féminine, *Khananaia* (Χαναναία), pour une femme qui vient demander de l'aide pour sa fille.
+*Matthieu* 15:22 emploie la forme féminine, *Khananaia* (Χαναναία), pour une femme qui vient demander de l'aide pour [[La-fille-de-la-femme-syro-phenicienne|sa fille]].
 
 ## Voir aussi
 

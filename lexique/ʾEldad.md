@@ -30,7 +30,7 @@ Puis le verset finit sur deux mots que l'hébreu laisse ouverts : *wə-loʾ yās
 
 « *Deux hommes étaient restés au camp ; le* **shém** *de l'un était ʾÈldād, et le* **shém** *du second [[Medad|Médād]]* » (*Nombres* 11:26). Ils étaient ==sur la liste== — *ba-kəthuvīm*, parmi les inscrits —, mais ils n'étaient pas sortis vers la tente. ==Et la **řūaḥ** se pose sur eux quand même==, là où ils sont, et ils parlent en **nəvīʾīm** au milieu du camp.
 
-Un jeune homme court le dire à [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], fils de [[Nūn]], qui sert [[Mosheh|Moshèh]] depuis sa jeunesse, s'alarme : « *mon seigneur [[Mosheh|Moshèh]], retiens-les !* » (11:28).
+[[Le-garcon-qui-court-avertir-Mosheh|Un jeune homme]] court le dire à [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], fils de [[Nūn]], qui sert [[Mosheh|Moshèh]] depuis sa jeunesse, s'alarme : « *mon seigneur [[Mosheh|Moshèh]], retiens-les !* » (11:28).
 
 ## La réponse de Moshèh
 

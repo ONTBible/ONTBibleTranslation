@@ -26,7 +26,7 @@ Son demi-frère [[ʾAvshalom|ʾAvshālōm]] a une sœur très belle, [[Tamar-fil
 
 Il la saisit. Elle le supplie : « *Non, mon frère, ne me fais pas violence. Cela ne se fait pas en [[Yisraʾel|YisřāʾÉl]]* » (*2 Samuel* 13:12). Elle lui dit de parler plutôt au **mèlèkh**. ==Il ne veut pas l'écouter, et il la viole.==
 
-Aussitôt après, il se met à la haïr, plus fort qu'il ne l'avait aimée. « *Lève-toi, va-t'en* », lui dit-il (*2 Samuel* 13:15). Elle répond que la chasser est encore pire. Il appelle son serviteur, la fait jeter dehors et fait fermer la porte derrière elle.
+Aussitôt après, il se met à la haïr, plus fort qu'il ne l'avait aimée. « *Lève-toi, va-t'en* », lui dit-il (*2 Samuel* 13:15). Elle répond que la chasser est encore pire. Il appelle [[Le-serviteur-d-ʾAmnon|son serviteur]], la fait jeter dehors et fait fermer la porte derrière elle.
 
 [[Tamar-fille-de-Dawid|Tāmāř]] déchire sa robe et s'en va en criant. [[ʾAvshalom|ʾAvshālōm]] la recueille chez lui. [[Dawid|Dāwid]] apprend tout et se met très en colère. Le récit ne dit pas qu'il ait puni ʾAmnōn.
 

@@ -19,7 +19,7 @@ Le mot que l'on traduit d'ordinaire par « sagesse » nomme donc ici ==une mai
 ## Qui en a
 
 - ==Les femmes qui filent.== Pour cette même demeure, elles filent « *en ḥokhmāh* » le poil de chèvre (Exode 35:26).
-- ==Le fondeur de bronze.== [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], fils d'une veuve, vient de [[Tsor|Tsoř]] travailler pour [[Shelomoh|Shəlomoh]]. Il est rempli de ḥokhmāh, de *təvūnāh* et de **daʿath** (1 Rois 7:14) : les trois mots de [[Betsalʾel|BətsalʾÉl]], dans le même ordre.
+- ==Le fondeur de bronze.== [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], fils d'[[La-mere-de-Ḥiram-l-artisan|une veuve]], vient de [[Tsor|Tsoř]] travailler pour [[Shelomoh|Shəlomoh]]. Il est rempli de ḥokhmāh, de *təvūnāh* et de **daʿath** (1 Rois 7:14) : les trois mots de [[Betsalʾel|BətsalʾÉl]], dans le même ordre.
 - ==Les marins.== Dans la tempête, ils tournent et titubent comme un homme ivre, « *et toute leur ḥokhmāh est engloutie* » (Psaumes 107:27). Leur métier ne leur sert plus à rien.
 - ==Une femme dans une ville assiégée.== Elle parle à tous « *avec sa ḥokhmāh* », et l'armée lève le siège (2 Samuel 20:22).
 

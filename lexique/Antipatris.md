@@ -13,7 +13,7 @@
 
 ## Une marche de nuit
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier à [[Yerushalayim|Yəřūshālayim]]. Plus de quarante hommes ont juré de ne rien manger ni boire avant de l'avoir tué (*Actes* 23:12-13). Le fils de sa sœur l'apprend et le fait savoir au commandant (23:16-22).
+[[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier à [[Yerushalayim|Yəřūshālayim]]. Plus de quarante hommes ont juré de ne rien manger ni boire avant de l'avoir tué (*Actes* 23:12-13). Le fils de [[La-soeur-de-Shaʾul-de-Tarsos|sa sœur]] l'apprend et le fait savoir au commandant (23:16-22).
 
 Le commandant n'attend pas le matin. Il fait préparer deux cents soldats, soixante-dix cavaliers et deux cents autres hommes armés, pour partir à la troisième heure de la nuit (23:23). Les soldats emmènent [[Shaʾul-de-Tarsos|Shāʾūl]] « *de nuit, à Antipatris* » (23:31).
 

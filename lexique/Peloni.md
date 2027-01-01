@@ -8,7 +8,7 @@
 
 ## Le **Shém**
 
-(*Pəlōnī* / פְּלוֹנִי), écrit aussi *Pəlonī* (פְּלֹנִי). ==En hébreu, ce mot veut dire « untel »==. [[Boʿaz]] l'emploie ainsi, à la porte de [[Beit-Leḥem|Béth Lèḥèm]], pour un homme que le livre refuse de nommer : « *Viens t'asseoir ici, untel* » (*Ruth* 4:1).
+(*Pəlōnī* / פְּלוֹנִי), écrit aussi *Pəlonī* (פְּלֹנִי). ==En hébreu, ce mot veut dire « untel »==. [[Boʿaz]] l'emploie ainsi, à la porte de [[Beit-Leḥem|Béth Lèḥèm]], pour [[Le-goʾel-qui-renonce|un homme]] que le livre refuse de nommer : « *Viens t'asseoir ici, untel* » (*Ruth* 4:1).
 
 ## Deux combattants, un surnom
 

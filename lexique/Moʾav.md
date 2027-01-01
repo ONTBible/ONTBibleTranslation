@@ -23,7 +23,7 @@ L'enfant devient un peuple, installé à l'orient de la mer de Sel. Avec [[Yisra
 
 - **YHWH** défend de l'attaquer, car il a donné ce pays « *aux fils de [[Lōt]]* » (*Deutéronome* 2:9) ;
 - un roi de Mōʾāv domine [[Yisraʾel|YisřāʾÉl]] dix-huit ans (*Juges* 3:14) ;
-- [[Dawid|Dāwid]] en fuite confie son père et sa mère au roi de Mōʾāv (*1 Samuel* 22:3).
+- [[Dawid|Dāwid]] en fuite confie son père et [[La-mere-de-Dawid|sa mère]] au [[Le-roi-de-Moʾav-qui-abrite-les-parents-de-Dawid|roi de Mōʾāv]] (*1 Samuel* 22:3).
 
 Mōʾāv a parlé aussi, avec sa propre voix. ==Une grande pierre gravée par son roi [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]== raconte comment il a repris ses villes à [[Yisraʾel|YisřāʾÉl]], au neuvième siècle avant notre ère. Elle est au Louvre. Sa langue est une proche parente de l'hébreu.
 

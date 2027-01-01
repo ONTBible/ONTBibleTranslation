@@ -20,13 +20,13 @@ Roi de quels peuples ? ==On ne le sait pas.== Il y a plusieurs idées :
 
 Le nom paraît deux fois, au début et au milieu de la même guerre (*Genèse* 14:1 et 14:9). Quatre rois descendent contre cinq. Trois viennent de pays que le texte appelle par leur nom. Le quatrième règne sur « des peuples ».
 
-On retrouve l'expression bien plus tard : *Josué* 12:23 compte, parmi les rois vaincus, un « *roi de gōyim, à Gilgāl* ». Est-ce le même sens ? Là non plus, le texte ne l'explique pas.
+On retrouve l'expression bien plus tard : *Josué* 12:23 compte, parmi les rois vaincus, un « [[Le-roi-des-Goyim-de-Gilgal|roi]] *de gōyim, à Gilgāl* ». Est-ce le même sens ? Là non plus, le texte ne l'explique pas.
 
 ## Voir aussi
 
 Les quatre rois : [[ʾAmrafel|ʾAmřāfèl]], [[ʾAryokh|ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]] et [[Tidʿal|Tidʿāl]].
 
-Les cinq qui se sont révoltés : [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]], [[Shinʾav|Shinʾāv]], [[Shemʾever|Shèmʾévèř]], et le roi de [[Belaʿ|Bèlaʿ]].
+Les cinq qui se sont révoltés : [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]], [[Shinʾav|Shinʾāv]], [[Shemʾever|Shèmʾévèř]], et [[Le-roi-de-Belaʿ|le roi]] de [[Belaʿ|Bèlaʿ]].
 
 ## D'où nous le savons
 

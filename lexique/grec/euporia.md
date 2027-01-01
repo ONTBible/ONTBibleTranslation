@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-« **ʾĂnāshīm**, *vous savez que de ce travail nous vient* l'euporia » (*Actes* 19:25). Celui qui parle est [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], un orfèvre d'[[Efesos]]. Il fabrique des temples d'[[Artemis|Artémis]] en argent, et il a réuni les gens du métier. Il craint que la parole de [[Shaʾul-de-Tarsos|Shāʾūl]] contre les dieux faits de main d'homme ne ruine l'affaire.
+« **ʾĂnāshīm**, *vous savez que de ce travail nous vient* l'euporia » (*Actes* 19:25). Celui qui parle est [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], un orfèvre d'[[Efesos]]. Il fabrique des temples d'[[Artemis|Artemis]] en argent, et il a réuni les gens du métier. Il craint que la parole de [[Shaʾul-de-Tarsos|Shāʾūl]] contre les dieux faits de main d'homme ne ruine l'affaire.
 
 L'(*euporia* / εὐπορία) est l'aisance. Le mot dit d'abord la facilité, le fait d'avoir toujours un moyen, puis l'abondance. Son contraire, *aporia*, est ==l'embarras de celui qui ne voit plus d'issue==.
 

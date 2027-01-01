@@ -28,7 +28,7 @@ Le verset suivant, leur mari prend la parole, et il s'adresse à elles :
 
 > « [[ʿĀdāh]] *et Tsillāh, écoutez ma voix.* » (*Genèse* 4:23)
 
-Il a tué un homme pour une blessure, un jeune pour une meurtrissure. C'est à deux femmes qu'il le dit, celle dont le nom évoque la parure et celle dont le nom évoque l'abri. On ne sait rien d'elles après ce chant.
+Il a tué [[L-homme-tue-par-Lamekh|un homme]] pour une blessure, un jeune pour une meurtrissure. C'est à deux femmes qu'il le dit, celle dont le nom évoque la parure et celle dont le nom évoque l'abri. On ne sait rien d'elles après ce chant.
 
 ## Voir aussi
 

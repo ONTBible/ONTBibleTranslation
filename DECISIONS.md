@@ -690,4 +690,4 @@ se découvre pas le jour où l'ordre de lecture changera.
 
 ---
 
-*9189 fichiers parcourus · 4060 fiches dans `lexique/`.*
+*9501 fichiers parcourus · 4372 fiches dans `lexique/`.*

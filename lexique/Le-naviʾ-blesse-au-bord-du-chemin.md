@@ -2,9 +2,9 @@
 
 ## « Frappe-moi »
 
-Il fait partie des « *fils des **nəvīʾīm*** », un groupe d'hommes qui portent la parole de **YHWH**. Sur l'ordre de **YHWH**, il demande à un compagnon : « *Frappe-moi, je te prie* ». L'autre refuse. Il lui annonce alors qu'un lion va le frapper, parce qu'il n'a pas écouté. L'homme s'en va. Un lion le trouve et le frappe (*1 Rois* 20:36).
+Il fait partie des « *fils des **nəvīʾīm*** », un groupe d'hommes qui portent la parole de **YHWH**. Sur l'ordre de **YHWH**, il demande à [[Le-compagnon-tue-par-le-lion|un compagnon]] : « *Frappe-moi, je te prie* ». L'autre refuse. Il lui annonce alors qu'un lion va le frapper, parce qu'il n'a pas écouté. L'homme s'en va. Un lion le trouve et le frappe (*1 Rois* 20:36).
 
-Il demande la même chose à un deuxième homme. Celui-là frappe, et le blesse. C'est ce qu'il lui fallait : il doit passer pour un soldat.
+Il demande la même chose à [[L-homme-qui-frappe-le-naviʾ|un deuxième homme]]. Celui-là frappe, et le blesse. C'est ce qu'il lui fallait : il doit passer pour un soldat.
 
 ## Une histoire inventée
 

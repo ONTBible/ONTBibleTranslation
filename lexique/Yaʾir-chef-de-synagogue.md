@@ -21,7 +21,7 @@ En chemin, une femme qui perd son sang depuis ==douze ans== touche le vêtement 
 
 ### La maison
 
-On pleure et on crie. « *L'enfant n'est pas morte, elle dort* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — et l'on rit de lui. Il fait sortir tout le monde. Il ne garde que ==le père et la mère==, et trois des siens : [[Kéfāʾ]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Marc* 5:37-40).
+On pleure et on crie. « *L'enfant n'est pas morte, elle dort* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — et l'on rit de lui. Il fait sortir tout le monde. Il ne garde que ==le père et [[La-mere-de-la-fille-de-Yaʾir|la mère]]==, et trois des siens : [[Kéfāʾ]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Marc* 5:37-40).
 
 Il prend la main de l'enfant et lui parle ==en araméen==. Le texte grec garde l'araméen tel quel avant de le traduire : *talitaʾ qūm* (ταλιθα κουμ), ==fillette, lève-toi== — le verbe est **qūm**, se lever, tenir debout.
 

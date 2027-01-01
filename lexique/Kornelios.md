@@ -19,7 +19,7 @@ Un jour, vers trois heures de l'après-midi, il voit clairement un **malʾākh**
 
 ## Trois hommes en route
 
-Kornēlios appelle deux serviteurs et un soldat pieux. Il leur raconte tout et les envoie à [[Yafo|Yāfō]] (*Actes* 10:7-8).
+Kornēlios appelle deux serviteurs et [[Le-soldat-de-Kornelios|un soldat pieux]]. Il leur raconte tout et les envoie à [[Yafo|Yāfō]] (*Actes* 10:7-8).
 
 [[Kefaʾ|Kéfāʾ]] loge là, chez [[Shimʿon-le-tanneur|Shimʿōn]] le tanneur. Les hommes lui présentent leur maître comme un **tsaddīq**, un homme droit, dont tout le peuple des [[Ioudaioi|Yəhūdīm]] dit du bien (*Actes* 10:22).
 

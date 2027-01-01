@@ -11,7 +11,7 @@
 
 ## Un homme court
 
-[[Dawid|Dāwid]] est assis entre les deux portes de la ville. La bataille se livre loin, dans une forêt, et son fils est de l'autre côté. Sur le toit de la porte, le guetteur lève les yeux : « *voici un homme qui court, seul* » (*2 Samuel* 18:24).
+[[Dawid|Dāwid]] est assis entre les deux portes de la ville. La bataille se livre loin, dans une forêt, et son fils est de l'autre côté. Sur le toit de la porte, [[Le-guetteur-de-Maḥanayim|le guetteur]] lève les yeux : « *voici un homme qui court, seul* » (*2 Samuel* 18:24).
 
 Un homme seul. S'il y avait une déroute, ils seraient beaucoup. Le roi dit : « *une nouvelle est dans sa bouche* ».
 

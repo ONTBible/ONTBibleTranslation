@@ -21,9 +21,9 @@ Les deux jeunes hommes attendent hors des murs, à la source de [[ʿEn-Rogel|Řo
 
 ## Au fond du puits
 
-Un garçon les aperçoit et prévient [[ʾAvshalom|ʾAvshālōm]]. Ils s'enfuient vite jusqu'à [[Baḥurim|Baḥūřīm]], chez un homme qui a un puits dans sa cour. Ils y descendent.
+[[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|Un garçon]] les aperçoit et prévient [[ʾAvshalom|ʾAvshālōm]]. Ils s'enfuient vite jusqu'à [[Baḥurim|Baḥūřīm]], chez [[L-homme-au-puits-de-Baḥurim|un homme]] qui a un puits dans sa cour. Ils y descendent.
 
-La femme de la maison étend une couverture sur le puits et répand du grain dessus. On ne voit plus rien. Les serviteurs d'[[ʾAvshalom|ʾAvshālōm]] arrivent : « *Où sont ʾĂḥīmaʿats et [[Yonatan|Yəhōnāthān]] ?* » Ils ont passé l'eau, répond-elle. Les hommes cherchent, ne trouvent pas, et rentrent à [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 17:20).
+La femme de la maison étend une couverture sur le puits et répand du grain dessus. On ne voit plus rien. Les serviteurs d'[[ʾAvshalom|ʾAvshālōm]] arrivent : « *Où sont ʾĂḥīmaʿats et [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]] ?* » Ils ont passé l'eau, répond-elle. Les hommes cherchent, ne trouvent pas, et rentrent à [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 17:20).
 
 Les deux remontent et courent avertir [[Dawid|Dāwid]] : qu'il traverse le fleuve tout de suite. ==Au lever du jour, tous ses gens sont passés de l'autre côté du [[Yarden|Yařdén]].==
 
@@ -33,7 +33,7 @@ La bataille est gagnée, mais [[ʾAvshalom|ʾAvshālōm]] est mort. ʾĂḥīma�
 
 ʾĂḥīmaʿats insiste, deux fois : « *Quoi qu'il arrive, je veux courir* » (*2 Samuel* 18:23). [[Yoʾav|Yōʾāv]] cède. Le jeune homme prend le chemin de la plaine et dépasse le [[Le-Kushi-qui-court-vers-Dawid|Kūshī]].
 
-[[Dawid|Dāwid]] est assis à la porte de la ville. Du haut du mur, le guetteur reconnaît le premier coureur à sa façon de courir : c'est celle d'ʾĂḥīmaʿats. « *C'est un homme **tōv*** », dit [[Dawid|Dāwid]]. Il apporte sûrement une bonne nouvelle (*2 Samuel* 18:27).
+[[Dawid|Dāwid]] est assis à la porte de la ville. Du haut du mur, [[Le-guetteur-de-Maḥanayim|le guetteur]] reconnaît le premier coureur à sa façon de courir : c'est celle d'ʾĂḥīmaʿats. « *C'est un homme **tōv*** », dit [[Dawid|Dāwid]]. Il apporte sûrement une bonne nouvelle (*2 Samuel* 18:27).
 
 ## Ce qu'il n'a pas dit
 

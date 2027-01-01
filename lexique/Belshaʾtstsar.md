@@ -35,7 +35,7 @@ Sa maison : [[Nevukhadnettsar|Nəvūkhadnètstsař]] son père.
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît huit fois.
+- ==Le texte== du codex de Leningrad, l'an 1008 environ : en araméen dans *Daniel* 5 et 7, en hébreu dans *Daniel* 8. Le nom de cette personne y paraît huit fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בֵּלְשַׁאצַּר.
 - [« Belshazzar », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/belshazzar.html) : ce que les tablettes de Bāvèl disent de lui.
 

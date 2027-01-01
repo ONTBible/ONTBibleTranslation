@@ -22,7 +22,7 @@ Quand [[ʾAvshālōm]] se révolte, il fait d'ʿĂmāsāʾ le chef de son armée
 
 Près de la grande pierre de [[Givʿōn]], [[Yoʾav|Yōʾāv]] vient à sa rencontre. Son épée, fixée à sa ceinture, glisse et tombe quand il avance. Il demande : « *Es-tu en **shālōm**, mon frère ?* », et de la main droite il prend la barbe d'ʿĂmāsāʾ pour l'embrasser. ʿĂmāsāʾ ==ne prend pas garde à l'épée== que [[Yoʾav|Yōʾāv]] tient. Un seul coup (*2 Samuel* 20:8-10).
 
-Il reste à se rouler dans son sang, au milieu de la route, et tous ceux qui passent s'arrêtent. Un homme le tire hors du chemin, dans le champ, et jette un vêtement sur lui ; alors le peuple passe (*2 Samuel* 20:12). ==C'est le même verbe qu'à la mort d'[[ʿĂsāhʾÉl]]== : ceux qui arrivaient s'arrêtaient (*2 Samuel* 2:23). Le récit marque deux fois la même halte autour d'un mort, et [[Yoʾav|Yōʾāv]] est au bout des deux : il venge le premier, il tue le second.
+Il reste à se rouler dans son sang, au milieu de la route, et tous ceux qui passent s'arrêtent. [[Le-garcon-de-Yoʾav-pres-de-ʿAmasaʾ|Un homme]] le tire hors du chemin, dans le champ, et jette un vêtement sur lui ; alors le peuple passe (*2 Samuel* 20:12). ==C'est le même verbe qu'à la mort d'[[ʿĂsāhʾÉl]]== : ceux qui arrivaient s'arrêtaient (*2 Samuel* 2:23). Le récit marque deux fois la même halte autour d'un mort, et [[Yoʾav|Yōʾāv]] est au bout des deux : il venge le premier, il tue le second.
 
 [[Dawid|Dāwid]] s'en souvient à la fin. [[Yoʾav|Yōʾāv]] a tué [[ʾAvner|ʾAvnéř]] et ʿĂmāsāʾ, « *et il a mis le sang de la guerre en **shālōm*** » (*1 Rois* 2:5).
 

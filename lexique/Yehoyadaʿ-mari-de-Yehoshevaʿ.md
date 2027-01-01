@@ -34,7 +34,7 @@ Puis il conclut une **bəřīth** entre **YHWH**, le **mèlèkh** et le peuple. 
 
 Devenu adulte, [[Yoʾash|Yōʾāsh]] veut réparer la maison de **YHWH**. L'argent rentre, mais les travaux ne se font pas. Il convoque Yəhōyādāʿ et les autres **kohănīm** : « *Pourquoi ne réparez-vous pas ?* » (*2 Rois* 12:8 (12:7)).
 
-==Yəhōyādāʿ prend un coffre, perce un trou dans le couvercle et le place à côté de l'autel.== Chaque pièce apportée y tombe. Quand il est plein, on compte l'argent et on paie les charpentiers, les maçons et les tailleurs de pierre. *2 Chroniques* 24:8 place ce coffre dehors, à la porte.
+==Yəhōyādāʿ prend un coffre, perce un trou dans le couvercle et le place à côté de l'autel.== Chaque pièce apportée y tombe. Quand il est plein, on compte l'argent et on paie les charpentiers, les maçons et les tailleurs de pierre. Dans *2 Chroniques* 24:8, c'est le **mèlèkh** qui fait faire ce coffre, et on le place dehors, à la porte.
 
 ## Cent trente ans
 

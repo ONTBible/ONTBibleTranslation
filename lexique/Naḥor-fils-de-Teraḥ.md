@@ -33,7 +33,7 @@ Une ville nommée *Naḫur* a vraiment existé, dans la région de [[Ḥāřān]
 
 ## Voir aussi
 
-Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Hāřān]] ses frères, [[Milkāh]] son **ʾishshāh**. Son grand-père, du même nom : [[Naḥor-fils-de-Serug|Nāḥōř]].
+Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Hāřān]] ses frères, [[Milkāh]] sa **ʾishshāh**. Son grand-père, du même nom : [[Naḥor-fils-de-Serug|Nāḥōř]].
 
 ## Le même nom
 

@@ -20,7 +20,7 @@ Voilà le ==ḥèsèd== (*ḥèsèd* / חֶסֶד) : ==faire du bien à quelqu'u
 
 En hébreu, on ne dit pas surtout qu'on ressent du ḥèsèd. On dit qu'on le ==fait==, et qu'on le fait ==avec== quelqu'un. Il suppose un lien : la famille, l'amitié, l'hospitalité, un serment, une **bəřīth**.
 
-Celui qui en a reçu est censé en rendre. [[Raḥav|Řāḥāv]] a caché les deux envoyés sur son toit, et elle leur demande aussitôt de jurer : « *j'ai fait avec vous du ḥèsèd ; vous aussi, faites-en avec la maison de mon père* » (Josué 2:12).
+Celui qui en a reçu est censé en rendre. [[Raḥav|Řāḥāv]] a caché les deux envoyés sur son toit, et elle leur demande aussitôt de jurer : « *j'ai fait avec vous du ḥèsèd ; vous aussi, faites-en avec la maison de* [[Le-pere-de-Raḥav|mon père]] » (Josué 2:12).
 
 ## Pourquoi nos mots manquent
 

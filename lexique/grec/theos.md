@@ -13,7 +13,7 @@
 
 À [[Lustra]], un infirme vient de se lever et marche. La foule crie en lycaonien : « *Les* theoi, *devenus semblables à des hommes, sont descendus vers nous* » (*Actes* 14:11). Elle appelle [[Barnabas]] [[Zeus]], et [[Shaʾul-de-Tarsos|Shāʾūl]] [[Hermes-dieu-des-Grecs|Hermēs]].
 
-(*theos* / θεός) est le nom que les Grecs donnaient à leurs dieux. Il se dit au singulier, au pluriel, et même au féminin : [[Artemis|Artémis]] est appelée « *notre* theon » (*Actes* 19:37). On l'a donné aussi à des rois et à des empereurs. D'où vient le mot ? On ne le sait pas.
+(*theos* / θεός) est le nom que les Grecs donnaient à leurs dieux. Il se dit au singulier, au pluriel, et même au féminin : [[Artemis|Artemis]] est appelée « *notre* theon » (*Actes* 19:37). On l'a donné aussi à des rois et à des empereurs. D'où vient le mot ? On ne le sait pas.
 
 ### Sous le grec, ʾĔlohīm
 

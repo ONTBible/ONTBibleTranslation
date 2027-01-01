@@ -13,7 +13,7 @@
 
 ## Le grand-père du condamné
 
-Au désert, deux hommes se battent dans le camp. L'un d'eux, dont le père est de [[Mitsrayim|Mitsřayim]], prononce le **shém** de **YHWH**, son nom, et maudit. On l'amène à [[Mosheh|Moshèh]].
+Au désert, deux hommes se battent dans le camp. L'un d'eux, dont [[Le-pere-Mitsri-du-fils-de-Shelomit|le père]] est de [[Mitsrayim|Mitsřayim]], prononce le **shém** de **YHWH**, son nom, et maudit. On l'amène à [[Mosheh|Moshèh]].
 
 Le texte ne dit pas comment il s'appelle. Il nomme sa mère, [[Shelomit-fille-de-Divri|Shəlomīth]], « *fille de Divřī, de la tribu de [[Dan|Dān]]* » (*Lévitique* 24:11). Divřī n'est connu que par ce verset. Il sert à situer la famille, puisque le père du coupable n'a pas de tribu en [[Yisraʾel|YisřāʾÉl]].
 

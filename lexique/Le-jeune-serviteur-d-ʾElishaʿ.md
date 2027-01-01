@@ -14,7 +14,7 @@ Il regarde de nouveau : « *la montagne était pleine de chevaux et de chars de
 
 ## Est-ce Géḥăzī ?
 
-Le serviteur connu d'[[ʾElishaʿ|ʾĔlīshāʿ]] s'appelle [[Geḥazi|Géḥăzī]]. Un chapitre plus tôt, il a été frappé d'une maladie de peau et il est sorti de devant son maître (*2 Rois* 5:27). Celui-ci est donc peut-être un autre. Mais [[Geḥazi|Géḥăzī]] reparaît plus loin, et il parle avec le **mèlèkh** (*2 Rois* 8:4). On ne peut pas être sûr.
+Le serviteur connu d'[[ʾElishaʿ|ʾĔlīshāʿ]] s'appelle [[Geḥazi|Géḥăzī]]. Un chapitre plus tôt, il a été frappé d'une maladie de peau et il est sorti de devant son maître (*2 Rois* 5:27). Celui-ci est donc peut-être un autre. Mais [[Geḥazi|Géḥăzī]] reparaît plus loin, et il parle avec [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|le]] **mèlèkh** (*2 Rois* 8:4). On ne peut pas être sûr.
 
 ## Voir aussi
 

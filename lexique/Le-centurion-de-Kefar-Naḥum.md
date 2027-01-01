@@ -4,7 +4,7 @@
 
 Il est centurion : il commande une centaine de soldats. Il vit à [[Kefar-Naḥum|Kəfař-Naḥūm]], au bord du lac de [[Galil|Gālīl]]. Il n'est pas de [[Yisraʾel|YisřāʾÉl]], mais il a fait bâtir la synagogue de la ville (*Luc* 7:5). Aucun des deux récits ne dit son nom.
 
-Chez lui, quelqu'un est couché et va mourir. *Luc* 7:2 dit que c'est un serviteur, et que le centurion tient à lui. *Matthieu* 8:6 emploie un mot grec, *pais*, qui veut dire « enfant » ou « serviteur ». Il est paralysé et souffre beaucoup.
+Chez lui, [[Le-serviteur-du-centurion-de-Kefar-Naḥum|quelqu'un]] est couché et va mourir. *Luc* 7:2 dit que c'est un serviteur, et que le centurion tient à lui. *Matthieu* 8:6 emploie un mot grec, *pais*, qui veut dire « enfant » ou « serviteur ». Il est paralysé et souffre beaucoup.
 
 ## Deux façons de raconter
 

@@ -27,7 +27,7 @@ Pour entrer dans le pays quand on vient de l'orient, il faut le passer. [[Yehosh
 
 Le texte dit lui-même à quoi cela ressemble : **YHWH** a fait ici ==ce qu'il avait fait à la mer de [[Suf|Sūf]]== (*Josué* 4:23).
 
-D'autres le passeront. [[ʾÉliYYāhū]] frappe l'eau de son manteau, et elle s'ouvre (*2 Rois* 2:8). [[Naʿaman|Naʿămān]], un chef d'armée malade, y descend sept fois, et sa peau redevient ==celle d'un petit garçon== (*2 Rois* 5:14).
+D'autres le passeront. [[ʾÉliYYāhū]] frappe l'eau de son manteau, et elle s'ouvre (*2 Rois* 2:8). [[Naʿaman|Naʿămān]], un chef d'armée malade, y descend, s'y plonge sept fois, et sa peau redevient ==celle d'un petit garçon== (*2 Rois* 5:14).
 
 ## En grec
 

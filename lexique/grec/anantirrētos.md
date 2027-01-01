@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-La foule d'[[Efesos]] crie depuis deux heures. Le secrétaire de la ville la calme avec un argument simple. Tout le monde sait que la cité garde le temple d'[[Artemis|Artémis]] : « *ces choses étant* anantirrēta, *il faut que vous restiez calmes* » (*Actes* 19:36).
+La foule d'[[Efesos]] crie depuis deux heures. Le secrétaire de la ville la calme avec un argument simple. Tout le monde sait que la cité garde le temple d'[[Artemis|Artemis]] : « *ces choses étant* anantirrēta, *il faut que vous restiez calmes* » (*Actes* 19:36).
 
 (*anantirrētos* / ἀναντίρρητος) se démonte facilement : *an-*, « sans », *anti*, « contre », *rhētos*, « dit ». C'est ce contre quoi ==il n'y a rien à dire==. Le mot ne prouve pas que la chose est vraie. Il constate que personne, ici, ne la conteste. L'habile secrétaire s'appuie là-dessus pour renvoyer chacun chez soi.
 

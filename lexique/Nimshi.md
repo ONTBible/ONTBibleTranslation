@@ -19,7 +19,7 @@ Le plus souvent, pourtant, on saute le père et l'on dit « [[Yehuʾ|Yéhūʾ]]
 
 ## Reconnu de loin
 
-Un guetteur se tient sur la tour de [[Yizreʿeʾl|YizřəʿÈʾl]]. Il voit arriver une troupe et un char lancé à toute vitesse. Deux cavaliers envoyés à sa rencontre ne reviennent pas. Il crie : « *Il conduit comme [[Yehuʾ|Yéhūʾ]], fils de Nimshī, car il conduit comme un fou* » (*2 Rois* 9:20).
+[[Le-guetteur-de-Yizreʿeʾl|Un guetteur]] se tient sur la tour de [[Yizreʿeʾl|YizřəʿÈʾl]]. Il voit arriver une troupe et un char lancé à toute vitesse. Deux cavaliers envoyés à sa rencontre ne reviennent pas. Il annonce : « *La conduite est comme celle de [[Yehuʾ|Yéhūʾ]], fils de Nimshī, car il conduit comme un fou* » (*2 Rois* 9:20).
 
 La famille était donc assez connue pour qu'un simple soldat la nomme. De Nimshī lui-même, rien n'est raconté.
 

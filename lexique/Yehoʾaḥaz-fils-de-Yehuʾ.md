@@ -21,7 +21,7 @@ Pendant tout son règne, [[Ḥazaʾel|ḤăzāʾÉl]], **mèlèkh** d'[[ʾAram|�
 
 ## Un sauveur sans nom
 
-Au milieu de ce malheur, Yəhōʾāḥāz supplie **YHWH**, et **YHWH** l'écoute, « *car il vit l'oppression de [[Yisraʾel|YisřāʾÉl]]* » (*2 Rois* 13:4). Il donne au pays un sauveur. Les gens peuvent de nouveau habiter leurs tentes comme avant.
+Au milieu de ce malheur, Yəhōʾāḥāz supplie **YHWH**, et **YHWH** l'écoute, « *car il vit l'oppression de [[Yisraʾel|YisřāʾÉl]]* » (*2 Rois* 13:4). Il donne au pays [[Le-sauveur-donne-a-Yisraʾel|un sauveur]]. Les gens peuvent de nouveau habiter leurs tentes comme avant.
 
 Qui est ce sauveur ? Le verset ne le nomme pas. Il ajoute que rien ne change pour autant dans la conduite du peuple. Un poteau sacré, une [[ʾAsherah|ʾĂshéřāh]], reste debout à [[Shomron|Shoməřōn]] (*2 Rois* 13:6).
 

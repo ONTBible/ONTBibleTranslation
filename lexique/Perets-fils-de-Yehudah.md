@@ -13,9 +13,9 @@
 
 ## La main au fil rouge
 
-[[Tamar-belle-fille-de-Yehudah|Tāmāř]] attend des jumeaux. Leur père est [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], son beau-père. Pendant l'accouchement, l'un des deux sort une main. La sage-femme y noue un fil rouge : « *Celui-ci est sorti le premier* » (*Genèse* 38:28).
+[[Tamar-belle-fille-de-Yehudah|Tāmāř]] attend des jumeaux. Leur père est [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], son beau-père. Pendant l'accouchement, l'un des deux sort une main. [[L-accoucheuse-de-Tamar|La sage-femme]] y noue un fil rouge : « *Celui-ci est sorti le premier* » (*Genèse* 38:28).
 
-Mais l'enfant retire sa main, et c'est son frère qui sort. La sage-femme s'écrie : « *Quelle brèche tu t'es ouverte !* » (*Genèse* 38:29). ==On l'appelle donc Pèřèts, Brèche.== L'enfant au fil rouge arrive ensuite, et on le nomme [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
+Mais l'enfant retire sa main, et c'est son frère qui sort. La sage-femme s'écrie, ou peut-être [[Tamar-belle-fille-de-Yehudah|Tāmāř]], car l'hébreu dit seulement « elle » : « *Quelle brèche tu t'es ouverte !* » (*Genèse* 38:29). ==On l'appelle donc Pèřèts, Brèche.== L'enfant au fil rouge arrive ensuite, et on le nomme [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 
 Une naissance de jumeaux avait déjà été disputée dans la famille : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], le père de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], était né en tenant le talon de son frère.
 

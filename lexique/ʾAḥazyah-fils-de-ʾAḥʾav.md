@@ -28,7 +28,7 @@ Sur la route, un autre envoi les croise. Le **malʾākh** de **YHWH** fait lever
 
 Les messagers rentrent sans être allés jusqu'au bout. Le roi demande comment était l'homme. Ils disent : *ʾīsh baʿal séʿāř*, ==un homme « à poils »==, une ceinture de cuir aux reins. L'hébreu ne dit pas si c'est l'homme ou son manteau qui est velu ; la Septante a compris l'homme. Le roi, lui, a compris : « *C'est ʾÉliYYāh, le [[Tishbi|Tishbī]]* » (1:8).
 
-Il envoie un chef de cinquante pour le faire descendre de sa montagne ; le feu tombe des **shāmayim** (1:10). Un second ; le feu tombe encore (1:12). Le troisième ==s'agenouille== et demande que sa **nèfèsh** soit précieuse à ses yeux (1:13). [[ʾEliyyahu|ʾÉliYYāhū]] descend avec lui, et redit au roi, en face, ce qu'il avait dit sur la route (1:15-16).
+Il envoie [[Le-premier-chef-de-cinquante|un chef de cinquante]] pour le faire descendre de sa montagne ; le feu tombe des **shāmayim** (1:10). [[Le-deuxieme-chef-de-cinquante|Un second]] ; le feu tombe encore (1:12). [[Le-troisieme-chef-de-cinquante|Le troisième]] ==s'agenouille== et demande que sa **nèfèsh** soit précieuse à ses yeux (1:13). [[ʾEliyyahu|ʾÉliYYāhū]] descend avec lui, et redit au roi, en face, ce qu'il avait dit sur la route (1:15-16).
 
 ʾĂḥazYāh meurt ==selon le **dāvāř** de **YHWH**==. Il n'a pas de fils ; son frère [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] règne à sa place (*2 Rois* 1:17).
 

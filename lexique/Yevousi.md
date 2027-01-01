@@ -21,7 +21,7 @@ Un dictionnaire classe ce nom sous *būs* (*būs* / בּוּס), ==« piétiner
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] passe, et les Yəvūsī restent. Les fils de [[Yehudah|Yəhūdāh]] ne peuvent pas les chasser (*Josué* 15:63). Ceux de [[Binyamin|Binyāmin]] non plus (*Juges* 1:21). Le texte ajoute les deux fois : ils habitent là « *jusqu'à ce jour* ».
 
-Un soir, un voyageur arrive devant leurs murs. La nuit tombe, son serviteur veut s'arrêter. Lui refuse : c'est « *une ville d'étrangers* » (*Juges* 19:12).
+Un soir, un voyageur arrive devant leurs murs. La nuit tombe, [[Le-serviteur-du-Lewi|son serviteur]] veut s'arrêter. Lui refuse : c'est « *une ville d'étrangers* » (*Juges* 19:12).
 
 Puis [[Dawid|Dāwid]] vient, et prend la ville. Ses habitants l'avaient nargué : même des aveugles et des boiteux suffiraient à te repousser (*2 Samuel* 5:6-7).
 

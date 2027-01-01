@@ -37,7 +37,7 @@ Le jeu est donc voulu. Le texte rapproche deux mots étrangers l'un à l'autre, 
 
 ## Femme, épouse, chacune
 
-**ʾIshshāh** dit la femme, et l'épouse : *ʾishtō*, « son **ʾishshāh** ». Au pluriel, le mot change : *nāshīm*. Il sert aussi à dire « chacune » : au désert, on attache les tentures « **ʾishshāh** *à sa sœur* », l'une à l'autre (Exode 26:6).
+**ʾIshshāh** dit la femme, et l'épouse : *ʾishtō*, « sa **ʾishshāh** ». Au pluriel, le mot change : *nāshīm*. Il sert aussi à dire « chacune » : au désert, on attache les tentures « **ʾishshāh** *à sa sœur* », l'une à l'autre (Exode 26:6).
 
 En français, l'ONT écrit « *sa* **ʾishshāh** », « *ma* **ʾishshāh** », jamais « son » ni « mon », même devant la voyelle. L'oreille accroche un peu. Mais on n'oublie pas qui est là.
 

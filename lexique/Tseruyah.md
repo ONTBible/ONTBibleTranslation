@@ -16,9 +16,9 @@
 
 ## Une mère à la place du père
 
-D'ordinaire, un homme est présenté par son père. Les trois fils de Tsəřūyāh sont toujours présentés par leur mère : « [[Yoʾav|Yōʾāv]]*, fils de Tsəřūyāh* ». Leur père n'est nommé nulle part. On sait seulement qu'il avait une tombe à [[Beit-Leḥem|Béth Lèḥèm]], où [[ʿAsahʾel|ʿĂsāhʾÉl]] a été enterré (*2 Samuel* 2:32).
+D'ordinaire, un homme est présenté par son père. Les trois fils de Tsəřūyāh sont toujours présentés par leur mère : « [[Yoʾav|Yōʾāv]]*, fils de Tsəřūyāh* ». [[Le-pere-de-Yoʾav|Leur père]] n'est nommé nulle part. On sait seulement qu'il avait une tombe à [[Beit-Leḥem|Béth Lèḥèm]], où [[ʿAsahʾel|ʿĂsāhʾÉl]] a été enterré (*2 Samuel* 2:32).
 
-La raison est peut-être dans la famille : Tsəřūyāh est comptée comme la sœur de [[Dawid|Dāwid]] (*1 Chroniques* 2:16). Ses fils sont donc les neveux du **mèlèkh**. Un autre verset complique les choses. Il dit que sa sœur [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]] est « *fille de [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]* », et non de [[Yishai|Yishay]] (*2 Samuel* 17:25). Les deux femmes étaient peut-être nées d'un premier mariage de leur mère, mais le texte ne l'explique pas.
+La raison est peut-être dans la famille : Tsəřūyāh est comptée comme la sœur de [[Dawid|Dāwid]] (*1 Chroniques* 2:16). Ses fils sont donc les neveux du **mèlèkh**. Un autre verset complique les choses. Il dit que sa sœur [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]] est « *fille de [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]* », et non de [[Yishai|Yishay]] (*2 Samuel* 17:25). Les deux femmes étaient peut-être nées d'un premier mariage de [[La-mere-de-Dawid|leur mère]], mais le texte ne l'explique pas.
 
 ## Trois soldats
 

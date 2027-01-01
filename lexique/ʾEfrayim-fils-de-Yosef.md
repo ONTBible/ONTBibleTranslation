@@ -24,9 +24,9 @@ Et il les dote : « *c'est par toi que [[Yisraʾel|YisřāʾÉl]] dotera, en di
 
 ## Un père en deuil
 
-Le texte le suit au-delà de cette scène. [[Yosef-fils-de-Yaʿaqov|Yōséf]] voit encore ==les fils de la troisième génération== d'ʾÈfřayim (Genèse 50:23). Et les Chroniques gardent de lui un deuil. Des fils d'ʾÈfřayim descendent prendre le bétail des hommes de [[Gat|Gath]], et ceux-ci les tuent. « *Et ʾÈfřayim leur père fut en deuil des jours nombreux, et ses frères vinrent pour le* **nāḥam**er » (*wa-yāvoʾū ʾèḥāw lə-naḥămō* / וַיָּבֹאוּ אֶחָיו לְנַחֲמוֹ), 1 Chroniques 7:22.
+Le texte le suit au-delà de cette scène. [[Yosef-fils-de-Yaʿaqov|Yōséf]] voit encore ==les fils de la troisième génération== d'ʾÈfřayim (Genèse 50:23). Et les Chroniques gardent de lui un deuil. Des hommes de [[Gat|Gath]] tuent des fils d'ʾÈfřayim : les uns étaient descendus prendre le bétail des autres, et la phrase ne dit pas lesquels. « *Et ʾÈfřayim leur père fut en deuil des jours nombreux, et ses frères vinrent pour le* **nāḥam**er » (*wa-yāvoʾū ʾèḥāw lə-naḥămō* / וַיָּבֹאוּ אֶחָיו לְנַחֲמוֹ), 1 Chroniques 7:22.
 
-Puis il va vers sa femme, un fils naît, et il le nomme [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], « *car c'est dans le* **řaʿ** *que sa maison était* » (*kī və-řāʿāh hāyəthāh bə-véthō* / כִּי בְרָעָה הָיְתָה בְּבֵיתוֹ), 1 Chroniques 7:23. ==Celui qui avait été nommé du fruit nomme son fils du malheur.== Et sa fille, [[Sheʾerah|Shèʾĕřāh]], bâtit les deux [[Bet-Ḥoron|Béth-Ḥōřōn]], celle d'en bas et celle d'en haut (1 Chroniques 7:24).
+Puis il va vers [[La-femme-d-ʾEfrayim|sa femme]], un fils naît, et il le nomme [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], « *car c'est dans le* **řaʿ** *que sa maison était* » (*kī və-řāʿāh hāyəthāh bə-véthō* / כִּי בְרָעָה הָיְתָה בְּבֵיתוֹ), 1 Chroniques 7:23. ==Celui qui avait été nommé du fruit nomme son fils du malheur.== Et [[Sheʾerah|Shèʾĕřāh]], sa fille ou celle de [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], bâtit les deux [[Bet-Ḥoron|Béth-Ḥōřōn]], celle d'en bas et celle d'en haut (1 Chroniques 7:24).
 
 ## Voir aussi
 

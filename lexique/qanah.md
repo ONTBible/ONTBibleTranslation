@@ -21,7 +21,7 @@ Que dit-elle au juste ? J'ai acquis un homme. Ou bien : j'ai fait un homme. ==On
 
 ## Le *qonéh* du ciel et de la terre
 
-[[Malki-tsedeq|Malkī-Tsèdèq]] bénit [[ʾAvram|ʾAvřām]] « *par **ʾÉl ʿÈlyōn**,* qonéh *des **shāmayim** et de l'* **ʾèřèts** » (*Genèse* 14:19).
+[[Malki-tsedeq|Malkī-Tsèdèq]] bénit [[ʾAvram|ʾAvřām]] « *par **ʾÉl ʿÈlyōn**,* qonéh *des **shāmayim** et de* l'**ʾèřèts** » (*Genèse* 14:19).
 
 Faut-il lire « celui qui possède », ou « celui qui a fait » ? Les savants en discutent depuis longtemps.
 

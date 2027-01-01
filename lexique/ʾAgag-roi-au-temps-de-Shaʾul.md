@@ -26,7 +26,7 @@
 
 [[Shemuʾel|ShəmūʾÉl]] fait approcher ʾĂgāg. Le mot qui décrit sa démarche est rare : on comprend « d'un air joyeux », ou bien « enchaîné ». ʾĂgāg dit : « *Vraiment, l'amertume de la mort s'est éloignée* » (*1 Samuel* 15:32). Se croit-il sauvé, ou est-il prêt à mourir ? Le texte ne tranche pas.
 
-[[Shemuʾel|ShəmūʾÉl]] lui répond : « *Comme ton épée a privé des femmes de leurs enfants, ta mère sera privée d'enfant parmi les femmes* » (*1 Samuel* 15:33). Et il le met en pièces devant **YHWH**.
+[[Shemuʾel|ShəmūʾÉl]] lui répond : « *Comme ton épée a privé des femmes de leurs enfants,* [[La-mere-d-ʾAgag|ta mère]] *sera privée d'enfant parmi les femmes* » (*1 Samuel* 15:33). Et il le met en pièces devant **YHWH**.
 
 ## Le surnom de Hāmān
 

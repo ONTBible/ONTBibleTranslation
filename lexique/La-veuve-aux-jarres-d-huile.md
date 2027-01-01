@@ -2,7 +2,7 @@
 
 ## Deux enfants contre une dette
 
-Son mari faisait partie du groupe des **nəvīʾīm**, ces hommes qui portent la parole de **YHWH**. Il est mort. Elle crie vers [[ʾElishaʿ|ʾĔlīshāʿ]] : « *Le créancier est venu prendre mes deux enfants pour en faire ses esclaves* » (*2 Rois* 4:1). Le texte ne donne ni son nom, ni celui de son mari.
+[[Le-mari-mort-de-la-veuve-aux-jarres|Son mari]] faisait partie du groupe des **nəvīʾīm**, ces hommes qui portent la parole de **YHWH**. Il est mort. Elle crie vers [[ʾElishaʿ|ʾĔlīshāʿ]] : « [[Le-creancier-de-la-veuve-aux-jarres|Le créancier]] *est venu prendre mes deux enfants pour en faire ses esclaves* » (*2 Rois* 4:1). Le texte ne donne ni son nom, ni celui de son mari.
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] lui demande ce qu'elle a chez elle. « *Ta servante n'a rien du tout dans la maison, sauf un pot d'huile* » (*2 Rois* 4:2).
 

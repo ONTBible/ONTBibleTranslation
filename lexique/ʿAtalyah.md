@@ -22,7 +22,7 @@ On la donne pour femme à [[Yoram-fils-de-Yehoshafat|Yōřām]], fils de [[Yehos
 
 Puis [[Yéhūʾ]] frappe son fils. Le verset tient en trois verbes : ==elle vit que son fils était mort, elle se leva, et elle fit périr toute la semence de la **mamlākhāh**==. Ses propres petits-fils.
 
-Un seul échappe. [[Yehoshevaʿ|Yəhōshèvaʿ]], sœur du roi mort, ==vole l'enfant [[Yōʾāsh]]== parmi les fils qu'on met à mort, et le cache avec sa nourrice dans la chambre des lits. Six ans, il grandit caché dans la maison de **YHWH**, pendant qu'ʿĂthalYāh ==règne sur le pays==.
+Un seul échappe. [[Yehoshevaʿ|Yəhōshèvaʿ]], sœur du roi mort, ==vole l'enfant [[Yōʾāsh]]== parmi les fils qu'on met à mort, et le cache avec [[La-nourrice-de-Yoʾash|sa nourrice]] dans la chambre des lits. Six ans, il grandit caché dans la maison de **YHWH**, pendant qu'ʿĂthalYāh ==règne sur le pays==.
 
 Le texte ne lui donne pas ce qu'il donne à chaque roi : ni l'âge à l'avènement, ni la durée annoncée, ni le jugement, ni la tombe. ==Son règne n'a pas de cadre.== Il est seulement ce qui se passe pendant qu'un enfant grandit.
 

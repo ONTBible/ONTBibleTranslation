@@ -2,9 +2,9 @@
 
 ## Une nuit, dans une maison sans témoin
 
-Elle est prostituée, comme [[La-mere-de-l-enfant-vivant|la femme]] avec qui elle partage la maison. Elles ont accouché à trois jours d'écart, seules toutes les deux. Le texte ne donne pas son nom.
+Elle est prostituée, comme [[La-mere-de-l-enfant-vivant|la femme]] avec qui elle partage la maison. Elles ont accouché, l'une au troisième jour après l'autre, seules toutes les deux. Le texte ne donne pas son nom.
 
-Son fils meurt une nuit. D'après l'accusation, « *elle s'était couchée sur lui* » (*1 Rois* 3:19). Un accident, dans le sommeil. Elle se serait levée au milieu de la nuit, aurait pris l'enfant de l'autre et laissé le sien, mort, à sa place.
+[[L-enfant-mort-dans-la-nuit|Son fils]] meurt une nuit. D'après l'accusation, « *elle s'était couchée sur lui* » (*1 Rois* 3:19). Un accident, dans le sommeil. Elle se serait levée au milieu de la nuit, aurait pris [[L-enfant-vivant-que-deux-femmes-reclament|l'enfant de l'autre]] et laissé le sien, mort, à sa place.
 
 Devant le roi, les deux femmes répètent la même phrase en l'inversant : « *Mon fils, c'est le vivant, et ton fils, c'est le mort* » (*1 Rois* 3:22).
 

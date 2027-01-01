@@ -9,7 +9,7 @@
 
 ## Dix hommes à la porte
 
-Le matin, dans la ville de [[Beit-Leḥem|Béth Lèḥèm]]. [[Boʿaz]] monte à la porte et s'assoit. Un parent passe : « *détourne-toi, assieds-toi ici* ». Puis il prend dix hommes parmi les anciens : « *asseyez-vous ici* » (*Ruth* 4:1-2). Il s'agit d'un champ et d'une veuve. ==L'affaire se règle là, devant tout le monde==, dans le passage par où l'on entre et sort.
+Le matin, dans la ville de [[Beit-Leḥem|Béth Lèḥèm]]. [[Boʿaz]] monte à la porte et s'assoit. [[Le-goʾel-qui-renonce|Un parent]] passe : « *détourne-toi, assieds-toi ici* ». Puis il prend dix hommes parmi les anciens : « *asseyez-vous ici* » (*Ruth* 4:1-2). Il s'agit d'un champ et d'une veuve. ==L'affaire se règle là, devant tout le monde==, dans le passage par où l'on entre et sort.
 
 C'est à la porte que se rend le **mishpāt** (*mishpāt* / מִשְׁפָּט) : la décision qui tranche une affaire et remet chacun à sa place. La *Tōřāh* veut des **shofətīm** « *dans toutes tes portes* » (*Deutéronome* 16:18). Et [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] crie : « *établissez le **mishpāt** à la porte* » (*Amos* 5:15).
 
@@ -17,7 +17,7 @@ C'est à la porte que se rend le **mishpāt** (*mishpāt* / מִשְׁפָּט) 
 
 Notre mot « justice » est une idée qu'on discute. Le **mishpāt**, lui, ==se rend==, dans une affaire précise, par quelqu'un qui a regardé.
 
-Deux femmes se disputent un enfant devant le roi [[Shelomoh|Shəlomoh]]. Il écoute, il éprouve, il dit : « *donnez-lui l'enfant vivant, c'est elle sa mère* ». Et le récit conclut : « *tout [[Yisraʾel|YisřāʾÉl]] entendit le **mishpāt** que le roi avait rendu* » (*1 Rois* 3:27-28). Le **mishpāt**, c'est cette phrase-là.
+Deux femmes se disputent [[L-enfant-vivant-que-deux-femmes-reclament|un enfant]] devant le roi [[Shelomoh|Shəlomoh]]. Il écoute, il éprouve, il dit : « *donnez-lui l'enfant vivant, c'est elle sa mère* ». Et le récit conclut : « *tout [[Yisraʾel|YisřāʾÉl]] entendit le **mishpāt** que le roi avait rendu* » (*1 Rois* 3:27-28). Le **mishpāt**, c'est cette phrase-là.
 
 De là, le mot s'étend, et il faut le savoir en lisant :
 

@@ -32,7 +32,7 @@ Un autel de **YHWH** se trouvait déjà sur cette montagne, ==et il avait été 
 
 À l'heure où monte la *minḥāh* du soir, il parle. Le feu de **YHWH** tombe, et dévore l'**ʿolāh**, le bois, ==les pierres, la poussière==, et lèche l'eau de la rigole. Le peuple tombe face contre terre : « *YHWH hūʾ hā-ʾĔlohīm* — ==**YHWH**, c'est lui l'**ʾĔlohīm**== ! » Deux fois.
 
-Puis [[ʾEliyyahu|ʾÉliYYāhū]] remonte au sommet. Il se courbe vers la terre, le visage entre les genoux, et envoie son serviteur regarder ==du côté de la mer==. Sept fois. À la septième, un petit nuage monte de la mer, ==grand comme la paume d'une main==. La pluie vient.
+Puis [[ʾEliyyahu|ʾÉliYYāhū]] remonte au sommet. Il se courbe vers la terre, le visage entre les genoux, et envoie [[Le-serviteur-d-ʾEliyyahu|son serviteur]] regarder ==du côté de la mer==. Sept fois. À la septième, un petit nuage monte de la mer, ==grand comme la paume d'une main==. La pluie vient.
 
 [[ʾĔlīshāʿ]] s'y tient ensuite. C'est au Kařmèl que la femme de [[Shunem|Shūném]] vient le chercher quand son fils est mort (*2 Rois* 4:25).
 

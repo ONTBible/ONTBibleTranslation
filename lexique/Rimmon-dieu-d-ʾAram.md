@@ -18,7 +18,7 @@ On l'entend encore dans le nom de [[Tavrimmon|Tavřimmon]], père d'un roi de [[
 
 [[Naʿaman|Naʿămān]] commande l'armée d'[[ʾAram|ʾĂřām]]. [[ʾElishaʿ|ʾĔlīshāʿ]] vient de le guérir de sa maladie de peau. Il ne veut plus offrir de sacrifices qu'à **YHWH**.
 
-Mais il va rentrer chez lui, et il pense à une chose. Son roi se prosterne dans la maison de Řimmōn, et il s'appuie sur le bras de [[Naʿaman|Naʿămān]]. Quand le roi se courbe, [[Naʿaman|Naʿămān]] doit se courber aussi. « *Que* **YHWH** *pardonne à ton serviteur dans cette affaire* » (*2 Rois* 5:18).
+Mais il va rentrer chez lui, et il pense à une chose. [[Le-roi-d-ʾAram-maitre-de-Naʿaman|Son roi]] se prosterne dans la maison de Řimmōn, et il s'appuie sur le bras de [[Naʿaman|Naʿămān]]. Quand le roi se courbe, [[Naʿaman|Naʿămān]] doit se courber aussi. « *Que* **YHWH** *pardonne à ton serviteur dans cette affaire* » (*2 Rois* 5:18).
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] répond seulement : « *Va en* **shālōm** » (5:19). Il ne dit ni oui ni non.
 

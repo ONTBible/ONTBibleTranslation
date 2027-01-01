@@ -13,7 +13,7 @@
 
 ## Il héberge un héritier
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh**, est mort au combat. Son petit-fils [[Mefivoshet|Məfīvoshèth]] était alors un enfant de cinq ans. Sa nourrice l'a laissé tomber en s'enfuyant, et il ne marche plus.
+[[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh**, est mort au combat. Son petit-fils [[Mefivoshet|Məfīvoshèth]] était alors un enfant de cinq ans. [[La-nourrice-de-Mefivoshet|Sa nourrice]] s'est enfuie avec lui, il est tombé, et il est resté boiteux.
 
 Quand [[Dawid|Dāwid]] demande où il est, [[Tsivaʾ|Tsīvāʾ]] répond : « *Le voici dans la maison de Mākhīř, fils d'[[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl]], à [[Lo-Devar|Lō Dəvāř]]* » (*2 Samuel* 9:4). Mākhīř abritait donc chez lui un descendant du **mèlèkh** déchu. [[Dawid|Dāwid]] le fait venir, non pour le tuer, mais pour l'asseoir à sa table.
 

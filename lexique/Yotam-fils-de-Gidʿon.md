@@ -13,7 +13,7 @@
 
 ## Celui qui s'est caché
 
-[[Gidʿon|Gidʿōn]], qu'on appelle aussi [[Gidʿon|Yəřubbaʿal]], laisse soixante-dix fils. Il en a un autre, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], né d'une femme de [[Shekhem|Shəkhèm]]. Celui-ci veut régner seul. Il paie des hommes sans scrupule, va à [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] et tue ses frères sur une même pierre. ==Yōthām, le plus jeune, en réchappe parce qu'il s'est caché== (*Juges* 9:5).
+[[Gidʿon|Gidʿōn]], qu'on appelle aussi [[Gidʿon|Yəřubbaʿal]], laisse soixante-dix fils. Il en a un autre, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], né d'[[La-concubine-de-Gidʿon|une femme]] de [[Shekhem|Shəkhèm]]. Celui-ci veut régner seul. Il paie des hommes sans scrupule, va à [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] et tue ses frères sur une même pierre. ==Yōthām, le plus jeune, en réchappe parce qu'il s'est caché== (*Juges* 9:5).
 
 ## Les arbres cherchent un roi
 

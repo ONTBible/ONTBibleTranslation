@@ -24,7 +24,7 @@ Puis il se tourne vers [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] lui-même, et 
 
 [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] répond en disant d'où il vient : ==je ne suis pas **nāvīʾ**, ni fils de **nāvīʾ** ; je suis bouvier, et je pince les figues des sycomores== (7:14). ==Et **YHWH** m'a pris de derrière le troupeau==, et **YHWH** m'a dit : va, prophétise à mon peuple [[Yisraʾel|YisřāʾÉl]] (7:15). Le verbe est **lāqaḥ**, la saisie qui ne se négocie pas. *2 Samuel* 7:8 dit presque la même chose de [[Dāwid]] : ==pris de derrière les brebis==, avec le même verbe.
 
-Puis il lui rend ses propres mots : ==toi, tu dis : ne prophétise pas contre [[Yisraʾel|YisřāʾÉl]]== (7:16). Et vient la parole pour ʾĂmatsYāh. Elle tombe sur tout ce qu'il a : sa **ʾishshāh**, ses fils et ses filles, son **ʾădāmāh** partagée au cordeau ; ==et toi, tu mourras sur une **ʾădāmāh** impure==. [[Yisraʾel|YisřāʾÉl]] ira en exil loin de son **ʾădāmāh** (7:17).
+Puis il lui rend ses propres mots : ==toi, tu dis : ne prophétise pas contre [[Yisraʾel|YisřāʾÉl]]== (7:16). Et vient la parole pour ʾĂmatsYāh. Elle tombe sur tout ce qu'il a : [[La-femme-d-ʾAmatsyah-kohen-de-Bet-ʾEl|sa]] **ʾishshāh**, ses fils et ses filles, son **ʾădāmāh** partagée au cordeau ; ==et toi, tu mourras sur une **ʾădāmāh** impure==. [[Yisraʾel|YisřāʾÉl]] ira en exil loin de son **ʾădāmāh** (7:17).
 
 Le texte s'arrête là. ==On ne sait pas ce que devient ʾĂmatsYāh.==
 

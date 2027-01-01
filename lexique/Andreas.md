@@ -13,7 +13,7 @@
 
 ## « Venez voir »
 
-Andreas est d'abord un disciple de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui immerge les gens dans l'eau. Un jour, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] voit passer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et dit : « *Voici l'agneau de Dieu* » (*Jean* 1:36). Andreas et un autre disciple se mettent à suivre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+Andreas est d'abord un disciple de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui immerge les gens dans l'eau. Un jour, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] voit passer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et dit : « *Voici l'agneau* d'**ʾĔlohīm** » (*Jean* 1:36). Andreas et [[Le-disciple-venu-avec-ʾAndreas|un autre disciple]] se mettent à suivre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 Il se retourne : « *Que cherchez-vous ?* » Ils demandent où il habite. « *Venez et vous verrez.* » Ils restent chez lui ce jour-là. C'était vers la dixième heure, au milieu de l'après-midi.
 

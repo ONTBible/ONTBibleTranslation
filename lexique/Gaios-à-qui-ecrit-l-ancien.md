@@ -13,7 +13,7 @@
 
 ## Il ouvre sa porte
 
-Un homme qui signe seulement « *l'ancien* » écrit une courte lettre « *à Gaios le bien-aimé, que j'aime en vérité* » (*3 Jean* 1:1). Il lui souhaite d'aller bien.
+[[L-ancien-qui-ecrit-a-Gaios|Un homme]] qui signe seulement « *l'ancien* » écrit une courte lettre « *à Gaios le bien-aimé, que j'aime en vérité* » (*3 Jean* 1:1). Il lui souhaite d'aller bien.
 
 Des frères sont passés chez Gaios. Il les a reçus, alors qu'ils étaient pour lui des étrangers, et ils l'ont raconté ensuite devant l'assemblée. L'ancien lui demande de continuer et de les aider pour la suite du voyage (*3 Jean* 1:5-6). Rien ne permet de savoir si c'est l'un des autres Gaios, comme [[Gaios-hôte-de-Shaʾul|celui qui logeait Shāʾūl]].
 

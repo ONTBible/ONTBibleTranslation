@@ -2,7 +2,7 @@
 
 ## Un père monte à Kana
 
-Il est au service du roi, dit le grec. Ce roi est sans doute [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], qui gouverne le [[Galil|Gālīl]]. Il habite [[Kefar-Naḥum|Kəfař-Naḥūm]], au bord du lac, et son fils y est en train de mourir. Il apprend que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est à Kana, dans les hauteurs. Il laisse l'enfant et va le chercher lui-même (*Jean* 4:47). Son nom n'est pas donné.
+Il est au service du roi, dit le grec. Ce roi est sans doute [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], qui gouverne le [[Galil|Gālīl]]. [[Le-fils-de-l-officier-du-roi|Son fils]] est en train de mourir à [[Kefar-Naḥum|Kəfař-Naḥūm]], au bord du lac. Il apprend que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est à Kana, dans les hauteurs. Il laisse l'enfant et va le chercher lui-même (*Jean* 4:47). Son nom n'est pas donné.
 
 ## Il insiste
 
@@ -14,7 +14,7 @@ Il ne discute pas. Il redit ce qui presse : « *Seigneur, descends avant que mo
 
 « *Va, ton fils vit* » (*Jean* 4:50). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne descend pas. L'homme n'a rien vu, et rien à rapporter. Il s'appuie sur cette parole et se met en route.
 
-En chemin, ses serviteurs viennent à sa rencontre : l'enfant vit. Il demande à quelle heure il est allé mieux. « *Hier, à la septième heure, la fièvre l'a quitté* » (*Jean* 4:52). C'est vers une heure de l'après-midi. ==C'est l'heure où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui avait parlé.==
+En chemin, ses serviteurs viennent à sa rencontre : l'enfant vit. Il demande à quelle heure il est allé mieux. « *Hier, à la septième heure, la fièvre l'a quitté* » (*Jean* 4:52). ==C'est l'heure où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui avait parlé.==
 
 Alors il s'appuie sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui et toute sa maison (*Jean* 4:53). *Jean* compte cette guérison comme le deuxième signe fait en [[Galil|Gālīl]]. Le premier avait eu lieu à Kana aussi : l'eau changée en vin.
 

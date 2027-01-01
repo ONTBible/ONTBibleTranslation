@@ -28,7 +28,7 @@ Les [[Pelishtim|Pəlishtīm]] viennent camper à Shūném. En face, [[Shaʾul-fi
 
 Une femme riche de Shūném fait bâtir une petite chambre sur son toit pour [[ʾElishaʿ|ʾĔlīshāʿ]] (*2 Rois* 4:8-10). Un fils lui naît. Un jour, l'enfant meurt sur ses genoux.
 
-Elle fait seller une ânesse et va trouver l'homme d'**ʾĔlohīm** au [[Karmel|Kařmèl]]. ==Il y a vingt-quatre kilomètres environ, d'un bord à l'autre de la plaine.== [[ʾElishaʿ|ʾĔlīshāʿ]] la voit venir de loin : « *Voici cette Shūnammīth* » (*2 Rois* 4:25). Il vient jusqu'à l'enfant, et l'enfant rouvre les yeux (*2 Rois* 4:35).
+Elle selle une ânesse et va trouver l'homme d'**ʾĔlohīm** au [[Karmel|Kařmèl]]. ==Il y a vingt-quatre kilomètres environ, d'un bord à l'autre de la plaine.== [[ʾElishaʿ|ʾĔlīshāʿ]] la voit venir de loin : « *Voici cette Shūnammīth* » (*2 Rois* 4:25). Il vient jusqu'à l'enfant, et l'enfant rouvre les yeux (*2 Rois* 4:35).
 
 ## Voir aussi
 

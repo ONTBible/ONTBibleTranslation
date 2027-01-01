@@ -24,7 +24,7 @@ C'est encore ==nommer à une charge==. Les anciens viennent trouver [[Shemuʾel|
 
 ## Au Jardin
 
-**YHWH** **ʾĔlohīm** plante un jardin, « *et il y mit l'* **ʾādām** *qu'il avait façonné* » (*Genèse* 2:8). L'homme n'a pas poussé là. ==On l'y a mis.==
+**YHWH** **ʾĔlohīm** plante un jardin, « *et il y mit* l'**ʾādām** *qu'il avait façonné* » (*Genèse* 2:8). L'homme n'a pas poussé là. ==On l'y a mis.==
 
 Au chapitre 4, [[Qayin]] a tué et il a peur. **YHWH** « *mit à* [[Qayin]] *un signe* », pour que personne ne le frappe (4:15). La même main, le même verbe.
 

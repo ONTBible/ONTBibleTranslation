@@ -17,7 +17,7 @@ Taʿnakh est sur une butte, au bord de la grande plaine de [[Yizreʿeʾl|Yizřə
 
 ## Un roi battu, une ville qui reste
 
-Le **mèlèkh** de Taʿnakh est dans la liste des trente et un rois vaincus par [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 12:21-24). La ville va à la tribu de [[Menashsheh|Mənashshèh]]. Mais [[Menashsheh|Mənashshèh]] n'arrive pas à en chasser les gens : « *le* [[Kenaʿani|Kənaʿănī]] *continua d'habiter dans ce pays* » (*Josué* 17:12). Plus tard, on les met à la corvée (*Juges* 1:27-28).
+[[Le-roi-de-Taʿnakh|Le mèlèkh de Taʿnakh]] est dans la liste des trente et un rois vaincus par [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 12:21-24). La ville va à la tribu de [[Menashsheh|Mənashshèh]]. Mais [[Menashsheh|Mənashshèh]] n'arrive pas à en chasser les gens : « *le* [[Kenaʿani|Kənaʿănī]] *continua d'habiter dans ce pays* » (*Josué* 17:12). Plus tard, on les met à la corvée (*Juges* 1:27-28).
 
 ## Le chant de Dəvōřāh
 

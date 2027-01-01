@@ -25,7 +25,7 @@ Il sert aussi pour les étoffes. Le manteau du grand **kohén** est **kālīl** 
 Trois textes parlent d'une beauté **kālīl**, et les trois finissent mal.
 
 - [[Yerushalayim|Yəřūshālayim]] a eu un **shém** parmi les **gōyim** pour sa beauté, « *car elle était* **kālīl** » (Ézéchiel 16:14). La suite du chapitre raconte sa chute.
-- [[Tsor|Tsoř]], le grand port, se vante d'être d'une beauté sans défaut (Ézéchiel 27:3), et l'on chante une complainte sur son roi avec le même mot (Ézéchiel 28:12).
+- [[Tsor|Tsoř]], le grand port, se vante d'être d'une beauté sans défaut (Ézéchiel 27:3), et l'on chante une complainte sur [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|son roi]] avec le même mot (Ézéchiel 28:12).
 - Puis [[Yerushalayim|Yəřūshālayim]] est en ruine. Les passants sifflent et demandent : « *est-ce là la ville qu'on disait* **kālīl** *de beauté ?* » (Lamentations 2:15).
 
 ## La ville qui monte en fumée

@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Yōřām* / יוֹרָם) — la forme brève de [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (יְהוֹרָם). En tête, *Yəhō-*, la forme que prend **YHWH** au début des noms ; puis *řūm* (רוּם), ==être élevé== : ==**YHWH** est élevé==. Le texte hébreu le nomme des deux façons, parfois à quelques versets d'écart : treize fois *Yōřām*, treize fois [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]. ==C'est un seul nom==, et un seul homme.
+(*Yōřām* / יוֹרָם) — la forme brève de *Yəhōřām* (יְהוֹרָם). En tête, *Yəhō-*, la forme que prend **YHWH** au début des noms ; puis *řūm* (רוּם), ==être élevé== : ==**YHWH** est élevé==. Le texte hébreu le nomme des deux façons, parfois à quelques versets d'écart : treize fois *Yōřām*, treize fois *Yəhōřām*. ==C'est un seul nom==, et un seul homme.
 
 ## Deux rois en même temps
 
-Il est roi de [[YisřāʾÉl]], à [[Shomron|Shoməřōn]] : fils d'[[ʾAḥʾāv]], frère d'[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], à qui il succède parce que celui-ci n'a pas de fils (*2 Rois* 1:17). Il règne douze ans. Et ==pendant ce temps, un autre [[Yoram-fils-de-Yehoshafat|Yōřām]] règne à [[Yerushalayim|Yəřūshālayim]]== : [[Yoram-fils-de-Yehoshafat|Yōřām]], roi de [[Yehudah|Yəhūdāh]], marié à une fille de la maison d'[[ʾAḥʾav|ʾAḥʾāv]]. Le texte les nomme ==dans le même verset== : la cinquième année de Yōřām fils d'[[ʾAḥʾav|ʾAḥʾāv]], roi de [[Yisraʾel|YisřāʾÉl]], [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] fils de [[Yehoshafat|Yəhōshāfāt]] devient roi de [[Yehudah|Yəhūdāh]] (*2 Rois* 8:16). Le lecteur n'a que les pères pour les tenir séparés.
+Il est roi de [[YisřāʾÉl]], à [[Shomron|Shoməřōn]] : fils d'[[ʾAḥʾāv]], frère d'[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], à qui il succède parce que celui-ci n'a pas de fils (*2 Rois* 1:17). Il règne douze ans. Et ==pendant ce temps, un autre [[Yoram-fils-de-Yehoshafat|Yōřām]] règne à [[Yerushalayim|Yəřūshālayim]]== : [[Yoram-fils-de-Yehoshafat|Yōřām]], roi de [[Yehudah|Yəhūdāh]], marié à une fille de la maison d'[[ʾAḥʾav|ʾAḥʾāv]]. Le texte les nomme ==dans le même verset== : la cinquième année de Yōřām fils d'[[ʾAḥʾav|ʾAḥʾāv]], roi de [[Yisraʾel|YisřāʾÉl]], [[Yoram-fils-de-Yehoshafat|Yəhōřām]] fils de [[Yehoshafat|Yəhōshāfāt]] devient roi de [[Yehudah|Yəhūdāh]] (*2 Rois* 8:16). Le lecteur n'a que les pères pour les tenir séparés.
 
 ## Le roi de Shoməřōn
 
@@ -29,7 +29,7 @@ Il tourne bride en criant à [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]] : *trah
 
 ## Une pierre qui le nomme peut-être
 
-À [[Dan|Dān]], on a trouvé en 1993 et 1994 les morceaux d'une stèle en araméen. Un roi s'y vante d'avoir tué un roi de [[Yisraʾel|YisřāʾÉl]], « *…řam, fils de…* », et un roi de la maison de [[Dāwid]]. Le début du premier nom et celui du père sont perdus. Beaucoup complètent : « [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]*, fils d'[[ʾAḥʾav|ʾAḥʾāv]]* ». Si c'est juste, la stèle dit autre chose que *2 Rois* : sur la stèle, c'est le roi d'[[ʾAram|ʾĂřām]] qui l'a tué ; dans *2 Rois*, c'est [[Yehuʾ|Yéhūʾ]].
+À [[Dan|Dān]], on a trouvé en 1993 et 1994 les morceaux d'une stèle en araméen. Un roi s'y vante d'avoir tué un roi de [[Yisraʾel|YisřāʾÉl]], « *…řam, fils de…* », et un roi de la maison de [[Dāwid]]. Le début du premier nom et celui du père sont perdus. Beaucoup complètent : « *Yəhōřām, fils d'[[ʾAḥʾav|ʾAḥʾāv]]* ». Si c'est juste, la stèle dit autre chose que *2 Rois* : sur la stèle, c'est le roi d'[[ʾAram|ʾĂřām]] qui l'a tué ; dans *2 Rois*, c'est [[Yehuʾ|Yéhūʾ]].
 
 ## Voir aussi
 

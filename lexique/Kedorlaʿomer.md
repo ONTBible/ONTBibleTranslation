@@ -26,7 +26,7 @@ En repartant, il emmène [[Lōt]]. C'est ce détail, et rien d'autre, qui fait e
 
 Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
 
-Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
+Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et [[Le-roi-de-Belaʿ|le roi]] de [[Bèlaʿ]].
 
 Les villes qu'il dominait : [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]] et [[Bèlaʿ]].
 

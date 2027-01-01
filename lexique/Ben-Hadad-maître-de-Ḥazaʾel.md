@@ -16,7 +16,7 @@
 
 Bèn-Hădad rassemble toute son armée et encercle [[Shomron|Shoməřōn]] (*2 Rois* 6:24). La faim devient si grande qu'une tête d'âne se vend quatre-vingts pièces d'argent.
 
-Une nuit, ses soldats croient entendre des chars et des chevaux. Ils pensent qu'une armée étrangère arrive et s'enfuient, en laissant leurs tentes, leurs ânes et leurs vivres (*2 Rois* 7:6-7). La ville est sauvée.
+Un soir, ses soldats croient entendre des chars et des chevaux. Ils pensent qu'une armée étrangère arrive et s'enfuient, en laissant leurs tentes, leurs ânes et leurs vivres (*2 Rois* 7:6-7). La ville est sauvée.
 
 ## « Vivrai-je ? »
 

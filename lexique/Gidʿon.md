@@ -36,7 +36,7 @@ Son armée est réduite de trente-deux mille hommes à trois cents, pour que [[Y
 
 Quand on lui offre de régner, lui et ses fils après lui, il refuse en trois temps : « je ne gouvernerai pas sur vous, et mon fils ne gouvernera pas sur vous : **YHWH** gouvernera sur vous » (*Juges* 8:23). Puis il se fait un éphod de l'or du butin, et ==cela devient un piège pour sa maison==. Le corpus tient les deux ensemble, sans les accorder.
 
-Et au fils qu'il a d'une concubine de [[Shekhem|Shəkhèm]], ==il donne pour **shém** [[ʾĂvīmèlèkh]]== — mon père est **mèlèkh**. L'homme qui a refusé de régner nomme ainsi son fils, et ce fils voudra régner. Le texte pose les deux choses à huit versets d'écart, et n'en dit rien.
+Et au fils qu'il a d'[[La-concubine-de-Gidʿon|une concubine]] de [[Shekhem|Shəkhèm]], ==il donne pour **shém** [[ʾĂvīmèlèkh]]== — mon père est **mèlèkh**. L'homme qui a refusé de régner nomme ainsi son fils, et ce fils voudra régner. Le texte pose les deux choses à huit versets d'écart, et n'en dit rien.
 
 ## En grec
 

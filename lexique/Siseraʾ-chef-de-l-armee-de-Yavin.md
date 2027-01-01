@@ -37,7 +37,7 @@ Elle le couvre. Il demande un peu d'eau, elle lui donne du lait. Il lui dit de s
 
 ## Une mère à la fenêtre
 
-Le chant finit loin de là, dans une autre maison. La mère de Sīsəřāʾ regarde par la fenêtre, derrière le treillis : « *Pourquoi son char tarde-t-il à venir ?* » (*Juges* 5:28).
+Le chant finit loin de là, dans une autre maison. [[La-mere-de-Siseraʾ|La mère de Sīsəřāʾ]] regarde par la fenêtre, derrière le treillis : « *Pourquoi son char tarde-t-il à venir ?* » (*Juges* 5:28).
 
 Les dames qui l'entourent la rassurent, et elle se le répète. Ils partagent le butin, une fille ou deux par homme, et de belles étoffes de couleur pour Sīsəřāʾ. Celui qui écoute le chant sait déjà qu'il est mort.
 
