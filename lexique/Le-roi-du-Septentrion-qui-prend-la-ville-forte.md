@@ -4,7 +4,7 @@
 
 Au bord du [[Ḥiddeqel|Ḥiddèqèl]], un envoyé que le texte ne nomme pas annonce à [[Daniyyeʾl|DāniyyÉʾl]] les guerres de deux royaumes. [[Le-roi-du-Midi-de-la-grande-foule|Le roi du Midi]] a gagné une bataille. Celui du Septentrion revient avec une armée plus grande. Il dresse un remblai et prend « *une ville fortifiée* » (*Daniel* 11:15). « *Il fera ce qu'il voudra, et personne ne tiendra devant lui* » (*Daniel* 11:16). Il se tient dans l'**ʾèřèts** de la splendeur : sans doute [[Yehudah|Yəhūdāh]].
 
-Il donne [[La-fille-donnee-pour-detruire|une fille]] à l'autre roi, mais son projet échoue (*Daniel* 11:17). Il se tourne vers les îles et en prend beaucoup, jusqu'à ce qu'[[Le-qatsin-qui-fait-cesser-l-outrage|un *qātsīn*]] l'arrête (*Daniel* 11:18). Il se tourne enfin vers les forteresses de son pays : « *Il trébuchera, il tombera, et on ne le trouvera plus* » (*Daniel* 11:19).
+Il donne [[La-fille-donnee-pour-detruire|une fille]] à l'autre roi, mais son projet échoue (*Daniel* 11:17). Il se tourne vers les îles et en prend beaucoup, jusqu'à ce qu'[[Le-qatsin-qui-fait-cesser-l-outrage|un qātsīn]] l'arrête (*Daniel* 11:18). Il se tourne enfin vers les forteresses de son pays : « *Il trébuchera, il tombera, et on ne le trouvera plus* » (*Daniel* 11:19).
 
 ## Qui est-ce ?
 

@@ -4,9 +4,9 @@
 
 Dans une histoire que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte à ses disciples, un [[L-intendant-habile|intendant]] renvoyé convoque ceux qui ont une dette envers [[Le-riche-a-l-intendant|son maître]]. Celui-ci vient après [[Le-debiteur-d-huile|celui qui doit de l'huile]].
 
-« *Et toi, combien dois-tu ?* — *Cent* kors *de blé.* » L'intendant lui dit : « *Prends ton papier et écris quatre-vingts* » (*Luc* 16:7).
+« *Et toi, combien dois-tu ?* — *Cent* koř *de blé.* » L'intendant lui dit : « *Prends ton papier et écris quatre-vingts* » (*Luc* 16:7).
 
-Le mot grec (*korous* / κόρους) reprend le nom d'une mesure hébraïque, le *koř*. Il vaut dix fois le *bath* de l'huile (*Ézéchiel* 45:14). Selon la taille qu'on donne au *bath*, cent *kors* font entre 22 000 et 36 000 litres de grain. On lui en retire un cinquième, quand l'autre a gagné la moitié. L'histoire ne dit pas pourquoi.
+Le mot grec (*korous* / κόρους) reprend le nom d'une mesure hébraïque, le *koř*. Il vaut dix fois le *bath* de l'huile (*Ézéchiel* 45:14). Selon la taille qu'on donne au *bath*, cent *koř* font entre 22 000 et 36 000 litres de grain. On lui en retire un cinquième, quand l'autre a gagné la moitié. L'histoire ne dit pas pourquoi.
 
 L'intendant appelle tous les débiteurs, un par un (*Luc* 16:5). L'histoire ne montre que ces deux-là.
 
