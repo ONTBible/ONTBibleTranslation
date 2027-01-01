@@ -1,0 +1,1654 @@
+{
+ "oeuvre": "Rouleaux bibliques du désert de Juda",
+ "attribution": "Transcription de Martin G. Abegg, Jr., James E. Bowley et Edward M. Cook, éditée par Jarod Jacobs, Martijn Naaijer et Dirk Roorda (ETCBC/dss), CC BY-NC 4.0. Les restitutions des éditeurs modernes ont été retirées.",
+ "licence": "CC BY-NC 4.0",
+ "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "depot_amont": "https://github.com/ETCBC/dss/tree/10eef762bdad862305947e17e8c34b29c0a86604/tf/2.0.10",
+ "sha256": {
+  "otype": "4f313ee84bb61c9a3adb1fa15acddac781807b7fa59df9d02fb38014174e069a",
+  "oslots": "582165e4f8450677d457816b78225a2d35ad1617e9e97fb98abd9d70ebfd3818",
+  "scroll": "e39d8d38b3f616a4054af682c6191ce1b9acd977f3369fb8f567b6182dbeaf2a",
+  "fragment": "5d1a3177113f4623cb7960af4a589c3a7f375d611f24660d20ff6f74af570bae",
+  "line": "41c82b80c5230491dc4081e266c7c2ebe01ce3ecfb12c696f3eda82ac1c39f0b",
+  "book": "8f075ca9c34167260a911c6bc33fe09088a6cb6abfa19fe50592df58a546d773",
+  "chapter": "4b25d3fef227f30b85ba203f10145e0ae072be7547fed6282c64aeddfc78b4f8",
+  "verse": "d8ad61f1cb0690792b31115c24105d240a4fc5fb0cbea719c1d7a8adc4eab251",
+  "after": "8032b08c993a20ce3516c7a9058a26db452c008aaa096506a60243cfd94c705e",
+  "glyph": "b6dc988801e7145791db68c3004c0c39f30544c97bf3a473a3e18ab96e8d2b92",
+  "type": "0df955242141dc68f2cf161e7abacf2758adad072196019d38990e23712e7a49",
+  "rec": "6ff8311ff809584081f9dd66c5570e353a552b16583bcb30a6c245b5e6fcf335",
+  "rem": "921e78e2dca9607254675b432faca8e44742e7aec571267c8ce9c4cb2326cdf9",
+  "cor": "fd1f6897a43b242b5ca75823cadb8adfd9a74bff92aaec0a4412dd3c7a11b2d7",
+  "unc": "cc7a591edc46c0b38c3aa279fb23051cf2701bccee46cd1f451f0e0cccbb952e",
+  "vac": "f193cf146850d34030e6c12e19f7b6f8cf3f96eb586214532f554ed7c92555f9"
+ },
+ "manuscrits": {
+  "2Q29": {
+   "livres": [
+    "Num"
+   ],
+   "versets": 3
+  },
+  "4Q249j": {
+   "livres": [
+    "Lev"
+   ],
+   "versets": 3
+  },
+  "4Q483": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 4
+  },
+  "1Q1": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 15
+  },
+  "1Q2": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 17
+  },
+  "1Q3": {
+   "livres": [
+    "Lev",
+    "Num"
+   ],
+   "versets": 28
+  },
+  "1Q4": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 35
+  },
+  "1Q5": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 78
+  },
+  "1Q6": {
+   "livres": [
+    "Judg"
+   ],
+   "versets": 20
+  },
+  "1Q7": {
+   "livres": [
+    "1Sam",
+    "2Sam"
+   ],
+   "versets": 15
+  },
+  "1Qisaa": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 1290
+  },
+  "1Q8": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 461
+  },
+  "1Q9": {
+   "livres": [
+    "Ezek"
+   ],
+   "versets": 3
+  },
+  "1Q10": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 31
+  },
+  "1Q11": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 7
+  },
+  "1Q12": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 10
+  },
+  "1Q13": {
+   "livres": [
+    "Deut",
+    "Exod"
+   ],
+   "versets": 36
+  },
+  "1Q71": {
+   "livres": [
+    "Dan"
+   ],
+   "versets": 13
+  },
+  "1Q72": {
+   "livres": [
+    "Dan"
+   ],
+   "versets": 9
+  },
+  "2Q1": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 6
+  },
+  "2Q2": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 39
+  },
+  "2Q3": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 19
+  },
+  "2Q4": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 2
+  },
+  "2Q5": {
+   "livres": [
+    "Lev"
+   ],
+   "versets": 7
+  },
+  "2Q6": {
+   "livres": [
+    "Num"
+   ],
+   "versets": 8
+  },
+  "2Q7": {
+   "livres": [
+    "Num"
+   ],
+   "versets": 5
+  },
+  "2Q8": {
+   "livres": [
+    "Num"
+   ],
+   "versets": 1
+  },
+  "2Q9": {
+   "livres": [
+    "Num"
+   ],
+   "versets": 2
+  },
+  "2Q10": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 3
+  },
+  "2Q11": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 3
+  },
+  "2Q12": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 5
+  },
+  "2Q13": {
+   "livres": [
+    "Jer"
+   ],
+   "versets": 45
+  },
+  "2Q14": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 11
+  },
+  "2Q15": {
+   "livres": [
+    "Job"
+   ],
+   "versets": 3
+  },
+  "2Q16": {
+   "livres": [
+    "Ruth"
+   ],
+   "versets": 21
+  },
+  "2Q17": {
+   "livres": [
+    "Ruth"
+   ],
+   "versets": 6
+  },
+  "3Q1": {
+   "livres": [
+    "Ezek"
+   ],
+   "versets": 2
+  },
+  "3Q2": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 2
+  },
+  "3Q3": {
+   "livres": [
+    "Lam"
+   ],
+   "versets": 7
+  },
+  "4Q1": {
+   "livres": [
+    "Gen",
+    "Exod"
+   ],
+   "versets": 181
+  },
+  "4Q2": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 45
+  },
+  "4Q3": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 17
+  },
+  "4Q4": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 10
+  },
+  "4Q5": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 44
+  },
+  "4Q6": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 15
+  },
+  "4Q7": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 21
+  },
+  "4Q8a": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 3
+  },
+  "4Q8b": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 2
+  },
+  "4Q8c": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 2
+  },
+  "4Q8d": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 1
+  },
+  "4Q9": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 50
+  },
+  "4Q10": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 11
+  },
+  "4Q11": {
+   "livres": [
+    "Gen",
+    "Exod"
+   ],
+   "versets": 175
+  },
+  "4Q12": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 8
+  },
+  "4Q12a": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 1
+  },
+  "4Q13": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 55
+  },
+  "4Q14": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 149
+  },
+  "4Q15": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 3
+  },
+  "4Q16": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 3
+  },
+  "4Q17": {
+   "livres": [
+    "Exod",
+    "Lev"
+   ],
+   "versets": 48
+  },
+  "4Q18": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 7
+  },
+  "4Q19": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 4
+  },
+  "4Q20": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 3
+  },
+  "4Q21": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 2
+  },
+  "4Q22": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 424
+  },
+  "4Q23": {
+   "livres": [
+    "Lev",
+    "Num"
+   ],
+   "versets": 253
+  },
+  "4Q24": {
+   "livres": [
+    "Lev"
+   ],
+   "versets": 115
+  },
+  "4Q25": {
+   "livres": [
+    "Lev"
+   ],
+   "versets": 28
+  },
+  "4Q26": {
+   "livres": [
+    "Lev"
+   ],
+   "versets": 22
+  },
+  "4Q26a": {
+   "livres": [
+    "Lev"
+   ],
+   "versets": 38
+  },
+  "4Q26b": {
+   "livres": [
+    "Lev"
+   ],
+   "versets": 7
+  },
+  "4Q26c": {
+   "livres": [
+    "Lev"
+   ],
+   "versets": 12
+  },
+  "4Q27": {
+   "livres": [
+    "Num"
+   ],
+   "versets": 326
+  },
+  "4Q28": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 9
+  },
+  "4Q29": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 35
+  },
+  "4Q30": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 117
+  },
+  "4Q31": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 28
+  },
+  "4Q32": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 23
+  },
+  "4Q33": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 94
+  },
+  "4Q34": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 36
+  },
+  "4Q35": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 65
+  },
+  "4Q36": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 31
+  },
+  "4Q37": {
+   "livres": [
+    "Deut",
+    "Exod"
+   ],
+   "versets": 62
+  },
+  "4Q38": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 20
+  },
+  "4Q38a": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 40
+  },
+  "4Q38b": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 3
+  },
+  "4Q38c": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 5
+  },
+  "4Q38d": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 3
+  },
+  "4Q39": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 16
+  },
+  "4Q40": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 12
+  },
+  "4Q41": {
+   "livres": [
+    "Deut",
+    "Exod"
+   ],
+   "versets": 40
+  },
+  "4Q42": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 30
+  },
+  "4Q43": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 8
+  },
+  "4Q44": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 9
+  },
+  "4Q45": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 83
+  },
+  "4Q46": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 2
+  },
+  "4Q47": {
+   "livres": [
+    "Josh"
+   ],
+   "versets": 40
+  },
+  "4Q48": {
+   "livres": [
+    "Josh"
+   ],
+   "versets": 17
+  },
+  "4Q49": {
+   "livres": [
+    "Judg"
+   ],
+   "versets": 8
+  },
+  "4Q50": {
+   "livres": [
+    "Judg"
+   ],
+   "versets": 15
+  },
+  "4Q51": {
+   "livres": [
+    "1Sam",
+    "2Sam"
+   ],
+   "versets": 595
+  },
+  "4Q52": {
+   "livres": [
+    "1Sam"
+   ],
+   "versets": 68
+  },
+  "4Q53": {
+   "livres": [
+    "1Sam",
+    "2Sam"
+   ],
+   "versets": 43
+  },
+  "4Q54": {
+   "livres": [
+    "1Kgs"
+   ],
+   "versets": 31
+  },
+  "4Q55": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 87
+  },
+  "4Q56": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 219
+  },
+  "4Q57": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 200
+  },
+  "4Q58": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 81
+  },
+  "4Q59": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 66
+  },
+  "4Q60": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 85
+  },
+  "4Q61": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 24
+  },
+  "4Q62": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 8
+  },
+  "4Q62a": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 6
+  },
+  "4Q63": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 6
+  },
+  "4Q64": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 12
+  },
+  "4Q65": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 6
+  },
+  "4Q66": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 8
+  },
+  "4Q67": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 2
+  },
+  "4Q68": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 7
+  },
+  "4Q69": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 3
+  },
+  "4Q69a": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 4
+  },
+  "4Q69b": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 1
+  },
+  "4Q70": {
+   "livres": [
+    "Jer"
+   ],
+   "versets": 128
+  },
+  "4Q71": {
+   "livres": [
+    "Jer"
+   ],
+   "versets": 12
+  },
+  "4Q72": {
+   "livres": [
+    "Jer"
+   ],
+   "versets": 113
+  },
+  "4Q72a": {
+   "livres": [
+    "Jer"
+   ],
+   "versets": 9
+  },
+  "4Q72b": {
+   "livres": [
+    "Jer"
+   ],
+   "versets": 3
+  },
+  "4Q73": {
+   "livres": [
+    "Ezek"
+   ],
+   "versets": 40
+  },
+  "4Q74": {
+   "livres": [
+    "Ezek"
+   ],
+   "versets": 12
+  },
+  "4Q75": {
+   "livres": [
+    "Ezek"
+   ],
+   "versets": 2
+  },
+  "4Q76": {
+   "livres": [
+    "Zech",
+    "Mal",
+    "Jonah"
+   ],
+   "versets": 47
+  },
+  "4Q77": {
+   "livres": [
+    "Zeph",
+    "Hag"
+   ],
+   "versets": 12
+  },
+  "4Q78": {
+   "livres": [
+    "Hos",
+    "Joel",
+    "Amos",
+    "Zeph",
+    "Mal"
+   ],
+   "versets": 114
+  },
+  "4Q79": {
+   "livres": [
+    "Hos"
+   ],
+   "versets": 9
+  },
+  "4Q80": {
+   "livres": [
+    "Hag",
+    "Zech"
+   ],
+   "versets": 47
+  },
+  "4Q81": {
+   "livres": [
+    "Jonah",
+    "Mic"
+   ],
+   "versets": 12
+  },
+  "4Q82": {
+   "livres": [
+    "Hos",
+    "Joel",
+    "Amos",
+    "Obad",
+    "Jonah",
+    "Mic",
+    "Nah",
+    "Hab",
+    "Zeph",
+    "Zech"
+   ],
+   "versets": 270
+  },
+  "4Q83": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 110
+  },
+  "4Q84": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 102
+  },
+  "4Q85": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 90
+  },
+  "4Q86": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 29
+  },
+  "4Q87": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 80
+  },
+  "4Q88": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 44
+  },
+  "4Q89": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 21
+  },
+  "4Q90": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 12
+  },
+  "4Q91": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 18
+  },
+  "4Q92": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 12
+  },
+  "4Q93": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 5
+  },
+  "4Q94": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 17
+  },
+  "4Q95": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 9
+  },
+  "4Q96": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 10
+  },
+  "4Q97": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 6
+  },
+  "4Q98": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 30
+  },
+  "4Q98a": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 12
+  },
+  "4Q98b": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 7
+  },
+  "4Q98c": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 3
+  },
+  "4Q98d": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 1
+  },
+  "4Q98e": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 1
+  },
+  "4Q98f": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 5
+  },
+  "4Q98g": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 8
+  },
+  "4Q99": {
+   "livres": [
+    "Job"
+   ],
+   "versets": 46
+  },
+  "4Q100": {
+   "livres": [
+    "Job"
+   ],
+   "versets": 9
+  },
+  "4Q101": {
+   "livres": [
+    "Job"
+   ],
+   "versets": 14
+  },
+  "4Q102": {
+   "livres": [
+    "Prov"
+   ],
+   "versets": 8
+  },
+  "4Q103": {
+   "livres": [
+    "Prov"
+   ],
+   "versets": 36
+  },
+  "4Q103a": {
+   "livres": [
+    "Prov"
+   ],
+   "versets": 5
+  },
+  "4Q104": {
+   "livres": [
+    "Ruth"
+   ],
+   "versets": 11
+  },
+  "4Q105": {
+   "livres": [
+    "Ruth"
+   ],
+   "versets": 10
+  },
+  "4Q106": {
+   "livres": [
+    "Song"
+   ],
+   "versets": 23
+  },
+  "4Q107": {
+   "livres": [
+    "Song"
+   ],
+   "versets": 26
+  },
+  "4Q108": {
+   "livres": [
+    "Song"
+   ],
+   "versets": 2
+  },
+  "4Q109": {
+   "livres": [
+    "Eccl"
+   ],
+   "versets": 25
+  },
+  "4Q110": {
+   "livres": [
+    "Eccl"
+   ],
+   "versets": 9
+  },
+  "4Q111": {
+   "livres": [
+    "Lam"
+   ],
+   "versets": 19
+  },
+  "4Q112": {
+   "livres": [
+    "Dan"
+   ],
+   "versets": 73
+  },
+  "4Q113": {
+   "livres": [
+    "Dan"
+   ],
+   "versets": 50
+  },
+  "4Q114": {
+   "livres": [
+    "Dan"
+   ],
+   "versets": 24
+  },
+  "4Q115": {
+   "livres": [
+    "Dan"
+   ],
+   "versets": 25
+  },
+  "4Q116": {
+   "livres": [
+    "Dan"
+   ],
+   "versets": 6
+  },
+  "4Q117": {
+   "livres": [
+    "Ezra"
+   ],
+   "versets": 15
+  },
+  "4Q118": {
+   "livres": [
+    "2Chr"
+   ],
+   "versets": 4
+  },
+  "4Q128": {
+   "livres": [
+    "Deut",
+    "Exod"
+   ],
+   "versets": 62
+  },
+  "4Q129": {
+   "livres": [
+    "Deut",
+    "Exod"
+   ],
+   "versets": 40
+  },
+  "4Q130": {
+   "livres": [
+    "Exod",
+    "Deut"
+   ],
+   "versets": 30
+  },
+  "4Q131": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 6
+  },
+  "4Q132": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 7
+  },
+  "4Q133": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 6
+  },
+  "4Q134": {
+   "livres": [
+    "Deut",
+    "Exod"
+   ],
+   "versets": 23
+  },
+  "4Q135": {
+   "livres": [
+    "Deut",
+    "Exod"
+   ],
+   "versets": 20
+  },
+  "4Q136": {
+   "livres": [
+    "Deut",
+    "Exod"
+   ],
+   "versets": 24
+  },
+  "4Q137": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 31
+  },
+  "4Q138": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 23
+  },
+  "4Q139": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 15
+  },
+  "4Q140": {
+   "livres": [
+    "Exod",
+    "Deut"
+   ],
+   "versets": 22
+  },
+  "4Q141": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 9
+  },
+  "4Q142": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 12
+  },
+  "4Q143": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 7
+  },
+  "4Q144": {
+   "livres": [
+    "Deut",
+    "Exod"
+   ],
+   "versets": 12
+  },
+  "4Q145": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 10
+  },
+  "4Q146": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 3
+  },
+  "4Q149": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 5
+  },
+  "4Q150": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 9
+  },
+  "4Q151": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 16
+  },
+  "4Q152": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 3
+  },
+  "4Q153": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 2
+  },
+  "4Q154": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 4
+  },
+  "4Q155": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 6
+  },
+  "4Q576": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 4
+  },
+  "5Q1": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 27
+  },
+  "5Q2": {
+   "livres": [
+    "1Kgs"
+   ],
+   "versets": 14
+  },
+  "5Q3": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 3
+  },
+  "5Q4": {
+   "livres": [
+    "Amos"
+   ],
+   "versets": 4
+  },
+  "5Q5": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 17
+  },
+  "5Q6": {
+   "livres": [
+    "Lam"
+   ],
+   "versets": 30
+  },
+  "5Q7": {
+   "livres": [
+    "Lam"
+   ],
+   "versets": 4
+  },
+  "6Q1": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 9
+  },
+  "6Q2": {
+   "livres": [
+    "Lev"
+   ],
+   "versets": 2
+  },
+  "6Q3": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 1
+  },
+  "6Q4": {
+   "livres": [
+    "1Kgs",
+    "2Kgs"
+   ],
+   "versets": 26
+  },
+  "6Q5": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 2
+  },
+  "6Q6": {
+   "livres": [
+    "Song"
+   ],
+   "versets": 7
+  },
+  "6Q7": {
+   "livres": [
+    "Dan"
+   ],
+   "versets": 18
+  },
+  "8Q1": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 14
+  },
+  "8Q2": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 14
+  },
+  "8Q3": {
+   "livres": [
+    "Exod",
+    "Deut"
+   ],
+   "versets": 76
+  },
+  "8Q4": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 31
+  },
+  "11Q1": {
+   "livres": [
+    "Lev"
+   ],
+   "versets": 123
+  },
+  "11Q2": {
+   "livres": [
+    "Lev"
+   ],
+   "versets": 16
+  },
+  "11Q3": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 5
+  },
+  "11Q4": {
+   "livres": [
+    "Ezek"
+   ],
+   "versets": 19
+  },
+  "11Q5": {
+   "livres": [
+    "Ps",
+    "2Sam"
+   ],
+   "versets": 415
+  },
+  "11Q6": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 20
+  },
+  "11Q7": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 64
+  },
+  "11Q8": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 60
+  },
+  "11Q9": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 3
+  },
+  "Xq1": {
+   "livres": [
+    "Exod",
+    "Deut"
+   ],
+   "versets": 27
+  },
+  "Xq2": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 21
+  },
+  "Xq3": {
+   "livres": [
+    "Deut",
+    "Exod"
+   ],
+   "versets": 27
+  },
+  "Mur1": {
+   "livres": [
+    "Gen",
+    "Exod",
+    "Num"
+   ],
+   "versets": 32
+  },
+  "Mur2": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 8
+  },
+  "Mur3": {
+   "livres": [
+    "Isa"
+   ],
+   "versets": 9
+  },
+  "Mur4": {
+   "livres": [
+    "Exod",
+    "Deut"
+   ],
+   "versets": 31
+  },
+  "Mur88": {
+   "livres": [
+    "Joel",
+    "Amos",
+    "Obad",
+    "Jonah",
+    "Mic",
+    "Nah",
+    "Hab",
+    "Zeph",
+    "Hag",
+    "Zech"
+   ],
+   "versets": 415
+  },
+  "Murx": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 6
+  },
+  "Sdeir1": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 24
+  },
+  "5-6hev1a": {
+   "livres": [
+    "Num"
+   ],
+   "versets": 5
+  },
+  "5-6hev1b": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 137
+  },
+  "Xhev-se2": {
+   "livres": [
+    "Num"
+   ],
+   "versets": 14
+  },
+  "Xhev-se3": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 7
+  },
+  "Xhev-se5": {
+   "livres": [
+    "Exod",
+    "Deut"
+   ],
+   "versets": 31
+  },
+  "34Se1": {
+   "livres": [
+    "Exod"
+   ],
+   "versets": 15
+  },
+  "34Se2": {
+   "livres": [
+    "Num"
+   ],
+   "versets": 2
+  },
+  "Mas1": {
+   "livres": [
+    "Gen"
+   ],
+   "versets": 5
+  },
+  "Mas1a": {
+   "livres": [
+    "Lev"
+   ],
+   "versets": 7
+  },
+  "Mas1b": {
+   "livres": [
+    "Lev"
+   ],
+   "versets": 68
+  },
+  "Mas1c": {
+   "livres": [
+    "Deut"
+   ],
+   "versets": 15
+  },
+  "Mas1d": {
+   "livres": [
+    "Ezek"
+   ],
+   "versets": 56
+  },
+  "Mas1e": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 62
+  },
+  "Mas1f": {
+   "livres": [
+    "Ps"
+   ],
+   "versets": 8
+  },
+  "Arugleviticus": {
+   "livres": [
+    "Lev"
+   ],
+   "versets": 10
+  },
+  "Xjoshua": {
+   "livres": [
+    "Josh"
+   ],
+   "versets": 6
+  },
+  "Xjudges": {
+   "livres": [
+    "Judg"
+   ],
+   "versets": 10
+  }
+ }
+}

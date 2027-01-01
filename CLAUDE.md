@@ -4184,8 +4184,8 @@ pour chaque verset où quelque chose se joue :
 
 Elle donne la page du codex de Leningrad, en blanc sur noir, l'adresse de la page
 du codex d'Alep quand il l'a gardée, et tout ce que les rouleaux du désert de Juda
-portent de ce verset, avec ==les blancs du scribe== et ==les lettres qui ne sont que
-restituées==. Pour *Ésaïe*, elle ajoute la colonne du grand rouleau de Qumrân. Les
+portent de ce verset, avec ==les blancs du scribe==, ses ajouts, ses ratures, et ==ce
+qui est perdu==. Pour *Ésaïe*, elle ajoute la colonne du grand rouleau de Qumrân. Les
 images vivent dans `~/ONTBible/manuscrits/`, hors du dépôt (`sources/README.md`).
 
 Pour le grec, elle donne lettre à lettre les papyrus et les grands codex jusqu'au
