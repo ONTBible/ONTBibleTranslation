@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 2. Empreinte de la section : `23c4596b0f16c88a`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 2. Empreinte de la section : `c0f243d3a9c30de9`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Les éditions anciennes, recopiées** (`editions/`). Le Sinopensis (023, VIe siècle) vient de
 l'édition d'Omont, 1900, dans le domaine public. Omont imprime le texte deux fois : ligne
