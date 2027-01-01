@@ -329,7 +329,7 @@ def write() -> None:
     TRANSCRIPTIONS.mkdir(parents=True, exist_ok=True)
     for stale in TRANSCRIPTIONS.glob("*.jsonl"):
         stale.unlink()
-    written, silent, refused = {}, [], []
+    written, silent, withdrawn, refused = {}, [], [], []
     birmingham = birmingham_files()
     editions = json.loads((EDITIONS / "catalog.json").read_text("utf-8"))
     for manuscript in catalogue():
@@ -358,13 +358,14 @@ def write() -> None:
             if completed:
                 found.sort(key=lambda row: (BOOKS.index(row["ref"].split(".")[0]), *((row["c"], row["v"]) if row["ref"].split(".")[0] in completed else (0, 0))))
         if not found:
-            silent.append(name)
+            (silent if manuscript["orig"] else withdrawn).append(name)
             continue
+        date = manuscript["orig"] or editions.get(name, {}).get("date", "")
         rows = [json.dumps(row, ensure_ascii=False, separators=(",", ":")) for row in named + found]
         (TRANSCRIPTIONS / f"{name}.jsonl").write_text("\n".join(rows) + "\n", "utf-8")
         written[name] = {
-            "intf": manuscript["docID"], "nom": GREAT_CODICES.get(name), "date": manuscript["orig"],
-            "siecle": century(manuscript["orig"]), "livres": books_of(found),
+            "intf": manuscript["docID"], "nom": GREAT_CODICES.get(name), "date": date,
+            "siecle": century(date), "livres": books_of(found),
             "igntp": [book for book in transcribed if book not in from_munster],
             "versets": sum("t" in row for row in found), "omis": sum("omis" in row for row in found),
         }
@@ -378,8 +379,10 @@ def write() -> None:
         ),
         "licence": "CC BY 4.0", "url": LICENCE, "depot_amont": SERVICE + "transcript/get/", "depot_igntp": BIRMINGHAM + "igntp/transcriptions.html",
         "manuscrits": written, "sans_transcription": silent,
+        # L'INTF garde un numéro sans date quand il l'a retiré : le morceau porte maintenant le numéro d'un autre manuscrit.
+        "numeros_retires": withdrawn,
     }, ensure_ascii=False, indent=1) + "\n", "utf-8")
-    print(f"{len(written)} manuscrits, {sum(entry['versets'] for entry in written.values())} versets ; {len(silent)} sans transcription ; sans licence : {refused}")
+    print(f"{len(written)} manuscrits, {sum(entry['versets'] for entry in written.values())} versets ; {len(silent)} sans transcription ; {len(withdrawn)} numéros retirés ; sans licence : {refused}")
 
 
 if __name__ == "__main__":

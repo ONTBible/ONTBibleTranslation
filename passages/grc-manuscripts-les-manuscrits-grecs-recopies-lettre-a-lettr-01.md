@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 1. Empreinte de la section : `6a56dc8446f7af46`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 1. Empreinte de la section : `c296a4235a695701`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Décision de l'auteur du 1er janvier 2027. Ce dossier porte le texte de tous les papyrus
 et codex à majuscules de la *Berit Hadashah* que l'INTF, à Münster, a transcrits, et

@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 8. Empreinte de la section : `6a56dc8446f7af46`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 8. Empreinte de la section : `c296a4235a695701`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - le texte est coupé ==en stiques== : une ligne par membre de phrase. Sa dernière page dit pourquoi : « une lecture facile à saisir » ;
 - une main plus tardive a repassé toutes les lettres à l'encre et ajouté esprits, accents et points. Les accents ne

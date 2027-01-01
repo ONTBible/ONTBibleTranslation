@@ -1,0 +1,29 @@
+# Manuscrit 0185, ligne par ligne, d'après Carl Wessely, Griechische und koptische Texte theologischen Inhalts, IV, Leipzig, 1914, n° 235.
+# Le numéro est celui de la ligne du manuscrit, telle que l'édition la donne ; a est la colonne de gauche, b celle de droite.
+# Le sigma s'écrit toujours σ. Le scribe ne sépare pas les mots : cette lecture non plus.
+# @59  numéro du verset, imprimé par l'éditeur dans la marge
+# [ου]  lettres que l'éditeur restitue
+# {α}  lettre incertaine
+# barre : mot abrégé
+# page 1, 1Co 2:5 à 1Co 2:9
+a01 @5 [ενσ]οφιαα̅ν̅ω̅ν̅
+a02 [αλλε]νδυναμειθ̅υ̅
+a03 @6 [σο]φιανδελαλου
+a04 [μεν]εντοιστελει
+a05 [οισσο]φιανδεου
+a06 [τουαιων]οστ[ου]
+b01 @9 ουσ[ου]κηκουσε
+b02 καιε[πικα]ρδιαν
+b03 α̅ν̅ο̅υ̅[ου]κανεβ[η]
+b04 αητο[ιμασεν]
+# page 2, 1Co 2:13 à 1Co 3:3
+a01 @13 λογοισαλλ[ε]νδιδα
+a02 κτοισπ̅[ν̅ο̅σ̅][π]νευ
+a03 [μα]τ[ι]κο[ισπ]νευμα
+a04 [τικασυνκρι]νον
+b01 @1 υμασεποτ[ισακαιου]
+b02 @2 βρωμα·ουπ[ωγαρ]
+b03 εδυνασθεαλ[λου]
+b04 δενυνδυν{α}[σθε]
+b05 [ε]τιγαρσαρ[κικοιεστε]
+b06 {ο}{π}{ο}{υ}[ ]

@@ -1,0 +1,26 @@
+# Manuscrit 0173, ligne par ligne, d'après Papiri greci e latini, t. I, Florence, 1912, n° 5.
+# Le numéro est celui de la ligne du manuscrit, telle que l'édition la donne.
+# Le sigma s'écrit toujours σ.
+# [ου]  lettres que l'éditeur restitue
+# {α}  lettre incertaine
+# page 1, Jas 1:25 à Jas 1:25
+01 ε[ισ] νομον τελει
+02 ον τ{ο}ν τησ ελευ
+03 θ[ερια]σ και παρα
+04 μ[ειν]ασ ουκ ακρο
+05 ατησ επιλησμο
+06 νησ γενομενοσ
+07 αλλα ποιητησ ερ
+08 γου ουτ[οσ] μακαρι
+09 οσ εν {τ}η [π]{οι}ησει
+# page 2, Jas 1:26 à Jas 1:27
+01 αυτου εσ{ται} {ε}[ι δ]{ε}
+02 τισ δοκει [θ]ρη
+03 σκοσ ειν[αι μ]η
+04 χαλει{ν}[αγων γλ]ωσ
+05 σαν ε[αυ]του αλ
+06 λα απατων καρ
+07 διαν αυτο{υ} [τ]ου
+08 του ματαιοσ η
+09 θρησκεια [θ]ρη
+10 [σκεια]

@@ -1,0 +1,26 @@
+# Manuscrit 0186, ligne par ligne, d'après Carl Wessely, Griechische und koptische Texte theologischen Inhalts, IV, Leipzig, 1914, n° 256.
+# Le numéro est celui de la ligne du manuscrit, telle que l'édition la donne ; a est la colonne de gauche, b celle de droite.
+# Le sigma s'écrit toujours σ. Le scribe ne sépare pas les mots : cette lecture non plus.
+# @59  numéro du verset, imprimé par l'éditeur dans la marge
+# [ου]  lettres que l'éditeur restitue
+# {α}  lettre incertaine
+# barre : mot abrégé
+# page 1, 2Co 4:5 à 2Co 4:8
+a01 @5 [υμω]ν
+a02 @6 [δια][ι̅]{υ̅} χ̅υ̅ οτιο
+a03 θ̅σ̅οειπωνεκ
+a04 σκοτουσφ[ωσ]
+a05 λ{α}{μ}{ψ}[αι]
+b01 @7 [δ]{υ}ναμε
+b02 ωσητουθ̅υ̅
+b03 καιμη{ε}{ξ}[ημων]
+b04 @8 {ε}{ν}[παντι]
+# page 2, 2Co 4:10 à 2Co 4:13
+a01 @10 τεσ{ι}[ναηζω]
+a02 ητουι̅υ̅χ̅υ̅φα
+a03 [νε]{ρ}{ω}θηεν
+b01 @13 ωσ [κατατο]
+b02 γεγραμ{μ}[ενον]
+b03 επιστευσαδι
+b04 οκαιελαλησα
+b05 [καιημ]εισπι
