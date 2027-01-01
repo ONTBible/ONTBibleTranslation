@@ -608,11 +608,32 @@ nombres de la marge. À savoir en lisant les versets :
 - entre les pages conservées, le texte est perdu, non omis : une ligne `"omis":true` ne se pose
   que là où la page continue.
 
+Le codex Guelferbytanus B (026, « Q », Ve siècle) ne nous donnait que *Jean*, par Birmingham. Son
+*Luc*, 208 versets, vient de l'édition de Tischendorf, 1860, dans le domaine public. C'est aussi un
+palimpseste : ses treize feuillets sont à Wolfenbüttel, sous un livre latin d'Isidore de Séville.
+26 pages, lues à l'œil par deux lecteurs qui ne se voyaient pas. Les contrôles :
+
+- 5 lignes sur 1 458 différaient, dont une par une lettre : tranchée sur l'image ;
+- 151 lignes où les deux lecteurs s'accordaient contre le texte attendu, revues sur l'image :
+  aucune lettre fausse ;
+- le passage imprimé au bas de chaque page, comparé à nos versets ;
+- le commentaire de Tischendorf, page par page. Il corrige deux fois sa propre impression, et nous
+  le suivons : le scribe a écrit `ζακχεαι` en *Luc* 19:5, et un nombre de la marge est 99.
+
+`026-tischendorf-1860.txt` garde la lecture ligne par ligne, *Jean* compris. À savoir en lisant :
+
+- les espaces entre les mots sont de nous, comme pour le Nitriensis ;
+- il a *Luc* 22:43-44, l'ange et la sueur comme du sang, que le Nitriensis n'a pas, et *Luc* 23:34,
+  « Père, pardonne-leur » ;
+- pour *Jean*, nous gardons la transcription de Birmingham. Nos 38 versets lus chez Tischendorf s'en
+  écartent par les lettres à huit endroits : 12:3, 12:5, 12:6, 12:7, 12:9, 12:15, 14:11, 14:12. En 12:6, Birmingham n'a pas
+  « il dit cela, non parce que », que Tischendorf lit sur deux lignes. Seule une photo trancherait.
+
 ==On ne lit pas soi-même un parchemin abîmé.== Essai du 1er janvier 2027 sur une page de 0261,
 lue à l'aveugle puis comparée à Birmingham : une ligne sur sept à peu près juste, et des
 erreurs qui ressemblaient à du vrai grec. On cherche d'abord une édition.
 
-Le 1er janvier 2027 : 306 manuscrits, 90 747 versets. Chaque verset de plus de 25 lettres a
+Le 1er janvier 2027 : 306 manuscrits, 90 955 versets. Chaque verset de plus de 25 lettres a
 été confronté au même verset du SBLGNT et du texte byzantin ; une vingtaine seulement ne leur
 ressemblent pas, et ce sont des variantes, des fragments trop courts ou un autre découpage.
 

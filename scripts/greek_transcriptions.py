@@ -7,7 +7,7 @@
 Un fichier par manuscrit, une ligne par verset : {"ref":"Jn.1.18","c":1,"v":18,"t":"…"}.
 Un verset que le manuscrit saute porte "omis":true ; un titre, "ref":"Jn.titre" ou "Jn.fin".
 Münster (INTF) passe d'abord ; Birmingham (IGNTP) donne les livres que Münster n'a pas ;
-une édition du domaine public, recopiée dans `editions/`, donne ce que ni l'un ni l'autre n'a.
+une édition du domaine public, recopiée dans `editions/`, donne les livres que ni l'un ni l'autre n'a.
 La notation de `t` est décrite dans sources/README.md. Les XML d'origine restent dans
 `~/ONTBible/manuscrits/grec/entiers/` (ou `$ONT_MANUSCRIPTS`).
 """
@@ -219,6 +219,10 @@ def one_row_per_verse(rows: Iterator[dict]) -> list[dict]:
     return list(merged.values())
 
 
+def in_book_order(rows: list[dict]) -> list[dict]:
+    return sorted(rows, key=lambda row: BOOKS.index(row["ref"].split(".")[0]))
+
+
 def books_of(rows: list[dict]) -> list[str]:
     return list(dict.fromkeys(row["ref"].split(".")[0] for row in rows))
 
@@ -338,10 +342,13 @@ def write() -> None:
         for tei in birmingham.get(name, []):
             found += [row for row in one_row_per_verse(verses(tei, words_are_tagged=True)) if row["ref"].split(".")[0] not in from_munster]
             named += [row for row in one_row_per_verse(titles(tei, words_are_tagged=True)) if row["ref"].split(".")[0] not in from_munster]
-        printed = editions.get(name) if not found else None
-        if printed:
+        transcribed, from_edition = books_of(found), []
+        if name in editions:
             rows = [json.loads(line) for line in (EDITIONS / f"{name}.jsonl").read_text("utf-8").splitlines()]
-            named, found = [row for row in rows if "v" not in row], [row for row in rows if "v" in row]
+            rows = [row for row in rows if row["ref"].split(".")[0] not in transcribed]
+            named += [row for row in rows if "v" not in row]
+            from_edition = books_of([row for row in rows if "v" in row])
+            found = in_book_order(found + [row for row in rows if "v" in row]) if transcribed else [row for row in rows if "v" in row]
         if not found:
             silent.append(name)
             continue
@@ -350,11 +357,11 @@ def write() -> None:
         written[name] = {
             "intf": manuscript["docID"], "nom": GREAT_CODICES.get(name), "date": manuscript["orig"],
             "siecle": century(manuscript["orig"]), "livres": books_of(found),
-            "igntp": [] if printed else [book for book in books_of(found) if book not in from_munster],
+            "igntp": [book for book in transcribed if book not in from_munster],
             "versets": sum("t" in row for row in found), "omis": sum("omis" in row for row in found),
         }
-        if printed:
-            written[name] |= printed
+        if from_edition:
+            written[name] |= editions[name] | {"livres_de_l_edition": from_edition}
     (TRANSCRIPTIONS / "catalog.json").write_text(json.dumps({
         "oeuvre": "Transcriptions de l'INTF (New Testament Virtual Manuscript Room) et de l'IGNTP",
         "attribution": (
