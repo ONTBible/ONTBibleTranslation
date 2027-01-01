@@ -4176,16 +4176,21 @@ Repérer dans le texte hébreu :
 - Que montre le manuscrit ?
 
 **On regarde le manuscrit avant de traduire.** Décision de l'auteur du 1er janvier 2027 :
-*« gardons les et ajoutons ce type de support du coup à nos futurs traductions »*. Une commande, avant d'écrire une unité hébraïque ou araméenne, puis
+*« gardons les et ajoutons ce type de support du coup à nos futurs traductions »*. Une commande, avant d'écrire une unité, puis
 pour chaque verset où quelque chose se joue :
 
-    uv run scripts/manuscripts.py Gen 20:1
+    uv run scripts/manuscripts.py Gen 20:1      l'hébreu et l'araméen
+    uv run scripts/manuscripts.py Jn 1:18       le grec de la Berit Hadashah
 
 Elle donne la page du codex de Leningrad, en blanc sur noir, l'adresse de la page
 du codex d'Alep quand il l'a gardée, et tout ce que les rouleaux du désert de Juda
 portent de ce verset, avec ==les blancs du scribe== et ==les lettres qui ne sont que
 restituées==. Pour *Ésaïe*, elle ajoute la colonne du grand rouleau de Qumrân. Les
 images vivent dans `~/ONTBible/manuscrits/`, hors du dépôt (`sources/README.md`).
+
+Pour le grec, elle donne lettre à lettre les papyrus et les grands codex jusqu'au
+VIe siècle, ce que la première main avait écrit et ce qu'un correcteur a changé, avec
+l'adresse de chaque photo.
 
 Ce qu'on y cherche : les blancs, les mots que le scribe a écrits autrement, ce qu'il
 a corrigé, ce que les rouleaux anciens ne disent pas comme le codex. Ce qui change

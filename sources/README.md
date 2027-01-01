@@ -471,6 +471,7 @@ dépôt==, pour deux raisons : leur poids, et leurs droits.
 | grand rouleau d'*Ésaïe* (1QIsaᵃ) | les 54 colonnes, repérées une à une | domaine public |
 | rouleaux du désert de Juda | la transcription de Martin Abegg, lettre à lettre | CC BY-NC 4.0 : on consulte |
 | codex d'Alep, vers 930 | l'adresse de la page | on consulte |
+| papyrus et codex grecs à majuscules | la transcription, et l'adresse de la photo | transcriptions : CC BY 4.0, INTF, Münster ; photos : droits des bibliothèques, on ne télécharge pas |
 
 L'index des pages de Leningrad vient du Wikisource hébreu ; il couvre les 23 213
 versets du témoin. ==Une fiche peut citer ce qu'on a vu== et donner le lien ; montrer
@@ -481,7 +482,14 @@ Dans la sortie, `▢▢▢` est un blanc du scribe et `[ ]` une lettre que perso
 vue : l'éditeur la restitue. Un passage entre crochets ne prouve rien. La
 transcription ne note pas tous les blancs ; l'image tranche.
 
-Pour le grec de la *Berit Hadashah*, rien n'est encore branché.
+Pour la *Berit Hadashah*, `Jn 1:18` donne les papyrus et les grands codex jusqu'au
+VIe siècle, lettre à lettre : les noms sacrés abrégés (`θ̅ς̅`), les fins de ligne
+(`|`), ce que la première main avait écrit et ce qu'un correcteur a changé (`⟨ ⟩`).
+Le service est celui de l'INTF, à Münster. ==Un manuscrit sans texte n'est pas
+toujours un manuscrit sans verset== : l'outil regarde les versets voisins, et dit si
+le passage est omis ou perdu à cet endroit, ou si la page entière manque. Il montre
+aussi les manuscrits qui s'arrêtent juste avant, comme le Sinaiticus et le Vaticanus
+en *Marc* 16:8. Pour affirmer une omission, on regarde la photo.
 
 ## `pont-septante/` — un outil de travail, jamais un témoin
 
