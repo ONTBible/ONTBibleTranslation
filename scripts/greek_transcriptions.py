@@ -6,7 +6,8 @@
 
 Un fichier par manuscrit, une ligne par verset : {"ref":"Jn.1.18","c":1,"v":18,"t":"…"}.
 Un verset que le manuscrit saute porte "omis":true ; un titre, "ref":"Jn.titre" ou "Jn.fin".
-Münster (INTF) passe d'abord ; Birmingham (IGNTP) donne les livres que Münster n'a pas.
+Münster (INTF) passe d'abord ; Birmingham (IGNTP) donne les livres que Münster n'a pas ;
+une édition du domaine public, recopiée dans `editions/`, donne ce que ni l'un ni l'autre n'a.
 La notation de `t` est décrite dans sources/README.md. Les XML d'origine restent dans
 `~/ONTBible/manuscrits/grec/entiers/` (ou `$ONT_MANUSCRIPTS`).
 """
@@ -26,6 +27,8 @@ from pathlib import Path
 
 REPOSITORY = Path(__file__).resolve().parent.parent
 TRANSCRIPTIONS = REPOSITORY / "sources/grc-manuscripts"
+# Les manuscrits que personne n'a transcrits librement, recopiés d'une édition ancienne.
+EDITIONS = TRANSCRIPTIONS / "editions"
 LIBRARY = Path(os.environ.get("ONT_MANUSCRIPTS", Path.home() / "ONTBible/manuscrits")) / "grec/entiers"
 SERVICE = "https://ntvmr.uni-muenster.de/community/vmr/api/"
 # Le serveur de Birmingham ne répond pas toujours : on prend la copie des archives du web.
@@ -35,6 +38,10 @@ BIRMINGHAM_JOHN = f"{WEB_ARCHIVE}2024id_/{BIRMINGHAM}iohannes/downloads/IGNTP_gr
 BIRMINGHAM_PAUL = (
     "http://web.archive.org/cdx/search/cdx?url=itseeweb.cal.bham.ac.uk/epistulae/&matchType=prefix"
     "&collapse=urlkey&filter=statuscode:200&filter=original:.*/NT_GRC_.*xml&fl=original,timestamp"
+)
+ZACYNTHIUS = (
+    "https://raw.githubusercontent.com/itsee-birmingham/codex-zacynthius-xml/"
+    "1dceaa3f798abda1b2df74ffbc0ed47abce40a7f/Zacynthius-gospel.xml"
 )
 LICENCE = "https://creativecommons.org/licenses/by/4.0/"
 SECONDS_BETWEEN_REQUESTS = 2
@@ -50,7 +57,7 @@ OSIS_BOOKS = dict(zip([
 ], BOOKS))
 GREAT_CODICES = {
     "01": "Sinaiticus", "02": "Alexandrinus", "03": "Vaticanus", "04": "Ephræmi rescriptus",
-    "05": "Bezæ", "06": "Claromontanus", "032": "Washingtonianus",
+    "05": "Bezæ", "06": "Claromontanus", "040": "Zacynthius", "032": "Washingtonianus",
 }
 # Versets que l'INTF range sous un faux numéro, trouvés en confrontant chaque verset à
 # sources/grc-sblgnt/. None : le même texte est déjà transcrit sous le bon numéro.
@@ -162,6 +169,7 @@ def tidy(text: str) -> str:
     text = re.sub(r"(?<!…)\] \[(?!…)", " ", text)
     text = re.sub(r"(\[… perdu …\][ |]*)+(?=\[… perdu …\])", "", text)
     text = re.sub(r"\|( \|)+", "|", text)
+    text = re.sub(r" +(?=[·˙,.;:])", "", text)
     return text if any(letter.isalpha() for letter in text.replace("perdu", "")) else ""
 
 
@@ -280,6 +288,8 @@ def download_birmingham() -> None:
     (shelf / "paul").mkdir(parents=True, exist_ok=True)
     if not (shelf / "john-greek.zip").exists():
         (shelf / "john-greek.zip").write_bytes(fetch(BIRMINGHAM_JOHN))
+    if not (shelf / "zacynthius.xml").exists():
+        (shelf / "zacynthius.xml").write_bytes(fetch(ZACYNTHIUS))
     for line in fetch(BIRMINGHAM_PAUL).decode().splitlines():
         address, timestamp = line.split()
         target = shelf / "paul" / address.rsplit("/", 1)[1]
@@ -301,6 +311,8 @@ def birmingham_files() -> dict[str, list[str]]:
             for path in archive.namelist():
                 if named := re.search(r"(?:^|/)04_((?:0|P)\w*)\.xml$", path):
                     files.setdefault(named[1], []).append(archive.read(path).decode("utf-8"))
+    if (shelf / "zacynthius.xml").exists():
+        files["040"] = [(shelf / "zacynthius.xml").read_text("utf-8")]
     for path in sorted((shelf / "paul").glob("*.xml")):
         files.setdefault(path.stem.split("_")[2], []).append(path.read_text("utf-8"))
     return {name: free for name, contents in files.items() if (free := [tei for tei in contents if "CC BY 4.0" in tei])}
@@ -312,6 +324,7 @@ def write() -> None:
         stale.unlink()
     written, silent, refused = {}, [], []
     birmingham = birmingham_files()
+    editions = json.loads((EDITIONS / "catalog.json").read_text("utf-8"))
     for manuscript in catalogue():
         name, path = siglum(manuscript), LIBRARY / f"{manuscript['docID']}.xml"
         content = path.read_text("utf-8") if path.exists() else ""
@@ -324,6 +337,9 @@ def write() -> None:
         for tei in birmingham.get(name, []):
             found += [row for row in one_row_per_verse(verses(tei, words_are_tagged=True)) if row["ref"].split(".")[0] not in from_munster]
             named += [row for row in one_row_per_verse(titles(tei, words_are_tagged=True)) if row["ref"].split(".")[0] not in from_munster]
+        printed = editions.get(name) if not found else None
+        if printed:
+            found = [json.loads(line) for line in (EDITIONS / f"{name}.jsonl").read_text("utf-8").splitlines()]
         if not found:
             silent.append(name)
             continue
@@ -332,14 +348,16 @@ def write() -> None:
         written[name] = {
             "intf": manuscript["docID"], "nom": GREAT_CODICES.get(name), "date": manuscript["orig"],
             "siecle": century(manuscript["orig"]), "livres": books_of(found),
-            "igntp": [book for book in books_of(found) if book not in from_munster],
+            "igntp": [] if printed else [book for book in books_of(found) if book not in from_munster],
             "versets": sum("t" in row for row in found), "omis": sum("omis" in row for row in found),
         }
+        if printed:
+            written[name] |= printed
     (TRANSCRIPTIONS / "catalog.json").write_text(json.dumps({
         "oeuvre": "Transcriptions de l'INTF (New Testament Virtual Manuscript Room) et de l'IGNTP",
         "attribution": (
             "Institut für Neutestamentliche Textforschung, Münster (INTF), et International Greek New Testament Project, "
-            "Birmingham (IGNTP, les livres listés sous « igntp »), CC BY 4.0. Converti du TEI par l'ONT : le texte n'est pas changé, sa notation l'est."
+            "Birmingham (IGNTP, les livres listés sous « igntp »), CC BY 4.0 ; ou l'édition du domaine public nommée sous « edition ». Converti du TEI par l'ONT : le texte n'est pas changé, sa notation l'est."
         ),
         "licence": "CC BY 4.0", "url": LICENCE, "depot_amont": SERVICE + "transcript/get/", "depot_igntp": BIRMINGHAM + "igntp/transcriptions.html",
         "manuscrits": written, "sans_transcription": silent,

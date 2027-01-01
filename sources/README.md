@@ -534,6 +534,7 @@ livres. `scripts/greek_transcriptions.py` l'écrit ; on ne le corrige pas à la 
 | `⟨1re main : ος ; correcteur 3 : θεος⟩` | ce que le scribe avait écrit, puis ce qu'une autre main a mis |
 | `ημω(ν)` | des lettres que le scribe a abrégées (Birmingham) |
 | `›` | un chevron du scribe, qui signale une citation ou remplit la ligne |
+| `⟦ε⟧` | des lettres que le scribe a grattées |
 | `"omis":true` | le manuscrit saute ce verset, selon ses éditeurs |
 | `Jn.titre`, `Jn.fin` | le titre que le manuscrit donne au livre |
 
@@ -549,10 +550,21 @@ confirme sur la photo.
 
 Birmingham comble 72 manuscrits (*Jean*, *Romains*, *Galates*, *Éphésiens*), pris dans la
 copie des archives du web quand son serveur ne répond pas. Deux fichiers, 0150 et 0261 en
-*Galates*, portent encore une licence CC BY-NC-SA : on les laisse.
+*Galates*, portent encore une licence CC BY-NC-SA : on les laisse. Le codex Zacynthius (040)
+vient de son propre dépôt, `itsee-birmingham/codex-zacynthius-xml`.
 
-Le 1er janvier 2027 : 302 manuscrits, 87 593 versets. Chaque verset de plus de 25 lettres a
-été confronté au même verset du SBLGNT et du texte byzantin ; dix-huit seulement ne leur
+**Une édition ancienne, recopiée** (`editions/`). Le Sinopensis (023, VIe siècle) vient de
+l'édition d'Omont, 1900, dans le domaine public. Omont imprime le texte deux fois : ligne
+par ligne, puis en versets. Les deux ont été lues séparément, puis comparées : onze écarts
+sur 27 000 lettres, tous revus sur l'image, où la version ligne par ligne a toujours raison.
+`023-omont-1900.txt` garde cette lecture telle quelle, avec titres et numéros de marge.
+
+==On ne lit pas soi-même un parchemin abîmé.== Essai du 1er janvier 2027 sur une page de 0261,
+lue à l'aveugle puis comparée à Birmingham : une ligne sur sept à peu près juste, et des
+erreurs qui ressemblaient à du vrai grec. On cherche d'abord une édition.
+
+Le 1er janvier 2027 : 304 manuscrits, 88 291 versets. Chaque verset de plus de 25 lettres a
+été confronté au même verset du SBLGNT et du texte byzantin ; une vingtaine seulement ne leur
 ressemblent pas, et ce sont des variantes, des fragments trop courts ou un autre découpage.
 
 **Libre, on la prend ; protégée, on fait la nôtre** — décision de l'auteur du même jour.
