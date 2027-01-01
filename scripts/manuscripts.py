@@ -197,6 +197,8 @@ def show_greek(book: str, verse: tuple[int, int], last_century: int) -> None:
     for name, reading in readings.items():
         entry = greek.manuscripts[name]
         print(f"\n  {name} {entry['nom'] or ''} — siècle : {entry['date']}\n    {reading}".replace("  —", " —"))
+        if book in entry.get("livres_de_l_edition", []):
+            print(f"    recopié de : {entry['edition']}")
         for address in photographs.get(entry["intf"], ("", "", []))[2]:
             print(f"    photo : {address}")
     for name, dating, addresses in photographs.values():

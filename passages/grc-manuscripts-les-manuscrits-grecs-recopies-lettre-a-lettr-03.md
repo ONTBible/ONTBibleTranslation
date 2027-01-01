@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 3. Empreinte de la section : `5829964397733167`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 3. Empreinte de la section : `8bd1398fcb04e784`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Le codex Nitriensis (027, *Évangile de Luc*, VIIe siècle selon Münster) vient de l'édition de
 Tischendorf, 1857, dans le domaine public. C'est un palimpseste (du grec *palin*, « de nouveau », et
@@ -25,10 +25,14 @@ nombres de la marge. À savoir en lisant les versets :
 - entre les pages conservées, le texte est perdu, non omis : une ligne `"omis":true` ne se pose
   que là où la page continue.
 
-==On ne lit pas soi-même un parchemin abîmé.== Essai du 1er janvier 2027 sur une page de 0261,
-lue à l'aveugle puis comparée à Birmingham : une ligne sur sept à peu près juste, et des
-erreurs qui ressemblaient à du vrai grec. On cherche d'abord une édition.
+Le codex Guelferbytanus B (026, « Q », Ve siècle) ne nous donnait que *Jean*, par Birmingham. Son
+*Luc*, 208 versets, vient de l'édition de Tischendorf, 1860, dans le domaine public. C'est aussi un
+palimpseste : ses treize feuillets sont à Wolfenbüttel, sous un livre latin d'Isidore de Séville.
+26 pages, lues à l'œil par deux lecteurs qui ne se voyaient pas. Les contrôles :
 
-Le 1er janvier 2027 : 306 manuscrits, 90 747 versets. Chaque verset de plus de 25 lettres a
-été confronté au même verset du SBLGNT et du texte byzantin ; une vingtaine seulement ne leur
-ressemblent pas, et ce sont des variantes, des fragments trop courts ou un autre découpage.
+- 5 lignes sur 1 458 différaient, dont une par une lettre : tranchée sur l'image ;
+- 151 lignes où les deux lecteurs s'accordaient contre le texte attendu, revues sur l'image :
+  aucune lettre fausse ;
+- le passage imprimé au bas de chaque page, comparé à nos versets ;
+- le commentaire de Tischendorf, page par page. Il corrige deux fois sa propre impression, et nous
+  le suivons : le scribe a écrit `ζακχεαι` en *Luc* 19:5, et un nombre de la marge est 99.
