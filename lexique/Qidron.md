@@ -16,7 +16,7 @@
 
 [[Yerushalayim|Yəřūshālayim]] est bâtie au bord d'un creux. De ses murs de l'orient, on descend dans le Qidřōn. En face, la pente remonte vers le mont des Oliviers.
 
-L'hébreu dit *naḥal*, un torrent. Le lit est sec presque toute l'année. L'eau y passe pendant les grosses pluies, puis s'en va. Le ravin continue à travers le désert et finit à la mer Morte.
+L'hébreu dit *naḥal*, un torrent. Le lit est sec presque toute l'année. L'eau y passe pendant les grosses pluies, puis s'en va. Le ravin continue à travers le désert et finit à la mer de Sel.
 
 ## Traverser le Qidřōn, c'est quitter la ville
 
@@ -56,7 +56,7 @@ La ville : [[Yerushalayim|Yəřūshālayim]]. Le jardin : [[Gat-Shemanim|Gath-Sh
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît onze fois, dans dix versets, tous relus. Le grec de *Jean* 18:1 est lu dans l'édition [SBLGNT](https://sblgnt.com/), 2010.
 - [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/K/kidron-the-brook.html), article « Kidron, The Brook », édité par James Orr, 1939 : le lieu, l'eau qui n'y passe qu'avec les pluies, et *qādař*.
-- [Wikipedia, « Kidron Valley »](https://en.wikipedia.org/wiki/Kidron_Valley) : le trajet jusqu'à la mer Morte et les tombes de Silwan, du IXᵉ au VIIᵉ siècle avant notre ère.
+- [Wikipedia, « Kidron Valley »](https://en.wikipedia.org/wiki/Kidron_Valley) : le trajet jusqu'à la mer de Sel et les tombes de Silwan, du IXᵉ au VIIᵉ siècle avant notre ère.
 
 ## Source
 

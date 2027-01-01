@@ -21,7 +21,7 @@ La table ne range donc pas les peuples par langues, comme nous le ferions. Sans 
 
 ## L'arc et le retour
 
-Dès *Genèse* 14:1, un roi d'Élam, [[Kedorlaʿomer|Kədořlāʿomèř]], conduit une armée jusque dans la plaine de la mer Morte. *Ésaïe* 22:6 montre ses soldats portant le carquois. *Ésaïe* 21:2 les lance contre Babylone : « *monte, Élam !* ».
+Dès *Genèse* 14:1, un roi d'Élam, [[Kedorlaʿomer|Kədořlāʿomèř]], conduit une armée jusque dans la plaine de la mer de Sel. *Ésaïe* 22:6 montre ses soldats portant le carquois. *Ésaïe* 21:2 les lance contre Babylone : « *monte, Élam !* ».
 
 Puis vient l'oracle de *Jérémie* 49:34-39. **YHWH** y brise « *l'arc d'Élam, le meilleur de leur **gəvūřāh*** ». Il disperse le peuple aux quatre vents. Et le dernier verset retourne tout : « *dans la suite des jours, je ferai revenir les captifs d'Élam* ».
 

@@ -23,6 +23,8 @@ _spec.loader.exec_module(tables)
 
 # (verset, place du mot, lecture attendue)
 CASES = [
+    ("Gen.43.26", 3, "wa-yāvīʾū"),
+    ("Job.33.21", 6, "řuʾū"),
     ("Gen.15.21", 1, "hā-ʾĔmořī"),
     ("1Chr.11.4", 4, "Yəřūshālayim"),
     ("1Chr.15.3", 6, "Yəřūshālāyim"),

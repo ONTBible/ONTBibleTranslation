@@ -20,7 +20,7 @@ La fête du *pèsaḥ* approche. Six jours avant, il est de nouveau à [[Beit-An
 
 ## Où était-ce ?
 
-On pense souvent au village de Taybeh, à quelques kilomètres de [[Bet-ʾEl|Béth-ʾÉl]]. Il est bâti sur une haute colline. De là, on voit la plaine de [[Yeriḥo|Yəřīḥō]] et la mer Morte. Mais d'autres proposent des ruines appelées Khirbet Marjameh. Le lieu n'est pas certain.
+On pense souvent au village de Taybeh, à quelques kilomètres de [[Bet-ʾEl|Béth-ʾÉl]]. Il est bâti sur une haute colline. De là, on voit la plaine de [[Yeriḥo|Yəřīḥō]] et la mer de Sel. Mais d'autres proposent des ruines appelées Khirbet Marjameh. Le lieu n'est pas certain.
 
 ## Voir aussi
 

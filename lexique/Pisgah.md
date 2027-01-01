@@ -12,7 +12,7 @@
 
 ## Voir sans entrer
 
-C'est une hauteur du pays de [[Moʾav|Mōʾāv]], juste à l'orient de la mer Morte, en face de [[Yeriḥo|Yəřīḥō]].
+C'est une hauteur du pays de [[Moʾav|Mōʾāv]], juste à l'orient de la mer de Sel, en face de [[Yeriḥo|Yəřīḥō]].
 
 [[Mosheh|Moshèh]] a conduit le peuple jusque-là. Il ne passera pas le [[Yarden|Yařdén]]. **YHWH** lui dit : « *Monte au sommet du Pisgāh et lève les yeux* », vers l'occident, le septentrion, le midi et l'orient (*Deutéronome* 3:27).
 
@@ -24,7 +24,7 @@ Avant lui, un autre homme a regardé depuis ce sommet. Le roi [[Balaq|Bālāq]] 
 
 ## Le Pisgāh et le Nəvō
 
-*Deutéronome* 34:1 dit : « *le mont [[Nevo|Nəvō]], sommet du Pisgāh* ». Le Pisgāh serait donc la chaîne, et le [[Nevo|Nəvō]] sa pointe. Le texte nomme aussi *ʾashdōth ha-Pisgāh*, les pentes qui tombent vers la mer Morte (*Josué* 12:3).
+*Deutéronome* 34:1 dit : « *le mont [[Nevo|Nəvō]], sommet du Pisgāh* ». Le Pisgāh serait donc la chaîne, et le [[Nevo|Nəvō]] sa pointe. Le texte nomme aussi *ʾashdōth ha-Pisgāh*, les pentes qui tombent vers la mer de Sel (*Josué* 12:3).
 
 ## Voir aussi
 

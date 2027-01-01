@@ -12,11 +12,12 @@ De là, il voit [[ʾAvraham|ʾAvřāhām]], et [[ʾElʿazar-le-pauvre|ʾÈlʿāz
 
 Il demande alors qu'[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] aille avertir ses cinq frères, dans la maison de son père. [[ʾAvraham|ʾAvřāhām]] répond qu'ils ont [[Mosheh|Moshèh]] et les **nəvīʾīm**. Le riche insiste : si quelqu'un vient de chez les morts, ils changeront de pensée. [[ʾAvraham|ʾAvřāhām]] répond : « *S'ils n'écoutent pas* [[Mosheh|Moshèh]] *et les* **nəvīʾīm**, *même si quelqu'un se lève d'entre les morts, ils ne seront pas convaincus* » (*Luc* 16:31).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne dit pas le nom du riche. Un vieux papyrus de *Luc* et une traduction copte lui en donnent un, *Neuēs* ou *Nineuēs*. La plupart des manuscrits ne l'ont pas.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne dit pas le nom du riche. Un papyrus de *Luc*, P75, copié vers le IIIᵉ siècle, lui en donne un : *Neuēs*, « un riche du nom de Neuēs ». Une traduction copte porte *Nineuēs*. La plupart des manuscrits n'ont pas de nom.
 
 ## D'où nous le savons
 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/).
+- ==Le papyrus P75==, dans [la transcription de l'Institut de Münster](https://ntvmr.uni-muenster.de/manuscript-workspace?docID=10075) : *onomati Neuēs*, « du nom de Neuēs », en *Luc* 16:19.
 - [« Papyrus 75 », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Papyrus_75) : ce papyrus et la version copte sahidique donnent un nom au riche en *Luc* 16:19 ; la plupart des manuscrits, non.
 - [« Rich man and Lazarus », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Rich_man_and_Lazarus) : la forme *Neuēs*.
 

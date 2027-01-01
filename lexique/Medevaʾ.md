@@ -14,7 +14,7 @@
 
 ## Une ville qu'on se reprend
 
-Elle est sur le haut plateau, à l'orient de la mer Morte. Un chant dit le pays ravagé « *jusqu'à Médəvāʾ* » (*Nombres* 21:30). [[Mosheh|Moshèh]] donne ensuite tout ce plateau à la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] (*Josué* 13:16).
+Elle est sur le haut plateau, à l'orient de la mer de Sel. Un chant dit le pays ravagé « *jusqu'à Médəvāʾ* » (*Nombres* 21:30). [[Mosheh|Moshèh]] donne ensuite tout ce plateau à la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] (*Josué* 13:16).
 
 Puis [[Moʾav|Mōʾāv]] la reprend. Le roi [[Meshaʿ-roi-de-Moʾav|Méshaʿ]] l'a fait graver dans la pierre : [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], roi d'[[Yisraʾel|YisřāʾÉl]], avait pris le pays de Médəvāʾ, et [[Kemosh|Kəmōsh]], son dieu, le lui a rendu.
 

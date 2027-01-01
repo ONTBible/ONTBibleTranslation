@@ -15,7 +15,7 @@
 
 *Nombres* 33 donne la liste des campements de [[Yisraʾel|YisřāʾÉl]], de [[Mitsrayim|Mitsřayim]] jusqu'au [[Yarden|Yařdén]]. Pūnon en est un, vers la fin, quand le peuple contourne [[ʾEdom|ʾĔdōm]] (*Nombres* 33:42-43).
 
-On le reconnaît d'ordinaire à Faynan, dans l'actuelle Jordanie, entre la mer Morte et la mer Rouge. Le nom s'est gardé. ==Ce sont les plus grandes mines de cuivre de la région==, exploitées depuis des milliers d'années.
+On le reconnaît d'ordinaire à Faynan, dans l'actuelle Jordanie, entre la mer de Sel et la mer Rouge. Le nom s'est gardé. ==Ce sont les plus grandes mines de cuivre de la région==, exploitées depuis des milliers d'années.
 
 ## Le serpent de cuivre
 

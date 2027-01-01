@@ -13,7 +13,7 @@
 
 ## Au bord du vide
 
-La plus connue est « *sur le bord du torrent de l'[[ʾArnon|ʾAřnōn]]* » (*Deutéronome* 2:36), à l'orient de la mer Morte. Devant elle, la terre s'ouvre d'un coup. À l'orient du [[Yarden|Yařdén]], c'est la borne du midi : on compte le pays « *depuis ʿĂřoʿéř* » (*Deutéronome* 3:12 ; *Josué* 12:2).
+La plus connue est « *sur le bord du torrent de l'[[ʾArnon|ʾAřnōn]]* » (*Deutéronome* 2:36), à l'orient de la mer de Sel. Devant elle, la terre s'ouvre d'un coup. À l'orient du [[Yarden|Yařdén]], c'est la borne du midi : on compte le pays « *depuis ʿĂřoʿéř* » (*Deutéronome* 3:12 ; *Josué* 12:2).
 
 Les fils de [[Gad-fils-de-Yaʿaqov|Gād]] la bâtissent (*Nombres* 32:34). Elle est ensuite chez [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] (*Josué* 13:16), et la maison de [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]] y habite (*1 Chroniques* 5:8). Quand [[Dawid|Dāwid]] fait compter le peuple, ses hommes passent le [[Yarden|Yařdén]] et commencent là (*2 Samuel* 24:5).
 

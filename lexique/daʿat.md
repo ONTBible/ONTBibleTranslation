@@ -33,7 +33,7 @@ D'autres ont lu autrement. Pour Ibn Ezra, cette **daʿath** est l'éveil du dés
 
 ## Avec la crainte
 
-Dans Ésaïe 11:2, la **daʿath** vient en paire avec **yiřʾath YHWH**, la conscience de sa place devant lui. ==Connaître de près, et se tenir à son rang== : le roi promis a les deux ensemble.
+Dans Ésaïe 11:2, la **daʿath** vient en paire avec **yiřʾath YHWH**, la conscience de sa place devant lui. ==Connaître de près, et se tenir à son rang== : le rameau sorti de [[Yishai|Yishay]] a les deux ensemble.
 
 ## D'où nous le savons
 

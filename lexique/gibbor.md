@@ -36,7 +36,7 @@ C'est Proverbes 16:32. ==Le plus fort est celui qui se tient.==
 
 ## À côté de la gəvūřāh
 
-La **gəvūřāh** vient de la même racine. Le **gibbōř** est ==l'homme== qui l'emporte ; la **gəvūřāh** est ==la force elle-même==, celle qui mène une chose au bout. Ésaïe 11:2 la donne au roi promis, avec l'**ʿétsāh** : le dessein, et la force de le tenir.
+La **gəvūřāh** vient de la même racine. Le **gibbōř** est ==l'homme== qui l'emporte ; la **gəvūřāh** est ==la force elle-même==, celle qui mène une chose au bout. Ésaïe 11:2 la donne au rameau sorti de [[Yishai|Yishay]], avec l'**ʿétsāh** : le dessein, et la force de le tenir.
 
 L'hébreu écrit le mot avec ou sans la lettre *waw*, גבור ou גבר. C'est toujours le même mot.
 

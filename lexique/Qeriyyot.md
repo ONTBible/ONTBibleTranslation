@@ -24,7 +24,7 @@ On a proposé el-Qaryatain, au midi de [[Ḥevron|Ḥèvřōn]]. Ce n'est pas s�
 
 ## Celle de Mōʾāv
 
-L'autre est à l'orient de la mer Morte. Elle a de grandes maisons fortes, et **YHWH** annonce qu'un feu les dévorera (*Amos* 2:2). *Jérémie* la nomme parmi les villes jugées (48:24), et la voit prise (48:41).
+L'autre est à l'orient de la mer de Sel. Elle a de grandes maisons fortes, et **YHWH** annonce qu'un feu les dévorera (*Amos* 2:2). *Jérémie* la nomme parmi les villes jugées (48:24), et la voit prise (48:41).
 
 Le roi [[Meshaʿ-roi-de-Moʾav|Méshaʿ]] y avait un lieu de culte pour son dieu [[Kemosh|Kəmōsh]]. Il l'a fait graver sur sa pierre, au IXᵉ siècle avant notre ère. On ne sait pas où était cette ville.
 

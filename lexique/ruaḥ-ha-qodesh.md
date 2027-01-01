@@ -36,7 +36,7 @@ La formule française est belle, et elle arrive chargée. Elle fait penser à un
 
 ## Quand elle repose sur quelqu'un
 
-Ésaïe 11:2 montre la **Řūaḥ** de **YHWH** se poser sur le roi promis. Elle y porte six capacités, par paires : **ḥokhmāh** et **bīnāh**, **ʿétsāh** et **gəvūřāh**, **daʿath** et **yiřʾath YHWH**. Est-ce la même ? Le livre d'Ésaïe passe de lui-même d'un nom à l'autre. Au chapitre 63, *řūaḥ qodshō* est mise au milieu du peuple (63:11), et trois versets plus loin c'est « *la* **Řūaḥ** *de* **YHWH** » qui lui donne le repos (63:14), avec le verbe même de 11:2, *nūaḥ*, se poser. ==Voilà ce que « mettre à part » veut dire en acte== : quelqu'un reçoit de quoi tenir sa charge.
+Ésaïe 11:2 montre la **Řūaḥ** de **YHWH** se poser sur un rameau sorti de [[Yishai|Yishay]], le père de [[Dawid|Dāwid]]. Elle y porte six capacités, par paires : **ḥokhmāh** et **bīnāh**, **ʿétsāh** et **gəvūřāh**, **daʿath** et **yiřʾath YHWH**. Est-ce la même ? Le livre d'Ésaïe passe de lui-même d'un nom à l'autre. Au chapitre 63, *řūaḥ qodshō* est mise au milieu du peuple (63:11), et trois versets plus loin c'est « *la* **Řūaḥ** *de* **YHWH** » qui lui donne le repos (63:14), avec le verbe même de 11:2, *nūaḥ*, se poser. ==Voilà ce que « mettre à part » veut dire en acte== : quelqu'un reçoit de quoi tenir sa charge.
 
 Le verset suivant ajoute *wa-hăřīḥō*, un mot où l'on entend encore *řūaḥ*. Les uns traduisent « il respirera dans la **yiřʾath YHWH** ». D'autres pensent qu'un copiste a répété la fin du verset d'avant.
 

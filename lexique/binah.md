@@ -42,7 +42,7 @@ C'est pourquoi l'on peut aussi s'y fier trop : « *sur ta **bīnāh**, ne t'app
 
 ## Avec la ḥokhmāh
 
-Sur le roi promis repose la **Řūaḥ** de **YHWH**, « *Řūaḥ de **ḥokhmāh** et de **bīnāh*** » (*Ésaïe* 11:2). Les deux mots vont souvent ensemble, et ils ne se répètent pas. ==La **ḥokhmāh** fait aboutir ; la **bīnāh** voit la différence.== On peut mener un ouvrage à terme sans distinguer deux situations. On peut distinguer finement et ne rien achever.
+Sur le rameau sorti de [[Yishai|Yishay]] repose la **Řūaḥ** de **YHWH**, « *Řūaḥ de **ḥokhmāh** et de **bīnāh*** » (*Ésaïe* 11:2). Les deux mots vont souvent ensemble, et ils ne se répètent pas. ==La **ḥokhmāh** fait aboutir ; la **bīnāh** voit la différence.== On peut mener un ouvrage à terme sans distinguer deux situations. On peut distinguer finement et ne rien achever.
 
 L'ONT reconnaît ce geste dès la première page de la *Genèse*, avant que le mot paraisse. **ʾĔlohīm** y sépare la Lumière d'avec les Ténèbres, les eaux d'avec les eaux. ==Ce qu'il fait alors, la **bīnāh** permet de le voir.==
 

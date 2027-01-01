@@ -7,7 +7,7 @@
 
 ## Titre & **shém**
 
-*Bə-řéʾshīth* (בְּרֵאשִׁית) : le premier mot du livre, devenu son nom. *Bə-*, « dans », et *řéʾshīth*, de la racine ראשׁ — ==la tête==, ce qui vient en tête. Le mot ==ne porte pas d'article==, et ses quatre autres emplois attendent tous un complément : « *au commencement du règne de…* » (*Jérémie* 26:1 ; 27:1 ; 28:1 ; 49:34). Rashi en conclut qu'il faut lire ici « au commencement de… », et la première **pāřāshāh** s'ouvre donc sur « Quand ». Le nom français, *Genèse*, vient du grec *genesis*, par lequel la Septante rend les *tōlədoth*, les engendrements. Le nom grec retient ==la formule qui structure le livre== ; le nom hébreu, ==le geste qui l'ouvre==.
+*Bə-řéʾshīth* (בְּרֵאשִׁית) : le premier mot du livre, devenu son nom. *Bə-*, « dans », et *řéʾshīth*, de la racine ראשׁ — ==la tête==, ce qui vient en tête. Le mot ==ne porte pas d'article==, et ses quatre autres emplois attendent tous un complément : « *au commencement du règne de…* » (*Jérémie* 26:1 ; 27:1 ; 28:1 ; 49:34). Rashi en conclut qu'il faut lire ici « au commencement de… », et la première **pāřāshāh** s'ouvre donc sur « Quand ». Le nom français, *Genèse*, vient du grec *genesis*, par lequel la Septante rend les *tōlədoth*, les engendrements. Le nom grec retient ==la formule qui structure le livre== ; le nom hébreu, ==le geste qui l'ouvre==.
 
 ## Régime d'auteur
 
@@ -29,7 +29,7 @@ Le commencement lui-même, puis les générations que le livre compte de l'**ʾ�
 
 ## Date de transmission
 
-Ce qui se récitait avant de s'écrire : des généalogies, des noms qu'on explique, des lieux qu'on montre encore « jusqu'à ce jour ». Au Second Temple, le livre circule entier : Qumrân en garde des copies, et *Yōvəlīm* le récrit.
+Ce qui se récitait avant de s'écrire : des généalogies, des noms qu'on explique, des lieux qu'on montre encore « jusqu'à ce jour ». Au Second Temple, le livre circule entier : Qumrân en garde des copies, et *Yōvəlīm* le récrit.
 
 ## Date de consignation
 
@@ -41,7 +41,7 @@ Pas d'une seule main, et la Torah le laisse voir (*voir plus bas*). Le plus anci
 
 *Il parle à un monde qui avait déjà ses récits d'origine.* À Babylone, un dieu fend en deux la déesse des eaux et fait d'une moitié la voûte du ciel, et les hommes sont façonnés pour porter la corvée des dieux. *Bə-řéʾshīth* reprend les mêmes pièces et leur ôte leur divinité. Les eaux primordiales — *təhōm*, parent par la langue du nom que Babylone donnait à sa déesse des eaux — ne sont plus personne. Les grands dragons des eaux deviennent des vivants parmi d'autres. Et les deux grands luminaires ne sont pas nommés : chez les voisins, leurs noms étaient des noms de dieux.
 
-*La même opération court tout le livre.* [[Bāvèl]], que ses bâtisseurs disaient « porte du dieu », reçoit en *Bə-řéʾshīth* 11 une autre étymologie : *bālal*, la confusion. Le récit ne réfute pas la ville ; il ==lui retire son nom==, et lui en donne un qui dit ce qu'elle a produit.
+*La même opération court tout le livre.* [[Bāvèl]], que ses bâtisseurs disaient « porte du dieu », reçoit en *Bə-řéʾshīth* 11 une autre étymologie : *bālal*, la confusion. Le récit ne réfute pas la ville ; il ==lui retire son nom==, et lui en donne un qui dit ce qu'elle a produit.
 
 *Le Temple avant le Temple.* Chez ces mêmes voisins, un dieu ==prenait place== dans la demeure qu'on venait de lui bâtir : son repos n'était pas sa fatigue, c'était son installation. Un psaume le dit aussi de **YHWH** à [[Tsiyyōn]] (*Psaumes* 132:13-14). Et la Torah raconte la fin du Tabernacle avec les mots du septième jour : l'ouvrage achevé, examiné, et ceux qui l'ont fait dotés (*Exode* 39:32, 43 ; 40:33). John H. Walton lit ainsi les sept jours de *Bə-řéʾshīth* 1, et l'ONT le suit ; d'autres savants [contestent cette lecture](https://www.asa3.org/ASA/PSCF/2024/PSCF12-24Huggins.pdf). Au septième jour, **ʾĔlohīm** ==marque une cessation== : le verbe dit cesser, non reprendre des forces. Et quand *Exode* 20:11 parle de repos, il emploie le verbe de l'arche qui ==se pose== sur la montagne (*Genèse* 8:4). Le cosmos n'est pas une usine dont on sort un produit ; c'est un Temple qu'on inaugure. Le Jardin en sera le lieu le plus intérieur, et *Yōvəlīm* l'appellera en toutes lettres le Saint des Saints.
 
@@ -63,7 +63,7 @@ Le dernier resserrement est une famille, et le livre se ferme hors du pays : [[Y
 
 *Trois niveaux.* Le corps dit ce que l'hébreu dit. Les gloses, entre crochets et en italique, disent ce que le mot portait pour son premier lecteur : elles explicitent, elles n'inventent pas. Et l'hébreu paraît entre parenthèses, translittéré puis écrit.
 
-*Des **pāřāshiyyōth**, non des chapitres.* Une unité de l'ONT se ferme quand une fonction s'accomplit, non quand un numéro change. *Bə-řéʾshīth* 1 va jusqu'à *Genèse* 2:3, parce que le septième jour couronne l'ouvrage ; *Bə-řéʾshīth* 7 couvre *Genèse* 7 et 8, parce que la montée et la descente des eaux sont un seul mouvement. Chaque **pāřāshāh** recompte ses versets à partir de un, et son sous-titre renvoie à la Bible que le lecteur connaît. Le nom dit la numérotation : *Bə-řéʾshīth* 9:8 est le huitième verset de la neuvième **pāřāshāh**, et *Genèse* 9:25 le même verset dans le découpage reçu. La liseuse peut afficher « Chapitre » le temps de s'y faire : c'est une béquille, et elle cesse d'être exacte dès que l'unité s'écarte du découpage reçu.
+*Des **pāřāshiyyōth**, non des chapitres.* Une unité de l'ONT se ferme quand une fonction s'accomplit, non quand un numéro change. *Bə-řéʾshīth* 1 va jusqu'à *Genèse* 2:3, parce que le septième jour couronne l'ouvrage ; *Bə-řéʾshīth* 7 couvre *Genèse* 7 et 8, parce que la montée et la descente des eaux sont un seul mouvement. Chaque **pāřāshāh** recompte ses versets à partir de un, et son sous-titre renvoie à la Bible que le lecteur connaît. Le nom dit la numérotation : *Bə-řéʾshīth* 9:8 est le huitième verset de la neuvième **pāřāshāh**, et *Genèse* 9:25 le même verset dans le découpage reçu. La liseuse peut afficher « Chapitre » le temps de s'y faire : c'est une béquille, et elle cesse d'être exacte dès que l'unité s'écarte du découpage reçu.
 
 *Ce que les couleurs disent.* Un mot en or est un intraduisible : il reste en hébreu parce que le français le trahirait, et on ouvre sa fiche en le touchant. Un nom en terre brûlée est un **shém** — une personne, un lieu, un peuple —, et sa fiche dit ce que le nom porte. Le bordeaux souligne, sans rien ouvrir.
 
@@ -103,11 +103,11 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et [[ʿÉs�
 
 *Deux récits, deux manières de nommer.* La première **pāřāshāh** nomme **ʾĔlohīm** trente-cinq fois et ne dit jamais **YHWH**. La deuxième ouvre la formule **YHWH ʾĔlohīm**, qui revient vingt fois en *Bə-řéʾshīth* 2 et 3 — et une seule fois dans tout le reste de la Torah. Celui qui a ordonné le cosmos est celui qui parle à cet homme-là, dans ce jardin-là. Ce que dit le Nom lui-même attend son lieu, *Exode* 3, et l'ONT ne l'anticipe pas.
 
-*La rupture est une affaire de fonction.* *Bə-řéʾshīth* 3 raconte une ==rupture de fonction== : ce qui est atteint continue d'exister, mais ne remplit plus son office — le serpent rampe encore, l'**ʾădāmāh** produit encore, à travers l'épine. Le mot qu'on rend d'ordinaire par « péché » n'y paraît pas une seule fois. Il attend la **pāřāshāh** suivante, à la porte de [[Qayin]], où la **ḥattāʾth** est tapie comme une bête. **ḥātāʾ**, c'est ==manquer la cible==.
+*La rupture est une affaire de fonction.* *Bə-řéʾshīth* 3 raconte une ==rupture de fonction== : ce qui est atteint continue d'exister, mais ne remplit plus son office — le serpent rampe encore, l'**ʾădāmāh** produit encore, à travers l'épine. Le mot qu'on rend d'ordinaire par « péché » n'y paraît pas une seule fois. Il attend la **pāřāshāh** suivante, à la porte de [[Qayin]], où la **ḥattāʾth** est tapie comme une bête. **ḥātāʾ**, c'est ==manquer la cible==.
 
 *Le **mabbūl** défait ce que le commencement avait séparé.* Les eaux d'en haut et d'en bas se rejoignent ; le monde ne disparaît pas, il ==retourne à l'indistinct==. Puis une **řūaḥ** repasse sur l'**ʾèřèts**, comme elle planait sur les eaux au commencement, et tout est séparé de nouveau. La **Bəřīth** qui suit est unilatérale : **ʾĔlohīm** seul s'engage, et [[Noaḥ]] n'a rien à promettre.
 
-*Les noms portent.* Le livre explique sans cesse les noms qu'il donne. [[Ḥawwāh]], la vivante. [[Pèlèg]], « *car en ses jours l'**ʾèřèts** fut partagée* ». [[Bāvèl]], la confusion. [[YishmāʿÉʾl]], « **ʾÉl** entend ». [[ʾAvřām]] devenu [[ʾAvřāhām]], père d'une multitude de **gōyim**. « *Comme son nom, ainsi est-il* », dit [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] de [[Nāvāl]] (*1 Samuel* 25:25) : ==le nom désigne la nature==, il n'est pas une étiquette posée dessus. C'est pourquoi l'ONT ne les traduit pas, et pourquoi chaque **shém** a sa fiche.
+*Les noms portent.* Le livre explique sans cesse les noms qu'il donne. [[Ḥawwāh]], la vivante. [[Pèlèg]], « *car en ses jours l'**ʾèřèts** fut partagée* ». [[Bāvèl]], la confusion. [[YishmāʿÉʾl]], « **ʾÉl** entend ». [[ʾAvřām]] devenu [[ʾAvřāhām]], père d'une multitude de **gōyim**. « *Comme son nom, ainsi est-il* », dit [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] de [[Nāvāl]] (*1 Samuel* 25:25) : ==le nom désigne la nature==, il n'est pas une étiquette posée dessus. C'est pourquoi l'ONT ne les traduit pas, et pourquoi chaque **shém** a sa fiche.
 
 *Les nombres se comptent.* Une généalogie ne donne que des nombres, et ils sont faits pour être additionnés. Qui fait la somme voit [[Metoushelaḥ|Məthūshèlaḥ]] mourir l'année même des eaux. Le texte ne fait jamais l'addition lui-même ; les gloses la posent, sans en tirer de sens.
 
@@ -126,7 +126,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et [[ʿÉs�
 *Ces lectures viennent après, et c'est ici qu'elles ont leur place* — non dans le corps, où *Bə-řéʾshīth* parle à ses premiers lecteurs.
 
 - *Bə-řéʾshīth ha-Yōḥānān* (n° 47) porte son nom ONT pour une raison : la *bəsōřāh* de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] s'ouvre sur le premier mot de ce livre. Comment y lire ce qui suit — le *Logos* comme le **Dāvāř** de *Bə-řéʾshīth* 1 — est une décision réservée, qui se prendra à son lieu.
-- *MattithYāhū* (n° 45) s'ouvre sur « *le livre des engendrements de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » : la formule de *Genèse* 5:1, telle que la Septante l'avait mise en grec. *Lūqās* (n° 46) fait remonter la sienne jusqu'à l'**ʾĀdām**, « fils d'**ʾĔlohīm** ».
+- *MattithYāhū* (n° 45) s'ouvre sur « *le livre des engendrements de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » : la formule de *Genèse* 5:1, telle que la Septante l'avait mise en grec. *Lūqās* (n° 46) fait remonter la sienne jusqu'à l'**ʾĀdām**, « fils d'**ʾĔlohīm** ».
 - *ʾÈl hā-Řōmiyyīm* (n° 49), *ʾÈl ha-Gālātiyyīm* (n° 52) et *ʾIggèřèth Yaʿăqov* (n° 59) citent *Genèse* 15:6 : l'**ʾĕmūnāh** d'[[ʾAvřām]] comptée en **tsədāqāh**. Et [[Shaʾul-de-Tarsos|Shāʾūl]] lit l'**ʾĀdām** comme la figure de celui qui devait venir (*ʾÈl hā-Řōmiyyīm* 5) : c'est la lecture rétrospective par excellence, et c'est pourquoi elle reste ici.
 - *ʾIggèřèth hā-ʿIvřīm* (n° 61) bâtit un chapitre sur [[Malkī-Tsèdèq]], et en fait défiler un autre de témoins de l'**ʾĕmūnāh** : [[Hèvèl]], [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], [[Noaḥ]], [[ʾAvřāhām]], [[Sāřāh]], [[Yitsḥāq]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yosef-fils-de-Yaʿaqov|Yōséf]].
 - *ʾIggèřèth Kéfāʾ* (n° 60 et 68) et *ʾIggèřèth Yəhūdāh* (n° 69) rappellent [[Noaḥ]], [[Sedom|Sədom]] et [[ʿĂmořāh]] ; [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] cite [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] nommément.

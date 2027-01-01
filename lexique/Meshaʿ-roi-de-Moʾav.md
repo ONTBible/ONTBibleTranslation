@@ -13,7 +13,7 @@
 
 ## Cent mille agneaux
 
-Méshaʿ est **mèlèkh** de [[Moʾav|Mōʾāv]], à l'orient de la mer Morte, et il élève des moutons. Il dépend du **mèlèkh** de [[Yisraʾel|YisřāʾÉl]]. Il doit donc lui livrer cent mille agneaux et la laine de cent mille béliers (*2 Rois* 3:4).
+Méshaʿ est **mèlèkh** de [[Moʾav|Mōʾāv]], à l'orient de la mer de Sel, et il élève des moutons. Il dépend du **mèlèkh** de [[Yisraʾel|YisřāʾÉl]]. Il doit donc lui livrer cent mille agneaux et la laine de cent mille béliers (*2 Rois* 3:4).
 
 À la mort d'[[ʾAḥʾav|ʾAḥʾāv]], il se révolte. Trois rois marchent contre lui, détruisent ses villes et bouchent ses sources. Enfermé dans sa dernière ville, il tente une sortie avec sept cents hommes, et il échoue. Alors il prend [[Le-fils-premier-ne-de-Meshaʿ|son fils aîné]], celui qui devait régner après lui, et l'offre en **ʿolāh**, brûlé sur la muraille. Les assiégeants s'en vont (*2 Rois* 3:27).
 

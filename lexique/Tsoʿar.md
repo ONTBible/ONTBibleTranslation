@@ -28,7 +28,7 @@ Et puis il n'y reste pas. « *Il eut peur d'habiter à Tsoʿař* ». Il monte 
 
 La petite ville a duré. Du haut du mont [[Nevo|Nəvō]], [[Mosheh|Moshèh]] regarde le pays où il n'entrera pas, et sa vue s'arrête à elle : « *jusqu'à Tsoʿař* » (*Deutéronome* 34:3). Les réfugiés de [[Moʾav|Mōʾāv]] y courent (*Ésaïe* 15:5).
 
-Au premier siècle, Flavius Josèphe dit qu'elle porte encore ce nom, « *car c'est ainsi que les Hébreux disent une petite chose* ». Au Moyen Âge, les géographes arabes appelaient la mer Morte ==la mer de Zugar==. On la place d'ordinaire au midi-orient de cette mer, à Ghor es-Safi, en Jordanie.
+Au premier siècle, Flavius Josèphe dit qu'elle porte encore ce nom, « *car c'est ainsi que les Hébreux disent une petite chose* ». Au Moyen Âge, les géographes arabes appelaient la mer de Sel ==la mer de Zugar==. On la place d'ordinaire au midi-orient de cette mer, à Ghor es-Safi, en Jordanie.
 
 ## Voir aussi
 
@@ -39,7 +39,7 @@ Les villes qui n'ont pas été épargnées : [[Sedom|Sədom]], [[ʿĂmořāh]], 
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix fois, dans ses deux graphies.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צֹעַר : une ville au midi-orient de la mer Morte.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צֹעַר : une ville au midi-orient de la mer de Sel.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 308-309 : la ville au temps des Croisades et chez les géographes arabes, et son emplacement à Ghor es-Safi.
 - [Flavius Josèphe, *Antiquités juives*, I, 11](https://www.gutenberg.org/ebooks/2848), dans la traduction anglaise de William Whiston : le nom encore en usage, et son explication.
 

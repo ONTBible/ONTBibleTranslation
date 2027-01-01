@@ -2127,7 +2127,7 @@
     "lac",
     "Sedom"
    ],
-   "texte": "Nos fiches appelaient le même lac de trois façons. L'hébreu aussi, mais pas les mêmes : yām ha-mèlaḥ, la mer de Sel (Genèse 14:3 et huit autres fois) ; yām hā-ʿăřāvāh, la mer de la ʿĂřāvāh (cinq fois) ; ha-yām ha-qadmōnī, la mer de l'orient (trois fois). Deutéronome 3:17 et Josué 3:16 donnent deux noms à la suite, pour qu'on ne se trompe pas. « Mer Morte » n'est dans aucun de ces versets. Choix fait le 24 décembre : « mer de Sel » partout, la forme la plus fréquente. Il n'est pas tenu jusqu'au bout : 30 fiches écrivent encore « mer Morte » au 1er janvier 2027.",
+   "texte": "Nos fiches appelaient le même lac de trois façons. L'hébreu aussi, mais pas les mêmes : yām ha-mèlaḥ, la mer de Sel (Genèse 14:3 et huit autres fois) ; yām hā-ʿăřāvāh, la mer de la ʿĂřāvāh (cinq fois) ; ha-yām ha-qadmōnī, la mer de l'orient (trois fois). Deutéronome 3:17 et Josué 3:16 donnent deux noms à la suite, pour qu'on ne se trompe pas. « Mer Morte » n'est dans aucun de ces versets. Choix fait le 24 décembre : « mer de Sel » partout, la forme la plus fréquente. Le 1er janvier 2027, les fiches qui écrivaient encore « mer Morte » ont suivi, hors le nom moderne des rouleaux et un manuscrit qu'on cite (fiche de Gūř).",
    "appuis": [
     "Genèse 14:3",
     "Deutéronome 3:17",
@@ -9082,7 +9082,7 @@
     "mashiah",
     "messager"
    ],
-   "texte": "Malachie 3:1 dit hā-ʾādōn (הָאָדוֹן), « le Maître », avec l'article. Rashi et Ibn Ezra y lisent YHWH ; David Qimḥi, vers 1200, y voit le māshīaḥ. La fiche publique de ʾādōn affirme que le mot avec l'article est YHWH, et donne ce verset en exemple. Elle gagnerait à signaler l'autre lecture, puisque le texte ne nomme personne.",
+   "texte": "Malachie 3:1 dit hā-ʾādōn (הָאָדוֹן), « le Maître », avec l'article. Rashi et Ibn Ezra y lisent YHWH ; David Qimḥi, vers 1200, y voit le māshīaḥ. La fiche publique de ʾādōn affirme que le mot avec l'article est YHWH, et donne ce verset en exemple. Le texte ne nomme personne : la fiche donne les deux lectures depuis le 1er janvier 2027.",
    "appuis": [
     "Malachie 3:1",
     "Exode 23:17",
@@ -9132,7 +9132,7 @@
     "mèlèkh",
     "mashiah"
    ],
-   "texte": "On parle souvent du « roi promis » d'Ésaïe 11. Or le passage dit un rameau sorti du tronc de Yishay, sur qui repose la řūaḥ. Ni mèlèkh, « roi », ni māshīaḥ n'y sont écrits entre 11:1 et 11:10. Le lien avec David, par Yishay, rend la lecture royale naturelle, mais c'est une lecture. Plusieurs fiches publiques disent « le roi promis » comme un fait.",
+   "texte": "On parle souvent du « roi promis » d'Ésaïe 11. Or le passage dit un rameau sorti du tronc de Yishay, sur qui repose la řūaḥ. Ni mèlèkh, « roi », ni māshīaḥ n'y sont écrits entre 11:1 et 11:10. Le lien avec David, par Yishay, rend la lecture royale naturelle, mais c'est une lecture. Dix fiches publiques disaient « le roi promis » comme un fait ; elles disent « le rameau sorti de Yishay » depuis le 1er janvier 2027.",
    "appuis": [
     "Ésaïe 11:1-10",
     "lexique/binah.md:45",
@@ -9742,6 +9742,43 @@
     "sources/README.md, notice du 025"
    ],
    "verifie": "relevé par les lecteurs eux-mêmes, puis vérifié sur l'image agrandie",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0416",
+   "genre": "texte",
+   "titre": "Quatre alefs portent un point dans toute la Bible hébraïque",
+   "aliases": [
+    "mappiq dans l'alef",
+    "alef pointé",
+    "dagesh dans alef"
+   ],
+   "texte": "Un alef ne prend pas de point, sauf quatre fois dans le texte imprimé : Genèse 43:26, Lévitique 23:17, Esdras 8:18 et Job 33:21. Trois sont des formes du verbe bōʾ, « venir », au sens de « faire venir » : on apporte. Gesenius (§ 14d) y voit un signe de lecture, qui dit de prononcer la lettre, et non un redoublement. Notre générateur l'avait pris pour un redoublement et écrivait « wa-yāvīʾʾū » ; il écrit « wa-yāvīʾū » depuis le 1er janvier 2027. Le codex de Leningrad, dans notre fichier, en a deux de plus, en Ruth 2:10 et 2:11, au début d'un mot.",
+   "appuis": [
+    "Genèse 43:26",
+    "Lévitique 23:17",
+    "Esdras 8:18",
+    "Job 33:21",
+    "Ruth 2:10-11",
+    "Gesenius-Kautzsch-Cowley, § 14d",
+    "scripts/translitterer.py"
+   ],
+   "verifie": "Les six alefs pointés ont été relevés en parcourant tout sources/he-wlc. Gesenius § 14d lu en ligne. La photo du codex n'a pas été regardée pour ces versets.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0417",
+   "genre": "erreur",
+   "titre": "Une lettre doublée qui semblait un bug était un fait du texte",
+   "aliases": [
+    "ʾʾ"
+   ],
+   "texte": "Un « ʾʾ » relevé en Esdras 8:18 avait été noté comme un défaut du générateur, à corriger un jour. En cherchant ce double signe dans toutes les tables, il est sorti quatre fois, et aux quatre endroits exacts où les éditions pointent l'alef. Chercher toutes les occurrences avant de corriger a changé la question : la lecture était mauvaise, mais le point était bien dans le manuscrit.",
+   "appuis": [
+    "sources/translitterations/he-wlc",
+    "OBS-0416"
+   ],
+   "verifie": "Recherche de ʾʾ dans les 39 tables : quatre résultats.",
    "date": "2027-01-01"
   }
  ]

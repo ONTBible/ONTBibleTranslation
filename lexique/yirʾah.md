@@ -38,7 +38,7 @@ Elle va aussi avec l'**ʾĕmūnāh**, l'appui ferme. Au bord de la mer, le peupl
 
 ## La dernière des six
 
-Sur le roi promis repose la **Řūaḥ** de **YHWH**, et la ==yiřʾath YHWH==, « la yiřʾāh de **YHWH** », ferme la liste de ce qu'elle lui donne (Ésaïe 11:2).
+Sur le rameau sorti de [[Yishai|Yishay]] repose la **Řūaḥ** de **YHWH**, et la ==yiřʾath YHWH==, « la yiřʾāh de **YHWH** », ferme la liste de ce qu'elle lui donne (Ésaïe 11:2).
 
 Le verset suivant commence par *wa-hăřīḥō*, « il respirera dans la yiřʾath **YHWH** ». Le verbe a les mêmes lettres que **řūaḥ**. On peut y entendre un jeu de mots ; d'autres pensent qu'un copiste s'est trompé.
 

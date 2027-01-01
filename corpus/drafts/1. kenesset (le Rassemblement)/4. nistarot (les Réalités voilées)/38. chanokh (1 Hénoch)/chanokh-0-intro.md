@@ -41,7 +41,7 @@ Araméen, IIIᵉ–Iᵉʳ siècle avant l'ère, par couches — les plus ancienn
 
 *Et l'araméen est revenu.* En 1952, la grotte 4 de Qumrân a rendu les fragments de onze manuscrits — publiés par Milik en 1976. Ils ne couvrent pas tout, loin de là, mais partout où ils parlent, ==c'est eux qui priment==. Ce n'est pas une préférence d'érudit : c'est le critère d'inclusion du projet. Le guèze est la traduction d'une traduction, et l'ONT n'entre dans un texte que par la langue où il pense.
 
-*C'est le modèle déclin → recouvrement dans sa forme la plus nette.* La réalité est antédiluvienne, la consignation est du Second Temple, et le témoin le plus proche de la source a passé dix-neuf siècles sous une pierre avant qu'on le lise. Dater ce livre « du IIᵉ siècle avant l'ère » et croire l'avoir situé, ce serait prendre la consignation pour l'origine.
+*C'est le modèle déclin → recouvrement dans sa forme la plus nette.* La réalité est antédiluvienne, la consignation est du Second Temple, et le témoin le plus proche de la source a passé dix-neuf siècles sous une pierre avant qu'on le lise. Dater ce livre « du IIᵉ siècle avant l'ère » et croire l'avoir situé, ce serait prendre la consignation pour l'origine.
 
 ## But
 
@@ -55,9 +55,9 @@ Sa réponse est architecturale : il fut mené à travers les étendues et il vit
 
 *C'est ce que ce livre apporte de plus lourd au corpus, et c'est aussi ce que la chaîne a le plus abîmé.*
 
-Les **ʿīřīn** (עִירִין) — les éveillés, ceux qui ne dorment pas — sont les gardiens du domaine céleste. Le grec a rendu le mot par *egrēgoroi*, le latin par *vigiles*, le français par « Veilleurs », et l'anglais par *Watchers*. Chaque maillon a gardé le sens et perdu le mot. L'araméen de *Daniel* 4 l'a gardé (4:10, 14 et 20).
+Les **ʿīřīn** (עִירִין) — les éveillés, ceux qui ne dorment pas — sont les gardiens du domaine céleste. Le grec a rendu le mot par *egrēgoroi*, le latin par *vigiles*, le français par « Veilleurs », et l'anglais par *Watchers*. Chaque maillon a gardé le sens et perdu le mot. L'araméen de *Daniel* 4 l'a gardé (4:10, 14 et 20).
 
-L'ONT ne traduit pas : ==**ʿīřīn** est intraduisible==, et il l'est déjà dans le corpus verrouillé — le *Sefar Gibbaraya* l'emploie. Ce n'est pas de la rigueur pour elle-même. « Veilleur » évoque une sentinelle, une figure de garde nocturne ; **ʿīřīn** dit ==l'état de ne pas dormir==, ce qui est autre chose : un état avant d'être un métier. Le livre s'en sert : devant le trône se tiennent « *ceux qui ne dorment pas* » (39:12-13), et à ceux qui sont descendus il est demandé pourquoi ils ont quitté « *le ciel haut, saint et éternel* » (15:3). Des êtres qui ne dorment jamais ==ont quitté leur poste==.
+L'ONT ne traduit pas : ==**ʿīřīn** est intraduisible==, et il l'est déjà dans le corpus verrouillé — le *Sefar Gibbaraya* l'emploie. Ce n'est pas de la rigueur pour elle-même. « Veilleur » évoque une sentinelle, une figure de garde nocturne ; **ʿīřīn** dit ==l'état de ne pas dormir==, ce qui est autre chose : un état avant d'être un métier. Le livre s'en sert : devant le trône se tiennent « *ceux qui ne dorment pas* » (39:12-13), et à ceux qui sont descendus il est demandé pourquoi ils ont quitté « *le ciel haut, saint et éternel* » (15:3). Des êtres qui ne dorment jamais ==ont quitté leur poste==.
 
 ## Ce que ce livre a déjà donné au corpus
 

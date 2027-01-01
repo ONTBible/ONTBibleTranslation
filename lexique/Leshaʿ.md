@@ -19,7 +19,7 @@ C'est le dernier mot de la description. Celui qui l'écrivait savait où l'on ar
 
 ## Les lieux qu'on a proposés
 
-- ==Des sources chaudes== à l'orient de la mer Morte, *Kallirrhoé*. Jérôme, vers l'an 400, le comprenait ainsi. Mais elles sont trop haut vers le septentrion pour fermer cette ligne.
+- ==Des sources chaudes== à l'orient de la mer de Sel, *Kallirrhoé*. Jérôme, vers l'an 400, le comprenait ainsi. Mais elles sont trop haut vers le septentrion pour fermer cette ligne.
 - [[Dan|Layish]], la ville que la tribu de [[Dan|Dān]] prendra tout au septentrion du pays. Il faut alors changer une lettre du mot : lire *Lèshèm*, son autre nom en *Josué* 19:47.
 
 Aucune des deux ne s'impose. L'ONT garde donc le nom, et laisse la place vide sur la carte.
