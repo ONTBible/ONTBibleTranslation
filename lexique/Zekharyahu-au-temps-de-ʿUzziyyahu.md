@@ -1,4 +1,4 @@
-# Zəkhařyāhū, au temps de ʿUzziyyāhū
+# ZəkhařYāhū, au temps de ʿUzziYYāhū
 
 ## Prononciation
 
@@ -12,28 +12,28 @@
 
 ## Le **Shém**
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu », de *zākhař*, se souvenir. Yāhū est une forme courte de **YHWH**.
+(*ZəkhařYāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu », de *zākhař*, se souvenir. Yāhū est une forme courte de **YHWH**.
 
 ## Tant qu'il était là
 
-[[ʿUzziyyahu|ʿUzziyyāhū]] devient **mèlèkh** de [[Yehudah|Yəhūdāh]] à seize ans. Au début, il cherche **ʾĔlohīm**, « *aux jours de Zəkhařyāhū* » (*2 Chroniques* 26:5). Cet homme sait comprendre les visions qui viennent de **ʾĔlohīm**. On peut aussi traduire : il apprend aux autres à les comprendre. Le **mèlèkh** réussit alors tout ce qu'il fait.
+[[ʿUzziyyahu|ʿUzziYYāhū]] devient **mèlèkh** de [[Yehudah|Yəhūdāh]] à seize ans. Au début, il cherche **ʾĔlohīm**, « *aux jours de ZəkhařYāhū* » (*2 Chroniques* 26:5). Cet homme sait comprendre les visions qui viennent de **ʾĔlohīm**. On peut aussi traduire : il apprend aux autres à les comprendre. Le **mèlèkh** réussit alors tout ce qu'il fait.
 
-On devine que Zəkhařyāhū le conseillait, mais le livre ne raconte aucune de leurs rencontres. Plus tard, [[ʿUzziyyahu|ʿUzziyyāhū]] se croit tout permis, et il entre au Temple brûler lui-même l'encens (*2 Chroniques* 26:16).
+On devine que ZəkhařYāhū le conseillait, mais le livre ne raconte aucune de leurs rencontres. Plus tard, [[ʿUzziyyahu|ʿUzziYYāhū]] se croit tout permis, et il entre au Temple brûler lui-même l'encens (*2 Chroniques* 26:16).
 
 ## Le même nom
 
 Dix autres personnes le portent.
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū de la tribu de Řəʾūvén]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū, chef du Temple sous Yoʾshiyyāhū]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū, descendant d'ʾĀsāf]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū, fils de Bənāyāh]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū, fils de Məshèlèmyāhū]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū, fils de Yishshiyyāh]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū, fils de Yəhōshāfāt]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū, fils de Yəvèřèkhyāhū]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū, fils de Ḥosāh]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū, père de Yiddō]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|ZəkhařYāhū de la tribu de Řəʾūvén]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū, chef du Temple sous YoʾshiYYāhū]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū, descendant d'ʾĀsāf]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū, fils de BənāYāh]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū, fils de MəshèlèmYāhū]]
+- [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū, fils de YishshiYYāh]]
+- [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū, fils de Yəhōshāfāt]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū, fils de YəvèřèkhYāhū]]
+- [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū, fils de Ḥosāh]]
+- [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū, père de Yiddō]]
 
 ## D'où nous le savons
 
@@ -47,3 +47,5 @@ Dix autres personnes le portent.
 — · זְכַרְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

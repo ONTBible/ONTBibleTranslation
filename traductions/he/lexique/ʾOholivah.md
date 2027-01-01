@@ -36,3 +36,5 @@
 ## Source
 
 172 · אׇהֳלִיבָה
+
+Nature : personne · lieu

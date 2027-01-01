@@ -34,7 +34,7 @@
 
 ## 我们知道名字的几个人
 
-[[Naqdimon|Nikodēmos]]（尼科代¯摩斯）夜里来见 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂），后来又帮忙安葬他（*约翰福音* 3:1-2 和 19:39）。[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]]（加姆利¯埃勒）在议会里发言，人们就打消了念头，不杀 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）派出的人了（*使徒行传* 5:33-40）。他们挨了打，然后被放走。另有一些 Pəřūshīm（珀噜¯席¯姆）信任了 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。他们在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），在他的门徒中间发言（*使徒行传* 15:5）。
+[[Naqdimon|Nikodēmos]]（尼科代¯摩斯）夜里来见 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂），后来又帮忙安葬他（*约翰福音* 3:1-2 和 19:39）。[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]]（加姆利¯埃勒）在议会里发言，人们就打消了念头，不杀 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）派出的人了（*使徒行传* 5:33-40）。他们挨了打，然后被放走。另有一些 Pəřūshīm（珀噜¯席¯姆）信任了 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。他们在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），在他的门徒中间发言（*使徒行传* 15:5）。
 
 而 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）说起自己是 Farisaios（法喱萨怡欧斯），不当作过去的事。他在议会面前喊道：“*我是* Farisaios（法喱萨怡欧斯），*是* Farisaioi *的儿子*”（*使徒行传* 23:6）。
 
@@ -58,3 +58,5 @@
 — · פְּרוּשִׁים
 
 G5330 · Φαρισαῖος
+
+Nature : peuple

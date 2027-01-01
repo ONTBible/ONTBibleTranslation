@@ -23,7 +23,7 @@
 
 家人：父亲 [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]]（择喇合）。
 
-儿子：[[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]]（玛勒基伊雅¯°）。
+儿子：[[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh]]（玛勒基伊雅¯°）。
 
 ## 我们从哪里知道
 
@@ -34,3 +34,5 @@
 ## Source
 
 2979 · יְאָתְרַי
+
+Nature : personne

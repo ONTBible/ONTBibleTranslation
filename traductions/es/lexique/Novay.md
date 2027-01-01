@@ -14,7 +14,7 @@
 
 En el texto hebreo, las consonantes dicen Nōvāy. La tradición de lectura, en cambio, pide cambiar la primera vocal. Se conservaron, pues, las dos formas. El hombre es el vigésimo de los jefes del pueblo en el compromiso escrito (*Nehemías* 10:20 (10:19)).
 
-Su vecino se llama [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]], como una ciudad. Muy cerca de ella había una ciudad llamada [[Nov]]: «[[ʿAnatot|ʿĂnāthōth]], [[Nov]], [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]]» (*Nehemías* 11:32). El nombre de Nōvāy viene quizá de ahí.
+Su vecino se llama [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]], como una ciudad. Muy cerca de ella había una ciudad llamada [[Nov]]: «[[ʿAnatot|ʿĂnāthōth]], [[Nov]], [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəYāh]]» (*Nehemías* 11:32). El nombre de Nōvāy viene quizá de ahí.
 
 ## Cómo lo sabemos
 
@@ -25,3 +25,5 @@ Su vecino se llama [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]], co
 ## Source
 
 5109 · נוֹבָי
+
+Nature : personne

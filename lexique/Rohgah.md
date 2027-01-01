@@ -30,3 +30,5 @@ Ses frères : [[ʾAḥi-fils-de-Shomer|ʾĂḥī]], [[Ḥubbah|Ḥubbāh]] et [[
 ## Source
 
 7303 · רָהְגָּה
+
+Nature : personne

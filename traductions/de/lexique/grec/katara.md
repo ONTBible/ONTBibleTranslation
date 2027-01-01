@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein Wort ruft Unglück auf jemanden herab: Das ist die (*katara* / κατάρα), der Fluch. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt sie an dreiundzwanzig von achtundzwanzig Stellen (*qəlālāh* / קְלָלָה | *katara* / κατάρα) wieder. *Deuteronomium* 11:26 stellt sie [[Yisraʾel|Yisřāʾél]] vor Augen, dem Segen gegenüber.
+Ein Wort ruft Unglück auf jemanden herab: Das ist die (*katara* / κατάρα), der Fluch. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt sie an dreiundzwanzig von achtundzwanzig Stellen (*qəlālāh* / קְלָלָה | *katara* / κατάρα) wieder. *Deuteronomium* 11:26 stellt sie [[Yisraʾel|YisřāʾÉl]] vor Augen, dem Segen gegenüber.
 
 Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] behält dieses Gegenüber bei: „*Aus demselben Mund kommen Segen und* katara“ (*Jakobus* 3:10). Der Brief an die Hebräer zeigt es an einem Feld. Die Erde, die den Regen trinkt und Nahrung gibt, empfängt den Segen; die, die Dornen trägt, ist „*der* kataras *nahe*“ (*Hebräer* 6:8).
 

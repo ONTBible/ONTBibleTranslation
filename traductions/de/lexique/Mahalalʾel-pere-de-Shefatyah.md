@@ -1,4 +1,4 @@
-# Mahălalʾél, Vater von Shəfatyāh
+# MahălalʾÉl, Vater von ShəfatYāh
 
 ## Aussprache
 
@@ -9,21 +9,21 @@
 
 ## Der **Shém**
 
-(*Mahălalʾél* / מַהֲלַלְאֵל) bedeutet „Lob Gottes“. Er endet mit **ʾÉl**, Gott.
+(*MahălalʾÉl* / מַהֲלַלְאֵל) bedeutet „Lob Gottes“. Er endet mit **ʾÉl**, Gott.
 
 ## Der Älteste auf der Liste
 
-Als [[Yerushalayim|Yəřūshālayim]] wieder besiedelt wird, wird [[ʿAtayah|ʿĂthāyāh]] mit seinen Vorfahren vorgestellt, vom nächsten bis zum fernsten. Mahălalʾél wird als Letzter genannt. Danach springt der Text direkt zu [[Perets-fils-de-Yehudah|Pèřèts]], dem Sohn von [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], der viele Jahrhunderte früher gelebt hat (*Nehemia* 11:4). Sein Name ist sehr alt: Der [[Mahalalʾel|andere Mahălalʾél]] der Bibel lebte vor den Wassern zur Zeit von [[Noaḥ]] (*Genesis* 5:12).
+Als [[Yerushalayim|Yəřūshālayim]] wieder besiedelt wird, wird [[ʿAtayah|ʿĂthāyāh]] mit seinen Vorfahren vorgestellt, vom nächsten bis zum fernsten. MahălalʾÉl wird als Letzter genannt. Danach springt der Text direkt zu [[Perets-fils-de-Yehudah|Pèřèts]], dem Sohn von [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], der viele Jahrhunderte früher gelebt hat (*Nehemia* 11:4). Sein Name ist sehr alt: Der [[Mahalalʾel|andere MahălalʾÉl]] der Bibel lebte vor den Wassern zur Zeit von [[Noaḥ]] (*Genesis* 5:12).
 
 ## Siehe auch
 
-Der Sohn: [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh]].
+Der Sohn: [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Mahalalʾel|Mahălalʾél, Sohn von Qénān]]
+- [[Mahalalʾel|MahălalʾÉl, Sohn von Qénān]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · מַהֲלַלְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 4111 gehört ihnen allen.
+
+Nature : personne

@@ -24,3 +24,5 @@ Son nom se termine, dans le texte hébreu, par la lettre ו. Une note des copist
 ## Source
 
 3299 · יַעֲשׂוֹ
+
+Nature : personne

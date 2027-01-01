@@ -14,7 +14,7 @@ The storm is covering the boat with waves, “*and he* ekatheuden” (*Matthew* 
 
 ### Lying down, in Hebrew
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it 17 times out of 19 for (*shākhav* / שָׁכַב | *katheudō* / καθεύδω), “to lie down”. This is the verb of the night when the child [[Shemuʾel|Shəmūʾél]] runs to [[ʿEli-kohen-à-Shiloh|ʿÉlī]] and is told: “*I did not call, go back and lie down*” (*1 Samuel* 3:5). That Hebrew verb is also said of the dead.
+The Septuagint, the Greek translation of the Hebrew Bible, uses it 17 times out of 19 for (*shākhav* / שָׁכַב | *katheudō* / καθεύδω), “to lie down”. This is the verb of the night when the child [[Shemuʾel|ShəmūʾÉl]] runs to [[ʿEli-kohen-à-Shiloh|ʿÉlī]] and is told: “*I did not call, go back and lie down*” (*1 Samuel* 3:5). That Hebrew verb is also said of the dead.
 
 ### “She is asleep”
 

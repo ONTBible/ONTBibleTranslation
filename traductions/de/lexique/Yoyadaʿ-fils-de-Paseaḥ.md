@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · יוֹיָדָע
 
 Mehrere Personen tragen diesen Namen; die Nummer 3111 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shéřévəyāh aus der Familie von Maḥlī
+# ShéřévəYāh aus der Familie von Maḥlī
 
 ## Aussprache
 
@@ -12,27 +12,27 @@
 
 ## Der **Shém**
 
-(*Shéřévəyāh* / שֵׁרֵבְיָה). Der Name bedeutet vielleicht „Yāh hat die brennende Hitze geschickt“. Yāh ist eine Kurzform von **YHWH**.
+(*ShéřévəYāh* / שֵׁרֵבְיָה). Der Name bedeutet vielleicht „Yāh hat die brennende Hitze geschickt“. Yāh ist eine Kurzform von **YHWH**.
 
 ## „Ein kluger Mann“
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ist auf dem Weg nach [[Yerushalayim|Yəřūshālayim]], und ihm fehlen [[Lewi|Ləwiyyim]], die Männer aus [[Lewi|Léwī]], die im Heiligtum dienen. Er lässt welche suchen. Man bringt ihm zuerst Shéřévəyāh, „*einen klugen Mann*“ aus der Familie von [[Maḥli-fils-de-Merari|Maḥlī]], mit achtzehn Söhnen und Brüdern (*Esra* 8:18).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ist auf dem Weg nach [[Yerushalayim|Yəřūshālayim]], und ihm fehlen [[Lewi|Ləwiyyim]], die Männer aus [[Lewi|Léwī]], die im Heiligtum dienen. Er lässt welche suchen. Man bringt ihm zuerst ShéřévəYāh, „*einen klugen Mann*“ aus der Familie von [[Maḥli-fils-de-Merari|Maḥlī]], mit achtzehn Söhnen und Brüdern (*Esra* 8:18).
 
 ## Das anvertraute Gold
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] überträgt ihm sofort eine schwere Aufgabe. Mit [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]], zehn anderen und Oberhäuptern der **kohănīm** soll er das Silber, das Gold und die Gegenstände hüten, die für das Haus Gottes bestimmt sind. ==Alles wird beim Aufbruch gewogen und bei der Ankunft noch einmal gewogen werden== (*Esra* 8:24-30).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] überträgt ihm sofort eine schwere Aufgabe. Mit [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]], zehn anderen und Oberhäuptern der **kohănīm** soll er das Silber, das Gold und die Gegenstände hüten, die für das Haus Gottes bestimmt sind. ==Alles wird beim Aufbruch gewogen und bei der Ankunft noch einmal gewogen werden== (*Esra* 8:24-30).
 
 ## Auf den Stufen
 
-In [[Yerushalayim|Yəřūshālayim]] hilft ein Shéřévəyāh dem Volk, die *tōřāh* zu verstehen, die Weisungen von [[Mosheh|Moshèh]], während [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sie liest (*Nehemia* 8:7). Einige Wochen später fastet das Volk. Shéřévəyāh steht auf dem Podium der [[Lewi|Ləwiyyim]]. Mit ihnen schreit er zu **YHWH**, dann ruft er der Menge zu: „*Steht auf, preist **YHWH**, euren **ʾĔlohīm**.*“ (*Nehemia* 9:5).
+In [[Yerushalayim|Yəřūshālayim]] hilft ein ShéřévəYāh dem Volk, die *tōřāh* zu verstehen, die Weisungen von [[Mosheh|Moshèh]], während [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sie liest (*Nehemia* 8:7). Einige Wochen später fastet das Volk. ShéřévəYāh steht auf dem Podium der [[Lewi|Ləwiyyim]]. Mit ihnen schreit er zu **YHWH**, dann ruft er der Menge zu: „*Steht auf, preist **YHWH**, euren **ʾĔlohīm**.*“ (*Nehemia* 9:5).
 
-Es ist wohl der Mann, der mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] gekommen ist. Ein [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]] unterschreibt auch die Verpflichtung des Volkes; auch das kann er sein.
+Es ist wohl der Mann, der mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] gekommen ist. Ein [[Shereveyah-Lewi-qui-scelle-l-engagement|ShéřévəYāh]] unterschreibt auch die Verpflichtung des Volkes; auch das kann er sein.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh, Léwī, der die Verpflichtung besiegelt]]
+- [[Shereveyah-Lewi-qui-scelle-l-engagement|ShéřévəYāh, Léwī, der die Verpflichtung besiegelt]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Eine weitere Person trägt ihn.
 — · שֵׁרֵבְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8274 gehört ihnen allen.
+
+Nature : personne

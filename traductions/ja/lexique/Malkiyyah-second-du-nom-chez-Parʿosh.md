@@ -1,4 +1,4 @@
-# Malkiyyāh（マㇽ゚キッヤー）、Pařʿosh（パㇽʿオㇱ）の一族でこの名の二人目
+# MalkiYYāh（マㇽ゚キッヤー）、Pařʿosh（パㇽʿオㇱ）の一族でこの名の二人目
 
 ## 発音
 
@@ -9,28 +9,28 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Malkiyyāh* / מַלְכִּיָּה)（マㇽ゚キッヤー）は「Yāhはわたしの王」という意味です。Yāhは**YHWH**の短い形です。
+(*MalkiYYāh* / מַלְכִּיָּה)（マㇽ゚キッヤー）は「Yāhはわたしの王」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 七人のうちの六番目
 
-[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（パㇽʿオㇱ）の一族は大きく、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの最初の帰還のとき、2 172人の男がいます（*エズラ記* 2:3）。後に、そのうち七人が、よその国の女性と結婚したために名を書きとめられます。このMalkiyyāh（マㇽ゚キッヤー）は六番目で、[[ʾElʿazar-de-la-famille-de-Parʿosh|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）と[[Benayah-de-la-famille-de-Parʿosh|Bənāyāh]]（ベ˘ナーヤー）のあいだにいます（*エズラ記* 10:25）。三つ上の名に、もう一人の[[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh]]（マㇽ゚キッヤー）がすでに出ています。[[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|三人目]]は、もっと先、[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（ʿハーリㇺ）の一族の中に出てきます（*エズラ記* 10:31）。つまりこの名は、この時代にはよくある名だったのです。
+[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（パㇽʿオㇱ）の一族は大きく、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの最初の帰還のとき、2 172人の男がいます（*エズラ記* 2:3）。後に、そのうち七人が、よその国の女性と結婚したために名を書きとめられます。このMalkiyyāh（マㇽ゚キッヤー）は六番目で、[[ʾElʿazar-de-la-famille-de-Parʿosh|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）と[[Benayah-de-la-famille-de-Parʿosh|BənāYāh]]（ベ˘ナーヤー）のあいだにいます（*エズラ記* 10:25）。三つ上の名に、もう一人の[[Malkiyyah-premier-du-nom-chez-Parʿosh|MalkiYYāh]]（マㇽ゚キッヤー）がすでに出ています。[[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|三人目]]は、もっと先、[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（ʿハーリㇺ）の一族の中に出てきます（*エズラ記* 10:31）。つまりこの名は、この時代にはよくある名だったのです。
 
 ## 同じ名の人
 
 ほかに12人がこの名を持っています。
 
-- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh（マㇽ゚キッヤー）、ʾĀsāf（アーサーㇷ）の先祖]]
-- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh（マㇽ゚キッヤー）、ʿĂdāyāh（ʿア˘ダーヤー）の先祖]]
-- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh（マㇽ゚キッヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
-- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh（マㇽ゚キッヤー）、Řékhāv（レーッハーヴ）の息子]]
-- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh（マㇽ゚キッヤー）、Ḥāřim（ʿハーリㇺ）の息子]]
-- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh（マㇽ゚キッヤー）、第五の組のkohén（コヘーン）]]
-- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh（マㇽ゚キッヤー）、誓約に印を押したkohén（コヘーン）]]
-- [[Malkiyyah-l-orfevre|Malkiyyāh（マㇽ゚キッヤー）、金細工師]]
-- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh（マㇽ゚キッヤー）、Ḥāřim（ʿハーリㇺ）の一族で、よその国の女性をめとった人]]
-- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh（マㇽ゚キッヤー）、Pařʿosh（パㇽʿオㇱ）の一族でこの名の一人目]]
-- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh（マㇽ゚キッヤー）、城壁の祝いにいた人]]
-- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh（マㇽ゚キッヤー）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）に遣わされたPashḥūř（パㇱʿフーㇽ）の父]]
+- [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh（マㇽ゚キッヤー）、ʾĀsāf（アーサーㇷ）の先祖]]
+- [[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh（マㇽ゚キッヤー）、ʿĂdāYāh（ʿア˘ダーヤー）の先祖]]
+- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|MalkiYYāh（マㇽ゚キッヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Malkiyyah-fils-de-Rekhav|MalkiYYāh（マㇽ゚キッヤー）、Řékhāv（レーッハーヴ）の息子]]
+- [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh（マㇽ゚キッヤー）、Ḥāřim（ʿハーリㇺ）の息子]]
+- [[Malkiyyah-kohen-du-cinquieme-tour|MalkiYYāh（マㇽ゚キッヤー）、第五の組のkohén（コヘーン）]]
+- [[Malkiyyah-kohen-qui-scelle-l-engagement|MalkiYYāh（マㇽ゚キッヤー）、誓約に印を押したkohén（コヘーン）]]
+- [[Malkiyyah-l-orfevre|MalkiYYāh（マㇽ゚キッヤー）、金細工師]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|MalkiYYāh（マㇽ゚キッヤー）、Ḥāřim（ʿハーリㇺ）の一族で、よその国の女性をめとった人]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|MalkiYYāh（マㇽ゚キッヤー）、Pařʿosh（パㇽʿオㇱ）の一族でこの名の一人目]]
+- [[Malkiyyah-present-à-la-fête-du-mur|MalkiYYāh（マㇽ゚キッヤー）、城壁の祝いにいた人]]
+- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh（マㇽ゚キッヤー）、TsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）に遣わされたPashḥūř（パㇱʿフーㇽ）の父]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@
 — · מַלְכִּיָּה
 
 この名を持つ人は何人もいます。4441番は、その全員に共通の番号です。
+
+Nature : personne

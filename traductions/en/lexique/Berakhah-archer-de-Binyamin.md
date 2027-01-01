@@ -30,3 +30,5 @@ A valley bears the same name. Long after [[Dawid|Dāwid]], a people saved from w
 — · בְּרָכָה
 
 The number 1294 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

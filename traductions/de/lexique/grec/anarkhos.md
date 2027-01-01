@@ -12,7 +12,7 @@
 
 *Arkhē* hat im Griechischen zwei Bedeutungen: der Anfang und die Herrschaft. Mit dem verneinenden *an-* hat (*anarkhos* / ἄναρχος) darum auch zwei. In der *Ilias* ist es eine Truppe ohne Anführer. Anderswo ist es das, was ==nicht angefangen hat==. Unsere „Anarchie“ kommt vom Fehlen eines Anführers.
 
-Die Erzählung schließt mit einem Lobpreis von [[Mikhaʾel|Mīkhāʾél]]. Die **kāvōd**, die Ehre und die Huldigung gebühren **ʾĔlohīm**, „*mit seiner* anarkhō *und lebendig machenden* **Řūaḥ**“ (*Apokalypse des Mose*, Kapitel 43). Hier verneint das Wort den Anfang. Der Satz endet seinerseits mit „*jetzt und immer und in den Zeitaltern der Zeitalter*“.
+Die Erzählung schließt mit einem Lobpreis von [[Mikhaʾel|MīkhāʾÉl]]. Die **kāvōd**, die Ehre und die Huldigung gebühren **ʾĔlohīm**, „*mit seiner* anarkhō *und lebendig machenden* **Řūaḥ**“ (*Apokalypse des Mose*, Kapitel 43). Hier verneint das Wort den Anfang. Der Satz endet seinerseits mit „*jetzt und immer und in den Zeitaltern der Zeitalter*“.
 
 ## Woher wir das wissen
 

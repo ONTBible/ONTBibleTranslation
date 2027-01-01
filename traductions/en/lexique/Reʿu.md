@@ -11,7 +11,7 @@
 
 ## The **Shém**
 
-(*Řəʿū* / רְעוּ). We hear in it *řéaʿ* (רֵעַ), ==the companion==, the one who walks beside you. It may be half of a longer name, Řəʿūʾél, “companion of **ʾÉl**”.
+(*Řəʿū* / רְעוּ). We hear in it *řéaʿ* (רֵעַ), ==the companion==, the one who walks beside you. It may be half of a longer name, ŘəʿūʾÉl, “companion of **ʾÉl**”.
 
 This is only a possibility. Others have thought of the name of a god, or of an Aramean people, the [[Ruʾua|Ruʾua]], settled along the Euphrates and the Tigris. ==The text does not explain it.==
 
@@ -54,3 +54,5 @@ His line: [[Pèlèg]] his father, [[Serug|Səřūg]] his son, then [[Naḥor-fil
 
 7466 · רְעוּ
 G4466 · Ῥαγαύ
+
+Nature : personne

@@ -12,7 +12,7 @@ Deux personnes vont au même endroit, et l'une y est avant l'autre. Le verbe (*f
 
 Le Nouveau Testament a les deux. [[Shaʾul-de-Tarsos|Shāʾūl]] rassure les Thessaloniciens au sujet de leurs morts : « *nous les vivants, ceux qui restent jusqu'à la venue du Seigneur, nous ne* fthasōmen *pas ceux qui se sont endormis* » (*1 Thessaloniciens* 4:15).
 
-Ailleurs, il s'agit d'atteindre. [[Yisraʾel|Yisřāʾél]] poursuivait une *Tōřāh* de **tsədāqāh**, et « *n'est pas arrivé jusqu'à la* Tōřāh » (*Romains* 9:31). [[Shaʾul-de-Tarsos|Shāʾūl]], lui, est arrivé jusqu'aux Corinthiens avec la bonne nouvelle (*2 Corinthiens* 10:14).
+Ailleurs, il s'agit d'atteindre. [[Yisraʾel|YisřāʾÉl]] poursuivait une *Tōřāh* de **tsədāqāh**, et « *n'est pas arrivé jusqu'à la* Tōřāh » (*Romains* 9:31). [[Shaʾul-de-Tarsos|Shāʾūl]], lui, est arrivé jusqu'aux Corinthiens avec la bonne nouvelle (*2 Corinthiens* 10:14).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie pour le règne. « *Si c'est par la* **Řūaḥ** d'**ʾĔlohīm** *que je chasse les* daimonia, *alors le règne* d'**ʾĔlohīm** efthasen *sur vous* » (*Matthieu* 12:28). Le verbe est au passé : c'est arrivé.
 

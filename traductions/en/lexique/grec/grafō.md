@@ -23,7 +23,7 @@ The most frequent form is *gegraptai*. It is usually translated “it is written
 
 ### A hand that writes
 
-The verb also keeps its everyday meaning. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] can no longer speak: he asks for a tablet and *egrapsen* the name of his son (*Luke* 1:63). [[Shaʾul-de-Tarsos|Shāʾūl]] ends a letter with a greeting in his own hand and adds: “*this is how I* grafō” (*2 Thessalonians* 3:17). *Luke*, at the beginning of his book, wants to “grapsai” for [[Teofilos|Theofilos]], in good order (*Luke* 1:3).
+The verb also keeps its everyday meaning. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] can no longer speak: he asks for a tablet and *egrapsen* the name of his son (*Luke* 1:63). [[Shaʾul-de-Tarsos|Shāʾūl]] ends a letter with a greeting in his own hand and adds: “*this is how I* grafō” (*2 Thessalonians* 3:17). *Luke*, at the beginning of his book, wants to “grapsai” for [[Teofilos|Theofilos]], in good order (*Luke* 1:3).
 
 *Revelation* has the most uses, 29. The one who sees receives an order there: “Grapson, *for these words are sure and true*” (*Revelation* 21:5). *John*, for its part, ends on what was not put in writing. If someone tried to write it all, it says, the world would not hold “*the* grafomena *books*” (*John* 21:25).
 

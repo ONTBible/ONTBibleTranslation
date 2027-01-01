@@ -1,4 +1,4 @@
-# Yəhōḥānān（耶荷¯海¯纳¯恩），Tōviyyāh（托¯维伊雅¯°）的儿子
+# Yəhōḥānān（耶荷¯海¯纳¯恩），TōviYYāh（托¯维伊雅¯°）的儿子
 
 ## 读音
 
@@ -15,26 +15,26 @@
 
 ## 一门好亲事
 
-他的父亲 [[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（托¯维伊雅¯°）被称为“*那个 [[ʿAmmon|ʿAmmonī]]*（亚姆摩尼¯）”，就是 [[ʿAmmon|ʿAmmōn]]（亚姆摩¯恩）人（*尼希米记* 2:10）。他反对修城墙。可是他儿子的名字，说的却是 **YHWH**。
+他的父亲 [[Toviyyah-l-ʿAmmoni|TōviYYāh]]（托¯维伊雅¯°）被称为“*那个 [[ʿAmmon|ʿAmmonī]]*（亚姆摩尼¯）”，就是 [[ʿAmmon|ʿAmmōn]]（亚姆摩¯恩）人（*尼希米记* 2:10）。他反对修城墙。可是他儿子的名字，说的却是 **YHWH**。
 
-Yəhōḥānān（耶荷¯海¯纳¯恩）娶了 [[Meshullam-fils-de-Berekhyah|Məshullām]]（默舒勒拉¯姆）的女儿，而 [[Meshullam-fils-de-Berekhyah|Məshullām]]（默舒勒拉¯姆）修过这道城墙的两段（*尼希米记* 3:4 和 3:30）。==对头的家和修墙人的家，成了一家。==靠着这样的亲事，许多 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）人都和 [[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（托¯维伊雅¯°）有誓约（*尼希米记* 6:18）。
+Yəhōḥānān（耶荷¯海¯纳¯恩）娶了 [[Meshullam-fils-de-Berekhyah|Məshullām]]（默舒勒拉¯姆）的女儿，而 [[Meshullam-fils-de-Berekhyah|Məshullām]]（默舒勒拉¯姆）修过这道城墙的两段（*尼希米记* 3:4 和 3:30）。==对头的家和修墙人的家，成了一家。==靠着这样的亲事，许多 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）人都和 [[Toviyyah-l-ʿAmmoni|TōviYYāh]]（托¯维伊雅¯°）有誓约（*尼希米记* 6:18）。
 
 ## 另见
 
-家人：父亲 [[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（托¯维伊雅¯°）。
+家人：父亲 [[Toviyyah-l-ʿAmmoni|TōviYYāh]]（托¯维伊雅¯°）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|ʾĂmařyāh（阿˘玛尔雅¯°）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|ʾĂmařYāh（阿˘玛尔雅¯°）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Bévay（贝瓦伊）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān（耶荷¯海¯纳¯恩），Yəhōshāfāt（耶荷¯沙¯法¯特）的军队首领]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān（耶荷¯海¯纳¯恩），ʾÈlyāshīv（艾勒雅¯席¯弗）的儿子]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（耶荷¯海¯纳¯恩），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（耶荷¯海¯纳¯恩），MəshèlèmYāhū（默榭列姆雅¯胡¯）的儿子]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān（耶荷¯海¯纳¯恩），出席城墙庆典的人]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（耶荷¯海¯纳¯恩），Yishmāʿéʾl（易什玛¯蔼′勒）的父亲]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān（耶荷¯海¯纳¯恩），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（耶荷¯海¯纳¯恩），YishmāʿÉʾl（易什玛¯蔼′勒）的父亲]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān（耶荷¯海¯纳¯恩），ʿĂzařYāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -48,3 +48,5 @@ Yəhōḥānān（耶荷¯海¯纳¯恩）娶了 [[Meshullam-fils-de-Berekhyah|M
 — · יְהוֹחָנָן
 
 叫这个名字的不止一个人；编号 3076 是他们共用的。
+
+Nature : personne

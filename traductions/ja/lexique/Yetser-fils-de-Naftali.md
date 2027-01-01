@@ -25,7 +25,7 @@
 
 家：父[[Naftali|Naftālī]]（ナㇷターリ゚ー）。
 
-兄弟：[[Yaḥtseʾel|Yaḥtsəʾél]]（ヤʿㇵツェ˘エーㇽ゚）、[[Guni-fils-de-Naftali|Gūnī]]（グーニー）、[[Shillem|Shillém]]（シッレ゚ーㇺ）。
+兄弟：[[Yaḥtseʾel|YaḥtsəʾÉl]]（ヤʿㇵツェ˘エーㇽ゚）、[[Guni-fils-de-Naftali|Gūnī]]（グーニー）、[[Shillem|Shillém]]（シッレ゚ーㇺ）。
 
 ## どうして分かるのか
 
@@ -36,3 +36,5 @@
 ## Source
 
 3337 · יֵצֶר
+
+Nature : personne

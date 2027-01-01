@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, kohén of the family of Pashḥūř
+# YishmāʿÉʾl, kohén of the family of Pashḥūř
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) means “**ʾÉl** hears”. **ʾÉl** is a name of God.
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל) means “**ʾÉl** hears”. **ʾÉl** is a name of God.
 
 ## The name of a foreign woman's son
 
-The first [[Yishmaʿeʾl|Yishmāʿéʾl]] was the son of [[ʾAvraham|ʾAvřāhām]] and of [[Hagar|Hāgāř]], a woman of [[Mitsrayim|Mitsřayim]]. One day, his mother and he were sent away, with bread and a skin of water (*Genesis* 21:14).
+The first [[Yishmaʿeʾl|YishmāʿÉʾl]] was the son of [[ʾAvraham|ʾAvřāhām]] and of [[Hagar|Hāgāř]], a woman of [[Mitsrayim|Mitsřayim]]. One day, his mother and he were sent away, with bread and a skin of water (*Genesis* 21:14).
 
 In the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], a **kohén** of the family of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] bears this name. He has married a foreign woman, and he is asked to send her away. He is the third of his family on the list (*Ezra* 10:22). The book does not make the connection.
 
@@ -22,11 +22,11 @@ In the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], a **kohén** of the fam
 
 Five other people bear it.
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl, son of ʾAvřāhām]]
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl, son of ʾĀtsél]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, son of Nəthanyāh]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl, son of Yəhōḥānān]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl, father of Zəvadyāhū]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl, son of ʾAvřāhām]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl, son of ʾĀtsél]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, son of NəthanYāh]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl, son of Yəhōḥānān]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl, father of ZəvadYāhū]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Five other people bear it.
 — · יִשְׁמָעֵאל
 
 Several people bear this name; the number 3458 belongs to all of them.
+
+Nature : personne

@@ -36,3 +36,5 @@ L'autre lieu de la rencontre : [[Appiou-Foron|Appiou Foron]]. La ville au bout d
 ## Source
 
 G4999 · Τρεῖς Ταβέρναι
+
+Nature : lieu

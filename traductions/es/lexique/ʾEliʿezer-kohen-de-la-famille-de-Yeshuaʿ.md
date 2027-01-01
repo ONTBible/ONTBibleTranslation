@@ -14,7 +14,7 @@
 
 ## Una mano dada
 
-Después de tres meses de investigación, la lista de los hombres casados con extranjeras está lista. Los **kohănīm** van a la cabeza. ʾĔlīʿèzèř es el segundo, después de [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh]] (*Esdras* 10:18). Es de la familia de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], el gran **kohén** del primer regreso.
+Después de tres meses de investigación, la lista de los hombres casados con extranjeras está lista. Los **kohănīm** van a la cabeza. ʾĔlīʿèzèř es el segundo, después de [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|MaʿăséYāh]] (*Esdras* 10:18). Es de la familia de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], el gran **kohén** del primer regreso.
 
 Él y los suyos «*dieron su mano*»: se comprometen a despedir a sus mujeres. Ofrecen un carnero por su falta (*Esdras* 10:19). Qué fue de esas mujeres, el libro no lo cuenta.
 
@@ -44,3 +44,5 @@ Otras diez personas lo llevan.
 — · אֱלִיעֶזֶר
 
 Varias personas llevan este nombre; el número 461 es el de todas ellas.
+
+Nature : personne

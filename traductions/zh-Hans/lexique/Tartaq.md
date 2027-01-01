@@ -32,3 +32,5 @@
 ## Source
 
 8662 · תַּרְתָּק
+
+Nature : dieu

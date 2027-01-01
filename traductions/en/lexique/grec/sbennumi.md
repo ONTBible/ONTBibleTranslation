@@ -13,7 +13,7 @@ The fire burns low, and then there is none. The verb (*sbennumi* / σβέννυ�
 
 ### The wick that smokes
 
-*Matthew* 12:20 takes up a saying of [[Yeshaʿyahu|Yəshaʿyāhū]]: “*he will not break a bruised reed, and he will not* sbesei *a wick that is smoking*”. The Hebrew here has the verb *kāvāh* (*Isaiah* 42:3). *Kāvāh* is also behind “*the fire does not* sbennutai” (*Mark* 9:48), taken from the last sentence of the same book (*Isaiah* 66:24).
+*Matthew* 12:20 takes up a saying of [[Yeshaʿyahu|YəshaʿYāhū]]: “*he will not break a bruised reed, and he will not* sbesei *a wick that is smoking*”. The Hebrew here has the verb *kāvāh* (*Isaiah* 42:3). *Kāvāh* is also behind “*the fire does not* sbennutai” (*Mark* 9:48), taken from the last sentence of the same book (*Isaiah* 66:24).
 
 Some young women who are short of oil say it of their lamps: “*our lamps* sbennuntai” (*Matthew* 25:8). The shield of trust makes it possible to *sbesai* all the flaming arrows of the evil one (*Ephesians* 6:16).
 

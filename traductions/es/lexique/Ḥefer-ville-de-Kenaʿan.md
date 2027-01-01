@@ -28,3 +28,5 @@ En la lista de los reyes, la ciudad viene justo después de [[Tappuaḥ|Tappūa�
 ## Source
 
 2660 b · חֵפֶר
+
+Nature : lieu

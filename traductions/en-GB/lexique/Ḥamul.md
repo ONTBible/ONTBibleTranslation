@@ -35,3 +35,5 @@ Brother: [[Ḥetsron-fils-de-Perets|Ḥètsřōn]].
 ## Source
 
 2538 · חָמוּל
+
+Nature : personne

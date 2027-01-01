@@ -1,4 +1,4 @@
-# Zəvadyāh, kohén aus der Familie von ʾImméř
+# ZəvadYāh, kohén aus der Familie von ʾImméř
 
 ## Aussprache
 
@@ -10,23 +10,23 @@
 
 ## Der **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה) bedeutet „Yāh hat ein Geschenk gemacht“. Yāh ist eine Kurzform von **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה) bedeutet „Yāh hat ein Geschenk gemacht“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Die kürzeste Zeile
 
-Bei den **kohănīm** geht die Liste der Männer, die mit fremden Frauen verheiratet sind, Familie für Familie vor. Die von [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] passt in eine Zeile. Sie enthält nur zwei Namen, [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] und Zəvadyāh (*Esra* 10:20).
+Bei den **kohănīm** geht die Liste der Männer, die mit fremden Frauen verheiratet sind, Familie für Familie vor. Die von [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] passt in eine Zeile. Sie enthält nur zwei Namen, [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] und ZəvadYāh (*Esra* 10:20).
 
-Zəvadyāh ist nicht das [[Zevadyah-fils-de-Mikhaʾel|Oberhaupt]] gleichen Namens, das mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus [[Bavel|Bāvèl]] zurückgekehrt ist. Jener gehört zu einer anderen Familie, die keine Familie von **kohănīm** ist.
+ZəvadYāh ist nicht das [[Zevadyah-fils-de-Mikhaʾel|Oberhaupt]] gleichen Namens, das mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus [[Bavel|Bāvèl]] zurückgekehrt ist. Jener gehört zu einer anderen Familie, die keine Familie von **kohănīm** ist.
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, Sohn von ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, Sohn von Bəřiʿāh]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, Sohn von Mīkhāʾél]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, Sohn von Yəřoḥām]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, Sohn von ʿĂsāhʾél]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, Sohn von ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, Sohn von Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, Sohn von MīkhāʾÉl]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, Sohn von Yəřoḥām]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, Sohn von ʿĂsāhʾÉl]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Fünf weitere Personen tragen ihn.
 — · זְבַדְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2069 gehört ihnen allen.
+
+Nature : personne

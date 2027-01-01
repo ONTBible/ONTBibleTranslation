@@ -1,4 +1,4 @@
-# Yèřèd, son of Mahălalʾél
+# Yèřèd, son of MahălalʾÉl
 
 ## Pronunciation
 
@@ -25,7 +25,7 @@ These stories are a rereading of *Genesis* 6:1-4. *Genesis* itself does not plac
 
 Of this son, the text says a strange thing: “*he was no more, for **ʾĔlohīm** had taken him*” (*Genesis* 5:24). ==The father has going down for a name. The son does not go down to **Shəʾōl**: he is taken.== The text does not point out this contrast. It leaps to the ear when you know the verb.
 
-In the Hebrew Bible, one other man leaves this way: [[ʾEliyyahu|ʾÉliyyāhū]], who goes up in the storm (*2 Kings* 2:11).
+In the Hebrew Bible, one other man leaves this way: [[ʾEliyyahu|ʾÉliYYāhū]], who goes up in the storm (*2 Kings* 2:11).
 
 ## What we know about him
 
@@ -41,7 +41,7 @@ The verb “to go down”, which the Hebrew lets us hear, is no longer heard in 
 
 ## See also
 
-Line: [[Mahălalʾél]], the father; [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], the son.
+Line: [[MahălalʾÉl]], the father; [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], the son.
 
 Where one goes down: **Shəʾōl**.
 
@@ -65,3 +65,5 @@ One other person bears it.
 G2391 · Ἰάρετ
 
 Several people bear this name; the number 3382 belongs to all of them.
+
+Nature : personne

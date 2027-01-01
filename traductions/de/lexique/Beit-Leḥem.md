@@ -24,7 +24,7 @@ Die Erzählung kommt hier durch Trauer und durch Geburten vorbei:
 
 - [[Řāḥél]] stirbt auf dem Weg bei einer Geburt, und man begräbt sie dort; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] richtet auf ihrem Grab einen Gedenkstein auf (*Genesis* 35:16-20);
 - eine Hungersnot treibt [[ʾĔlīmèlèkh]] und [[Naʿomi|Noʿŏmī]] aus ==dem Haus des Brotes== fort; [[Naʿomi|Noʿŏmī]] kehrt leer dorthin zurück, mit [[Rut|Řūth]], zu Beginn der Gerstenernte (*Rut* 1:1-22);
-- [[Shemuʾel|Shəmūʾél]] kommt dorthin, um den jüngsten der Söhne von [[Yishai|Yishay]] zu salben, den man bei den Tieren gelassen hatte: [[Dāwid]] (*1. Samuel* 16:1-13).
+- [[Shemuʾel|ShəmūʾÉl]] kommt dorthin, um den jüngsten der Söhne von [[Yishai|Yishay]] zu salben, den man bei den Tieren gelassen hatte: [[Dāwid]] (*1. Samuel* 16:1-13).
 
 ### Das Wasser am Tor
 
@@ -32,7 +32,7 @@ Jahre später ist [[Dāwid]] in einer Höhle versteckt, und eine Besatzung der [
 
 ### Die Kleine unter den Tausenden
 
-*Micha* 5:1 (5:2) wendet sich an sie: „*und du, Béth Lèḥèm [[ʾEfratah|ʾÈfřāthāh]], zu klein, um zu den Tausenden von* [[Yehudah|Yəhūdāh]] *zu zählen, aus dir wird mir der hervorgehen, der* [[Yisřāʾél]] *regieren wird — und seine Ursprünge sind von einst, aus den Tagen* des **ʿōlām**.“ *Matthäus* 2 führt diesen Vers für die Geburt von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] an; *Lukas* 2:4 nennt Béth Lèḥèm „*die Stadt von* [[Dāwid]]“. Und als der König die Kinder des Ortes töten lässt, greift *Matthäus* 2:18 *Jeremia* 31:15 auf — ==[[Řāḥél]] weint um ihre Kinder==, sie, die an diesem Weg begraben ist.
+*Micha* 5:1 (5:2) wendet sich an sie: „*und du, Béth Lèḥèm [[ʾEfratah|ʾÈfřāthāh]], zu klein, um zu den Tausenden von* [[Yehudah|Yəhūdāh]] *zu zählen, aus dir wird mir der hervorgehen, der* [[YisřāʾÉl]] *regieren wird — und seine Ursprünge sind von einst, aus den Tagen* des **ʿōlām**.“ *Matthäus* 2 führt diesen Vers für die Geburt von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] an; *Lukas* 2:4 nennt Béth Lèḥèm „*die Stadt von* [[Dāwid]]“. Und als der König die Kinder des Ortes töten lässt, greift *Matthäus* 2:18 *Jeremia* 31:15 auf — ==[[Řāḥél]] weint um ihre Kinder==, sie, die an diesem Weg begraben ist.
 
 ## Auf Griechisch
 
@@ -66,3 +66,5 @@ Béth Lèḥèm
 
 1035 · בֵּית לֶחֶם
 G965 · Βηθλέεμ
+
+Nature : lieu

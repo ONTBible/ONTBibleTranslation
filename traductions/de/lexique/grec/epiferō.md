@@ -12,7 +12,7 @@ Hand an jemanden legen, den Krieg zu ihm tragen, eine Anklage gegen ihn vorbring
 
 Die beiden Stellen hier gehören zu der Seite, die drückt. [[Shaʾul-de-Tarsos|Shāʾūl]] stellt eine Frage, die er selbst für allzu menschlich hält: „*Wäre* **ʾĔlohīm** *ungerecht, der den Zorn* epiferōn? *Ich rede, wie ein Mensch redet*“ (*Römer* 3:5).
 
-Die andere Stelle ist eine Weigerung. [[Mikhaʾel|Mīkhāʾél]] streitet mit dem *diabolos*, dem Ankläger, um den Leichnam von [[Mosheh|Moshèh]]. Und doch „*wagte er nicht, ein beleidigendes Urteil zu* epenenkein, *sondern sagte: Der Herr weise dich zurecht*“ (*Judas* 1:9).
+Die andere Stelle ist eine Weigerung. [[Mikhaʾel|MīkhāʾÉl]] streitet mit dem *diabolos*, dem Ankläger, um den Leichnam von [[Mosheh|Moshèh]]. Und doch „*wagte er nicht, ein beleidigendes Urteil zu* epenenkein, *sondern sagte: Der Herr weise dich zurecht*“ (*Judas* 1:9).
 
 ## Woher wir das wissen
 

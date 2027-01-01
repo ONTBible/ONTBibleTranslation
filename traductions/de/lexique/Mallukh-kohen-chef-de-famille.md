@@ -14,11 +14,11 @@
 
 ## Der Fünfte von zweiundzwanzig
 
-Mallūkh ist ein **kohén**, ein Mann, der im Heiligtum dient. Als [[Zerubbavel|Zəřubbāvèl]] eine erste Gruppe aus [[Bavel|Bāvèl]] zurückführt, machen sich zweiundzwanzig Oberhäupter der **kohănīm** mit auf den Weg. Mallūkh ist der fünfte, zwischen [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]] und [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Nehemia* 12:2).
+Mallūkh ist ein **kohén**, ein Mann, der im Heiligtum dient. Als [[Zerubbavel|Zəřubbāvèl]] eine erste Gruppe aus [[Bavel|Bāvèl]] zurückführt, machen sich zweiundzwanzig Oberhäupter der **kohănīm** mit auf den Weg. Mallūkh ist der fünfte, zwischen [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh]] und [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Nehemia* 12:2).
 
 Nach ihm leitet [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] die Familie. In diesem Vers ist der Name von Mallūkh anders geschrieben, mit einem Buchstaben mehr, und die Überlieferung des Vorlesens schlägt noch eine andere Form vor (*Nehemia* 12:14).
 
-## Auf der Urkunde von Nəḥèmyāh
+## Auf der Urkunde von NəḥèmYāh
 
 Ein Mallūkh besiegelt die Verpflichtung des Volkes, als neunter der **kohănīm** (*Nehemia* 10:5 (10:4)). Seit der Rückkehr sind viele Jahre vergangen. Vielleicht handelt es sich um einen Enkel oder um die Familie, die mit dem Namen ihres Vorfahren unterschreibt.
 
@@ -31,7 +31,7 @@ Vier weitere Personen tragen ihn.
 - [[Mallukh-de-la-famille-de-Bani|Mallūkh aus der Familie von Bānī]]
 - [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh aus der Familie von Ḥāřim]]
 - [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh, Oberhaupt des Volkes, das die Verpflichtung unterschreibt]]
-- [[Mallukh-fils-de-Ḥashavyah|Mallūkh, Sohn von Ḥăshavyāh]]
+- [[Mallukh-fils-de-Ḥashavyah|Mallūkh, Sohn von ḤăshavYāh]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Vier weitere Personen tragen ihn.
 — · מַלּוּךְ
 
 Mehrere Personen tragen diesen Namen; die Nummer 4409 gehört ihnen allen.
+
+Nature : personne

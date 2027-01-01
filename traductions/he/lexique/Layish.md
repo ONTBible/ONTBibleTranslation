@@ -27,3 +27,5 @@
 ## Source
 
 3889 · לַיִשׁ
+
+Nature : personne

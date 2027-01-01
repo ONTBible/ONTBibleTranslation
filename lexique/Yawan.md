@@ -54,3 +54,5 @@ Sa maison : [[Yafet|Yèfèth]] son père, [[Noaḥ]] son grand-père. Ses fils :
 
 3120 · יָוָן
 G1671 · Ἑλλάς
+
+Nature : personne · peuple · lieu

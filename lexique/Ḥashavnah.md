@@ -15,7 +15,7 @@
 
 ## Le premier-né du troupeau
 
-Ḥăshavnāh est le trente-septième des chefs du peuple, entre [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] et [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh]] (*Néhémie* 10:26 (10:25)). Il n'est nommé qu'ici.
+Ḥăshavnāh est le trente-septième des chefs du peuple, entre [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] et [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|MaʿăséYāh]] (*Néhémie* 10:26 (10:25)). Il n'est nommé qu'ici.
 
 Avec les autres, il s'engage pour ses fils et pour ses bêtes. Les premiers-nés, y compris ceux des vaches et des brebis, seront présentés à la maison de Dieu, aux **kohănīm** qui y servent (*Néhémie* 10:37 (10:36)).
 
@@ -28,3 +28,5 @@ Avec les autres, il s'engage pour ses fils et pour ses bêtes. Les premiers-nés
 ## Source
 
 2812 · חֲשַׁבְנָה
+
+Nature : personne

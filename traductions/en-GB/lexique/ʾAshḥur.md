@@ -22,9 +22,9 @@ He has two wives, [[Ḥelʾah|Ḥèlʾāh]] and [[Naʿarah|Naʿăřāh]] (*1 Chr
 
 ## See also
 
-Parents: [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], the father, and [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh]], the mother.
+Parents: [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], the father, and [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh]], the mother.
 
-Brothers: [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], [[Kalev-fils-de-Ḥetsron|Kālév]] and [[Seguv-fils-de-Ḥetsron|Səgūv]].
+Brothers: [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], [[Kalev-fils-de-Ḥetsron|Kālév]] and [[Seguv-fils-de-Ḥetsron|Səgūv]].
 
 Wives: [[Ḥelʾah|Ḥèlʾāh]] and [[Naʿarah|Naʿăřāh]].
 
@@ -39,3 +39,5 @@ His children: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéf
 ## Source
 
 806 · אַשְׁחוּר
+
+Nature : personne

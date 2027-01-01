@@ -11,7 +11,7 @@
 
 [[Dawid|Dāwid]] speaks of [[Golyat|Golyāth]]: “*this* ʿāřél [[Pelishtim|Pəlishtī]]” (*1 Samuel* 17:36). The *ʿāřél* is the man whose **bāsāř** has not received the **mīlāh**. The Septuagint, the Greek translation of the Hebrew Bible, uses for it (*aperitmētos* / ἀπερίτμητος), “not cut around”: in the 27 uses compared, the Hebrew is always (*ʿāřél* / עָרֵל | *aperitmētos* / ἀπερίτμητος).
 
-[[Yirmeyahu|Yiřməyāhū]] already called the house of [[Yisraʾel|Yisřāʾél]] *ʿāřél* of **lév** (*Jeremiah* 9:25 (9:26)). [[Stefanos]] throws the word at his judges, and adds the ear: “*Stiff necks,* aperitmētoi *of* **lév** *and of ears, you always resist the* **Řūaḥ ha-Qodèsh**” (*Acts of the Apostles* 7:51).
+[[Yirmeyahu|YiřməYāhū]] already called the house of [[Yisraʾel|YisřāʾÉl]] *ʿāřél* of **lév** (*Jeremiah* 9:25 (9:26)). [[Stefanos]] throws the word at his judges, and adds the ear: “*Stiff necks,* aperitmētoi *of* **lév** *and of ears, you always resist the* **Řūaḥ ha-Qodèsh**” (*Acts of the Apostles* 7:51).
 
 ## How we know this
 

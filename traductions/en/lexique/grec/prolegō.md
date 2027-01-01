@@ -23,7 +23,7 @@ Sometimes “before” only means “above”, or “already”. “*I have* pro
 
 ### Scripture
 
-Scripture too spoke in advance. [[Kefaʾ|Kéfāʾ]] quotes what “*the* **Řūaḥ ha-Qodèsh** proeipe *by the mouth of* [[Dawid|Dāwid]]” (*Acts of the Apostles* 1:16). [[Shaʾul-de-Tarsos|Shāʾūl]] says the same: “*as* [[Yeshaʿyahu|Yəshaʿyāhū]] proeirēken” (*Romans* 9:29).
+Scripture too spoke in advance. [[Kefaʾ|Kéfāʾ]] quotes what “*the* **Řūaḥ ha-Qodèsh** proeipe *by the mouth of* [[Dawid|Dāwid]]” (*Acts of the Apostles* 1:16). [[Shaʾul-de-Tarsos|Shāʾūl]] says the same: “*as* [[Yeshaʿyahu|YəshaʿYāhū]] proeirēken” (*Romans* 9:29).
 
 ## How we know this
 

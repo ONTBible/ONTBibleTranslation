@@ -13,7 +13,7 @@
 
 Jemandem ist Unrecht geschehen, und er ruft Götter und Menschen als Zeugen an: So verwenden die Griechen (*diamarturomai* / διαμαρτύρομαι). In dem Verb steckt der Zeuge, *martus*. Es meint ein ernstes Wort, gesprochen vor jemandem, der es bestätigen kann.
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht es an 22 von 30 verglichenen Stellen einem einzigen Verb, (*ʿūd* / עוּד | *diamarturomai* / διαμαρτύρομαι), bezeugen. [[Mosheh|Moshèh]] verwendet es vor [[Yisraʾel|Yisřāʾél]]: „*Ich nehme heute die* **shāmayim** *und die* **ʾèřèts** *zu Zeugen gegen euch*“ (*Deuteronomium* 4:26). ==Das ist eine Warnung, und sie bindet.==
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht es an 22 von 30 verglichenen Stellen einem einzigen Verb, (*ʿūd* / עוּד | *diamarturomai* / διαμαρτύρομαι), bezeugen. [[Mosheh|Moshèh]] verwendet es vor [[Yisraʾel|YisřāʾÉl]]: „*Ich nehme heute die* **shāmayim** *und die* **ʾèřèts** *zu Zeugen gegen euch*“ (*Deuteronomium* 4:26). ==Das ist eine Warnung, und sie bindet.==
 
 ### Warnen
 

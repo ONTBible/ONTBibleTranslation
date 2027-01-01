@@ -51,7 +51,7 @@ Der Name hat keine Endung bekommen und ändert nie seine Form. Im deutschen „J
 
 ## Siehe auch
 
-Der [[Yařdén]], den man überquert, um sie zu erreichen. [[ʿAi|ʿĀy]], die nächste Stadt. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], der sie einnimmt. [[ʾÉliyyāhū]], der am Tag seines Fortgehens durch sie kommt.
+Der [[Yařdén]], den man überquert, um sie zu erreichen. [[ʿAi|ʿĀy]], die nächste Stadt. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], der sie einnimmt. [[ʾÉliYYāhū]], der am Tag seines Fortgehens durch sie kommt.
 
 ## Woher wir das wissen
 
@@ -65,3 +65,5 @@ Der [[Yařdén]], den man überquert, um sie zu erreichen. [[ʿAi|ʿĀy]], die n
 
 3405 · יְרִיחוֹ
 G2410 · Ἰεριχώ
+
+Nature : lieu

@@ -27,7 +27,7 @@ Son: [[Yiftaḥ|Yiftāḥ]].
 Two other people bear it.
 
 - [[Gilʿad-fils-de-Makhir|Gilʿād, son of Mākhīř]]
-- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād, son of Mīkhāʾél]]
+- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād, son of MīkhāʾÉl]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · גִּלְעָד
 
 Several people bear this name; the number 1568 belongs to all of them.
+
+Nature : personne

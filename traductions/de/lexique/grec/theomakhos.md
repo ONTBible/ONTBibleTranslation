@@ -10,7 +10,7 @@
 
 ## Was das Wort sagt
 
-Der Rat will die **shəlīḥīm** töten lassen. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], der die *Tōřāh* lehrt, steht auf und rät, sie in Ruhe zu lassen. Kommt die Sache von Menschen, wird sie zerfallen. Kommt sie von **ʾĔlohīm**, wird man sie nicht zerstören können. Und er fügt eine Sorge hinzu: „*dass ihr nicht am Ende als* theomakhoi *dasteht*“ (*Apostelgeschichte* 5:39).
+Der Rat will die **shəlīḥīm** töten lassen. [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], der die *Tōřāh* lehrt, steht auf und rät, sie in Ruhe zu lassen. Kommt die Sache von Menschen, wird sie zerfallen. Kommt sie von **ʾĔlohīm**, wird man sie nicht zerstören können. Und er fügt eine Sorge hinzu: „*dass ihr nicht am Ende als* theomakhoi *dasteht*“ (*Apostelgeschichte* 5:39).
 
 (*theomakhos* / θεομάχος) verbindet *theos* und *makhomai*, „kämpfen“: einer, der gegen **ʾĔlohīm** kämpft. Die Griechen hatten dieses Wort für die Giganten.
 

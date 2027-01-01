@@ -24,3 +24,5 @@ Los hijos de Yaʿlāh descienden de un servidor del rey [[Shelomoh|Shəlomoh]]. 
 ## Source
 
 3279 · יַעְלָה
+
+Nature : personne

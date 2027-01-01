@@ -26,7 +26,7 @@ Hier beginnt der Krieg der Könige, östlich des Sees von [[Galil|Gālīl]]. Das
 
 Der Ort wird wiederkommen. In *Deuteronomium* 1:4 ist eine Stadt namens [[ʿAshtarot|ʿAshtāřōth]] die, in der [[ʿOg|ʿŌg]] wohnt, König des [[Bashan|Bāshān]]. Und [[ʿOg|ʿŌg]] ist, sagt *Deuteronomium* 3:11, „*der Einzige, der übrig war vom Rest der **řəfāʾīm***“. ==Dasselbe Volk und fast derselbe Ortsname, von einem Buch zum anderen.==
 
-Hier schreibt der Text den Namen der Göttin ohne ein Wort des Vorwurfs: Es ist eine Adresse, er gibt sie an. Anderswo spricht er anders. „*Entfernt die [[ʿAshtarot|ʿAshtāřōth]] aus eurer Mitte*“, sagt [[Shemuʾel|Shəmūʾél]] zum Volk (*1. Samuel* 7:3).
+Hier schreibt der Text den Namen der Göttin ohne ein Wort des Vorwurfs: Es ist eine Adresse, er gibt sie an. Anderswo spricht er anders. „*Entfernt die [[ʿAshtarot|ʿAshtāřōth]] aus eurer Mitte*“, sagt [[Shemuʾel|ShəmūʾÉl]] zum Volk (*1. Samuel* 7:3).
 
 ## Siehe auch
 
@@ -45,3 +45,5 @@ Die nächsten Stationen: [[Hām]], [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]],
 ## Source
 
 6255 · עַשְׁתְּרֹת קַרְנַיִם
+
+Nature : lieu

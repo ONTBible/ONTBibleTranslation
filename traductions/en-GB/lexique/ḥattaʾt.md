@@ -49,7 +49,7 @@ For [[Sedom|Sədom]] and [[ʿAmorah|ʿĂmořāh]], the word is the usual one: �
 
 ## Formes
 
-ḥattāʾāh · ḥattāʾth
+ḥattāʾāh · ḥattāʾth · ḥattaʾim
 
 ## Source
 

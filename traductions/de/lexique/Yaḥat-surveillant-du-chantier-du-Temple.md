@@ -13,7 +13,7 @@
 
 ## Eine gut geführte Baustelle
 
-Unter [[Yoʾshiyyahu|Yoʾshiyyāhū]] ist der Tempel in schlechtem Zustand, und Arbeiter bessern ihn aus. „*Diese Männer taten die Arbeit mit Treue*“, sagt das Buch. Vier [[Lewi|Ləwiyyim]] leiten sie. Yaḥath ist der erste. Er gehört zum Zweig von [[Merari|Məřāřī]], wie [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadyāhū]] (*2. Chronik* 34:12). In der Zeit der Wüste trugen die Söhne von [[Merari|Məřāřī]] die Bretter und die Säulen des Heiligtums (*Numeri* 3:36). Auch hier kümmern sie sich um das Gebäude.
+Unter [[Yoʾshiyyahu|YoʾshiYYāhū]] ist der Tempel in schlechtem Zustand, und Arbeiter bessern ihn aus. „*Diese Männer taten die Arbeit mit Treue*“, sagt das Buch. Vier [[Lewi|Ləwiyyim]] leiten sie. Yaḥath ist der erste. Er gehört zum Zweig von [[Merari|Məřāřī]], wie [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadYāhū]] (*2. Chronik* 34:12). In der Zeit der Wüste trugen die Söhne von [[Merari|Məřāřī]] die Bretter und die Säulen des Heiligtums (*Numeri* 3:36). Auch hier kümmern sie sich um das Gebäude.
 
 ## Derselbe Name
 
@@ -22,7 +22,7 @@ Vier weitere Personen tragen ihn.
 - [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, Vorfahr von ʾĀsāf]]
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath, Sohn von Shimʿī]]
 - [[Yaḥat-fils-de-Shelomit|Yaḥath, Sohn von Shəlomīth]]
-- [[Yaḥat-fils-de-Reʾayah|Yaḥath, Sohn von Řəʾāyāh]]
+- [[Yaḥat-fils-de-Reʾayah|Yaḥath, Sohn von ŘəʾāYāh]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Vier weitere Personen tragen ihn.
 — · יַחַת
 
 Mehrere Personen tragen diesen Namen; die Nummer 3189 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Řəʾāyāh, antepasado de servidores del templo
+# ŘəʾāYāh, antepasado de servidores del templo
 
 ## Pronunciación
 
@@ -11,17 +11,17 @@
 
 ## El **Shém**
 
-(*Řəʾāyāh* / רְאָיָה) significa «Yāh ha visto». Yāh es una forma corta de **YHWH**.
+(*ŘəʾāYāh* / רְאָיָה) significa «Yāh ha visto». Yāh es una forma corta de **YHWH**.
 
 ## Un nombre vuelto hacia YHWH
 
-Entre los servidores del templo vueltos de [[Bavel|Bāvèl]], muchas familias tienen nombres extraños, que el hebreo no explica. El de Řəʾāyāh es claro, y lleva el nombre de **YHWH**. Su familia está puesta después de la de [[Gaḥar|Gaḥař]] y antes de la de [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Esdras* 2:47-48; *Nehemías* 7:50). No se cuenta ningún hecho de su vida.
+Entre los servidores del templo vueltos de [[Bavel|Bāvèl]], muchas familias tienen nombres extraños, que el hebreo no explica. El de ŘəʾāYāh es claro, y lleva el nombre de **YHWH**. Su familia está puesta después de la de [[Gaḥar|Gaḥař]] y antes de la de [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Esdras* 2:47-48; *Nehemías* 7:50). No se cuenta ningún hecho de su vida.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Reʾayah-fils-de-Mikhah|Řəʾāyāh, hijo de Mīkhāh]]
+- [[Reʾayah-fils-de-Mikhah|ŘəʾāYāh, hijo de Mīkhāh]]
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Otra persona lo lleva.
 — · רְאָיָה
 
 Varias personas llevan este nombre; el número 7211 es el de todas ellas.
+
+Nature : personne

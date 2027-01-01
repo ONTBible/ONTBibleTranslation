@@ -12,7 +12,7 @@
 
 Auf dem Marktplatz ruft der Ausrufer aus, was zu verkaufen ist: (*prokērussō* / προκηρύσσω). Es ist das Verb des Herolds, *kērussō*, verstärkt durch *pro*. Dieses *pro* kann „vor allen“ oder „im Voraus“ bedeuten.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] erzählt in einer Synagoge vom Kommen von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und stellt direkt davor [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], „prokēruxantos, *vor dem Angesicht seines Eintretens, eine* **təvīlāh** *der* metanoia *für das ganze Volk von* [[Yisraʾel|Yisřāʾél]]“ (*Apostelgeschichte* 13:24). Hier passen beide Bedeutungen: Er spricht zu allen, und ==er geht als Erster==.
+[[Shaʾul-de-Tarsos|Shāʾūl]] erzählt in einer Synagoge vom Kommen von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und stellt direkt davor [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], „prokēruxantos, *vor dem Angesicht seines Eintretens, eine* **təvīlāh** *der* metanoia *für das ganze Volk von* [[Yisraʾel|YisřāʾÉl]]“ (*Apostelgeschichte* 13:24). Hier passen beide Bedeutungen: Er spricht zu allen, und ==er geht als Erster==.
 
 ## Woher wir das wissen
 

@@ -13,7 +13,7 @@
 
 ## Yəřūshālayim（耶噜¯沙¯拉易姆）的一个 kohén（科亥恩）
 
-**kohén**（科亥恩）在圣所供职，站在百姓和上帝之间。最早在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）住下的 **kohănīm**（科哈˘尼¯姆），名单由三个名字开头：[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]（耶达鄂雅¯°）、[[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]]（耶荷¯雅¯哩¯弗）和 Yākhīn（雅¯辉¯恩；*历代志上* 9:10 和 *尼希米记* 11:10）。
+**kohén**（科亥恩）在圣所供职，站在百姓和上帝之间。最早在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）住下的 **kohănīm**（科哈˘尼¯姆），名单由三个名字开头：[[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]]（耶达鄂雅¯°）、[[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]]（耶荷¯雅¯哩¯弗）和 Yākhīn（雅¯辉¯恩；*历代志上* 9:10 和 *尼希米记* 11:10）。
 
 [[Dawid|Dāwid]]（达¯威德）的时代，已经有[[Yakhin-kohen-du-vingt-et-unieme-tour|一个 kohănīm（科哈˘尼¯姆）班组]]叫这个名字（*历代志上* 24:17）。所以这里的 Yākhīn（雅¯辉¯恩），也许是一个人，也许是用祖先名字称呼的整个家族。
 
@@ -35,3 +35,5 @@
 — · יָכִין
 
 叫这个名字的不止一个人；编号 3199 是他们共用的。
+
+Nature : personne

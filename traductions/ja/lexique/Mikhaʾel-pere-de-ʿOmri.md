@@ -1,4 +1,4 @@
-# Mīkhāʾél（ミーッハーエーㇽ゚）、ʿOmřī（ʿオㇺリー）の父
+# MīkhāʾÉl（ミーッハーエーㇽ゚）、ʿOmřī（ʿオㇺリー）の父
 
 ## 発音
 
@@ -9,11 +9,11 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Mīkhāʾél* / מִיכָאֵל)（ミーッハーエーㇽ゚）は「神のような者は誰か」という問いです。
+(*MīkhāʾÉl* / מִיכָאֵל)（ミーッハーエーㇽ゚）は「神のような者は誰か」という問いです。
 
 ## Yissākhāř（イィッサーッハーㇽ）の部族の人
 
-Mīkhāʾél（ミーッハーエーㇽ゚）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族の長だった[[ʿOmri-fils-de-Mikhaʾel|ʿOmřī]]（ʿオㇺリー）の父です（*歴代誌上* 27:18）。聖書では、十一人がこの名を持っています。いちばんよく知られているのは、人ではありません。*ダニエル書*の[[Mikhaʾel|Mīkhāʾél]]（ミーッハーエーㇽ゚）は**sař**（サㇽ）、つまり長で、[[Daniyyeʾl|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）の民のために戦います（*ダニエル書* 10:13）。もう一人、[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族に[[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]]（ミーッハーエーㇽ゚）がいます（*歴代誌上* 7:3）。この二人を結びつけるものは、何もありません。
+MīkhāʾÉl（ミーッハーエーㇽ゚）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族の長だった[[ʿOmri-fils-de-Mikhaʾel|ʿOmřī]]（ʿオㇺリー）の父です（*歴代誌上* 27:18）。聖書では、十一人がこの名を持っています。いちばんよく知られているのは、人ではありません。*ダニエル書*の[[Mikhaʾel|MīkhāʾÉl]]（ミーッハーエーㇽ゚）は**sař**（サㇽ）、つまり長で、[[Daniyyeʾl|DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）の民のために戦います（*ダニエル書* 10:13）。もう一人、[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族に[[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl]]（ミーッハーエーㇽ゚）がいます（*歴代誌上* 7:3）。この二人を結びつけるものは、何もありません。
 
 ## あわせて読む
 
@@ -23,16 +23,16 @@ Mīkhāʾél（ミーッハーエーㇽ゚）は、[[Dawid|Dāwid]]（ダーウ�
 
 ほかに10人がこの名を持っています。
 
-- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél（ミーッハーエーㇽ゚）、Mənashshèh（メ˘ナッシェ）の千人の長]]
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél（ミーッハーエーㇽ゚）、ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）の息子]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél（ミーッハーエーㇽ゚）、Baʿăséyāh（バʿア˘セーヤー）の息子]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél（ミーッハーエーㇽ゚）、Bəřiʿāh（ベ˘リʿアー）の息子]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél（ミーッハーエーㇽ゚）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél（ミーッハーエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél（ミーッハーエーㇽ゚）、Yəshīshay（イェ˘シーシャィ）の息子]]
-- [[Mikhaʾel|Mīkhāʾél（ミーッハーエーㇽ゚）、malʾākh（マㇽ゚アーッㇵ）]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél（ミーッハーエーㇽ゚）、Səthūř（セ˘ス゚ーㇽ）の父]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél（ミーッハーエーㇽ゚）、Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）の父]]
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl（ミーッハーエーㇽ゚）、Mənashshèh（メ˘ナッシェ）の千人の長]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl（ミーッハーエーㇽ゚）、ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）の息子]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl（ミーッハーエーㇽ゚）、BaʿăséYāh（バʿア˘セーヤー）の息子]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl（ミーッハーエーㇽ゚）、Bəřiʿāh（ベ˘リʿアー）の息子]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl（ミーッハーエーㇽ゚）、YizřaḥYāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl（ミーッハーエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl（ミーッハーエーㇽ゚）、Yəshīshay（イェ˘シーシャィ）の息子]]
+- [[Mikhaʾel|MīkhāʾÉl（ミーッハーエーㇽ゚）、malʾākh（マㇽ゚アーッㇵ）]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl（ミーッハーエーㇽ゚）、Səthūř（セ˘ス゚ーㇽ）の父]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl（ミーッハーエーㇽ゚）、ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）の父]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@ Mīkhāʾél（ミーッハーエーㇽ゚）は、[[Dawid|Dāwid]]（ダーウ�
 — · מִיכָאֵל
 
 この名を持つ人は何人もいます。4317番は、その全員に共通の番号です。
+
+Nature : personne

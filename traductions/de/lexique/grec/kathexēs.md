@@ -17,7 +17,7 @@ Der Verfasser kündigt [[Teofilos|Theofilos]] an, dass er allem von Anfang an so
 
 ### Was danach kommt
 
-Das Wort passt auch zu einer Strecke: [[Shaʾul-de-Tarsos|Shāʾūl]] zieht *kathexēs* durch das Gebiet von [[Galatia]] und durch [[Frugia]] (*Apostelgeschichte* 18:23). Es passt zu Menschen: die **nəvīʾīm**, von [[Shemuʾel|Shəmūʾél]] an „*und die, die* kathexēs *kommen*“ (*Apostelgeschichte* 3:24). Und zur Zeit: „*In der Folge*“ geht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] von Stadt zu Stadt (*Lukas* 8:1).
+Das Wort passt auch zu einer Strecke: [[Shaʾul-de-Tarsos|Shāʾūl]] zieht *kathexēs* durch das Gebiet von [[Galatia]] und durch [[Frugia]] (*Apostelgeschichte* 18:23). Es passt zu Menschen: die **nəvīʾīm**, von [[Shemuʾel|ShəmūʾÉl]] an „*und die, die* kathexēs *kommen*“ (*Apostelgeschichte* 3:24). Und zur Zeit: „*In der Folge*“ geht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] von Stadt zu Stadt (*Lukas* 8:1).
 
 ## Woher wir das wissen
 

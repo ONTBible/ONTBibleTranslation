@@ -25,15 +25,15 @@ La primera vez que el corpus nombra la montaña de Gilʿād (*Génesis* 31:21), 
 
 ## El bálsamo
 
-Gilʿād es también ==el país del bálsamo==, el *tsŏřī* (*tsŏřī* / צֳרִי), una resina que cura. Los mercaderes que comprarán a [[Yosef-fils-de-Yaʿaqov|Yōséf]] llegan de Gilʿād, con los camellos cargados de *tsŏřī*, y bajan hacia [[Mitsřayim]] (*Génesis* 37:25). De ahí la pregunta de [[Yirmeyahu|Yiřməyāhū]] ante la herida de su pueblo: «¿no hay *tsŏřī* en Gilʿād? ¿no hay allí médico?» (*Jeremías* 8:22). El versículo continúa: ¿por qué entonces ==no sube la curación==?
+Gilʿād es también ==el país del bálsamo==, el *tsŏřī* (*tsŏřī* / צֳרִי), una resina que cura. Los mercaderes que comprarán a [[Yosef-fils-de-Yaʿaqov|Yōséf]] llegan de Gilʿād, con los camellos cargados de *tsŏřī*, y bajan hacia [[Mitsřayim]] (*Génesis* 37:25). De ahí la pregunta de [[Yirmeyahu|YiřməYāhū]] ante la herida de su pueblo: «¿no hay *tsŏřī* en Gilʿād? ¿no hay allí médico?» (*Jeremías* 8:22). El versículo continúa: ¿por qué entonces ==no sube la curación==?
 
 ## Los que vienen de allí
 
-Tres hombres, por lo menos, vienen de ese país del otro lado del río. [[Yiftaḥ|Yiftāḥ]] el Gilʿādī, hijo de una *zōnāh*, echado por sus hermanos y vuelto a llamar por los ancianos de Gilʿād (*Jueces* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] de Gilʿād, que ejerce la función de **shofét** (*Jueces* 10:3). Y [[ʾÉliyyāhū]] el [[Tishbi|Tishbī]], ==uno de los residentes de Gilʿād== — *toshāv*, el que habita un lugar sin tener tierra en él —, que se planta ante [[ʾAḥʾāv]] sin que el relato lo haya presentado (*1 Reyes* 17:1).
+Tres hombres, por lo menos, vienen de ese país del otro lado del río. [[Yiftaḥ|Yiftāḥ]] el Gilʿādī, hijo de una *zōnāh*, echado por sus hermanos y vuelto a llamar por los ancianos de Gilʿād (*Jueces* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] de Gilʿād, que ejerce la función de **shofét** (*Jueces* 10:3). Y [[ʾÉliYYāhū]] el [[Tishbi|Tishbī]], ==uno de los residentes de Gilʿād== — *toshāv*, el que habita un lugar sin tener tierra en él —, que se planta ante [[ʾAḥʾāv]] sin que el relato lo haya presentado (*1 Reyes* 17:1).
 
 ## Ver también
 
-Los que se enfrentan allí: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] y [[Lāvān]]. Los que vienen de allí: [[Yaʾir-de-Gilʿad|Yāʾīř]], [[ʾÉliyyāhū]]. El país vecino: [[Bāshān]].
+Los que se enfrentan allí: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] y [[Lāvān]]. Los que vienen de allí: [[Yaʾir-de-Gilʿad|Yāʾīř]], [[ʾÉliYYāhū]]. El país vecino: [[Bāshān]].
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Los que se enfrentan allí: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] y [[Lāvān
 1568 · גִּלְעָד
 
 El montón-testigo de *Génesis* 31, *Galʿéd*, lleva otro número (1567): es otro nombre, aunque el relato los acerque.
+
+Nature : lieu

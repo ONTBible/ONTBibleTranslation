@@ -32,3 +32,5 @@
 ## Source
 
 28 · אֲבִידָע
+
+Nature : personne

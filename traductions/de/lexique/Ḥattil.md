@@ -13,7 +13,7 @@
 
 ## Unter den Leuten von Shəlomoh
 
-Zehn Familien stehen bei der Rückkehr aus [[Bavel|Bāvèl]] unter der Überschrift „*die Söhne der Knechte von [[Shelomoh|Shəlomoh]]*“. Die von Ḥattīl ist die achte. Sie folgt auf die Familie von [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh]], dessen Name gut hebräisch und sehr geläufig ist (*Esra* 2:57; *Nehemia* 7:59). Den von Ḥattīl dagegen liest man nur in diesen beiden Versen.
+Zehn Familien stehen bei der Rückkehr aus [[Bavel|Bāvèl]] unter der Überschrift „*die Söhne der Knechte von [[Shelomoh|Shəlomoh]]*“. Die von Ḥattīl ist die achte. Sie folgt auf die Familie von [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh]], dessen Name gut hebräisch und sehr geläufig ist (*Esra* 2:57; *Nehemia* 7:59). Den von Ḥattīl dagegen liest man nur in diesen beiden Versen.
 
 ## Woher wir das wissen
 
@@ -24,3 +24,5 @@ Zehn Familien stehen bei der Rückkehr aus [[Bavel|Bāvèl]] unter der Überschr
 ## Source
 
 2411 · חַטִּיל
+
+Nature : personne

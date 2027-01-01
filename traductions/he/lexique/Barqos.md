@@ -23,3 +23,5 @@
 ## Source
 
 1302 · בַּרְקוֹס
+
+Nature : personne

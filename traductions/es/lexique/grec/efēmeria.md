@@ -10,7 +10,7 @@
 
 En el Templo, los **kohănīm** no sirven todos juntos. Están repartidos en grupos, y cada grupo tiene sus días. Ese turno de servicio, y el grupo que lo toma, se llaman (*efēmeria* / ἐφημερία). En la palabra se oye *hēmera*, el día.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], el padre de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], es un **kohén** «*de la* efēmeria *de* [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]]» (*Lucas* 1:5). El nombre viene de lejos: cuando se echaron los turnos a suertes, el octavo fue para él (*1 Crónicas* 24:10). [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sirve, pues, «*en el orden de su* efēmeria» (*Lucas* 1:8) el día en que entra a ofrecer el incienso.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], el padre de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], es un **kohén** «*de la* efēmeria *de* [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh]]» (*Lucas* 1:5). El nombre viene de lejos: cuando se echaron los turnos a suertes, el octavo fue para él (*1 Crónicas* 24:10). [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sirve, pues, «*en el orden de su* efēmeria» (*Lucas* 1:8) el día en que entra a ofrecer el incienso.
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, solo cuatro usos han podido compararse con el hebreo. En dos de ellos la palabra traduce *maḥăloqèth*, una división: es demasiado poco para sacar una regla.
 

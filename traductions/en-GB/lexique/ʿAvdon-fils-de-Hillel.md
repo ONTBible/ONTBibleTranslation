@@ -14,11 +14,11 @@
 
 ## Seventy donkeys
 
-ʿAvdōn judges [[Yisraʾel|Yisřāʾél]] for eight years, after [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]]. He is from [[Pirʿaton|Piřʿāthōn]], in the land of [[ʾEfrayim|ʾÈfřayim]] (*Judges* 12:13).
+ʿAvdōn judges [[Yisraʾel|YisřāʾÉl]] for eight years, after [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]]. He is from [[Pirʿaton|Piřʿāthōn]], in the land of [[ʾEfrayim|ʾÈfřayim]] (*Judges* 12:13).
 
 ==His forty sons and his thirty grandsons each have their own mount: seventy young donkeys== (*Judges* 12:14). In a land where people go on foot, it is a sign of wealth and rank.
 
-He is buried in his own town, in “*the mountain of the [[ʿAmaleq|ʿĂmāléqī]]*” (*Judges* 12:15). [[ʿAmaleq|ʿĂmāléq]] is a people hostile to [[Yisraʾel|Yisřāʾél]], and the text does not explain this place name.
+He is buried in his own town, in “*the mountain of the [[ʿAmaleq|ʿĂmāléqī]]*” (*Judges* 12:15). [[ʿAmaleq|ʿĂmāléq]] is a people hostile to [[Yisraʾel|YisřāʾÉl]], and the text does not explain this place name.
 
 ## See also
 
@@ -43,3 +43,5 @@ Two other people bear it.
 — · עַבְדּוֹן
 
 Several people bear this name; the number 5658 belongs to all of them.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿĂsāyāh, siervo de Yoʾshiyyāhū
+# ʿĂsāYāh, siervo de YoʾshiYYāhū
 
 ## Pronunciación
 
@@ -10,28 +10,28 @@
 
 ## El **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה). El nombre significa «Yāh ha hecho». *Yāh* es una forma corta de **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה). El nombre significa «Yāh ha hecho». *Yāh* es una forma corta de **YHWH**.
 
 ## El servidor del mèlèkh
 
-ʿĂsāyāh no tiene padre en el texto. Tiene un título: «*servidor del **mèlèkh***» (*2 Reyes* 22:12). No es forzosamente un criado. Ese título designa también a un hombre de confianza, cercano al rey.
+ʿĂsāYāh no tiene padre en el texto. Tiene un título: «*servidor del **mèlèkh***» (*2 Reyes* 22:12). No es forzosamente un criado. Ese título designa también a un hombre de confianza, cercano al rey.
 
-Es el último de los cinco hombres que [[Yoʾshiyyahu|Yoʾshiyyāhū]] envía después de la lectura del libro encontrado. Los otros son un **kohén**, un escriba, y dos hombres presentados por el nombre de su padre.
+Es el último de los cinco hombres que [[Yoʾshiyyahu|YoʾshiYYāhū]] envía después de la lectura del libro encontrado. Los otros son un **kohén**, un escriba, y dos hombres presentados por el nombre de su padre.
 
 ## En el segundo barrio
 
 Los cinco van a ver a [[Ḥuldah|Ḥuldāh]] a su casa, en el segundo barrio de [[Yerushalayim|Yəřūshālayim]], y le hablan (*2 Reyes* 22:14). Ella les da la respuesta de **YHWH**, y ellos se la llevan al **mèlèkh**.
 
-*2 Crónicas* 34:20 da la misma lista, con ʿĂsāyāh en el mismo lugar. No se lo nombra después de ese día.
+*2 Crónicas* 34:20 da la misma lista, con ʿĂsāYāh en el mismo lugar. No se lo nombra después de ese día.
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh de la tribu de Shimʿōn]]
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh, el mayor de los Shīlōnī]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh, jefe de los hijos de Məřāřī]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh, hijo de Ḥaggiyyāh]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh de la tribu de Shimʿōn]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh, el mayor de los Shīlōnī]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh, jefe de los hijos de Məřāřī]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh, hijo de ḤaggiYYāh]]
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Otras cuatro personas lo llevan.
 — · עֲשָׂיָה
 
 Varias personas llevan este nombre; el número 6222 es el de todas ellas.
+
+Nature : personne

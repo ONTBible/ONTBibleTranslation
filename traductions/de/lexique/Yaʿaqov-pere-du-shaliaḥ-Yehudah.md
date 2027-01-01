@@ -51,3 +51,5 @@ Vier weitere Personen tragen ihn.
 G2385 · Ἰάκωβος
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

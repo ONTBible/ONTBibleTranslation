@@ -13,9 +13,9 @@
 
 ## 只有一个人
 
-这个词只用在 [[ʾEliyyahu|ʾÉliyyāhū]]（埃利伊雅¯胡¯）身上。故事没有写他父亲的名字，也没有写他的家族。只叫他“*那个 Tishbī（提什比¯），[[Gilʿad|Gilʿād]]（吉勒亚¯德）的一个居民*”（*列王纪上* 17:1）。[[ʾEliyyahu|ʾÉliyyāhū]]（埃利伊雅¯胡¯）站在 [[ʾAḥʾav|ʾAḥʾāv]]（阿合阿¯弗）王面前，向他宣告：天不会再下雨，除非他开口说下。
+这个词只用在 [[ʾEliyyahu|ʾÉliYYāhū]]（埃利伊雅¯胡¯）身上。故事没有写他父亲的名字，也没有写他的家族。只叫他“*那个 Tishbī（提什比¯），[[Gilʿad|Gilʿād]]（吉勒亚¯德）的一个居民*”（*列王纪上* 17:1）。[[ʾEliyyahu|ʾÉliYYāhū]]（埃利伊雅¯胡¯）站在 [[ʾAḥʾav|ʾAḥʾāv]]（阿合阿¯弗）王面前，向他宣告：天不会再下雨，除非他开口说下。
 
-后来，[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]]（阿˘海兹雅¯°）王摔下来受了伤。他派使者去问一位外族的神，自己能不能好。路上有一个人把他们拦住。王问那人是什么样子：身上有毛，腰里束着皮带。王说：“*那是 [[ʾEliyyahu|ʾÉliyyāh]]（埃利伊雅¯°），那个 Tishbī*（提什比¯）”（*列王纪下* 1:8）。
+后来，[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]]（阿˘海兹雅¯°）王摔下来受了伤。他派使者去问一位外族的神，自己能不能好。路上有一个人把他们拦住。王问那人是什么样子：身上有毛，腰里束着皮带。王说：“*那是 [[ʾEliyyahu|ʾÉliYYāh]]（埃利伊雅¯°），那个 Tishbī*（提什比¯）”（*列王纪下* 1:8）。
 
 ## 丢掉的城
 
@@ -23,13 +23,13 @@
 
 ## 另见
 
-被这样称呼的人：[[ʾEliyyahu|ʾÉliyyāhū]]（埃利伊雅¯胡¯）。他的家乡：[[Gilʿad|Gilʿād]]（吉勒亚¯德）。
+被这样称呼的人：[[ʾEliyyahu|ʾÉliYYāhū]]（埃利伊雅¯胡¯）。他的家乡：[[Gilʿad|Gilʿād]]（吉勒亚¯德）。
 
 听他说话的王：[[ʾAḥʾav|ʾAḥʾāv]]（阿合阿¯弗）。
 
 ## 我们从哪里知道
 
-- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个词在其中出现六次，每次说的都是 [[ʾEliyyahu|ʾÉliyyāhū]]（埃利伊雅¯胡¯）。
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个词在其中出现六次，每次说的都是 [[ʾEliyyahu|ʾÉliYYāhū]]（埃利伊雅¯胡¯）。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 תִּשְׁבִּי 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 8664。
 - [“Tishbite”，英文维基百科](https://en.wikipedia.org/wiki/Tishbite)：*列王纪上* 17:1 的两种读法。
@@ -37,3 +37,5 @@
 ## Source
 
 8664 · תִּשְׁבִּי
+
+Nature : peuple

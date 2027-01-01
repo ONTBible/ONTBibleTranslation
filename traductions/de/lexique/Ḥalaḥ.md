@@ -31,3 +31,5 @@ Der andere Ort der Verbannung: [[Gozan|Gōzān]]. Der besiegte **mèlèkh**: [[H
 ## Source
 
 2477 · חֲלַח
+
+Nature : lieu

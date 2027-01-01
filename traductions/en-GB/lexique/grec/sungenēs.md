@@ -22,7 +22,7 @@ The tie guarantees nothing. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says that a **nā
 
 ### A whole people
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] stretches the word until it takes in all of [[Yisraʾel|Yisřāʾél]]. He would wish to be cut off from the Anointed One himself “*for my brothers, my* sungenōn *according to the* **bāsāř**” (*Romans* 9:3). In the greetings of the same letter, he uses the word for [[Herodion|Hērōdiōn]] and a few others (*Romans* 16:11). Cousins, or members of his people? The word allows both, and one dictionary takes it here to mean belonging to the same people.
+[[Shaʾul-de-Tarsos|Shāʾūl]] stretches the word until it takes in all of [[Yisraʾel|YisřāʾÉl]]. He would wish to be cut off from the Anointed One himself “*for my brothers, my* sungenōn *according to the* **bāsāř**” (*Romans* 9:3). In the greetings of the same letter, he uses the word for [[Herodion|Hērōdiōn]] and a few others (*Romans* 16:11). Cousins, or members of his people? The word allows both, and one dictionary takes it here to mean belonging to the same people.
 
 ## How we know this
 

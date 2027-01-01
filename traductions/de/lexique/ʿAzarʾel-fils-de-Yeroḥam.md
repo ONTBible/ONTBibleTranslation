@@ -1,4 +1,4 @@
-# ʿĂzařʾél, Sohn von Yəřoḥām
+# ʿĂzařʾÉl, Sohn von Yəřoḥām
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*ʿĂzařʾél* / עֲזַרְאֵל) bedeutet „**ʾÉl** hat geholfen“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*ʿĂzařʾÉl* / עֲזַרְאֵל) bedeutet „**ʾÉl** hat geholfen“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Der letzte Stamm der Liste
 
-ʿĂzařʾél, Sohn von [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]], ist das Oberhaupt des Stammes [[Dan|Dān]]. Mit ihm endet die Liste: „*das sind die **sāřīm** der Stämme von [[Yisraʾel|Yisřāʾél]]*“, ihre Oberhäupter (*1. Chronik* 27:22). Trotzdem fehlt jemand. Man hat das Oberhaupt von [[Reʾuven|Řəʾūvén]] gelesen, das von [[Yehudah|Yəhūdāh]], das von [[Binyamin|Binyāmin]]… aber weder das von [[Gad-fils-de-Yaʿaqov|Gād]] noch das von [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Der Text sagt nicht, warum diese beiden Stämme fehlen.
+ʿĂzařʾÉl, Sohn von [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]], ist das Oberhaupt des Stammes [[Dan|Dān]]. Mit ihm endet die Liste: „*das sind die **sāřīm** der Stämme von [[Yisraʾel|YisřāʾÉl]]*“, ihre Oberhäupter (*1. Chronik* 27:22). Trotzdem fehlt jemand. Man hat das Oberhaupt von [[Reʾuven|Řəʾūvén]] gelesen, das von [[Yehudah|Yəhūdāh]], das von [[Binyamin|Binyāmin]]… aber weder das von [[Gad-fils-de-Yaʿaqov|Gād]] noch das von [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Der Text sagt nicht, warum diese beiden Stämme fehlen.
 
 ## Siehe auch
 
@@ -24,9 +24,9 @@ Das Haus: [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]], der Vater.
 
 Drei weitere Personen tragen ihn.
 
-- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾél aus der zweiten Familie von Bānī]]
-- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél, Qořḥī, nach Tsīqəlag gekommen]]
-- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél, Musiker beim Fest der Mauer]]
+- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾÉl aus der zweiten Familie von Bānī]]
+- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾÉl, Qořḥī, nach Tsīqəlag gekommen]]
+- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl, Musiker beim Fest der Mauer]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Drei weitere Personen tragen ihn.
 — · עֲזַרְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 5832 gehört ihnen allen.
+
+Nature : personne

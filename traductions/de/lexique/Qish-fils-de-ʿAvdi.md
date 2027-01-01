@@ -39,3 +39,5 @@ Drei weitere Personen tragen ihn.
 — · קִישׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 7027 gehört ihnen allen.
+
+Nature : personne

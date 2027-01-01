@@ -1,4 +1,4 @@
-# Maʿăséyāhū, hijo de Shallum el guardián del umbral
+# MaʿăséYāhū, hijo de Shallum el guardián del umbral
 
 ## Pronunciación
 
@@ -11,13 +11,13 @@
 
 ## El **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) significa «obra de Yāhū». *Yāhū* es una forma corta de **YHWH**.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) significa «obra de Yāhū». *Yāhū* es una forma corta de **YHWH**.
 
 ## Su sala está en la planta baja
 
-Para situar la sala adonde lleva a los [[Rekhav-pere-de-Yehonadav|Řékhāvīm]], [[Yirmeyahu|Yiřməyāhū]] da sus vecinas: al lado, la sala de los **sāřīm**, los altos responsables; debajo, la de Maʿăséyāhū, «*hijo de [[Shallum-pere-de-Maʿaseyahu|Shallum]], guardián del umbral*» (*Jeremías* 35:4).
+Para situar la sala adonde lleva a los [[Rekhav-pere-de-Yehonadav|Řékhāvīm]], [[Yirmeyahu|YiřməYāhū]] da sus vecinas: al lado, la sala de los **sāřīm**, los altos responsables; debajo, la de MaʿăséYāhū, «*hijo de [[Shallum-pere-de-Maʿaseyahu|Shallum]], guardián del umbral*» (*Jeremías* 35:4).
 
-Guardar el umbral era un cargo importante. Lo tenían tres hombres, y recibían el dinero que el pueblo llevaba a la casa de **YHWH** (*2 Reyes* 22:4; 25:18). La frase no dice claramente si el guardián es Maʿăséyāhū o su padre [[Shallum-pere-de-Maʿaseyahu|Shallum]].
+Guardar el umbral era un cargo importante. Lo tenían tres hombres, y recibían el dinero que el pueblo llevaba a la casa de **YHWH** (*2 Reyes* 22:4; 25:18). La frase no dice claramente si el guardián es MaʿăséYāhū o su padre [[Shallum-pere-de-Maʿaseyahu|Shallum]].
 
 ## Ver también
 
@@ -27,11 +27,11 @@ Su casa: [[Shallum-pere-de-Maʿaseyahu|Shallum]], su padre.
 
 Otras cinco personas lo llevan.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, jefe de la ciudad de Yəřūshālayim]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, hijo de ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, hijo de ʿĂdāyāhū]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, arpista bajo Dāwid]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, oficial de ʿUzziyyāhū]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, jefe de la ciudad de Yəřūshālayim]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, hijo de ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, hijo de ʿĂdāYāhū]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, arpista bajo Dāwid]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, oficial de ʿUzziYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -44,3 +44,5 @@ Otras cinco personas lo llevan.
 — · מַעֲשֵׂיָהוּ
 
 Varias personas llevan este nombre; el número 4641 es el de todas ellas.
+
+Nature : personne

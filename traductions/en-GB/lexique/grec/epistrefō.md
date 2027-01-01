@@ -19,7 +19,7 @@ A **shālōm** can come back. If the house is not worthy of it, “*let your* **
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the Hebrew underneath is, 230 times out of 284, (*shūv* / שׁוּב | *epistrefō* / ἐπιστρέφω), “to come back”. It is the root of **təshūvāh**, the return. When *Mark* 4:12 takes up *Isaiah* 6:10, “*for fear that they* epistrepsōsin”, the Hebrew has that verb.
 
-==Coming back supposes that you had gone away.== So the **malʾākh** announces of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: “*he* epistrepsei *many of the sons of* [[Yisraʾel|Yisřāʾél]] *to the Lord their* **ʾĔlohīm**” (*Luke* 1:16).
+==Coming back supposes that you had gone away.== So the **malʾākh** announces of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: “*he* epistrepsei *many of the sons of* [[Yisraʾel|YisřāʾÉl]] *to the Lord their* **ʾĔlohīm**” (*Luke* 1:16).
 
 ### The direction still has to be said
 

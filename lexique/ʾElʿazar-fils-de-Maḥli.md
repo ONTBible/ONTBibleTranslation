@@ -16,7 +16,7 @@
 
 ʾÈlʿāzāř est un [[Lewi|Léwī]] de la famille de [[Merari|Məřāřī]]. [[Maḥli-fils-de-Merari|Maḥlī]], son père, a deux fils : lui et [[Qish-fils-de-Maḥli|Qīsh]] (*1 Chroniques* 23:21). « *ʾÈlʿāzāř mourut, et il n'eut pas de fils, mais des filles* » (*1 Chroniques* 23:22).
 
-En [[Yisraʾel|Yisřāʾél]], le nom et la part d'un homme passent par ses fils. Sans eux, sa maison peut s'éteindre.
+En [[Yisraʾel|YisřāʾÉl]], le nom et la part d'un homme passent par ses fils. Sans eux, sa maison peut s'éteindre.
 
 ## Les cousins
 
@@ -24,7 +24,7 @@ Les filles d'ʾÈlʿāzāř épousent leurs cousins, les fils de [[Qish-fils-de-
 
 ## Une maison sans chef
 
-Quand on répartit le service entre les [[Lewi|Ləwiyyim]], la branche d'ʾÈlʿāzāř n'a personne à présenter. La liste le note en quelques mots : « *Il n'avait pas de fils* » (*1 Chroniques* 24:28). Elle passe ensuite à [[Qish-fils-de-Maḥli|Qīsh]], dont le fils s'appelle [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]] (*1 Chroniques* 24:29).
+Quand on répartit le service entre les [[Lewi|Ləwiyyim]], la branche d'ʾÈlʿāzāř n'a personne à présenter. La liste le note en quelques mots : « *Il n'avait pas de fils* » (*1 Chroniques* 24:28). Elle passe ensuite à [[Qish-fils-de-Maḥli|Qīsh]], dont le fils s'appelle [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl]] (*1 Chroniques* 24:29).
 
 ## Voir aussi
 
@@ -57,3 +57,5 @@ Neuf autres personnes le portent.
 — · אֶלְעָזָר
 
 Plusieurs personnes portent ce nom ; le numéro 499 est le leur à toutes.
+
+Nature : personne

@@ -42,3 +42,5 @@ Der Meister: [[ʾĔlīshāʿ]]. Der, dem er nachläuft: [[Naʿămān]]. Der Ort,
 ## Source
 
 1522 · גֵּיחֲזִי
+
+Nature : personne

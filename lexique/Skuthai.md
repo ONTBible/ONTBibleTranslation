@@ -24,7 +24,7 @@ Les Skuthai sont des cavaliers venus d'Asie centrale. Ils ont vécu dans les pla
 
 Hérodote, un auteur grec, raconte sur eux des choses terribles. C'est le regard d'un étranger. Leurs tombes montrent un autre côté : des armes, des harnais de chevaux, et des bijoux d'or couverts d'animaux.
 
-Quand la lettre est écrite, leur puissance est passée depuis longtemps. Dans le pays de [[Yisraʾel|Yisřāʾél]], on appelait en grec [[Bet-Sheʾan|Béth Shəʾān]] *Skuthopolis*, « la ville des Skuthai ». On a supposé qu'une de leurs troupes s'y était installée.
+Quand la lettre est écrite, leur puissance est passée depuis longtemps. Dans le pays de [[Yisraʾel|YisřāʾÉl]], on appelait en grec [[Bet-Sheʾan|Béth Shəʾān]] *Skuthopolis*, « la ville des Skuthai ». On a supposé qu'une de leurs troupes s'y était installée.
 
 ## Voir aussi
 
@@ -39,3 +39,5 @@ Ceux qui sont nommés avec eux : [[Hellenes|Hellēnes]] et [[Ioudaioi|Yəhūdīm
 ## Source
 
 G4658 · Σκύθης
+
+Nature : peuple

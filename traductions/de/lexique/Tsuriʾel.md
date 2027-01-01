@@ -1,4 +1,4 @@
-# Tsūřīʾél
+# TsūřīʾÉl
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Tsūřīʾél* / צוּרִיאֵל). Der Name bedeutet „mein Fels ist **ʾÉl**“.
+(*TsūřīʾÉl* / צוּרִיאֵל). Der Name bedeutet „mein Fels ist **ʾÉl**“.
 
 ## Das Gerüst des Zeltes
 
-Tsūřīʾél ist das Oberhaupt der Familien von [[Merari|Məřāřī]], im Stamm [[Lewi|Léwī]]. Sie lagern nördlich des Zeltes von **YHWH** (*Numeri* 3:35).
+TsūřīʾÉl ist das Oberhaupt der Familien von [[Merari|Məřāřī]], im Stamm [[Lewi|Léwī]]. Sie lagern nördlich des Zeltes von **YHWH** (*Numeri* 3:35).
 
 Ihre Last ist schwer: die Bretter, die Riegel, die Säulen und ihre Sockel, dazu die Pflöcke und die Seile des Hofes (*Numeri* 3:36-37). Als man die Wagen verteilt, die die Oberhäupter geschenkt haben, gibt [[Mosheh|Moshèh]] ihnen vier, mit acht Rindern: doppelt so viele wie den Leuten von [[Gereshon|Géřəshōn]], die die Zeltbahnen tragen (*Numeri* 7:7-8).
 
@@ -31,3 +31,5 @@ Das Haus: [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil]], der Vater.
 ## Source
 
 6700 · צוּרִיאֵל
+
+Nature : personne

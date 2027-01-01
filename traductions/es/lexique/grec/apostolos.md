@@ -20,7 +20,7 @@ La palabra dice que algo ha sido enviado, y por quién. ==No dice nada del que s
 
 El verbo hebreo del envío es *shālaḥ*. Los traductores griegos lo traducen de ordinario por *apostellō* (454 de los 678 usos comparados) o por *exapostellō*, «enviar fuera» (161 veces). Es el verbo de *Isaías* 6:8, «*¿a quién enviaré?*» (*ʾèth mī ʾèshlaḥ* / אֶת מִי אֶשְׁלַח), y la respuesta, «*envíame*» (*shəlāḥénī* / שְׁלָחֵנִי).
 
-El nombre, en cambio, está ==casi ausente de la Septuaginta==. Los diccionarios señalan un solo uso, en *1 Reyes* 14:6, en un pasaje que falta en muchas ediciones. [[ʾAḥiyyah|ʾĂḥiyyāh]] dice ahí en hebreo: «*soy enviado a ti con algo duro*» (*wə-ʾānokhī shālūaḥ ʾélayikh qāshāh* / וְאָנֹכִי שָׁלוּחַ אֵלַיִךְ קָשָׁה). El hebreo tiene un participio, *shālūaḥ*, «enviado»; el griego hizo de él un nombre.
+El nombre, en cambio, está ==casi ausente de la Septuaginta==. Los diccionarios señalan un solo uso, en *1 Reyes* 14:6, en un pasaje que falta en muchas ediciones. [[ʾAḥiyyah|ʾĂḥiYYāh]] dice ahí en hebreo: «*soy enviado a ti con algo duro*» (*wə-ʾānokhī shālūaḥ ʾélayikh qāshāh* / וְאָנֹכִי שָׁלוּחַ אֵלַיִךְ קָשָׁה). El hebreo tiene un participio, *shālūaḥ*, «enviado»; el griego hizo de él un nombre.
 
 El nombre **shālīaḥ** no está en la Biblia hebrea. Se lee en los sabios. El que ora por la asamblea es su **shālīaḥ**; si se equivoca, es mala señal para los que lo envían, porque «*el enviado de un hombre es como él mismo*» (*Mishnah*, *Berakhot* 5:5). A él es a quien más se acerca el *apostolos* de las Cartas (*shālīaḥ* / שָׁלִיחַ | *apostolos* / ἀπόστολος).
 

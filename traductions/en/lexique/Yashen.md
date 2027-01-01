@@ -26,3 +26,5 @@ The other list writes “*the sons of Hāshém the [[Gizoni|Gizōnī]]*” (*1 C
 ## Source
 
 3464 · יָשֵׁן
+
+Nature : personne

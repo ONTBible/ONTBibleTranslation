@@ -29,3 +29,5 @@ Saf（萨夫）是 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆）的战士，[
 ## Source
 
 5593 · סַף
+
+Nature : personne

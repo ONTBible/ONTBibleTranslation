@@ -28,7 +28,7 @@
 
 [[ʾAḥitofel|ʾĂḥīthofèl]] proposes to set out that very night, with twelve thousand men, and to strike [[Dawid|Dāwid]] while he is exhausted. The plan pleases. [[ʾAvshalom|ʾAvshālōm]] still wants to hear Ḥūshay.
 
-“*The advice that [[ʾAḥitofel|ʾĂḥīthofèl]] has given is not **tōv**, this time*”, he says (*2 Samuel* 17:7). [[Dawid|Dāwid]] and his men are **gibbōřīm**, formidable fighters, furious “*like a bear robbed of her cubs*”. First all [[Yisraʾel|Yisřāʾél]] must be gathered, as many as the sand of the sea. Then they will fall on him as the dew falls on the ground.
+“*The advice that [[ʾAḥitofel|ʾĂḥīthofèl]] has given is not **tōv**, this time*”, he says (*2 Samuel* 17:7). [[Dawid|Dāwid]] and his men are **gibbōřīm**, formidable fighters, furious “*like a bear robbed of her cubs*”. First all [[Yisraʾel|YisřāʾÉl]] must be gathered, as many as the sand of the sea. Then they will fall on him as the dew falls on the ground.
 
 ==[[ʾAvshalom|ʾAvshālōm]] and his people prefer this advice.== The story says why: **YHWH** had decided to make that of [[ʾAḥitofel|ʾĂḥīthofèl]] fail, which was the right one (*2 Samuel* 17:14).
 
@@ -53,3 +53,5 @@ Son: [[Baʿanaʾ-fils-de-Ḥushay|Baʿănāʾ]].
 ## Source
 
 2365 · חוּשַׁי
+
+Nature : personne

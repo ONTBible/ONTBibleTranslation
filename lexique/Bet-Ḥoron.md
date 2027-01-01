@@ -21,11 +21,11 @@ Une femme les a bâtis, [[Sheʾerah|Shèʾĕřāh]], de la famille d'[[ʾEfrayim
 
 ## Les pierres du ciel
 
-Cinq rois assiègent [[Givʿon|Givʿōn]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] marche toute la nuit, les surprend et les poursuit par cette route. « *Comme ils fuyaient devant [[Yisraʾel|Yisřāʾél]], dans la descente de Béth Ḥōřōn, **YHWH** jeta sur eux du ciel de grandes pierres* » (*Josué* 10:11). La grêle en tue plus que l'épée. C'est le jour où il demande au soleil de s'arrêter sur [[Givʿon|Givʿōn]], et à la lune sur la vallée d'[[ʾAyyalon|ʾAyyālōn]].
+Cinq rois assiègent [[Givʿon|Givʿōn]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] marche toute la nuit, les surprend et les poursuit par cette route. « *Comme ils fuyaient devant [[Yisraʾel|YisřāʾÉl]], dans la descente de Béth Ḥōřōn, **YHWH** jeta sur eux du ciel de grandes pierres* » (*Josué* 10:11). La grêle en tue plus que l'épée. C'est le jour où il demande au soleil de s'arrêter sur [[Givʿon|Givʿōn]], et à la lune sur la vallée d'[[ʾAyyalon|ʾAyyālōn]].
 
 ## La route des armées
 
-D'autres y passent ensuite. Une bande de [[Pelishtim|Pəlishtīm]] prend ce chemin pour piller (*1 Samuel* 13:18). [[Shelomoh|Shəlomoh]] fortifie les deux villages, avec des murs, des portes et des barres (*2 Chroniques* 8:5). Plus tard, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] renvoie chez eux des soldats qu'il avait payés. Furieux, ils pillent les villes jusqu'à Béth Ḥōřōn et tuent trois mille personnes (*2 Chroniques* 25:13).
+D'autres y passent ensuite. Une bande de [[Pelishtim|Pəlishtīm]] prend ce chemin pour piller (*1 Samuel* 13:18). [[Shelomoh|Shəlomoh]] fortifie les deux villages, avec des murs, des portes et des barres (*2 Chroniques* 8:5). Plus tard, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]] renvoie chez eux des soldats qu'il avait payés. Furieux, ils pillent les villes jusqu'à Béth Ḥōřōn et tuent trois mille personnes (*2 Chroniques* 25:13).
 
 Un tesson de poterie, écrit au VIIIᵉ ou au VIIᵉ siècle avant notre ère, note trente sicles d'or de [[ʾOfir|ʾŌfīř]] « pour Béth Ḥōřōn ». C'est peut-être ce lieu-ci.
 
@@ -43,3 +43,5 @@ Ce sont deux villages arabes, Beit Ur el-Foqa, « la haute », et Beit Ur et-T
 ## Source
 
 1032 · בֵּית חוֹרֹן
+
+Nature : lieu

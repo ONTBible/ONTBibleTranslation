@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · עֶבֶד
 
 Varias personas llevan este nombre; el número 5651 es el de todas ellas.
+
+Nature : personne

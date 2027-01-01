@@ -49,3 +49,5 @@ Aquel a quien acoge y que lo deja: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 ## Source
 
 3837 a · לָבָן
+
+Nature : personne

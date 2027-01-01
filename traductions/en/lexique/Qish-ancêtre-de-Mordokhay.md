@@ -13,9 +13,9 @@
 
 ## Who was taken away?
 
-Qīsh is the oldest of the three fathers named for [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5). The next verse adds: “*who was exiled from [[Yerushalayim|Yəřūshālayim]]*”, in the time of the **mèlèkh** [[Yehoyakhin|Yəkhonyāh]] (*Esther* 2:6). The sentence may be speaking of Qīsh. It may also be speaking of [[Mordekhai|Mořdŏkhay]], who would then be very old.
+Qīsh is the oldest of the three fathers named for [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5). The next verse adds: “*who was exiled from [[Yerushalayim|Yəřūshālayim]]*”, in the time of the **mèlèkh** [[Yehoyakhin|YəkhonYāh]] (*Esther* 2:6). The sentence may be speaking of Qīsh. It may also be speaking of [[Mordekhai|Mořdŏkhay]], who would then be very old.
 
-The first **mèlèkh** of [[Yisraʾel|Yisřāʾél]], [[Shaʾul-fils-de-Qish|Shāʾūl]], was also from [[Binyamin|Binyāmin]], and his father was called [[Qish|Qīsh]]. Our Qīsh may be that man, mentioned as a distant ancestor. The text does not say so.
+The first **mèlèkh** of [[Yisraʾel|YisřāʾÉl]], [[Shaʾul-fils-de-Qish|Shāʾūl]], was also from [[Binyamin|Binyāmin]], and his father was called [[Qish|Qīsh]]. Our Qīsh may be that man, mentioned as a distant ancestor. The text does not say so.
 
 ## See also
 
@@ -41,3 +41,5 @@ Three other people bear it.
 — · קִישׁ
 
 Several people bear this name; the number 7027 belongs to all of them.
+
+Nature : personne

@@ -15,13 +15,13 @@
 
 ## 書を見つける人の父
 
-Shallūm（シャッル゚ーㇺ）は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の最後の王たちの時代の、**kohănīm**（コハ˘ニーㇺ）の一族の人です。父は[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）、息子は[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]（ʿヒㇽ゚ʿキッヤーフー）です（*歴代誌上* 5:38-39 (6:12-13)）。
+Shallūm（シャッル゚ーㇺ）は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の最後の王たちの時代の、**kohănīm**（コハ˘ニーㇺ）の一族の人です。父は[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）、息子は[[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]]（ʿヒㇽ゚ʿキッヤーフー）です（*歴代誌上* 5:38-39 (6:12-13)）。
 
 ==この息子が、神殿で、忘れられていた書を見つける大**kohén**（コヘーン）です。==**YHWH**の*tōřāh*（トーラー）、その教えの書です（*歴代誌下* 34:14）。Shallūm（シャッル゚ーㇺ）自身については、本文は何のふるまいも伝えていません。
 
 ## Shallūm（シャッル゚ーㇺ）かMəshullām（メ˘シュッラ゚ーㇺ）か
 
-[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]（ʿヒㇽ゚ʿキッヤーフー）の父の名を挙げる一覧が、ほかに二つあります。そこでは、彼はMəshullām（メ˘シュッラ゚ーㇺ）と呼ばれています。「[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]（ʿヒㇽ゚ʿキッヤー）*、Məshullām（メ˘シュッラ゚ーㇺ）の子、[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）の子*」（*歴代誌上* 9:11、*ネヘミヤ記* 11:11）。ヘブライ語では、二つの名は*sh-l-m*の三文字を共に持っています。おそらく同じ人でしょう。
+[[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]]（ʿヒㇽ゚ʿキッヤーフー）の父の名を挙げる一覧が、ほかに二つあります。そこでは、彼はMəshullām（メ˘シュッラ゚ーㇺ）と呼ばれています。「[[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāh]]（ʿヒㇽ゚ʿキッヤー）*、Məshullām（メ˘シュッラ゚ーㇺ）の子、[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）の子*」（*歴代誌上* 9:11、*ネヘミヤ記* 11:11）。ヘブライ語では、二つの名は*sh-l-m*の三文字を共に持っています。おそらく同じ人でしょう。
 
 ## ʿÈzřāʾ（ʿエㇲ゙ラーʾ）まで
 
@@ -31,7 +31,7 @@ Shallūm（シャッル゚ーㇺ）は、[[Yehudah|Yəhūdāh]]（イェ˘フー
 
 家：父[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）。
 
-息子：[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]（ʿヒㇽ゚ʿキッヤーフー）。
+息子：[[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]]（ʿヒㇽ゚ʿキッヤーフー）。
 
 ## 同じ名の人
 
@@ -39,15 +39,15 @@ Shallūm（シャッル゚ーㇺ）は、[[Yehudah|Yəhūdāh]]（イェ˘フー
 
 - [[Shallum-fils-de-Shaʾul|Shallum（シャッル゚ㇺ）、Shāʾūl（シャーウーㇽ゚）の息子]]
 - [[Shallum-fils-de-Tiqwah|Shallum（シャッル゚ㇺ）、Tiqwāh（ティʿㇰワー）の息子]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum（シャッル゚ㇺ）、Yiřməyāhū（イィㇽメ˘ヤーフー）のおじ]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum（シャッル゚ㇺ）、YiřməYāhū（イィㇽメ˘ヤーフー）のおじ]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum（シャッル゚ㇺ）、よその国の女性をめとった門番]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum（シャッル゚ㇺ）、Maʿăséyāhū（マʿア˘セーヤーフー）の父]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（シャッル゚ㇺ）、Yəḥizqiyyāhū（イェ˘ʿヒㇲ゙ʿキッヤーフー）の父]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum（シャッル゚ㇺ）、MaʿăséYāhū（マʿア˘セーヤーフー）の父]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（シャッル゚ㇺ）、YəḥizqiYYāhū（イェ˘ʿヒㇲ゙ʿキッヤーフー）の父]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm（シャッル゚ーㇺ）、Bānī（バーニー）の第二の一族の人]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm（シャッル゚ーㇺ）、Hallōḥésh（ハッロ゚ーʿヘーㇱ）の息子]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm（シャッル゚ーㇺ）、Qōřéʾ（ʿコーレーʾ）の息子]]
 - [[Shallum-fils-de-Sismay|Shallūm（シャッル゚ーㇺ）、Sismay（スィㇲマィ）の息子]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（シャッル゚ーㇺ）、Yoʾshiyyāhū（ヨʾシッヤーフー）の息子]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（シャッル゚ーㇺ）、YoʾshiYYāhū（ヨʾシッヤーフー）の息子]]
 - [[Shallum-fils-de-Yavesh|Shallūm（シャッル゚ーㇺ）、Yāvésh（ヤーヴェーㇱ）の息子]]
 
 ## どうして分かるのか
@@ -61,3 +61,5 @@ Shallūm（シャッル゚ーㇺ）は、[[Yehudah|Yəhūdāh]]（イェ˘フー
 — · שַׁלּוּם
 
 この名を持つ人は何人もいます。7967番は、その全員に共通の番号です。
+
+Nature : personne

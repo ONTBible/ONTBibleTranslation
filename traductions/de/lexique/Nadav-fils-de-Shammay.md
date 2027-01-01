@@ -43,3 +43,5 @@ Drei weitere Personen tragen ihn.
 — · נָדָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 5070 gehört ihnen allen.
+
+Nature : personne

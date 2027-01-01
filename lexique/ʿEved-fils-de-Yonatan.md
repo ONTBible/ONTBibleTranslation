@@ -39,3 +39,5 @@ Une autre personne le porte.
 — · עֶבֶד
 
 Plusieurs personnes portent ce nom ; le numéro 5651 est le leur à toutes.
+
+Nature : personne

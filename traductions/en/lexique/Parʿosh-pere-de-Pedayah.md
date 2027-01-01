@@ -1,4 +1,4 @@
-# Pařʿosh, father of Pədāyāh
+# Pařʿosh, father of PədāYāh
 
 ## Pronunciation
 
@@ -14,19 +14,19 @@
 
 ## A small creature, a large family
 
-[[Pedayah-fils-de-Parʿosh|Pədāyāh]], one of the builders of the wall, is “*son of Pařʿosh*” (*Nehemiah* 3:25). This may be his father. It may also be the ancestor of his family: [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|the sons of Pařʿosh]] are the first on the list of the people who came back from [[Bavel|Bāvèl]], and there are two thousand one hundred and seventy-two of them (*Ezra* 2:3). So the name of the smallest of insects was borne by one of the largest families.
+[[Pedayah-fils-de-Parʿosh|PədāYāh]], one of the builders of the wall, is “*son of Pařʿosh*” (*Nehemiah* 3:25). This may be his father. It may also be the ancestor of his family: [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|the sons of Pařʿosh]] are the first on the list of the people who came back from [[Bavel|Bāvèl]], and there are two thousand one hundred and seventy-two of them (*Ezra* 2:3). So the name of the smallest of insects was borne by one of the largest families.
 
 ## See also
 
-Son: [[Pedayah-fils-de-Parʿosh|Pədāyāh]].
+Son: [[Pedayah-fils-de-Parʿosh|PədāYāh]].
 
 ## The same name
 
 Three other people bear it.
 
 - [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh, ancestor of a family of the first return]]
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, ancestor of Zəkhařyāh]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, leader of the people under Nəḥèmyāh]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, ancestor of ZəkhařYāh]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Three other people bear it.
 — · פַּרְעֹשׁ
 
 Several people bear this name; the number 6551 belongs to all of them.
+
+Nature : personne · peuple

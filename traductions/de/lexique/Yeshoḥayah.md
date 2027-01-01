@@ -27,3 +27,5 @@ Ihr Gebiet liegt im Süden, um [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], am Rand de
 ## Source
 
 3439 · יְשׁוֹחָיָה
+
+Nature : personne

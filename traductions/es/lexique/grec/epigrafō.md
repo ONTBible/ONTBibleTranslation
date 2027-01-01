@@ -11,9 +11,9 @@
 
 Antes de escribir, el verbo araña: (*epigrafō* / ἐπιγράφω) se dijo primero de la punta que marca una superficie. Luego sirvió para la inscripción de una tumba, la dirección de una carta, la firma. *Epi* significa «sobre»: se escribe sobre algo que ya existía.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], al recorrer [[Athenai|Athēnai]], encuentra un altar donde «epegegrapto: *A un* **ʾĕlohīm** *desconocido*» (*Hechos de los Apóstoles* 17:23). En el *Apocalipsis* 21:12, son los nombres de las doce tribus de [[Yisraʾel|Yisřāʾél]] sobre las puertas de la ciudad.
+[[Shaʾul-de-Tarsos|Shāʾūl]], al recorrer [[Athenai|Athēnai]], encuentra un altar donde «epegegrapto: *A un* **ʾĕlohīm** *desconocido*» (*Hechos de los Apóstoles* 17:23). En el *Apocalipsis* 21:12, son los nombres de las doce tribus de [[Yisraʾel|YisřāʾÉl]] sobre las puertas de la ciudad.
 
-La carta a los Hebreos cambia de soporte. Cita a [[Yirmeyahu|Yiřməyāhū]]: «*al poner mis leyes en su pensamiento, y sobre sus* **lév** *las* epigrapsō» (*Hebreos* 8:10). El hebreo tiene ahí *kāthav*, «escribir», y habla de la *Tōřāh*, en singular (*Jeremías* 31:33). La carta repite esa frase más adelante (10:16).
+La carta a los Hebreos cambia de soporte. Cita a [[Yirmeyahu|YiřməYāhū]]: «*al poner mis leyes en su pensamiento, y sobre sus* **lév** *las* epigrapsō» (*Hebreos* 8:10). El hebreo tiene ahí *kāthav*, «escribir», y habla de la *Tōřāh*, en singular (*Jeremías* 31:33). La carta repite esa frase más adelante (10:16).
 
 ## Cómo lo sabemos
 

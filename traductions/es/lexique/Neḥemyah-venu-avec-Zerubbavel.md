@@ -1,4 +1,4 @@
-# Nəḥèmyāh, venido con Zəřubbāvèl
+# NəḥèmYāh, venido con Zəřubbāvèl
 
 ## Pronunciación
 
@@ -11,21 +11,21 @@
 
 ## El **Shém**
 
-(*Nəḥèmyāh* / נְחֶמְיָה) — de **nāḥam**, y de *-yah*, **YHWH**: ==Yāh consuela==, o ==Yāh ha consolado==. Es también el nombre del gobernador, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el que levanta de nuevo la muralla.
+(*NəḥèmYāh* / נְחֶמְיָה) — de **nāḥam**, y de *-yah*, **YHWH**: ==Yāh consuela==, o ==Yāh ha consolado==. Es también el nombre del gobernador, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], el que levanta de nuevo la muralla.
 
 ## Un nombre en una lista
 
 No hace nada en el relato, y no dice nada. Es ==un nombre en la lista de los que vuelven==.
 
-Cuando el rey de [[Pāřas]] deja partir a los exiliados, una lista abre la vuelta: «*los que vinieron con [[Zerubbavel|Zəřubbāvèl]]*». Da primero los jefes, y Nəḥèmyāh es el segundo después de [[Zerubbavel|Zəřubbāvèl]], justo después de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], que será **kohén gādōl** (*Esdras* 2:2; *Nehemías* 7:7). La lista aparece dos veces, y las dos copias no dicen exactamente lo mismo: *Nehemías* 7:7 cuenta ==doce nombres con [[Zerubbavel|Zəřubbāvèl]]==, *Esdras* 2:2 solo cuenta once. Nəḥèmyāh está en las dos, en el mismo lugar.
+Cuando el rey de [[Pāřas]] deja partir a los exiliados, una lista abre la vuelta: «*los que vinieron con [[Zerubbavel|Zəřubbāvèl]]*». Da primero los jefes, y NəḥèmYāh es el segundo después de [[Zerubbavel|Zəřubbāvèl]], justo después de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], que será **kohén gādōl** (*Esdras* 2:2; *Nehemías* 7:7). La lista aparece dos veces, y las dos copias no dicen exactamente lo mismo: *Nehemías* 7:7 cuenta ==doce nombres con [[Zerubbavel|Zəřubbāvèl]]==, *Esdras* 2:2 solo cuenta once. NəḥèmYāh está en las dos, en el mismo lugar.
 
 ## Un homónimo
 
-Vuelve casi un siglo antes que el gobernador que lleva el mismo nombre y reconstruye el muro. El texto no los confunde: uno viene ==con [[Zerubbavel|Zəřubbāvèl]]==, el otro es ==hijo de [[Ḥakhalyah|Ḥăkhalyāh]]==. Es todo lo que los separa en la escritura, y es suficiente.
+Vuelve casi un siglo antes que el gobernador que lleva el mismo nombre y reconstruye el muro. El texto no los confunde: uno viene ==con [[Zerubbavel|Zəřubbāvèl]]==, el otro es ==hijo de [[Ḥakhalyah|ḤăkhalYāh]]==. Es todo lo que los separa en la escritura, y es suficiente.
 
 ## Ver también
 
-El mismo **shém**: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el gobernador que reconstruye el muro.
+El mismo **shém**: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], el gobernador que reconstruye el muro.
 
 Aquel con quien vuelve: [[Zerubbavel|Zəřubbāvèl]]. Aquel a quien se nombra justo antes que a él: [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]].
 
@@ -33,8 +33,8 @@ Aquel con quien vuelve: [[Zerubbavel|Zəřubbāvèl]]. Aquel a quien se nombra j
 
 Otras dos personas lo llevan.
 
-- [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh, hijo de ʿAzbūq]]
-- [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh, hijo de Ḥăkhalyāh]]
+- [[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh, hijo de ʿAzbūq]]
+- [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh, hijo de ḤăkhalYāh]]
 
 ## Cómo lo sabemos
 
@@ -45,4 +45,6 @@ Otras dos personas lo llevan.
 
 — · נְחֶמְיָה
 
-Los diccionarios colocan este nombre bajo el número 5166, el del gobernador, Nəḥèmyāh hijo de Ḥăkhalyāh.
+Los diccionarios colocan este nombre bajo el número 5166, el del gobernador, NəḥèmYāh hijo de ḤăkhalYāh.
+
+Nature : personne

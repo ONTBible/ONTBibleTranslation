@@ -47,3 +47,5 @@
 ## Source
 
 1507 · גֶּזֶר
+
+Nature : lieu

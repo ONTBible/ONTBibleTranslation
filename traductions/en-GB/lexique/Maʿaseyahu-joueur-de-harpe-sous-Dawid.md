@@ -1,4 +1,4 @@
-# Maʿăséyāhū, harp player under Dāwid
+# MaʿăséYāhū, harp player under Dāwid
 
 ## Pronunciation
 
@@ -11,21 +11,21 @@
 
 ## The **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) means “work of Yāhū”. Yāhū is a short form of **YHWH**.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) means “work of Yāhū”. Yāhū is a short form of **YHWH**.
 
 ## For a single day?
 
-Maʿăséyāhū is a [[Lewi|Léwī]] chosen for the music when [[Dawid|Dāwid]] has the ark of **YHWH** brought (*1 Chronicles* 15:18). He plays the harp with seven others, next to [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] (*1 Chronicles* 15:20). Then the ark arrives, and [[Dawid|Dāwid]] appoints those who will play before it from now on. The other harp players are almost all there. Maʿăséyāhū and [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]] are not (*1 Chronicles* 16:5). The reason is not given.
+MaʿăséYāhū is a [[Lewi|Léwī]] chosen for the music when [[Dawid|Dāwid]] has the ark of **YHWH** brought (*1 Chronicles* 15:18). He plays the harp with seven others, next to [[Benayahu-musicien-devant-le-coffre|BənāYāhū]] (*1 Chronicles* 15:20). Then the ark arrives, and [[Dawid|Dāwid]] appoints those who will play before it from now on. The other harp players are almost all there. MaʿăséYāhū and [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]] are not (*1 Chronicles* 16:5). The reason is not given.
 
 ## The same name
 
 Five other people bear it.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, leader of the city of Yəřūshālayim]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, son of ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, son of Shallum the keeper of the threshold]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, son of ʿĂdāyāhū]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, officer of ʿUzziyyāhū]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, leader of the city of Yəřūshālayim]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, son of ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, son of Shallum the keeper of the threshold]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, son of ʿĂdāYāhū]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, officer of ʿUzziYYāhū]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Five other people bear it.
 — · מַעֲשֵׂיָהוּ
 
 Several people bear this name; the number 4641 belongs to all of them.
+
+Nature : personne

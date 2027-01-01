@@ -31,3 +31,5 @@ So Talmōn is first of all the name of a family. The gatekeeper of [[Yerushalayi
 ## Source
 
 2929 · טַלְמוֹן
+
+Nature : personne

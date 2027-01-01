@@ -33,3 +33,5 @@ Sus ciudades: [[Tsor|Tsoř]] y [[Tsidon|Tsīdon]]. La isla de enfrente: [[Kupros
 ## Source
 
 G5403 · Φοινίκη
+
+Nature : lieu

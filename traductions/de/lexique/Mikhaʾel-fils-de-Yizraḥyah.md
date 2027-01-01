@@ -1,4 +1,4 @@
-# Mīkhāʾél, Sohn von Yizřaḥyāh
+# MīkhāʾÉl, Sohn von YizřaḥYāh
 
 ## Aussprache
 
@@ -9,34 +9,34 @@
 
 ## Der **Shém**
 
-(*Mīkhāʾél* / מִיכָאֵל) ist eine Frage: „Wer ist wie **ʾÉl**?“, das heißt wie Gott.
+(*MīkhāʾÉl* / מִיכָאֵל) ist eine Frage: „Wer ist wie **ʾÉl**?“, das heißt wie Gott.
 
 ## Der erste der vier Brüder
 
-Im Stamm [[Yissakhar|Yissākhāř]] hat [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] vier Söhne, und Mīkhāʾél wird als erster genannt (*1. Chronik* 7:3). Vielleicht war er der Erstgeborene; der Text sagt es nicht.
+Im Stamm [[Yissakhar|Yissākhāř]] hat [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]] vier Söhne, und MīkhāʾÉl wird als erster genannt (*1. Chronik* 7:3). Vielleicht war er der Erstgeborene; der Text sagt es nicht.
 
-Zur Zeit von [[Dawid|Dāwid]] befehligt ein gewisser [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī]], „*Sohn von Mīkhāʾél*“, den Stamm [[Yissakhar|Yissākhāř]] (*1. Chronik* 27:18). Dieser [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél]] kommt aus demselben Stamm. Nichts sagt, ob er es ist.
+Zur Zeit von [[Dawid|Dāwid]] befehligt ein gewisser [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī]], „*Sohn von MīkhāʾÉl*“, den Stamm [[Yissakhar|Yissākhāř]] (*1. Chronik* 27:18). Dieser [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl]] kommt aus demselben Stamm. Nichts sagt, ob er es ist.
 
 ## Siehe auch
 
-Das Haus: [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], der Vater.
+Das Haus: [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]], der Vater.
 
-Die Brüder: [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh]], [[Yoʾel-fils-de-Yizraḥyah|Yōʾél]] und [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh]].
+Die Brüder: [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh]], [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl]] und [[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh]].
 
 ## Derselbe Name
 
 Zehn weitere Personen tragen ihn.
 
-- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, Anführer von tausend aus Mənashshèh]]
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, Sohn von ʾĂvīḥayil]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, Sohn von Baʿăséyāh]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, Sohn von Bəřiʿāh]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, Sohn von Yəhōshāfāt]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, Sohn von Yəshīshay]]
-- [[Mikhaʾel|Mīkhāʾél, der malʾākh]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, Vater von Səthūř]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, Vater von Zəvadyāh]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, Vater von ʿOmřī]]
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl, Anführer von tausend aus Mənashshèh]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl, Sohn von ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl, Sohn von BaʿăséYāh]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl, Sohn von Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl, Sohn von Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl, Sohn von Yəshīshay]]
+- [[Mikhaʾel|MīkhāʾÉl, der malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl, Vater von Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl, Vater von ZəvadYāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl, Vater von ʿOmřī]]
 
 ## Woher wir das wissen
 
@@ -49,3 +49,5 @@ Zehn weitere Personen tragen ihn.
 — · מִיכָאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 4317 gehört ihnen allen.
+
+Nature : personne

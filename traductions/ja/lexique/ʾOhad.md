@@ -22,7 +22,7 @@
 
 家：父[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）。
 
-兄弟：[[Yemuʾel|Yəmūʾél]]（イェ˘ムーエーㇽ゚）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（ヤーミーン）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（ヤーッヒーン）、[[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（ゼラʿㇵ）、[[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（シャーウーㇽ゚）。
+兄弟：[[Yemuʾel|YəmūʾÉl]]（イェ˘ムーエーㇽ゚）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（ヤーミーン）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（ヤーッヒーン）、[[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（ゼラʿㇵ）、[[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（シャーウーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -33,3 +33,5 @@
 ## Source
 
 161 · אֹהַד
+
+Nature : personne

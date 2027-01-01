@@ -25,7 +25,7 @@ Dieser Vers lässt ==zwei Lesarten offen==. Der *merismos* kann **nèfèsh** und
 
 ### Wie das Hebräische teilt
 
-Kein hebräisches Wort entspricht genau dem *merismos*. Seine Familie aber hat eine Entsprechung: Die Septuaginta gibt den *ḥélèq* (חֵלֶק), den Anteil, fast immer mit *meris* wieder. Und der hebräische Anteil ist kein abgetrenntes Stück: Er ist ==das, was jemandem zusteht==. In [[Shiloh]], vor **YHWH**, wird das Los geworfen, „*und dort teilte Yəhōshuaʿ die **ʾèřèts** unter die Söhne von Yisřāʾél auf*“ (*wa-yəḥallèq shām Yəhōshuaʿ ʾèth hā-ʾāřèts* / וַיְחַלֶּק שָׁם יְהוֹשֻׁעַ אֶת הָאָרֶץ), *Josua* 18:10. Jeder Stamm bekommt seinen Platz.
+Kein hebräisches Wort entspricht genau dem *merismos*. Seine Familie aber hat eine Entsprechung: Die Septuaginta gibt den *ḥélèq* (חֵלֶק), den Anteil, fast immer mit *meris* wieder. Und der hebräische Anteil ist kein abgetrenntes Stück: Er ist ==das, was jemandem zusteht==. In [[Shiloh]], vor **YHWH**, wird das Los geworfen, „*und dort teilte Yəhōshuaʿ die **ʾèřèts** unter die Söhne von YisřāʾÉl auf*“ (*wa-yəḥallèq shām Yəhōshuaʿ ʾèth hā-ʾāřèts* / וַיְחַלֶּק שָׁם יְהוֹשֻׁעַ אֶת הָאָרֶץ), *Josua* 18:10. Jeder Stamm bekommt seinen Platz.
 
 Es kann sogar einen Anteil ohne Land geben. **YHWH** sagt zu [[ʾAharon|ʾAhăřon]]: „*in ihrem Land wirst du kein Erbe haben* […]*; ich bin dein Anteil und dein Erbe*“ (*ʾănī ḥèlqəkhā wə-naḥălāthəkhā* / אֲנִי חֶלְקְךָ וְנַחֲלָתְךָ), *Numeri* 18:20. ==Teilen heißt im Hebräischen zuweisen== — und was jemandem zusteht, kann **YHWH** selbst sein.
 

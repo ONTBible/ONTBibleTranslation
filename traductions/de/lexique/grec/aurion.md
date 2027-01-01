@@ -17,7 +17,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt e
 
 ### Morgen sterben wir
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] greift einen Satz auf, den [[Yeshaʿyahu|Yəshaʿyāhū]] überliefert: „*Lasst uns essen und trinken, denn* aurion *sterben wir*“ (*1. Korinther* 15:32). Im Hebräischen steht tatsächlich *māḥāř*: Die Stadt isst und trinkt, statt zu weinen (*Jesaja* 22:13). [[Shaʾul-de-Tarsos|Shāʾūl]] hält den Satz denen vor, die etwa sagen, dass die Toten nicht aufstehen.
+[[Shaʾul-de-Tarsos|Shāʾūl]] greift einen Satz auf, den [[Yeshaʿyahu|YəshaʿYāhū]] überliefert: „*Lasst uns essen und trinken, denn* aurion *sterben wir*“ (*1. Korinther* 15:32). Im Hebräischen steht tatsächlich *māḥāř*: Die Stadt isst und trinkt, statt zu weinen (*Jesaja* 22:13). [[Shaʾul-de-Tarsos|Shāʾūl]] hält den Satz denen vor, die etwa sagen, dass die Toten nicht aufstehen.
 
 ### Was man nicht in der Hand hat
 

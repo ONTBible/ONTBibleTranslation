@@ -40,3 +40,5 @@ Los que luchan allí: [[Kedorlaʿomer|Kədořlāʿomèř]] y sus aliados, contra
 ## Source
 
 7708 · שִׂדִּים
+
+Nature : lieu

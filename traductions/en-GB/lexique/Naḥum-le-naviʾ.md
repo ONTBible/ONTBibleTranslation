@@ -32,3 +32,5 @@ One other person bears it.
 ## Source
 
 5151 · נַחוּם
+
+Nature : personne

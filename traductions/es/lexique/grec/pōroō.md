@@ -12,7 +12,7 @@ Un hueso roto se suelda: se forma una materia dura que une los dos extremos. El 
 
 En estos textos, lo que se endurece es sobre todo el **lév**. Los discípulos «*no habían comprendido lo de los panes, sino que su* **lév** *estaba* pepōrōmenē» (*Marcos* 6:52). En español, «corazón endurecido» hace pensar en la maldad. En *Marcos*, se trata de no captar.
 
-*Juan* cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Les ha cegado los ojos y les* epōrōsen *el* **lév**» (*Juan* 12:40). El hebreo tenía otra imagen, la de la grasa: «*engrasa el* **lév** *de este pueblo*» (*Isaías* 6:10).
+*Juan* cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*Les ha cegado los ojos y les* epōrōsen *el* **lév**» (*Juan* 12:40). El hebreo tenía otra imagen, la de la grasa: «*engrasa el* **lév** *de este pueblo*» (*Isaías* 6:10).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] lo dice una vez de los pensamientos: «*sus pensamientos* epōrōthē» (*2 Corintios* 3:14), se endurecieron.
 

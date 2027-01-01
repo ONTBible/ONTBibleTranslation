@@ -28,7 +28,7 @@ Anderswo kreuzen sich zwei Willen. Zu [[Yerushalayim|Yəřūshālayim]] sagt [[Y
 
 ### In der Alltagssprache
 
-Das Verb steht auch für kleine Dinge. Mit Zeichen fragt man [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], wie er das Kind nennen möchte, *theloi* (*Lukas* 1:62). Vor einem seltsamen Ereignis fragt man: „*Was* thelei *das sein?*“ (*Apostelgeschichte* 2:12), mit anderen Worten: Was bedeutet das? Ähnlich sagt man auf Deutsch: „Das will nichts heißen.“
+Das Verb steht auch für kleine Dinge. Mit Zeichen fragt man [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], wie er das Kind nennen möchte, *theloi* (*Lukas* 1:62). Vor einem seltsamen Ereignis fragt man: „*Was* thelei *das sein?*“ (*Apostelgeschichte* 2:12), mit anderen Worten: Was bedeutet das? Ähnlich sagt man auf Deutsch: „Das will nichts heißen.“
 
 ## Woher wir das wissen
 

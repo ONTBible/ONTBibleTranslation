@@ -32,7 +32,7 @@ Dans l'assemblée de [[Yerushalayim|Yəřūshālayim]], c'est lui qui parle le d
 
 Josèphe, un historien juif de la fin du siècle, raconte sa mort. Vers l'an 62, entre la mort d'un gouverneur romain et l'arrivée du suivant, le **kohén gādōl** [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] fils de [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] fait comparaître « *le frère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qu'on appelle Khristos — Yaʿăqov était son nom* », et le fait lapider. Des habitants de la ville, attachés à la *tōřāh*, s'en indignent, et le **kohén gādōl** perd sa charge.
 
-La mémoire des premières générations l'a appelé ==le Juste== ; en grec, *ho dikaios*. C'est le mot par lequel la Septante rend presque toujours **tsaddīq**, celui qui est ajusté à l'ordre : ainsi pour [[Noaḥ]] (Genèse 6:9). Et Hégésippe lit sa mort dans un verset d'[[Yeshaʿyahu|Yəshaʿyāhū]] où l'hébreu porte **tsaddīq** (Ésaïe 3:10). Ce même Hégésippe, au deuxième siècle, le montre si souvent à genoux dans le temple, à demander pardon pour le peuple, que ses genoux avaient durci « *comme ceux d'un chameau* ». Il raconte aussi une autre mort : jeté du haut du temple, puis achevé à coups de bâton.
+La mémoire des premières générations l'a appelé ==le Juste== ; en grec, *ho dikaios*. C'est le mot par lequel la Septante rend presque toujours **tsaddīq**, celui qui est ajusté à l'ordre : ainsi pour [[Noaḥ]] (Genèse 6:9). Et Hégésippe lit sa mort dans un verset d'[[Yeshaʿyahu|YəshaʿYāhū]] où l'hébreu porte **tsaddīq** (Ésaïe 3:10). Ce même Hégésippe, au deuxième siècle, le montre si souvent à genoux dans le temple, à demander pardon pour le peuple, que ses genoux avaient durci « *comme ceux d'un chameau* ». Il raconte aussi une autre mort : jeté du haut du temple, puis achevé à coups de bâton.
 
 Une des *ʾIggəřōth* porte le nom de Yaʿăqov, et la tradition la lui attribue. Elle s'adresse « *aux douze tribus qui sont dans la dispersion* » (Jacques 1:1). Sa date et son auteur se discutent. L'ONT la place avant le *Ḥurban*, la ruine du temple.
 
@@ -74,3 +74,5 @@ Quatre autres personnes le portent.
 G2385 · Ἰάκωβος
 
 Dans un verset hébreu, יַעֲקֹב désigne le patriarche. Cet homme-ci ne nous vient que du grec, Ἰάκωβος.
+
+Nature : personne

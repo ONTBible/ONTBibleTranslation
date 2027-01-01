@@ -38,3 +38,5 @@ El pueblo vecino: [[Beit-Anyah|Béth-ʿAnyāh]]. La altura: el [[Mont-des-Olivie
 — · בֵּית פַּגִּי
 
 G967 · Βηθφαγή
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Məshullām, Oberhaupt des Volkes unter Nəḥèmyāh
+# Məshullām, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -18,7 +18,7 @@
 
 Məshullām ist der zweiundzwanzigste der Oberhäupter des Volkes auf der geschriebenen Verpflichtung (*Nehemia* 10:21 (10:20)). Weiter oben hat schon [[Meshullam-kohen-qui-scelle-l-engagement|ein Məshullām]] gesiegelt, unter den **kohănīm**.
 
-Zwei Männer dieses Namens haben an der Mauer gearbeitet: [[Meshullam-fils-de-Berekhyah|der Sohn von Bèřèkhyāh]] und [[Meshullam-fils-de-Besodeyah|der Sohn von Bəsōdəyāh]] (*Nehemia* 3:4 und 3:6). Ein anderer stand bei der großen Lesung neben [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemia* 8:4). Das Oberhaupt kann einer der drei sein oder ein vierter. Das Dokument gibt nur seinen Namen.
+Zwei Männer dieses Namens haben an der Mauer gearbeitet: [[Meshullam-fils-de-Berekhyah|der Sohn von BèřèkhYāh]] und [[Meshullam-fils-de-Besodeyah|der Sohn von BəsōdəYāh]] (*Nehemia* 3:4 und 3:6). Ein anderer stand bei der großen Lesung neben [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemia* 8:4). Das Oberhaupt kann einer der drei sein oder ein vierter. Das Dokument gibt nur seinen Namen.
 
 ## Derselbe Name
 
@@ -31,11 +31,11 @@ Zwei Männer dieses Namens haben an der Mauer gearbeitet: [[Meshullam-fils-de-Be
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, zu ʾIddō gesandt]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, Sohn von ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, Sohn von ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, Sohn von Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, Sohn von BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, Sohn von Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, Sohn von Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, Sohn von ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, Sohn von Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, Sohn von Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, Großvater von Shāfān]]
@@ -56,3 +56,5 @@ Zwei Männer dieses Namens haben an der Mauer gearbeitet: [[Meshullam-fils-de-Be
 — · מְשֻׁלָּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 4918 gehört ihnen allen.
+
+Nature : personne

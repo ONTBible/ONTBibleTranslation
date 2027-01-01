@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · חֲנֹךְ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2585 gehört ihnen allen.
+
+Nature : personne

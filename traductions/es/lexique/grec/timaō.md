@@ -10,7 +10,7 @@
 
 El verbo (*timaō* / τιμάω) viene de *timē*, que es a la vez el precio y el honor. Conserva los dos lados: fijar el valor de una cosa, y tratar a alguien según lo que vale.
 
-El primer sentido solo aparece en un versículo. Treinta monedas de plata son allí «*el precio del* tetimēmenou, *al que unos hijos de* [[Yisraʾel|Yisřāʾél]] etimēsanto» (*Mateo* 27:9). ==Lo tasaron, como una mercancía.==
+El primer sentido solo aparece en un versículo. Treinta monedas de plata son allí «*el precio del* tetimēmenou, *al que unos hijos de* [[Yisraʾel|YisřāʾÉl]] etimēsanto» (*Mateo* 27:9). ==Lo tasaron, como una mercancía.==
 
 ### El padre y la madre
 

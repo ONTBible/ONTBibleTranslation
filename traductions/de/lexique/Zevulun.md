@@ -31,13 +31,13 @@ Eine dieser Städte heißt Béth Lāḥèm. Es ist eine andere als die von [[Daw
 
 Als [[Baraq|Bāřāq]] auszieht, um gegen die Wagen von [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] zu kämpfen, ruft er zwei Stämme: Zəvūlun und [[Naftali|Naftālī]] (*Richter* 4:10). Zehntausend Männer folgen ihm zu Fuß. Das Siegeslied spricht mit Achtung von ihnen: „*Zəvūlun ist ein Volk, das seine **nèfèsh** gering achtete bis in den Tod*“ (*Richter* 5:18). Hier ist die **nèfèsh** das Leben selbst.
 
-Ein Mann aus diesem Stamm, [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]], hat [[Yisraʾel|Yisřāʾél]] zehn Jahre lang gerichtet (*Richter* 12:11). Und fünfzigtausend kommen nach [[Ḥevron|Ḥèvřōn]], um [[Dawid|Dāwid]] zu ihrem **mèlèkh** zu machen. Das Hebräische sagt schön, dass sie „*ohne einen **lév** und einen **lév***“ kommen (*1. Chronik* 12:34 (12:33)): Der **lév** ist der Ort, an dem man entscheidet, und diese Männer haben nur einen.
+Ein Mann aus diesem Stamm, [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]], hat [[Yisraʾel|YisřāʾÉl]] zehn Jahre lang gerichtet (*Richter* 12:11). Und fünfzigtausend kommen nach [[Ḥevron|Ḥèvřōn]], um [[Dawid|Dāwid]] zu ihrem **mèlèkh** zu machen. Das Hebräische sagt schön, dass sie „*ohne einen **lév** und einen **lév***“ kommen (*1. Chronik* 12:34 (12:33)): Der **lév** ist der Ort, an dem man entscheidet, und diese Männer haben nur einen.
 
 ## Erniedrigt, dann aufgerichtet
 
 In der Zeit von [[ʾAssur|ʾAshshūř]] wird dieses Land als eines der ersten zerschlagen. Das Buch *Jesaja* nennt es zusammen mit [[Naftali|Naftālī]] und kündigt an, dass seine Erniedrigung nicht dauern wird (*Jesaja* 8:23 (9:1)).
 
-Etwas später kommen die Läufer von [[Ḥizqiyyahu|Yəḥizqiyyāhū]] bis nach Zəvūlun, um die Leute zum Fest von Pèsaḥ einzuladen. Man lacht über sie. Einige kommen trotzdem nach [[Yerushalayim|Yəřūshālayim]] (*2. Chronik* 30:10-11).
+Etwas später kommen die Läufer von [[Ḥizqiyyahu|YəḥizqiYYāhū]] bis nach Zəvūlun, um die Leute zum Fest von Pèsaḥ einzuladen. Man lacht über sie. Einige kommen trotzdem nach [[Yerushalayim|Yəřūshālayim]] (*2. Chronik* 30:10-11).
 
 ## Auf Griechisch
 
@@ -47,11 +47,11 @@ Das Griechische nennt ihn (*Zaboulōn* / Ζαβουλών). Gegenüber dem Hebr�
 
 ## Siehe auch
 
-Die Eltern: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], der Vater, und [[Leʾah|Léʾāh]], die Mutter.
+Die Eltern: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]], der Vater, und [[Leʾah|Léʾāh]], die Mutter.
 
 Die Geschwister: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Dinah|Dīnāh]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] und [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
-Die Kinder: [[Sered|Sèřèd]], [[ʾElon-fils-de-Zevulun|ʾÉlōn]] und [[Yaḥleʾel|Yaḥləʾél]].
+Die Kinder: [[Sered|Sèřèd]], [[ʾElon-fils-de-Zevulun|ʾÉlōn]] und [[Yaḥleʾel|YaḥləʾÉl]].
 
 ## Woher wir das wissen
 
@@ -64,3 +64,5 @@ Die Kinder: [[Sered|Sèřèd]], [[ʾElon-fils-de-Zevulun|ʾÉlōn]] und [[Yaḥl
 
 2074 · זְבוּלֻן
 G2194 · Ζαβουλών
+
+Nature : personne · peuple · lieu

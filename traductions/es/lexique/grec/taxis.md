@@ -14,7 +14,7 @@ Unos soldados mantienen su línea: eso es una (*taxis* / τάξις). La palabra
 
 ### El turno de los kohănīm
 
-La palabra tiene también su lugar en el Templo. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] oficia «*en la* taxei *de su clase*» (*Lucas* 1:8): es el turno de su grupo.
+La palabra tiene también su lugar en el Templo. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] oficia «*en la* taxei *de su clase*» (*Lucas* 1:8): es el turno de su grupo.
 
 Seis de los nueve usos están en la carta a los Hebreos. Uno solo se refiere a [[ʾAharon|ʾAhăřon]]. Los otros cinco dicen «según la *taxin* de [[Malki-tsedeq|Malkī-Tsèdèq]]», a partir de *Salmos* 110:4, «*Tú eres* **kohén** *para la era, según la* taxin *de* [[Malki-tsedeq|Malkī-Tsèdèq]]» (*Hebreos* 5:6). El griego entiende ahí un rango, un cargo. El hebreo del salmo tiene *divřāh*, una palabra que en otros lugares habla más bien de la causa o del motivo (*Eclesiastés* 8:2).
 

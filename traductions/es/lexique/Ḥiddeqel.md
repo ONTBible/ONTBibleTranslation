@@ -24,7 +24,7 @@ Es aquí donde el relato toca una tierra que sus lectores conocían. El primer r
 
 ## La visión a la orilla del agua
 
-El nombre solo vuelve ==una única vez==, mucho más tarde. [[Daniyyeʾl|Dāniyyéʾl]] está lejos de su país, en el imperio de los persas. Está de luto desde hace tres semanas, sin carne y sin vino.
+El nombre solo vuelve ==una única vez==, mucho más tarde. [[Daniyyeʾl|DāniyyÉʾl]] está lejos de su país, en el imperio de los persas. Está de luto desde hace tres semanas, sin carne y sin vino.
 
 > «*Yo estaba a la orilla del gran río, que es el Ḥiddèqèl. Levanté los ojos y vi: un **ʾīsh** vestido de lino.*» (*Daniel* 10:4-5)
 
@@ -46,3 +46,5 @@ El país de donde salen: [[ʿÉdèn]].
 ## Source
 
 2313 · חִדֶּקֶל
+
+Nature : lieu

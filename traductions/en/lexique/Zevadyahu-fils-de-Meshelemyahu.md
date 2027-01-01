@@ -1,4 +1,4 @@
-# Zəvadyāhū, son of Məshèlèmyāhū
+# ZəvadYāhū, son of MəshèlèmYāhū
 
 ## Pronunciation
 
@@ -11,24 +11,24 @@
 
 ## The **Shém**
 
-(*Zəvadyāhū* / זְבַדְיָהוּ) means “Yāhū has made a gift”. *Yāhū* is a short form of **YHWH**.
+(*ZəvadYāhū* / זְבַדְיָהוּ) means “Yāhū has made a gift”. *Yāhū* is a short form of **YHWH**.
 
 ## Guarding a gate
 
-A gatekeeper of the sanctuary sleeps close by, at night. He has the key. He opens every morning (*1 Chronicles* 9:27). This is the work of the family of [[Qoraḥ|Qořaḥ]], into which Zəvadyāhū was born. He is the third of the seven sons of [[Meshelemyahu|Məshèlèmyāhū]] (*1 Chronicles* 26:2). His house guards the east side, where the sun rises.
+A gatekeeper of the sanctuary sleeps close by, at night. He has the key. He opens every morning (*1 Chronicles* 9:27). This is the work of the family of [[Qoraḥ|Qořaḥ]], into which ZəvadYāhū was born. He is the third of the seven sons of [[Meshelemyahu|MəshèlèmYāhū]] (*1 Chronicles* 26:2). His house guards the east side, where the sun rises.
 
 ## See also
 
-House: [[Meshelemyahu|Məshèlèmyāhū]], the father.
+House: [[Meshelemyahu|MəshèlèmYāhū]], the father.
 
-Brothers: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] and [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Brothers: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] and [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|Zəvadyāhū, Léwī sent by Yəhōshāfāt]]
-- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū, son of Yishmāʿéʾl]]
+- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|ZəvadYāhū, Léwī sent by Yəhōshāfāt]]
+- [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū, son of YishmāʿÉʾl]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Two other people bear it.
 — · זְבַדְיָהוּ
 
 Several people bear this name; the number 2069 belongs to all of them.
+
+Nature : personne

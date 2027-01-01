@@ -26,9 +26,9 @@ Das ist der Punkt, der diesem **shém** sein ganzes Gewicht gibt, und man muss i
 
 [[ʾAvřām]] zieht aus [[ʾŪř Kasdīm]] aus. Die ganze Geschichte seines Volkes beginnt mit diesem Aufbruch, und **YHWH** wird sich darauf berufen wie auf eine Gründungstat: „*Ich bin **YHWH**, der dich aus [[ʾUr Kasdim|ʾŪř Kasdīm]] herausgeführt hat*“ (*Genesis* 15:7).
 
-Und Jahrhunderte später, im selben Korpus, kehrt dieser Name wieder — aber als ==das Reich==. Die Kasdīm sind jetzt die neubabylonische Macht: die gegen [[Yerushalayim|Yəřūshālayim]] heraufzieht, die das Bayith verbrennt und die Mauern niederreißt (*2. Könige* 25:9-10) und die das Volk in das Land führt, aus dem [[ʾAvram|ʾAvřām]] aufgebrochen war. Der Name kommt im Korpus achtzigmal vor, und *Yiřməyāhū* allein hat ihn sechsundvierzigmal. *Ḥăvaqqūq* wundert sich vor **YHWH**, der antwortet, indem er „*die Kasdīm, das bittere und eilige Volk*“ aufstehen lässt (*Habakuk* 1:6).
+Und Jahrhunderte später, im selben Korpus, kehrt dieser Name wieder — aber als ==das Reich==. Die Kasdīm sind jetzt die neubabylonische Macht: die gegen [[Yerushalayim|Yəřūshālayim]] heraufzieht, die das Bayith verbrennt und die Mauern niederreißt (*2. Könige* 25:9-10) und die das Volk in das Land führt, aus dem [[ʾAvram|ʾAvřām]] aufgebrochen war. Der Name kommt im Korpus achtzigmal vor, und *YiřməYāhū* allein hat ihn sechsundvierzigmal. *Ḥăvaqqūq* wundert sich vor **YHWH**, der antwortet, indem er „*die Kasdīm, das bittere und eilige Volk*“ aufstehen lässt (*Habakuk* 1:6).
 
-*Yəḥèzqéʾl* empfängt seine Vision „*im Land der Kasdīm*“, unter den Verschleppten (*Ezechiel* 1:3). Und in *Daniel* verändert sich das Wort noch einmal: Die *kasdīm* sind dort auch ==die, die ein König ruft, damit sie seine Träume lesen== (*Daniel* 2:2). Die Griechen werden es ebenso verwenden, um die Astrologen zu bezeichnen.
+*YəḥèzqÉʾl* empfängt seine Vision „*im Land der Kasdīm*“, unter den Verschleppten (*Ezechiel* 1:3). Und in *Daniel* verändert sich das Wort noch einmal: Die *kasdīm* sind dort auch ==die, die ein König ruft, damit sie seine Träume lesen== (*Daniel* 2:2). Die Griechen werden es ebenso verwenden, um die Astrologen zu bezeichnen.
 
 Leg die beiden Enden nebeneinander: ==Die Familie der Verheißung zieht aus dem Land aus, das sie eines Tages verschleppen wird==. Man bricht aus Ur auf, man bekommt ein Land, man verliert es, und man wird in das Land der Flüsse zurückgebracht, aus dem man kam.
 
@@ -59,3 +59,5 @@ Der andere Name, der zu früh gegeben wird: [[ʿĂmāléqīm]], mit demselben Vo
 
 3778 · כַּשְׂדִּים
 G5466 · Χαλδαῖος
+
+Nature : peuple

@@ -25,3 +25,5 @@
 ## Source
 
 6318 · פּוֹטִיפַר
+
+Nature : personne

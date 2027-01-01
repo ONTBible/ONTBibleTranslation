@@ -23,7 +23,7 @@ Hay, en el mismo libro, otro [[ʿEval|ʿÉvāl]]: un nieto de [[Seʿir|Séʿīř
 
 ## Ver también
 
-Su casa: [[Yoqtān]], su padre; [[ʿÉvèř]], su abuelo. Sus vecinos en la lista: [[Diqlāh]] y [[ʾĂvīmāʾél]].
+Su casa: [[Yoqtān]], su padre; [[ʿÉvèř]], su abuelo. Sus vecinos en la lista: [[Diqlāh]] y [[ʾĂvīmāʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Su casa: [[Yoqtān]], su padre; [[ʿÉvèř]], su abuelo. Sus vecinos en la list
 ## Source
 
 5745 · עוֹבָל
+
+Nature : personne

@@ -25,3 +25,5 @@ Shəʾāl est de la famille de [[Bani-ancêtre-d-une-famille-du-premier-retour|B
 ## Source
 
 7594 · שְׁאָל
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shəmařyāh de la segunda familia de Bānī
+# ShəmařYāh de la segunda familia de Bānī
 
 ## Pronunciación
 
@@ -11,18 +11,18 @@
 
 ## El **Shém**
 
-(*Shəmařyāh* / שְׁמַרְיָה) significa «**YHWH** ha guardado», ha protegido.
+(*ShəmařYāh* / שְׁמַרְיָה) significa «**YHWH** ha guardado», ha protegido.
 
 ## Dos veces en la investigación
 
-El nombre aparece una primera vez al final de la línea de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]; es [[Shemaryah-de-la-famille-de-Ḥarim|otro Shəmařyāh]] (*Esdras* 10:32). Este es de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], la más afectada por la investigación. En ella es el vigésimo cuarto, y solo quedan tres nombres después de él (*Esdras* 10:41). Su mujer era de otro pueblo. La Biblia no dice nada más sobre él.
+El nombre aparece una primera vez al final de la línea de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]; es [[Shemaryah-de-la-famille-de-Ḥarim|otro ShəmařYāh]] (*Esdras* 10:32). Este es de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], la más afectada por la investigación. En ella es el vigésimo cuarto, y solo quedan tres nombres después de él (*Esdras* 10:41). Su mujer era de otro pueblo. La Biblia no dice nada más sobre él.
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Shemaryah-de-la-famille-de-Ḥarim|Shəmařyāh de la familia de Ḥāřim]]
-- [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh, hijo de Řəḥavʿām]]
+- [[Shemaryah-de-la-famille-de-Ḥarim|ShəmařYāh de la familia de Ḥāřim]]
+- [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh, hijo de Řəḥavʿām]]
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Otras dos personas lo llevan.
 — · שְׁמַרְיָה
 
 Varias personas llevan este nombre; el número 8114 es el de todas ellas.
+
+Nature : personne

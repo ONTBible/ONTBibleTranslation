@@ -1,4 +1,4 @@
-# Pədāyāh, steht links von ʿÈzřāʾ
+# PədāYāh, steht links von ʿÈzřāʾ
 
 ## Aussprache
 
@@ -9,23 +9,23 @@
 
 ## Der **Shém**
 
-(*Pədāyāh* / פְּדָיָה) bedeutet „**YHWH** hat losgekauft“, so wie man zahlt, damit jemand frei wird. Yāh, am Ende, ist eine Kurzform von **YHWH**.
+(*PədāYāh* / פְּדָיָה) bedeutet „**YHWH** hat losgekauft“, so wie man zahlt, damit jemand frei wird. Yāh, am Ende, ist eine Kurzform von **YHWH**.
 
 ## Der erste auf der linken Seite
 
-Pədāyāh eröffnet die Reihe der sieben Männer, die links von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] stehen, bei der großen Lesung der *tōřāh* (*Nehemia* 8:4).
+PədāYāh eröffnet die Reihe der sieben Männer, die links von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] stehen, bei der großen Lesung der *tōřāh* (*Nehemia* 8:4).
 
-Zwei andere Pədāyāh leben zu dieser Zeit. [[Pedayah-fils-de-Parʿosh|Der eine]], Sohn von [[Parʿosh-pere-de-Pedayah|Pařʿosh]], hat ein Stück der Mauer ausgebessert (*Nehemia* 3:25). [[Pedayah-Lewi-gardien-des-reserves|Der andere]], ein Mann aus [[Lewi|Léwī]], wird mit einem **kohén** und einem Schreiber für die Vorratskammern des Tempels zuständig sein (*Nehemia* 13:13). Der auf dem Podest ist vielleicht einer der beiden.
+Zwei andere PədāYāh leben zu dieser Zeit. [[Pedayah-fils-de-Parʿosh|Der eine]], Sohn von [[Parʿosh-pere-de-Pedayah|Pařʿosh]], hat ein Stück der Mauer ausgebessert (*Nehemia* 3:25). [[Pedayah-Lewi-gardien-des-reserves|Der andere]], ein Mann aus [[Lewi|Léwī]], wird mit einem **kohén** und einem Schreiber für die Vorratskammern des Tempels zuständig sein (*Nehemia* 13:13). Der auf dem Podest ist vielleicht einer der beiden.
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh, Léwī, Hüter der Vorratskammern]]
-- [[Pedayah-fils-de-Parʿosh|Pədāyāh, Sohn von Pařʿosh]]
-- [[Pedayah-fils-de-Qolayah|Pədāyāh, Sohn von Qōlāyāh]]
-- [[Pedayah-pere-de-Zevudah|Pədāyāh, Vater von Zəvūdāh]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh, Vater von Zəřubbāvèl]]
+- [[Pedayah-Lewi-gardien-des-reserves|PədāYāh, Léwī, Hüter der Vorratskammern]]
+- [[Pedayah-fils-de-Parʿosh|PədāYāh, Sohn von Pařʿosh]]
+- [[Pedayah-fils-de-Qolayah|PədāYāh, Sohn von QōlāYāh]]
+- [[Pedayah-pere-de-Zevudah|PədāYāh, Vater von Zəvūdāh]]
+- [[Pedayah-pere-de-Zerubbavel|PədāYāh, Vater von Zəřubbāvèl]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Fünf weitere Personen tragen ihn.
 — · פְּדָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6305 gehört ihnen allen.
+
+Nature : personne

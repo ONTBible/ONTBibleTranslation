@@ -18,19 +18,19 @@ Entonces ella le da a [[Bilhah|Bilhāh]], su **shifḥāh**: «*que dé a luz so
 
 ## Lo que su padre dice de él
 
-En su lecho de muerte, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] retoma el verbo del nombre: «*Dān juzgará a su pueblo, como una de las tribus de [[Yisraʾel|Yisřāʾél]]*» (*Dān yādīn ʿammō* / דָּן יָדִין עַמּוֹ), *Génesis* 49:16. Luego la imagen se da la vuelta: «*que Dān sea una serpiente en el camino, una víbora en el sendero, que muerde los talones del caballo, y su jinete cae de espaldas*» (49:17). La palabra para la serpiente es *nāḥāsh* (נָחָשׁ), la del Jardín.
+En su lecho de muerte, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] retoma el verbo del nombre: «*Dān juzgará a su pueblo, como una de las tribus de [[Yisraʾel|YisřāʾÉl]]*» (*Dān yādīn ʿammō* / דָּן יָדִין עַמּוֹ), *Génesis* 49:16. Luego la imagen se da la vuelta: «*que Dān sea una serpiente en el camino, una víbora en el sendero, que muerde los talones del caballo, y su jinete cae de espaldas*» (49:17). La palabra para la serpiente es *nāḥāsh* (נָחָשׁ), la del Jardín.
 
 Y justo después de Dān, el anciano se interrumpe para una oración: «*tu liberación, la he esperado,* **YHWH**» (49:18). Es la única vez que se nombra a **YHWH** en todo este capítulo. El texto no dice qué la provoca.
 
 ## Lo que el corpus guarda de él
 
-Baja a [[Mitsřayim]] con un solo hijo, [[Ḥushim-fils-de-Dan|Ḥushīm]] (*Génesis* 46:23). Y su nombre lo sobrevive en una ciudad. Cuando sus descendientes toman [[Dan|Layish]], en el extremo septentrión, «*llamaron a la ciudad Dān, por el nombre de Dān, su padre, que le había nacido a [[Yisraʾel|Yisřāʾél]]*» (*Jueces* 18:29). Cuando el corpus quiera decir «todo el país», dirá «de [[Dān]] a [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]]» (*Jueces* 20:1). ==El nombre de un niño recibido sobre unas rodillas se ha convertido en un mojón.==
+Baja a [[Mitsřayim]] con un solo hijo, [[Ḥushim-fils-de-Dan|Ḥushīm]] (*Génesis* 46:23). Y su nombre lo sobrevive en una ciudad. Cuando sus descendientes toman [[Dan|Layish]], en el extremo septentrión, «*llamaron a la ciudad Dān, por el nombre de Dān, su padre, que le había nacido a [[Yisraʾel|YisřāʾÉl]]*» (*Jueces* 18:29). Cuando el corpus quiera decir «todo el país», dirá «de [[Dān]] a [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]]» (*Jueces* 20:1). ==El nombre de un niño recibido sobre unas rodillas se ha convertido en un mojón.==
 
 ## Ver también
 
 Su casa: [[Řāḥél]], que le pone el nombre; [[Bilhah|Bilhāh]], que lo da a luz; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], su padre; Naftali, su hermano de madre, nacido justo después de él.
 
-La misma raíz, con el nombre de quien juzga al final: [[Dāniyyéʾl]].
+La misma raíz, con el nombre de quien juzga al final: [[DāniyyÉʾl]].
 
 Lo que llegará a ser su nombre: [[Dān]], la ciudad del septentrión, y la tribu que la toma.
 
@@ -45,3 +45,5 @@ Lo que llegará a ser su nombre: [[Dān]], la ciudad del septentrión, y la trib
 — · דָּן
 
 Los diccionarios colocan este nombre bajo el número 1835, el de Dan: el texto hebreo nombra allí a la tribu y su ciudad mucho más a menudo que al hombre del que toman su nombre.
+
+Nature : personne · peuple · lieu

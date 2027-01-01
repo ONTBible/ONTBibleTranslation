@@ -37,3 +37,5 @@ Su hijo: [[Shimʿaʾ-fils-de-ʿUzzah|Shimʿāʾ]].
 — · עֻזָּה
 
 Varias personas llevan este nombre; el número 5798 es el de todas ellas.
+
+Nature : personne

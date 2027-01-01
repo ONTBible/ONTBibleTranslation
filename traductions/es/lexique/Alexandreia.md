@@ -39,3 +39,5 @@ Su hombre: [[Apollos|Apollōs]]. Su país: [[Mitsrayim|Mitsřayim]]. Otra ciudad
 ## Source
 
 G221 · Ἀλεξανδρεύς
+
+Nature : lieu

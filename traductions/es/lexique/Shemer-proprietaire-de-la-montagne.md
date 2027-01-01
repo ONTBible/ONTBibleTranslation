@@ -13,7 +13,7 @@
 
 ## La montaña vendida
 
-Shèmèř posee una montaña. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], se la compra por dos *kikkāř* de plata, más de sesenta kilos. Construye allí una ciudad.
+Shèmèř posee una montaña. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], se la compra por dos *kikkāř* de plata, más de sesenta kilos. Construye allí una ciudad.
 
 Habría podido darle su propio nombre. Toma el del vendedor: «*según el **shém** de Shèmèř, el dueño de la montaña*», la llama [[Shomron|Shoməřōn]] (*1 Reyes* 16:24). Será la capital del país.
 
@@ -35,3 +35,5 @@ Otra persona lo lleva.
 — · שֶׁמֶר
 
 Varias personas llevan este nombre; el número 8106 es el de todas ellas.
+
+Nature : personne

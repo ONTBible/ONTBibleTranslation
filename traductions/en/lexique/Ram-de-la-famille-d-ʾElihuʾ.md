@@ -13,7 +13,7 @@
 
 ## The name of a clan
 
-Řām appears only when [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], son of [[Barakhʾel|Bařakhʾél]], is introduced: he is “*of the family of Řām*” (*Job* 32:2). So he is the ancestor whose name the clan bears. He must have lived long before [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]].
+Řām appears only when [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], son of [[Barakhʾel|BařakhʾÉl]], is introduced: he is “*of the family of Řām*” (*Job* 32:2). So he is the ancestor whose name the clan bears. He must have lived long before [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]].
 
 Another [[Ram-fils-de-Ḥetsron|Řām]] is an ancestor of [[Dawid|Dāwid]], in the tribe of [[Yehudah|Yəhūdāh]]. Nothing links the two. The book of *Job* takes place in the land of [[ʿOuts|ʿŪts]], far from that tribe, and it does not explain who its Řām was.
 
@@ -21,7 +21,7 @@ Another [[Ram-fils-de-Ḥetsron|Řām]] is an ancestor of [[Dawid|Dāwid]], in t
 
 Two other people bear it.
 
-- [[Ram-fils-de-Yeraḥmeʾel|Řām, son of Yəřaḥməʾél]]
+- [[Ram-fils-de-Yeraḥmeʾel|Řām, son of YəřaḥməʾÉl]]
 - [[Ram-fils-de-Ḥetsron|Řām, son of Ḥètsřōn]]
 
 ## How we know this
@@ -36,3 +36,5 @@ Two other people bear it.
 — · רָם
 
 Several people bear this name; the number 7410 belongs to all of them.
+
+Nature : personne

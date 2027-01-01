@@ -1,4 +1,4 @@
-# Hōshéaʿ（荷¯谢娅鄂），ʿĂzazyāhū（亚˘扎兹雅¯胡¯）的儿子
+# Hōshéaʿ（荷¯谢娅鄂），ʿĂzazYāhū（亚˘扎兹雅¯胡¯）的儿子
 
 ## 读音
 
@@ -19,13 +19,13 @@
 
 ## 另见
 
-家人：父亲 [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazyāhū]]（亚˘扎兹雅¯胡¯）。
+家人：父亲 [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazYāhū]]（亚˘扎兹雅¯胡¯）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ（荷¯谢娅鄂），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ（荷¯谢娅鄂），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ（荷¯谢娅鄂），ʾÉlāh（埃拉¯°）的儿子]]
 - [[Hosheaʿ|Hōshéaʿ（荷¯谢娅鄂），Bəʾéřī（伯埃哩¯）的儿子]]
 
@@ -40,3 +40,5 @@
 — · הוֹשֵׁעַ
 
 叫这个名字的不止一个人；编号 1954 是他们共用的。
+
+Nature : personne

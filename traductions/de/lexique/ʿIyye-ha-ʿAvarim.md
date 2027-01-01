@@ -17,7 +17,7 @@
 
 ## Am Ende der Wüste
 
-Endlich nähert sich [[Yisraʾel|Yisřāʾél]] bewohntem Land. Es verlässt [[ʾOvot|ʾOvoth]] und lagert in ʿIyyé hā-ʿĂvāřīm, „*in der Wüste gegenüber von* [[Moʾav|Mōʾāv]], *auf der Seite der aufgehenden Sonne*“ (*Numeri* 21:11). In der Liste der Stationen heißt es: „*an der Grenze von* [[Moʾav|Mōʾāv]]“ (*Numeri* 33:44).
+Endlich nähert sich [[Yisraʾel|YisřāʾÉl]] bewohntem Land. Es verlässt [[ʾOvot|ʾOvoth]] und lagert in ʿIyyé hā-ʿĂvāřīm, „*in der Wüste gegenüber von* [[Moʾav|Mōʾāv]], *auf der Seite der aufgehenden Sonne*“ (*Numeri* 21:11). In der Liste der Stationen heißt es: „*an der Grenze von* [[Moʾav|Mōʾāv]]“ (*Numeri* 33:44).
 
 ==Am Rand eines bewohnten Landes trägt das Lager den Namen eines Ruinenhaufens.== Der Text sagt nicht, welche Stadt dort gefallen war.
 
@@ -38,3 +38,5 @@ Die Station davor: [[ʾOvot|ʾOvoth]]. Die Berge: [[ʿAvarim|ʿĂvāřīm]]. Das
 ## Source
 
 5863 · עִיֵּי הָעֲבָרִים
+
+Nature : lieu

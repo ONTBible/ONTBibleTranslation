@@ -13,7 +13,7 @@ Unas personas estaban juntas y se apartan: (*diakhōrizomai* / διαχωρίζ�
 
 La Septuaginta emplea este verbo en 5 de los 12 usos comparados para (*bādal* / בָּדַל | *diakhōrizō* / διαχωρίζω), «separar». Es el gesto del primer día: «**ʾĔlohīm** *separó la luz de las tinieblas*» (*Génesis* 1:4).
 
-*Lucas* lo pone en la montaña. [[Mosheh|Moshèh]] y [[ʾEliyyahu|ʾÉliyyāhū]] hablaban con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. «*Cuando ellos* diakhōrizesthai *de él*», [[Kefaʾ|Kéfāʾ]] propone levantar tres tiendas, sin saber lo que dice (*Lucas* 9:33).
+*Lucas* lo pone en la montaña. [[Mosheh|Moshèh]] y [[ʾEliyyahu|ʾÉliYYāhū]] hablaban con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. «*Cuando ellos* diakhōrizesthai *de él*», [[Kefaʾ|Kéfāʾ]] propone levantar tres tiendas, sin saber lo que dice (*Lucas* 9:33).
 
 ## Cómo lo sabemos
 

@@ -18,7 +18,7 @@ Pallūʾ is the second of the four sons of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūv
 
 ## The earth that opens
 
-“*The sons of Pallūʾ: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]*” (*Numbers* 26:8). [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]] has three sons: [[Nemuʾel|Nəmūʾél]], [[Datan|Dāthān]] and [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]. In the desert, the last two rise up against [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]], with [[Qoraḥ|Qořaḥ]]'s group.
+“*The sons of Pallūʾ: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]*” (*Numbers* 26:8). [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]] has three sons: [[Nemuʾel|NəmūʾÉl]], [[Datan|Dāthān]] and [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]. In the desert, the last two rise up against [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]], with [[Qoraḥ|Qořaḥ]]'s group.
 
 ==“*The earth opened its mouth and swallowed them*”== (*Numbers* 26:10). The book had already told the scene earlier, in chapter 16. There, it said only that these men were sons of [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], of the tribe of [[Reʾuven|Řəʾūvén]]. It is the list of clans that lets us go back as far as Pallūʾ.
 
@@ -39,3 +39,5 @@ Son: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]].
 ## Source
 
 6396 · פַּלּוּא
+
+Nature : personne

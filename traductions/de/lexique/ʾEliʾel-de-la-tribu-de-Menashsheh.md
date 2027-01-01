@@ -1,4 +1,4 @@
-# ʾĔlīʾél aus dem Stamm Mənashshèh
+# ʾĔlīʾÉl aus dem Stamm Mənashshèh
 
 ## Aussprache
 
@@ -8,11 +8,11 @@
 
 ## Der **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל). Der Name bedeutet „mein Gott ist **ʾÉl**“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*ʾĔlīʾÉl* / אֱלִיאֵל). Der Name bedeutet „mein Gott ist **ʾÉl**“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Am Fuß des Ḥèřmōn
 
-Der Stamm [[Menashsheh|Mənashshèh]] wird vom [[Yarden|Yařdén]] in zwei Teile geteilt. ʾĔlīʾél ist ein Oberhaupt der Hälfte, die im Osten wohnt. Sie reicht vom Land [[Bashan|Bāshān]] bis zum Berg [[Ḥermon|Ḥèřmōn]], dem hohen Berg im Norden (*1. Chronik* 5:23).
+Der Stamm [[Menashsheh|Mənashshèh]] wird vom [[Yarden|Yařdén]] in zwei Teile geteilt. ʾĔlīʾÉl ist ein Oberhaupt der Hälfte, die im Osten wohnt. Sie reicht vom Land [[Bashan|Bāshān]] bis zum Berg [[Ḥermon|Ḥèřmōn]], dem hohen Berg im Norden (*1. Chronik* 5:23).
 
 Er ist der dritte der sieben Oberhäupter. Der Text sagt von ihnen, dass sie „*Männer von Ruf*“ sind (*1. Chronik* 5:24). Trotzdem erzählt er keine einzige ihrer Taten.
 
@@ -20,13 +20,13 @@ Er ist der dritte der sieben Oberhäupter. Der Text sagt von ihnen, dass sie „
 
 Sieben weitere Personen tragen ihn.
 
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél, Oberhaupt der Söhne von Ḥèvřōn]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, Sohn von Shimʿī]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, Sohn von Shāshāq]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél, gibbōř, zusammen mit ʿŌvéd genannt]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél, der Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél, das siebte der Oberhäupter von Gād]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél, Aufseher unter Ḥizqiyyāhū]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl, Oberhaupt der Söhne von Ḥèvřōn]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, Sohn von Shimʿī]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, Sohn von Shāshāq]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl, gibbōř, zusammen mit ʿŌvéd genannt]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl, der Maḥăwīm]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl, das siebte der Oberhäupter von Gād]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Sieben weitere Personen tragen ihn.
 — · אֱלִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 447 gehört ihnen allen.
+
+Nature : personne

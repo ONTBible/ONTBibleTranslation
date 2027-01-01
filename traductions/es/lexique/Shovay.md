@@ -24,3 +24,5 @@ La familia de Shovāy cierra la corta lista de los porteros que volvieron de [[B
 ## Source
 
 7630 · שֹׁבָי
+
+Nature : personne

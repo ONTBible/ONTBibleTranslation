@@ -1,4 +1,4 @@
-# ʾĂmařyāhū, kohén en chef sous Yəhōshāfāt
+# ʾĂmařYāhū, kohén en chef sous Yəhōshāfāt
 
 ## Prononciation
 
@@ -11,19 +11,19 @@
 
 ## Le **Shém**
 
-(*ʾĂmařyāhū* / אֲמַרְיָהוּ) veut dire « Yāhū a promis », de *ʾāmař*, dire. Yāhū est une forme courte de **YHWH**.
+(*ʾĂmařYāhū* / אֲמַרְיָהוּ) veut dire « Yāhū a promis », de *ʾāmař*, dire. Yāhū est une forme courte de **YHWH**.
 
 ## Pour les affaires de YHWH
 
 [[Yehoshafat|Yəhōshāfāt]] organise la justice. Il met des juges dans chaque ville fortifiée, puis un tribunal à [[Yerushalayim|Yəřūshālayim]], pour les cas difficiles : un meurtre, un désaccord sur une règle.
 
-Il y a deux responsables à sa tête. ʾĂmařyāhū, le **kohén** en chef, s'occupe de « *tout **dāvāř** de **YHWH*** », toute affaire qui le concerne. [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]] s'occupe de celles du **mèlèkh** (*2 Chroniques* 19:11). [[Yehoshafat|Yəhōshāfāt]] termine par un encouragement : « *Soyez forts et agissez.* »
+Il y a deux responsables à sa tête. ʾĂmařYāhū, le **kohén** en chef, s'occupe de « *tout **dāvāř** de **YHWH*** », toute affaire qui le concerne. [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]] s'occupe de celles du **mèlèkh** (*2 Chroniques* 19:11). [[Yehoshafat|Yəhōshāfāt]] termine par un encouragement : « *Soyez forts et agissez.* »
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[ʾAmaryahu-distributeur-dans-les-villes-des-kohanim|ʾĂmařyāhū, distributeur dans les villes des kohănīm]]
+- [[ʾAmaryahu-distributeur-dans-les-villes-des-kohanim|ʾĂmařYāhū, distributeur dans les villes des kohănīm]]
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Une autre personne le porte.
 — · אֲמַרְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 568 est le leur à toutes.
+
+Nature : personne

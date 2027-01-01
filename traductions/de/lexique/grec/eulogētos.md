@@ -13,7 +13,7 @@ Der **kohén gādōl** verhört [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und spricht d
 
 Das Wort kommt von *eulogeō*, segnen. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt es fast immer eine Form von (*bāřakh* / בָּרַךְ | *eulogētos* / εὐλογητός) wieder, an 40 von 42 verglichenen Stellen. Mit ihm fangen Gebete an: „bāřūkh **YHWH**“, sagt schon [[Noaḥ]] (*Genesis* 9:26).
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] beginnt das seine so: „Eulogētos *der Herr*, der **ʾĔlohīm** von [[Yisraʾel|Yisřāʾél]]“ (*Lukas* 1:68). [[Shaʾul-de-Tarsos|Shāʾūl]] tut dasselbe am Anfang eines Briefes (*2. Korinther* 1:3). Er flicht es auch mitten in einen Satz ein, sobald er den Schöpfer genannt hat: ihn, „*der* eulogētos *ist für die Zeitalter,* amēn“ (*Römer* 1:25).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] beginnt das seine so: „Eulogētos *der Herr*, der **ʾĔlohīm** von [[Yisraʾel|YisřāʾÉl]]“ (*Lukas* 1:68). [[Shaʾul-de-Tarsos|Shāʾūl]] tut dasselbe am Anfang eines Briefes (*2. Korinther* 1:3). Er flicht es auch mitten in einen Satz ein, sobald er den Schöpfer genannt hat: ihn, „*der* eulogētos *ist für die Zeitalter,* amēn“ (*Römer* 1:25).
 
 Von einem Menschen sagt man, er sei *eulogēmenos*, „einer, der den Segen empfangen hat“. ==Das Neue Testament behält *eulogētos* für **ʾĔlohīm** vor.== Nur über einen Vers wird gestritten, *Römer* 9:5. Je nach Zeichensetzung bezieht sich das Wort dort auf **ʾĔlohīm** oder auf den Gesalbten.
 

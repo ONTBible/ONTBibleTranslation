@@ -10,7 +10,7 @@
 
 What is left behind: (*leipsanon* / λείψανον) comes from *leipō*, “leave”. A piece of a ship, a bit of land, the trace of a smile can have this name. For someone who has died, Greek does as English does, when it speaks of the “remains”.
 
-[[ʾadam|ʾĀdām]] has been raised up and carried into the Garden. His body is still where he died. [[Mikhaʾel|Mīkhāʾél]], the leader of the **malʾākhīm**, then prays “*about the funeral of the* leipsanon” (*Apocalypse of Moses*, chapter 38). **ʾĔlohīm** orders all the **malʾākhīm** to gather, and they go to take the body.
+[[ʾadam|ʾĀdām]] has been raised up and carried into the Garden. His body is still where he died. [[Mikhaʾel|MīkhāʾÉl]], the leader of the **malʾākhīm**, then prays “*about the funeral of the* leipsanon” (*Apocalypse of Moses*, chapter 38). **ʾĔlohīm** orders all the **malʾākhīm** to gather, and they go to take the body.
 
 ## How we know this
 

@@ -35,7 +35,7 @@ The name takes no Greek ending, and the article *tou*, “of”, is all that lin
 
 Parents: [[Dawid|Dāwid]], the father, and [[Bat-Shevaʿ|Bath-Shèvaʿ]], the mother.
 
-Brothers and sisters: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] and [[Nefeg-fils-de-Dawid|Nèfèg]], and others.
+Brothers and sisters: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] and [[Nefeg-fils-de-Dawid|Nèfèg]], and others.
 
 Son: [[Mattattah-fils-de-Natan|Mattattāh]].
 
@@ -63,3 +63,5 @@ Five other people bear it.
 G3481 · Ναθάμ
 
 Several people bear this name; the number 5416 belongs to all of them.
+
+Nature : personne

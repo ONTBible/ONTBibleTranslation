@@ -36,3 +36,5 @@ Where: at [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]].
 368 · אֵימִים
 
 This name is found in *Genesis* 14:5.
+
+Nature : peuple

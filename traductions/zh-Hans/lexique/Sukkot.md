@@ -45,3 +45,5 @@
 ## Source
 
 5523 · סֻכּוֹת
+
+Nature : lieu

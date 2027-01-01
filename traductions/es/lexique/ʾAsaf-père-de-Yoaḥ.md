@@ -15,7 +15,7 @@
 
 No hace nada en el relato, y no dice nada: es ==el padre de [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]]==, y el texto solo lo nombra para nombrar a su hijo.
 
-La escena es la del muro. El ejército de [[ʾAssur|ʾAshshūř]] está ante [[Yerushalayim|Yəřūshālayim]], y el oficial del rey, el [[Ravshaqeh|Řav-Shāqéh]], llama a [[Ḥizqiyyāhū]]. Salen tres hombres: [[ʾÈlyāqīm]], hijo de [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū]], ==que está sobre la casa==; [[Shèvnāʾ]], el escriba; ==y [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]], hijo de ʾĀsāf, el *mazkīř*== (*2 Reyes* 18:18; *Isaías* 36:3).
+La escena es la del muro. El ejército de [[ʾAssur|ʾAshshūř]] está ante [[Yerushalayim|Yəřūshālayim]], y el oficial del rey, el [[Ravshaqeh|Řav-Shāqéh]], llama a [[ḤizqiYYāhū]]. Salen tres hombres: [[ʾÈlyāqīm]], hijo de [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū]], ==que está sobre la casa==; [[Shèvnāʾ]], el escriba; ==y [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]], hijo de ʾĀsāf, el *mazkīř*== (*2 Reyes* 18:18; *Isaías* 36:3).
 
 Piden al oficial que les hable en arameo, ==y no en *yəhūdīth*, a oídos del pueblo que está sobre el muro== (*2 Reyes* 18:26). Él se niega, y habla más fuerte. Los tres vuelven ante el rey ==con las vestiduras rasgadas== (18:37; *Isaías* 36:22).
 
@@ -29,16 +29,16 @@ Piden al oficial que les hable en arameo, ==y no en *yəhūdīth*, a oídos del 
 
 ## Ver también
 
-El mismo **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, hijo de Bèřèkhyāhū]], el cantor de [[Dawid|Dāwid]]; [[ʾAsaf-gardien-du-parc|ʾĀsāf, guardián del parque]], en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]].
+El mismo **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, hijo de BèřèkhYāhū]], el cantor de [[Dawid|Dāwid]]; [[ʾAsaf-gardien-du-parc|ʾĀsāf, guardián del parque]], en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]].
 
-Los que salen con su hijo: [[ʾÈlyāqīm]], [[Shèvnāʾ]]. El rey al que sirven: [[Ḥizqiyyāhū]].
+Los que salen con su hijo: [[ʾÈlyāqīm]], [[Shèvnāʾ]]. El rey al que sirven: [[ḤizqiYYāhū]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf, antepasado de Mattanyāh]]
-- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, hijo de Bèřèkhyāhū]]
+- [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf, antepasado de MattanYāh]]
+- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, hijo de BèřèkhYāhū]]
 - [[ʾAsaf-gardien-du-parc|ʾĀsāf, guardián del parque]]
 
 ## Cómo lo sabemos
@@ -51,4 +51,6 @@ Otras tres personas lo llevan.
 
 — · אָסָף
 
-El nombre está clasificado bajo 623, con el del cantor, ʾĀsāf hijo de Bèřèkhyāhū.
+El nombre está clasificado bajo 623, con el del cantor, ʾĀsāf hijo de BèřèkhYāhū.
+
+Nature : personne

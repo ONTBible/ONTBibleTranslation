@@ -32,3 +32,5 @@
 ## Source
 
 4854 · מַשָּׂא
+
+Nature : personne · peuple · lieu

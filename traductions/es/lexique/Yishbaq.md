@@ -21,7 +21,7 @@ Yishbāq es el quinto de los seis hijos que [[Qeturah|Qətūřāh]] le da a [[ʾ
 
 Sus padres: [[ʾAvraham|ʾAvřāhām]], su padre, y [[Qeturah|Qətūřāh]], su madre.
 
-Sus hermanos: [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Midyan|Midyān]] y [[Shuaḥ|Shūaḥ]].
+Sus hermanos: [[Yishmaʿeʾl|YishmāʿÉʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Midyan|Midyān]] y [[Shuaḥ|Shūaḥ]].
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Sus hermanos: [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimra
 ## Source
 
 3435 · יִשְׁבָּק
+
+Nature : personne

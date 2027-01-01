@@ -13,7 +13,7 @@
 
 ## The name of a land
 
-ʿÉdèn is a man of [[Lewi|Léwī]] from the branch of [[Gereshon|Géřəshōn]]. His father is called [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]]. When [[Ḥizqiyyahu|Ḥizqiyyāhū]] asks for the Temple to be put back in order, ʿÉdèn is one of the fourteen who stand up (*2 Chronicles* 29:12). An [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]] hands out food to the **kohănīm** a little later, under the same king (*2 Chronicles* 31:15). Perhaps it is the same man. The text does not say so.
+ʿÉdèn is a man of [[Lewi|Léwī]] from the branch of [[Gereshon|Géřəshōn]]. His father is called [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]]. When [[Ḥizqiyyahu|ḤizqiYYāhū]] asks for the Temple to be put back in order, ʿÉdèn is one of the fourteen who stand up (*2 Chronicles* 29:12). An [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]] hands out food to the **kohănīm** a little later, under the same king (*2 Chronicles* 31:15). Perhaps it is the same man. The text does not say so.
 
 ## See also
 
@@ -36,3 +36,5 @@ One other person bears it.
 — · עֵדֶן
 
 Several people bear this name; the number 5731 belongs to all of them.
+
+Nature : personne

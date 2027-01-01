@@ -13,7 +13,7 @@ Un don que se recibe con gusto es (*euprosdektos* / εὐπρόσδεκτος), 
 
 El Nuevo Testamento también. La primera carta de [[Kefaʾ|Kéfāʾ]] habla de «*sacrificios de la* **řūaḥ**, euprosdektous *a* **ʾĔlohīm**» (*1 Pedro* 2:5). [[Shaʾul-de-Tarsos|Shāʾūl]] espera que «*la ofrenda de los* **gōyim** *sea* euprosdektos» (*Romanos* 15:16). Pide también que se ore para que su servicio en [[Yerushalayim|Yəřūshālayim]] sea recibido de esa manera (*Romanos* 15:31).
 
-La palabra puede decirse, por último, de un momento. [[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*En el tiempo favorable te escuché*». El griego tiene ahí una palabra simple, *dektos*. Él sigue con la palabra compuesta: «*Miren, ahora es el tiempo* euprosdektos, *miren, ahora es el día de la liberación*» (*2 Corintios* 6:2).
+La palabra puede decirse, por último, de un momento. [[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*En el tiempo favorable te escuché*». El griego tiene ahí una palabra simple, *dektos*. Él sigue con la palabra compuesta: «*Miren, ahora es el tiempo* euprosdektos, *miren, ahora es el día de la liberación*» (*2 Corintios* 6:2).
 
 ## Cómo lo sabemos
 

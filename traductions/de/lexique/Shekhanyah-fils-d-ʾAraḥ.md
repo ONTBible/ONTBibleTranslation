@@ -1,4 +1,4 @@
-# Shəkhanyāh, Sohn von ʾĀřaḥ
+# ShəkhanYāh, Sohn von ʾĀřaḥ
 
 ## Aussprache
 
@@ -12,13 +12,13 @@
 
 ## Der **Shém**
 
-(*Shəkhanyāh* / שְׁכַנְיָה) bedeutet „**YHWH** hat seine Wohnung aufgeschlagen“. Yāh, am Ende, ist eine Kurzform von **YHWH**.
+(*ShəkhanYāh* / שְׁכַנְיָה) bedeutet „**YHWH** hat seine Wohnung aufgeschlagen“. Yāh, am Ende, ist eine Kurzform von **YHWH**.
 
-## Der Schwiegervater von Tōviyyāh
+## Der Schwiegervater von TōviYYāh
 
-Briefe gehen hin und her zwischen den angesehenen Leuten von [[Yehudah|Yəhūdāh]] und [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], der die Mauer nicht will. Warum schreiben sie ihm? [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] erklärt es: [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] ist „*der Schwiegersohn von Shəkhanyāh, Sohn von [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]*“ (*Nehemia* 6:18).
+Briefe gehen hin und her zwischen den angesehenen Leuten von [[Yehudah|Yəhūdāh]] und [[Toviyyah-l-ʿAmmoni|TōviYYāh]], der die Mauer nicht will. Warum schreiben sie ihm? [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] erklärt es: [[Toviyyah-l-ʿAmmoni|TōviYYāh]] ist „*der Schwiegersohn von ShəkhanYāh, Sohn von [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]*“ (*Nehemia* 6:18).
 
-Shəkhanyāh hat diesem Mann also seine Tochter gegeben. Viele in [[Yehudah|Yəhūdāh]] sind [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] durch einen Schwur verbunden. Vor [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] rühmen sie seine guten Seiten, und dann berichten sie [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], was [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] geantwortet hat (*Nehemia* 6:19).
+ShəkhanYāh hat diesem Mann also seine Tochter gegeben. Viele in [[Yehudah|Yəhūdāh]] sind [[Toviyyah-l-ʿAmmoni|TōviYYāh]] durch einen Schwur verbunden. Vor [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] rühmen sie seine guten Seiten, und dann berichten sie [[Toviyyah-l-ʿAmmoni|TōviYYāh]], was [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] geantwortet hat (*Nehemia* 6:19).
 
 ## Siehe auch
 
@@ -28,10 +28,10 @@ Das Haus: [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]], der Vater.
 
 Vier weitere Personen tragen ihn.
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh, Nachkomme von Zəřubbāvèl]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh, Sohn von Yaḥăzīʾél]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh, Sohn von Yəḥīʾél]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh, zusammen mit Pařʿosh genannt]]
+- [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh, Nachkomme von Zəřubbāvèl]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh, Sohn von YaḥăzīʾÉl]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh, Sohn von YəḥīʾÉl]]
+- [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh, zusammen mit Pařʿosh genannt]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Vier weitere Personen tragen ihn.
 — · שְׁכַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 7935 gehört ihnen allen.
+
+Nature : personne

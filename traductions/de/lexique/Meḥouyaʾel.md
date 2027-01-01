@@ -1,4 +1,4 @@
-# Məḥūyāʾél
+# MəḥūyāʾÉl
 
 ## Aussprache
 
@@ -22,19 +22,19 @@ Die beiden Bedeutungen sind fast gegensätzlich. Man weiß nicht, welche die ric
 
 Der hebräische Text selbst schwankt. In einem einzigen Vers schreibt er den Namen auf zwei Arten:
 
-> „[[ʿĪřād]] *zeugte Məḥūyāʾél, und Məḥiyyāʾél zeugte [[Metoushaʾel|Məthūshāʾél]].*“ (*Genesis* 4:18)
+> „[[ʿĪřād]] *zeugte MəḥūyāʾÉl, und MəḥiyyāʾÉl zeugte [[Metoushaʾel|MəthūshāʾÉl]].*“ (*Genesis* 4:18)
 
 Ein einziger Buchstabe ändert sich: Ein *Waw* (ו) wird zu einem *Jod* (י). Die beiden Buchstaben ähneln sich sehr, und der Unterschied liegt in einem Strich. ==Derselbe Mann ist im selben Satz auf zwei Arten geschrieben==, und die Abschreiber haben beide behalten.
 
 ## Im Haus von Qayin
 
-Məḥūyāʾél ist der vierte der Linie, wenn man [[Qayin]] mitzählt. Der Text erzählt nichts von ihm.
+MəḥūyāʾÉl ist der vierte der Linie, wenn man [[Qayin]] mitzählt. Der Text erzählt nichts von ihm.
 
 Wenn die erste Lesart stimmt, kündigt sein Name ein schreckliches Wort an. Das Verb *māḥāh* kehrt wieder, wenn **YHWH** sagt: „*ich werde den **ʾādām** auslöschen, den ich geschaffen habe*“ (*Genesis* 6:7), und es sagt dann, was der **mabbūl** tut (*Genesis* 7:23). Das ist ==ein Echo, das die ONT hörbar macht==. Der Text kommentiert es nicht.
 
 ## Siehe auch
 
-Seine Linie: [[ʿĪřād]], sein Vater, [[Metoushaʾel|Məthūshāʾél]], sein Sohn, dann [[Lamekh-fils-de-Metoushael|Lèmèkh]].
+Seine Linie: [[ʿĪřād]], sein Vater, [[Metoushaʾel|MəthūshāʾÉl]], sein Sohn, dann [[Lamekh-fils-de-Metoushael|Lèmèkh]].
 
 Was sein **shém** ankündigen kann: den **mabbūl**.
 
@@ -47,8 +47,10 @@ Was sein **shém** ankündigen kann: den **mabbūl**.
 
 ## Formes
 
-Məḥūyāʾél
+MəḥūyāʾÉl
 
 ## Source
 
 4232 · מְחוּיָאֵל
+
+Nature : personne

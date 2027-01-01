@@ -37,3 +37,5 @@ Der Sohn: [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
 ## Source
 
 4922 · מְשֻׁלֶּמֶת
+
+Nature : personne

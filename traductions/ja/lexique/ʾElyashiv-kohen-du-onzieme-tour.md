@@ -14,7 +14,7 @@
 
 ## 第十一の組
 
-**kohén**（コヘーン）は祭壇で仕えます。けれども人数が多すぎて、全員が一度にそこに立つことはできません。そこで、くじが二十四の組の順番を決めます。ʾÈlyāshīv（エㇽ゚ヤーシーヴ）の組は十一番目です（*歴代誌上* 24:12）。別の[[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）のほうが、ずっとよく知られています。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代の大**kohén**（コヘーン）で、兄弟たちとともに[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の羊の門を建て直した人です（*ネヘミヤ記* 3:1）。二人の間には何百年もの隔たりがあり、親族だと言えるものは何もありません。
+**kohén**（コヘーン）は祭壇で仕えます。けれども人数が多すぎて、全員が一度にそこに立つことはできません。そこで、くじが二十四の組の順番を決めます。ʾÈlyāshīv（エㇽ゚ヤーシーヴ）の組は十一番目です（*歴代誌上* 24:12）。別の[[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）のほうが、ずっとよく知られています。[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代の大**kohén**（コヘーン）で、兄弟たちとともに[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の羊の門を建て直した人です（*ネヘミヤ記* 3:1）。二人の間には何百年もの隔たりがあり、親族だと言えるものは何もありません。
 
 ## 同じ名の人
 
@@ -24,7 +24,7 @@
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Bānī（バーニー）の第二の一族の人]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、よその国の女性をめとった歌い手]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Yōyāqīm（ヨーヤーʿキーㇺ）の息子]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、倉を受け持つkohén（コヘーン）]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Yəhōḥānān（イェ˘ホーʿハーナーン）の父]]
 - [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、羊の門を建てる人]]
@@ -40,3 +40,5 @@
 — · אֶלְיָשִׁיב
 
 この名を持つ人は何人もいます。475番は、その全員に共通の番号です。
+
+Nature : personne

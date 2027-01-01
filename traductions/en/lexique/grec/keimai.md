@@ -20,7 +20,7 @@ What has been set down can also hold firm: “*No one can lay another foundation
 
 ### Someone at his post
 
-Finally, the verb is said of a person placed there for a task. [[Shaʾul-de-Tarsos|Shāʾūl]] is in prison and he writes: “*I* keimai *for the defense of the good news*” (*Philippians* 1:16). And [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] says of the child that he “keitai *for the fall and the rising of many in* [[Yisraʾel|Yisřāʾél]]” (*Luke* 2:34).
+Finally, the verb is said of a person placed there for a task. [[Shaʾul-de-Tarsos|Shāʾūl]] is in prison and he writes: “*I* keimai *for the defense of the good news*” (*Philippians* 1:16). And [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] says of the child that he “keitai *for the fall and the rising of many in* [[Yisraʾel|YisřāʾÉl]]” (*Luke* 2:34).
 
 ## How we know this
 

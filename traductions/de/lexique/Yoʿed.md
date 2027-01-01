@@ -13,11 +13,11 @@
 
 ## Wo die beiden Listen auseinandergehen
 
-Yōʿéd ist der Großvater von [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], einem Bewohner von [[Yerushalayim|Yəřūshālayim]] aus dem Stamm [[Binyamin|Binyāmin]] (*Nehemia* 11:7). Auch die *Chronik* nennt einen [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], Sohn von [[Meshullam-fils-de-Hodawyah|Məshullām]], in einer ähnlichen Liste. Aber dort heißt der Großvater [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] (*1. Chronik* 9:7). Ist das derselbe Sallūʾ, bei dem ein anderer Vorfahr ausgewählt wurde, oder ein anderer Mann? Der Text erklärt es nicht. Yōʿéd wird sonst nirgends genannt.
+Yōʿéd ist der Großvater von [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], einem Bewohner von [[Yerushalayim|Yəřūshālayim]] aus dem Stamm [[Binyamin|Binyāmin]] (*Nehemia* 11:7). Auch die *Chronik* nennt einen [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], Sohn von [[Meshullam-fils-de-Hodawyah|Məshullām]], in einer ähnlichen Liste. Aber dort heißt der Großvater [[Hodawyah-pere-de-Meshullam|HōdawYāh]] (*1. Chronik* 9:7). Ist das derselbe Sallūʾ, bei dem ein anderer Vorfahr ausgewählt wurde, oder ein anderer Mann? Der Text erklärt es nicht. Yōʿéd wird sonst nirgends genannt.
 
 ## Siehe auch
 
-Das Haus: [[Pedayah-fils-de-Qolayah|Pədāyāh]], der Vater.
+Das Haus: [[Pedayah-fils-de-Qolayah|PədāYāh]], der Vater.
 
 Der Sohn: [[Meshullam-fils-de-Yoʿed|Məshullām]].
 
@@ -29,3 +29,5 @@ Der Sohn: [[Meshullam-fils-de-Yoʿed|Məshullām]].
 ## Source
 
 3133 · יוֹעֵד
+
+Nature : personne

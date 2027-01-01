@@ -10,7 +10,7 @@ Around the ninth hour, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cries out in a loud vo
 
 This is the beginning of a psalm, which also repeats *ʾélī ʾélī* (*Psalms* 22:2 (22:1)). *Mark* 15:34 writes the same cry as *elōi*, in the Aramaic way.
 
-Some of those standing there understand it differently: “*This man is calling* [[ʾEliyyahu|ʾÉliyyāhū]]” (*Matthew* 27:47). ==To the ear, *ēli* is very close to this **shém**.==
+Some of those standing there understand it differently: “*This man is calling* [[ʾEliyyahu|ʾÉliYYāhū]]” (*Matthew* 27:47). ==To the ear, *ēli* is very close to this **shém**.==
 
 ## How we know this
 

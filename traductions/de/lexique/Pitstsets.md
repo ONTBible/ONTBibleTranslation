@@ -24,3 +24,5 @@ Pitstséts steht an der Spitze einer Familie von **kohănīm**, denen, die am Al
 ## Source
 
 6483 · פִּצֵּץ
+
+Nature : personne

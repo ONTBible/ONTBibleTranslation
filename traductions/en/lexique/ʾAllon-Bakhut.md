@@ -37,3 +37,5 @@ The woman who rests there: [[Devorah-nourrice-de-Rivqah|Dəvōřāh]]. The one s
 ## Source
 
 439 · אַלּוֹן בָּכוּת
+
+Nature : lieu

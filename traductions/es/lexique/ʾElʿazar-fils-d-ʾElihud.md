@@ -58,3 +58,5 @@ Otras nueve personas lo llevan.
 G1648 · Ἐλεάζαρ
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

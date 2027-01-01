@@ -8,7 +8,7 @@
 
 ## The **Shém**
 
-(*Sāřāf* / שָׂרָף). The name means “burning”. The same word means the snake that [[Mosheh|Moshèh]] shapes in the desert (*Numbers* 21:8), and the beings with six wings that [[Yeshaʿyahu|Yəshaʿyāhū]] sees (*Isaiah* 6:2).
+(*Sāřāf* / שָׂרָף). The name means “burning”. The same word means the snake that [[Mosheh|Moshèh]] shapes in the desert (*Numbers* 21:8), and the beings with six wings that [[Yeshaʿyahu|YəshaʿYāhū]] sees (*Isaiah* 6:2).
 
 ## With Yōʾāsh, in Mōʾāv
 
@@ -29,3 +29,5 @@ Brothers: [[ʿEr-fils-de-Shelah|ʿÉř]], [[Laʿdah|Laʿdāh]], [[Yoqim|Yōqīm]
 ## Source
 
 8315 · שָׂרָף
+
+Nature : personne

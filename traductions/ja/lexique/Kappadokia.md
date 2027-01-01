@@ -35,3 +35,5 @@ Kappadokiaは、今のトルコの真ん中にあります。千メートルを�
 ## Source
 
 G2587 · Καππαδοκία
+
+Nature : lieu

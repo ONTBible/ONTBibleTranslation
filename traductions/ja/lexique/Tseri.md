@@ -20,7 +20,7 @@
 
 家：父[[Yedutun|Yədūthūn]]（イェ˘ドゥース゚ーン）。
 
-兄弟：[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）、[[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]]（マッティㇲ゚ヤーフー）、[[Gedalyahu-fils-de-Yedutun|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）、[[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]]（イェ˘シャʿァヤーフー）、[[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]]（ʿハ˘シャヴヤーフー）。
+兄弟：[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）、[[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]]（マッティㇲ゚ヤーフー）、[[Gedalyahu-fils-de-Yedutun|GədalYāhū]]（ゲ˘ダㇽ゚ヤーフー）、[[Yeshaʿyahu-fils-de-Yedutun|YəshaʿYāhū]]（イェ˘シャʿァヤーフー）、[[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū]]（ʿハ˘シャヴヤーフー）。
 
 ## どうして分かるのか
 
@@ -31,3 +31,5 @@
 ## Source
 
 6874 · צְרִי
+
+Nature : personne

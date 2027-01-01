@@ -1,4 +1,4 @@
-# ʾĔlīhūʾ, Sohn von Bařakhʾél
+# ʾĔlīhūʾ, Sohn von BařakhʾÉl
 
 ## Aussprache
 
@@ -28,7 +28,7 @@ Er spricht sechs Kapitel lang und holt dabei mehrmals neu Atem (*Ijob* 34:1, 35:
 
 ## Siehe auch
 
-Das Haus: [[Barakhʾel|Bařakhʾél]], der Vater.
+Das Haus: [[Barakhʾel|BařakhʾÉl]], der Vater.
 
 ## Derselbe Name
 
@@ -49,3 +49,5 @@ Zwei weitere Personen tragen ihn.
 — · אֱלִיהוּא
 
 Mehrere Personen tragen diesen Namen; die Nummer 453 gehört ihnen allen.
+
+Nature : personne

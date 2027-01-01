@@ -24,9 +24,9 @@ Further on, *Genesis* stops to look at them. Chapter 36 gives them an ancestor, 
 
 ## Those who were there before
 
-Then they are replaced. *Deuteronomy* 2:12 says it plainly: the sons of [[ʿEsaw|ʿÉsāw]] “*dispossessed them, made them disappear before them, and lived in their place*”. And it adds: “*as [[Yisraʾel|Yisřāʾél]] did for the land of its possession*”.
+Then they are replaced. *Deuteronomy* 2:12 says it plainly: the sons of [[ʿEsaw|ʿÉsāw]] “*dispossessed them, made them disappear before them, and lived in their place*”. And it adds: “*as [[Yisraʾel|YisřāʾÉl]] did for the land of its possession*”.
 
-The comparison is in the verse. ==[[Yisraʾel|Yisřāʾél]] tells of its own settling with the words it uses for its neighbours==, and it does not forget that there was someone there before.
+The comparison is in the verse. ==[[Yisraʾel|YisřāʾÉl]] tells of its own settling with the words it uses for its neighbours==, and it does not forget that there was someone there before.
 
 ## See also
 
@@ -52,3 +52,5 @@ A man bears it too.
 ## Source
 
 2752 · חֹרִי
+
+Nature : peuple

@@ -22,7 +22,7 @@ After that, nothing more. On the bank of the [[Yarden|Yařdén]], each son of [[
 
 House: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], the father.
 
-Brothers: [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[Yakhin-fils-de-Shimʿon|Yākhīn]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] and [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
+Brothers: [[Yemuʾel|YəmūʾÉl]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[Yakhin-fils-de-Shimʿon|Yākhīn]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] and [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
 
 ## How we know this
 
@@ -33,3 +33,5 @@ Brothers: [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[Yakhin
 ## Source
 
 161 · אֹהַד
+
+Nature : personne

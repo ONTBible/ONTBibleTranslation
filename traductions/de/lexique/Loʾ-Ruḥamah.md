@@ -16,7 +16,7 @@
 
 ## Das kleine Mädchen mit dem Namen der Ablehnung
 
-Sie ist das zweite Kind von [[Gomer-fille-de-Divlayim|Gomèř]] und die einzige Tochter. **YHWH** nennt den Grund für ihren Namen: „*Ich werde kein Mitleid mehr haben mit dem Haus von [[Yisraʾel|Yisřāʾél]]*“ (*Hosea* 1:6). Danach erfahren wir, dass sie bis zum Schluss gestillt wurde, bevor ihr kleiner Bruder geboren wurde (*Hosea* 1:8).
+Sie ist das zweite Kind von [[Gomer-fille-de-Divlayim|Gomèř]] und die einzige Tochter. **YHWH** nennt den Grund für ihren Namen: „*Ich werde kein Mitleid mehr haben mit dem Haus von [[Yisraʾel|YisřāʾÉl]]*“ (*Hosea* 1:6). Danach erfahren wir, dass sie bis zum Schluss gestillt wurde, bevor ihr kleiner Bruder geboren wurde (*Hosea* 1:8).
 
 Der Name bleibt nicht, wie er ist. Im folgenden Kapitel soll man zu den Schwestern sagen: „*Řuḥāmāh*“, die, mit der man Mitleid hat (*Hosea* 2:3, in manchen Bibeln 2:1). ==Das „nicht“ ist weggefallen.==
 
@@ -24,7 +24,7 @@ Der Name bleibt nicht, wie er ist. Im folgenden Kapitel soll man zu den Schweste
 
 Die Eltern: [[Hosheaʿ|Hōshéaʿ]], der Vater, und [[Gomer-fille-de-Divlayim|Gomèř]], die Mutter.
 
-Die Brüder: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] und [[Loʾ-ʿAmmi|Loʾ ʿAmmī]].
+Die Brüder: [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]] und [[Loʾ-ʿAmmi|Loʾ ʿAmmī]].
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Die Brüder: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] und [[Loʾ-ʿAmmi|L
 ## Source
 
 3819 · לֹא רֻחָמָה
+
+Nature : personne

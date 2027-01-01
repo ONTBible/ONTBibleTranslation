@@ -1,4 +1,4 @@
-# Yəqamyāh de la maison de Dāwid
+# YəqamYāh de la maison de Dāwid
 
 ## Prononciation
 
@@ -11,23 +11,23 @@
 
 ## Le **Shém**
 
-(*Yəqamyāh* / יְקַמְיָה). Le nom veut dire « Yāh se lèvera ». Il vient de *qūm*, se lever, se tenir debout. *Yāh* est une forme courte de **YHWH**.
+(*YəqamYāh* / יְקַמְיָה). Le nom veut dire « Yāh se lèvera ». Il vient de *qūm*, se lever, se tenir debout. *Yāh* est une forme courte de **YHWH**.
 
 ## Fils ou petit-fils du roi captif
 
-Yəqamyāh est cité entre [[Shenʾatstsar|Shènʾatstsař]] et [[Yehoshamaʿ|Yəhōshāmāʿ]] (*1 Chroniques* 3:18). La liste n'écrit pas « fils de » devant lui. On peut donc le lire comme un fils de [[Yehoyakhin|Yəkhonyāh]], le dernier jeune roi emmené à [[Bavel|Bāvèl]], ou comme un fils de [[Sheʾaltiʾel|Shəʾaltīʾél]]. Un autre [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] paraît au chapitre précédent, dans une autre branche de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 2:41).
+YəqamYāh est cité entre [[Shenʾatstsar|Shènʾatstsař]] et [[Yehoshamaʿ|Yəhōshāmāʿ]] (*1 Chroniques* 3:18). La liste n'écrit pas « fils de » devant lui. On peut donc le lire comme un fils de [[Yehoyakhin|YəkhonYāh]], le dernier jeune roi emmené à [[Bavel|Bāvèl]], ou comme un fils de [[Sheʾaltiʾel|ShəʾaltīʾÉl]]. Un autre [[Yeqamyah-fils-de-Shallum|YəqamYāh]] paraît au chapitre précédent, dans une autre branche de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 2:41).
 
 ## Voir aussi
 
-Sa maison : [[Sheʾaltiʾel|Shəʾaltīʾél]] son père.
+Sa maison : [[Sheʾaltiʾel|ShəʾaltīʾÉl]] son père.
 
-Ses frères : [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yehoshamaʿ|Yəhōshāmāʿ]] et [[Nedavyah|Nədavyāh]].
+Ses frères : [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|PədāYāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yehoshamaʿ|Yəhōshāmāʿ]] et [[Nedavyah|NədavYāh]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Yeqamyah-fils-de-Shallum|Yəqamyāh, fils de Shallūm]]
+- [[Yeqamyah-fils-de-Shallum|YəqamYāh, fils de Shallūm]]
 
 ## D'où nous le savons
 
@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · יְקַמְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 3359 est le leur à toutes.
+
+Nature : personne

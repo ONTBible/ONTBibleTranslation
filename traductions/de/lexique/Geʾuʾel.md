@@ -1,4 +1,4 @@
-# Gəʾūʾél
+# GəʾūʾÉl
 
 ## Aussprache
 
@@ -11,13 +11,13 @@
 
 ## Der **Shém**
 
-(*Gəʾūʾél* / גְּאוּאֵל). Der Name bedeutet „Hoheit von **ʾÉl**“.
+(*GəʾūʾÉl* / גְּאוּאֵל). Der Name bedeutet „Hoheit von **ʾÉl**“.
 
 ## Der zwölfte Name
 
-Die Liste der Kundschafter endet mit Gəʾūʾél aus dem Stamm [[Gad-fils-de-Yaʿaqov|Gād]] (*Numeri* 13:15). Gleich danach fügt der Text hinzu, dass [[Mosheh|Moshèh]] den Namen eines der zwölf ändert: [[Yehoshuaʿ-fils-de-Nun|Hōshéaʿ]] wird [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] heißen.
+Die Liste der Kundschafter endet mit GəʾūʾÉl aus dem Stamm [[Gad-fils-de-Yaʿaqov|Gād]] (*Numeri* 13:15). Gleich danach fügt der Text hinzu, dass [[Mosheh|Moshèh]] den Namen eines der zwölf ändert: [[Yehoshuaʿ-fils-de-Nun|Hōshéaʿ]] wird [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] heißen.
 
-Gəʾūʾél geht die Reise bis zum Ende mit, aber er hat nichts davon. Die zehn Männer, die dem Volk Angst gemacht haben, sterben auf einen Schlag, vor **YHWH** getroffen (*Numeri* 14:37). Nur [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] und [[Kalev|Kālév]] bleiben am Leben.
+GəʾūʾÉl geht die Reise bis zum Ende mit, aber er hat nichts davon. Die zehn Männer, die dem Volk Angst gemacht haben, sterben auf einen Schlag, vor **YHWH** getroffen (*Numeri* 14:37). Nur [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] und [[Kalev|Kālév]] bleiben am Leben.
 
 ## Siehe auch
 
@@ -31,3 +31,5 @@ Das Haus: [[Makhi|Mākhī]], der Vater.
 ## Source
 
 1345 · גְּאוּאֵל
+
+Nature : personne

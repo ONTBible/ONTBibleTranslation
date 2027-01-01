@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · עֲמָשָׂא
 
 Mehrere Personen tragen diesen Namen; die Nummer 6021 gehört ihnen allen.
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 A sheepskin, rough, with its wool still on: that is a (*mēlōtē* / μηλωτή), from *mēlon*, a sheep or a goat. The letter to the Hebrews recalls those of former times who “*went here and there in* mēlōtais, *in goatskins, deprived of everything*” (*Hebrews* 11:37).
 
-In the Septuagint, the Greek translation of the Hebrew Bible, the word has only five uses. ==All of them refer to the cloak of [[ʾEliyyahu|ʾÉliyyāhū]]==, in Hebrew (*ʾaddèřèth* / אַדֶּרֶת | *mēlōtē* / μηλωτή). [[ʾElishaʿ|ʾĔlīshāʿ]] picks it up when it falls, and he strikes the waters with it (*2 Kings* 2:13-14).
+In the Septuagint, the Greek translation of the Hebrew Bible, the word has only five uses. ==All of them refer to the cloak of [[ʾEliyyahu|ʾÉliYYāhū]]==, in Hebrew (*ʾaddèřèth* / אַדֶּרֶת | *mēlōtē* / μηλωτή). [[ʾElishaʿ|ʾĔlīshāʿ]] picks it up when it falls, and he strikes the waters with it (*2 Kings* 2:13-14).
 
 ## How we know this
 

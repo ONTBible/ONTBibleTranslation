@@ -1,4 +1,4 @@
-# Ḥèlèts, Sohn von ʿĂzařyāh
+# Ḥèlèts, Sohn von ʿĂzařYāh
 
 ## Aussprache
 
@@ -13,13 +13,13 @@
 
 ## Vater und Sohn im selben Vers
 
-„[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] *zeugte Ḥèlèts, und Ḥèlèts zeugte [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]*“ (*1. Chronik* 2:39). Das ist der einzige Vers, in dem er vorkommt. Er ist dort zugleich der Sohn von [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] und der Vater von [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
+„[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]] *zeugte Ḥèlèts, und Ḥèlèts zeugte [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]*“ (*1. Chronik* 2:39). Das ist der einzige Vers, in dem er vorkommt. Er ist dort zugleich der Sohn von [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]] und der Vater von [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
 
 [[Ḥelets-le-Peloni|Der andere Ḥèlèts]] der Bibel ist ein Kämpfer von [[Dawid|Dāwid]]. „Kraft“ passte gut zu einem Soldaten. Von diesem hier kennt man den Beruf nicht.
 
 ## Siehe auch
 
-Das Haus: [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]], der Vater.
+Das Haus: [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]], der Vater.
 
 Der Sohn: [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
 
@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · חֶלֶץ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2503 gehört ihnen allen.
+
+Nature : personne

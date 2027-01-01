@@ -24,7 +24,7 @@ C'est ici que le récit touche une terre que ses lecteurs connaissaient. Le prem
 
 ## La vision au bord de l'eau
 
-Le nom ne revient qu'==une seule fois==, bien plus tard. [[Daniyyeʾl|Dāniyyéʾl]] est loin de son pays, dans l'empire des Perses. Il est en deuil depuis trois semaines, sans viande et sans vin.
+Le nom ne revient qu'==une seule fois==, bien plus tard. [[Daniyyeʾl|DāniyyÉʾl]] est loin de son pays, dans l'empire des Perses. Il est en deuil depuis trois semaines, sans viande et sans vin.
 
 > « *J'étais au bord du grand fleuve, c'est le Ḥiddèqèl. Je levai les yeux et je vis : un **ʾīsh** vêtu de lin.* » (*Daniel* 10:4-5)
 
@@ -46,3 +46,5 @@ Le pays d'où ils sortent : [[ʿÉdèn]].
 ## Source
 
 2313 · חִדֶּקֶל
+
+Nature : lieu

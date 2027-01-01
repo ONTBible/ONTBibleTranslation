@@ -29,3 +29,5 @@ Die Brüder: [[Yeter-fils-de-ʿEzrah|Yèthèř]], [[Mered|Mèřèd]] und [[ʿEfe
 ## Source
 
 3210 · יָלוֹן
+
+Nature : personne

@@ -32,3 +32,5 @@
 ## Source
 
 3047 · יָדָע
+
+Nature : personne

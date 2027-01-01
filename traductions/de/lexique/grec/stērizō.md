@@ -17,7 +17,7 @@ Was so befestigt ist, bewegt sich nicht mehr. In der Geschichte vom Reichen und 
 
 ### Sein Gesicht richten
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt *stērizō* an zehn von fünfzehn Stellen für (*sīm* / שִׂים | *stērizō* / στηρίζω), ein sehr häufiges hebräisches Verb: setzen, legen. Man liest es, wenn **YHWH** zu [[Yeḥezqeʾl|Yəḥèzqéʾl]] sagt, er soll sein Gesicht auf die Berge von [[Yisraʾel|Yisřāʾél]] richten (*Ezechiel* 6:2).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt *stērizō* an zehn von fünfzehn Stellen für (*sīm* / שִׂים | *stērizō* / στηρίζω), ein sehr häufiges hebräisches Verb: setzen, legen. Man liest es, wenn **YHWH** zu [[Yeḥezqeʾl|YəḥèzqÉʾl]] sagt, er soll sein Gesicht auf die Berge von [[Yisraʾel|YisřāʾÉl]] richten (*Ezechiel* 6:2).
 
 *Lukas* hat dieselbe Wendung: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] „machte *sein Gesicht* fest, *um nach* [[Yerushalayim|Yəřūshālayim]] *zu gehen*“ (*Lukas* 9:51). Übersetzt wird das gern mit einem Entschluss, den er fasst. ==Das Griechische behält das Gesicht.==
 

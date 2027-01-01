@@ -27,7 +27,7 @@
 
 家：父[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）。
 
-兄弟：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（ア˘ヴィーʿエゼㇽ）、[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（ʿヘーレ゚ʿㇰ）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]]（アㇲリーエーㇽ゚）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（シェッヘㇺ）、[[Shemidaʿ|Shəmīdāʿ]]（シェ˘ミーダーʿァ）。
+兄弟：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（ア˘ヴィーʿエゼㇽ）、[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（ʿヘーレ゚ʿㇰ）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]]（アㇲリーエーㇽ゚）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（シェッヘㇺ）、[[Shemidaʿ|Shəmīdāʿ]]（シェ˘ミーダーʿァ）。
 
 息子：[[Tselofḥad|Tsəlofḥād]]（ツェ˘ロ゚ㇷʿハーㇳ゙）。
 
@@ -50,3 +50,5 @@
 — · חֵפֶר
 
 この名を持つ人は何人もいます。2660番は、その全員に共通の番号です。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʾĂdoniyyāh（阿˘多尼伊雅¯°），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领
+# ʾĂdoniYYāh（阿˘多尼伊雅¯°），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领
 
 ## 读音
 
@@ -10,13 +10,13 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾĂdoniyyāh* / אֲדֹנִיָּה）（阿˘多尼伊雅¯°）的意思是“我的主是 **YHWH**”。结尾的 Yāh 是 **YHWH** 的简短形式。
+（*ʾĂdoniYYāh* / אֲדֹנִיָּה）（阿˘多尼伊雅¯°）的意思是“我的主是 **YHWH**”。结尾的 Yāh 是 **YHWH** 的简短形式。
 
-## ʾĂdoniyyāh（阿˘多尼伊雅¯°）还是 ʾĂdonīqām（阿˘多尼¯喀¯姆）？
+## ʾĂdoniYYāh（阿˘多尼伊雅¯°）还是 ʾĂdonīqām（阿˘多尼¯喀¯姆）？
 
-在百姓的首领当中，ʾĂdoniyyāh（阿˘多尼伊雅¯°）排第九，后面紧跟着 [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]]（比格娃伊）和 [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]]（亚¯迪¯恩；*尼希米记* 10:17 (10:16)）。
+在百姓的首领当中，ʾĂdoniYYāh（阿˘多尼伊雅¯°）排第九，后面紧跟着 [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]]（比格娃伊）和 [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]]（亚¯迪¯恩；*尼希米记* 10:17 (10:16)）。
 
-在第一批归来的名单里，正好排在 [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]]（比格娃伊）和 [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]]（亚¯迪¯恩）前面的家族叫 [[ʾAdoniqam|ʾĂdonīqām]]（阿˘多尼¯喀¯姆），有 666 人（*以斯拉记* 2:13-15）。两个名字开头一样，位置也一样。也许就是同一个家族。[[Dawid|Dāwid]]（达¯威德）有一个儿子，曾想代替 [[Shelomoh|Shəlomoh]]（舍罗摩°）作 **mèlèkh**（麦列赫），也叫 [[ʾAdoniyyah|ʾĂdoniyyāh]]（阿˘多尼伊雅¯°；*列王纪上* 1:5）。
+在第一批归来的名单里，正好排在 [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]]（比格娃伊）和 [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]]（亚¯迪¯恩）前面的家族叫 [[ʾAdoniqam|ʾĂdonīqām]]（阿˘多尼¯喀¯姆），有 666 人（*以斯拉记* 2:13-15）。两个名字开头一样，位置也一样。也许就是同一个家族。[[Dawid|Dāwid]]（达¯威德）有一个儿子，曾想代替 [[Shelomoh|Shəlomoh]]（舍罗摩°）作 **mèlèkh**（麦列赫），也叫 [[ʾAdoniyyah|ʾĂdoniYYāh]]（阿˘多尼伊雅¯°；*列王纪上* 1:5）。
 
 ## 我们从哪里知道
 
@@ -29,3 +29,5 @@
 — · אֲדֹנִיָּה
 
 叫这个名字的不止一个人；编号 138 是他们共用的。
+
+Nature : personne

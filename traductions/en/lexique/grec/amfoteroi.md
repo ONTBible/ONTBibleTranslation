@@ -18,7 +18,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, the word often sta
 
 ### Out of two, one
 
-The letter to the Ephesians speaks of the **gōyim** and of [[Yisraʾel|Yisřāʾél]], long kept apart. The Anointed One is the one “*who made of the* amfotera *a single one*” and who took down the wall raised between them (*Ephesians* 2:14). The word keeps the two visible at the very moment they become one.
+The letter to the Ephesians speaks of the **gōyim** and of [[Yisraʾel|YisřāʾÉl]], long kept apart. The Anointed One is the one “*who made of the* amfotera *a single one*” and who took down the wall raised between them (*Ephesians* 2:14). The word keeps the two visible at the very moment they become one.
 
 ### When there are more than two
 

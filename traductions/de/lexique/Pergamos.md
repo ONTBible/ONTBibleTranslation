@@ -22,7 +22,7 @@ Ein Mann ist dort getötet worden, [[Antipas|Antipas]]. Die anderen haben standg
 
 ## Der weiße Stein
 
-Dann folgt ein Vorwurf. Einige halten an der Lehre von [[Bilʿam|Bilʿām]] fest, der [[Balaq|Bālāq]] gezeigt hatte, wie man die Söhne von [[Yisraʾel|Yisřāʾél]] zu Fall bringt (2:14). Es geht darum, Fleisch zu essen, das den Götzen dargebracht wurde, und um Ausschweifung.
+Dann folgt ein Vorwurf. Einige halten an der Lehre von [[Bilʿam|Bilʿām]] fest, der [[Balaq|Bālāq]] gezeigt hatte, wie man die Söhne von [[Yisraʾel|YisřāʾÉl]] zu Fall bringt (2:14). Es geht darum, Fleisch zu essen, das den Götzen dargebracht wurde, und um Ausschweifung.
 
 Dem, der als Sieger hervorgeht, verspricht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] einen kleinen weißen Stein. Darauf steht ein neuer **shém**, ein Name, „*den niemand kennt außer dem, der ihn empfängt*“ (2:17).
 
@@ -41,3 +41,5 @@ Der dort getötet wird: [[Antipas|Antipas]]. Die beiden Namen von früher: [[Bil
 G4010 · Πέργαμος
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

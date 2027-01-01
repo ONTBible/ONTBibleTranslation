@@ -16,7 +16,7 @@
 
 ## 炉楼
 
-[[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]]（海什舒¯弗）和 [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]]（玛勒基伊雅¯°）一起干活。两个人修了一段城墙和一座楼，人们叫它炉楼（*尼希米记* 3:11）。也许人们就在那一带烤饼。城墙修完以后，一支队伍唱着歌在墙上走，从这座楼上面经过（*尼希米记* 12:38）。[[Ḥashshuv-voisin-de-Binyamin|另一个 Ḥashshūv（海什舒¯弗）]] 在城的另一边，在自己房子前面修墙。
+[[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]]（海什舒¯弗）和 [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh]]（玛勒基伊雅¯°）一起干活。两个人修了一段城墙和一座楼，人们叫它炉楼（*尼希米记* 3:11）。也许人们就在那一带烤饼。城墙修完以后，一支队伍唱着歌在墙上走，从这座楼上面经过（*尼希米记* 12:38）。[[Ḥashshuv-voisin-de-Binyamin|另一个 Ḥashshūv（海什舒¯弗）]] 在城的另一边，在自己房子前面修墙。
 
 ## 另见
 
@@ -26,7 +26,7 @@
 
 另有三个人也叫这个名字。
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv（海什舒¯弗），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv（海什舒¯弗），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv（海什舒¯弗），ʿAzřīqām（亚兹哩¯喀¯姆）的儿子]]
 - [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv（海什舒¯弗），Binyāmin（比恩雅¯米恩）的邻居]]
 
@@ -41,3 +41,5 @@
 — · חַשּׁוּב
 
 叫这个名字的不止一个人；编号 2815 是他们共用的。
+
+Nature : personne

@@ -21,7 +21,7 @@ Others hear in it a word of later Hebrew, *zevel*, dung: an insult rather than a
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] drives out spirits, and scribes who have come down from [[Yerushalayim|Yəřūshālayim]] explain the matter: “*he has Baʿal-Zəvūl*”, and it is by the leader of the *daimonia* (δαιμόνια) that he drives them out (*Mark* 3:22). *Matthew* 12:24 puts the sentence in the mouth of the Pharisees; *Luke* 11:15 says only “some of them”. He answers with an image of a house: no one enters the house of the strong man to plunder his goods ==without first binding the strong man== (*Mark* 3:27).
 
-*Mattithyāhū* lets us hear the same word differently: “*if they have called the master of the house Baʿal-Zəvūl, how much more those of his household*” (*Matthew* 10:25). The Greek says *oikodespotēs* (οἰκοδεσπότης), ==the master of the house== — exactly what *baʿal zəvul* can mean. If the reading *zəvul* is right, the sentence plays on the name; the Greek does not allow us to say so for certain.
+*MattithYāhū* lets us hear the same word differently: “*if they have called the master of the house Baʿal-Zəvūl, how much more those of his household*” (*Matthew* 10:25). The Greek says *oikodespotēs* (οἰκοδεσπότης), ==the master of the house== — exactly what *baʿal zəvul* can mean. If the reading *zəvul* is right, the sentence plays on the name; the Greek does not allow us to say so for certain.
 
 ## One name, or two
 
@@ -45,3 +45,5 @@ The title alone: [[Baʿal]].
 G954 · Βεελζεβούλ
 
 The name comes to us only from the Greek of the *Bəsōřōth*, Βεελζεβούλ. Hebrew does carry *zəvul*, “dwelling”, but never the compound name: the Hebrew form is the most widely followed reading, not the only one.
+
+Nature : dieu

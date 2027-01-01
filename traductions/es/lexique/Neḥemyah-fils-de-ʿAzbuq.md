@@ -1,4 +1,4 @@
-# Nəḥèmyāh, hijo de ʿAzbūq
+# NəḥèmYāh, hijo de ʿAzbūq
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Nəḥèmyāh* / נְחֶמְיָה) significa «Yāh consuela». Yāh es una forma corta de **YHWH**.
+(*NəḥèmYāh* / נְחֶמְיָה) significa «Yāh consuela». Yāh es una forma corta de **YHWH**.
 
 ## Cerca de las tumbas
 
-Este Nəḥèmyāh no es [[Neḥemyah-fils-de-Ḥakhalyah|el que dirige la obra]]. Es el **sař**, el jefe, de la mitad del distrito de [[Bet-Tsur|Béth Tsūř]], una ciudad de las montañas de [[Yehudah|Yəhūdāh]]. Su parte de muralla pasa por un barrio antiguo. Va hasta enfrente de las tumbas de la familia de [[Dawid|Dāwid]], luego hasta el «*estanque que se hizo*», y hasta la «*casa de los **gibbōřīm***», los guerreros (*Nehemías* 3:16). El libro no explica qué era esa casa.
+Este NəḥèmYāh no es [[Neḥemyah-fils-de-Ḥakhalyah|el que dirige la obra]]. Es el **sař**, el jefe, de la mitad del distrito de [[Bet-Tsur|Béth Tsūř]], una ciudad de las montañas de [[Yehudah|Yəhūdāh]]. Su parte de muralla pasa por un barrio antiguo. Va hasta enfrente de las tumbas de la familia de [[Dawid|Dāwid]], luego hasta el «*estanque que se hizo*», y hasta la «*casa de los **gibbōřīm***», los guerreros (*Nehemías* 3:16). El libro no explica qué era esa casa.
 
 ## Ver también
 
@@ -25,8 +25,8 @@ Su casa: [[ʿAzbuq|ʿAzbūq]], su padre.
 
 Otras dos personas lo llevan.
 
-- [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh, hijo de Ḥăkhalyāh]]
-- [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh, venido con Zəřubbāvèl]]
+- [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh, hijo de ḤăkhalYāh]]
+- [[Neḥemyah-venu-avec-Zerubbavel|NəḥèmYāh, venido con Zəřubbāvèl]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras dos personas lo llevan.
 — · נְחֶמְיָה
 
 Varias personas llevan este nombre; el número 5166 es el de todas ellas.
+
+Nature : personne

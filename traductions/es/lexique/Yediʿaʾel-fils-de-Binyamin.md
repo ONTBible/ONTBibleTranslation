@@ -1,4 +1,4 @@
-# Yədīʿăʾél, hijo de Binyāmin
+# YədīʿăʾÉl, hijo de Binyāmin
 
 ## Pronunciación
 
@@ -10,19 +10,19 @@
 
 ## El **Shém**
 
-(*Yədīʿăʾél* / יְדִיעֲאֵל). Se reconoce en él el verbo *yādaʿ*, conocer, y **ʾÉl**, Dios. El nombre habla probablemente de alguien a quien Dios conoce, o que conoce a Dios.
+(*YədīʿăʾÉl* / יְדִיעֲאֵל). Se reconoce en él el verbo *yādaʿ*, conocer, y **ʾÉl**, Dios. El nombre habla probablemente de alguien a quien Dios conoce, o que conoce a Dios.
 
 ## Un hijo que las otras listas no tienen
 
 ¿Cuántos hijos tuvo [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]? *Génesis* 46:21 nombra diez. *Números* 26:38-39 da cinco. *1 Crónicas* 8:1-2 da también cinco, pero no todos los mismos.
 
-Aquí hay tres: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]] y Yədīʿăʾél (*1 Crónicas* 7:6). ==Yədīʿăʾél solo aparece en esta lista.== Las otras tres nombran a un hijo llamado [[ʾAshbel|ʾAshbél]], ausente de esta. ¿Es el mismo hombre con dos nombres? El texto no lo dice.
+Aquí hay tres: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]] y YədīʿăʾÉl (*1 Crónicas* 7:6). ==YədīʿăʾÉl solo aparece en esta lista.== Las otras tres nombran a un hijo llamado [[ʾAshbel|ʾAshbél]], ausente de esta. ¿Es el mismo hombre con dos nombres? El texto no lo dice.
 
 ## 17 200 hombres
 
-Yədīʿăʾél tiene un hijo, [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], y siete nietos (*1 Crónicas* 7:10). Sus descendientes forman una gran familia de **gibbōřīm**, de combatientes. Se cuentan 17 200, «*que salían al ejército, para la guerra*» (*1 Crónicas* 7:11).
+YədīʿăʾÉl tiene un hijo, [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], y siete nietos (*1 Crónicas* 7:10). Sus descendientes forman una gran familia de **gibbōřīm**, de combatientes. Se cuentan 17 200, «*que salían al ejército, para la guerra*» (*1 Crónicas* 7:11).
 
-A otras dos familias de [[Binyamin|Binyāmin]] se las cuenta del mismo modo, las de sus hermanos: 22 034 hombres para [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], 20 200 para [[Bekher-fils-de-Binyamin|Bèkhèř]]. La de Yədīʿăʾél es la menos numerosa de las tres.
+A otras dos familias de [[Binyamin|Binyāmin]] se las cuenta del mismo modo, las de sus hermanos: 22 034 hombres para [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], 20 200 para [[Bekher-fils-de-Binyamin|Bèkhèř]]. La de YədīʿăʾÉl es la menos numerosa de las tres.
 
 ## Ver también
 
@@ -36,9 +36,9 @@ Su hijo: [[Bilhan-fils-de-Yediʿaʾel|Bilhān]].
 
 Otras tres personas lo llevan.
 
-- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél, jefe de mil de Mənashshèh]]
-- [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél, hijo de Məshèlèmyāhū]]
-- [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél, hijo de Shimřī]]
+- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|YədīʿăʾÉl, jefe de mil de Mənashshèh]]
+- [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl, hijo de MəshèlèmYāhū]]
+- [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl, hijo de Shimřī]]
 
 ## Cómo lo sabemos
 
@@ -52,3 +52,5 @@ Otras tres personas lo llevan.
 — · יְדִיעֲאֵל
 
 Varias personas llevan este nombre; el número 3043 es el de todas ellas.
+
+Nature : personne

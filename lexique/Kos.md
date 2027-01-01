@@ -35,3 +35,5 @@ Le port d'avant : [[Miletos|Milētos]]. L'île d'après : [[Rodos]].
 ## Source
 
 G2972 · Κώς
+
+Nature : lieu

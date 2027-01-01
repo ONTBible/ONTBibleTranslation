@@ -36,7 +36,7 @@ The acts are the secret part. They are often done where no one is looking, again
 
 ## Blessed, cursed: who decides?
 
-A king pays a diviner to curse [[Yisraʾel|Yisřāʾél]]: “*The one you curse is cursed*” (Numbers 22:6). He is counting on the force of the word. **ʾĔlohīm** answers the diviner: “*You shall not curse this people, for it is blessed*” (22:12). The word is not for sale.
+A king pays a diviner to curse [[Yisraʾel|YisřāʾÉl]]: “*The one you curse is cursed*” (Numbers 22:6). He is counting on the force of the word. **ʾĔlohīm** answers the diviner: “*You shall not curse this people, for it is blessed*” (22:12). The word is not for sale.
 
 The promise made to [[ʾAvřām]] already said it: “*I will bless those who bless you; the one who belittles you, I will curse him*” (Genesis 12:3). Several English Bibles write “curse” twice in this verse. The Hebrew has two verbs. *Qallél* is to treat someone as light: English can “make light of” a person, and the image is the same. *ʾĀřař* is the answer of **YHWH**.
 

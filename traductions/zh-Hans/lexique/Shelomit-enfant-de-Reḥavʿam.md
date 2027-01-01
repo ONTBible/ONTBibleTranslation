@@ -20,7 +20,7 @@
 
 父母：父亲 [[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆），母亲 [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（玛亚˘桦¯°）。
 
-兄弟：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（阿˘维伊雅¯°）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（耶伍¯什）、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]（舍玛尔雅¯°）、[[Zaham|Zāham]]（扎¯哈姆）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（亚特塔伊）和 [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（济¯扎¯′）。
+兄弟：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]（阿˘维伊雅¯°）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（耶伍¯什）、[[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]]（舍玛尔雅¯°）、[[Zaham|Zāham]]（扎¯哈姆）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（亚特塔伊）和 [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（济¯扎¯′）。
 
 ## 同名的人
 
@@ -29,7 +29,7 @@
 - [[Shelomit-fille-de-Divri|Shəlomīth（舍罗米¯思），Divřī（迪弗哩¯）的女儿]]
 - [[Shelomit-fille-de-Zerubbavel|Shəlomīth（舍罗米¯思），Zəřubbāvèl（泽噜卜巴¯苇勒）的女儿]]
 - [[Shelomit-fils-de-Yitshar|Shəlomīth（舍罗米¯思），Yitshāř（易茨哈¯尔）的儿子]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（舍罗¯米¯思），Yōsifyāh（约¯西夫雅¯°）的儿子]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（舍罗¯米¯思），YōsifYāh（约¯西夫雅¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@
 — · שְׁלֹמִית
 
 叫这个名字的不止一个人；编号 8019 是他们共用的。
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 „*Nimm nicht, koste nicht, berühre nicht*“ (*Kolosser* 2:21): Solche Vorschriften zählt der Brief an die Kolosser zu „*den* entalmata *und den Lehren der Menschen*“ (*Kolosser* 2:22). Ein (*entalma* / ἔνταλμα) ist etwas, das angeordnet wurde. Ein Wörterbuch gibt es einfach als gleichbedeutend mit *entolē* an, dem geläufigen Wort für ein Gebot.
 
-Eines fällt trotzdem auf: Alle drei Stellen stehen in der Mehrzahl, und jedes Mal ==kommen diese Anordnungen von Menschen==. Zwei von ihnen zitieren [[Yeshaʿyahu|Yəshaʿyāhū]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wirft [[Farisaioi|Pəřūshīm]] und Schreibern vor, ihre Verehrung sei leer, denn sie „*lehren als Lehren* entalmata *von Menschen*“ (*Matthäus* 15:9; ebenso *Markus* 7:7).
+Eines fällt trotzdem auf: Alle drei Stellen stehen in der Mehrzahl, und jedes Mal ==kommen diese Anordnungen von Menschen==. Zwei von ihnen zitieren [[Yeshaʿyahu|YəshaʿYāhū]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wirft [[Farisaioi|Pəřūshīm]] und Schreibern vor, ihre Verehrung sei leer, denn sie „*lehren als Lehren* entalmata *von Menschen*“ (*Matthäus* 15:9; ebenso *Markus* 7:7).
 
 Im Hebräischen spricht diese Stelle von einer Furcht vor **YHWH**, die nur noch eine *mitswāh* von Menschen ist, ein „angelerntes“ Gebot (*Jesaja* 29:13). *Mitswāh* ist auch das Wort für die Gebote von **ʾĔlohīm**: Den Unterschied macht der, der anordnet.
 

@@ -13,7 +13,7 @@
 
 ## A name that stays in the family
 
-[[Kalev|Kālév]] is called “*the Qənizzī*”, the man of the clan of Qənaz (*Joshua* 14:6). His relative [[Qenaz-pere-de-ʿOtniʾel|Qənaz]] is the father of [[ʿOtniʾel|ʿOthnīʾél]]. And here is a grandson of [[Kalev|Kālév]], through [[ʾElah-fils-de-Kalev|ʾÉlāh]], who bears this name once more.
+[[Kalev|Kālév]] is called “*the Qənizzī*”, the man of the clan of Qənaz (*Joshua* 14:6). His relative [[Qenaz-pere-de-ʿOtniʾel|Qənaz]] is the father of [[ʿOtniʾel|ʿOthnīʾÉl]]. And here is a grandson of [[Kalev|Kālév]], through [[ʾElah-fils-de-Kalev|ʾÉlāh]], who bears this name once more.
 
 The sentence is odd. It says: “*and the sons of [[ʾElah-fils-de-Kalev|ʾÉlāh]], and Qənaz*” (*1 Chronicles* 4:15). A name may have dropped out before “*and*”.
 
@@ -21,14 +21,14 @@ The sentence is odd. It says: “*and the sons of [[ʾElah-fils-de-Kalev|ʾÉlā
 
 House: [[ʾElah-fils-de-Kalev|ʾÉlāh]], the father.
 
-Perhaps his brother: [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]].
+Perhaps his brother: [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]].
 
 ## The same name
 
 Two other people bear it.
 
 - [[Qenaz-fils-d-ʾElifaz|Qənaz, son of ʾĔlīfaz]]
-- [[Qenaz-pere-de-ʿOtniʾel|Qənaz, father of ʿOthnīʾél]]
+- [[Qenaz-pere-de-ʿOtniʾel|Qənaz, father of ʿOthnīʾÉl]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Two other people bear it.
 — · קְנַז
 
 Several people bear this name; the number 7073 belongs to all of them.
+
+Nature : personne

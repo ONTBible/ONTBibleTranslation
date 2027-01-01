@@ -14,7 +14,7 @@
 
 In der Mitte ein Thron. Ein Regenbogen ist „kuklothen *um den Thron*“ (*Offenbarung* 4:3). Vierundzwanzig weitere Throne sind ebenso angeordnet (*Offenbarung* 4:4). ==Alles hat seinen Platz von der Mitte her.== Dann gilt das Wort den vier Lebewesen: „Kuklothen *und innen sind sie voller Augen*“ (*Offenbarung* 4:8).
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt es fast immer (*sāvīv* / סָבִיב | *kuklothen* / κυκλόθεν) wieder, „ringsum“: an 60 von 65 Stellen. [[Yeḥezqeʾl|Yəḥèzqéʾl]] verwendet dieses hebräische Wort in seiner eigenen Vision für Räder „*voller Augen* sāvīv“ (*Ezechiel* 1:18).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt es fast immer (*sāvīv* / סָבִיב | *kuklothen* / κυκλόθεν) wieder, „ringsum“: an 60 von 65 Stellen. [[Yeḥezqeʾl|YəḥèzqÉʾl]] verwendet dieses hebräische Wort in seiner eigenen Vision für Räder „*voller Augen* sāvīv“ (*Ezechiel* 1:18).
 
 ## Woher wir das wissen
 

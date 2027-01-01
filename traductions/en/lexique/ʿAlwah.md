@@ -27,3 +27,5 @@ He is not given a father. In *1 Chronicles* 1:51, his name is written with the l
 ## Source
 
 5933 · עַלְוָה
+
+Nature : personne

@@ -13,9 +13,9 @@
 
 ## A farm at ʾĀvél Məḥōlāh
 
-Shāfāt is the father of [[ʾElishaʿ|ʾĔlīshāʿ]]. The family lives at [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]]. It has land and animals: when [[ʾEliyyahu|ʾÉliyyāhū]] arrives, twelve pairs of oxen are ploughing, and the son is driving the last one (*1 Kings* 19:19).
+Shāfāt is the father of [[ʾElishaʿ|ʾĔlīshāʿ]]. The family lives at [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]]. It has land and animals: when [[ʾEliyyahu|ʾÉliYYāhū]] arrives, twelve pairs of oxen are ploughing, and the son is driving the last one (*1 Kings* 19:19).
 
-[[ʾEliyyahu|ʾÉliyyāhū]] throws his cloak over the young man. It is a call to follow him. [[ʾElishaʿ|ʾĔlīshāʿ]] asks for only one thing: “*Let me kiss my father and my mother, and I will go behind you*” (*1 Kings* 19:20). Then he kills his pair of oxen, makes a meal for the people, and leaves.
+[[ʾEliyyahu|ʾÉliYYāhū]] throws his cloak over the young man. It is a call to follow him. [[ʾElishaʿ|ʾĔlīshāʿ]] asks for only one thing: “*Let me kiss my father and my mother, and I will go behind you*” (*1 Kings* 19:20). Then he kills his pair of oxen, makes a meal for the people, and leaves.
 
 ## “Son of Shāfāt”
 
@@ -32,7 +32,7 @@ Son: [[ʾElishaʿ|ʾĔlīshāʿ]].
 Four other people bear it.
 
 - [[Shafat-de-la-tribu-de-Gad|Shāfāt of the tribe of Gād]]
-- [[Shafat-fils-de-Shemaʿyah|Shāfāt, son of Shəmaʿyāh]]
+- [[Shafat-fils-de-Shemaʿyah|Shāfāt, son of ShəmaʿYāh]]
 - [[Shafat-fils-de-ʿAdlay|Shāfāt, son of ʿAdlāy]]
 - [[Shafat-fils-de-Ḥori|Shāfāt, son of Ḥōřī]]
 
@@ -47,3 +47,5 @@ Four other people bear it.
 — · שָׁפָט
 
 Several people bear this name; the number 8202 belongs to all of them.
+
+Nature : personne

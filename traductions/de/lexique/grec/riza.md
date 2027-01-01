@@ -18,7 +18,7 @@ Die Sonne geht über einem Trieb auf, er verbrennt, und „*weil er keine* riza 
 
 Darunter steht im Hebräischen fast immer (*shořèsh* / שֹׁרֶשׁ | *riza* / ῥίζα), „Wurzel“: an 12 der 15 verglichenen Stellen in der Septuaginta.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] kündigt den *shořèsh* von [[Yishai|Yishay]] an, aufgerichtet wie ein Signal für die Völker (*Jesaja* 11:10). [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert ihn: „*Es wird die* riza *von* [[Yishai|Yishay]] *geben*“ (*Römer* 15:12). [[Yishai|Yishay]] ist der Vater von [[Dawid|Dāwid]]. ==Die Wurzel ist hier das, was aus dem Baumstumpf treibt==, ein neuer Trieb.
+[[Yeshaʿyahu|YəshaʿYāhū]] kündigt den *shořèsh* von [[Yishai|Yishay]] an, aufgerichtet wie ein Signal für die Völker (*Jesaja* 11:10). [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert ihn: „*Es wird die* riza *von* [[Yishai|Yishay]] *geben*“ (*Römer* 15:12). [[Yishai|Yishay]] ist der Vater von [[Dawid|Dāwid]]. ==Die Wurzel ist hier das, was aus dem Baumstumpf treibt==, ein neuer Trieb.
 
 Die Offenbarung behält das Bild und verdoppelt es. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt dort: „*Ich bin die* riza *und der Nachkomme von* [[Dawid|Dāwid]]“ (*Offenbarung* 22:16).
 

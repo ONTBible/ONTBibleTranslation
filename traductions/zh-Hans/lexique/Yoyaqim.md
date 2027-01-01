@@ -17,9 +17,9 @@
 
 ## 用他的名字来叫的一段日子
 
-可是有整整一份名单，是用他来定年代的。“*在 Yōyāqīm（约¯雅¯季¯姆）的日子*”，每个 **kohănīm**（科哈˘尼¯姆）家族都有了新首领，书里一个接一个写出他们的名字（*尼希米记* 12:12）。最前面是 [[Merayah|Məřāyāh]]（默喇¯雅¯°）和 [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh]]（海˘纳恩雅¯°）。从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的是父亲，现在供职的是儿子了。
+可是有整整一份名单，是用他来定年代的。“*在 Yōyāqīm（约¯雅¯季¯姆）的日子*”，每个 **kohănīm**（科哈˘尼¯姆）家族都有了新首领，书里一个接一个写出他们的名字（*尼希米记* 12:12）。最前面是 [[Merayah|Məřāyāh]]（默喇¯雅¯°）和 [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh]]（海˘纳恩雅¯°）。从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的是父亲，现在供职的是儿子了。
 
-再往下，书里把他的日子，和总督 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）、文书 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）的日子放在一起（*尼希米记* 12:26）。接替他的是儿子 [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]]（艾勒雅¯席¯弗）。
+再往下，书里把他的日子，和总督 [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）、文书 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）的日子放在一起（*尼希米记* 12:26）。接替他的是儿子 [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]]（艾勒雅¯席¯弗）。
 
 ## 另见
 
@@ -35,3 +35,5 @@
 ## Source
 
 3113 · יוֹיָקִים
+
+Nature : personne

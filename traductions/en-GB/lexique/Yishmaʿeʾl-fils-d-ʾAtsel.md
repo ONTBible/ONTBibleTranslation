@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, son of ʾĀtsél
+# YishmāʿÉʾl, son of ʾĀtsél
 
 ## Pronunciation
 
@@ -10,29 +10,29 @@
 
 ## The **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) means “**ʾÉl** hears”. **ʾÉl** is a name of God.
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל) means “**ʾÉl** hears”. **ʾÉl** is a name of God.
 
 ## The name of ʾAvřāhām's first son
 
 A pregnant servant, [[Hagar|Hāgāř]], had fled into the desert. It was there that this name was given to [[Yishmaʿeʾl|her child]], because **YHWH** had heard her pain (*Genesis* 16:11).
 
-Much later, a family of [[Binyamin|Binyāmin]] takes it up. This Yishmāʿéʾl is the third son of [[ʾAtsel|ʾĀtsél]], a descendant of King [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chronicles* 8:38 and 9:44).
+Much later, a family of [[Binyamin|Binyāmin]] takes it up. This YishmāʿÉʾl is the third son of [[ʾAtsel|ʾĀtsél]], a descendant of King [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chronicles* 8:38 and 9:44).
 
 ## See also
 
 House: [[ʾAtsel|ʾĀtsél]], the father.
 
-Brothers: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Sheʿaryah|Shəʿařyāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]] and [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
+Brothers: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Sheʿaryah|ShəʿařYāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]] and [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
 
 ## The same name
 
 Five other people bear it.
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl, son of ʾAvřāhām]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, son of Nəthanyāh]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl, son of Yəhōḥānān]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl, kohén of the family of Pashḥūř]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl, father of Zəvadyāhū]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl, son of ʾAvřāhām]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, son of NəthanYāh]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl, son of Yəhōḥānān]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl, kohén of the family of Pashḥūř]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl, father of ZəvadYāhū]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Five other people bear it.
 — · יִשְׁמָעֵאל
 
 Several people bear this name; the number 3458 belongs to all of them.
+
+Nature : personne

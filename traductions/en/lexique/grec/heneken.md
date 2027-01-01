@@ -15,7 +15,7 @@
 
 The reason can be a person. You lose your **nèfèsh** “heneken *me and the good news*” (*Mark* 8:35). You leave houses, brothers or fields “heneken *my name*” (*Matthew* 19:29).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], a prisoner, uses it while pointing to what he is wearing: “heneken *the hope of* [[Yisraʾel|Yisřāʾél]], *I have this chain around me*” (*Acts of the Apostles* 28:20).
+[[Shaʾul-de-Tarsos|Shāʾūl]], a prisoner, uses it while pointing to what he is wearing: “heneken *the hope of* [[Yisraʾel|YisřāʾÉl]], *I have this chain around me*” (*Acts of the Apostles* 28:20).
 
 ### Behind or ahead
 

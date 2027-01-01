@@ -1,4 +1,4 @@
-# Yiřməyāhū（イィㇽメ˘ヤーフー）、Ḥăvatstsinyāh（ʿハ˘ヴァッツィンヤー）の息子
+# YiřməYāhū（イィㇽメ˘ヤーフー）、Ḥăvatstsinyāh（ʿハ˘ヴァッツィンヤー）の息子
 
 ## 発音
 
@@ -11,28 +11,28 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yiřməyāhū* / יִרְמְיָהוּ)（イィㇽメ˘ヤーフー）は、「Yāhūは解く」という意味かもしれません。*Yāhū*は**YHWH**の短い形です。
+(*YiřməYāhū* / יִרְמְיָהוּ)（イィㇽメ˘ヤーフー）は、「Yāhūは解く」という意味かもしれません。*Yāhū*は**YHWH**の短い形です。
 
 ## nāvīʾ（ナーヴィーʾ）と同じ名
 
-この場面を語る**nāvīʾ**（ナーヴィーʾ）の[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）は、「*Ḥăvatstsinyāh（ʿハ˘ヴァッツィンヤー）の息子Yiřməyāhū（イィㇽメ˘ヤーフー）の、息子Yaʾăzanyāh*（ヤア˘ザンヤー）」を迎えに行きます（*エレミヤ書* 35:3）。この二人目のYiřməyāhū（イィㇽメ˘ヤーフー）は、彼とは何の関わりもありません。天幕に住み、ぶどう酒を飲まない人々、Řékhāvīm（レーッハーヴィーㇺ）の氏族の人です。
+この場面を語る**nāvīʾ**（ナーヴィーʾ）の[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）は、「*Ḥăvatstsinyāh（ʿハ˘ヴァッツィンヤー）の息子Yiřməyāhū（イィㇽメ˘ヤーフー）の、息子Yaʾăzanyāh*（ヤア˘ザンヤー）」を迎えに行きます（*エレミヤ書* 35:3）。この二人目のYiřməyāhū（イィㇽメ˘ヤーフー）は、彼とは何の関わりもありません。天幕に住み、ぶどう酒を飲まない人々、Řékhāvīm（レーッハーヴィーㇺ）の氏族の人です。
 
-**YHWH**の家に招かれるのは、息子の[[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]]（ヤア˘ザンヤー）です。父については、本文は名をとどめているだけです。
+**YHWH**の家に招かれるのは、息子の[[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]]（ヤア˘ザンヤー）です。父については、本文は名をとどめているだけです。
 
 ## あわせて読む
 
 家：父[[Ḥavatstsinyah|Ḥăvatstsinyāh]]（ʿハ˘ヴァッツィンヤー）。
 
-息子：[[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]]（ヤア˘ザンヤー）。
+息子：[[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]]（ヤア˘ザンヤー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
 - [[Yirmeyahu-de-Livnah|Livnāh（リ゚ヴナー）のYiřməyāhū（イィㇽメ˘ヤーフー）]]
-- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū（イィㇽメ˘ヤーフー）、Binyāmin（ビンヤーミン）の弓の射手]]
-- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū（イィㇽメ˘ヤーフー）、Gād（ガーㇳ゙）の長たちの十番目]]
-- [[Yirmeyahu|Yiřməyāhū（イィㇽメ˘ヤーフー）、Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
+- [[Yirmeyahu-archer-de-Binyamin|YiřməYāhū（イィㇽメ˘ヤーフー）、Binyāmin（ビンヤーミン）の弓の射手]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū（イィㇽメ˘ヤーフー）、Gād（ガーㇳ゙）の長たちの十番目]]
+- [[Yirmeyahu|YiřməYāhū（イィㇽメ˘ヤーフー）、ḤilqiYYāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@
 — · יִרְמְיָהוּ
 
 この名を持つ人は何人もいます。3414番は、その全員に共通の番号です。
+
+Nature : personne

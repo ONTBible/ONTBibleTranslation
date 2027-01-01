@@ -30,7 +30,7 @@ Und wenn er sie nicht zurückgibt: *mōth tāmūth*, ==sterben, du wirst sterben
 
 ʾĂvīmèlèkh steht früh auf, gibt [[Sāřāh]] zurück und ==verlangt Rechenschaft== von [[ʾAvřāhām]]: „*Was hast du gesehen, dass du so etwas getan hast?*“ Der **gōy** macht hier den Vorwurf, und der Mann der Verheißung muss sich erklären.
 
-Da betet [[ʾAvřāhām]], und **ʾĔlohīm** ==heilt== ʾĂvīmèlèkh, seine **ʾishshāh** und seine Dienerinnen — das Verb ist *řāfāʾ*, das man im **shém** von [[Řāfāʾél]] hört. Denn **YHWH** hatte jeden Schoß in seinem Haus verschlossen.
+Da betet [[ʾAvřāhām]], und **ʾĔlohīm** ==heilt== ʾĂvīmèlèkh, seine **ʾishshāh** und seine Dienerinnen — das Verb ist *řāfāʾ*, das man im **shém** von [[ŘāfāʾÉl]] hört. Denn **YHWH** hatte jeden Schoß in seinem Haus verschlossen.
 
 ## Was folgt
 
@@ -38,7 +38,7 @@ Später kommt ʾĂvīmèlèkh wieder, mit [[Pikhol|Pīkhol]], dem Befehlshaber s
 
 ## Der andere ʾĂvīmèlèkh
 
-Der **shém** kehrt im Buch der Richter wieder, getragen von ==einem Sohn von [[Gidʿōn]]==. Sein Vater, der es abgelehnt hatte, über [[Yisraʾel|Yisřāʾél]] zu herrschen (Richter 8:23), hat ihm trotzdem diesen Namen gegeben: „mein Vater ist **mèlèkh**“ (Richter 8:31). Er tötet seine siebzig Brüder auf einem einzigen Stein und macht sich in [[Shekhem|Shəkhèm]] zum König. Er stirbt, nachdem eine **ʾishshāh** von einem Turm einen Mühlstein auf ihn geworfen hat (Richter 9). Es ist nicht derselbe Mann.
+Der **shém** kehrt im Buch der Richter wieder, getragen von ==einem Sohn von [[Gidʿōn]]==. Sein Vater, der es abgelehnt hatte, über [[Yisraʾel|YisřāʾÉl]] zu herrschen (Richter 8:23), hat ihm trotzdem diesen Namen gegeben: „mein Vater ist **mèlèkh**“ (Richter 8:31). Er tötet seine siebzig Brüder auf einem einzigen Stein und macht sich in [[Shekhem|Shəkhèm]] zum König. Er stirbt, nachdem eine **ʾishshāh** von einem Turm einen Mühlstein auf ihn geworfen hat (Richter 9). Es ist nicht derselbe Mann.
 
 ## Siehe auch
 
@@ -62,3 +62,5 @@ Eine weitere Person trägt ihn.
 — · אֲבִימֶלֶךְ
 
 Mehrere Personen tragen diesen Namen; die Nummer 40 gehört ihnen allen.
+
+Nature : personne

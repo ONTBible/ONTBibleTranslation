@@ -25,3 +25,5 @@
 ## Source
 
 1185 · בַּעֲלִיס
+
+Nature : personne

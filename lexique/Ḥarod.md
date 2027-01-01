@@ -40,3 +40,5 @@ Celui qui y campe : [[Gidʿon|Gidʿōn]]. La colline d'en face : [[Moreh|Mōřè
 ## Source
 
 5878 · עֵין חֲרֹד
+
+Nature : lieu

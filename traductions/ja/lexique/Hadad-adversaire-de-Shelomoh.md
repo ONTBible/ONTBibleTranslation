@@ -36,7 +36,7 @@ Hădad（ハ˘ダㇳ゙）はそこで育ちます。[[Parʿoh-au-temps-de-Shelo
 ほかに2人がこの名を持っています。
 
 - [[Hadad-fils-de-Bedad|Hădad（ハ˘ダㇳ゙）、Bədad（ベ˘ダㇳ゙）の息子]]
-- [[Hadad-mari-de-Mehetavʾel|Hădad（ハ˘ダㇳ゙）、Məhétavʾél（メ˘ヘータヴエーㇽ゚）の夫]]
+- [[Hadad-mari-de-Mehetavʾel|Hădad（ハ˘ダㇳ゙）、MəhétavʾÉl（メ˘ヘータヴエーㇽ゚）の夫]]
 
 ## どうして分かるのか
 
@@ -50,3 +50,5 @@ Hădad（ハ˘ダㇳ゙）はそこで育ちます。[[Parʿoh-au-temps-de-Shelo
 — · הֲדַד
 
 この名を持つ人は何人もいます。1908番は、その全員に共通の番号です。
+
+Nature : personne

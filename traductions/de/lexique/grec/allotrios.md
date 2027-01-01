@@ -23,7 +23,7 @@ Ebenso fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] [[Kefaʾ|Shimʿōn]], von wem di
 
 ### Drei hebräische Wörter dahinter
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ist das Wort häufig. An 110 verglichenen Stellen gibt es 31-mal (*nokhřī* / נָכְרִי | *allotrios* / ἀλλότριος) wieder, „fremd“, 31-mal *zāř*, den, der nicht dazugehört, und 24-mal *nékhāř*, ebenfalls „fremd“. Der *nokhřī* von *1. Könige* 8:41 ist der Mann, der nicht aus [[Yisraʾel|Yisřāʾél]] ist und aus einem fernen Land kommt.
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ist das Wort häufig. An 110 verglichenen Stellen gibt es 31-mal (*nokhřī* / נָכְרִי | *allotrios* / ἀλλότριος) wieder, „fremd“, 31-mal *zāř*, den, der nicht dazugehört, und 24-mal *nékhāř*, ebenfalls „fremd“. Der *nokhřī* von *1. Könige* 8:41 ist der Mann, der nicht aus [[Yisraʾel|YisřāʾÉl]] ist und aus einem fernen Land kommt.
 
 *Apostelgeschichte* 7:6 erinnert an das Wort, das an [[ʾAvraham|ʾAvřāhām]] erging: Sein **zèřaʿ** wird „*in einer* **ʾèřèts** allotria“ wohnen. Das Hebräische von *Genesis* 15:13 sagt es ganz einfach: „*in einer* **ʾèřèts**, *die nicht ihnen gehört*“.
 

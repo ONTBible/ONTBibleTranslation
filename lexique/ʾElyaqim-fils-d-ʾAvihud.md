@@ -16,7 +16,7 @@
 
 Un seul verset porte trois générations : [[Zerubbavel|Zəřubbāvèl]], puis [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]], puis ʾÈlyāqīm, qui engendre à son tour [[Azor|Azōr]] (*Matthieu* 1:13).
 
-Son grand-père était gouverneur de [[Yehudah|Yəhūdāh]] sous les rois de [[Paras|Pāřas]]. De lui, on ne connaît ni la charge, ni la ville, ni l'époque exacte. Un [[ʾElyaqim|ʾÈlyāqīm]] bien plus connu avait la charge du palais au temps du **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Son grand-père était gouverneur de [[Yehudah|Yəhūdāh]] sous les rois de [[Paras|Pāřas]]. De lui, on ne connaît ni la charge, ni la ville, ni l'époque exacte. Un [[ʾElyaqim|ʾÈlyāqīm]] bien plus connu avait la charge du palais au temps du **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 ## En grec
 
@@ -35,7 +35,7 @@ Son fils : [[Azor|Azōr]].
 Trois autres personnes le portent.
 
 - [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm, fils de Meleas]]
-- [[ʾElyaqim|ʾÈlyāqīm, fils de Ḥilqiyyāhū]]
+- [[ʾElyaqim|ʾÈlyāqīm, fils de ḤilqiYYāhū]]
 - [[ʾElyaqim-joueur-de-trompette-à-la-fête|ʾÈlyāqīm, joueur de trompette à la fête]]
 
 ## D'où nous le savons
@@ -50,3 +50,5 @@ Trois autres personnes le portent.
 G1662 · Ἐλιακίμ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

@@ -18,11 +18,11 @@ Der Mann mit dem großen Vermögen, der traurig weggeht, ist ein *neaniskos* (*M
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt damit (*bāḥūř* / בָּחוּר | *neaniskos* / νεανίσκος) wieder, den jungen Mann, an 17 von 31 verglichenen Stellen. Danach kommt der *naʿař*, der Junge, achtmal.
 
-[[Yoʾel|Yōʾél]] versprach den Alten Träume und den *baḥūřīm* Visionen (*Joel* 3:1). [[Kefaʾ|Kéfāʾ]] zitiert diese Stelle: „*Eure* neaniskoi *werden Visionen sehen*“ (*Apostelgeschichte* 2:17).
+[[Yoʾel|YōʾÉl]] versprach den Alten Träume und den *baḥūřīm* Visionen (*Joel* 3:1). [[Kefaʾ|Kéfāʾ]] zitiert diese Stelle: „*Eure* neaniskoi *werden Visionen sehen*“ (*Apostelgeschichte* 2:17).
 
 ### Die zur Hand gehen
 
-Das Wort nennt auch den jungen Mann, der Dienst tut. [[Shappiraʾ|Shappīřāʾ]] stirbt kurz nach [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], ihrem **ʾīsh**; die *neaniskoi* kommen herein, tragen sie hinaus und begraben sie (*Apostelgeschichte* 5:10).
+Das Wort nennt auch den jungen Mann, der Dienst tut. [[Shappiraʾ|Shappīřāʾ]] stirbt kurz nach [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]], ihrem **ʾīsh**; die *neaniskoi* kommen herein, tragen sie hinaus und begraben sie (*Apostelgeschichte* 5:10).
 
 Im leeren Grab sehen die Frauen „*einen* neaniskon *auf der rechten Seite sitzen, in ein weißes Gewand gekleidet*“ (*Markus* 16:5). Die Erzählung sagt nicht, wer er ist.
 

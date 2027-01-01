@@ -16,7 +16,7 @@
 
 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）是一个支派的名字，后来又成了整个国家的名字。可是这里说的这个人，不属于那个支派。他属于 [[Lewi|Léwī]]（莱威¯）支派，在圣所供职。
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）的时代，有六个 [[Lewi|Léwī]]（莱威¯）族的人娶了外族女人，他是其中一个，名字在 [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]]（珀撒合雅¯°）和 [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）之间（*以斯拉记* 10:23）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）的时代，有六个 [[Lewi|Léwī]]（莱威¯）族的人娶了外族女人，他是其中一个，名字在 [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh]]（珀撒合雅¯°）和 [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）之间（*以斯拉记* 10:23）。
 
 ## 同名的人
 
@@ -46,3 +46,5 @@
 — · יְהוּדָה
 
 叫这个名字的不止一个人；编号 3063 是他们共用的。
+
+Nature : personne

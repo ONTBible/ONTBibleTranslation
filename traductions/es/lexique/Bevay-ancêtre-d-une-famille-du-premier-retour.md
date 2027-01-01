@@ -16,14 +16,14 @@ Los hijos de Bévay vuelven de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl
 
 ## Veintiocho hombres con ʿÈzřāʾ
 
-En la segunda partida, la familia solo envía a veintiocho hombres. Es el más pequeño de los grupos cuyo número se da. Su jefe es [[Zekharyah-fils-de-Bevay|Zəkhařyāh]], y su padre se llama también [[Bevay-pere-de-Zekharyah|Bévay]], como el antepasado (*Esdras* 8:11). Se daba, pues, todavía ese nombre en la familia. Más tarde, cuatro hombres de Bévay son nombrados porque se casaron con extranjeras. [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]] es el primero (*Esdras* 10:28).
+En la segunda partida, la familia solo envía a veintiocho hombres. Es el más pequeño de los grupos cuyo número se da. Su jefe es [[Zekharyah-fils-de-Bevay|ZəkhařYāh]], y su padre se llama también [[Bevay-pere-de-Zekharyah|Bévay]], como el antepasado (*Esdras* 8:11). Se daba, pues, todavía ese nombre en la familia. Más tarde, cuatro hombres de Bévay son nombrados porque se casaron con extranjeras. [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]] es el primero (*Esdras* 10:28).
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay, jefe del pueblo bajo Nəḥèmyāh]]
-- [[Bevay-pere-de-Zekharyah|Bévay, padre de Zəkhařyāh]]
+- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay, jefe del pueblo bajo NəḥèmYāh]]
+- [[Bevay-pere-de-Zekharyah|Bévay, padre de ZəkhařYāh]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras dos personas lo llevan.
 — · בֵּבַי
 
 Varias personas llevan este nombre; el número 893 es el de todas ellas.
+
+Nature : personne

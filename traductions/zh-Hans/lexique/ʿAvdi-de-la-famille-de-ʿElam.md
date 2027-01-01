@@ -13,7 +13,7 @@
 
 ## ʿÉlām（蔼拉¯姆）家的六个人
 
-[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（蔼拉¯姆）家有六个人娶了别的民族的女子，ʿAvdī（亚弗迪¯）是第四个（*以斯拉记* 10:26）。[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（蔼拉¯姆）在这里是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）一个家族的名字：第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）归来时，有 1254 人（*以斯拉记* 2:7）。圣经里另外两个 ʿAvdī（亚弗迪¯）更早。他们是 [[Lewi|Ləwiyyim]]（乐威伊易姆），负责圣所里的事务。[[ʿAvdi-fils-de-Mallukh|一个]]是一位歌手的祖先（*历代志上* 6:29 (6:44)），[[ʿAvdi-pere-de-Qish|另一个]]是 [[Qish-fils-de-ʿAvdi|Qīsh]]（季¯什）的父亲（*历代志下* 29:12）。
+[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（蔼拉¯姆）家有六个人娶了别的民族的女子，ʿAvdī（亚弗迪¯）是第四个（*以斯拉记* 10:26）。[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（蔼拉¯姆）在这里是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）一个家族的名字：第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）归来时，有 1254 人（*以斯拉记* 2:7）。圣经里另外两个 ʿAvdī（亚弗迪¯）更早。他们是 [[Lewi|Ləwiyyim]]（乐威伊易姆），负责圣所里的事务。[[ʿAvdi-fils-de-Mallukh|一个]]是一位歌手的祖先（*历代志上* 6:29 (6:44)），[[ʿAvdi-pere-de-Qish|另一个]]是 [[Qish-fils-de-ʿAvdi|Qīsh]]（季¯什）的父亲（*历代志下* 29:12）。
 
 ## 同名的人
 
@@ -33,3 +33,5 @@
 — · עַבְדִּי
 
 叫这个名字的不止一个人；编号 5660 是他们共用的。
+
+Nature : personne

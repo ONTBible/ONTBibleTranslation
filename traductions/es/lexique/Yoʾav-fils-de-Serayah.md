@@ -1,4 +1,4 @@
-# Yōʾāv, hijo de Səřāyāh
+# Yōʾāv, hijo de SəřāYāh
 
 ## Pronunciación
 
@@ -13,20 +13,20 @@
 
 ## El valle de los Artesanos
 
-Este Yōʾāv no es [[Yoʾav|el comandante del ejército]] de [[Dawid|Dāwid]]. Es más antiguo. Su padre es [[Serayah-fils-de-Qenaz|Səřāyāh]], de la familia de [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
+Este Yōʾāv no es [[Yoʾav|el comandante del ejército]] de [[Dawid|Dāwid]]. Es más antiguo. Su padre es [[Serayah-fils-de-Qenaz|SəřāYāh]], de la familia de [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
 
 Lo llaman «*padre de [[Ge-Ḥarashim|Gé Ḥăřāshīm]]*», el valle de los Artesanos, y el texto explica enseguida este nombre: «*porque eran artesanos*» (*1 Crónicas* 4:14). La palabra designa a los que trabajan la madera, la piedra o el metal. Un valle del mismo nombre se cita todavía después de la vuelta de [[Bavel|Bāvèl]], cerca de [[Lod]] y de [[ʾOno|ʾŌnō]] (*Nehemías* 11:35).
 
 ## Ver también
 
-Su casa: [[Serayah-fils-de-Qenaz|Səřāyāh]], su padre.
+Su casa: [[Serayah-fils-de-Qenaz|SəřāYāh]], su padre.
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
 - [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv de la familia de Paḥath Mōʾāv]]
-- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv, antepasado de ʿOvadyāh]]
+- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv, antepasado de ʿOvadYāh]]
 - [[Yoʾav|Yōʾāv, hijo de Tsəřūyāh]]
 
 ## Cómo lo sabemos
@@ -40,3 +40,5 @@ Otras tres personas lo llevan.
 — · יוֹאָב
 
 Varias personas llevan este nombre; el número 3097 es el de todas ellas.
+
+Nature : personne

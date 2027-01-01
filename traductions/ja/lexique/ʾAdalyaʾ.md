@@ -30,3 +30,5 @@
 ## Source
 
 118 · אֲדַלְיָא
+
+Nature : personne

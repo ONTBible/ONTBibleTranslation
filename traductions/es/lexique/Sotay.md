@@ -10,7 +10,7 @@
 
 ## Descendiente de un servidor del rey
 
-El rey [[Shelomoh|Shəlomoh]] había sometido a trabajos forzados a los pueblos que quedaban en el país desde antes de [[Yisraʾel|Yisřāʾél]] (*1 Reyes* 9:20-21). «*Los hijos de los servidores de [[Shelomoh|Shəlomoh]]*», que vuelven de [[Bavel|Bāvèl]], descienden quizá de esa gente. La familia de Sotay es la primera que se nombra entre ellos (*Esdras* 2:55; *Nehemías* 7:57). El libro no dice cuál era su trabajo.
+El rey [[Shelomoh|Shəlomoh]] había sometido a trabajos forzados a los pueblos que quedaban en el país desde antes de [[Yisraʾel|YisřāʾÉl]] (*1 Reyes* 9:20-21). «*Los hijos de los servidores de [[Shelomoh|Shəlomoh]]*», que vuelven de [[Bavel|Bāvèl]], descienden quizá de esa gente. La familia de Sotay es la primera que se nombra entre ellos (*Esdras* 2:55; *Nehemías* 7:57). El libro no dice cuál era su trabajo.
 
 ## Cómo lo sabemos
 
@@ -21,3 +21,5 @@ El rey [[Shelomoh|Shəlomoh]] había sometido a trabajos forzados a los pueblos 
 ## Source
 
 5479 · סֹטַי
+
+Nature : personne

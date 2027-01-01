@@ -1,4 +1,4 @@
-# Yaḥdīʾél
+# YaḥdīʾÉl
 
 ## Pronunciación
 
@@ -9,13 +9,13 @@
 
 ## El **Shém**
 
-(*Yaḥdīʾél* / יַחְדִּיאֵל). El nombre significa «**ʾÉl** da alegría». **ʾÉl** es el nombre de Dios en singular.
+(*YaḥdīʾÉl* / יַחְדִּיאֵל). El nombre significa «**ʾÉl** da alegría». **ʾÉl** es el nombre de Dios en singular.
 
 ## El último de los siete jefes
 
-Yaḥdīʾél cierra la lista de los jefes de la media tribu de [[Menashsheh|Mənashshèh]] que vive al oriente del [[Yarden|Yařdén]] (*1 Crónicas* 5:24). Justo después de su nombre vienen los elogios, para los siete: hombres fuertes y conocidos.
+YaḥdīʾÉl cierra la lista de los jefes de la media tribu de [[Menashsheh|Mənashshèh]] que vive al oriente del [[Yarden|Yařdén]] (*1 Crónicas* 5:24). Justo después de su nombre vienen los elogios, para los siete: hombres fuertes y conocidos.
 
-Lo que sigue es menos alegre que su nombre. [[ʾAssur|ʾAshshūř]] se lleva al exilio a la media tribu, hasta el río de [[Gozan|Gōzān]] (*1 Crónicas* 5:26). Nadie más se llama Yaḥdīʾél en la Biblia.
+Lo que sigue es menos alegre que su nombre. [[ʾAssur|ʾAshshūř]] se lleva al exilio a la media tribu, hasta el río de [[Gozan|Gōzān]] (*1 Crónicas* 5:26). Nadie más se llama YaḥdīʾÉl en la Biblia.
 
 ## Cómo lo sabemos
 
@@ -25,3 +25,5 @@ Lo que sigue es menos alegre que su nombre. [[ʾAssur|ʾAshshūř]] se lleva al 
 ## Source
 
 3164 · יַחְדִּיאֵל
+
+Nature : personne

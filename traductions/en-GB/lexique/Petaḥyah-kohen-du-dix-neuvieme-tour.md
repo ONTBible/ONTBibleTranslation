@@ -1,4 +1,4 @@
-# Pəthaḥyāh, kohén of the nineteenth division
+# PəthaḥYāh, kohén of the nineteenth division
 
 ## Pronunciation
 
@@ -11,19 +11,19 @@
 
 ## The **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) means “Yāh has opened”. Yāh is a short form of **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) means “Yāh has opened”. Yāh is a short form of **YHWH**.
 
 ## The nineteenth turn
 
-The drawing of lots for the **kohănīm** is coming to an end. The name of Pəthaḥyāh comes out nineteenth (*1 Chronicles* 24:16). Being far down the list changes nothing about the work: each group enters the house of **YHWH** when its turn comes, and follows the same rule, received from [[ʾAharon|ʾAhăřon]] (*1 Chronicles* 24:19). After the exile, a [[Petaḥyah-Lewi-marie-à-une-etrangere|Léwī]] also bears this name (*Ezra* 10:23). He is not a **kohén**.
+The drawing of lots for the **kohănīm** is coming to an end. The name of PəthaḥYāh comes out nineteenth (*1 Chronicles* 24:16). Being far down the list changes nothing about the work: each group enters the house of **YHWH** when its turn comes, and follows the same rule, received from [[ʾAharon|ʾAhăřon]] (*1 Chronicles* 24:19). After the exile, a [[Petaḥyah-Lewi-marie-à-une-etrangere|Léwī]] also bears this name (*Ezra* 10:23). He is not a **kohén**.
 
 ## The same name
 
 Three other people bear it.
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh, Léwī married to a foreign woman]]
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh, Léwī who calls people to bless]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh, son of Məshézavʾél]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh, Léwī married to a foreign woman]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh, Léwī who calls people to bless]]
+- [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh, son of MəshézavʾÉl]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Three other people bear it.
 — · פְּתַחְיָה
 
 Several people bear this name; the number 6611 belongs to all of them.
+
+Nature : personne

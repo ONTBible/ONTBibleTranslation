@@ -14,7 +14,7 @@
 
 ### Apprendre à faire
 
-La Septante, la traduction grecque de la Bible hébraïque, place ce verbe sur (*lāmad* / לָמַד | *manthanō* / μανθάνω), apprendre, dans 7 des 10 emplois comparés. ==On peut y apprendre un geste autant qu'une leçon.== Un jeune lion « *apprit à déchirer une proie* » (*Ézéchiel* 19:3). Et chez [[Yeshaʿyahu|Yəshaʿyāhū]], **YHWH** ordonne : « *Apprenez à bien faire* » (*Ésaïe* 1:17).
+La Septante, la traduction grecque de la Bible hébraïque, place ce verbe sur (*lāmad* / לָמַד | *manthanō* / μανθάνω), apprendre, dans 7 des 10 emplois comparés. ==On peut y apprendre un geste autant qu'une leçon.== Un jeune lion « *apprit à déchirer une proie* » (*Ézéchiel* 19:3). Et chez [[Yeshaʿyahu|YəshaʿYāhū]], **YHWH** ordonne : « *Apprenez à bien faire* » (*Ésaïe* 1:17).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] renvoie de même ceux qui lui reprochent sa table : « *Allez*, mathete *ce que c'est :* **ḥèsèd** *je veux, et non sacrifice* » (*Matthieu* 9:13). La phrase est de [[Hosheaʿ|Hōshéaʿ]] (*Osée* 6:6).
 

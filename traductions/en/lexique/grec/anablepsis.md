@@ -10,7 +10,7 @@
 
 Closed eyes open, and daylight returns: (*anablepsis* / ἀνάβλεψις), the return of sight. This is the noun drawn from the verb *anablepō*.
 
-In [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads in the scroll of [[Yeshaʿyahu|Yəshaʿyāhū]]. The one who speaks in that passage is sent “*to announce release to the captives and* anablepsis *to the blind*” (*Luke* 4:18).
+In [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads in the scroll of [[Yeshaʿyahu|YəshaʿYāhū]]. The one who speaks in that passage is sent “*to announce release to the captives and* anablepsis *to the blind*” (*Luke* 4:18).
 
 The Hebrew says something else at this place. It does not speak of blind people, but of prisoners in bonds, to whom a *pəqaḥ-qōaḥ* (פְּקַח קוֹחַ) is announced, an “opening” (*Isaiah* 61:1). The Septuagint, the ancient Greek translation, had heard in it eyes that open, and *Luke* has the same word as the Septuagint.
 

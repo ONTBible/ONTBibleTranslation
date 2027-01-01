@@ -26,7 +26,7 @@ He gathers people: “*Qohèlèth also taught* **daʿath** *to the people*” (*
 
 ## What he says about himself
 
-“*Words of Qohèlèth, son of [[Dāwid]], king in [[Yerushalayim|Yəřūshālayim]]*” (*Ecclesiastes* 1:1). Then: “*I, Qohèlèth, was king over [[Yisraʾel|Yisřāʾél]] in [[Yerushalayim|Yəřūshālayim]], and I set my* **lév** *to search and to explore through* **ḥokhmāh**” (*Ecclesiastes* 1:12-13). The text stops there. Tradition recognized [[Shelomoh|Shəlomoh]] in this; ==the book never says that name==.
+“*Words of Qohèlèth, son of [[Dāwid]], king in [[Yerushalayim|Yəřūshālayim]]*” (*Ecclesiastes* 1:1). Then: “*I, Qohèlèth, was king over [[Yisraʾel|YisřāʾÉl]] in [[Yerushalayim|Yəřūshālayim]], and I set my* **lév** *to search and to explore through* **ḥokhmāh**” (*Ecclesiastes* 1:12-13). The text stops there. Tradition recognized [[Shelomoh|Shəlomoh]] in this; ==the book never says that name==.
 
 ## The word that frames everything
 
@@ -45,3 +45,5 @@ The root: **qāhāl**. What he searches for: **ḥokhmāh**, **daʿath**. The on
 ## Source
 
 6953 · קֹהֶלֶת
+
+Nature : personne

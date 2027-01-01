@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · אַיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 345 gehört ihnen allen.
+
+Nature : personne

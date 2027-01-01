@@ -12,9 +12,9 @@
 
 ## 谋杀背后的邻国之王
 
-Baʿălīs（巴亚˘利¯斯）是 [[ʿAmmon|ʿAmmōn]]（亚姆摩¯恩）子孙的 **mèlèkh**（麦列赫），在 [[Yarden|Yařdén]]（雅尔代恩）以东。几个带兵的首领来警告总督 [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（葛达勒雅¯胡¯）：“*你可知道，Baʿălīs（巴亚˘利¯斯）派了 [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]]（易什玛¯蔼′勒）来杀你？*”（*耶利米书* 40:14）。
+Baʿălīs（巴亚˘利¯斯）是 [[ʿAmmon|ʿAmmōn]]（亚姆摩¯恩）子孙的 **mèlèkh**（麦列赫），在 [[Yarden|Yařdén]]（雅尔代恩）以东。几个带兵的首领来警告总督 [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（葛达勒雅¯胡¯）：“*你可知道，Baʿălīs（巴亚˘利¯斯）派了 [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]]（易什玛¯蔼′勒）来杀你？*”（*耶利米书* 40:14）。
 
-[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（葛达勒雅¯胡¯）不相信他们，结果被杀了。凶手后来逃到 [[ʿAmmon|ʿAmmōn]]（亚姆摩¯恩）子孙那里，这和那项指控对得上。Baʿălīs（巴亚˘利¯斯）想从中得到什么，文本没有说。
+[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（葛达勒雅¯胡¯）不相信他们，结果被杀了。凶手后来逃到 [[ʿAmmon|ʿAmmōn]]（亚姆摩¯恩）子孙那里，这和那项指控对得上。Baʿălīs（巴亚˘利¯斯）想从中得到什么，文本没有说。
 
 ## 我们从哪里知道
 
@@ -25,3 +25,5 @@ Baʿălīs（巴亚˘利¯斯）是 [[ʿAmmon|ʿAmmōn]]（亚姆摩¯恩）子�
 ## Source
 
 1185 · בַּעֲלִיס
+
+Nature : personne

@@ -44,3 +44,5 @@ Wer sich dort aufhält: [[ʾAvraham|ʾAvřāhām]], [[Sarah|Sāřāh]] und [[Yit
 ## Source
 
 1642 · גְּרָר
+
+Nature : lieu

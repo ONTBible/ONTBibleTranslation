@@ -32,3 +32,5 @@
 ## Source
 
 742 · אֲרִדַי
+
+Nature : personne

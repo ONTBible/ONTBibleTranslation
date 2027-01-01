@@ -11,7 +11,7 @@
 
 Was nicht genommen wurde, wen die anderen zurückgelassen haben: Das Verb (*hupoleipō* / ὑπολείπω) bedeutet „übrig lassen“. Im Passiv heißt es: übrig bleiben, wenn die anderen nicht mehr da sind.
 
-[[ʾEliyyahu|ʾÉliyyāhū]] spricht zu **ʾĔlohīm** gegen [[Yisraʾel|Yisřāʾél]]: „*Herr, deine* **nəvīʾīm** *haben sie getötet, deine Altäre haben sie niedergerissen, und ich, ich bin* hupeleifthēn, *allein, und sie trachten nach meiner* **nèfèsh**“ (*Römer* 11:3). Im Hebräischen steht dort *yāthař*, „übrig bleiben“ (*1. Könige* 19:10).
+[[ʾEliyyahu|ʾÉliYYāhū]] spricht zu **ʾĔlohīm** gegen [[Yisraʾel|YisřāʾÉl]]: „*Herr, deine* **nəvīʾīm** *haben sie getötet, deine Altäre haben sie niedergerissen, und ich, ich bin* hupeleifthēn, *allein, und sie trachten nach meiner* **nèfèsh**“ (*Römer* 11:3). Im Hebräischen steht dort *yāthař*, „übrig bleiben“ (*1. Könige* 19:10).
 
 Die Antwort im nächsten Vers berichtigt seine Rechnung: Siebentausend Männer sind bewahrt worden.
 

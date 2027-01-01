@@ -46,10 +46,6 @@ La manda de vuelta con su señora. Pero también le hace una promesa. Y entonces
 - [*The Code of Hammurabi*, traducción de Robert Francis Harper](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, leyes 144 a 147.
 - *Génesis* 16:1 en español: *sierva* en la [Reina-Valera 1960](https://www.biblegateway.com/passage/?search=Genesis+16:1&version=RVR1960), *esclava* en la [Nueva Versión Internacional](https://www.biblegateway.com/passage/?search=Genesis+16:1&version=NVI). Y el [*Diccionario de la lengua española*, «criado»](https://dle.rae.es/criado): persona que sirve por un salario.
 
-## Formes
-
-shəfāḥōth
-
 ## Source
 
 8198 · שִׁפְחָה

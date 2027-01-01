@@ -8,7 +8,7 @@
 
 Hacer la guerra, o librar un combate: eso es (*polemeō* / πολεμέω). En griego, *polemein* se dice también de una simple pelea con alguien.
 
-Este verbo pertenece sobre todo al *Apocalipsis*: seis de sus siete usos. En el **shāmayim**, [[Mikhaʾel|Mīkhāʾél]] y sus **malʾākhīm** combaten contra el dragón (*Apocalipsis* 12:7). Ante la bestia, la gente pregunta: «*¿Quién puede* polemēsai *contra ella?*» (*Apocalipsis* 13:4). Y el jinete del caballo blanco «*juzga y* polemei» con **tsədāqāh** (*Apocalipsis* 19:11).
+Este verbo pertenece sobre todo al *Apocalipsis*: seis de sus siete usos. En el **shāmayim**, [[Mikhaʾel|MīkhāʾÉl]] y sus **malʾākhīm** combaten contra el dragón (*Apocalipsis* 12:7). Ante la bestia, la gente pregunta: «*¿Quién puede* polemēsai *contra ella?*» (*Apocalipsis* 13:4). Y el jinete del caballo blanco «*juzga y* polemei» con **tsədāqāh** (*Apocalipsis* 19:11).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo tomó 34 de las 41 veces para (*lāḥam* / לָחַם | *polemeō* / πολεμέω), combatir. Frente al mar, [[Mosheh|Moshèh]] usa este verbo hebreo: «**YHWH** *combatirá por ustedes*» (*Éxodo* 14:14).
 

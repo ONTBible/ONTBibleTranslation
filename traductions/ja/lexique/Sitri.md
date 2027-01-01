@@ -13,15 +13,15 @@
 
 ## 三番目の兄弟
 
-Sithřī（スィㇲ゚リー）の名が挙がるのは一度だけ、兄弟たちとともにです。「[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）*の子は、[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]（エㇽ゚ツァーファーン）、Sithřī*（スィㇲ゚リー）」（*出エジプト記* 6:22）。父は[[Mosheh|Moshèh]]（モシェ）のおじです。
+Sithřī（スィㇲ゚リー）の名が挙がるのは一度だけ、兄弟たちとともにです。「[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）*の子は、[[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]（エㇽ゚ツァーファーン）、Sithřī*（スィㇲ゚リー）」（*出エジプト記* 6:22）。父は[[Mosheh|Moshèh]]（モシェ）のおじです。
 
-上の二人は荒れ野でまた現れ、[[ʾAharon|ʾAhăřon]]（アハ˘ロン）の息子たちのなきがらを運び出します。物語はSithřī（スィㇲ゚リー）のことを語りません。のちに*歴代誌*が[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）の息子を挙げるときには、別の二人の名があって、彼の名はありません（*歴代誌上* 23:20）。
+上の二人は荒れ野でまた現れ、[[ʾAharon|ʾAhăřon]]（アハ˘ロン）の息子たちのなきがらを運び出します。物語はSithřī（スィㇲ゚リー）のことを語りません。のちに*歴代誌*が[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）の息子を挙げるときには、別の二人の名があって、彼の名はありません（*歴代誌上* 23:20）。
 
 ## あわせて読む
 
-家：父[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）。
+家：父[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）。
 
-兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）、[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]（イィッシッヤー）。
+兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）、[[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]]（イィッシッヤー）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@ Sithřī（スィㇲ゚リー）の名が挙がるのは一度だけ、兄弟た
 ## Source
 
 5644 · סִתְרִי
+
+Nature : personne

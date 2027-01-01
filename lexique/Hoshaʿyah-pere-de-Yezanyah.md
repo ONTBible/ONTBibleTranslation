@@ -1,4 +1,4 @@
-# Hōshaʿyāh, père de Yəzanyāh
+# HōshaʿYāh, père de YəzanYāh
 
 ## Prononciation
 
@@ -10,23 +10,23 @@
 
 ## Le **Shém**
 
-(*Hōshaʿyāh* / הוֹשַׁעְיָה) veut dire « Yāh a sauvé ». *Yāh* est une forme courte de **YHWH**.
+(*HōshaʿYāh* / הוֹשַׁעְיָה) veut dire « Yāh a sauvé ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un fils, ou deux ?
 
-Le gouverneur de [[Yehudah|Yəhūdāh]] vient d'être assassiné. Les chefs et le peuple vont demander à [[Yirmeyahu|Yiřməyāhū]] s'il faut partir. [[Yezanyah|Yəzanyāh]], « *fils de Hōshaʿyāh* », est l'un des deux chefs que l'on nomme (*Jérémie* 42:1).
+Le gouverneur de [[Yehudah|Yəhūdāh]] vient d'être assassiné. Les chefs et le peuple vont demander à [[Yirmeyahu|YiřməYāhū]] s'il faut partir. [[Yezanyah|YəzanYāh]], « *fils de HōshaʿYāh* », est l'un des deux chefs que l'on nomme (*Jérémie* 42:1).
 
-La réponse ne plaît pas. Celui qui accuse alors [[Yirmeyahu|Yiřməyāhū]] de mentir est « [[ʿAzaryah-fils-de-Hoshaʿyah|ʿĂzařyāh]] *fils de Hōshaʿyāh* » (*Jérémie* 43:2). Est-ce le même homme, avec un autre nom, ou un frère ? Le texte ne tranche pas. Il ne raconte rien de Hōshaʿyāh lui-même.
+La réponse ne plaît pas. Celui qui accuse alors [[Yirmeyahu|YiřməYāhū]] de mentir est « [[ʿAzaryah-fils-de-Hoshaʿyah|ʿĂzařYāh]] *fils de HōshaʿYāh* » (*Jérémie* 43:2). Est-ce le même homme, avec un autre nom, ou un frère ? Le texte ne tranche pas. Il ne raconte rien de HōshaʿYāh lui-même.
 
 ## Voir aussi
 
-Son fils : [[Yezanyah|Yəzanyāh]].
+Son fils : [[Yezanyah|YəzanYāh]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Hoshaʿyah-chef-à-la-fête-du-mur|Hōshaʿyāh, chef à la fête du mur]]
+- [[Hoshaʿyah-chef-à-la-fête-du-mur|HōshaʿYāh, chef à la fête du mur]]
 
 ## D'où nous le savons
 
@@ -39,3 +39,5 @@ Une autre personne le porte.
 — · הוֹשַׁעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 1955 est le leur à toutes.
+
+Nature : personne

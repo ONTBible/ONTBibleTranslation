@@ -27,3 +27,5 @@ Algunas personas, sin embargo, se unen a él. El texto nombra a dos: [[Dionusios
 G1152 · Δάμαρις
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Δάμαρις.
+
+Nature : personne

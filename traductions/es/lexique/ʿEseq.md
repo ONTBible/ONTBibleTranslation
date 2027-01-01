@@ -33,3 +33,5 @@ El segundo pozo: [[Sitnah|Sitnāh]]. El tercero, sin disputa: [[Reḥovot|Řə�
 ## Source
 
 6230 · עֵשֶׂק
+
+Nature : lieu

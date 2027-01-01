@@ -66,3 +66,5 @@ G4613 · Σίμων
 G2469 · Ἰσκαριώτης
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

@@ -37,3 +37,5 @@ Der Hafen davor: [[Mura]]. Das Kap danach: [[Salmone|Salmōnē]].
 ## Source
 
 G2834 · Κνίδος
+
+Nature : lieu

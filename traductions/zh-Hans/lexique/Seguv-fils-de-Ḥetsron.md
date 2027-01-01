@@ -22,7 +22,7 @@
 
 家人：父亲 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）。
 
-兄弟：[[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆）、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）、[[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）和 [[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔）。
+兄弟：[[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆）、[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）、[[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）和 [[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔）。
 
 儿子：[[Yaʾir-fils-de-Seguv|Yāʾīř]]（雅¯以¯尔）。
 
@@ -30,7 +30,7 @@
 
 另有一个人也叫这个名字。
 
-- [[Seguv-fils-de-Ḥiʾel|Səgūv（瑟古¯弗），Ḥīʾél（希¯埃勒）的儿子]]
+- [[Seguv-fils-de-Ḥiʾel|Səgūv（瑟古¯弗），ḤīʾÉl（希¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@
 — · שְׂגוּב
 
 叫这个名字的不止一个人；编号 7687 是他们共用的。
+
+Nature : personne

@@ -59,3 +59,5 @@ Deux autres personnes le portent.
 ## Source
 
 7614 · שְׁבָא
+
+Nature : personne · peuple · lieu

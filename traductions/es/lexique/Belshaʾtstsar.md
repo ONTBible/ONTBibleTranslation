@@ -23,7 +23,7 @@ Bélshaʾtstsař es **mèlèkh**, rey, en [[Bavel|Bāvèl]]. Da un gran banquete
 
 Aparecen entonces los dedos de una mano de hombre, y escriben en el yeso de la pared, frente a la lámpara. El rey palidece. Sus rodillas chocan una contra otra. Ninguno de sus sabios sabe leer las palabras.
 
-Hacen venir a [[Daniyyeʾl|Dāniyyéʾl]]. Él lee: contado, pesado, dividido. Los días del reinado están contados. El rey ha sido pesado en la balanza, y es demasiado ligero. Su reino está dividido (*Daniel* 5:25-28). Bélshaʾtstsař cumple su promesa: viste a [[Daniyyeʾl|Dāniyyéʾl]] de púrpura y le pone un collar de oro. ==Lo matan esa misma noche== (*Daniel* 5:29-30).
+Hacen venir a [[Daniyyeʾl|DāniyyÉʾl]]. Él lee: contado, pesado, dividido. Los días del reinado están contados. El rey ha sido pesado en la balanza, y es demasiado ligero. Su reino está dividido (*Daniel* 5:25-28). Bélshaʾtstsař cumple su promesa: viste a [[Daniyyeʾl|DāniyyÉʾl]] de púrpura y le pone un collar de oro. ==Lo matan esa misma noche== (*Daniel* 5:29-30).
 
 ## ¿De quién es hijo?
 
@@ -42,3 +42,5 @@ Su casa: [[Nevukhadnettsar|Nəvūkhadnètstsař]], su padre.
 ## Source
 
 1112 · בֵּלְשַׁאצַּר
+
+Nature : personne

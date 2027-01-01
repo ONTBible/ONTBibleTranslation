@@ -47,3 +47,5 @@ Mōtsāʾ（摩¯察¯′）属于 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌
 — · מוֹצָא
 
 叫这个名字的不止一个人；编号 4162 是他们共用的。
+
+Nature : personne

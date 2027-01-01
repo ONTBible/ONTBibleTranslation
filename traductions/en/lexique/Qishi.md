@@ -13,7 +13,7 @@
 
 ## Two ways of writing the same man
 
-The singer [[Yedutun|ʾÉthān]] is introduced twice with his father's name. The first time, he is “*son of Qīshī*” (*1 Chronicles* 6:29 (6:44)). The second, “*son of Qūshāyāhū*” (*1 Chronicles* 15:17).
+The singer [[Yedutun|ʾÉthān]] is introduced twice with his father's name. The first time, he is “*son of Qīshī*” (*1 Chronicles* 6:29 (6:44)). The second, “*son of QūshāYāhū*” (*1 Chronicles* 15:17).
 
 It is the same father. The long form ends with *Yāhū*, a form of **YHWH**; the short form has lost it. The family descends from [[Merari|Məřāřī]], third son of [[Lewi-fils-de-Yaʿaqov|Léwī]]. On the day the ark of **YHWH** enters [[Yerushalayim|Yəřūshālayim]], Qīshī's son strikes the bronze cymbals with [[Heman-le-chanteur|Hémān]] and [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chronicles* 15:19).
 
@@ -32,3 +32,5 @@ Children: [[Yedutun|Yədūthūn]] and [[ʾEtan-fils-de-Qishi|ʾÉthān]].
 ## Source
 
 7029 · קִישִׁי
+
+Nature : personne

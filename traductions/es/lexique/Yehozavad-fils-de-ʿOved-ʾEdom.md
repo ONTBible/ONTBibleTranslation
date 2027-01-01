@@ -21,7 +21,7 @@ Un día, [[Dawid|Dāwid]] tuvo miedo de guardar cerca de él el arca, el cofre s
 
 Su casa: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], su padre.
 
-Sus hermanos: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] y [[Peʿulletay|Pəʿulləthay]].
+Sus hermanos: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] y [[Peʿulletay|Pəʿulləthay]].
 
 ## El mismo nombre
 
@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · יְהוֹזָבָד
 
 Varias personas llevan este nombre; el número 3075 es el de todas ellas.
+
+Nature : personne

@@ -22,7 +22,7 @@ Their wealth walks on four legs. To King [[Yehoshafat|Yəhōshāfāt]] they brin
 
 Under [[Yoram-fils-de-Yehoshafat|Yəhōřām]], the son of [[Yehoshafat|Yəhōshāfāt]], everything changes. They go up into [[Yehudah|Yəhūdāh]] with the [[Pelishtim|Pəlishtīm]] and empty the king's house. They carry off his wives and his sons, except the youngest (*2 Chronicles* 21:16-17).
 
-When [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] raises the walls of [[Yerushalayim|Yəřūshālayim]] again, one of them, [[Geshem|Gèshèm]], mocks him along with [[Sanvallat|Sanvallat]] and [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] (*Nehemiah* 2:19). The walls rise, and so does the anger (*Nehemiah* 4:1 (4:7)).
+When [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] raises the walls of [[Yerushalayim|Yəřūshālayim]] again, one of them, [[Geshem|Gèshèm]], mocks him along with [[Sanvallat|Sanvallat]] and [[Toviyyah-l-ʿAmmoni|TōviYYāh]] (*Nehemiah* 2:19). The walls rise, and so does the anger (*Nehemiah* 4:1 (4:7)).
 
 ## In Greek
 
@@ -47,3 +47,5 @@ The man who is named: [[Geshem|Gèshèm]]. The king of the rams: [[Yehoshafat|Y�
 
 6163 · עַרְבִי
 G688 · Ἀραβία
+
+Nature : peuple

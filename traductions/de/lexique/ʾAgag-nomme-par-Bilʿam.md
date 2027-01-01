@@ -12,7 +12,7 @@
 
 ## In einem Gedicht
 
-Oben von einem Berg aus schaut [[Bilʿam|Bilʿām]] auf die Zelte von [[Yisraʾel|Yisřāʾél]]. Er kündigt diesem Volk eine große Zukunft an: „*Sein **mèlèkh** wird höher steigen als ʾĂgāg*“ (*Numeri* 24:7). ʾĂgāg musste also ein Name sein, den man fürchtete.
+Oben von einem Berg aus schaut [[Bilʿam|Bilʿām]] auf die Zelte von [[Yisraʾel|YisřāʾÉl]]. Er kündigt diesem Volk eine große Zukunft an: „*Sein **mèlèkh** wird höher steigen als ʾĂgāg*“ (*Numeri* 24:7). ʾĂgāg musste also ein Name sein, den man fürchtete.
 
 Viel später nimmt [[Shaʾul-fils-de-Qish|Shāʾūl]] einen [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] gefangen, **mèlèkh** von [[ʿAmaleq|ʿĂmāléq]] (*1. Samuel* 15:8). Spricht [[Bilʿam|Bilʿām]] schon von ihm oder von einem anderen vor ihm? Der Text sagt es nicht.
 
@@ -33,3 +33,5 @@ Eine weitere Person trägt ihn.
 — · אֲגָג
 
 Mehrere Personen tragen diesen Namen; die Nummer 90 gehört ihnen allen.
+
+Nature : personne

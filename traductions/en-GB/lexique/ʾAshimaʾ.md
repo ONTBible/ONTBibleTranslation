@@ -33,3 +33,5 @@ The people: those of [[Ḥamat|Ḥămāth]]. The other gods who came with the di
 ## Source
 
 807 · אֲשִׁימָא
+
+Nature : dieu

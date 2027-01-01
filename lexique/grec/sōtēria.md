@@ -15,9 +15,9 @@ Le navire est dans la tempête. Depuis quatorze jours, on attend sans manger. [[
 
 ### Une victoire, en hébreu
 
-La Septante, la traduction grecque de la Bible hébraïque, met ce mot sur plusieurs noms d'une même famille : (*yəshūʿāh* / יְשׁוּעָה | *sōtēria* / σωτηρία) 36 fois sur 89 emplois comparés, *təshūʿāh* 27 fois, *yéshaʿ* 12 fois. Ces mots se disent aussi d'une bataille. Le peuple défend [[Yehonatan|Yəhōnāthān]] devant son père : c'est lui « *qui a fait cette grande* yəshūʿāh *en* [[Yisraʾel|Yisřāʾél]] » (*1 Samuel* 14:45).
+La Septante, la traduction grecque de la Bible hébraïque, met ce mot sur plusieurs noms d'une même famille : (*yəshūʿāh* / יְשׁוּעָה | *sōtēria* / σωτηρία) 36 fois sur 89 emplois comparés, *təshūʿāh* 27 fois, *yéshaʿ* 12 fois. Ces mots se disent aussi d'une bataille. Le peuple défend [[Yehonatan|Yəhōnāthān]] devant son père : c'est lui « *qui a fait cette grande* yəshūʿāh *en* [[Yisraʾel|YisřāʾÉl]] » (*1 Samuel* 14:45).
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] parle encore ainsi, après la naissance de son fils, d'une « sōtēria *loin de nos ennemis et de la main de tous ceux qui nous haïssent* » (*Luc* 1:71).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] parle encore ainsi, après la naissance de son fils, d'une « sōtēria *loin de nos ennemis et de la main de tous ceux qui nous haïssent* » (*Luc* 1:71).
 
 ### Ce que « salut » fait oublier
 

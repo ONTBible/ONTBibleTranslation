@@ -1,4 +1,4 @@
-# Dəlāyāhū, kohén del vigesimotercer turno
+# DəlāYāhū, kohén del vigesimotercer turno
 
 ## Pronunciación
 
@@ -10,17 +10,17 @@
 
 ## El **Shém**
 
-(*Dəlāyāhū* / דְּלָיָהוּ) significa «Yāhū ha sacado agua», como se sube un cubo del pozo. Yāhū es una forma corta de **YHWH**.
+(*DəlāYāhū* / דְּלָיָהוּ) significa «Yāhū ha sacado agua», como se sube un cubo del pozo. Yāhū es una forma corta de **YHWH**.
 
 ## El penúltimo
 
-Solo quedan dos nombres cuando sale el de Dəlāyāhū. Tendrá el turno vigésimo tercero de servicio de los **kohănīm**, y [[Maʿazyahu|Maʿazyāhū]] el último (*1 Crónicas* 24:18). El verbo escondido en su nombre es el de las hijas de [[Midyan|Midyān]]. Ellas cuentan que un desconocido sacó agua para ellas y para sus animales (*Éxodo* 2:19). El desconocido era [[Mosheh|Moshèh]].
+Solo quedan dos nombres cuando sale el de DəlāYāhū. Tendrá el turno vigésimo tercero de servicio de los **kohănīm**, y [[Maʿazyahu|MaʿazYāhū]] el último (*1 Crónicas* 24:18). El verbo escondido en su nombre es el de las hijas de [[Midyan|Midyān]]. Ellas cuentan que un desconocido sacó agua para ellas y para sus animales (*Éxodo* 2:19). El desconocido era [[Mosheh|Moshèh]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū, hijo de Shəmaʿyāhū]]
+- [[Delayahu-fils-de-Shemaʿyahu|DəlāYāhū, hijo de ShəmaʿYāhū]]
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Otra persona lo lleva.
 — · דְּלָיָהוּ
 
 Varias personas llevan este nombre; el número 1806 es el de todas ellas.
+
+Nature : personne

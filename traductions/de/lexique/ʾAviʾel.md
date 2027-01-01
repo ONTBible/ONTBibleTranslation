@@ -1,4 +1,4 @@
-# ʾĂvīʾél
+# ʾĂvīʾÉl
 
 ## Aussprache
 
@@ -9,19 +9,19 @@
 
 ## Der **Shém**
 
-(*ʾĂvīʾél* / אֲבִיאֵל). Der Name bedeutet „**ʾÉl** ist mein Vater“: Gott ist mein Vater.
+(*ʾĂvīʾÉl* / אֲבִיאֵל). Der Name bedeutet „**ʾÉl** ist mein Vater“: Gott ist mein Vater.
 
 ## Der Großvater des ersten Königs
 
-ʾĂvīʾél ist aus dem Stamm [[Binyamin|Binyāmin]]. Sein Sohn [[Qish|Qīsh]] verliert eines Tages seine Eselinnen und schickt den eigenen Sohn los, um sie zu suchen. Dieser Junge, einen Kopf größer als alle anderen, ist [[Shaʾul-fils-de-Qish|Shāʾūl]], der künftige **mèlèkh** (*1. Samuel* 9:1-3).
+ʾĂvīʾÉl ist aus dem Stamm [[Binyamin|Binyāmin]]. Sein Sohn [[Qish|Qīsh]] verliert eines Tages seine Eselinnen und schickt den eigenen Sohn los, um sie zu suchen. Dieser Junge, einen Kopf größer als alle anderen, ist [[Shaʾul-fils-de-Qish|Shāʾūl]], der künftige **mèlèkh** (*1. Samuel* 9:1-3).
 
-Ein zweiter Vers nennt ʾĂvīʾél, als es um den Befehlshaber des Heeres geht. [[Ner-fils-de-ʾAviʾel|Néř]], der Vater von [[ʾAvner|ʾAvnéř]], ist ebenfalls sein Sohn (*1. Samuel* 14:51). Der **mèlèkh** und der Befehlshaber seiner Soldaten wären demnach Vettern.
+Ein zweiter Vers nennt ʾĂvīʾÉl, als es um den Befehlshaber des Heeres geht. [[Ner-fils-de-ʾAviʾel|Néř]], der Vater von [[ʾAvner|ʾAvnéř]], ist ebenfalls sein Sohn (*1. Samuel* 14:51). Der **mèlèkh** und der Befehlshaber seiner Soldaten wären demnach Vettern.
 
 ## Die Listen stimmen nicht überein
 
 Die *Chronik* sagt etwas anderes: „[[Ner-fils-de-ʾAviʾel|Néř]] *zeugte [[Qish|Qīsh]], und [[Qish|Qīsh]] zeugte [[Shaʾul-fils-de-Qish|Shāʾūl]]*“ (*1. Chronik* 8:33; 9:39). Dann wäre [[Ner-fils-de-ʾAviʾel|Néř]] der Vater von [[Qish|Qīsh]], nicht sein Bruder. Vielleicht gab es zwei [[Ner-fils-de-ʾAviʾel|Néř]] in der Familie, oder ein Name ist in einer Liste ausgefallen. Die Texte sagen es nicht.
 
-Darüber setzen diese Listen einen Mann aus [[Givʿon|Givʿōn]], [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]], den Mann von [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1. Chronik* 9:35). Manche meinen, dass das ein anderer Name für ʾĂvīʾél ist. Es ist nur eine Vermutung: Kein Vers behauptet es.
+Darüber setzen diese Listen einen Mann aus [[Givʿon|Givʿōn]], [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]], den Mann von [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1. Chronik* 9:35). Manche meinen, dass das ein anderer Name für ʾĂvīʾÉl ist. Es ist nur eine Vermutung: Kein Vers behauptet es.
 
 ## Siehe auch
 
@@ -40,3 +40,5 @@ Die Kinder: [[Qish|Qīsh]] und [[Ner-fils-de-ʾAviʾel|Néř]].
 ## Source
 
 22 · אֲבִיאֵל
+
+Nature : personne

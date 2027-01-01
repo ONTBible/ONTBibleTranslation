@@ -27,3 +27,5 @@ Ausnahmsweise sind sich die beiden Listen der starken Männer von [[Dawid|Dāwid
 ## Source
 
 2695 · חֶצְרוֹ
+
+Nature : personne

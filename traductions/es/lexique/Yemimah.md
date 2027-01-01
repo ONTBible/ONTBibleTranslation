@@ -31,3 +31,5 @@ Sus hermanas: [[Qetsiʿah|Qətsīʿāh]] y [[Qeren-Happukh|Qèřèn Happūkh]].
 ## Source
 
 3224 · יְמִימָה
+
+Nature : personne

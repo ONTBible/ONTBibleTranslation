@@ -20,7 +20,7 @@
 
 家人：父亲 [[ʿUllaʾ|ʿUllāʾ]]（伍勒拉¯′），也许是 [[Shuʿal|Shūʿāl]]（舒¯亚¯勒）。
 
-兄弟：[[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]]（阿¯喇合）和 [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]]（海恩尼¯埃勒）。
+兄弟：[[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]]（阿¯喇合）和 [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]]（海恩尼¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -31,3 +31,5 @@
 ## Source
 
 7525 · רִצְיָא
+
+Nature : personne

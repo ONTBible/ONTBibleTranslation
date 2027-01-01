@@ -27,3 +27,5 @@ Weiter hinten kehrt dieselbe Wendung wieder. [[Mordekhai|Mořdŏkhay]] lässt Br
 ## Source
 
 1912 · הֹדּוּ
+
+Nature : lieu

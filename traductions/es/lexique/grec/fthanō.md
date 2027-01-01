@@ -12,7 +12,7 @@ Dos personas van al mismo lugar, y una llega antes que la otra. El verbo (*fthan
 
 El Nuevo Testamento tiene los dos sentidos. [[Shaʾul-de-Tarsos|Shāʾūl]] tranquiliza a los tesalonicenses acerca de sus muertos: «*nosotros los vivos, los que quedemos hasta la venida del Señor, no* fthasōmen *a los que se durmieron*» (*1 Tesalonicenses* 4:15).
 
-En otros lugares, se trata de alcanzar. [[Yisraʾel|Yisřāʾél]] perseguía una *Tōřāh* de **tsədāqāh**, y «*no llegó hasta la* Tōřāh» (*Romanos* 9:31). [[Shaʾul-de-Tarsos|Shāʾūl]], en cambio, llegó hasta los corintios con la buena noticia (*2 Corintios* 10:14).
+En otros lugares, se trata de alcanzar. [[Yisraʾel|YisřāʾÉl]] perseguía una *Tōřāh* de **tsədāqāh**, y «*no llegó hasta la* Tōřāh» (*Romanos* 9:31). [[Shaʾul-de-Tarsos|Shāʾūl]], en cambio, llegó hasta los corintios con la buena noticia (*2 Corintios* 10:14).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo emplea para el reinado. «*Si por la* **Řūaḥ** de **ʾĔlohīm** *expulso yo a los* daimonia, *entonces el reinado* de **ʾĔlohīm** efthasen *sobre ustedes*» (*Mateo* 12:28). El verbo está en pasado: ya llegó.
 

@@ -11,7 +11,7 @@
 
 El nombre de un cargo se distingue del hombre que lo lleva. El hombre es el *hiereus*, el **kohén**. Su cargo, con sus derechos y sus turnos de servicio, es la (*hierateia* / ἱερατεία).
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] está de servicio en el Templo. «*Según la costumbre de la* hierateias, *le tocó en suerte entrar en el santuario del Señor y quemar allí el incienso*» (*Lucas* 1:9). No elige su tarea: se echa a suertes.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] está de servicio en el Templo. «*Según la costumbre de la* hierateias, *le tocó en suerte entrar en el santuario del Señor y quemar allí el incienso*» (*Lucas* 1:9). No elige su tarea: se echa a suertes.
 
 La carta a los hebreos recuerda otro lado del cargo: «*aquellos de los hijos de* [[Lewi-fils-de-Yaʿaqov|Léwī]] *que reciben la* hierateian *tienen orden de cobrarle el diezmo al pueblo, según la* Tōřāh» (*Hebreos* 7:5). Se recibe, y se nace en la familia que la recibe.
 

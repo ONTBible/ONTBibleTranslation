@@ -35,3 +35,5 @@ Die vier anderen Länder des Briefes: [[Pontos]], [[Galatia]], [[Asia]], [[Bithu
 ## Source
 
 G2587 · Καππαδοκία
+
+Nature : lieu

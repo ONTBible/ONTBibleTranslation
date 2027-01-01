@@ -23,7 +23,7 @@ Die Söhne von ʿAqqūv sind Diener des Tempels, bei der Rückkehr aus [[Bavel|B
 Drei weitere Personen tragen ihn.
 
 - [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv, Oberhaupt einer Familie von Torhütern]]
-- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, Sohn von ʾÈlyōʿénay]]
+- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, Sohn von ʾÈlYōʿénay]]
 - [[ʿAqquv-qui-explique-la-torah|ʿAqqūv, der die tōřāh erklärt]]
 
 ## Woher wir das wissen
@@ -38,3 +38,5 @@ Drei weitere Personen tragen ihn.
 — · עַקּוּב
 
 Mehrere Personen tragen diesen Namen; die Nummer 6126 gehört ihnen allen.
+
+Nature : personne

@@ -14,9 +14,9 @@
 
 ## Ləwiyyim（レ゚˘ウィッイィㇺ）の十二番目
 
-Zakkūř（ザックーㇽ）は民の誓約に印を押します。[[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]（シェーレーヴェ˘ヤー）の前に名があります（*ネヘミヤ記* 10:13 (10:12)）。
+Zakkūř（ザックーㇽ）は民の誓約に印を押します。[[Shereveyah-Lewi-qui-scelle-l-engagement|ShéřévəYāh]]（シェーレーヴェ˘ヤー）の前に名があります（*ネヘミヤ記* 10:13 (10:12)）。
 
-別の[[Zakkur-fils-de-Mattanyah|Zakkūř]]（ザックーㇽ）は、[[Ḥanan-fils-de-Zakkur|Ḥānān]]（ʿハーナーン）の父です。[[Ḥanan-fils-de-Zakkur|Ḥānān]]（ʿハーナーン）は信頼できる人で、[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）が、穀物とぶどう酒と油を[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の間で分ける務めを任せます（*ネヘミヤ記* 13:13）。二人の[[Zakkur-fils-de-Mattanyah|Zakkūř]]（ザックーㇽ）は、だいたい同じ時代に生きていました。本文は二人を結びつけていませんし、この名はよくある名でした。三人目の[[Zakkur-fils-de-Mattanyah|Zakkūř]]（ザックーㇽ）は、城壁の一部を建て直しています（*ネヘミヤ記* 3:2）。
+別の[[Zakkur-fils-de-Mattanyah|Zakkūř]]（ザックーㇽ）は、[[Ḥanan-fils-de-Zakkur|Ḥānān]]（ʿハーナーン）の父です。[[Ḥanan-fils-de-Zakkur|Ḥānān]]（ʿハーナーン）は信頼できる人で、[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）が、穀物とぶどう酒と油を[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の間で分ける務めを任せます（*ネヘミヤ記* 13:13）。二人の[[Zakkur-fils-de-Mattanyah|Zakkūř]]（ザックーㇽ）は、だいたい同じ時代に生きていました。本文は二人を結びつけていませんし、この名はよくある名でした。三人目の[[Zakkur-fils-de-Mattanyah|Zakkūř]]（ザックーㇽ）は、城壁の一部を建て直しています（*ネヘミヤ記* 3:2）。
 
 ## 同じ名の人
 
@@ -25,9 +25,9 @@ Zakkūř（ザックーㇽ）は民の誓約に印を押します。[[Shereveyah
 - [[Zakkur-de-la-famille-de-Bigway|Zakkūř（ザックーㇽ）、Bigway（ビㇰ゙ワィ）の一族の人]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř（ザックーㇽ）、ʾImřī（イㇺリー）の息子]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř（ザックーㇽ）、ʾĀsāf（アーサーㇷ）の息子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř（ザックーㇽ）、Mattanyāh（マッタンヤー）の息子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（ザックーㇽ）、Yaʿăziyyāhū（ヤʿア˘ズィッヤーフー）の息子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（ザックーㇽ）、Ḥammūʾél（ʿハㇺムーエーㇽ゚）の息子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（ザックーㇽ）、MattanYāh（マッタンヤー）の息子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（ザックーㇽ）、YaʿăziYYāhū（ヤʿア˘ズィッヤーフー）の息子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（ザックーㇽ）、ḤammūʾÉl（ʿハㇺムーエーㇽ゚）の息子]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř（ザックーㇽ）、Shammūaʿ（シャㇺムーァʿ）の父]]
 
 ## どうして分かるのか
@@ -42,3 +42,5 @@ Zakkūř（ザックーㇽ）は民の誓約に印を押します。[[Shereveyah
 — · זַכּוּר
 
 この名を持つ人は何人もいます。2139番は、その全員に共通の番号です。
+
+Nature : personne

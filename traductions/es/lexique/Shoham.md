@@ -14,11 +14,11 @@
 
 ## Un hombre de Léwī con nombre de piedra
 
-Dos piedras de *shoham* estaban fijadas en los hombros del gran **kohén**. En ellas se habían grabado los nombres de los doce hijos de [[Yisraʾel|Yisřāʾél]] (*Éxodo* 28:9-12). Que un hombre de [[Lewi|Léwī]] se llame Shoham no es, pues, un nombre cualquiera: la piedra pertenece al mundo del santuario. Él es de la familia de [[Merari|Məřāřī]], en la casa de [[Yaʿaziyyahu|Yaʿăziyyāhū]] (*1 Crónicas* 24:27). Está inscrito para el sorteo del servicio. La Biblia no dice más.
+Dos piedras de *shoham* estaban fijadas en los hombros del gran **kohén**. En ellas se habían grabado los nombres de los doce hijos de [[Yisraʾel|YisřāʾÉl]] (*Éxodo* 28:9-12). Que un hombre de [[Lewi|Léwī]] se llame Shoham no es, pues, un nombre cualquiera: la piedra pertenece al mundo del santuario. Él es de la familia de [[Merari|Məřāřī]], en la casa de [[Yaʿaziyyahu|YaʿăziYYāhū]] (*1 Crónicas* 24:27). Está inscrito para el sorteo del servicio. La Biblia no dice más.
 
 ## Ver también
 
-Su casa: [[Yaʿaziyyahu|Yaʿăziyyāhū]], su padre.
+Su casa: [[Yaʿaziyyahu|YaʿăziYYāhū]], su padre.
 
 Sus hermanos: [[Beno|Bənō]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] y [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]].
 
@@ -31,3 +31,5 @@ Sus hermanos: [[Beno|Bənō]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] y [[ʿIv
 ## Source
 
 7719 · שֹׁהַם
+
+Nature : personne

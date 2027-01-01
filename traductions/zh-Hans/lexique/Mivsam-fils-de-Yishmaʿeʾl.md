@@ -1,4 +1,4 @@
-# Mivsām（米弗萨¯姆），Yishmāʿéʾl（易什玛¯蔼′勒）的儿子
+# Mivsām（米弗萨¯姆），YishmāʿÉʾl（易什玛¯蔼′勒）的儿子
 
 ## 读音
 
@@ -13,15 +13,15 @@
 
 ## 又一起出现的两个名字
 
-Mivsām（米弗萨¯姆）是 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）的第四个儿子（*创世记* 25:13）。第五个在下一节，是 [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（米什玛¯鄂）。
+Mivsām（米弗萨¯姆）是 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）的第四个儿子（*创世记* 25:13）。第五个在下一节，是 [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（米什玛¯鄂）。
 
 很久以后，在 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派里，也有一个人叫 [[Mivsam-fils-de-Shallum|Mivsām]]（米弗萨¯姆），他的儿子叫 [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（米什玛¯鄂；*历代志上* 4:25）。同样的两个名字，并排出现在两个不同的民族里。两家之间有没有关系，文本没有说。
 
 ## 另见
 
-家人：父亲 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）。
+家人：父亲 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）。
 
-兄弟姐妹：[[Nevayot|Nəvāyōth]]（讷瓦¯约¯思）、[[Qedar|Qédāř]]（楷达¯尔）、[[ʾAdbeʾel|ʾAdbəʾél]]（阿德伯埃勒）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（米什玛¯鄂）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（杜¯玛¯°）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（玛斯萨¯′）、[[Ḥadad|Ḥădad]]（海˘达德）、[[Temaʾ|Témāʾ]]（泰玛¯′）、[[Yetur|Yətūř]]（耶图¯尔）、[[Nafish|Nāfīsh]]（纳¯菲¯什）、[[Qedmah|Qédmāh]]（楷德玛¯°）和 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（玛海˘拉思）。
+兄弟姐妹：[[Nevayot|Nəvāyōth]]（讷瓦¯约¯思）、[[Qedar|Qédāř]]（楷达¯尔）、[[ʾAdbeʾel|ʾAdbəʾÉl]]（阿德伯埃勒）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（米什玛¯鄂）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（杜¯玛¯°）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（玛斯萨¯′）、[[Ḥadad|Ḥădad]]（海˘达德）、[[Temaʾ|Témāʾ]]（泰玛¯′）、[[Yetur|Yətūř]]（耶图¯尔）、[[Nafish|Nāfīsh]]（纳¯菲¯什）、[[Qedmah|Qédmāh]]（楷德玛¯°）和 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（玛海˘拉思）。
 
 ## 同名的人
 
@@ -41,3 +41,5 @@ Mivsām（米弗萨¯姆）是 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼�
 — · מִבְשָׂם
 
 叫这个名字的不止一个人；编号 4017 是他们共用的。
+
+Nature : personne

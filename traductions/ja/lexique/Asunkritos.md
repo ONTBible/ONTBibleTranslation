@@ -28,3 +28,5 @@ Asunkritos（アスンㇰリトㇲ′）は、[[Shaʾul-de-Tarsos|Shāʾūl]]（
 G799 · Ἀσύγκριτος
 
 この名は、新約聖書のギリシア語からしか伝わっていません：Ἀσύγκριτος。
+
+Nature : personne

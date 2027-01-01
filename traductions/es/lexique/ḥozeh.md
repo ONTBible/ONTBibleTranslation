@@ -20,7 +20,7 @@ También puede servir para elegir a alguien con cuidado. [[Yitro|Yithřō]] le d
 
 ## Tres palabras en un versículo
 
-Al final de la vida de [[Dawid|Dāwid]], el cronista dice de dónde ha sacado lo que cuenta, y a cada cual le da su título: «*las palabras de [[Shemuʾel|Shəmūʾél]] el **řoʾèh**, las palabras de [[Natan-le-naviʾ|Nāthān]] el **nāvīʾ**, las palabras de [[Gad-le-naviʾ|Gād]] el **ḥozèh***» (*1 Crónicas* 29:29).
+Al final de la vida de [[Dawid|Dāwid]], el cronista dice de dónde ha sacado lo que cuenta, y a cada cual le da su título: «*las palabras de [[Shemuʾel|ShəmūʾÉl]] el **řoʾèh**, las palabras de [[Natan-le-naviʾ|Nāthān]] el **nāvīʾ**, las palabras de [[Gad-le-naviʾ|Gād]] el **ḥozèh***» (*1 Crónicas* 29:29).
 
 Ahí están las tres, una al lado de otra. La Reina-Valera solo tiene dos palabras para ellas: Samuel es «vidente», Natán es «profeta», y Gad, otra vez «vidente». El que la lee no puede saber que en hebreo había una tercera.
 
@@ -33,7 +33,7 @@ El texto no lo dice, y se discute.
 - ==Quizá nada.== *Isaías* 30:10 los pone juntos, como a dos vecinos: «*a los* řoʾīm *les dicen: no vean; y a los* ḥozīm *les dicen: no contemplen para nosotros cosas rectas*». Los diccionarios modernos los tienen por sinónimos.
 - ==Quizá la mirada.== Malbim, en el siglo XIX, parte de los dos verbos. *Ḥāzāh* se dice de lo que se ve con los ojos de dentro, y el **ḥozèh** contempla lo que **YHWH** muestra. El **řoʾèh**, en cambio, ve con sus ojos de carne lo que pasa entre la gente.
 
-Muchos versículos le dan la razón a Malbim. De *ḥāzāh* sale *ḥāzōn*, la visión, la primera palabra del libro de [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaías* 1:1). Y [[Bilʿam|Bilʿām]] contempla «*caído, con los ojos descubiertos*» (*Números* 24:4). Al **řoʾèh**, en cambio, van a preguntarle dónde están unas asnas que se perdieron (*1 Samuel* 9:6-11).
+Muchos versículos le dan la razón a Malbim. De *ḥāzāh* sale *ḥāzōn*, la visión, la primera palabra del libro de [[Yeshaʿyahu|YəshaʿYāhū]] (*Isaías* 1:1). Y [[Bilʿam|Bilʿām]] contempla «*caído, con los ojos descubiertos*» (*Números* 24:4). Al **řoʾèh**, en cambio, van a preguntarle dónde están unas asnas que se perdieron (*1 Samuel* 9:6-11).
 
 Aun así, ninguno está por encima del otro. Sería ==una mirada de otra profundidad==, no de otro rango.
 

@@ -31,3 +31,5 @@ Ein Dorf Kāvūl liegt an der Grenze des Stammes [[ʾAsher-fils-de-Yisraʾel|ʾ�
 ## Source
 
 3521 · כָּבוּל
+
+Nature : lieu

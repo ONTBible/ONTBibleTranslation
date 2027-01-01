@@ -1,4 +1,4 @@
-# Mīshāʾél, standing to the left of ʿÈzřāʾ
+# MīshāʾÉl, standing to the left of ʿÈzřāʾ
 
 ## Pronunciation
 
@@ -9,20 +9,20 @@
 
 ## The **Shém**
 
-(*Mīshāʾél* / מִישָׁאֵל) is a question: “Who is what God is?” **ʾÉl**, at the end, is the name of God in the singular.
+(*MīshāʾÉl* / מִישָׁאֵל) is a question: “Who is what God is?” **ʾÉl**, at the end, is the name of God in the singular.
 
 ## Before the feast meal
 
-Mīshāʾél is the second of the seven men standing on the left of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemiah* 8:4).
+MīshāʾÉl is the second of the seven men standing on the left of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemiah* 8:4).
 
-When the reading is over, the people are sent home, and the instruction is a joyful one: “*eat rich food, drink sweet drinks*”, and send some to those who have nothing ready (*Nehemiah* 8:10). In [[Bavel|Bāvèl]], a companion of [[Daniyyeʾl|Dāniyyéʾl]] bore the same name (*Daniel* 1:6).
+When the reading is over, the people are sent home, and the instruction is a joyful one: “*eat rich food, drink sweet drinks*”, and send some to those who have nothing ready (*Nehemiah* 8:10). In [[Bavel|Bāvèl]], a companion of [[Daniyyeʾl|DāniyyÉʾl]] bore the same name (*Daniel* 1:6).
 
 ## The same name
 
 Two other people bear it.
 
-- [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél, companion of Dāniyyéʾl]]
-- [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél, son of ʿUzzīʾél]]
+- [[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl, companion of DāniyyÉʾl]]
+- [[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl, son of ʿUzzīʾÉl]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ Two other people bear it.
 — · מִישָׁאֵל
 
 Several people bear this name; the number 4332 belongs to all of them.
+
+Nature : personne

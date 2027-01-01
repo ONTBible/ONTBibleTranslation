@@ -45,3 +45,5 @@
 ## Source
 
 2768 · חֶרְמוֹן
+
+Nature : lieu

@@ -14,7 +14,7 @@
 
 ## Ein Yəvūsī in der Stadt von Dāwid
 
-ʾOřnān ist nicht aus [[Yisraʾel|Yisřāʾél]]. Er ist [[Yevousi|Yəvūsī]], aus dem Volk, das [[Yerushalayim|Yəřūshālayim]] hielt, bevor [[Dawid|Dāwid]] es einnahm. Er lebt noch immer dort. Er hat vier Söhne, Rinder und eine Tenne: einen ebenen, harten Boden, auf dem man den Weizen drischt, um das Korn vom Stroh zu trennen.
+ʾOřnān ist nicht aus [[Yisraʾel|YisřāʾÉl]]. Er ist [[Yevousi|Yəvūsī]], aus dem Volk, das [[Yerushalayim|Yəřūshālayim]] hielt, bevor [[Dawid|Dāwid]] es einnahm. Er lebt noch immer dort. Er hat vier Söhne, Rinder und eine Tenne: einen ebenen, harten Boden, auf dem man den Weizen drischt, um das Korn vom Stroh zu trennen.
 
 ## Das Schwert über der Tenne
 
@@ -42,7 +42,7 @@ In dieser zweiten Erzählung erstaunt ein Satz: „*All das gibt ʾĂřawnāh, d
 
 [[Dawid|Dāwid]] baut den Altar. Das Feuer kommt vom Himmel auf die Gabe herab, und der Gesandte steckt sein Schwert in die Scheide zurück (*1. Chronik* 21:26-27). Da beschließt [[Dawid|Dāwid]], dass hier das Haus von **YHWH** stehen wird (*1. Chronik* 22:1).
 
-Sein Sohn [[Shelomoh|Shəlomoh]] baut es, „*auf der Tenne von ʾOřnān, dem [[Yevousi|Yəvūsī]]*“, auf dem Berg [[Moriyyah|Mořiyyāh]] (*2. Chronik* 3:1). Das große Heiligtum von [[Yisraʾel|Yisřāʾél]] erhebt sich dort, wo ein Fremder seinen Weizen drosch.
+Sein Sohn [[Shelomoh|Shəlomoh]] baut es, „*auf der Tenne von ʾOřnān, dem [[Yevousi|Yəvūsī]]*“, auf dem Berg [[Moriyyah|Mořiyyāh]] (*2. Chronik* 3:1). Das große Heiligtum von [[Yisraʾel|YisřāʾÉl]] erhebt sich dort, wo ein Fremder seinen Weizen drosch.
 
 ## Woher wir das wissen
 
@@ -53,3 +53,5 @@ Sein Sohn [[Shelomoh|Shəlomoh]] baut es, „*auf der Tenne von ʾOřnān, dem [
 ## Source
 
 771 · אׇרְנָן
+
+Nature : personne

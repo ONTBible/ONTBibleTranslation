@@ -33,3 +33,5 @@ Der Sohn: [[Zimri-fils-de-Saluʾ|Zimřī]].
 — · סָלוּא
 
 Mehrere Personen tragen diesen Namen; die Nummer 5543 gehört ihnen allen.
+
+Nature : personne

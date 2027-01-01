@@ -18,7 +18,7 @@ Llegan unos magos «*de las salidas*», es decir, de oriente (*Mateo* 2:1). Desp
 
 ### Una salida venida de lo alto
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], cuando nace su hijo, canta la compasión de **ʾĔlohīm**, por la cual «*nos visitará una* anatolē *de lo alto*» (*Lucas* 1:78). La imagen es extraña, porque un astro sube desde abajo. Lo que sigue habla de alumbrar a los que están sentados en las tinieblas: es una luz. El verbo *anatellō* se dice también de una planta que brota, y la Septuaginta pone *anatolē* en otra parte para *tsèmaḥ*, «el brote»: «*he ahí un hombre,* anatolē *es su* **shém**» (*Zacarías* 6:12). Esa segunda imagen puede quedar detrás de la primera.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], cuando nace su hijo, canta la compasión de **ʾĔlohīm**, por la cual «*nos visitará una* anatolē *de lo alto*» (*Lucas* 1:78). La imagen es extraña, porque un astro sube desde abajo. Lo que sigue habla de alumbrar a los que están sentados en las tinieblas: es una luz. El verbo *anatellō* se dice también de una planta que brota, y la Septuaginta pone *anatolē* en otra parte para *tsèmaḥ*, «el brote»: «*he ahí un hombre,* anatolē *es su* **shém**» (*Zacarías* 6:12). Esa segunda imagen puede quedar detrás de la primera.
 
 ## Cómo lo sabemos
 

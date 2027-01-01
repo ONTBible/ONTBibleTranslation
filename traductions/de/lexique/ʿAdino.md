@@ -25,3 +25,5 @@ Das andere Buch, das diese Liste gibt, hat einen klareren Text. Der Anführer he
 ## Source
 
 5722 · עֲדִינוֹ
+
+Nature : personne

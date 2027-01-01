@@ -13,7 +13,7 @@
 
 ## 远方的一个地名
 
-ʿÉlām（蔼拉¯姆）也是一个地方，在 [[Bavel|Bāvèl]]（巴¯苇勒）东边。那里的 [[Shushan|Shūshan]]（舒¯沙恩）城，就是 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）来修城墙以前侍奉王的地方（*尼希米记* 1:1）。如今庆典那天，在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），上帝的殿里站着一个叫这个名字的人。吹号的人之后还有八个名字，他是第七个（*尼希米记* 12:42）。没有什么说明他家是从那里来的。
+ʿÉlām（蔼拉¯姆）也是一个地方，在 [[Bavel|Bāvèl]]（巴¯苇勒）东边。那里的 [[Shushan|Shūshan]]（舒¯沙恩）城，就是 [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）来修城墙以前侍奉王的地方（*尼希米记* 1:1）。如今庆典那天，在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），上帝的殿里站着一个叫这个名字的人。吹号的人之后还有八个名字，他是第七个（*尼希米记* 12:42）。没有什么说明他家是从那里来的。
 
 ## 同名的人
 
@@ -21,8 +21,8 @@
 
 - [[ʿElam|ʿÉlām]]（蔼拉¯姆）
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām（蔼拉¯姆），第一批回归者中一个家族的祖先]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām（蔼拉¯姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām（蔼拉¯姆），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām（蔼拉¯姆），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām（蔼拉¯姆），MəshèlèmYāhū（默榭列姆雅¯胡¯）的儿子]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām（蔼拉¯姆），Shāshāq（沙¯沙¯刻）的儿子]]
 
 ## 我们从哪里知道
@@ -37,3 +37,5 @@
 — · עֵילָם
 
 叫这个名字的不止一个人；编号 5867 是他们共用的。
+
+Nature : personne

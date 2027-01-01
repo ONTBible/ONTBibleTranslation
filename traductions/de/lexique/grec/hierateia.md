@@ -11,7 +11,7 @@
 
 Ein Amt heißt anders als der Mann, der es trägt. Der Mann ist der *hiereus*, der **kohén**. Sein Amt, mit seinen Rechten und seinen Dienstzeiten, ist die (*hierateia* / ἱερατεία).
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] hat Dienst im Tempel. „*Nach dem Brauch der* hierateias *fiel ihm durch das Los zu, in das Heiligtum des Herrn hineinzugehen und dort das Räucherwerk zu verbrennen*“ (*Lukas* 1:9). Er sucht sich seine Aufgabe nicht aus: Sie wird ausgelost.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] hat Dienst im Tempel. „*Nach dem Brauch der* hierateias *fiel ihm durch das Los zu, in das Heiligtum des Herrn hineinzugehen und dort das Räucherwerk zu verbrennen*“ (*Lukas* 1:9). Er sucht sich seine Aufgabe nicht aus: Sie wird ausgelost.
 
 Der Brief an die Hebräer erinnert an eine andere Seite des Amtes: „*Die von den Söhnen von* [[Lewi-fils-de-Yaʿaqov|Léwī]], *die die* hierateian *empfangen, haben den Auftrag, nach der* Tōřāh *den Zehnten vom Volk zu erheben*“ (*Hebräer* 7:5). Man empfängt es, und man wird in die Familie hineingeboren, die es empfängt.
 

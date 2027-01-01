@@ -1,4 +1,4 @@
-# Maʿăséyāhū, son of ʾĀḥāz
+# MaʿăséYāhū, son of ʾĀḥāz
 
 ## Pronunciation
 
@@ -11,21 +11,21 @@
 
 ## The **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) means “work of Yāhū”. Yāhū is a short form of **YHWH**.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) means “work of Yāhū”. Yāhū is a short form of **YHWH**.
 
 ## A son of the king
 
-The verse calls him “*the son of the **mèlèkh***”. The king at that time is [[ʾAḥaz|ʾĀḥāz]]. Soldiers from the northern kingdom have entered [[Yehudah|Yəhūdāh]], and [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], one of their fighters, kills him (*2 Chronicles* 28:7). The text does not give his age and does not say whether he was to reign. It is another son, [[Ḥizqiyyahu|Ḥizqiyyāhū]], who will come to the throne after their father.
+The verse calls him “*the son of the **mèlèkh***”. The king at that time is [[ʾAḥaz|ʾĀḥāz]]. Soldiers from the northern kingdom have entered [[Yehudah|Yəhūdāh]], and [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], one of their fighters, kills him (*2 Chronicles* 28:7). The text does not give his age and does not say whether he was to reign. It is another son, [[Ḥizqiyyahu|ḤizqiYYāhū]], who will come to the throne after their father.
 
 ## The same name
 
 Five other people bear it.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, leader of the city of Yəřūshālayim]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, son of Shallum the keeper of the threshold]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, son of ʿĂdāyāhū]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, harp player under Dāwid]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, officer of ʿUzziyyāhū]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, leader of the city of Yəřūshālayim]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, son of Shallum the keeper of the threshold]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, son of ʿĂdāYāhū]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, harp player under Dāwid]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, officer of ʿUzziYYāhū]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Five other people bear it.
 — · מַעֲשֵׂיָהוּ
 
 Several people bear this name; the number 4641 belongs to all of them.
+
+Nature : personne

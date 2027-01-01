@@ -1,4 +1,4 @@
-# Yōʾél（约¯埃勒），Nāthān（纳¯撒¯恩）的兄弟
+# YōʾÉl（约¯埃勒），Nāthān（纳¯撒¯恩）的兄弟
 
 ## 读音
 
@@ -8,13 +8,13 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Yōʾél* / יוֹאֵל）（约¯埃勒）的意思是“**YHWH** 是上帝”。*Yō* 是 **YHWH** 的简短形式。
+（*YōʾÉl* / יוֹאֵל）（约¯埃勒）的意思是“**YHWH** 是上帝”。*Yō* 是 **YHWH** 的简短形式。
 
 ## 靠兄弟来介绍的人
 
-介绍一个战士，通常说他的父亲或者他的村子。Yōʾél（约¯埃勒）却是“[[Natan-de-Tsovah|Nāthān]]（纳¯撒¯恩）*的兄弟*”（*历代志上* 11:38）。[[Natan-de-Tsovah|Nāthān]]（纳¯撒¯恩）应该比他更有名。
+介绍一个战士，通常说他的父亲或者他的村子。YōʾÉl（约¯埃勒）却是“[[Natan-de-Tsovah|Nāthān]]（纳¯撒¯恩）*的兄弟*”（*历代志上* 11:38）。[[Natan-de-Tsovah|Nāthān]]（纳¯撒¯恩）应该比他更有名。
 
-*撒母耳记下* 23:36 的名单，在同一个位置写的却是：“[[Tsovah|Tsovāh]]（措瓦¯°）*人 [[Natan-de-Tsovah|Nāthān]]（纳¯撒¯恩）的儿子 [[Yigʾal-fils-de-Natan|Yigʾāl]]*（易格阿¯勒）”。[[Tsovah|Tsovāh]]（措瓦¯°）是北方的一个外国。Yōʾél（约¯埃勒）和 [[Yigʾal-fils-de-Natan|Yigʾāl]]（易格阿¯勒）在希伯来文里很像：יואל 和 יגאל。不管是兄弟还是儿子，大概就是同一个人，[[Dawid|Dāwid]]（达¯威德）的勇士之一。
+*撒母耳记下* 23:36 的名单，在同一个位置写的却是：“[[Tsovah|Tsovāh]]（措瓦¯°）*人 [[Natan-de-Tsovah|Nāthān]]（纳¯撒¯恩）的儿子 [[Yigʾal-fils-de-Natan|Yigʾāl]]*（易格阿¯勒）”。[[Tsovah|Tsovāh]]（措瓦¯°）是北方的一个外国。YōʾÉl（约¯埃勒）和 [[Yigʾal-fils-de-Natan|Yigʾāl]]（易格阿¯勒）在希伯来文里很像：יואל 和 יגאל。不管是兄弟还是儿子，大概就是同一个人，[[Dawid|Dāwid]]（达¯威德）的勇士之一。
 
 ## 另见
 
@@ -24,19 +24,19 @@
 
 另有十三个人也叫这个名字。
 
-- [[Yoʾel-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 Yōʾél（约¯埃勒）]]
-- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél（约¯埃勒），Gād（加¯德）支派里的首领]]
-- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél（约¯埃勒），Shimʿōn（席姆俄¯恩）支派里的首领]]
-- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél（约¯埃勒），Géřəshōm（盖叻硕¯姆）子孙的首领]]
-- [[Yoʾel-fils-de-Pedayahu|Yōʾél（约¯埃勒），Pədāyāhū（珀达¯雅¯胡¯）的儿子]]
-- [[Yoʾel|Yōʾél（约¯埃勒），Pəthūʾél（珀素¯埃勒）的儿子]]
-- [[Yoʾel-fils-de-Shemuʾel|Yōʾél（约¯埃勒），Shəmūʾél（舍穆¯埃勒）的儿子]]
-- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél（约¯埃勒），Yizřaḥyāh（易兹喇合雅¯°）的儿子]]
-- [[Yoʾel-fils-de-Zikhri|Yōʾél（约¯埃勒），Zikhřī（济赫哩¯）的儿子]]
-- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél（约¯埃勒），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的儿子]]
-- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél（约¯埃勒），和 Zéthām（载撒¯姆）一起看守宝库的人]]
-- [[Yoʾel-pere-de-Shemaʿ|Yōʾél（约¯埃勒），Shèmaʿ（榭玛鄂）的父亲]]
-- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél（约¯埃勒），Shəmaʿyāh（舍玛鄂雅¯°）的父亲]]
+- [[Yoʾel-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 YōʾÉl（约¯埃勒）]]
+- [[Yoʾel-chef-dans-la-tribu-de-Gad|YōʾÉl（约¯埃勒），Gād（加¯德）支派里的首领]]
+- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|YōʾÉl（约¯埃勒），Shimʿōn（席姆俄¯恩）支派里的首领]]
+- [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl（约¯埃勒），Géřəshōm（盖叻硕¯姆）子孙的首领]]
+- [[Yoʾel-fils-de-Pedayahu|YōʾÉl（约¯埃勒），PədāYāhū（珀达¯雅¯胡¯）的儿子]]
+- [[Yoʾel|YōʾÉl（约¯埃勒），PəthūʾÉl（珀素¯埃勒）的儿子]]
+- [[Yoʾel-fils-de-Shemuʾel|YōʾÉl（约¯埃勒），ShəmūʾÉl（舍穆¯埃勒）的儿子]]
+- [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl（约¯埃勒），YizřaḥYāh（易兹喇合雅¯°）的儿子]]
+- [[Yoʾel-fils-de-Zikhri|YōʾÉl（约¯埃勒），Zikhřī（济赫哩¯）的儿子]]
+- [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl（约¯埃勒），ʿĂzařYāhū（亚˘扎尔雅¯胡¯）的儿子]]
+- [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl（约¯埃勒），和 Zéthām（载撒¯姆）一起看守宝库的人]]
+- [[Yoʾel-pere-de-Shemaʿ|YōʾÉl（约¯埃勒），Shèmaʿ（榭玛鄂）的父亲]]
+- [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl（约¯埃勒），ShəmaʿYāh（舍玛鄂雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -49,3 +49,5 @@
 — · יוֹאֵל
 
 叫这个名字的不止一个人；编号 3100 是他们共用的。
+
+Nature : personne

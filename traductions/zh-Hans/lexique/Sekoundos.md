@@ -27,3 +27,5 @@ Sekoundos（塞˘酷恩多斯）是 [[Thessalonike|Thessalonikē]]（协˘斯萨
 G4580 · Σεκοῦνδος
 
 这个名字只从新约的希腊文传到我们这里：Σεκοῦνδος。
+
+Nature : personne

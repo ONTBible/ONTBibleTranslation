@@ -14,7 +14,7 @@
 
 In the Hebrew text, the consonants say Nōvāy. The reading tradition asks for the first vowel to be changed. So both forms have been kept. The man is the twentieth of the leaders of the people on the written pledge (*Nehemiah* 10:20 (10:19)).
 
-His neighbour is called [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]], like a town. Very near that town, there was one named [[Nov]]: “[[ʿAnatot|ʿĂnāthōth]], [[Nov]], [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]]” (*Nehemiah* 11:32). The name Nōvāy may come from there.
+His neighbour is called [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]], like a town. Very near that town, there was one named [[Nov]]: “[[ʿAnatot|ʿĂnāthōth]], [[Nov]], [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəYāh]]” (*Nehemiah* 11:32). The name Nōvāy may come from there.
 
 ## How we know this
 
@@ -25,3 +25,5 @@ His neighbour is called [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]
 ## Source
 
 5109 · נוֹבָי
+
+Nature : personne

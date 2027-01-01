@@ -20,7 +20,7 @@ Varios versículos nombran al lado las **řūaḥ** malas o los *daimonia*, sin 
 
 ### Cargar con las enfermedades
 
-*Mateo* 8:17 cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Él tomó nuestras debilidades, y cargó con las* nosoi». El hebreo de *Isaías* 53:4 tiene dos palabras, la enfermedad y luego el dolor, y lo que se carga en segundo lugar es el dolor. La cita no sigue, pues, el hebreo palabra por palabra. Tampoco sigue la Septuaginta, la traducción griega de la Biblia hebrea, donde él carga con «nuestros yerros».
+*Mateo* 8:17 cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*Él tomó nuestras debilidades, y cargó con las* nosoi». El hebreo de *Isaías* 53:4 tiene dos palabras, la enfermedad y luego el dolor, y lo que se carga en segundo lugar es el dolor. La cita no sigue, pues, el hebreo palabra por palabra. Tampoco sigue la Septuaginta, la traducción griega de la Biblia hebrea, donde él carga con «nuestros yerros».
 
 Esta solo ofrece, para *nosos*, siete usos comparados, repartidos entre varias palabras hebreas de la enfermedad.
 

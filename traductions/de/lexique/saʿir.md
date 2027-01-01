@@ -43,11 +43,11 @@ In der Zeit der Könige kehrt das Wort wieder. [[Yarovʿam|Yāřovʿām]] „*se
 
 Hat er nur die Kälber gemacht oder auch die **səʿīřīm**? Der Satz erlaubt beides. Im einen Fall sind die **səʿīřīm** hergestellte Figuren, wie die Kälber; im anderen Wesen, denen man dient. ==Der Text entscheidet es nicht.==
 
-Mehrere Gelehrte finden sie noch einmal in [[Yerushalayim|Yəřūshālayim]]. König [[Yoʾshiyyahu|Yoʾshiyyāhū]] reißt dort „*die Höhen der Tore*“ nieder (*bāmōth ha-shəʿāřīm* / בָּמוֹת הַשְּׁעָרִים), *2. Könige* 23:8. Mit denselben Konsonanten und anderen Punkten würde man *ha-səʿīřīm* lesen, „die Höhen der Behaarten“. Das bleibt ein Vorschlag: Die Handschrift setzt die Punkte für „Tore“.
+Mehrere Gelehrte finden sie noch einmal in [[Yerushalayim|Yəřūshālayim]]. König [[Yoʾshiyyahu|YoʾshiYYāhū]] reißt dort „*die Höhen der Tore*“ nieder (*bāmōth ha-shəʿāřīm* / בָּמוֹת הַשְּׁעָרִים), *2. Könige* 23:8. Mit denselben Konsonanten und anderen Punkten würde man *ha-səʿīřīm* lesen, „die Höhen der Behaarten“. Das bleibt ein Vorschlag: Die Handschrift setzt die Punkte für „Tore“.
 
 ### In den Ruinen
 
-Die beiden letzten Stellen stehen bei [[Yeshaʿyahu|Yəshaʿyāhū]], und beide spielen in Ruinen. Über das gestürzte [[Bavel|Bāvèl]] heißt es: „*und **səʿīřīm** werden dort tanzen*“ (*ū-səʿīřīm yəřaqqədū shām* / וּשְׂעִירִים יְרַקְּדוּ שָׁם), *Jesaja* 13:21. Neben ihnen wohnen dort die **tsiyyīm** und Tiere, deren Namen heute niemand mehr sicher deuten kann.
+Die beiden letzten Stellen stehen bei [[Yeshaʿyahu|YəshaʿYāhū]], und beide spielen in Ruinen. Über das gestürzte [[Bavel|Bāvèl]] heißt es: „*und **səʿīřīm** werden dort tanzen*“ (*ū-səʿīřīm yəřaqqədū shām* / וּשְׂעִירִים יְרַקְּדוּ שָׁם), *Jesaja* 13:21. Neben ihnen wohnen dort die **tsiyyīm** und Tiere, deren Namen heute niemand mehr sicher deuten kann.
 
 Über [[ʾEdom|ʾĔdōm]]: „*und ein **sāʿīř** wird seinen Gefährten rufen*“ (*wə-sāʿīř ʿal řéʿéhū yiqřāʾ* / וְשָׂעִיר עַל רֵעֵהוּ יִקְרָא), *Jesaja* 34:14. Derselbe Spruch hatte mit einem Opfer begonnen: dem Blut der Lämmer und der Böcke in [[Botsrah|Botsřāh]], in [[ʾEdom|ʾĔdōm]] (*Jesaja* 34:6). Für diese Böcke steht aber ein anderes Wort, *ʿattudīm*.
 
@@ -81,7 +81,7 @@ Deshalb übersetzt die ONT den Bock, der ein Tier ist, und behält **sāʿīř**
 
 ## Formes
 
-saʿir · seʿirim · la-seʿirim · u-seʿirim · we-saʿir · we-la-seʿirim · Saʿir · Seʿirim · səʿīřīm
+saʿir · we-saʿir · Saʿir
 
 ## Source
 

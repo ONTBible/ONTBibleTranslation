@@ -4,7 +4,7 @@
 
 On the third day after his return to [[Tsiqlag|Tsīqəlag]], [[Dawid|Dāwid]] sees a man arrive. His clothes are torn, and he has earth on his head: the signs of mourning. He throws himself on the ground before him. The text calls him “*the young man who was telling the story*” and does not give his name.
 
-He has escaped from the camp of [[Yisraʾel|Yisřāʾél]]. The army has fled, many are dead, “*and also [[Shaʾul-fils-de-Qish|Shāʾūl]] and [[Yehonatan|Yəhōnāthān]] his son*” (*2 Samuel* 1:4).
+He has escaped from the camp of [[Yisraʾel|YisřāʾÉl]]. The army has fled, many are dead, “*and also [[Shaʾul-fils-de-Qish|Shāʾūl]] and [[Yehonatan|Yəhōnāthān]] his son*” (*2 Samuel* 1:4).
 
 ## What he says he did
 
@@ -33,3 +33,5 @@ Did he lie in order to be rewarded, after finding the body? Or did he really fin
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

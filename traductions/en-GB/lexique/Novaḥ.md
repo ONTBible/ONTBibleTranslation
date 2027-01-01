@@ -28,3 +28,5 @@ The verse just before tells of the same act by [[Yaʾir-fils-de-Seguv|Yāʾīř]
 — · נֹבַח
 
 The number 5025 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne · lieu

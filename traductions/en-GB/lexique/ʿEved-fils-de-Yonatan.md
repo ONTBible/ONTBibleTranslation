@@ -39,3 +39,5 @@ One other person bears it.
 — · עֶבֶד
 
 Several people bear this name; the number 5651 belongs to all of them.
+
+Nature : personne

@@ -23,7 +23,7 @@ Mit *pote*, „wann“, wird daraus eine Frage, „bis wann“: „Heōs *wann w
 
 ### Das kleine hebräische Wort darunter
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ist die Verbindung sehr fest: 1006 von 1087 verglichenen Stellen haben (*ʿad* / עַד | *heōs* / ἕως), „bis“. Auch dieses Wort steht für den Ort und für die Zeit. [[Shemuʾel|Shəmūʾél]] richtet einen Stein auf und sagt: „ʿad *hierher hat* **YHWH** *uns geholfen*“ (*1. Samuel* 7:12). Man kann das auf den Ort beziehen und auch auf den Zeitpunkt.
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ist die Verbindung sehr fest: 1006 von 1087 verglichenen Stellen haben (*ʿad* / עַד | *heōs* / ἕως), „bis“. Auch dieses Wort steht für den Ort und für die Zeit. [[Shemuʾel|ShəmūʾÉl]] richtet einen Stein auf und sagt: „ʿad *hierher hat* **YHWH** *uns geholfen*“ (*1. Samuel* 7:12). Man kann das auf den Ort beziehen und auch auf den Zeitpunkt.
 
 ### Ein Maß
 

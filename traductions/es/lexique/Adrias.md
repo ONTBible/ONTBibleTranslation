@@ -38,3 +38,5 @@ La isla de la que el viento alejó al barco: [[Krete|Krētē]]. La isla donde se
 ## Source
 
 G99 · Ἀδρίας
+
+Nature : lieu

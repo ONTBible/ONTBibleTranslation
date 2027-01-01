@@ -26,3 +26,5 @@
 ## Source
 
 8188 · שְׂעֹרִים
+
+Nature : personne

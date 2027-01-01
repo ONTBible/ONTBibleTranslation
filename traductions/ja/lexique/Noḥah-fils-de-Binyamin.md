@@ -32,3 +32,5 @@
 ## Source
 
 5119 · נוֹחָה
+
+Nature : personne

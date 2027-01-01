@@ -12,7 +12,7 @@
 
 ## 「Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の父」
 
-[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族の一覧は、[[Naḥam-fils-de-Hodiyyah|Naḥam]]（ナʿハㇺ）の姉妹である、[[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]]（ホーディッヤー）の**ʾishshāh**（イッシャー）の息子たちを挙げています。「*Gařmī（ガㇽミー）である[[Qeʿilah|Qəʿīlāh]]（ʿケ˘ʿイーラ゚ー）の父と、[[Maʿakhah-royaume-arameen|Maʿăkhāthī]]（マʿア˘ッハース゚ィー）である[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]*（エㇱテ˘モァʿ）」（*歴代誌上* 4:19）。
+[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族の一覧は、[[Naḥam-fils-de-Hodiyyah|Naḥam]]（ナʿハㇺ）の姉妹である、[[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]]（ホーディッヤー）の**ʾishshāh**（イッシャー）の息子たちを挙げています。「*Gařmī（ガㇽミー）である[[Qeʿilah|Qəʿīlāh]]（ʿケ˘ʿイーラ゚ー）の父と、[[Maʿakhah-royaume-arameen|Maʿăkhāthī]]（マʿア˘ッハース゚ィー）である[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]*（エㇱテ˘モァʿ）」（*歴代誌上* 4:19）。
 
 [[Qeʿilah|Qəʿīlāh]]（ʿケ˘ʿイーラ゚ー）は町です。このような一覧で町の「父」というのは、その町を開いた人、または住民がその子孫である人のことです。
 
@@ -20,7 +20,7 @@
 
 ## あわせて読む
 
-母：[[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]]（ホーディッヤー）、または[[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]]（ホーディッヤー）の**ʾishshāh**（イッシャー）。
+母：[[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]]（ホーディッヤー）、または[[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]]（ホーディッヤー）の**ʾishshāh**（イッシャー）。
 
 母の兄弟：[[Naḥam-fils-de-Hodiyyah|Naḥam]]（ナʿハㇺ）。
 
@@ -34,3 +34,5 @@
 ## Source
 
 1636 · גַּרְמִי
+
+Nature : peuple

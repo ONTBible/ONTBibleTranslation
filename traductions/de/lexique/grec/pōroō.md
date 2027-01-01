@@ -12,7 +12,7 @@ Ein gebrochener Knochen wächst wieder zusammen: Eine harte Masse bildet sich un
 
 In diesen Texten ist es vor allem der **lév**, der hart wird. Die Jünger „*hatten bei den Broten nichts begriffen, sondern ihr* **lév** *war* pepōrōmenē“ (*Markus* 6:52). Bei einem „verhärteten Herzen“ denkt man im Deutschen an Bosheit oder Kälte. Bei *Markus* geht es darum, dass jemand nicht versteht.
 
-*Johannes* zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Er hat ihre Augen blind gemacht und ihren* **lév** epōrōsen“ (*Johannes* 12:40). Das Hebräische hatte ein anderes Bild, das des Fetts: „*Mach den* **lév** *dieses Volkes fett*“ (*Jesaja* 6:10).
+*Johannes* zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: „*Er hat ihre Augen blind gemacht und ihren* **lév** epōrōsen“ (*Johannes* 12:40). Das Hebräische hatte ein anderes Bild, das des Fetts: „*Mach den* **lév** *dieses Volkes fett*“ (*Jesaja* 6:10).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] sagt es einmal von den Gedanken: „*Ihre Gedanken* epōrōthē“ (*2. Korinther* 3:14), sie sind hart geworden.
 

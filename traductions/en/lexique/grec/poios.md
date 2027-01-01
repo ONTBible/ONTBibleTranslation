@@ -18,7 +18,7 @@ Sometimes it is hard to tell. Some leaders ask [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]
 
 ### Hebrew asks “where?”
 
-In the Septuagint, the Greek translation of the Hebrew Bible, fifteen of the nineteen uses compared stand for (*ʾay* / אַי | *poios* / ποῖος), “where?”. Followed by *zèh*, “this”, it becomes *ʾé zèh*, “just where”, and from there “which”. ==To single out one thing among others, Hebrew can ask where it is.== At the gate of a town, [[Shaʾul-fils-de-Qish|Shāʾūl]] asks [[Shemuʾel|Shəmūʾél]]: “*where is the seer's house?*” (*1 Samuel* 9:18).
+In the Septuagint, the Greek translation of the Hebrew Bible, fifteen of the nineteen uses compared stand for (*ʾay* / אַי | *poios* / ποῖος), “where?”. Followed by *zèh*, “this”, it becomes *ʾé zèh*, “just where”, and from there “which”. ==To single out one thing among others, Hebrew can ask where it is.== At the gate of a town, [[Shaʾul-fils-de-Qish|Shāʾūl]] asks [[Shemuʾel|ShəmūʾÉl]]: “*where is the seer's house?*” (*1 Samuel* 9:18).
 
 ### Which way to go
 

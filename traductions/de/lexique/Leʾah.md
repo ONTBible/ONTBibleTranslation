@@ -35,7 +35,7 @@ Die Erzählung berichtet nicht von ihrem Tod. Sie nennt ihn ein einziges Mal, im
 
 ==Die, die er nicht gewählt hatte, ruht neben ihm.== [[Řāḥél]] ist am Wegrand geblieben.
 
-Von ihr stammen [[Lewi-fils-de-Yaʿaqov|Léwī]], aus dem die **kohănīm** kommen werden, und [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], aus dem die Könige kommen werden. Die Ältesten von [[Beit-Leḥem|Béth Lèḥèm]] nennen sie zusammen mit ihrer Schwester: „[[Raḥel|Řāḥél]] *und Léʾāh, die beide das Haus von [[Yisřāʾél]] gebaut haben*“ (*Rut* 4:11).
+Von ihr stammen [[Lewi-fils-de-Yaʿaqov|Léwī]], aus dem die **kohănīm** kommen werden, und [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], aus dem die Könige kommen werden. Die Ältesten von [[Beit-Leḥem|Béth Lèḥèm]] nennen sie zusammen mit ihrer Schwester: „[[Raḥel|Řāḥél]] *und Léʾāh, die beide das Haus von [[YisřāʾÉl]] gebaut haben*“ (*Rut* 4:11).
 
 ## Siehe auch
 
@@ -51,3 +51,5 @@ Die Söhne: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Lewi-fils-de-Yaʿaqov|
 ## Source
 
 3812 · לֵאָה
+
+Nature : personne

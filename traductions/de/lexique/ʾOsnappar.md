@@ -27,3 +27,5 @@ Sie sprechen mit Achtung von dem König, der sie aus ihrem Land gerissen hat. Si
 ## Source
 
 620 · אָסְנַפַּר
+
+Nature : personne

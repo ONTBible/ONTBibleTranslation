@@ -18,7 +18,7 @@ Andere haben an Sin gedacht, eine Ruinenstadt, die Hieronymus in der Nähe von A
 
 ## Ein Name, und das ist alles
 
-Im neunten Jahrhundert hat ein König von *Siannu* an der Seite von [[ʾAḥʾav|ʾAḥʾāv]] von [[Yisraʾel|Yisřāʾél]] gegen Assyrien gekämpft. Wenn es wirklich dieses Volk ist, zählte es, so klein es war, eines Tages zu „zwölf Königen“. Die Genesis bewahrt seinen Namen, ==an seinem Platz, zwischen seinen Nachbarn==.
+Im neunten Jahrhundert hat ein König von *Siannu* an der Seite von [[ʾAḥʾav|ʾAḥʾāv]] von [[Yisraʾel|YisřāʾÉl]] gegen Assyrien gekämpft. Wenn es wirklich dieses Volk ist, zählte es, so klein es war, eines Tages zu „zwölf Königen“. Die Genesis bewahrt seinen Namen, ==an seinem Platz, zwischen seinen Nachbarn==.
 
 ## Siehe auch
 
@@ -36,3 +36,5 @@ Das Haus: [[Kenaʿan|Kənaʿan]], der Vater; [[Ḥām]], der Großvater; die Br�
 5513 · סִינִי
 
 Im hebräischen Text trägt dieser Name immer den Artikel, „der“: הַסִּינִי, zum Beispiel in *Genesis* 10:17. Die Form ohne Artikel, die hier steht, ist die des Wörterbuchs. Kein Vers schreibt sie genau so.
+
+Nature : peuple

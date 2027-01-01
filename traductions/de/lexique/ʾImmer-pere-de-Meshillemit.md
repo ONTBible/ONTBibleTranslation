@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · אִמֵּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 564 gehört ihnen allen.
+
+Nature : personne

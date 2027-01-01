@@ -1,4 +1,4 @@
-# Ḥilqiyyāh, standing to the right of ʿÈzřāʾ
+# ḤilqiYYāh, standing to the right of ʿÈzřāʾ
 
 ## Pronunciation
 
@@ -11,20 +11,20 @@
 
 ## The **Shém**
 
-(*Ḥilqiyyāh* / חִלְקִיָּה) means “my share is **YHWH**”. The share is what comes to each person when something is divided. Yāh, at the end, is a short form of **YHWH**.
+(*ḤilqiYYāh* / חִלְקִיָּה) means “my share is **YHWH**”. The share is what comes to each person when something is divided. Yāh, at the end, is a short form of **YHWH**.
 
 ## “ʾĀmén, ʾāmén”
 
-Ḥilqiyyāh is the fifth of the six men standing on the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemiah* 8:4). Before reading, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] blesses **YHWH**. All the people lift up their hands and answer twice “*ʾāmén*”: it is sure, it is true. Then each one bows down, face to the ground (*Nehemiah* 8:6).
+ḤilqiYYāh is the fifth of the six men standing on the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemiah* 8:4). Before reading, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] blesses **YHWH**. All the people lift up their hands and answer twice “*ʾāmén*”: it is sure, it is true. Then each one bows down, face to the ground (*Nehemiah* 8:6).
 
-Another [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] is a leader of **kohănīm** at the time of the first return. Nothing says which family this one is from.
+Another [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh]] is a leader of **kohănīm** at the time of the first return. Nothing says which family this one is from.
 
 ## The same name
 
 Two other people bear it.
 
-- [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh, son of ʾAmtsī]]
-- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh, returned with Zəřubbāvèl]]
+- [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh, son of ʾAmtsī]]
+- [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh, returned with Zəřubbāvèl]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Two other people bear it.
 — · חִלְקִיָּה
 
 Several people bear this name; the number 2518 belongs to all of them.
+
+Nature : personne

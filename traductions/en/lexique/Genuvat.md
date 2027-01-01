@@ -33,3 +33,5 @@ House: [[Hadad-adversaire-de-Shelomoh|Hădad]], the father.
 ## Source
 
 1592 · גְּנֻבַת
+
+Nature : personne

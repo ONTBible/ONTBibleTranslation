@@ -32,3 +32,5 @@
 ## Source
 
 — · Ruʾua
+
+Nature : peuple

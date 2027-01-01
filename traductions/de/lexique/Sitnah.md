@@ -35,3 +35,5 @@ Der Brunnen davor: [[ʿEseq|ʿÉsèq]]. Der Brunnen danach: [[Reḥovot|Řəḥo
 ## Source
 
 7856 · שִׂטְנָה
+
+Nature : lieu

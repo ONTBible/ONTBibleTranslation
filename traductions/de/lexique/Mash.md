@@ -35,3 +35,5 @@ Die ähnliche Form in der anderen Linie: [[Mèshèkh]].
 4851 · מַשׁ
 
 Man liest diesen Namen in *Genesis* 10:23.
+
+Nature : peuple · lieu

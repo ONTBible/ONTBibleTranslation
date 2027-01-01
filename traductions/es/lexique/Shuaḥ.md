@@ -23,7 +23,7 @@ En el libro de *Job*, tres amigos vienen a sentarse junto a [[ʾIyyov|ʾIyyōv]]
 
 Sus padres: [[ʾAvraham|ʾAvřāhām]], su padre, y [[Qeturah|Qətūřāh]], su madre.
 
-Sus hermanos: [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Midyan|Midyān]] y [[Yishbaq|Yishbāq]].
+Sus hermanos: [[Yishmaʿeʾl|YishmāʿÉʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Midyan|Midyān]] y [[Yishbaq|Yishbāq]].
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Sus hermanos: [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimra
 ## Source
 
 7744 · שׁוּחַ
+
+Nature : personne

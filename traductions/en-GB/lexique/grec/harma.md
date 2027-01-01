@@ -11,7 +11,7 @@
 
 A vehicle drawn by horses: the word (*harma* / ἅρμα) is the chariot, above all the chariot of war, but also the one for racing and the one for travelling.
 
-It is on a journey that you meet it: [[Le-ministre-venu-de-Kush|the minister from Kūsh]] is on his way home from [[Yerushalayim|Yəřūshālayim]], “*seated on his* harmatos, *and he was reading the* **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]” (*Acts of the Apostles* 8:28). The **Řūaḥ** sends [[Filippos-un-des-Sept|Filippos]] to catch up with this chariot. He climbs in, and farther on the chariot stops near water.
+It is on a journey that you meet it: [[Le-ministre-venu-de-Kush|the minister from Kūsh]] is on his way home from [[Yerushalayim|Yəřūshālayim]], “*seated on his* harmatos, *and he was reading the* **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]]” (*Acts of the Apostles* 8:28). The **Řūaḥ** sends [[Filippos-un-des-Sept|Filippos]] to catch up with this chariot. He climbs in, and farther on the chariot stops near water.
 
 The other chariot is at war, and you only hear it: the wings of the locusts make a noise “*like a noise* of harmatōn *with many horses running to battle*” (*Revelation* 9:9).
 

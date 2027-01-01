@@ -1,4 +1,4 @@
-# Yəḥīʾél（耶希¯埃勒），ʿOvadyāh（俄瓦德雅¯°）的父亲
+# YəḥīʾÉl（耶希¯埃勒），ʿOvadYāh（俄瓦德雅¯°）的父亲
 
 ## 读音
 
@@ -10,32 +10,32 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Yəḥīʾél* / יְחִיאֵל）（耶希¯埃勒）的意思是“愿 **ʾÉl**（埃勒）活着”。**ʾÉl**（埃勒）是上帝的一个名字。
+（*YəḥīʾÉl* / יְחִיאֵל）（耶希¯埃勒）的意思是“愿 **ʾÉl**（埃勒）活着”。**ʾÉl**（埃勒）是上帝的一个名字。
 
 ## 一位首领的父亲
 
-Yəḥīʾél（耶希¯埃勒）属于 [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]（约¯阿¯弗）家。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）离开 [[Bavel|Bāvèl]]（巴¯苇勒）去 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的时候，他的儿子 [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]]（俄瓦德雅¯°）带着这一家的二百一十八个男人（*以斯拉记* 8:9）。
+YəḥīʾÉl（耶希¯埃勒）属于 [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]（约¯阿¯弗）家。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）离开 [[Bavel|Bāvèl]]（巴¯苇勒）去 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的时候，他的儿子 [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh]]（俄瓦德雅¯°）带着这一家的二百一十八个男人（*以斯拉记* 8:9）。
 
 在同一卷书的第 10 章，这个名字又出现三次：一次是在众人面前说话的那个人的[[Yeḥiʾel-pere-de-Shekhanyah|父亲]]，两次是娶了外族女子的男人。没有一个是 [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]（约¯阿¯弗）家的。
 
 ## 另见
 
-儿子：[[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]]（俄瓦德雅¯°）。
+儿子：[[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh]]（俄瓦德雅¯°）。
 
 ## 同名的人
 
 另有十个人也叫这个名字。
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél（耶希¯埃勒），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期的圣殿主管]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél（耶希¯埃勒），Hémān（亥玛¯恩）的后代]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél（耶希¯埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél（耶希¯埃勒），Ḥakhmōnī（海赫摩¯尼¯）的儿子]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél（耶希¯埃勒），Dāwid（达¯威德）时期的竖琴手]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél（耶希¯埃勒），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél（耶希¯埃勒），看守宝库的人]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél（耶希¯埃勒），ʿÉlām（蔼拉¯姆）家族里娶了外族女人的人]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél（耶希¯埃勒），Shəkhanyāh（舍桦恩雅¯°）的父亲]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél（耶希¯埃勒），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|YəḥīʾÉl（耶希¯埃勒），YoʾshiYYāhū（约′席伊雅¯胡¯）时期的圣殿主管]]
+- [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl（耶希¯埃勒），Hémān（亥玛¯恩）的后代]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl（耶希¯埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl（耶希¯埃勒），Ḥakhmōnī（海赫摩¯尼¯）的儿子]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl（耶希¯埃勒），Dāwid（达¯威德）时期的竖琴手]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl（耶希¯埃勒），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
+- [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl（耶希¯埃勒），看守宝库的人]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|YəḥīʾÉl（耶希¯埃勒），ʿÉlām（蔼拉¯姆）家族里娶了外族女人的人]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl（耶希¯埃勒），ShəkhanYāh（舍桦恩雅¯°）的父亲]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl（耶希¯埃勒），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 
@@ -48,3 +48,5 @@ Yəḥīʾél（耶希¯埃勒）属于 [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]
 — · יְחִיאֵל
 
 叫这个名字的不止一个人；编号 3171 是他们共用的。
+
+Nature : personne

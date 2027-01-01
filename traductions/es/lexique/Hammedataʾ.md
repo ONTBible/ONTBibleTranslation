@@ -22,7 +22,7 @@ Son momentos graves. [[Haman|Hāmān]] recibe el anillo del rey, que le permite 
 
 ## La palabra ʾĂgāgī
 
-A [[Haman|Hāmān]] lo llaman «*hijo de Hammədāthāʾ, el ʾĂgāgī*». Esta palabra puede hacer pensar en [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], el **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]] a quien [[Shaʾul-fils-de-Qish|Shāʾūl]] había vencido (*1 Samuel* 15:8). Hammədāthāʾ descendería entonces de un viejo enemigo de [[Yisraʾel|Yisřāʾél]]. El libro deja la palabra sin explicación.
+A [[Haman|Hāmān]] lo llaman «*hijo de Hammədāthāʾ, el ʾĂgāgī*». Esta palabra puede hacer pensar en [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], el **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]] a quien [[Shaʾul-fils-de-Qish|Shāʾūl]] había vencido (*1 Samuel* 15:8). Hammədāthāʾ descendería entonces de un viejo enemigo de [[Yisraʾel|YisřāʾÉl]]. El libro deja la palabra sin explicación.
 
 ## Ver también
 
@@ -37,3 +37,5 @@ Su hijo: [[Haman|Hāmān]].
 ## Source
 
 4099 · הַמְּדָתָא
+
+Nature : personne

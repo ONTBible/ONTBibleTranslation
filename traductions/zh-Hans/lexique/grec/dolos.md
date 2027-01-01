@@ -20,7 +20,7 @@
 
 七十士译本，就是希伯来圣经的希腊文译本，主要用它译（*miřmāh* / מִרְמָה | *dolos* / δόλος）（米尔玛¯°），欺骗：比较了 27 处用例，有 16 处是这样。[[Yitsḥaq|Yitsḥāq]]（易茨海¯刻）对 [[ʿEsaw|ʿÉsāw]]（蔼萨¯邬）说：“*你兄弟带着* miřmāh（米尔玛¯°）*来，把你的祝福拿走了*”（*创世记* 27:35）。
 
-这个兄弟是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗），后来得名 [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（易斯喇¯埃勒）的那个人。而 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）看见 [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]（讷撒恩埃勒）时说：“*看，这真是个* [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）*人，他里面没有* dolos（多罗斯）”（*约翰福音* 1:47）。这两处有没有关联，故事自己没有说。
+这个兄弟是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗），后来得名 [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]（易斯喇¯埃勒）的那个人。而 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）看见 [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]]（讷撒恩埃勒）时说：“*看，这真是个* [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）*人，他里面没有* dolos（多罗斯）”（*约翰福音* 1:47）。这两处有没有关联，故事自己没有说。
 
 ### 在嘴里
 

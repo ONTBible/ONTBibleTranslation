@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, kohén aus der Familie von Pashḥūř
+# YishmāʿÉʾl, kohén aus der Familie von Pashḥūř
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) bedeutet „**ʾÉl** hört“. **ʾÉl** ist ein Name Gottes.
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל) bedeutet „**ʾÉl** hört“. **ʾÉl** ist ein Name Gottes.
 
 ## Der Name des Sohnes einer Fremden
 
-Der erste [[Yishmaʿeʾl|Yishmāʿéʾl]] war der Sohn von [[ʾAvraham|ʾAvřāhām]] und [[Hagar|Hāgāř]], einer Frau aus [[Mitsrayim|Mitsřayim]]. Eines Tages wurden seine Mutter und er weggeschickt, mit Brot und einem Schlauch Wasser (*Genesis* 21:14).
+Der erste [[Yishmaʿeʾl|YishmāʿÉʾl]] war der Sohn von [[ʾAvraham|ʾAvřāhām]] und [[Hagar|Hāgāř]], einer Frau aus [[Mitsrayim|Mitsřayim]]. Eines Tages wurden seine Mutter und er weggeschickt, mit Brot und einem Schlauch Wasser (*Genesis* 21:14).
 
 Zur Zeit von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] trägt ein **kohén** aus der Familie von [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] diesen Namen. Er hat eine Fremde geheiratet, und man verlangt von ihm, sie wegzuschicken. Er ist der dritte seiner Familie auf der Liste (*Esra* 10:22). Das Buch stellt diese Verbindung nicht her.
 
@@ -22,11 +22,11 @@ Zur Zeit von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] trägt ein **kohén** aus 
 
 Fünf weitere Personen tragen ihn.
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl, Sohn von ʾAvřāhām]]
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl, Sohn von ʾĀtsél]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, Sohn von Nəthanyāh]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl, Sohn von Yəhōḥānān]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl, Vater von Zəvadyāhū]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl, Sohn von ʾAvřāhām]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl, Sohn von ʾĀtsél]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, Sohn von NəthanYāh]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl, Sohn von Yəhōḥānān]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl, Vater von ZəvadYāhū]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Fünf weitere Personen tragen ihn.
 — · יִשְׁמָעֵאל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3458 gehört ihnen allen.
+
+Nature : personne

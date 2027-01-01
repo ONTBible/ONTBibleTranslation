@@ -18,7 +18,7 @@ Con *mē*, «no», quiere decir «sino», «excepto». Unos escribas se indignan
 
 ### Preguntar
 
-*Ei* abre también una pregunta referida: «ver si», «preguntar si». Pero se lo encuentra al comienzo de una pregunta directa, allí donde el español no pondría nada. Los discípulos interrogan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Señor,* ¿ei *en este tiempo restableces el reinado para* [[Yisraʾel|Yisřāʾél]]?» (*Hechos de los Apóstoles* 1:6).
+*Ei* abre también una pregunta referida: «ver si», «preguntar si». Pero se lo encuentra al comienzo de una pregunta directa, allí donde el español no pondría nada. Los discípulos interrogan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Señor,* ¿ei *en este tiempo restableces el reinado para* [[Yisraʾel|YisřāʾÉl]]?» (*Hechos de los Apóstoles* 1:6).
 
 El hebreo tiene un pequeño signo para abrir una pregunta, *hă*, pegado a la primera palabra. En la Septuaginta, la traducción griega de la Biblia hebrea, es *ei* el que lo traduce 155 veces, de 483 usos comparados. ==Detrás de ese «si» extraño se puede oír una pregunta hebrea.==
 

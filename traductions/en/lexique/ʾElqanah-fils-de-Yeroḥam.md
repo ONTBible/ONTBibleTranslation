@@ -22,7 +22,7 @@ Each year, he goes up with his family to [[Shiloh]] to offer a sacrifice to **YH
 
 [[Peninnah|Pəninnāh]] humiliates [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], and it starts again every year. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] weeps and no longer eats. ʾÈlqānāh tries to console her: “*Why do you weep, why do you not eat, why is your **lév** sad? Am I not more **tōv** to you than ten sons?*” (*1 Samuel* 1:8).
 
-The text reports no answer. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] gets up and goes to pray alone. After the return home, she becomes pregnant, and [[Shemuʾel|Shəmūʾél]] is born.
+The text reports no answer. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] gets up and goes to pray alone. After the return home, she becomes pregnant, and [[Shemuʾel|ShəmūʾÉl]] is born.
 
 ## A father who lets his son go
 
@@ -40,7 +40,7 @@ House: [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], the father.
 
 Wives: [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] and [[Peninnah|Pəninnāh]].
 
-Son: [[Shemuʾel|Shəmūʾél]].
+Son: [[Shemuʾel|ShəmūʾÉl]].
 
 ## The same name
 
@@ -65,3 +65,5 @@ Seven other people bear it.
 — · אֶלְקָנָה
 
 Several people bear this name; the number 511 belongs to all of them.
+
+Nature : personne

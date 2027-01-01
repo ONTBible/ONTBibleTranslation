@@ -35,3 +35,5 @@ Die Stadt: [[Bavel|Bāvèl]]. Der große Gott dieser Stadt: [[Merodakh|Məřodā
 ## Source
 
 5524 · סֻכּוֹת בְּנוֹת
+
+Nature : dieu

@@ -10,7 +10,7 @@ Man packt ein Seil. Man nimmt eine Aufgabe in die Hand. Das Verb (*antilambanoma
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, stellt es mehreren hebräischen Verben gegenüber, ohne dass eines überwiegt. Sie bedeuten „festhalten“, „zupacken“, „stützen“, „tragen“.
 
-[[Miryam-mère-de-Yeshuaʿ|Miřyām]] sagt, dass **ʾĔlohīm** „antelabeto [[Yisraʾel|Yisřāʾél]], *seinen Knecht*“ (*Lukas* 1:54). [[Shaʾul-de-Tarsos|Shāʾūl]] zeigt den Ältesten von [[Efesos]] seine Hände. Sie haben für ihn und für seine Gefährten gearbeitet, und „*mit solcher Mühe soll man* antilambanesthai *der Schwachen*“ (*Apostelgeschichte* 20:35).
+[[Miryam-mère-de-Yeshuaʿ|Miřyām]] sagt, dass **ʾĔlohīm** „antelabeto [[Yisraʾel|YisřāʾÉl]], *seinen Knecht*“ (*Lukas* 1:54). [[Shaʾul-de-Tarsos|Shāʾūl]] zeigt den Ältesten von [[Efesos]] seine Hände. Sie haben für ihn und für seine Gefährten gearbeitet, und „*mit solcher Mühe soll man* antilambanesthai *der Schwachen*“ (*Apostelgeschichte* 20:35).
 
 Die dritte Stelle lässt sich auf zwei Arten verstehen. In *1. Timotheus* 6:2 können die Herren, die *antilambanomenoi* der Wohltat sind, die sein, die davon Nutzen haben, oder die, die sich darum bemühen.
 

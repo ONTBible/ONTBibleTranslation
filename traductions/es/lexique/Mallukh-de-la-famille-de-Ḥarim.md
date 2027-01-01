@@ -22,7 +22,7 @@ Otras cuatro personas lo llevan.
 
 - [[Mallukh-de-la-famille-de-Bani|Mallūkh de la familia de Bānī]]
 - [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh, jefe del pueblo que firma el compromiso]]
-- [[Mallukh-fils-de-Ḥashavyah|Mallūkh, hijo de Ḥăshavyāh]]
+- [[Mallukh-fils-de-Ḥashavyah|Mallūkh, hijo de ḤăshavYāh]]
 - [[Mallukh-kohen-chef-de-famille|Mallūkh, kohén jefe de familia]]
 
 ## Cómo lo sabemos
@@ -37,3 +37,5 @@ Otras cuatro personas lo llevan.
 — · מַלּוּךְ
 
 Varias personas llevan este nombre; el número 4409 es el de todas ellas.
+
+Nature : personne

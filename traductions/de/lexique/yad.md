@@ -41,7 +41,7 @@ Auch **YHWH** spricht so: „*Ich hebe meine Hand zu den **shāmayim** und sage:
 
 ## Die Hand von YHWH
 
-Sie schlägt: „*Die Hand von **YHWH** lag schwer auf den Leuten von [[ʾAshdod|Ashdōd]]*“ (1. Samuel 5:6). Und sie packt den, der ein Wort überbringen soll. „*Die Hand von **YHWH** war auf mir*“, sagt [[Yeḥezqeʾl|Yəḥèzqéʾl]], und dann wird er im Tal der Knochen abgesetzt (Ezechiel 37:1). ==Beide Male gibt es kein Entkommen.==
+Sie schlägt: „*Die Hand von **YHWH** lag schwer auf den Leuten von [[ʾAshdod|Ashdōd]]*“ (1. Samuel 5:6). Und sie packt den, der ein Wort überbringen soll. „*Die Hand von **YHWH** war auf mir*“, sagt [[Yeḥezqeʾl|YəḥèzqÉʾl]], und dann wird er im Tal der Knochen abgesetzt (Ezechiel 37:1). ==Beide Male gibt es kein Entkommen.==
 
 ## Eine Hand aus Stein
 
@@ -61,7 +61,7 @@ Sie schlägt: „*Die Hand von **YHWH** lag schwer auf den Leuten von [[ʾAshdod
 
 ## Formes
 
-yad · yadi · yado · yadeha · yadeinu · yadayim · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
+yad · yadi · yado · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
 
 ## Source
 

@@ -36,3 +36,5 @@ Dāwid（ダーウィㇳ゙）の時代、[[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ
 — · עֻזָּא
 
 この名を持つ人は何人もいます。5798番は、その全員に共通の番号です。
+
+Nature : personne

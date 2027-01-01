@@ -1,4 +1,4 @@
-# Pařʿoh, Ḥofřaʿ en tiempos de Tsidqiyyāhū
+# Pařʿoh, Ḥofřaʿ en tiempos de TsidqiYYāhū
 
 ## Pronunciación
 
@@ -14,15 +14,15 @@
 
 ## El ejército que hace levantar el asedio
 
-[[Bavel|Bāvèl]] rodea [[Yerushalayim|Yəřūshālayim]]. El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] había jurado obedecerle, y luego mandó pedir a [[Mitsrayim|Mitsřayim]] caballos y soldados (*Ezequiel* 17:15).
+[[Bavel|Bāvèl]] rodea [[Yerushalayim|Yəřūshālayim]]. El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] había jurado obedecerle, y luego mandó pedir a [[Mitsrayim|Mitsřayim]] caballos y soldados (*Ezequiel* 17:15).
 
-El ejército de Pařʿoh sale por fin. Ante esa noticia, la gente de [[Bavel|Bāvèl]] deja la ciudad (*Jeremías* 37:5). Se respira. Pero [[Yirmeyahu|Yiřməyāhū]] advierte: ese ejército va a volver a su tierra, y los otros regresarán a quemar [[Yerushalayim|Yəřūshālayim]]. Es lo que sucede.
+El ejército de Pařʿoh sale por fin. Ante esa noticia, la gente de [[Bavel|Bāvèl]] deja la ciudad (*Jeremías* 37:5). Se respira. Pero [[Yirmeyahu|YiřməYāhū]] advierte: ese ejército va a volver a su tierra, y los otros regresarán a quemar [[Yerushalayim|Yəřūshālayim]]. Es lo que sucede.
 
 ## El gran dragón del río
 
-Lejos de allí, en [[Bavel|Bāvèl]], [[Yeḥezqeʾl|Yəḥèzqéʾl]] habla también contra Pařʿoh. Lo ve como un gran *tannīn*, un dragón de las aguas, echado en medio de sus canales. La bestia dice: «*Mi río es mío, soy yo quien me hice*» (*Ezequiel* 29:3).
+Lejos de allí, en [[Bavel|Bāvèl]], [[Yeḥezqeʾl|YəḥèzqÉʾl]] habla también contra Pařʿoh. Lo ve como un gran *tannīn*, un dragón de las aguas, echado en medio de sus canales. La bestia dice: «*Mi río es mío, soy yo quien me hice*» (*Ezequiel* 29:3).
 
-**YHWH** le pondrá garfios en las mandíbulas y la arrojará al desierto, con todos los peces pegados a sus escamas. Para [[Yisraʾel|Yisřāʾél]], [[Mitsrayim|Mitsřayim]] no ha sido más que un bastón de caña: uno se apoya en él, se rompe y desgarra el hombro (*Ezequiel* 29:6-7).
+**YHWH** le pondrá garfios en las mandíbulas y la arrojará al desierto, con todos los peces pegados a sus escamas. Para [[Yisraʾel|YisřāʾÉl]], [[Mitsrayim|Mitsřayim]] no ha sido más que un bastón de caña: uno se apoya en él, se rompe y desgarra el hombro (*Ezequiel* 29:6-7).
 
 ## El brazo roto, el árbol derribado
 
@@ -30,9 +30,9 @@ Siguen otras imágenes. **YHWH** le ha roto un brazo a Pařʿoh, y nadie se lo h
 
 ## Unas piedras delante de su casa
 
-Después de la caída de [[Yerushalayim|Yəřūshālayim]], unos supervivientes huyen a [[Mitsrayim|Mitsřayim]] y se llevan a [[Yirmeyahu|Yiřməyāhū]]. En [[Taḥpanḥes|Taḥpanḥés]], él entierra unas grandes piedras a la entrada de la casa de Pařʿoh. El **mèlèkh** de [[Bavel|Bāvèl]] pondrá su trono encima (*Jeremías* 43:9-10).
+Después de la caída de [[Yerushalayim|Yəřūshālayim]], unos supervivientes huyen a [[Mitsrayim|Mitsřayim]] y se llevan a [[Yirmeyahu|YiřməYāhū]]. En [[Taḥpanḥes|Taḥpanḥés]], él entierra unas grandes piedras a la entrada de la casa de Pařʿoh. El **mèlèkh** de [[Bavel|Bāvèl]] pondrá su trono encima (*Jeremías* 43:9-10).
 
-Da por último una señal: Pařʿoh Ḥofřaʿ será entregado a sus enemigos, como lo fue [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] (*Jeremías* 44:30).
+Da por último una señal: Pařʿoh Ḥofřaʿ será entregado a sus enemigos, como lo fue [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] (*Jeremías* 44:30).
 
 La mayoría de estos pasajes dicen solo «Pařʿoh». Sus fechas convienen a Ḥofřaʿ. Para la toma de [[ʿAzzah|ʿAzzāh]], en *Jeremías* 47:1, se duda entre él y un rey más antiguo, [[Nekho|Nəkhoh]].
 
@@ -44,9 +44,9 @@ Otras ocho personas lo llevan.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, en tiempos de ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, en tiempos de Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, en tiempos de Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, en tiempos de Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, en tiempos de ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, el de la copa de vino]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, padre de Bithyāh]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, padre de BithYāh]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, que arroja a los niños al río]]
 
 ## Cómo lo sabemos
@@ -61,3 +61,5 @@ Otras ocho personas lo llevan.
 — · פַּרְעֹה
 
 Varias personas llevan este nombre; el número 6547 es el de todas ellas.
+
+Nature : personne

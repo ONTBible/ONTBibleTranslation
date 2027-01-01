@@ -21,7 +21,7 @@ El manantial está justo fuera de [[Yerushalayim|Yəřūshālayim]], al pie de l
 
 ## La fiesta interrumpida
 
-Años más tarde, [[Dawid|Dāwid]] es viejo. Su hijo [[ʾAdoniyyah|ʾĂdoniyyāhū]] quiere reinar. Invita a gente cerca del manantial, en la piedra de [[Zoḥelet|Zoḥèlèth]], y mata ovejas, bueyes y terneros gordos (*1 Reyes* 1:9).
+Años más tarde, [[Dawid|Dāwid]] es viejo. Su hijo [[ʾAdoniyyah|ʾĂdoniYYāhū]] quiere reinar. Invita a gente cerca del manantial, en la piedra de [[Zoḥelet|Zoḥèlèth]], y mata ovejas, bueyes y terneros gordos (*1 Reyes* 1:9).
 
 Están acabando de comer cuando oyen ruido en la ciudad (*1 Reyes* 1:41). ==Acaban de hacer rey a [[Shelomoh|Shəlomoh]], en otro manantial, [[Giḥon-source-de-Yerushalayim|Giḥōn]].== Los invitados se levantan, temblando, y cada uno se va por su lado (*1 Reyes* 1:49).
 
@@ -31,7 +31,7 @@ A menudo se lo reconoce en el pozo de Bir Ayyub, al mediodía de la ciudad vieja
 
 ## Ver también
 
-La que pasa la noticia: [[La-servante-de-ʿEn-Rogel|la sirvienta]]. El que celebra allí su fiesta: [[ʾAdoniyyah|ʾĂdoniyyāhū]].
+La que pasa la noticia: [[La-servante-de-ʿEn-Rogel|la sirvienta]]. El que celebra allí su fiesta: [[ʾAdoniyyah|ʾĂdoniYYāhū]].
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ La que pasa la noticia: [[La-servante-de-ʿEn-Rogel|la sirvienta]]. El que celeb
 ## Source
 
 5883 · עֵין רֹגֵל
+
+Nature : lieu

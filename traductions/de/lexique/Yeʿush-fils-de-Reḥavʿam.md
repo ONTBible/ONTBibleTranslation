@@ -15,13 +15,13 @@
 
 ## Der zuerst Genannte
 
-Yəʿūsh eröffnet die Liste der Söhne von [[Reḥavʿam|Řəḥavʿām]]. Seine Mutter ist [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], die zuerst genannte Ehefrau (*2. Chronik* 11:19). Er ist also vielleicht der Erstgeborene. Trotzdem wird er nicht **mèlèkh** werden. Sein Vater zieht [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] vor, den Sohn einer anderen Ehefrau, und stellt ihn an die Spitze seiner Brüder, damit er herrscht (*2. Chronik* 11:22). Die Bibel sagt nicht, wie Yəʿūsh das aufgenommen hat.
+Yəʿūsh eröffnet die Liste der Söhne von [[Reḥavʿam|Řəḥavʿām]]. Seine Mutter ist [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], die zuerst genannte Ehefrau (*2. Chronik* 11:19). Er ist also vielleicht der Erstgeborene. Trotzdem wird er nicht **mèlèkh** werden. Sein Vater zieht [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]] vor, den Sohn einer anderen Ehefrau, und stellt ihn an die Spitze seiner Brüder, damit er herrscht (*2. Chronik* 11:22). Die Bibel sagt nicht, wie Yəʿūsh das aufgenommen hat.
 
 ## Siehe auch
 
 Die Eltern: [[Reḥavʿam|Řəḥavʿām]], der Vater, und [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], die Mutter.
 
-Die Geschwister: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] und [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Die Geschwister: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] und [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## Derselbe Name
 
@@ -43,3 +43,5 @@ Vier weitere Personen tragen ihn.
 — · יְעוּשׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3266 gehört ihnen allen.
+
+Nature : personne

@@ -35,3 +35,5 @@ Quien cambiara esa orden sería atado a una viga arrancada de su propia casa (*E
 ## Source
 
 8370 · שְׁתַר בּוֹזְנַי
+
+Nature : personne

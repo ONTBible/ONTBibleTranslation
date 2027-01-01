@@ -12,7 +12,7 @@
 
 Die (*siagōn* / σιαγών) ist zuerst ein Knochen: der Kiefer, von einem Menschen, einem Rind, einem Kamel. Das Wort bezeichnet auch die Wange, die ihn bedeckt.
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt es an 7 von 8 Stellen für (*ləḥī* / לְחִי | *siagōn* / σιαγών), den Kiefer. Den Schlag auf diese Stelle kennt schon das Hebräische. [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] schlägt [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] auf die Wange und fragt ihn, welchen Weg die **Řūaḥ** von **YHWH** genommen hat, um mit ihm zu sprechen (*1. Könige* 22:24).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt es an 7 von 8 Stellen für (*ləḥī* / לְחִי | *siagōn* / σιαγών), den Kiefer. Den Schlag auf diese Stelle kennt schon das Hebräische. [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]] schlägt [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] auf die Wange und fragt ihn, welchen Weg die **Řūaḥ** von **YHWH** genommen hat, um mit ihm zu sprechen (*1. Könige* 22:24).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht von einem ähnlichen Schlag: „*Wer dir auf die rechte* siagona *eine Ohrfeige gibt, dem wende auch die andere zu*“ (*Matthäus* 5:39). *Lukas* 6:29 sagt nicht, welche es ist: „*Dem, der dich auf die* siagona *schlägt, halte auch die andere hin*“.
 

@@ -66,3 +66,5 @@ Der, der ihn anführt: [[Shaʾul-de-Tarsos|Shāʾūl]].
 ## Source
 
 2265 · חֲבַקּוּק
+
+Nature : personne

@@ -14,7 +14,7 @@ Aus *thrix*, dem Haar, bildet das Griechische (*trikhinos* / τρίχινος): 
 
 Beim Öffnen des sechsten Siegels „*wurde die Sonne schwarz wie ein* trikhinos *Sack, und der ganze Mond wurde wie Blut*“ (*Offenbarung* 6:12). Der Stoff gibt die Farbe.
 
-Bei [[Zekharyah-le-naviʾ|Zəkhařyāh]] ist der Mantel aus Haar die Kleidung der **nəvīʾīm**. Es kommt ein Tag, sagt er, an dem sie ihn nicht mehr anziehen, um zu täuschen (*Sacharja* 13:4).
+Bei [[Zekharyah-le-naviʾ|ZəkhařYāh]] ist der Mantel aus Haar die Kleidung der **nəvīʾīm**. Es kommt ein Tag, sagt er, an dem sie ihn nicht mehr anziehen, um zu täuschen (*Sacharja* 13:4).
 
 ## Woher wir das wissen
 

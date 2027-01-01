@@ -35,3 +35,5 @@
 ## Source
 
 7208 · רְאוּמָה
+
+Nature : personne

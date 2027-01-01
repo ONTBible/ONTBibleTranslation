@@ -13,7 +13,7 @@
 
 ## Eine Station im Land des Kupfers
 
-*Numeri* 33 zählt die Lagerplätze von [[Yisraʾel|Yisřāʾél]] auf, von [[Mitsrayim|Mitsřayim]] bis zum [[Yarden|Yařdén]]. Pūnon ist einer davon, gegen Ende, als das Volk [[ʾEdom|ʾĔdōm]] umgeht (*Numeri* 33:42-43).
+*Numeri* 33 zählt die Lagerplätze von [[Yisraʾel|YisřāʾÉl]] auf, von [[Mitsrayim|Mitsřayim]] bis zum [[Yarden|Yařdén]]. Pūnon ist einer davon, gegen Ende, als das Volk [[ʾEdom|ʾĔdōm]] umgeht (*Numeri* 33:42-43).
 
 Gewöhnlich erkennt man es in Faynan wieder, im heutigen Jordanien, zwischen dem Toten Meer und dem Roten Meer. Der Name hat sich erhalten. ==Dort liegen die größten Kupferminen der Gegend==, in denen seit Jahrtausenden gearbeitet wurde.
 
@@ -37,3 +37,5 @@ Das Sippenoberhaupt mit dem fast gleichen Namen: [[Pinon|Pīnon]]. Das Land: [[�
 ## Source
 
 6325 · פּוּנֹן
+
+Nature : lieu

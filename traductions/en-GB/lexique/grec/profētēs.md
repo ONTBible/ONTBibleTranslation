@@ -23,7 +23,7 @@ At times the Greek put two other Hebrew titles under the same name, the *řoʾè
 
 ### Men and books
 
-The word refers first to those of long ago, through whom **ʾĔlohīm** spoke: “*the* profētou [[Yoʾel|Yōʾél]]”, for example (*Acts of the Apostles* 2:16). It also refers to their books. On the road, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explains the Scriptures “*beginning with* [[Mosheh|Moshèh]] *and with all the* profētōn” (*Luke* 24:27).
+The word refers first to those of long ago, through whom **ʾĔlohīm** spoke: “*the* profētou [[Yoʾel|YōʾÉl]]”, for example (*Acts of the Apostles* 2:16). It also refers to their books. On the road, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explains the Scriptures “*beginning with* [[Mosheh|Moshèh]] *and with all the* profētōn” (*Luke* 24:27).
 
 There are living ones too. [[Yehudah-surnomme-Barsabbas|Yəhūdāh]] and [[Silas]], “*being* profētai *themselves*”, encourage the brothers at length (*Acts of the Apostles* 15:32). In the list that [[Shaʾul-de-Tarsos|Shāʾūl]] gives, they come second, after the **shəlīḥīm** (*1 Corinthians* 12:28).
 

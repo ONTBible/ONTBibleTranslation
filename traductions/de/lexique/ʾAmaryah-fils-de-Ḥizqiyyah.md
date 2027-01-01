@@ -1,4 +1,4 @@
-# ʾĂmařyāh, Sohn von Ḥizqiyyāh
+# ʾĂmařYāh, Sohn von ḤizqiYYāh
 
 ## Aussprache
 
@@ -10,30 +10,30 @@
 
 ## Der **Shém**
 
-(*ʾĂmařyāh* / אֲמַרְיָה). Der Name bedeutet „Yāh hat versprochen“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʾĂmařYāh* / אֲמַרְיָה). Der Name bedeutet „Yāh hat versprochen“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## In der Mitte von vier Vätern
 
-Das Buch von [[Tsefanyah|Tsəfanyāh]] beginnt mit einer langen Reihe von Vätern: [[Kushi-fils-de-Gedalyah|Kūshī]], [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]], ʾĂmařyāh, [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]] (*Zefanja* 1:1). ʾĂmařyāh ist der Urgroßvater. Gewöhnlich nennt ein Buch dieser Art den Vater und hört dort auf.
+Das Buch von [[Tsefanyah|TsəfanYāh]] beginnt mit einer langen Reihe von Vätern: [[Kushi-fils-de-Gedalyah|Kūshī]], [[Gedalyah-fils-d-ʾAmaryah|GədalYāh]], ʾĂmařYāh, [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]] (*Zefanja* 1:1). ʾĂmařYāh ist der Urgroßvater. Gewöhnlich nennt ein Buch dieser Art den Vater und hört dort auf.
 
-Wenn sein eigener Vater, [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]], der **mèlèkh** ist, der diesen Namen trug, dann war ʾĂmařyāh ein Königssohn. Der Text sagt es nicht. Kein anderes Buch gibt diesem König einen Sohn mit diesem Namen.
+Wenn sein eigener Vater, [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]], der **mèlèkh** ist, der diesen Namen trug, dann war ʾĂmařYāh ein Königssohn. Der Text sagt es nicht. Kein anderes Buch gibt diesem König einen Sohn mit diesem Namen.
 
 ## Siehe auch
 
-Das Haus: [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]], der Vater.
+Das Haus: [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]], der Vater.
 
-Der Sohn: [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]].
+Der Sohn: [[Gedalyah-fils-d-ʾAmaryah|GədalYāh]].
 
 ## Derselbe Name
 
 Sechs weitere Personen tragen ihn.
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh aus der zweiten Familie von Bānī]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh, Sohn von Məřāyōth]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh, Sohn von Shəfatyāh]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh, Sohn von ʿĂzařyāh]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh, Sohn von Ḥèvřōn]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh, kohén und Familienoberhaupt]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařYāh aus der zweiten Familie von Bānī]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh, Sohn von Məřāyōth]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh, Sohn von ShəfatYāh]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh, Sohn von ʿĂzařYāh]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh, Sohn von Ḥèvřōn]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh, kohén und Familienoberhaupt]]
 
 ## Woher wir das wissen
 
@@ -47,3 +47,5 @@ Sechs weitere Personen tragen ihn.
 — · אֲמַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 568 gehört ihnen allen.
+
+Nature : personne

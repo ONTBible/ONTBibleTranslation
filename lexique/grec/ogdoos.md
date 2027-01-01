@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-« *Au jour* ogdoē, *ils vinrent circoncire le petit enfant* » (*Luc* 1:59) : c'est le fils de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]. (*ogdoos* / ὄγδοος) veut dire « huitième », et ce jour-là est fixé par la *Tōřāh* (*Lévitique* 12:3). La Septante, la traduction grecque de la Bible hébraïque, rend ainsi (*shəmīnī* / שְׁמִינִי | *ogdoos* / ὄγδοος) dans 22 de ses 24 emplois comparés. [[ʾAvraham|ʾAvřāhām]] avait fait de même pour [[Yitsḥaq|Yitsḥāq]] (*Actes* 7:8).
+« *Au jour* ogdoē, *ils vinrent circoncire le petit enfant* » (*Luc* 1:59) : c'est le fils de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]. (*ogdoos* / ὄγδοος) veut dire « huitième », et ce jour-là est fixé par la *Tōřāh* (*Lévitique* 12:3). La Septante, la traduction grecque de la Bible hébraïque, rend ainsi (*shəmīnī* / שְׁמִינִי | *ogdoos* / ὄγδοος) dans 22 de ses 24 emplois comparés. [[ʾAvraham|ʾAvřāhām]] avait fait de même pour [[Yitsḥaq|Yitsḥāq]] (*Actes* 7:8).
 
 Le grec a aussi un tour que le français n'a pas. « *Il garda,* ogdoon, [[Noaḥ]] » (*2 Pierre* 2:5) ne veut pas dire qu'il est le dernier d'une file. Cela veut dire : lui et sept autres, ==huit en tout==.
 

@@ -19,7 +19,7 @@ The foot is also ==someone arriving==. “*Look, the* podes *of those who have b
 
 You throw yourself at the feet of the person you are begging. [[Yaʾir-chef-de-synagogue|Yāʾīř]], a synagogue leader, sees [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and “*falls at his* podes” (*Mark* 5:22).
 
-You sit there to learn. [[Miryam-de-Beit-Anyah|Miřyām]], “*seated at the* podes *of* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *was listening to his word*” (*Luke* 10:39). [[Shaʾul-de-Tarsos|Shāʾūl]] says he was brought up in [[Yerushalayim|Yəřūshālayim]] “*at the* podes *of* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]]” (*Acts of the Apostles* 22:3).
+You sit there to learn. [[Miryam-de-Beit-Anyah|Miřyām]], “*seated at the* podes *of* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *was listening to his word*” (*Luke* 10:39). [[Shaʾul-de-Tarsos|Shāʾūl]] says he was brought up in [[Yerushalayim|Yəřūshālayim]] “*at the* podes *of* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]]” (*Acts of the Apostles* 22:3).
 
 During a meal, the movement is reversed. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pours water into a basin and begins “*to wash the* podes *of the disciples*” (*John* 13:5).
 

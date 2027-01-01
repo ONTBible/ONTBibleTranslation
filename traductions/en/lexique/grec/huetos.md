@@ -14,7 +14,7 @@ Greek has several words for rain. *Psekas* is drizzle, *ombros* is rain that goe
 
 ### Rain is given and held back
 
-In the Septuagint, the Greek translation of the Hebrew Bible, *huetos* stands for two Hebrew words for rain: (*mātāř* / מָטָר | *huetos* / ὑετός), 27 uses out of 49 compared, and *gèshèm*, 18 uses. The first is the word [[ʾEliyyahu|ʾÉliyyāhū]] speaks in front of king [[ʾAḥʾav|ʾAḥʾāv]]: no dew and no *mātāř*, except at his word (*1 Kings* 17:1).
+In the Septuagint, the Greek translation of the Hebrew Bible, *huetos* stands for two Hebrew words for rain: (*mātāř* / מָטָר | *huetos* / ὑετός), 27 uses out of 49 compared, and *gèshèm*, 18 uses. The first is the word [[ʾEliyyahu|ʾÉliYYāhū]] speaks in front of king [[ʾAḥʾav|ʾAḥʾāv]]: no dew and no *mātāř*, except at his word (*1 Kings* 17:1).
 
 The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] recalls this story: “*he prayed again, and the* **shāmayim** *gave* hueton, *and the* **ʾèřèts** *made its fruit sprout*” (*James* 5:18).
 

@@ -22,7 +22,7 @@ Fifteen of the twenty-one uses are in the letters to [[Timoteos|Timotheos]] and 
 
 The word appears only four times in the plural. Each time, it means the teachings of human beings, or those of the *daimonia*.
 
-This is how [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*It is in vain that they revere me, teaching as* didaskalias *commandments of men*” (*Matthew* 15:9). The Hebrew speaks of their **yiřʾāh**, which has become a commandment of **ʾănāshīm**, a thing learned (*Isaiah* 29:13).
+This is how [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*It is in vain that they revere me, teaching as* didaskalias *commandments of men*” (*Matthew* 15:9). The Hebrew speaks of their **yiřʾāh**, which has become a commandment of **ʾănāshīm**, a thing learned (*Isaiah* 29:13).
 
 ## How we know this
 

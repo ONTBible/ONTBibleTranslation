@@ -10,11 +10,11 @@ Doch der König hat Angst. Das Heer der [[Pelishtim|Pəlishtīm]] ist da, und **
 
 Er wechselt die Kleider und kommt nachts, mit zwei Männern. Sie ist misstrauisch: „*Du weißt, was [[Shaʾul-fils-de-Qish|Shāʾūl]] getan hat. Warum stellst du meiner **nèfèsh** eine Falle, damit ich sterbe?*“ (*1. Samuel* 28:9). Die **nèfèsh**, das ist ihr Leben selbst. Er schwört ihr bei **YHWH**, dass ihr nichts geschehen wird.
 
-„*Wen soll ich dir heraufsteigen lassen?*“ Er antwortet: [[Shemuʾel|Shəmūʾél]]. Sie sieht ihn, und sie schreit: „*Warum hast du mich getäuscht? Du bist [[Shaʾul-fils-de-Qish|Shāʾūl]]!*“ (*1. Samuel* 28:12). Der Text erklärt nicht, woran sie es in diesem Augenblick erkennt.
+„*Wen soll ich dir heraufsteigen lassen?*“ Er antwortet: [[Shemuʾel|ShəmūʾÉl]]. Sie sieht ihn, und sie schreit: „*Warum hast du mich getäuscht? Du bist [[Shaʾul-fils-de-Qish|Shāʾūl]]!*“ (*1. Samuel* 28:12). Der Text erklärt nicht, woran sie es in diesem Augenblick erkennt.
 
 ## Was sie sieht
 
-Der König selbst sieht nichts. Er muss sie fragen. „*Ich habe **ʾĕlohīm** aus der Erde heraufsteigen sehen*“ (*1. Samuel* 28:13). Das Wort, in der Mehrzahl, bezeichnet hier, was aus der anderen Welt kommt. Wie sieht er aus? „*Ein alter Mann steigt herauf, in einen Mantel gehüllt*“ (*1. Samuel* 28:14). [[Shaʾul-fils-de-Qish|Shāʾūl]] erkennt [[Shemuʾel|Shəmūʾél]].
+Der König selbst sieht nichts. Er muss sie fragen. „*Ich habe **ʾĕlohīm** aus der Erde heraufsteigen sehen*“ (*1. Samuel* 28:13). Das Wort, in der Mehrzahl, bezeichnet hier, was aus der anderen Welt kommt. Wie sieht er aus? „*Ein alter Mann steigt herauf, in einen Mantel gehüllt*“ (*1. Samuel* 28:14). [[Shaʾul-fils-de-Qish|Shāʾūl]] erkennt [[Shemuʾel|ShəmūʾÉl]].
 
 Der Tote kündigt dem König die Niederlage an: „*Morgen werdet ihr, du und deine Söhne, bei mir sein*“ (*1. Samuel* 28:19). [[Shaʾul-fils-de-Qish|Shāʾūl]] fällt der Länge nach hin. Er hat seit einem Tag und einer Nacht nichts gegessen.
 
@@ -31,3 +31,5 @@ Er lehnt ab. Sie dringt in ihn, zusammen mit den beiden Männern, und er gibt na
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

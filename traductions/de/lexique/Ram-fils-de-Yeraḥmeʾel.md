@@ -1,4 +1,4 @@
-# Řām, Sohn von Yəřaḥməʾél
+# Řām, Sohn von YəřaḥməʾÉl
 
 ## Aussprache
 
@@ -13,15 +13,15 @@
 
 ## Der Erstgeborene eines Erstgeborenen
 
-Sein Vater [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] ist der Erstgeborene von [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Er selbst ist der Erstgeborene von [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]. Der Vers wiederholt das Wort zweimal hintereinander (*1. Chronik* 2:25).
+Sein Vater [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] ist der Erstgeborene von [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Er selbst ist der Erstgeborene von [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]. Der Vers wiederholt das Wort zweimal hintereinander (*1. Chronik* 2:25).
 
-Er trägt den Namen seines Onkels, eines anderen [[Ram-fils-de-Ḥetsron|Řām]], des Ahnen von [[Dawid|Dāwid]]. Man darf die beiden nicht verwechseln. Die Söhne von Řām, dem Sohn von [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], sind [[Maʿats]], [[Yamin-fils-de-Ram|Yāmīn]] und [[ʿEqer|ʿÉqèř]] (*1. Chronik* 2:27). Sein Zweig endet dort im Buch.
+Er trägt den Namen seines Onkels, eines anderen [[Ram-fils-de-Ḥetsron|Řām]], des Ahnen von [[Dawid|Dāwid]]. Man darf die beiden nicht verwechseln. Die Söhne von Řām, dem Sohn von [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], sind [[Maʿats]], [[Yamin-fils-de-Ram|Yāmīn]] und [[ʿEqer|ʿÉqèř]] (*1. Chronik* 2:27). Sein Zweig endet dort im Buch.
 
 ## Siehe auch
 
-Das Haus: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], der Vater.
+Das Haus: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], der Vater.
 
-Die Brüder: [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]] und [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
+Die Brüder: [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]] und [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
 Die Kinder: [[Maʿats]], [[Yamin-fils-de-Ram|Yāmīn]] und [[ʿEqer|ʿÉqèř]].
 
@@ -44,3 +44,5 @@ Zwei weitere Personen tragen ihn.
 — · רָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 7410 gehört ihnen allen.
+
+Nature : personne

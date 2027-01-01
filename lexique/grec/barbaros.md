@@ -17,7 +17,7 @@ Le français « barbare » trompe donc, surtout à [[Melite|Melitē]]. Les *ba
 
 Ailleurs, « *Aux* [[Hellenes|Hellēnes]] *et aux* barbarois » veut dire à tout le monde (*Romains* 1:14).
 
-La Septante, la traduction grecque de la Bible hébraïque, n'offre que deux emplois comparés. Dans l'un, l'hébreu a *loʿéz*, un verbe qui dit marmonner : c'est le peuple étranger d'où sort [[Yisraʾel|Yisřāʾél]] (*Psaumes* 114:1).
+La Septante, la traduction grecque de la Bible hébraïque, n'offre que deux emplois comparés. Dans l'un, l'hébreu a *loʿéz*, un verbe qui dit marmonner : c'est le peuple étranger d'où sort [[Yisraʾel|YisřāʾÉl]] (*Psaumes* 114:1).
 
 ## D'où nous le savons
 

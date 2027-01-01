@@ -32,3 +32,5 @@
 ## Source
 
 8230 · שִׁפְעִי
+
+Nature : personne

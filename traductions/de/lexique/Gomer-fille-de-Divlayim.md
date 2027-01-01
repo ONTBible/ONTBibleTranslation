@@ -22,7 +22,7 @@ Das Haus: [[Divlayim]], der Vater.
 
 Der **ʾīsh**: [[Hosheaʿ|Hōshéaʿ]].
 
-Die Kinder: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] und [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]].
+Die Kinder: [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]] und [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]].
 
 ## Derselbe Name
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · גֹּמֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 1586 gehört ihnen allen.
+
+Nature : personne

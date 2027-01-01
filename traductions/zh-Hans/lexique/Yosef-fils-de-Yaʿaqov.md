@@ -54,7 +54,7 @@ Yōséf（约¯塞夫）再也忍不住了。“*我是 Yōséf（约¯塞夫）
 
 ## 另见
 
-父母：父亲 [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（易斯喇¯埃勒），母亲 [[Raḥel|Řāḥél]]（喇¯黑勒）。
+父母：父亲 [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]（易斯喇¯埃勒），母亲 [[Raḥel|Řāḥél]]（喇¯黑勒）。
 
 兄弟姐妹：[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（叻乌¯韦恩）、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）、[[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）、[[Dan-fils-de-Yaʿaqov|Dān]]（达¯恩）、[[Naftali|Naftālī]]（纳夫塔¯利¯）、[[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）、[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易斯萨¯桦¯尔）、[[Zevulun|Zəvūlun]]（泽武¯鲁恩）、[[Dinah|Dīnāh]]（迪¯纳¯°）和 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）。
 
@@ -67,12 +67,12 @@ Yōséf（约¯塞夫）再也忍不住了。“*我是 Yōséf（约¯塞夫）
 另有九个人也叫这个名字。
 
 - [[Yosef-de-Harimataia|Harimathaia（哈喱玛撒怡娅）的 Yōséf（约¯塞夫）]]
-- [[Yosef-de-la-famille-de-Shevanyah|Shəvanyāh（舍瓦恩雅¯°）家族的 Yōséf（约¯塞夫）]]
+- [[Yosef-de-la-famille-de-Shevanyah|ShəvanYāh（舍瓦恩雅¯°）家族的 Yōséf（约¯塞夫）]]
 - [[Yosef-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Yōséf（约¯塞夫）]]
 - [[Yosef-appele-Barsabbas|Yōséf（约¯塞夫），又叫 Barsabbas（巴洱萨卜巴斯）]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf（约¯塞夫），ʾĀsāf（阿¯萨¯夫）的儿子]]
 - [[Yosef-fils-de-Ionan|Yōséf（约¯塞夫），Iōnan（怡欧¯纳恩）的儿子]]
-- [[Yosef-fils-de-Mattityah|Yōséf（约¯塞夫），Mattithyāh（玛特提思雅¯°）的儿子]]
+- [[Yosef-fils-de-Mattityah|Yōséf（约¯塞夫），MattithYāh（玛特提思雅¯°）的儿子]]
 - [[Yosef-pere-de-Yigʾal|Yōséf（约¯塞夫），Yigʾāl（易格阿¯勒）的父亲]]
 - [[Yosef-epoux-de-Miryam|Yōséf（约¯塞夫），Miřyām（米尔雅¯姆）的丈夫]]
 
@@ -89,3 +89,5 @@ Yōséf（约¯塞夫）再也忍不住了。“*我是 Yōséf（约¯塞夫）
 G2501 · Ἰωσήφ
 
 叫这个名字的不止一个人；编号 3130 是他们共用的。
+
+Nature : personne

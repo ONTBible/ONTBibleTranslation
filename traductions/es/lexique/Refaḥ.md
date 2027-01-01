@@ -32,3 +32,5 @@ Sus hermanos y hermanas: [[Sheʾerah|Shèʾĕřāh]] y [[Reshef|Řèshèf]].
 ## Source
 
 7506 · רֶפַח
+
+Nature : personne

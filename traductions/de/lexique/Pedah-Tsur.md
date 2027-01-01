@@ -20,13 +20,13 @@ Auf der Liste der zwölf Oberhäupter, die [[Mosheh|Moshèh]] helfen, enthalten 
 
 Ein Fels gibt in der Wüste Schatten und Schutz. Familien aus mehreren Stämmen haben dieses Wort gewählt, um von ihrem Gott zu sprechen.
 
-## Der Vater von Gamlīʾél
+## Der Vater von GamlīʾÉl
 
-Pədāh-Tsūř selbst tut nichts in der Erzählung. Man nennt ihn fünfmal, weil sein Sohn [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél]] das Oberhaupt des Stammes ist. Das Hebräische schreibt seinen Namen mal in einem Wort (*Numeri* 1:10; 2:20), mal in zwei (*Numeri* 7:54; 10:23).
+Pədāh-Tsūř selbst tut nichts in der Erzählung. Man nennt ihn fünfmal, weil sein Sohn [[Gamliʾel-fils-de-Pedah-Tsur|GamlīʾÉl]] das Oberhaupt des Stammes ist. Das Hebräische schreibt seinen Namen mal in einem Wort (*Numeri* 1:10; 2:20), mal in zwei (*Numeri* 7:54; 10:23).
 
 ## Siehe auch
 
-Der Sohn: [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél]].
+Der Sohn: [[Gamliʾel-fils-de-Pedah-Tsur|GamlīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Der Sohn: [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél]].
 ## Source
 
 6301 · פְּדָה־צוּר
+
+Nature : personne

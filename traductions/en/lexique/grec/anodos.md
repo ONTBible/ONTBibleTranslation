@@ -10,7 +10,7 @@
 
 In Athens, the path that climbs to the Acropolis is an (*anodos* / ἄνοδος): *hodos*, “the way”, and *ana*, “upward”. The word is also used for a journey inland, and for a star rising. Plato uses it for the **nèfèsh** that rises toward what thought alone can see.
 
-[[Mikhaʾel|Mīkhāʾél]] warns [[Shet|Shéth]] that his father has only three days left to live. “*When his* **nèfèsh** *goes out, you are going to behold its* anodos, *fearsome*” (*Apocalypse of Moses*, chapter 13).
+[[Mikhaʾel|MīkhāʾÉl]] warns [[Shet|Shéth]] that his father has only three days left to live. “*When his* **nèfèsh** *goes out, you are going to behold its* anodos, *fearsome*” (*Apocalypse of Moses*, chapter 13).
 
 ## How we know this
 

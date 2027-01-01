@@ -34,3 +34,5 @@
 ## Source
 
 1441 · גִּדְעֹנִי
+
+Nature : personne

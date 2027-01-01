@@ -15,13 +15,13 @@
 
 ## Eine Nacht im Block
 
-Pashḥūř ist **kohén**. Er hat ein wichtiges Amt: Er ist der oberste Aufseher im Haus von **YHWH**. Dort hört er, wie [[Yirmeyahu|Yiřməyāhū]] das Unheil der Stadt ankündigt.
+Pashḥūř ist **kohén**. Er hat ein wichtiges Amt: Er ist der oberste Aufseher im Haus von **YHWH**. Dort hört er, wie [[Yirmeyahu|YiřməYāhū]] das Unheil der Stadt ankündigt.
 
-Er schlägt den **nāvīʾ**. Dann schließt er ihn in den Block, am oberen Tor von [[Binyamin|Binyāmin]], im Haus von **YHWH** selbst (*Jeremia* 20:2). Dieser Block war aus Holz und hielt den Körper fest. [[Yirmeyahu|Yiřməyāhū]] bleibt bis zum nächsten Tag darin.
+Er schlägt den **nāvīʾ**. Dann schließt er ihn in den Block, am oberen Tor von [[Binyamin|Binyāmin]], im Haus von **YHWH** selbst (*Jeremia* 20:2). Dieser Block war aus Holz und hielt den Körper fest. [[Yirmeyahu|YiřməYāhū]] bleibt bis zum nächsten Tag darin.
 
 ## Schrecken von allen Seiten
 
-Am Morgen macht Pashḥūř ihn los. [[Yirmeyahu|Yiřməyāhū]] sagt zu ihm: „*Nicht Pashḥūř hat **YHWH** dich genannt, sondern Māgōř mi-Sāvīv*“ (*Jeremia* 20:3). Diese Wörter bedeuten „Schrecken von allen Seiten“.
+Am Morgen macht Pashḥūř ihn los. [[Yirmeyahu|YiřməYāhū]] sagt zu ihm: „*Nicht Pashḥūř hat **YHWH** dich genannt, sondern Māgōř mi-Sāvīv*“ (*Jeremia* 20:3). Diese Wörter bedeuten „Schrecken von allen Seiten“.
 
 Er erklärt diesen Namen. Pashḥūř wird für sich selbst und für seine Freunde zum Schrecken werden. Er wird sehen, wie sie durch das Schwert fallen. Ganz [[Yehudah|Yəhūdāh]] wird dem **mèlèkh** von [[Bavel|Bāvèl]] ausgeliefert.
 
@@ -32,9 +32,9 @@ Er erklärt diesen Namen. Pashḥūř wird für sich selbst und für seine Freun
 Vier weitere Personen tragen ihn.
 
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř, Vorfahr einer Familie von kohănīm]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, Sohn von Malkiyyāh, von Tsidqiyyāhū gesandt]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, Sohn von MalkiYYāh, von TsidqiYYāhū gesandt]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř, kohén, der die Verpflichtung besiegelt]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, Vater von Gədalyāhū]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, Vater von GədalYāhū]]
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Vier weitere Personen tragen ihn.
 — · פַּשְׁחוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 6583 gehört ihnen allen.
+
+Nature : personne

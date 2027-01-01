@@ -29,3 +29,5 @@
 ## Source
 
 2125 · זִיזָה
+
+Nature : personne

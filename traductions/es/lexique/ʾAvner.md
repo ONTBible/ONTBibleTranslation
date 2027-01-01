@@ -20,31 +20,31 @@
 
 Más tarde, [[Shaʾul-fils-de-Qish|Shāʾūl]] persigue a [[Dawid|Dāwid]] en el desierto. Una noche, todo el campamento duerme, ʾAvnéř también. [[Dawid|Dāwid]] se desliza hasta el **mèlèkh**, toma su lanza y su jarro de agua, y luego se aleja a una altura.
 
-Desde allí grita: «*¿No eres un hombre? ¿Quién es como tú en [[Yisraʾel|Yisřāʾél]]? ¿Por qué no has guardado a tu señor, el **mèlèkh**?*» (*1 Samuel* 26:15). El relato no da ninguna respuesta de ʾAvnéř.
+Desde allí grita: «*¿No eres un hombre? ¿Quién es como tú en [[Yisraʾel|YisřāʾÉl]]? ¿Por qué no has guardado a tu señor, el **mèlèkh**?*» (*1 Samuel* 26:15). El relato no da ninguna respuesta de ʾAvnéř.
 
 ## El joven que corría demasiado rápido
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] muere. ʾAvnéř toma a uno de sus hijos, [[ʾIsh-Boshet|ʾĪsh-Boshèth]], y lo hace reinar. [[Dawid|Dāwid]] reina por su lado, en [[Ḥevron|Ḥèvřōn]]. Los dos ejércitos se encuentran en [[Givʿon|Givʿōn]], y el de ʾAvnéř es vencido.
 
-[[ʿAsahʾel|ʿĂsāhʾél]], un hermano de [[Yoʾav|Yōʾāv]], el comandante de [[Dawid|Dāwid]], se lanza a perseguirlo. Corre como una gacela. Dos veces ʾAvnéř le pide que se desvíe: «*¿Por qué habría de golpearte y echarte a tierra? ¿Cómo levantaría mi rostro hacia [[Yoʾav|Yōʾāv]], tu hermano?*» (*2 Samuel* 2:22). El joven se niega. ʾAvnéř lo golpea en el vientre con la parte de atrás de su lanza, y él muere.
+[[ʿAsahʾel|ʿĂsāhʾÉl]], un hermano de [[Yoʾav|Yōʾāv]], el comandante de [[Dawid|Dāwid]], se lanza a perseguirlo. Corre como una gacela. Dos veces ʾAvnéř le pide que se desvíe: «*¿Por qué habría de golpearte y echarte a tierra? ¿Cómo levantaría mi rostro hacia [[Yoʾav|Yōʾāv]], tu hermano?*» (*2 Samuel* 2:22). El joven se niega. ʾAvnéř lo golpea en el vientre con la parte de atrás de su lanza, y él muere.
 
 ## Cambia de bando
 
-[[ʾIsh-Boshet|ʾĪsh-Boshèth]] reprocha a ʾAvnéř haber ido a [[Ritspah|Řitspāh]], una mujer de [[Shaʾul-fils-de-Qish|Shāʾūl]]. ʾAvnéř se enfurece: «*¿Soy yo una cabeza de perro?*» (*2 Samuel* 3:8). Jura dar a [[Dawid|Dāwid]] todo [[Yisraʾel|Yisřāʾél]]. [[ʾIsh-Boshet|ʾĪsh-Boshèth]] le tiene tanto miedo que no responde.
+[[ʾIsh-Boshet|ʾĪsh-Boshèth]] reprocha a ʾAvnéř haber ido a [[Ritspah|Řitspāh]], una mujer de [[Shaʾul-fils-de-Qish|Shāʾūl]]. ʾAvnéř se enfurece: «*¿Soy yo una cabeza de perro?*» (*2 Samuel* 3:8). Jura dar a [[Dawid|Dāwid]] todo [[Yisraʾel|YisřāʾÉl]]. [[ʾIsh-Boshet|ʾĪsh-Boshèth]] le tiene tanto miedo que no responde.
 
-ʾAvnéř propone a [[Dawid|Dāwid]] una **bəřīth**, un compromiso entre ellos. Habla con los ancianos de [[Yisraʾel|Yisřāʾél]], y luego viene a [[Ḥevron|Ḥèvřōn]] con veinte hombres. [[Dawid|Dāwid]] les ofrece una comida y lo deja marchar en **shālōm**.
+ʾAvnéř propone a [[Dawid|Dāwid]] una **bəřīth**, un compromiso entre ellos. Habla con los ancianos de [[Yisraʾel|YisřāʾÉl]], y luego viene a [[Ḥevron|Ḥèvřōn]] con veinte hombres. [[Dawid|Dāwid]] les ofrece una comida y lo deja marchar en **shālōm**.
 
 ## En la puerta de Ḥèvřōn
 
 [[Yoʾav|Yōʾāv]] vuelve y se entera. Sin que [[Dawid|Dāwid]] lo sepa, hace volver a ʾAvnéř, lo lleva aparte en la puerta de la ciudad como para hablarle, y lo golpea en el vientre. Así venga a su hermano (*2 Samuel* 3:27).
 
-==[[Dawid|Dāwid]] camina detrás del cuerpo, llora sobre la tumba y se niega a comer hasta la noche.== Dice a sus servidores: «*Un **sař**, un grande, ha caído hoy en [[Yisraʾel|Yisřāʾél]]*» (*2 Samuel* 3:38). El pueblo comprende entonces que la muerte no viene de él.
+==[[Dawid|Dāwid]] camina detrás del cuerpo, llora sobre la tumba y se niega a comer hasta la noche.== Dice a sus servidores: «*Un **sař**, un grande, ha caído hoy en [[Yisraʾel|YisřāʾÉl]]*» (*2 Samuel* 3:38). El pueblo comprende entonces que la muerte no viene de él.
 
 ## Ver también
 
 Su casa: [[Ner-fils-de-ʾAviʾel|Néř]], su padre.
 
-Su hijo: [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél]].
+Su hijo: [[Yaʿasiʾel-fils-d-ʾAvner|YaʿăsīʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -54,3 +54,5 @@ Su hijo: [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél]].
 ## Source
 
 74 · אַבְנֵר
+
+Nature : personne

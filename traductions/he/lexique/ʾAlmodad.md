@@ -37,3 +37,5 @@
 ## Source
 
 486 · אַלְמוֹדָד
+
+Nature : personne · peuple · lieu

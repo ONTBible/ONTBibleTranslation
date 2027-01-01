@@ -1,4 +1,4 @@
-# Shèlèmyāh aus der zweiten Familie von Bānī
+# ShèlèmYāh aus der zweiten Familie von Bānī
 
 ## Aussprache
 
@@ -10,20 +10,20 @@
 
 ## Der **Shém**
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה) enthält Yāh, eine Kurzform von **YHWH**, und wohl *shèlèm*, das Dankmahl, das man **YHWH** darbringt. Die genaue Bedeutung ist nicht sicher.
+(*ShèlèmYāh* / שֶׁלֶמְיָה) enthält Yāh, eine Kurzform von **YHWH**, und wohl *shèlèm*, das Dankmahl, das man **YHWH** darbringt. Die genaue Bedeutung ist nicht sicher.
 
 ## Zwei in derselben Familie
 
-In der Familie von [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] gibt es zwei Männer mit diesem Namen, die mit fremden Frauen verheiratet sind, zwei Verse voneinander entfernt. Dieser hier ist der sechzehnte der Liste (*Esra* 10:39). [[Shelemyahu-de-la-seconde-famille-de-Bani|Der andere]] ist der dreiundzwanzigste, und sein Name ist in der Langform geschrieben, [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]] (*Esra* 10:41). Es ist derselbe Name. Dieser kleine Unterschied hilft, sie nicht zu verwechseln.
+In der Familie von [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] gibt es zwei Männer mit diesem Namen, die mit fremden Frauen verheiratet sind, zwei Verse voneinander entfernt. Dieser hier ist der sechzehnte der Liste (*Esra* 10:39). [[Shelemyahu-de-la-seconde-famille-de-Bani|Der andere]] ist der dreiundzwanzigste, und sein Name ist in der Langform geschrieben, [[Shelemyahu-de-la-seconde-famille-de-Bani|ShèlèmYāhū]] (*Esra* 10:41). Es ist derselbe Name. Dieser kleine Unterschied hilft, sie nicht zu verwechseln.
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh, Sohn von Ḥănanyāh]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh, der kohén, Hüter der Vorratskammern]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh, Vater von Yəhūkhal]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh, Vater von Ḥănanyāh]]
+- [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh, Sohn von ḤănanYāh]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh, der kohén, Hüter der Vorratskammern]]
+- [[Shelemyah-pere-de-Yehukhal|ShèlèmYāh, Vater von Yəhūkhal]]
+- [[Shelemyah-pere-de-Ḥananyah|ShèlèmYāh, Vater von ḤănanYāh]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Vier weitere Personen tragen ihn.
 — · שֶׁלֶמְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8018 gehört ihnen allen.
+
+Nature : personne

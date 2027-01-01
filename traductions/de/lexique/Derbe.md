@@ -39,3 +39,5 @@ Der Mann, der in [[Lustra]] geheilt wurde: [[L-infirme-de-Lustra|der Gelähmte v
 ## Source
 
 G1191 · Δέρβη
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Yəřoḥām（イェ˘ロʿハーㇺ）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の父
+# Yəřoḥām（イェ˘ロʿハーㇺ）、ʿĂzařYāhū（ʿア˘ザㇽヤーフー）の父
 
 ## 発音
 
@@ -15,13 +15,13 @@
 
 ## 一覧の最初の父
 
-五人の将校が、**kohén**（コヘーン）の[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）とともに、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で治める[[ʿAtalyah|ʿĂthalyāhū]]（ʿア˘サ゚ㇽ゚ヤーフー）に立ち向かう約束を結びます。五人とも、父の名とともに挙げられています。一覧は「*Yəřoḥām（イェ˘ロʿハーㇺ）の息子[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]]*（ʿア˘ザㇽヤーフー）」で始まります（*歴代誌下* 23:1）。
+五人の将校が、**kohén**（コヘーン）の[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）とともに、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で治める[[ʿAtalyah|ʿĂthalYāhū]]（ʿア˘サ゚ㇽ゚ヤーフー）に立ち向かう約束を結びます。五人とも、父の名とともに挙げられています。一覧は「*Yəřoḥām（イェ˘ロʿハーㇺ）の息子[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū]]*（ʿア˘ザㇽヤーフー）」で始まります（*歴代誌下* 23:1）。
 
 この父は、物語の役に立っています。五人の中には、[[ʿAzaryahu-fils-de-ʿOved|もう一人のʿĂzařyāhū（ʿア˘ザㇽヤーフー）]]がいるからです。Yəřoḥām（イェ˘ロʿハーㇺ）の名がなければ、どちらのことなのか分からないでしょう。
 
 ## あわせて読む
 
-息子：[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]]（ʿア˘ザㇽヤーフー）。
+息子：[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū]]（ʿア˘ザㇽヤーフー）。
 
 ## 同じ名の人
 
@@ -30,9 +30,9 @@
 - [[Yeroḥam-de-Gedor|Gədōř（ゲ˘ドーㇽ）のYəřoḥām（イェ˘ロʿハーㇺ）]]
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām（イェ˘ロʿハーㇺ）、Dān（ダーン）の部族の人]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām（イェ˘ロʿハーㇺ）、ʾĔlīhūʾ（エ˘リ゚ーフーʾ）の息子]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（イェ˘ロʿハーㇺ）、Pəlalyāh（ペ˘ラ゚ㇽ゚ヤー）の息子]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（イェ˘ロʿハーㇺ）、PəlalYāh（ペ˘ラ゚ㇽ゚ヤー）の息子]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām（イェ˘ロʿハーㇺ）、Shamshəřay（シャㇺシェ˘ラィ）の父]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（イェ˘ロʿハーㇺ）、Yivnəyāh（イィヴネ˘ヤー）の父]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（イェ˘ロʿハーㇺ）、YivnəYāh（イィヴネ˘ヤー）の父]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@
 — · יְרֹחָם
 
 この名を持つ人は何人もいます。3395番は、その全員に共通の番号です。
+
+Nature : personne

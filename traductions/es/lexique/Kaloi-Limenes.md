@@ -36,3 +36,5 @@ La ciudad vecina: [[Lasaia]]. El puerto al que querían llegar: [[Foinix]]. La i
 ## Source
 
 G2568 · Καλοὶ Λιμένες
+
+Nature : lieu

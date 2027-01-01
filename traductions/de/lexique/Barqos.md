@@ -13,7 +13,7 @@
 
 ## Im Buch der Familien geschrieben
 
-Bařqōs ist der Vorfahr von Dienern des Tempels. Seine Familie wird vor der von [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]] gezählt (*Esra* 2:53). Dass wir sie zweimal kennen, verdanken wir [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Als er das Volk in [[Yerushalayim|Yəřūshālayim]] versammelt, findet er das Buch derer, die als Erste heimgekehrt sind, und er schreibt es ab (*Nehemia* 7:5 und 7:55).
+Bařqōs ist der Vorfahr von Dienern des Tempels. Seine Familie wird vor der von [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]] gezählt (*Esra* 2:53). Dass wir sie zweimal kennen, verdanken wir [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Als er das Volk in [[Yerushalayim|Yəřūshālayim]] versammelt, findet er das Buch derer, die als Erste heimgekehrt sind, und er schreibt es ab (*Nehemia* 7:5 und 7:55).
 
 ## Woher wir das wissen
 
@@ -23,3 +23,5 @@ Bařqōs ist der Vorfahr von Dienern des Tempels. Seine Familie wird vor der von
 ## Source
 
 1302 · בַּרְקוֹס
+
+Nature : personne

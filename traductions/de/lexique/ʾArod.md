@@ -33,3 +33,5 @@ Die Brüder: [[Tsifyon|Tsifyōn]], [[Ḥaggi|Ḥaggī]], [[Shuni|Shūnī]], [[ʾ
 ## Source
 
 720 · אֲרוֹד
+
+Nature : personne

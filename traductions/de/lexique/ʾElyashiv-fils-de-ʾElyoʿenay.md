@@ -1,4 +1,4 @@
-# ʾÈlyāshīv, Sohn von ʾÈlyōʿénay
+# ʾÈlyāshīv, Sohn von ʾÈlYōʿénay
 
 ## Aussprache
 
@@ -14,13 +14,13 @@
 
 ## In einer Familie ohne Thron
 
-ʾÈlyāshīv ist der zweite der sieben Söhne von [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1. Chronik* 3:24). Seine Vorfahren haben bis zur Gefangenschaft in [[Yerushalayim|Yəřūshālayim]] regiert. Er selbst wird unter den Königen von [[Paras|Pāřas]] geboren. Der Name war damals beliebt. Ein anderer [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] ist zu dieser Zeit der Hohe **kohén**, der erste von denen, die im Heiligtum dienen. Er ist es, der anfängt, die Stadtmauer wieder aufzurichten, am Schaftor (*Nehemia* 3:1).
+ʾÈlyāshīv ist der zweite der sieben Söhne von [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] (*1. Chronik* 3:24). Seine Vorfahren haben bis zur Gefangenschaft in [[Yerushalayim|Yəřūshālayim]] regiert. Er selbst wird unter den Königen von [[Paras|Pāřas]] geboren. Der Name war damals beliebt. Ein anderer [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] ist zu dieser Zeit der Hohe **kohén**, der erste von denen, die im Heiligtum dienen. Er ist es, der anfängt, die Stadtmauer wieder aufzurichten, am Schaftor (*Nehemia* 3:1).
 
 ## Siehe auch
 
-Das Haus: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], der Vater.
+Das Haus: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], der Vater.
 
-Die Brüder: [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] und [[ʿAnani|ʿĂnānī]].
+Die Brüder: [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]], [[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] und [[ʿAnani|ʿĂnānī]].
 
 ## Derselbe Name
 
@@ -46,3 +46,5 @@ Acht weitere Personen tragen ihn.
 — · אֶלְיָשִׁיב
 
 Mehrere Personen tragen diesen Namen; die Nummer 475 gehört ihnen allen.
+
+Nature : personne

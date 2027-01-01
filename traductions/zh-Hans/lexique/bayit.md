@@ -44,7 +44,7 @@
 
 两句话里是同一个词。中文得换：先说房子，再说家。[[Dawid|Dāwid]]（达¯威德）想的是香柏木和石头。**YHWH** 说的是==儿子，还有儿子的儿子==。以后，由儿子来建那所石头的房子（7:13）。
 
-“[[Dawid|Dāwid]]（达¯威德）的家”就一直是这支血脉的名字。圣经以外也读得到。公元前 9 世纪，一位阿拉米王叫人刻了一块石碑，后来在 [[Dan|Dān]]（达¯恩）找到；得胜的人在上面夸口，说他打败了一位 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的王，和一位 *byt dwd* 的王。==在他的仇敌眼里，那也是一个家。==
+“[[Dawid|Dāwid]]（达¯威德）的家”就一直是这支血脉的名字。圣经以外也读得到。公元前 9 世纪，一位阿拉米王叫人刻了一块石碑，后来在 [[Dan|Dān]]（达¯恩）找到；得胜的人在上面夸口，说他打败了一位 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的王，和一位 *byt dwd* 的王。==在他的仇敌眼里，那也是一个家。==
 
 ## 某一位的家
 
@@ -67,7 +67,8 @@
 
 ## Formes
 
-bayit · bayith · beit · beiti · beitekha · battim · ben-bayit · ben-meshiq beiti · kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
+bayit · bayith · beit · beiti · beitekha · battim · ben-meshiq beiti ·
+kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
 
 ## Source
 

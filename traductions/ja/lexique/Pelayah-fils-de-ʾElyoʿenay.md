@@ -1,4 +1,4 @@
-# Pəlāyāh（ペ˘ラ゚ーヤー）
+# PəlāYāh（ペ˘ラ゚ーヤー）
 
 ## 発音
 
@@ -9,17 +9,17 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Pəlāyāh* / פְּלָיָה)（ペ˘ラ゚ーヤー）。この名は「Yāhは特別に分けた」、並外れたことをした、という意味かもしれません。*Yāh*は**YHWH**の短い形です。
+(*PəlāYāh* / פְּלָיָה)（ペ˘ラ゚ーヤー）。この名は「Yāhは特別に分けた」、並外れたことをした、という意味かもしれません。*Yāh*は**YHWH**の短い形です。
 
 ## 七人の三番目
 
-Pəlāyāh（ペ˘ラ゚ーヤー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）の息子です。[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）の次、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（ʿアッʿクーヴ）の前に来ます（*歴代誌上* 3:24）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の時代に、ほとんど同じ名の[[Pelaʾyah-qui-explique-la-torah|Pəlāʾyāh]]（ペ˘ラ゚ーʾヤー）という人がいて、声に出して読まれる律法を民が理解できるように助けます（*ネヘミヤ記* 8:7）。そちらの名は文字が一つ多く、二人を結びつけるものは何もありません。
+PəlāYāh（ペ˘ラ゚ーヤー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）の息子です。[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）の次、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（ʿアッʿクーヴ）の前に来ます（*歴代誌上* 3:24）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の時代に、ほとんど同じ名の[[Pelaʾyah-qui-explique-la-torah|PəlāʾYāh]]（ペ˘ラ゚ーʾヤー）という人がいて、声に出して読まれる律法を民が理解できるように助けます（*ネヘミヤ記* 8:7）。そちらの名は文字が一つ多く、二人を結びつけるものは何もありません。
 
 ## あわせて読む
 
-家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）。
+家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）。
 
-兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]（ホーダゥヤー）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（ʿアッʿクーヴ）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（ヨーʿハーナーン）、[[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]]（デ˘ラ゚ーヤー）、[[ʿAnani|ʿĂnānī]]（ʿア˘ナーニー）。
+兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]]（ホーダゥヤー）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（ʿアッʿクーヴ）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（ヨーʿハーナーン）、[[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]]（デ˘ラ゚ーヤー）、[[ʿAnani|ʿĂnānī]]（ʿア˘ナーニー）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@ Pəlāyāh（ペ˘ラ゚ーヤー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙�
 — · פְּלָיָה
 
 この名を持つ人は何人もいます。6411番は、その全員に共通の番号です。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shəmūʾél, hijo de ʿAmmīhūd
+# ShəmūʾÉl, hijo de ʿAmmīhūd
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Shəmūʾél* / שְׁמוּאֵל). El nombre significa probablemente «nombre de **ʾÉl**», nombre de Dios. Es también el del **nāvīʾ** que derramará el aceite sobre [[Dawid|Dāwid]], mucho más tarde.
+(*ShəmūʾÉl* / שְׁמוּאֵל). El nombre significa probablemente «nombre de **ʾÉl**», nombre de Dios. Es también el del **nāvīʾ** que derramará el aceite sobre [[Dawid|Dāwid]], mucho más tarde.
 
 ## Por la tribu de Shimʿōn
 
-Shəmūʾél es el segundo de los diez hombres encargados de repartir [[Kenaʿan|Kənaʿan]], en nombre de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Números* 34:20). Su tribu es entonces la más pequeña: veintidós mil doscientos hombres (*Números* 26:14).
+ShəmūʾÉl es el segundo de los diez hombres encargados de repartir [[Kenaʿan|Kənaʿan]], en nombre de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Números* 34:20). Su tribu es entonces la más pequeña: veintidós mil doscientos hombres (*Números* 26:14).
 
 Su parte será particular. [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] no recibe un territorio separado, sino ciudades tomadas en medio de [[Yehudah|Yəhūdāh]], que tenía demasiada tierra para él solo (*Josué* 19:9).
 
@@ -27,8 +27,8 @@ Su casa: [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]], su padre.
 
 Otras dos personas lo llevan.
 
-- [[Shemuʾel|Shəmūʾél, hijo de ʾÈlqānāh]]
-- [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél, hijo de Tōlāʿ]]
+- [[Shemuʾel|ShəmūʾÉl, hijo de ʾÈlqānāh]]
+- [[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl, hijo de Tōlāʿ]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · שְׁמוּאֵל
 
 Varias personas llevan este nombre; el número 8050 es el de todas ellas.
+
+Nature : personne

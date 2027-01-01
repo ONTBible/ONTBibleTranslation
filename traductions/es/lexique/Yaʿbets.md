@@ -15,7 +15,7 @@
 
 En medio de una larga lista de nombres, el texto se detiene en un solo hombre. Yaʿbéts es «*más honrado que sus hermanos*». No se dice por qué.
 
-Llama al **ʾĔlohīm** de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]: bendíceme, ensancha mi territorio, que tu mano esté conmigo, guárdame del mal, «*que yo no tenga dolor*». Es la palabra de su nacimiento, que vuelve. ==«*Y **ʾĔlohīm** hizo venir lo que él había pedido*»== (*1 Crónicas* 4:10).
+Llama al **ʾĔlohīm** de [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]: bendíceme, ensancha mi territorio, que tu mano esté conmigo, guárdame del mal, «*que yo no tenga dolor*». Es la palabra de su nacimiento, que vuelve. ==«*Y **ʾĔlohīm** hizo venir lo que él había pedido*»== (*1 Crónicas* 4:10).
 
 Una ciudad de escribas, en [[Yehudah|Yəhūdāh]], se llama también [[Yaʿbets-ville-de-Yehudah|Yaʿbéts]] (*1 Crónicas* 2:55).
 
@@ -36,3 +36,5 @@ Sus hermanos: [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]] y [[Harum|Hāřūm]].
 — · יַעְבֵּץ
 
 El número 3258 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

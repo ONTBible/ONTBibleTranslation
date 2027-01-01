@@ -30,3 +30,5 @@ Su hijo: [[Shamgar|Shamgař]].
 ## Source
 
 6067 · עֲנָת
+
+Nature : personne

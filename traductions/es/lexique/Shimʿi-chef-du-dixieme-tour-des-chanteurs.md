@@ -35,9 +35,9 @@ Otras 17 personas lo llevan.
 - [[Shimʿi-fils-de-Gog|Shimʿī, hijo de Gōg]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, hijo de Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, hijo de Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, hijo de Pədāyāh]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, hijo de PədāYāh]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, hijo de Zakkūř]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, hermano de Kōnanyāhū]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, hermano de KōnanYāhū]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, guardián de las viñas de Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, abuelo de Mořdŏkhay]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī, padre de Yāqīm]]
@@ -54,3 +54,5 @@ Otras 17 personas lo llevan.
 — · שִׁמְעִי
 
 Varias personas llevan este nombre; el número 8096 es el de todas ellas.
+
+Nature : personne

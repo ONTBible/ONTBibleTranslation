@@ -16,7 +16,7 @@
 
 ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂）是 **mèlèkh**（麦列赫） [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）的文士：王国的文书由他掌管。**sāřīm**（萨¯哩¯姆），就是那些高官，在王宫里他的房间开会。
 
-就在那里，有人来告诉他们，[[Barukh|Bāřūkh]]（巴¯噜¯赫）正当众宣读 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）的一卷书。他们把他叫来，他念了，人人都害怕。他们劝他和 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）一起躲起来，不要让人知道在哪里（*耶利米书* 36:19）。
+就在那里，有人来告诉他们，[[Barukh|Bāřūkh]]（巴¯噜¯赫）正当众宣读 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）的一卷书。他们把他叫来，他念了，人人都害怕。他们劝他和 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）一起躲起来，不要让人知道在哪里（*耶利米书* 36:19）。
 
 ## 放在一边的书卷
 
@@ -29,10 +29,10 @@
 另有五个人也叫这个名字。
 
 - [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），Dāwid（达¯威德）的儿子]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），Yəqamyāh（耶喀姆雅¯°）的儿子]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），YəqamYāh（耶喀姆雅¯°）的儿子]]
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），ʿAmmīhūd（亚姆米¯胡¯德）的儿子]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的 kohén（科亥恩）]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），Nəthanyāh（讷撒恩雅¯°）的父亲]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），NəthanYāh（讷撒恩雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@
 — · אֱלִישָׁמָע
 
 叫这个名字的不止一个人；编号 476 是他们共用的。
+
+Nature : personne

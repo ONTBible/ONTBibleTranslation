@@ -25,11 +25,11 @@ Schon die Mehrzahl verändert den Titel. Der Text sagt nicht, wer diese *kosmokr
 
 Die Septuaginta verwendet dieses Wort für kein einziges hebräisches Wort. Doch der hebräische Text kennt Mächte, die einem Volk vorstehen, und nennt sie (*sař* / שַׂר) — den **sař**, den, der ein Amt über andere hat.
 
-Ein Bote erzählt [[Daniyyeʾl|Dāniyyéʾl]], dass ihn einundzwanzig Tage lang „*sař malkhūth Pāřas*“ aufgehalten hat, der **sař** des Königreichs [[Paras|Pāřas]], und dass [[Mikhaʾel|Mīkhāʾél]], „*einer der ersten* **sāřīm**“, ihm zu Hilfe gekommen ist (*Daniel* 10:13). Danach kündigt er den **sař** von [[Yawan|Yāwān]] an (*Daniel* 10:20). Und [[Mikhaʾel|Mīkhāʾél]] ist „*ha-sař ha-gādol*“, der große **sař**, der über den Söhnen seines Volkes steht (*Daniel* 12:1).
+Ein Bote erzählt [[Daniyyeʾl|DāniyyÉʾl]], dass ihn einundzwanzig Tage lang „*sař malkhūth Pāřas*“ aufgehalten hat, der **sař** des Königreichs [[Paras|Pāřas]], und dass [[Mikhaʾel|MīkhāʾÉl]], „*einer der ersten* **sāřīm**“, ihm zu Hilfe gekommen ist (*Daniel* 10:13). Danach kündigt er den **sař** von [[Yawan|Yāwān]] an (*Daniel* 10:20). Und [[Mikhaʾel|MīkhāʾÉl]] ist „*ha-sař ha-gādol*“, der große **sař**, der über den Söhnen seines Volkes steht (*Daniel* 12:1).
 
 ### Ein Amt und nicht die Welt
 
-Der Unterschied zwischen den beiden Wörtern liegt in ihrer Reichweite. Das Griechische sagt „Herr der Welt“, ein Titel, der keinen Rand kennt. Das Hebräische sagt **sař** eines Volkes: ==ein Amt über einen Teil==, und andere Ämter stehen ihm gegenüber: [[Mikhaʾel|Mīkhāʾél]] kommt zu Hilfe gegen den **sař** von [[Paras|Pāřas]].
+Der Unterschied zwischen den beiden Wörtern liegt in ihrer Reichweite. Das Griechische sagt „Herr der Welt“, ein Titel, der keinen Rand kennt. Das Hebräische sagt **sař** eines Volkes: ==ein Amt über einen Teil==, und andere Ämter stehen ihm gegenüber: [[Mikhaʾel|MīkhāʾÉl]] kommt zu Hilfe gegen den **sař** von [[Paras|Pāřas]].
 
 Die Mehrzahl in *Epheser* 6:12 bringt das Griechische dem Hebräischen näher: Wo es mehrere Herren gibt, hält keiner das Ganze.
 

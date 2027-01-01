@@ -14,7 +14,7 @@
 
 ## Six hundred men and four months
 
-A war breaks out in [[Yisraʾel|Yisřāʾél]]. All the tribes rise up against a single one, [[Binyamin|Binyāmin]]. Some men of [[Givʿah-de-Binyamin|Givʿāh]], one of its towns, had killed a woman, and [[Binyamin|Binyāmin]] refused to hand them over.
+A war breaks out in [[Yisraʾel|YisřāʾÉl]]. All the tribes rise up against a single one, [[Binyamin|Binyāmin]]. Some men of [[Givʿah-de-Binyamin|Givʿāh]], one of its towns, had killed a woman, and [[Binyamin|Binyāmin]] refused to hand them over.
 
 The tribe is almost destroyed. “*And they turned, and fled into the desert, towards the rock of Řimmōn, six hundred men, and they stayed at the rock of Řimmōn four months*” (*Judges* 20:47).
 
@@ -41,3 +41,5 @@ The tribe: [[Binyamin|Binyāmin]]. The town where it all begins: [[Givʿah-de-Bi
 — · רִמּוֹן
 
 The number 7417 is also used for the town in the south.
+
+Nature : lieu

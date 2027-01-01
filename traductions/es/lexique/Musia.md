@@ -36,3 +36,5 @@ Sus ciudades que el texto conoce: [[Assos]], [[Pergamos]], [[Adramuttion]]. Algu
 ## Source
 
 G3465 · Μυσία
+
+Nature : lieu

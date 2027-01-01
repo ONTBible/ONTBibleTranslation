@@ -26,7 +26,7 @@ Lo contrario es «dispersar». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] opone los dos:
 
 La Septuaginta, la traducción griega de la Biblia hebrea, permite comparar 227 usos. Dos verbos dominan: (*ʾāsaf* / אָסַף | *sunagō* / συνάγω), 96 veces, y (*qāvats* / קָבַץ | *sunagō* / συνάγω), 62 veces. Los dos dicen «juntar».
 
-El primero sirve para la cosecha que se trae de los campos (*Éxodo* 23:10). El segundo está en una promesa a [[Yisraʾel|Yisřāʾél]]: **YHWH** lo ==juntará== de entre todos los pueblos adonde lo dispersó (*Deuteronomio* 30:3).
+El primero sirve para la cosecha que se trae de los campos (*Éxodo* 23:10). El segundo está en una promesa a [[Yisraʾel|YisřāʾÉl]]: **YHWH** lo ==juntará== de entre todos los pueblos adonde lo dispersó (*Deuteronomio* 30:3).
 
 *Juan* habla de la misma manera. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] iba a morir «*no solo por la nación, sino también para que a los hijos de* **ʾĔlohīm**, *a los dispersos, los* sunagagē *en uno*» (*Juan* 11:52).
 

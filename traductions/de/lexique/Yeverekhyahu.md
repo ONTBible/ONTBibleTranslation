@@ -1,4 +1,4 @@
-# Yəvèřèkhyāhū
+# YəvèřèkhYāhū
 
 ## Aussprache
 
@@ -13,17 +13,17 @@
 
 ## Der **Shém**
 
-(*Yəvèřèkhyāhū* / יְבֶרֶכְיָהוּ) bedeutet „Yāhū segnet“, oder genauer: Er gibt, was man braucht, um zu leben und Frucht zu tragen. *Yāhū* ist eine Kurzform von **YHWH**.
+(*YəvèřèkhYāhū* / יְבֶרֶכְיָהוּ) bedeutet „Yāhū segnet“, oder genauer: Er gibt, was man braucht, um zu leben und Frucht zu tragen. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Der volle Name eines Vaters
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] soll eine Botschaft auf eine große Tafel schreiben, und er braucht zwei zuverlässige Zeugen. Der eine ist [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]], der **kohén**. Der andere ist [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]], „*Sohn von Yəvèřèkhyāhū*“ (*Jesaja* 8:2).
+[[Yeshaʿyahu|YəshaʿYāhū]] soll eine Botschaft auf eine große Tafel schreiben, und er braucht zwei zuverlässige Zeugen. Der eine ist [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiYYāh]], der **kohén**. Der andere ist [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū]], „*Sohn von YəvèřèkhYāhū*“ (*Jesaja* 8:2).
 
-Das ist alles, was man über Yəvèřèkhyāhū weiß. Anderswo wird dieser Name fast immer ohne seine erste Silbe geschrieben: Bèřèkhyāh.
+Das ist alles, was man über YəvèřèkhYāhū weiß. Anderswo wird dieser Name fast immer ohne seine erste Silbe geschrieben: BèřèkhYāh.
 
 ## Siehe auch
 
-Der Sohn: [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]].
+Der Sohn: [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū]].
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Der Sohn: [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]].
 ## Source
 
 3000 · יְבֶרֶכְיָהוּ
+
+Nature : personne

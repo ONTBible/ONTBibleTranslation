@@ -21,7 +21,7 @@ Er ist der zweite Sohn von [[ʾAhăřon]] und von [[ʾElishevaʿ-fille-d-ʿAmmin
 
 ## Was er gesehen hat
 
-Sie steigen zusammen mit [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] und siebzig Ältesten hinauf, und der Text sagt, was sie sehen: unter den Füßen des **ʾĔlohīm** von [[Yisraʾel|Yisřāʾél]] ==wie ein Werk aus Platten von Saphir==, wie der **shāmayim** an Klarheit. **ʾĔlohīm** streckt die Hand nicht gegen sie aus. „*Sie schauten* **ʾĔlohīm**, *und sie aßen, und sie tranken*“ (*Exodus* 24:9-11).
+Sie steigen zusammen mit [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] und siebzig Ältesten hinauf, und der Text sagt, was sie sehen: unter den Füßen des **ʾĔlohīm** von [[Yisraʾel|YisřāʾÉl]] ==wie ein Werk aus Platten von Saphir==, wie der **shāmayim** an Klarheit. **ʾĔlohīm** streckt die Hand nicht gegen sie aus. „*Sie schauten* **ʾĔlohīm**, *und sie aßen, und sie tranken*“ (*Exodus* 24:9-11).
 
 Ein Sohn, der *Er ist mein Vater* heißt, gehört zu denen, die ==gesehen haben== — und die wieder hinabgestiegen sind.
 
@@ -46,3 +46,5 @@ Sein Bruder, mit dem er immer auftritt: [[Nādāv]]. Das Haus: [[ʾAhăřon]], [
 ## Source
 
 30 · אֲבִיהוּא
+
+Nature : personne

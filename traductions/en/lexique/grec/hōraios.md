@@ -12,7 +12,7 @@
 
 A fig picked at the right moment is (*hōraios* / ὡραῖος). The word comes from *hōra*, the season. It is said of ripe fruit, of the year-old lamb, of fish salted at the right time. From there it passed to beauty: ==what comes at its hour is beautiful.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] uses it when he quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*How* hōraioi *they are, the feet of those who announce good things!*” (*Romans* 10:15). The Hebrew says that these feet are beautiful on the mountains (*Isaiah* 52:7). The Greek may add that they arrive in time.
+[[Shaʾul-de-Tarsos|Shāʾūl]] uses it when he quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*How* hōraioi *they are, the feet of those who announce good things!*” (*Romans* 10:15). The Hebrew says that these feet are beautiful on the mountains (*Isaiah* 52:7). The Greek may add that they arrive in time.
 
 A gate of the Temple also bears this name, *Hōraia*, “the Beautiful”. Every day, a man lame from birth is set down in front of it, to beg for alms (*Acts of the Apostles* 3:2).
 

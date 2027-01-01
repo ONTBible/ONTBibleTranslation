@@ -1,4 +1,4 @@
-# Yoqthəʾél
+# YoqthəʾÉl
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Yoqthəʾél* / יָקְתְאֵל). El final del nombre es **ʾÉl**, un nombre de Dios. El principio no se explica con certeza.
+(*YoqthəʾÉl* / יָקְתְאֵל). El final del nombre es **ʾÉl**, un nombre de Dios. El principio no se explica con certeza.
 
 ## La Roca que cambia de nombre
 
-[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]], **mèlèkh** de [[Yehudah|Yəhūdāh]], derrota a [[ʾEdom|ʾĔdōm]] en el valle de la Sal: diez mil muertos. Después toma una fortaleza, *ha-Sèlaʿ*, «la Roca». Le da un nombre nuevo: «*La llamó Yoqthəʾél, hasta el día de hoy*» (*2 Reyes* 14:7).
+[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]], **mèlèkh** de [[Yehudah|Yəhūdāh]], derrota a [[ʾEdom|ʾĔdōm]] en el valle de la Sal: diez mil muertos. Después toma una fortaleza, *ha-Sèlaʿ*, «la Roca». Le da un nombre nuevo: «*La llamó YoqthəʾÉl, hasta el día de hoy*» (*2 Reyes* 14:7).
 
 Durante mucho tiempo se pensó en Petra, la ciudad tallada en la roca. Muchos prefieren hoy es-Sela, un peñón más al septentrión, en Jordania, que ha conservado el nombre.
 
@@ -27,11 +27,11 @@ El libro de *Isaías* dice todavía *Sèlaʿ*, «la Roca». Gente de [[Moʾav|M�
 
 ## Otra ciudad
 
-Hay también una Yoqthəʾél en las colinas bajas de [[Yehudah|Yəhūdāh]], citada al lado de [[Lakhish|Lākhīsh]] (*Josué* 15:38). No se sabe nada de ella.
+Hay también una YoqthəʾÉl en las colinas bajas de [[Yehudah|Yəhūdāh]], citada al lado de [[Lakhish|Lākhīsh]] (*Josué* 15:38). No se sabe nada de ella.
 
 ## Ver también
 
-El que le pone nombre: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]]. El país tomado: [[ʾEdom|ʾĔdōm]].
+El que le pone nombre: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]]. El país tomado: [[ʾEdom|ʾĔdōm]].
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ El que le pone nombre: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]]. El país tom
 ## Source
 
 3371 · יָקְתְאֵל
+
+Nature : lieu

@@ -15,7 +15,7 @@
 
 For the family of [[ʾAdoniqam|ʾĂdonīqām]], the list adds a word: these are “*the last*” (*Ezra* 8:13). The others, 666 men, had left [[Bavel|Bāvèl]] at the first return. This group remained.
 
-ʾĔlīfèlèt is the first of its three leaders. He leads sixty men with [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]] and [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]].
+ʾĔlīfèlèt is the first of its three leaders. He leads sixty men with [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl]] and [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh]].
 
 ## The same name
 
@@ -36,3 +36,5 @@ Three other people bear it.
 — · אֱלִיפֶלֶט
 
 Several people bear this name; the number 467 belongs to all of them.
+
+Nature : personne

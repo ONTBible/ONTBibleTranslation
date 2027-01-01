@@ -1,4 +1,4 @@
-# Ḥānān（ʿハーナーン）、Pəlatyāh（ペ˘ラ゚ㇳヤー）の次に挙げられる長
+# Ḥānān（ʿハーナーン）、PəlatYāh（ペ˘ラ゚ㇳヤー）の次に挙げられる長
 
 ## 発音
 
@@ -13,7 +13,7 @@
 
 ## 一つの文書に三人のḤānān（ʿハーナーン）
 
-誓約に印を押す人々の中に、Ḥānān（ʿハーナーン）は三度書かれています。[[Ḥanan-qui-explique-la-torah|最初の人]]は[[Lewi|Léwī]]（レ゚ーウィー）の人です（*ネヘミヤ記* 10:11 (10:10)）。あとの二人は民の長です。この人は[[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]]（ペ˘ラ゚ㇳヤー）と[[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]]（ʿア˘ナーヤー）の間にいます（*ネヘミヤ記* 10:23 (10:22)）。[[Ḥanan-qui-signe-avant-ʿAnan|もう一人]]は、四節先に出てきます。
+誓約に印を押す人々の中に、Ḥānān（ʿハーナーン）は三度書かれています。[[Ḥanan-qui-explique-la-torah|最初の人]]は[[Lewi|Léwī]]（レ゚ーウィー）の人です（*ネヘミヤ記* 10:11 (10:10)）。あとの二人は民の長です。この人は[[Pelatyah-chef-du-peuple-sous-Neḥemyah|PəlatYāh]]（ペ˘ラ゚ㇳヤー）と[[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāYāh]]（ʿア˘ナーヤー）の間にいます（*ネヘミヤ記* 10:23 (10:22)）。[[Ḥanan-qui-signe-avant-ʿAnan|もう一人]]は、四節先に出てきます。
 
 誰の息子なのかも、どの一族を率いているのかも、分かっていません。
 
@@ -26,7 +26,7 @@
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān（ʿハーナーン）、Maʿăkhāh（マʿア˘ッハー）の子]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān（ʿハーナーン）、ʾĀtsél（アーツェーㇽ゚）の息子]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān（ʿハーナーン）、Shāshāq（シャーシャーʿㇰ）の息子]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（ʿハーナーン）、Yigdalyāhū（イィㇰ゙ダㇽ゚ヤーフー）の息子]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（ʿハーナーン）、YigdalYāhū（イィㇰ゙ダㇽ゚ヤーフー）の息子]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān（ʿハーナーン）、Zakkūř（ザックーㇽ）の息子]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān（ʿハーナーン）、tōřāh（トーラー）を説き明かす人]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān（ʿハーナーン）、ʿĀnān（ʿアーナーン）の前に署名する人]]
@@ -42,3 +42,5 @@
 — · חָנָן
 
 この名を持つ人は何人もいます。2605番は、その全員に共通の番号です。
+
+Nature : personne

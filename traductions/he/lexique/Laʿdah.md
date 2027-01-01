@@ -34,3 +34,5 @@
 ## Source
 
 3935 · לַעְדָּה
+
+Nature : personne

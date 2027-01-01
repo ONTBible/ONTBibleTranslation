@@ -31,3 +31,5 @@ Les plus anciennes copies de *Jean* n'ont pas ce récit. Il se trouve dans beauc
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

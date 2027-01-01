@@ -28,7 +28,7 @@ Elsewhere, two wills cross. To [[Yerushalayim|Yəřūshālayim]], [[Yeshuaʿ-de-
 
 ### In everyday speech
 
-The verb is also used for small things. People ask [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] by signs what he would like, *theloi*, the child to be called (*Luke* 1:62). Faced with something strange, people ask: “*What does this* thelei *to be?*” (*Acts of the Apostles* 2:12), in other words, what does it mean? English does something similar: “I mean to go” is what I want, “this word means” is what it says.
+The verb is also used for small things. People ask [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] by signs what he would like, *theloi*, the child to be called (*Luke* 1:62). Faced with something strange, people ask: “*What does this* thelei *to be?*” (*Acts of the Apostles* 2:12), in other words, what does it mean? English does something similar: “I mean to go” is what I want, “this word means” is what it says.
 
 ## How we know this
 

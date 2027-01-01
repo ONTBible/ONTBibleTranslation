@@ -13,7 +13,7 @@
 
 ## Un sabio conocido por todos
 
-Hémān es el segundo de los cuatro sabios con quienes se compara a [[Shelomoh|Shəlomoh]] (*1 Reyes* 5:11 (4:31)). Su vecino en la lista es [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]. Hay también un [[Heman-le-chanteur|Hémān]] cantor en tiempos de [[Dawid|Dāwid]], pero su padre se llama [[Yoʾel-fils-de-Shemuʾel|Yōʾél]].
+Hémān es el segundo de los cuatro sabios con quienes se compara a [[Shelomoh|Shəlomoh]] (*1 Reyes* 5:11 (4:31)). Su vecino en la lista es [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]. Hay también un [[Heman-le-chanteur|Hémān]] cantor en tiempos de [[Dawid|Dāwid]], pero su padre se llama [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]].
 
 ## El salmo de la noche
 
@@ -43,3 +43,5 @@ Otras dos personas lo llevan.
 — · הֵימָן
 
 Varias personas llevan este nombre; el número 1968 es el de todas ellas.
+
+Nature : personne

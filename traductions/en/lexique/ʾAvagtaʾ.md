@@ -26,3 +26,5 @@ The Hebrew word for these men is *sāřīsīm*: servants of the palace, often eu
 ## Source
 
 5 · אֲבַגְתָא
+
+Nature : personne

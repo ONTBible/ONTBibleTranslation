@@ -44,7 +44,7 @@ Only one letter changes. The final *yōd* goes away, a *hé* takes its place. ==
 
 What she becomes: [[Sarah|Sāřāh]].
 
-Her house: [[ʾAvřām]] her **ʾīsh**, [[Hāgāř]] her **shifḥāh**, [[Yishmaʿeʾl|Yishmāʿéʾl]] whom she did not carry.
+Her house: [[ʾAvřām]] her **ʾīsh**, [[Hāgāř]] her **shifḥāh**, [[Yishmaʿeʾl|YishmāʿÉʾl]] whom she did not carry.
 
 ## How we know this
 
@@ -61,3 +61,5 @@ Sāřay
 ## Source
 
 8297 · שָׂרַי
+
+Nature : personne

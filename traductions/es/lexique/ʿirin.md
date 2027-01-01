@@ -32,7 +32,7 @@ Su nombre hace más pesada la falta. ==Los que nunca debían cerrar los ojos se 
 
 De ellos nacen los **gibbarayaʾ**, los personajes de un libro arameo, el *Sefar Gibbaraya*. Un viejo texto hebreo, el Documento de Damasco, lo resume en una línea: porque caminaban en la terquedad de su corazón, los que velan en el cielo cayeron.
 
-No todos fallaron. El mismo libro de Henoc nombra a siete santos **malʾākhīm** que velan, entre ellos [[Rafaʾel|Řāfāʾél]] y [[Mikhaʾel|Mīkhāʾél]].
+No todos fallaron. El mismo libro de Henoc nombra a siete santos **malʾākhīm** que velan, entre ellos [[Rafaʾel|ŘāfāʾÉl]] y [[Mikhaʾel|MīkhāʾÉl]].
 
 ## Cómo lo sabemos
 

@@ -18,7 +18,7 @@ Pero allí la tierra tiembla a menudo. En el año 17, la ciudad sufre graves da�
 
 En el *Apocalipsis*, [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] escribe a siete asambleas lo que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dicta. Esta no recibe ningún reproche.
 
-El que habla tiene «*la llave de* [[Dawid|Dāwid]]»: él abre, y nadie cerrará (3:7). Estas palabras vienen de [[Yeshaʿyahu|Yəshaʿyāhū]]. Hablaba de [[ʾElyaqim|ʾÈlyāqīm]], a quien se le confiaría la llave de la casa de [[Dawid|Dāwid]] (*Isaías* 22:20-22).
+El que habla tiene «*la llave de* [[Dawid|Dāwid]]»: él abre, y nadie cerrará (3:7). Estas palabras vienen de [[Yeshaʿyahu|YəshaʿYāhū]]. Hablaba de [[ʾElyaqim|ʾÈlyāqīm]], a quien se le confiaría la llave de la casa de [[Dawid|Dāwid]] (*Isaías* 22:20-22).
 
 «*He puesto delante de ti una puerta abierta, que nadie puede cerrar*», dice. ==«*Tienes poca fuerza, y has guardado mi palabra*»== (3:8).
 
@@ -45,3 +45,5 @@ La otra asamblea sin reproche: [[Smurna]]. La ciudad anterior en la lista: [[Sar
 ## Source
 
 G5359 · Φιλαδέλφεια
+
+Nature : lieu

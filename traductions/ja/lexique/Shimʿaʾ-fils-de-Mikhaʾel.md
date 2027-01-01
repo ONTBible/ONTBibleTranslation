@@ -1,4 +1,4 @@
-# Shimʿāʾ（シㇺʿアーʾ）、Mīkhāʾél（ミーッハーエーㇽ゚）の息子
+# Shimʿāʾ（シㇺʿアーʾ）、MīkhāʾÉl（ミーッハーエーㇽ゚）の息子
 
 ## 発音
 
@@ -15,15 +15,15 @@
 
 ## ʾĀsāf（アーサーㇷ）の祖父
 
-Shimʿāʾ（シㇺʿアーʾ）は[[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]]（ベレッㇸヤーフー）の父で、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の祖父です。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代の三人のすぐれた歌い手の一人です（*歴代誌上* 6:24 (6:39)）。
+Shimʿāʾ（シㇺʿアーʾ）は[[Berekhyahu-fils-de-Shimʿaʾ|BèřèkhYāhū]]（ベレッㇸヤーフー）の父で、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の祖父です。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代の三人のすぐれた歌い手の一人です（*歴代誌上* 6:24 (6:39)）。
 
 この書は[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）を紹介するとき、父と祖父の名を彼と同じ文の中に書きます。ほかの先祖は、その後の節に出てきます。Shimʿāʾ（シㇺʿアーʾ）については、ほかに何も語られていません。
 
 ## あわせて読む
 
-家：父[[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]]（ミーッハーエーㇽ゚）。
+家：父[[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl]]（ミーッハーエーㇽ゚）。
 
-息子：[[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]]（ベレッㇸヤーフー）。
+息子：[[Berekhyahu-fils-de-Shimʿaʾ|BèřèkhYāhū]]（ベレッㇸヤーフー）。
 
 ## 同じ名の人
 
@@ -43,3 +43,5 @@ Shimʿāʾ（シㇺʿアーʾ）は[[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāh�
 — · שִׁמְעָא
 
 この名を持つ人は何人もいます。8092番は、その全員に共通の番号です。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿĂzařyāh（ʿア˘ザㇽヤー）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間
+# ʿĂzařYāh（ʿア˘ザㇽヤー）、DāniyyÉʾl（ダーニッイェーʾㇽ゚）の仲間
 
 ## 発音
 
@@ -10,19 +10,19 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařyāh* / עֲזַרְיָה)（ʿア˘ザㇽヤー）。この名は「Yāhは助けた」という意味です。*Yāh*は**YHWH**の短い形です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）では、ʿĂvéd Nəgōと呼ばれることになります。その初めの語に「仕える者」が聞こえます。
+(*ʿĂzařYāh* / עֲזַרְיָה)（ʿア˘ザㇽヤー）。この名は「Yāhは助けた」という意味です。*Yāh*は**YHWH**の短い形です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）では、ʿĂvéd Nəgōと呼ばれることになります。その初めの語に「仕える者」が聞こえます。
 
 ## 変えられた名
 
-ʿĂzařyāh（ʿア˘ザㇽヤー）は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の少年です。王[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）を取り、良い家の若者たちを連れて行かせました。三年のあいだ仕込まれ、それから宮殿に仕えるのです。
+ʿĂzařYāh（ʿア˘ザㇽヤー）は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の少年です。王[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）を取り、良い家の若者たちを連れて行かせました。三年のあいだ仕込まれ、それから宮殿に仕えるのです。
 
-四人の友です。[[Daniyyeʾl|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）、[[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]]（ミーシャーエーㇽ゚）、そしてʿĂzařyāh（ʿア˘ザㇽヤー）です（*ダニエル書* 1:6）。しもべたちの長は、まず彼らの名を取りかえます。ʿĂzařyāh（ʿア˘ザㇽヤー）の名は**YHWH**のことを言っていました。新しい名は、もうそれを言いません（*ダニエル書* 1:7）。
+四人の友です。[[Daniyyeʾl|DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）、[[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh]]（ʿハ˘ナンヤー）、[[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]]（ミーシャーエーㇽ゚）、そしてʿĂzařyāh（ʿア˘ザㇽヤー）です（*ダニエル書* 1:6）。しもべたちの長は、まず彼らの名を取りかえます。ʿĂzařYāh（ʿア˘ザㇽヤー）の名は**YHWH**のことを言っていました。新しい名は、もうそれを言いません（*ダニエル書* 1:7）。
 
 ## 命を救うための一晩
 
 王は恐ろしい夢を見ます。賢者たちに、その夢を言い当てろと迫ります。彼らにはできず、王は[[Bavel|Bāvèl]]（バーヴェㇽ゚）の賢者をみな殺せと命じます。四人の友もその中に入っています。
 
-[[Daniyyeʾl|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）は家に帰り、三人の仲間に知らせます。そして、いっしょに天の神に願い求めるように頼みます（*ダニエル書* 2:17-18）。答えは夜のうちに来ます。その後[[Daniyyeʾl|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）の願いで、友人たちは[[Bavel|Bāvèl]]（バーヴェㇽ゚）の州の務めを任されます（*ダニエル書* 2:49）。
+[[Daniyyeʾl|DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）は家に帰り、三人の仲間に知らせます。そして、いっしょに天の神に願い求めるように頼みます（*ダニエル書* 2:17-18）。答えは夜のうちに来ます。その後[[Daniyyeʾl|DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）の願いで、友人たちは[[Bavel|Bāvèl]]（バーヴェㇽ゚）の州の務めを任されます（*ダニエル書* 2:49）。
 
 ## 金の像
 
@@ -42,16 +42,16 @@
 
 ほかに10人がこの名を持っています。
 
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾÉthān（エーサ゚ーン）の息子]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾĂḥīmaʿats（ア˘ʿヒーマʿアツ）の息子]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yéhūʾ（イェーフーʾ）の息子]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yōḥānān（ヨーʿハーナーン）の息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh（ʿア˘ザㇽヤー）、最初に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh（ʿア˘ザㇽヤー）、四番目に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh（ʿア˘ザㇽヤー）、Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh（ʿア˘ザㇽヤー）、自分の家のそばを建て直す人]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh（ʿア˘ザㇽヤー）、tōřāh（トーラー）を説き明かす人]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh（ʿア˘ザㇽヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰る人]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh（ʿア˘ザㇽヤー）、ʾÉthān（エーサ゚ーン）の息子]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh（ʿア˘ザㇽヤー）、ʾĂḥīmaʿats（ア˘ʿヒーマʿアツ）の息子]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh（ʿア˘ザㇽヤー）、Yéhūʾ（イェーフーʾ）の息子]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh（ʿア˘ザㇽヤー）、Yōḥānān（ヨーʿハーナーン）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh（ʿア˘ザㇽヤー）、最初に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh（ʿア˘ザㇽヤー）、四番目に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh（ʿア˘ザㇽヤー）、ḤilqiYYāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh（ʿア˘ザㇽヤー）、自分の家のそばを建て直す人]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh（ʿア˘ザㇽヤー）、tōřāh（トーラー）を説き明かす人]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh（ʿア˘ザㇽヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰る人]]
 
 ## どうして分かるのか
 
@@ -65,3 +65,5 @@
 — · עֲזַרְיָה
 
 この名を持つ人は何人もいます。5838番は、その全員に共通の番号です。
+
+Nature : personne

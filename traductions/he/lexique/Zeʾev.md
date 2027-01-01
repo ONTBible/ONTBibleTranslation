@@ -30,3 +30,5 @@
 ## Source
 
 2062 · זְאֵב
+
+Nature : personne

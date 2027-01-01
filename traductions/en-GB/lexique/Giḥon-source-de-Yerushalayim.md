@@ -14,9 +14,9 @@
 
 ## The day Shəlomoh becomes **mèlèkh**
 
-[[Dawid|Dāwid]] is very old. His son [[ʾAdoniyyah|ʾĂdoniyyāhū]] is giving a banquet near [[ʿEn-Rogel|ʿÉn-Řogél]], another spring, and already sees himself on the throne. [[Dawid|Dāwid]] calls those close to him: “*Have* [[Shelomoh|Shəlomoh]] *my son ride on my mule, and take him down to Giḥōn*” (*1 Kings* 1:33).
+[[Dawid|Dāwid]] is very old. His son [[ʾAdoniyyah|ʾĂdoniYYāhū]] is giving a banquet near [[ʿEn-Rogel|ʿÉn-Řogél]], another spring, and already sees himself on the throne. [[Dawid|Dāwid]] calls those close to him: “*Have* [[Shelomoh|Shəlomoh]] *my son ride on my mule, and take him down to Giḥōn*” (*1 Kings* 1:33).
 
-[[Tsadoq-le-kohen-de-Dawid|Tsādōq]] the **kohén**, [[Natan-le-naviʾ|Nāthān]] the **nāvīʾ** and [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] go down with him. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] takes the horn of oil and pours it on [[Shelomoh|Shəlomoh]]. The shofar is sounded. The people shout, play the flute and go back up to the city, “*and the ground was splitting at the noise they made*” (*1 Kings* 1:40).
+[[Tsadoq-le-kohen-de-Dawid|Tsādōq]] the **kohén**, [[Natan-le-naviʾ|Nāthān]] the **nāvīʾ** and [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] go down with him. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] takes the horn of oil and pours it on [[Shelomoh|Shəlomoh]]. The shofar is sounded. The people shout, play the flute and go back up to the city, “*and the ground was splitting at the noise they made*” (*1 Kings* 1:40).
 
 At the banquet, they are finishing their meal. [[Yoʾav|Yōʾāv]] hears the shofar: “*Why this noise of a city in uproar?*” (*1 Kings* 1:41). It is too late.
 
@@ -24,7 +24,7 @@ At the banquet, they are finishing their meal. [[Yoʾav|Yōʾāv]] hears the sho
 
 The spring is in the ravine of the [[Qidron|Qidřōn]], east of the old city, at the bottom of the slope. ==It is the only true spring in [[Yerushalayim|Yəřūshālayim]].== In a siege, the enemy could drink from it.
 
-[[Ḥizqiyyahu|Yəḥizqiyyāhū]] stops up the upper outlet and leads the water under the city of [[Dawid|Dāwid]], towards the west (*2 Chronicles* 32:30). You can still follow a tunnel today, five hundred thirty-three metres long, cut in the rock from the spring to the pool of [[Shiloaḥ|Shiloaḥ]]. It is usually attributed to this **mèlèkh**. Some believe it is older.
+[[Ḥizqiyyahu|YəḥizqiYYāhū]] stops up the upper outlet and leads the water under the city of [[Dawid|Dāwid]], towards the west (*2 Chronicles* 32:30). You can still follow a tunnel today, five hundred thirty-three metres long, cut in the rock from the spring to the pool of [[Shiloaḥ|Shiloaḥ]]. It is usually attributed to this **mèlèkh**. Some believe it is older.
 
 His son [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] then builds an outer wall, west of Giḥōn, in the ravine (*2 Chronicles* 33:14).
 
@@ -44,3 +44,5 @@ The river of the garden of [[ʿEden|ʿÉdèn]] that has the same name: [[Giḥon
 — · גִּחוֹן
 
 The number 1521 is also used for [[Giḥon|Gīḥōn]], the river.
+
+Nature : lieu

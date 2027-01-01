@@ -18,7 +18,7 @@ At that time, the word could probably also be said of **YHWH**, the master. Late
 
 ## See also
 
-His house: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] his mother; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] his father.
+His house: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] his mother; [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]] his father.
 
 Brothers: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] and [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 
@@ -26,7 +26,7 @@ Brothers: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-
 
 One other person bears it.
 
-- [[Baʿal-fils-de-Reʾayah|Baʿal, son of Řəʾāyāh]]
+- [[Baʿal-fils-de-Reʾayah|Baʿal, son of ŘəʾāYāh]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · בַּעַל
 
 Several people bear this name; the number 1168 belongs to all of them.
+
+Nature : personne

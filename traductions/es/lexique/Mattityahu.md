@@ -1,4 +1,4 @@
-# Mattithyāhū, el cobrador de peajes
+# MattithYāhū, el cobrador de peajes
 
 ## Pronunciación
 
@@ -11,9 +11,9 @@
 
 ## El **Shém**
 
-(*Mattithyāhū* / מַתִּתְיָהוּ) se divide en dos: *mattath* (מַתַּת), ==el don==, y *Yāhū*, la forma del Nombre divino que cierra tantos nombres. Es decir: ==don de **YHWH**==. La palabra *mattath* es rara: seis veces. *Qohèlèth* la emplea dos veces para decir lo mismo: que un hombre coma, beba y vea el bien de su trabajo, ==es un don de **ʾĔlohīm**== (*Eclesiastés* 3:13; 5:18 (5:19)).
+(*MattithYāhū* / מַתִּתְיָהוּ) se divide en dos: *mattath* (מַתַּת), ==el don==, y *Yāhū*, la forma del Nombre divino que cierra tantos nombres. Es decir: ==don de **YHWH**==. La palabra *mattath* es rara: seis veces. *Qohèlèth* la emplea dos veces para decir lo mismo: que un hombre coma, beba y vea el bien de su trabajo, ==es un don de **ʾĔlohīm**== (*Eclesiastés* 3:13; 5:18 (5:19)).
 
-El texto hebreo escribe el nombre de las dos maneras, larga y corta: *Mattithyāhū* y *Mattithyāh*, a veces para el mismo hombre, con un capítulo de diferencia (*1 Crónicas* 15:21; 16:5).
+El texto hebreo escribe el nombre de las dos maneras, larga y corta: *MattithYāhū* y *MattithYāh*, a veces para el mismo hombre, con un capítulo de diferencia (*1 Crónicas* 15:21; 16:5).
 
 ## Varios portadores
 
@@ -24,21 +24,21 @@ La Biblia hebrea nombra al menos a cuatro, y dos son [[Lewi|Ləwiyyim]] del sant
 - un hombre que está ==a la derecha de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]==, de pie sobre el estrado de madera, el día en que el escriba lee la *tōřāh* delante de todo el **qāhāl** reunido (*Nehemías* 8:4);
 - uno de los hijos de [[Nevo|Nəvō]], que había tomado una mujer extranjera y que acepta separarse de ella (*Esdras* 10:43).
 
-Más tarde, el nombre aparece en familias de **kohănīm**. *Mattithyāhū* de [[Modiʿin]], un **kohén**, rechaza en 167 antes de nuestra era el culto que el rey griego impone, y sus hijos encabezan la revuelta (*1 Macabeos* 2). Dos siglos más tarde, el historiador Josefo, también él **kohén**, llama Mattithyāhū a su padre, a su hermano y a dos de sus antepasados.
+Más tarde, el nombre aparece en familias de **kohănīm**. *MattithYāhū* de [[Modiʿin]], un **kohén**, rechaza en 167 antes de nuestra era el culto que el rey griego impone, y sus hijos encabezan la revuelta (*1 Macabeos* 2). Dos siglos más tarde, el historiador Josefo, también él **kohén**, llama MattithYāhū a su padre, a su hermano y a dos de sus antepasados.
 
 ## El recaudador de impuestos
 
 Las *Bəsōřōth* ponen a un hombre de este nombre entre los Doce (*Marcos* 3:18; *Lucas* 6:15; *Hechos de los Apóstoles* 1:13).
 
-*Mateo* cuenta su llamada, y la escena cabe en un versículo (*Mateo* 9:9). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pasa. Un hombre está sentado en la oficina de peaje, donde se paga el derecho de hacer pasar las mercancías. Se llama Mattithyāhū. Le dicen: «*sígueme*». Él se levanta y lo sigue.
+*Mateo* cuenta su llamada, y la escena cabe en un versículo (*Mateo* 9:9). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pasa. Un hombre está sentado en la oficina de peaje, donde se paga el derecho de hacer pasar las mercancías. Se llama MattithYāhū. Le dicen: «*sígueme*». Él se levanta y lo sigue.
 
 El puesto de peaje no es un detalle. El que se sienta en él recauda dinero por cuenta del poder de turno, y las *Bəsōřōth* lo ponen, con una sola palabra, junto a aquellos a los que se mantiene a distancia: a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le reprochan que coma con la gente del peaje y los **ḥattāʾīm** (*Marcos* 2:15-16). De ese puesto se levanta el hombre.
 
-Queda una pregunta abierta. *Marcos* y *Lucas* cuentan la misma escena — la misma oficina, la misma llamada, el mismo levantarse —, pero el hombre se llama allí [[Lewi-fils-de-Ḥalfay|Léwī]] (*Lucas* 5:27) — [[Lewi-fils-de-Ḥalfay|Léwī]] hijo de [[Ḥalfay|Halfaios]], precisa *Marcos* (*Marcos* 2:14). Y la lista de los Doce, en *Mateo*, es la única que precisa: «*Mattithyāhū, el recaudador de impuestos*» (*Mateo* 10:3). La tradición hizo de los dos nombres un solo hombre; ==los textos no lo dicen==, y la ONT no decide.
+Queda una pregunta abierta. *Marcos* y *Lucas* cuentan la misma escena — la misma oficina, la misma llamada, el mismo levantarse —, pero el hombre se llama allí [[Lewi-fils-de-Ḥalfay|Léwī]] (*Lucas* 5:27) — [[Lewi-fils-de-Ḥalfay|Léwī]] hijo de [[Ḥalfay|Halfaios]], precisa *Marcos* (*Marcos* 2:14). Y la lista de los Doce, en *Mateo*, es la única que precisa: «*MattithYāhū, el recaudador de impuestos*» (*Mateo* 10:3). La tradición hizo de los dos nombres un solo hombre; ==los textos no lo dicen==, y la ONT no decide.
 
 ## La bəsōřāh que lleva su nombre
 
-Una de las cuatro *Bəsōřōth* lleva su nombre. A comienzos del siglo II, Papías, a quien cita Eusebio, escribe que Mattithyāhū consignó las palabras ==en la lengua de los hebreos==, y que cada uno las interpretaba como podía. El texto griego que tenemos no se lee como una traducción, y el vínculo entre lo que escribe Papías y lo que leemos sigue en debate.
+Una de las cuatro *Bəsōřōth* lleva su nombre. A comienzos del siglo II, Papías, a quien cita Eusebio, escribe que MattithYāhū consignó las palabras ==en la lengua de los hebreos==, y que cada uno las interpretaba como podía. El texto griego que tenemos no se lee como una traducción, y el vínculo entre lo que escribe Papías y lo que leemos sigue en debate.
 
 La ONT la coloca entre las *ʿÉdūyōth*, los tres testigos — en el sentido de *Deuteronomio* 19:15, donde un asunto se sostiene sobre la palabra de dos o tres. Su nombre marca allí la procedencia y la autoridad de un testimonio, sin decidir qué mano sostuvo el cálamo.
 
@@ -60,7 +60,7 @@ Por eso el final hebreo *-yāhū*, que lleva el Nombre divino, ya no se oye. De 
 
 Otra persona lo lleva.
 
-- [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū, el Léwī de la lira]]
+- [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū, el Léwī de la lira]]
 
 ## Cómo lo sabemos
 
@@ -81,3 +81,5 @@ Mattityah
 G3156 · Μαθθαῖος
 
 Varias personas llevan este nombre; el número 4993 es el de todas ellas.
+
+Nature : personne

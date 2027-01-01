@@ -22,7 +22,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt d
 
 Der Brief an die Hebräer gebraucht es viermal für das, was wiederkehrt. Der **kohén gādōl** geht allein hinter den Vorhang, „*ein einziges Mal im* eniautou“ (*Hebräer* 9:7). Schon im Buch *Levitikus* hieß es: einmal im Jahr (*Levitikus* 16:34).
 
-Ein anderes Jahr wird ausgerufen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] liest in der Rolle von [[Yeshaʿyahu|Yəshaʿyāhū]], dass er gesandt ist, „*einen* eniauton *der Gunst von* **YHWH** *auszurufen*“ (*Lukas* 4:19). Das Hebräische hat *shānāh* (*Jesaja* 61:2).
+Ein anderes Jahr wird ausgerufen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] liest in der Rolle von [[Yeshaʿyahu|YəshaʿYāhū]], dass er gesandt ist, „*einen* eniauton *der Gunst von* **YHWH** *auszurufen*“ (*Lukas* 4:19). Das Hebräische hat *shānāh* (*Jesaja* 61:2).
 
 ## Woher wir das wissen
 

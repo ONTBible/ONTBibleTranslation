@@ -14,11 +14,11 @@
 
 ## Un pueblo al borde de la llanura
 
-Shūném es de la tribu de [[Yissakhar|Yissākhāř]], al lado de [[Yizreʿeʾl|Yizřəʿèʾl]] (*Josué* 19:18). Se la reconoce en el pueblo de Sulam, al pie de una colina, a siete u ocho kilómetros al mediodía de la montaña de [[Tavor|Tāvōř]]. Desde allí se ve toda la gran llanura, hasta el [[Karmel|Kařmèl]].
+Shūném es de la tribu de [[Yissakhar|Yissākhāř]], al lado de [[Yizreʿeʾl|YizřəʿÈʾl]] (*Josué* 19:18). Se la reconoce en el pueblo de Sulam, al pie de una colina, a siete u ocho kilómetros al mediodía de la montaña de [[Tavor|Tāvōř]]. Desde allí se ve toda la gran llanura, hasta el [[Karmel|Kařmèl]].
 
 ## El miedo de Shāʾūl
 
-Los [[Pelishtim|Pəlishtīm]] vienen a acampar en Shūném. Enfrente, [[Shaʾul-fils-de-Qish|Shāʾūl]] reúne a [[Yisraʾel|Yisřāʾél]] en la montaña de [[Gilboaʿ|Gilboaʿ]]. Cada ejército ve al otro. Ante el campamento de ellos, «*tuvo miedo, y su* **lév** *tembló mucho*» (*1 Samuel* 28:5). Morirá en esa montaña (*1 Samuel* 31:8).
+Los [[Pelishtim|Pəlishtīm]] vienen a acampar en Shūném. Enfrente, [[Shaʾul-fils-de-Qish|Shāʾūl]] reúne a [[Yisraʾel|YisřāʾÉl]] en la montaña de [[Gilboaʿ|Gilboaʿ]]. Cada ejército ve al otro. Ante el campamento de ellos, «*tuvo miedo, y su* **lév** *tembló mucho*» (*1 Samuel* 28:5). Morirá en esa montaña (*1 Samuel* 31:8).
 
 ## La joven
 
@@ -44,3 +44,5 @@ Las que vienen de allí: [[La-femme-de-Shunem|la mujer de Shūném]], [[ʾAvisha
 ## Source
 
 7766 · שׁוּנֵם
+
+Nature : lieu

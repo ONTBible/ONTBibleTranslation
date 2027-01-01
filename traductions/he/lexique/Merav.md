@@ -44,3 +44,5 @@
 ## Source
 
 4764 · מֵרַב
+
+Nature : personne

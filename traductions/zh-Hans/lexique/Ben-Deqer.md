@@ -30,3 +30,5 @@ Bèn-Dèqèř（别恩-戴恺尔）是 [[Shelomoh|Shəlomoh]]（舍罗摩°）�
 ## Source
 
 1128 · בֶּן־דֶּקֶר
+
+Nature : personne

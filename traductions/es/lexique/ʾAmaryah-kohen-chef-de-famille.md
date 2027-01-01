@@ -1,4 +1,4 @@
-# ʾĂmařyāh, kohén jefe de familia
+# ʾĂmařYāh, kohén jefe de familia
 
 ## Pronunciación
 
@@ -10,30 +10,30 @@
 
 ## El **Shém**
 
-(*ʾĂmařyāh* / אֲמַרְיָה) significa «Yāh ha prometido», palabra por palabra «ha dicho», de *ʾāmař*, decir. Yāh es una forma corta de **YHWH**.
+(*ʾĂmařYāh* / אֲמַרְיָה) significa «Yāh ha prometido», palabra por palabra «ha dicho», de *ʾāmař*, decir. Yāh es una forma corta de **YHWH**.
 
 ## Tres listas, un nombre
 
-ʾĂmařyāh es un jefe de **kohănīm**, los que sirven en el santuario. Sube de [[Bavel|Bāvèl]] en la primera vuelta. Su nombre es el cuarto de la lista, seguido de [[Mallukh-kohen-chef-de-famille|Mallūkh]] y de [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Nehemías* 12:2).
+ʾĂmařYāh es un jefe de **kohănīm**, los que sirven en el santuario. Sube de [[Bavel|Bāvèl]] en la primera vuelta. Su nombre es el cuarto de la lista, seguido de [[Mallukh-kohen-chef-de-famille|Mallūkh]] y de [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Nehemías* 12:2).
 
 En la generación siguiente, su familia tiene por jefe a [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān]] (*Nehemías* 12:13).
 
-En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], un ʾĂmařyāh pone su sello en el compromiso del pueblo, entre [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř]] y [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh]] (*Nehemías* 10:4 (10:3)).
+En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], un ʾĂmařYāh pone su sello en el compromiso del pueblo, entre [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř]] y [[Malkiyyah-kohen-qui-scelle-l-engagement|MalkiYYāh]] (*Nehemías* 10:4 (10:3)).
 
 ## ¿Un hombre o una casa?
 
-Entre la primera vuelta y el compromiso hay dos generaciones. El ʾĂmařyāh del documento es, pues, quizá un descendiente que lleva el nombre del antepasado. O bien toda la familia se compromete bajo ese nombre. El texto no lo explica. Lo que los **kohănīm** prometen con los demás cabe en una frase, al final: «*no abandonaremos la casa de nuestro Dios*» (*Nehemías* 10:40 (10:39)).
+Entre la primera vuelta y el compromiso hay dos generaciones. El ʾĂmařYāh del documento es, pues, quizá un descendiente que lleva el nombre del antepasado. O bien toda la familia se compromete bajo ese nombre. El texto no lo explica. Lo que los **kohănīm** prometen con los demás cabe en una frase, al final: «*no abandonaremos la casa de nuestro Dios*» (*Nehemías* 10:40 (10:39)).
 
 ## El mismo nombre
 
 Otras seis personas lo llevan.
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh de la segunda familia de Bānī]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh, hijo de Məřāyōth]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh, hijo de Shəfatyāh]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh, hijo de ʿĂzařyāh]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh, hijo de Ḥizqiyyāh]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh, hijo de Ḥèvřōn]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařYāh de la segunda familia de Bānī]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh, hijo de Məřāyōth]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh, hijo de ShəfatYāh]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh, hijo de ʿĂzařYāh]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh, hijo de ḤizqiYYāh]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh, hijo de Ḥèvřōn]]
 
 ## Cómo lo sabemos
 
@@ -47,3 +47,5 @@ Otras seis personas lo llevan.
 — · אֲמַרְיָה
 
 Varias personas llevan este nombre; el número 568 es el de todas ellas.
+
+Nature : personne

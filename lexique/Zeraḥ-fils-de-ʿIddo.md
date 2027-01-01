@@ -13,7 +13,7 @@
 
 ## Le nom qui ne change pas
 
-Deux listes donnent la même famille de la tribu de [[Lewi|Léwī]], l'une en descendant, l'autre en remontant. Autour de Zèřaḥ, les noms diffèrent. Son père est [[ʿIddo-fils-de-Yoʾaḥ|ʿIddō]] dans la première, ʿĂdāyāh dans la seconde. Son fils est [[Yeʾotray|Yəʾothřay]], puis [[Yeʾotray|ʾÈthnī]] (*1 Chroniques* 6:6 (6:21) ; *1 Chroniques* 6:26 (6:41)).
+Deux listes donnent la même famille de la tribu de [[Lewi|Léwī]], l'une en descendant, l'autre en remontant. Autour de Zèřaḥ, les noms diffèrent. Son père est [[ʿIddo-fils-de-Yoʾaḥ|ʿIddō]] dans la première, ʿĂdāYāh dans la seconde. Son fils est [[Yeʾotray|Yəʾothřay]], puis [[Yeʾotray|ʾÈthnī]] (*1 Chroniques* 6:6 (6:21) ; *1 Chroniques* 6:26 (6:41)).
 
 Le sien est écrit pareil dans les deux. ==C'est lui qui permet de voir qu'on parle des mêmes gens.== Parmi ses descendants, il y a [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur.
 
@@ -30,7 +30,7 @@ Cinq autres personnes le portent.
 - [[Zeraḥ-de-Kush|Zèřaḥ de Kūsh]]
 - [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ, fils de Shimʿōn]]
 - [[Zeraḥ-fils-de-Yehudah|Zèřaḥ, fils de Yəhūdāh]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, fils de Řəʿūʾél]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, fils de ŘəʿūʾÉl]]
 - [[Zeraḥ-pere-de-Yovav|Zèřaḥ, père de Yōvāv]]
 
 ## D'où nous le savons
@@ -45,3 +45,5 @@ Cinq autres personnes le portent.
 — · זֶרַח
 
 Plusieurs personnes portent ce nom ; le numéro 2226 est le leur à toutes.
+
+Nature : personne

@@ -53,3 +53,5 @@ Deux autres personnes le portent.
 — · חָנוּן
 
 Plusieurs personnes portent ce nom ; le numéro 2586 est le leur à toutes.
+
+Nature : personne

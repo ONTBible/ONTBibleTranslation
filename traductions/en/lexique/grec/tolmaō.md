@@ -16,7 +16,7 @@ The Greeks use it for courage and for nerve. They also use it for someone who re
 
 Out of sixteen uses, nine are in a negative sentence. People no longer dare to question [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mark* 12:34). By the lake, “*none of the disciples* etolma *to ask him: You, who are you?*” (*John* 21:12). They knew that it was the Lord.
 
-[[Mosheh|Moshèh]], before the bush, trembles and “*does not* etolma *to look*” (*Acts of the Apostles* 7:32). Even [[Mikhaʾel|Mīkhāʾél]], arguing with the *diabolos*, “*did not* etolmēsen *to bring an insulting judgment against him*” (*Jude* 1:9).
+[[Mosheh|Moshèh]], before the bush, trembles and “*does not* etolma *to look*” (*Acts of the Apostles* 7:32). Even [[Mikhaʾel|MīkhāʾÉl]], arguing with the *diabolos*, “*did not* etolmēsen *to bring an insulting judgment against him*” (*Jude* 1:9).
 
 ### How far people dare to go
 

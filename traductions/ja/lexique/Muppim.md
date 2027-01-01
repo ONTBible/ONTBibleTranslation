@@ -26,7 +26,7 @@ Muppīm（ムッピーㇺ）は、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ�
 
 家：父[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）。
 
-兄弟：[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）、[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）、[[ʾAshbel|ʾAshbél]]（アㇱベーㇽ゚）、[[Geraʾ-fils-de-Binyamin|Géřāʾ]]（ゲーラーʾ）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（ナʿア˘マーン）、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]（ロʾㇱ）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（ʿフッピーㇺ）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（アㇽㇳ゙）、[[ʾAḥiram|ʾĂḥīřām]]（ア˘ʿヒーラーㇺ）、[[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）。
+兄弟：[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）、[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）、[[ʾAshbel|ʾAshbél]]（アㇱベーㇽ゚）、[[Geraʾ-fils-de-Binyamin|Géřāʾ]]（ゲーラーʾ）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（ナʿア˘マーン）、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]（ロʾㇱ）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（ʿフッピーㇺ）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（アㇽㇳ゙）、[[ʾAḥiram|ʾĂḥīřām]]（ア˘ʿヒーラーㇺ）、[[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]]（イェ˘ディーʿア˘エーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -37,3 +37,5 @@ Muppīm（ムッピーㇺ）は、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ�
 ## Source
 
 4649 · מֻפִּים
+
+Nature : personne

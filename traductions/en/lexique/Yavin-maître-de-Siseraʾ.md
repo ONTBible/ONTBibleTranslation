@@ -15,7 +15,7 @@
 
 Yāvīn is called the **mèlèkh**, the king, of [[Kenaʿan|Kənaʿan]]. He reigns in [[Ḥatsor|Ḥātsōř]], a city that [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had nevertheless burned, after defeating another [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]]. Perhaps the name was handed down in the royal family. The text does not say.
 
-He has nine hundred iron chariots, and he crushes [[Yisraʾel|Yisřāʾél]] for twenty years (*Judges* 4:3).
+He has nine hundred iron chariots, and he crushes [[Yisraʾel|YisřāʾÉl]] for twenty years (*Judges* 4:3).
 
 ## A king we do not see
 
@@ -25,7 +25,7 @@ Yet there is an important detail. Yāvīn is in **shālōm**, at peace, with the
 
 ## Little by little
 
-That day, Yāvīn is brought low. He is not yet destroyed. The hand of [[Yisraʾel|Yisřāʾél]] weighs on him more and more, until his end (*Judges* 4:24).
+That day, Yāvīn is brought low. He is not yet destroyed. The hand of [[Yisraʾel|YisřāʾÉl]] weighs on him more and more, until his end (*Judges* 4:24).
 
 A psalm asks **ʾĔlohīm** to treat other enemies “*like [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], like Yāvīn, at the torrent of [[Qishon|Qīshōn]]*” (*Psalms* 83:10 (83:9)).
 
@@ -46,3 +46,5 @@ One other person bears it.
 — · יָבִין
 
 Several people bear this name; the number 2985 belongs to all of them.
+
+Nature : personne

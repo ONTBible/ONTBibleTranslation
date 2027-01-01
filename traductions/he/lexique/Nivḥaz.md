@@ -35,3 +35,5 @@
 ## Source
 
 5026 · נִבְחַז
+
+Nature : dieu

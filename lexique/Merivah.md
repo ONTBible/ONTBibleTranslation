@@ -17,7 +17,7 @@ Deux récits donnent ce nom à un lieu. Dans les deux, le peuple a soif et l'eau
 
 ## La première soif
 
-[[Yisraʾel|Yisřāʾél]] vient de quitter [[Mitsrayim|Mitsřayim]]. Il campe à [[Refidim|Řəfīdīm]], et il n'y a pas d'eau. Le peuple s'en prend à [[Mosheh|Moshèh]] : « *Pourquoi donc nous as-tu fait monter de [[Mitsrayim|Mitsřayim]] ? Pour me faire mourir de soif, moi, mes fils et mes bêtes ?* » (*Exode* 17:3).
+[[Yisraʾel|YisřāʾÉl]] vient de quitter [[Mitsrayim|Mitsřayim]]. Il campe à [[Refidim|Řəfīdīm]], et il n'y a pas d'eau. Le peuple s'en prend à [[Mosheh|Moshèh]] : « *Pourquoi donc nous as-tu fait monter de [[Mitsrayim|Mitsřayim]] ? Pour me faire mourir de soif, moi, mes fils et mes bêtes ?* » (*Exode* 17:3).
 
 [[Mosheh|Moshèh]] a peur d'être tué à coups de pierres. **YHWH** lui dit de frapper le rocher, au [[Ḥorev|Ḥořév]], avec son bâton. L'eau sort, et le peuple boit.
 
@@ -33,7 +33,7 @@ Mais la sentence tombe sur les deux frères : « *Vous ne vous êtes pas appuy�
 
 ## Un lieu ou deux ?
 
-Le premier récit est près du [[Ḥorev|Ḥořév]], au début de la route. Le second est à [[Qadesh|Qādésh]], vers la fin. On l'appelle aussi *Məřīvath [[Qadesh|Qādésh]]*, « la dispute de [[Qadesh|Qādésh]] » (*Deutéronome* 32:51), pour ne pas les confondre. [[Yeḥezqeʾl|Yəḥèzqéʾl]] en fait un repère de la frontière du midi (*Ézéchiel* 47:19).
+Le premier récit est près du [[Ḥorev|Ḥořév]], au début de la route. Le second est à [[Qadesh|Qādésh]], vers la fin. On l'appelle aussi *Məřīvath [[Qadesh|Qādésh]]*, « la dispute de [[Qadesh|Qādésh]] » (*Deutéronome* 32:51), pour ne pas les confondre. [[Yeḥezqeʾl|YəḥèzqÉʾl]] en fait un repère de la frontière du midi (*Ézéchiel* 47:19).
 
 Les *Psaumes* gardent le nom comme un avertissement : « *Ne durcissez pas votre* **lév** *comme à Məřīvāh* » (*Psaumes* 95:8).
 
@@ -50,3 +50,5 @@ Ceux qui y sont jugés : [[Mosheh|Moshèh]] et [[ʾAharon|ʾAhăřon]]. Les deux
 ## Source
 
 4809 · מְרִיבָה
+
+Nature : lieu

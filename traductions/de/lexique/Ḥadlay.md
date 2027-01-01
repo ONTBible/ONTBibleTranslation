@@ -27,3 +27,5 @@ Der Sohn: [[ʿAmasaʾ-fils-de-Ḥadlay|ʿĂmāsāʾ]].
 ## Source
 
 2311 · חַדְלָי
+
+Nature : personne

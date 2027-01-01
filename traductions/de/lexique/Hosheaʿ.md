@@ -21,9 +21,9 @@ Das Freimachen bekommt einen Urheber. Und noch einmal nennt ihn der Text mit dem
 
 ## Die ihn nach ihm getragen haben
 
-==Der letzte König von [[Yisřāʾél]]== heißt so: [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], Sohn von ʾĔlāh, der durch einen Mord auf den Thron kommt und unter dem [[Shomron|Shoməřōn]] vor [[ʾAssur|ʾAshshūř]] fällt (*2. Könige* 15:30; 17:1-6). Das Königreich des Nordens endet unter einem König, der „Freimachen“ heißt. Der Text weist nicht darauf hin.
+==Der letzte König von [[YisřāʾÉl]]== heißt so: [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], Sohn von ʾĔlāh, der durch einen Mord auf den Thron kommt und unter dem [[Shomron|Shoməřōn]] vor [[ʾAssur|ʾAshshūř]] fällt (*2. Könige* 15:30; 17:1-6). Das Königreich des Nordens endet unter einem König, der „Freimachen“ heißt. Der Text weist nicht darauf hin.
 
-Und ==der **nāvīʾ**==, Sohn von [[Beʾeri-pere-de-Hosheaʿ|Bəʾéřī]], der zu demselben Königreich in seinen letzten Jahrzehnten spricht, zur Zeit von [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], Sohn von [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], König von [[Yisřāʾél]] (*Hosea* 1:1). Ihm folgen wir hier.
+Und ==der **nāvīʾ**==, Sohn von [[Beʾeri-pere-de-Hosheaʿ|Bəʾéřī]], der zu demselben Königreich in seinen letzten Jahrzehnten spricht, zur Zeit von [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], Sohn von [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], König von [[YisřāʾÉl]] (*Hosea* 1:1). Ihm folgen wir hier.
 
 Zwei andere Männer tragen diesen Namen, ohne dass man etwas von ihnen erzählt: ein Oberhaupt von [[ʾÈfřayim]] zur Zeit von [[Dāwid]] (*1. Chronik* 27:20) und ein Unterzeichner der Verpflichtung zur Zeit von Nehemia (*Nehemia* 10:24 (10:23)).
 
@@ -31,7 +31,7 @@ Zwei andere Männer tragen diesen Namen, ohne dass man etwas von ihnen erzählt:
 
 Das erste Wort, das er empfängt, verlangt nicht von ihm, dass er spricht. Es verlangt von ihm, ==eine **ʾishshāh** zu nehmen== — eine Frau der Prostitution, [[Gomer-fille-de-Divlayim|Gomèř]], Tochter von [[Divlayim]] (*Hosea* 1:2-3). Es ist nicht [[Gomèř]], der Sohn von [[Yafet|Yèfèth]]: ein anderer **shém**, eine andere Person.
 
-Drei Kinder werden geboren, und **YHWH** gibt ihnen die Namen. [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] — ==**ʾÉl** sät==, der Name eines Tals, in dem Blut geflossen ist. [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] — ==die, für die man es nicht in den Eingeweiden spürt==. [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] — ==nicht mein Volk== (*Hosea* 1:4-9).
+Drei Kinder werden geboren, und **YHWH** gibt ihnen die Namen. [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]] — ==**ʾÉl** sät==, der Name eines Tals, in dem Blut geflossen ist. [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] — ==die, für die man es nicht in den Eingeweiden spürt==. [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] — ==nicht mein Volk== (*Hosea* 1:4-9).
 
 Dann kehren sich die Namen um. „*Ich werde zu [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] sagen: Du bist mein Volk. Und er wird sagen: mein* **ʾĔlohīm**“ (*Hosea* 2:25 (2:23)). Das Kind ändert sich nicht. ==Das Wort über ihm ändert sich.==
 
@@ -55,19 +55,19 @@ Man wird lange daraus schöpfen. „*Aus* [[Mitsřayim]] *habe ich meinen Sohn g
 
 ## Siehe auch
 
-Dieselbe Wurzel: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], der ihn zuerst trug; [[Yeshaʿyahu|Yəshaʿyāhū]]; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+Dieselbe Wurzel: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], der ihn zuerst trug; [[Yeshaʿyahu|YəshaʿYāhū]]; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 Die Städte, die er nennt, um zu sagen, was **YHWH** nicht tun wird: [[ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]].
 
-Das Königreich, das er enden sieht: [[Yisřāʾél]], [[ʾÈfřayim]], [[Shomron|Shoməřōn]].
+Das Königreich, das er enden sieht: [[YisřāʾÉl]], [[ʾÈfřayim]], [[Shomron|Shoməřōn]].
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ, Sohn von ʾÉlāh]]
-- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, Sohn von ʿĂzazyāhū]]
+- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, Sohn von ʿĂzazYāhū]]
 
 ## Woher wir das wissen
 
@@ -81,3 +81,5 @@ Drei weitere Personen tragen ihn.
 G5617 · Ὡσηέ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1954 gehört ihnen allen.
+
+Nature : personne

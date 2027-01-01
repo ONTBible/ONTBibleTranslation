@@ -30,3 +30,5 @@
 ## Source
 
 478 · אֱלִישָׁפָט
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Bařzillay, padre de ʿAdřīʾél
+# Bařzillay, padre de ʿAdřīʾÉl
 
 ## Pronunciación
 
@@ -13,13 +13,13 @@
 
 ## El abuelo de cinco condenados
 
-Cinco de los siete hombres que [[Dawid|Dāwid]] entrega a la gente de [[Givʿon|Givʿōn]] son los hijos de [[ʿAdriʾel|ʿAdřīʾél]], «*hijo de Bařzillay el [[ʾAvel-Meḥolah|Məḥolāthī]]*», el hombre de [[ʾAvel-Meḥolah|Məḥōlāh]] (*2 Samuel* 21:8). Bařzillay es su abuelo por parte de padre. Su otro abuelo es [[Shaʾul-fils-de-Qish|Shāʾūl]].
+Cinco de los siete hombres que [[Dawid|Dāwid]] entrega a la gente de [[Givʿon|Givʿōn]] son los hijos de [[ʿAdriʾel|ʿAdřīʾÉl]], «*hijo de Bařzillay el [[ʾAvel-Meḥolah|Məḥolāthī]]*», el hombre de [[ʾAvel-Meḥolah|Məḥōlāh]] (*2 Samuel* 21:8). Bařzillay es su abuelo por parte de padre. Su otro abuelo es [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-El versículo da a [[Mikhal|Mīkhal]] como madre de ellos. Pero el relato decía antes que [[ʿAdriʾel|ʿAdřīʾél]] se había casado con la hermana de ella, [[Merav|Méřav]] (*1 Samuel* 18:19). Del propio Bařzillay no se sabe nada más.
+El versículo da a [[Mikhal|Mīkhal]] como madre de ellos. Pero el relato decía antes que [[ʿAdriʾel|ʿAdřīʾÉl]] se había casado con la hermana de ella, [[Merav|Méřav]] (*1 Samuel* 18:19). Del propio Bařzillay no se sabe nada más.
 
 ## Ver también
 
-Su hijo: [[ʿAdriʾel|ʿAdřīʾél]].
+Su hijo: [[ʿAdriʾel|ʿAdřīʾÉl]].
 
 ## El mismo nombre
 
@@ -39,3 +39,5 @@ Otras dos personas lo llevan.
 — · בַּרְזִלַּי
 
 Varias personas llevan este nombre; el número 1271 es el de todas ellas.
+
+Nature : personne

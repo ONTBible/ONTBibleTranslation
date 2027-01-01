@@ -27,3 +27,5 @@
 ## Source
 
 8049 · שַׁמְהוּת
+
+Nature : personne

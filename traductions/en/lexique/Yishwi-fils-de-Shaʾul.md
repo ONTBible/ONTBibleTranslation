@@ -43,3 +43,5 @@ One other person bears it.
 — · יִשְׁוִי
 
 Several people bear this name; the number 3440 belongs to all of them.
+
+Nature : personne

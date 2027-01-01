@@ -13,11 +13,11 @@
 
 ## Un roi, puis un impôt
 
-La ville avait son roi. Il est compté parmi les trente et un que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] a battus : « *le roi de Ḥéfèř, un* » (*Josué* 12:17). Rien d'autre n'est dit de lui.
+La ville avait [[Le-roi-de-Ḥefer|son roi]]. Il est compté parmi les trente et un que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] a battus : « *le roi de Ḥéfèř, un* » (*Josué* 12:17). Rien d'autre n'est dit de lui.
 
 Sous [[Shelomoh|Shəlomoh]], on parle de « *tout le pays de Ḥéfèř* ». ==Il nourrit la maison du roi un mois par an.== C'est [[Ben-Ḥesed|Bèn-Ḥèsèd]] qui s'en charge (*1 Rois* 4:10).
 
-Dans la liste des rois, la ville vient juste après [[Tappuaḥ|Tappūaḥ]]. On ne sait pas où elle se trouvait.
+Dans la liste des rois, la ville vient juste après Tappūaḥ. On ne sait pas où elle se trouvait.
 
 ## D'où nous le savons
 
@@ -28,3 +28,5 @@ Dans la liste des rois, la ville vient juste après [[Tappuaḥ|Tappūaḥ]]. On
 ## Source
 
 2660 b · חֵפֶר
+
+Nature : lieu

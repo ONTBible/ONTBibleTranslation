@@ -25,3 +25,5 @@ Die Sache wird in das Buch des Reiches geschrieben und dann vergessen. In einer 
 ## Source
 
 904 · בִּגְתָן
+
+Nature : personne

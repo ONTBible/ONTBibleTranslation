@@ -1,4 +1,4 @@
-# Shāʾūl, fils de ʿUzziyyāh
+# Shāʾūl, fils de ʿUzziYYāh
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*Shāʾūl* / שָׁאוּל). Le nom veut dire « demandé » : un enfant qu'on a demandé. C'est aussi celui du premier **mèlèkh** de [[Yisraʾel|Yisřāʾél]].
+(*Shāʾūl* / שָׁאוּל). Le nom veut dire « demandé » : un enfant qu'on a demandé. C'est aussi celui du premier **mèlèkh** de [[Yisraʾel|YisřāʾÉl]].
 
-## Shāʾūl ou Yōʾél ?
+## Shāʾūl ou YōʾÉl ?
 
-Ce Shāʾūl est de la tribu de [[Lewi|Léwī]], dans la famille de [[Qehat|Qəhāth]]. Son père est [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh]] (*1 Chroniques* 6:9 (6:24)).
+Ce Shāʾūl est de la tribu de [[Lewi|Léwī]], dans la famille de [[Qehat|Qəhāth]]. Son père est [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziYYāh]] (*1 Chroniques* 6:9 (6:24)).
 
-La même famille est donnée une seconde fois, en remontant depuis le chanteur [[Heman-le-chanteur|Hémān]]. À la place de Shāʾūl, on y lit [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]], fils de ʿĂzařyāh (*1 Chroniques* 6:21 (6:36)). Est-ce un seul homme avec deux noms, ou une erreur de copie ? Le texte ne permet pas de choisir.
+La même famille est donnée une seconde fois, en remontant depuis le chanteur [[Heman-le-chanteur|Hémān]]. À la place de Shāʾūl, on y lit [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl]], fils de ʿĂzařYāh (*1 Chroniques* 6:21 (6:36)). Est-ce un seul homme avec deux noms, ou une erreur de copie ? Le texte ne permet pas de choisir.
 
 ## Voir aussi
 
-Sa maison : [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh]] son père.
+Sa maison : [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziYYāh]] son père.
 
 Son fils : [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]].
 
@@ -44,3 +44,5 @@ Quatre autres personnes le portent.
 — · שָׁאוּל
 
 Plusieurs personnes portent ce nom ; le numéro 7586 est le leur à toutes.
+
+Nature : personne

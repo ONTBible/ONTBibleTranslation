@@ -45,7 +45,7 @@
 
 ## YHWH 的手
 
-这只手会击打：“***YHWH** 的手重重压在 [[ʾAshdod|ʾAshdōd]]（阿什多¯德）人身上*”（撒母耳记上 5:6）。它也会抓住要传话的人：“***YHWH** 的手临到我身上*”，[[Yeḥezqeʾl|Yəḥèzqéʾl]]（耶鹤兹楷′勒）这样说，接着他就被放在满是骸骨的山谷里（以西结书 37:1）。==两种情形都一样：谁也躲不开这只手。==
+这只手会击打：“***YHWH** 的手重重压在 [[ʾAshdod|ʾAshdōd]]（阿什多¯德）人身上*”（撒母耳记上 5:6）。它也会抓住要传话的人：“***YHWH** 的手临到我身上*”，[[Yeḥezqeʾl|YəḥèzqÉʾl]]（耶鹤兹楷′勒）这样说，接着他就被放在满是骸骨的山谷里（以西结书 37:1）。==两种情形都一样：谁也躲不开这只手。==
 
 ## 一只石头的手
 
@@ -65,7 +65,7 @@
 
 ## Formes
 
-yad · yadi · yado · yadeha · yadeinu · yadayim · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
+yad · yadi · yado · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
 
 ## Source
 

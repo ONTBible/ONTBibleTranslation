@@ -32,3 +32,5 @@ Makhbénāh（マッㇵベーナー）と[[Givʿaʾ|Givʿāʾ]]（ギヴʿアー
 ## Source
 
 4343 · מַכְבֵּנָה
+
+Nature : personne · lieu

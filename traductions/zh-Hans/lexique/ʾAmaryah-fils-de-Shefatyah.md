@@ -1,4 +1,4 @@
-# ʾĂmařyāh（阿˘玛尔雅¯°），Shəfatyāh（舍法特雅¯°）的儿子
+# ʾĂmařYāh（阿˘玛尔雅¯°），ShəfatYāh（舍法特雅¯°）的儿子
 
 ## 读音
 
@@ -10,28 +10,28 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾĂmařyāh* / אֲמַרְיָה）（阿˘玛尔雅¯°）的意思是“Yāh 许诺了”。*Yāh* 是 **YHWH** 的简短形式。
+（*ʾĂmařYāh* / אֲמַרְיָה）（阿˘玛尔雅¯°）的意思是“Yāh 许诺了”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 在 ʿĂthāyāh（亚˘撒¯雅¯°）世系的正中间
 
-[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙重新立起来了，城里却几乎没有人。于是抽签，每十个人里要有一个搬进来。书里接着列出住进城里的首领，从父亲再往上数到父亲。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派的 [[ʿAtayah|ʿĂthāyāh]]（亚˘撒¯雅¯°），名单数了五位祖先。ʾĂmařyāh（阿˘玛尔雅¯°）在正中间，是他的曾祖父（*尼希米记* 11:4）。关于他，别的什么也没有写。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙重新立起来了，城里却几乎没有人。于是抽签，每十个人里要有一个搬进来。书里接着列出住进城里的首领，从父亲再往上数到父亲。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派的 [[ʿAtayah|ʿĂthāyāh]]（亚˘撒¯雅¯°），名单数了五位祖先。ʾĂmařYāh（阿˘玛尔雅¯°）在正中间，是他的曾祖父（*尼希米记* 11:4）。关于他，别的什么也没有写。
 
 ## 另见
 
-家人：父亲 [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh]]（舍法特雅¯°）。
+家人：父亲 [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh]]（舍法特雅¯°）。
 
-儿子：[[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh]]（泽桦尔雅¯°）。
+儿子：[[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh]]（泽桦尔雅¯°）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 ʾĂmařyāh（阿˘玛尔雅¯°）]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh（阿˘玛尔雅¯°），Məřāyōth（默喇¯约¯思）的儿子]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh（阿˘玛尔雅¯°），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh（阿˘玛尔雅¯°），Ḥizqiyyāh（希兹季伊雅¯°）的儿子]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh（阿˘玛尔雅¯°），Ḥèvřōn（鹤弗啰¯恩）的儿子]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh（阿˘玛尔雅¯°），作家族首领的 kohén（科亥恩）]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 ʾĂmařYāh（阿˘玛尔雅¯°）]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh（阿˘玛尔雅¯°），Məřāyōth（默喇¯约¯思）的儿子]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh（阿˘玛尔雅¯°），ʿĂzařYāh（亚˘扎尔雅¯°）的儿子]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh（阿˘玛尔雅¯°），ḤizqiYYāh（希兹季伊雅¯°）的儿子]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh（阿˘玛尔雅¯°），Ḥèvřōn（鹤弗啰¯恩）的儿子]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh（阿˘玛尔雅¯°），作家族首领的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@
 — · אֲמַרְיָה
 
 叫这个名字的不止一个人；编号 568 是他们共用的。
+
+Nature : personne

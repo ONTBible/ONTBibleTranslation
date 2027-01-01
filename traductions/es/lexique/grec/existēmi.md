@@ -20,7 +20,7 @@ Es el uso más frecuente aquí. Un paralítico toma su camilla y sale delante de
 
 ### Temblar
 
-La Septuaginta, la traducción griega de la Biblia hebrea, lo pone 9 de las 27 veces para (*ḥāřad* / חָרַד | *existēmi* / ἐξίστημι), «temblar». Los invitados de [[ʾAdoniyyah|ʾĂdoniyyāh]] tiemblan, se levantan y se van cada uno por su lado (*1 Reyes* 1:49). El hebreo ve el cuerpo que se estremece; el griego, al hombre fuera de sí.
+La Septuaginta, la traducción griega de la Biblia hebrea, lo pone 9 de las 27 veces para (*ḥāřad* / חָרַד | *existēmi* / ἐξίστημι), «temblar». Los invitados de [[ʾAdoniyyah|ʾĂdoniYYāh]] tiemblan, se levantan y se van cada uno por su lado (*1 Reyes* 1:49). El hebreo ve el cuerpo que se estremece; el griego, al hombre fuera de sí.
 
 ### ¿Loco?
 

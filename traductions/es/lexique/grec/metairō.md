@@ -10,7 +10,7 @@
 
 «*Y sucedió que, cuando* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *terminó estas parábolas,* metēren *de allí*» (*Mateo* 13:53). Seis capítulos después vuelve el mismo giro: ha terminado «estas palabras», y deja el [[Galil|Gālīl]] por el territorio de [[Yehudah|Yəhūdāh]] (*Mateo* 19:1). El verbo (*metairō* / μεταίρω) solo aparece ahí. Cierra un tiempo dedicado a la palabra y vuelve a poner a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en camino.
 
-Está hecho de *meta*, que marca el cambio, y de *airō*, «levantar». Su primer sentido es quitar una cosa de su sitio, una estatua de su pedestal, por ejemplo. La Septuaginta, la traducción griega de la Biblia hebrea, lo dice de una vid tomada en [[Mitsrayim|Mitsřayim]] para plantarla en otra parte (*Salmos* 80:9 (80:8)). En [[Mattityahu|Mattithyāhū]], el verbo dice sencillamente «irse».
+Está hecho de *meta*, que marca el cambio, y de *airō*, «levantar». Su primer sentido es quitar una cosa de su sitio, una estatua de su pedestal, por ejemplo. La Septuaginta, la traducción griega de la Biblia hebrea, lo dice de una vid tomada en [[Mitsrayim|Mitsřayim]] para plantarla en otra parte (*Salmos* 80:9 (80:8)). En [[Mattityahu|MattithYāhū]], el verbo dice sencillamente «irse».
 
 ## Cómo lo sabemos
 

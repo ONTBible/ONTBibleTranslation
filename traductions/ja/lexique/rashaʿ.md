@@ -42,7 +42,7 @@
 
 ## 戻ることができる
 
-生まれつき悪い、一生変わらない。この語は、そういうことを言っているのではありません。**YHWH**は[[Yeḥezqeʾl|Yəḥèzqéʾl]]（イェ˘ʿヘㇲ゙ʿケーʾㇽ゚）にこう言います。「*わたしは**řāshāʿ**（ラーシャーʿァ）の死を喜ばない。**řāshāʿ**（ラーシャーʿァ）がその道から戻り、生きることを喜ぶ*」（*エゼキエル書* 33:11）。
+生まれつき悪い、一生変わらない。この語は、そういうことを言っているのではありません。**YHWH**は[[Yeḥezqeʾl|YəḥèzqÉʾl]]（イェ˘ʿヘㇲ゙ʿケーʾㇽ゚）にこう言います。「*わたしは**řāshāʿ**（ラーシャーʿァ）の死を喜ばない。**řāshāʿ**（ラーシャーʿァ）がその道から戻り、生きることを喜ぶ*」（*エゼキエル書* 33:11）。
 
 ONTは、この「道」のたとえを大切にしています。==**řāshāʿ**（ラーシャーʿァ）とは、曲がって歩いている人。そして、引き返せる人です。==
 
@@ -56,10 +56,6 @@ ONTは、この「道」のたとえを大切にしています。==**řāshāʿ
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、רָשָׁעの項：多くの場合、罪を犯して罰に値する人。צַדִּיקの反対。また、悪い人、神の敵。
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)、1987年、רשׁעの項：悪い、有罪の。
 - [Kotobank、「悪人」の項](https://kotobank.jp/word/%E6%82%AA%E4%BA%BA-423550)、『精選版 日本国語大辞典』：心のよくない者。また、悪事を行う者。
-
-## Formes
-
-řəshāʿīm · reshaʿim
 
 ## Source
 

@@ -13,7 +13,7 @@
 
 ## Una línea en el cuaderno de viaje
 
-En el camino del desierto, [[Yisraʾel|Yisřāʾél]] viene de [[Taḥat-etape-du-desert|Taḥath]] y acampa en Tāřaḥ. Luego «*partieron de Tāřaḥ, y acamparon en [[Mitqah|Mithqāh]]*» (*Números* 33:28).
+En el camino del desierto, [[Yisraʾel|YisřāʾÉl]] viene de [[Taḥat-etape-du-desert|Taḥath]] y acampa en Tāřaḥ. Luego «*partieron de Tāřaḥ, y acamparon en [[Mitqah|Mithqāh]]*» (*Números* 33:28).
 
 Eso es todo. El libro no dice ni cuántos días se quedaron allí, ni por qué el lugar lleva el nombre de un hombre. Nada lo une al padre de [[ʾAvraham|ʾAvřāhām]]. El lugar no se ha encontrado.
 
@@ -31,3 +31,5 @@ La parada anterior: [[Taḥat-etape-du-desert|Taḥath]]. El hombre del mismo no
 — · תָּרַח
 
 El número 8646 sirve también para [[Teraḥ|Tèřaḥ]], el padre de [[ʾAvraham|ʾAvřāhām]].
+
+Nature : lieu

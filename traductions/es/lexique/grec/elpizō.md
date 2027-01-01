@@ -20,7 +20,7 @@ También se puede «esperar en» una persona, giro que los griegos conocían. As
 
 ### Los gōyim y su nombre
 
-*Mateo* cita al **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]: «*y en su* **shém** *unos* **gōyim** elpiousin» (*Mateo* 12:21). Esas palabras son las de la Septuaginta. El hebreo decía otra cosa: «*y su* Tōřāh*, las islas la aguardarán*» (*Isaías* 42:4). El verbo es allí *yāḥal*.
+*Mateo* cita al **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]]: «*y en su* **shém** *unos* **gōyim** elpiousin» (*Mateo* 12:21). Esas palabras son las de la Septuaginta. El hebreo decía otra cosa: «*y su* Tōřāh*, las islas la aguardarán*» (*Isaías* 42:4). El verbo es allí *yāḥal*.
 
 ## Cómo lo sabemos
 

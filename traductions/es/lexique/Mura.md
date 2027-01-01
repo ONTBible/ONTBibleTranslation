@@ -36,3 +36,5 @@ Su país: [[Lukia]]. El otro puerto de ese país: [[Patara]]. La escala anterior
 ## Source
 
 G3460 · Μύρα
+
+Nature : lieu

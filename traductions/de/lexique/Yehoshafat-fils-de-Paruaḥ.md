@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · יְהוֹשָׁפָט
 
 Mehrere Personen tragen diesen Namen; die Nummer 3092 gehört ihnen allen.
+
+Nature : personne

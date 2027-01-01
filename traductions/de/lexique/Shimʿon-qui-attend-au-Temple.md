@@ -15,7 +15,7 @@
 
 ## Eine Zusage für ihn allein
 
-Shimʿōn lebt in [[Yerushalayim|Yəřūshālayim]]. *Lukas* nennt weder seinen Vater noch seinen Beruf noch sein Alter. Er sagt, dass er gerecht ist und aufmerksam auf **ʾĔlohīm**. Er wartet auf „*den Trost*“ für sein Volk, [[Yisraʾel|Yisřāʾél]] (*Lukas* 2:25): auf den Tag, an dem es wieder aufgerichtet wird.
+Shimʿōn lebt in [[Yerushalayim|Yəřūshālayim]]. *Lukas* nennt weder seinen Vater noch seinen Beruf noch sein Alter. Er sagt, dass er gerecht ist und aufmerksam auf **ʾĔlohīm**. Er wartet auf „*den Trost*“ für sein Volk, [[Yisraʾel|YisřāʾÉl]] (*Lukas* 2:25): auf den Tag, an dem es wieder aufgerichtet wird.
 
 Die **Řūaḥ ha-Qodèsh**, der Atem von **ʾĔlohīm**, ruht auf ihm. Sie hat ihn eines wissen lassen: Er wird den Tod nicht sehen, bevor er den Gesalbten von **YHWH** gesehen hat, auf Griechisch den *Khristos* (*Lukas* 2:26). Ein Gesalbter ist ein Mann, der ausgewählt wurde und über den man Öl gegossen hat.
 
@@ -74,3 +74,5 @@ Dreizehn weitere Personen tragen ihn, [[Kefaʾ|Kéfāʾ]] nicht mitgezählt, der
 G4826 · Συμεών
 
 Diesen Mann kennen wir nur aus dem Griechischen von *Lukas*, Συμεών. Das Hebräische, das hier steht, ist der Name, der dahintersteht.
+
+Nature : personne

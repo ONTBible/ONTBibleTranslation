@@ -46,3 +46,5 @@ The mountain across from it: [[ʿEval-la-montagne|ʿÉvāl]]. The city at its fo
 ## Source
 
 1630 · גְּרִזִים
+
+Nature : lieu

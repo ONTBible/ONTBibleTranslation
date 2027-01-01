@@ -39,3 +39,5 @@ One other person bears it.
 — · אֱלִיעָם
 
 Several people bear this name; the number 463 belongs to all of them.
+
+Nature : personne

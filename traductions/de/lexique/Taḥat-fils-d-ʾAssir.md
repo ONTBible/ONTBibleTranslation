@@ -21,7 +21,7 @@ Taḥath gehört zum Stamm [[Lewi|Léwī]]. Er stammt durch seinen Vater [[ʾAss
 
 Das Haus: [[ʾAssir-fils-d-ʾEvyasaf|ʾAssīř]], der Vater.
 
-Der Sohn: [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]].
+Der Sohn: [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl]].
 
 ## Derselbe Name
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · תַּחַת
 
 Mehrere Personen tragen diesen Namen; die Nummer 8480 gehört ihnen allen.
+
+Nature : personne

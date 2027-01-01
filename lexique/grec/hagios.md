@@ -34,7 +34,7 @@ Le mot accompagne souvent la **Řūaḥ**. [[Yoḥanan-fils-de-Zekharyah|Yōḥ�
 
 ### Trois fois
 
-Autour du trône, quatre vivants répètent jour et nuit : « Hagios, hagios, hagios, *le Seigneur* **ʾĔlohīm**, *le Tout-Puissant* » (*Apocalypse* 4:8). [[Yeshaʿyahu|Yəshaʿyāhū]] avait entendu un cri qui commence de même, trois fois **qādōsh** (*Ésaïe* 6:3).
+Autour du trône, quatre vivants répètent jour et nuit : « Hagios, hagios, hagios, *le Seigneur* **ʾĔlohīm**, *le Tout-Puissant* » (*Apocalypse* 4:8). [[Yeshaʿyahu|YəshaʿYāhū]] avait entendu un cri qui commence de même, trois fois **qādōsh** (*Ésaïe* 6:3).
 
 ## D'où nous le savons
 

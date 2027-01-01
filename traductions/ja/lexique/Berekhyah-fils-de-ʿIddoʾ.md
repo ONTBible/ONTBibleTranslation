@@ -1,4 +1,4 @@
-# Bèřèkhyāh（ベレッㇸヤー）、ʿIddōʾ（ʿイッドーʾ）の息子
+# BèřèkhYāh（ベレッㇸヤー）、ʿIddōʾ（ʿイッドーʾ）の息子
 
 ## 発音
 
@@ -10,19 +10,19 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה)（ベレッㇸヤー）。この名は「Yāhは祝福する」という意味です。*Yāh*は**YHWH**の短い形です。
+(*BèřèkhYāh* / בֶּרֶכְיָה)（ベレッㇸヤー）。この名は「Yāhは祝福する」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 挙げられたり、飛ばされたり
 
-Bèřèkhyāh（ベレッㇸヤー）は[[Zekharyah-le-naviʾ|Zəkhařyāh]]（ゼ˘ッハㇽヤー）の父です。息子の書は彼の名を二度挙げます。[[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]（ダーレ˘ヤーウェㇱ）の治世の第二年、捕囚の人々が[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後のことです（*ゼカリヤ書* 1:1と1:7）。
+BèřèkhYāh（ベレッㇸヤー）は[[Zekharyah-le-naviʾ|ZəkhařYāh]]（ゼ˘ッハㇽヤー）の父です。息子の書は彼の名を二度挙げます。[[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]（ダーレ˘ヤーウェㇱ）の治世の第二年、捕囚の人々が[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後のことです（*ゼカリヤ書* 1:1と1:7）。
 
-*エズラ記* 5:1は、同じ[[Zekharyah-le-naviʾ|Zəkhařyāh]]（ゼ˘ッハㇽヤー）を別のように紹介します。「[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]（ʿイッドーʾ）*の子*」と。Bèřèkhyāh（ベレッㇸヤー）はそこにいません。ヘブライ語で「子」は孫を意味することもあり、[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]（ʿイッドーʾ）は祖父です。なぜ父が抜けているのか、本文は説明していません。
+*エズラ記* 5:1は、同じ[[Zekharyah-le-naviʾ|ZəkhařYāh]]（ゼ˘ッハㇽヤー）を別のように紹介します。「[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]（ʿイッドーʾ）*の子*」と。BèřèkhYāh（ベレッㇸヤー）はそこにいません。ヘブライ語で「子」は孫を意味することもあり、[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]（ʿイッドーʾ）は祖父です。なぜ父が抜けているのか、本文は説明していません。
 
 ## ギリシア語で
 
 *ba-ra-KHI-as* — *KHI*を強く発音します。
 
-*マタイ福音書* 23:35は*Barakhiou* (Βαραχίου)、「Barakhiasの」と書いています。名は(*Barakhias* / Βαραχίας)です。(*Bèřèkhyāh* / בֶּרֶכְיָה)（ベレッㇸヤー）の*kh*は残りましたが、初めの二つの母音は*a*になりました。
+*マタイ福音書* 23:35は*Barakhiou* (Βαραχίου)、「Barakhiasの」と書いています。名は(*Barakhias* / Βαραχίας)です。(*BèřèkhYāh* / בֶּרֶכְיָה)（ベレッㇸヤー）の*kh*は残りましたが、初めの二つの母音は*a*になりました。
 
 終わりの*-yāh*は、ギリシア語の語尾*-ias*になりました。**YHWH**の短い形である*Yāh*は、もう見分けられません。
 
@@ -30,15 +30,15 @@ Bèřèkhyāh（ベレッㇸヤー）は[[Zekharyah-le-naviʾ|Zəkhařyāh]]（�
 
 家：父[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]（ʿイッドーʾ）。
 
-息子：[[Zekharyah-le-naviʾ|Zəkhařyāh]]（ゼ˘ッハㇽヤー）。
+息子：[[Zekharyah-le-naviʾ|ZəkhařYāh]]（ゼ˘ッハㇽヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh（ベレッㇸヤー）、ʾĀsāʾ（アーサーʾ）の息子]]
-- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh（ベレッㇸヤー）、Məshézavʾél（メ˘シェーザヴエーㇽ゚）の息子]]
-- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh（ベレッㇸヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
+- [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh（ベレッㇸヤー）、ʾĀsāʾ（アーサーʾ）の息子]]
+- [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh（ベレッㇸヤー）、MəshézavʾÉl（メ˘シェーザヴエーㇽ゚）の息子]]
+- [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh（ベレッㇸヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -53,3 +53,5 @@ Bèřèkhyāh（ベレッㇸヤー）は[[Zekharyah-le-naviʾ|Zəkhařyāh]]（�
 G914 · Βαραχίας
 
 この名を持つ人は何人もいます。1296番は、その全員に共通の番号です。
+
+Nature : personne

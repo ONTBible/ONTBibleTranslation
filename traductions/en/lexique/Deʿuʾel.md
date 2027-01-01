@@ -1,4 +1,4 @@
-# Dəʿūʾél
+# DəʿūʾÉl
 
 ## Pronunciation
 
@@ -11,17 +11,17 @@
 
 ## The **Shém**
 
-(*Dəʿūʾél* / דְּעוּאֵל). The name joins the verb *yādaʿ*, to know, and **ʾÉl**, God. It may mean “known by **ʾÉl**”.
+(*DəʿūʾÉl* / דְּעוּאֵל). The name joins the verb *yādaʿ*, to know, and **ʾÉl**, God. It may mean “known by **ʾÉl**”.
 
 ## A letter that changes
 
-Four times, the Bible calls this man Dəʿūʾél (*Numbers* 1:14; 7:42; 7:47; 10:20). Only once, in the chapter about the camp, it calls him Řəʿūʾél (*Numbers* 2:14).
+Four times, the Bible calls this man DəʿūʾÉl (*Numbers* 1:14; 7:42; 7:47; 10:20). Only once, in the chapter about the camp, it calls him ŘəʿūʾÉl (*Numbers* 2:14).
 
 The whole difference lies in the first letter. In Hebrew, the *d* and the *r* are drawn almost the same way: ד and ר. Only a small corner, at the top right, separates them. So it is possible that a copyist took one for the other. It is also possible that the man was known by both names. The text does not decide.
 
 ## The father of ʾÈlyāsāf
 
-Dəʿūʾél is from the tribe of [[Gad-fils-de-Yaʿaqov|Gād]]. His son [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]] is its leader in the time of [[Mosheh|Moshèh]]. The Bible mentions the father only to introduce the son, and tells nothing about him.
+DəʿūʾÉl is from the tribe of [[Gad-fils-de-Yaʿaqov|Gād]]. His son [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]] is its leader in the time of [[Mosheh|Moshèh]]. The Bible mentions the father only to introduce the son, and tells nothing about him.
 
 ## See also
 
@@ -36,3 +36,5 @@ Son: [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]].
 ## Source
 
 1845 · דְּעוּאֵל
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 A son asks his father for something to eat. “*What man among you, if his son asks him for bread,* epidōsei *him a stone?*” (*Matthew* 7:9). (*epididōmi* / ἐπιδίδωμι) is giving at close range: ==to put a thing into someone's hand==, to hand it to him.
 
-Almost all the uses have this gesture. The scroll of [[Yeshaʿyahu|Yəshaʿyāhū]] is handed to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luke* 4:17). He breaks the bread and holds it out to two disciples, who then recognize him (*Luke* 24:30). He is given a piece of broiled fish (*Luke* 24:42). Envoys deliver a letter (*Acts of the Apostles* 15:30).
+Almost all the uses have this gesture. The scroll of [[Yeshaʿyahu|YəshaʿYāhū]] is handed to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luke* 4:17). He breaks the bread and holds it out to two disciples, who then recognize him (*Luke* 24:30). He is given a piece of broiled fish (*Luke* 24:42). Envoys deliver a letter (*Acts of the Apostles* 15:30).
 
 Once, no one receives. The verb means “to give way”, “to give yourself up”. A ship is caught in the storm and can no longer hold its head to the wind: “epidontes, *we let ourselves be carried along*” (*Acts of the Apostles* 27:15).
 

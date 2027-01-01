@@ -33,3 +33,5 @@ Salūʾ（サル゚ーʾ）は[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿ
 — · סָלוּא
 
 この名を持つ人は何人もいます。5543番は、その全員に共通の番号です。
+
+Nature : personne

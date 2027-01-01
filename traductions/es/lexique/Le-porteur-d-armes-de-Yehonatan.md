@@ -30,3 +30,5 @@ Su señor: [[Yehonatan|Yəhōnāthān]]. Otros dos que llevaron las armas de un 
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

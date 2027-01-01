@@ -24,7 +24,7 @@
 ほかに2人がこの名を持っています。
 
 - [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum（ʿハーシュㇺ）、最初に帰還した一族の先祖]]
-- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum（ʿハーシュㇺ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum（ʿハーシュㇺ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 
@@ -38,3 +38,5 @@
 — · חָשֻׁם
 
 この名を持つ人は何人もいます。2828番は、その全員に共通の番号です。
+
+Nature : personne

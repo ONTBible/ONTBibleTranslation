@@ -14,7 +14,7 @@
 
 ## Le dernier camp
 
-C'est la dernière étape du désert. [[Yisraʾel|Yisřāʾél]] campe dans les plaines de [[Moʾav|Mōʾāv]], à l'orient du [[Yarden|Yařdén]]. De l'autre côté du fleuve, il y a [[Yeriḥo|Yəřīḥō]].
+C'est la dernière étape du désert. [[Yisraʾel|YisřāʾÉl]] campe dans les plaines de [[Moʾav|Mōʾāv]], à l'orient du [[Yarden|Yařdén]]. De l'autre côté du fleuve, il y a [[Yeriḥo|Yəřīḥō]].
 
 ## Le malheur
 
@@ -30,7 +30,7 @@ Le **nāvīʾ** [[Mikhah|Mīkhāh]] s'en souvient : « *de Shittīm jusqu'à* [
 
 ## La vallée des acacias
 
-[[Yoʾel|Yōʾél]] annonce une source qui sort de la maison de **YHWH** et arrose « *la vallée de Shittīm* » (*Joël* 4:18 (3:18)). L'eau part de [[Yerushalayim|Yəřūshālayim]] : ce serait donc une autre vallée, à l'occident du [[Yarden|Yařdén]]. Le texte ne précise pas.
+[[Yoʾel|YōʾÉl]] annonce une source qui sort de la maison de **YHWH** et arrose « *la vallée de Shittīm* » (*Joël* 4:18 (3:18)). L'eau part de [[Yerushalayim|Yəřūshālayim]] : ce serait donc une autre vallée, à l'occident du [[Yarden|Yařdén]]. Le texte ne précise pas.
 
 ## Voir aussi
 
@@ -45,3 +45,5 @@ Ceux qui y meurent : [[Zimri-fils-de-Saluʾ|Zimřī]], [[Kozbi|Kozbī]]. Celui q
 ## Source
 
 7851 · שִׁטִּים
+
+Nature : lieu

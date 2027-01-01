@@ -18,13 +18,13 @@ Das Wort sagt nicht, wie groß das Gebiet ist. In ein und demselben Satz ist [[M
 
 ### Der **mèlèkh**
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet das Wort mehr als zweitausendmal, und fast immer für (**mèlèkh** / מֶלֶךְ | *basileus* / βασιλεύς): an 2144 von 2213 verglichenen Stellen. ==Nur wenige Wörter entsprechen einander so gut von einer Sprache zur anderen.== Wer in diesen Rollen *basileus* las, begegnete [[Dawid|Dāwid]], aber auch **YHWH**. [[Yeshaʿyahu|Yəshaʿyāhū]] ruft aus: „*Meine Augen haben den* **mèlèkh** *gesehen*, **YHWH**“ der Heere (*Jesaja* 6:5).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet das Wort mehr als zweitausendmal, und fast immer für (**mèlèkh** / מֶלֶךְ | *basileus* / βασιλεύς): an 2144 von 2213 verglichenen Stellen. ==Nur wenige Wörter entsprechen einander so gut von einer Sprache zur anderen.== Wer in diesen Rollen *basileus* las, begegnete [[Dawid|Dāwid]], aber auch **YHWH**. [[Yeshaʿyahu|YəshaʿYāhū]] ruft aus: „*Meine Augen haben den* **mèlèkh** *gesehen*, **YHWH**“ der Heere (*Jesaja* 6:5).
 
 Beide Verwendungen gehen in die griechischen Schriften über. [[Yerushalayim|Yəřūshālayim]] ist „*die Stadt des großen* basileōs“ (*Matthäus* 5:35).
 
 ### Der Titel am Kreuz
 
-[[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] sagt zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Du bist* basileus von [[Yisraʾel|Yisřāʾél]]“ (*Johannes* 1:49). Derselbe Titel kehrt vor [[Pilatos]] wieder. Er fragt: „*Bist du der* basileus *der* [[Ioudaioi|Yəhūdīm]]?“ Die Antwort: „*Du sagst es*“ (*Matthäus* 27:11).
+[[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] sagt zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Du bist* basileus von [[Yisraʾel|YisřāʾÉl]]“ (*Johannes* 1:49). Derselbe Titel kehrt vor [[Pilatos]] wieder. Er fragt: „*Bist du der* basileus *der* [[Ioudaioi|Yəhūdīm]]?“ Die Antwort: „*Du sagst es*“ (*Matthäus* 27:11).
 
 Als [[Pilatos]] fragt, ob er ihren König kreuzigen soll, antworten die Oberhäupter der **kohănīm**: „*Wir haben keinen* basilea *außer* Kaisar“ (*Johannes* 19:15). [[Pilatos]] lässt eine Tafel am Kreuz anbringen: „[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *der Nazoräer, der* basileus *der* [[Ioudaioi|Yəhūdīm]]“ (*Johannes* 19:19).
 

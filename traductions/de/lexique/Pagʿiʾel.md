@@ -1,4 +1,4 @@
-# Pagʿīʾél
+# PagʿīʾÉl
 
 ## Aussprache
 
@@ -9,19 +9,19 @@
 
 ## Der **Shém**
 
-(*Pagʿīʾél* / פַּגְעִיאֵל). Der Name verbindet *pègaʿ*, das, was unerwartet geschieht, und **ʾÉl**, Gott. Man weiß nicht genau, was das Ganze bedeutet.
+(*PagʿīʾÉl* / פַּגְעִיאֵל). Der Name verbindet *pègaʿ*, das, was unerwartet geschieht, und **ʾÉl**, Gott. Man weiß nicht genau, was das Ganze bedeutet.
 
 ## Mit Dān, im Norden
 
-Pagʿīʾél ist das Oberhaupt des Stammes [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*Numeri* 1:13). Er hilft [[Mosheh|Moshèh]], seine Männer zu zählen: 41.500. Im Lager lässt er sie im Norden des Zeltes von **YHWH** lagern, neben dem Stamm [[Dan|Dān]] (*Numeri* 2:27).
+PagʿīʾÉl ist das Oberhaupt des Stammes [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*Numeri* 1:13). Er hilft [[Mosheh|Moshèh]], seine Männer zu zählen: 41.500. Im Lager lässt er sie im Norden des Zeltes von **YHWH** lagern, neben dem Stamm [[Dan|Dān]] (*Numeri* 2:27).
 
-Diese Seite bildet die Nachhut. Als das Volk die Wüste [[Sinai|Sīnay]] verlässt, gehören Pagʿīʾél und die Seinen also zu den Letzten, die sich auf den Weg machen (*Numeri* 10:26).
+Diese Seite bildet die Nachhut. Als das Volk die Wüste [[Sinai|Sīnay]] verlässt, gehören PagʿīʾÉl und die Seinen also zu den Letzten, die sich auf den Weg machen (*Numeri* 10:26).
 
 ## Der elfte Tag
 
-Der Altar ist gerade mit Öl abgesondert worden. Jeden Tag bringt ein Oberhaupt seine Gabe. Pagʿīʾél wartet zehn Tage, bis er seine geben kann (*Numeri* 7:72).
+Der Altar ist gerade mit Öl abgesondert worden. Jeden Tag bringt ein Oberhaupt seine Gabe. PagʿīʾÉl wartet zehn Tage, bis er seine geben kann (*Numeri* 7:72).
 
-Er hat zehnmal dieselben Schüsseln aus Silber vorbeiziehen sehen, dasselbe Mehl mit Öl, dieselben Tiere. Nun bringt er selbst genau das. Das Buch *Numeri* schreibt alles noch einmal auf, wie beim ersten Tag, und endet mit diesen Worten: „*das ist die Gabe von Pagʿīʾél, Sohn von [[ʿOkhran|ʿOkhřān]]*“ (*Numeri* 7:77).
+Er hat zehnmal dieselben Schüsseln aus Silber vorbeiziehen sehen, dasselbe Mehl mit Öl, dieselben Tiere. Nun bringt er selbst genau das. Das Buch *Numeri* schreibt alles noch einmal auf, wie beim ersten Tag, und endet mit diesen Worten: „*das ist die Gabe von PagʿīʾÉl, Sohn von [[ʿOkhran|ʿOkhřān]]*“ (*Numeri* 7:77).
 
 ## Siehe auch
 
@@ -36,3 +36,5 @@ Das Haus: [[ʿOkhran|ʿOkhřān]], der Vater.
 ## Source
 
 6295 · פַּגְעִיאֵל
+
+Nature : personne

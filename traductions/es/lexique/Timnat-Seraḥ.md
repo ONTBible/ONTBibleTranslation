@@ -17,7 +17,7 @@ El libro de los *Jueces* la llama de otra manera: Timnath Ḥèřès (*Timnath �
 
 ## El último en recibir
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] condujo a [[Yisraʾel|Yisřāʾél]] al país. Reparte la tierra entre las tribus. ==Cuando todos han recibido su parte, el pueblo le da una a él== (*Josué* 19:49). **YHWH** lo ha ordenado así (*Josué* 19:50).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] condujo a [[Yisraʾel|YisřāʾÉl]] al país. Reparte la tierra entre las tribus. ==Cuando todos han recibido su parte, el pueblo le da una a él== (*Josué* 19:49). **YHWH** lo ha ordenado así (*Josué* 19:50).
 
 Él elige esta ciudad, en la montaña de [[ʾEfrayim|ʾÈfřayim]]. «*Construyó la ciudad y vivió en ella*» (*Josué* 19:50).
 
@@ -25,7 +25,7 @@ El libro de los *Jueces* la llama de otra manera: Timnath Ḥèřès (*Timnath �
 
 Muere a los ciento diez años. Lo entierran en su tierra, en Timnath Sèřaḥ, «*al septentrión del monte [[Gaʿash|Gāʿash]]*» (*Josué* 24:29-30; *Jueces* 2:8-9).
 
-La antigua traducción griega añade un detalle. En Timnath Sèřaḥ depositaron los cuchillos de piedra con los que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] había circuncidado a los hijos de [[Yisraʾel|Yisřāʾél]].
+La antigua traducción griega añade un detalle. En Timnath Sèřaḥ depositaron los cuchillos de piedra con los que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] había circuncidado a los hijos de [[Yisraʾel|YisřāʾÉl]].
 
 ## Dónde se encuentra
 
@@ -45,3 +45,5 @@ El que descansa allí: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. La montaña veci
 ## Source
 
 8556 · תִּמְנַת סֶרַח
+
+Nature : lieu

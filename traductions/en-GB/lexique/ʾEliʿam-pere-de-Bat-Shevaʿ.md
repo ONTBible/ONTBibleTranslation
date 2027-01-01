@@ -14,13 +14,13 @@
 
 ## “Is she not the daughter of ʾĔlīʿām?”
 
-One evening, [[Dawid|Dāwid]] sees from his roof a woman washing. He asks who she is. The answer is made of two men's names: “*Is she not [[Bat-Shevaʿ|Bath-Shèvaʿ]], daughter of ʾĔlīʿām, **ʾishshāh** of [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] the [[Ḥitti|Ḥittī]]?*” (*2 Samuel* 11:3).
+One evening, [[Dawid|Dāwid]] sees from his roof a woman washing. He asks who she is. The answer is made of two men's names: “*Is she not [[Bat-Shevaʿ|Bath-Shèvaʿ]], daughter of ʾĔlīʿām, **ʾishshāh** of [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] the [[Ḥitti|Ḥittī]]?*” (*2 Samuel* 11:3).
 
 ʾĔlīʿām is known only through this answer. So [[Dawid|Dāwid]] knows that she is married. He sends for her all the same.
 
 ## A name turned around
 
-*1 Chronicles* 3:5 calls this father ʿAmmīʾél. These are the same two parts, in the opposite order.
+*1 Chronicles* 3:5 calls this father ʿAmmīʾÉl. These are the same two parts, in the opposite order.
 
 Among [[Dawid|Dāwid]]'s elite fighters there is also an [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]], son of [[ʾAḥitofel|ʾĂḥīthofèl]], the counsellor who will betray [[Dawid|Dāwid]] (*2 Samuel* 23:34). If he were the same man, [[Bat-Shevaʿ|Bath-Shèvaʿ]] would be this counsellor's granddaughter. The text does not say so.
 
@@ -45,3 +45,5 @@ One other person bears it.
 — · אֱלִיעָם
 
 Several people bear this name; the number 463 belongs to all of them.
+
+Nature : personne

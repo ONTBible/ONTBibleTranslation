@@ -14,7 +14,7 @@
 
 ## Ein Löwe im Satz
 
-Der Offizier [[Peqaḥ|Pèqaḥ]] greift den **mèlèkh** [[Peqaḥyah|Pəqaḥyāh]] in seinem Palast in [[Shomron|Shoməřōn]] an und tötet ihn. Der Vers nennt dann [[ʾArgov|ʾAřgov]] und „den Löwen“, mit dem Artikel (*2. Könige* 15:25). Vielleicht ist es ein Beiname.
+Der Offizier [[Peqaḥ|Pèqaḥ]] greift den **mèlèkh** [[Peqaḥyah|PəqaḥYāh]] in seinem Palast in [[Shomron|Shoməřōn]] an und tötet ihn. Der Vers nennt dann [[ʾArgov|ʾAřgov]] und „den Löwen“, mit dem Artikel (*2. Könige* 15:25). Vielleicht ist es ein Beiname.
 
 Man weiß nicht, auf welcher Seite er stand. Er kann gestorben sein, als er den **mèlèkh** verteidigte, oder er hat [[Peqaḥ|Pèqaḥ]] geholfen, mit den fünfzig Männern aus [[Gilʿad|Gilʿād]]. Das Hebräische lässt beide Lesarten offen. Der Name kehrt in keiner anderen Erzählung wieder.
 
@@ -27,3 +27,5 @@ Man weiß nicht, auf welcher Seite er stand. Er kann gestorben sein, als er den 
 ## Source
 
 745 · אַרְיֵה
+
+Nature : personne

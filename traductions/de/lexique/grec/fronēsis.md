@@ -13,7 +13,7 @@ Wissen, was zu tun ist, hier und jetzt: Das ist die (*fronēsis* / φρόνησ�
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, greift für mehrere hebräische Wörter der Einsicht darauf zurück, darunter *təvūnāh* und **ḥokhmāh**. Es gibt zu wenige verglichene Stellen, um sich für eines zu entscheiden.
 
-Das Wort steht nur zweimal im Neuen Testament. Ein **malʾākh** kündigt [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] an, was sein Sohn tun wird: „*Widerspenstige zur* fronēsis *der* **tsaddīqīm**“ zurückführen (*Lukas* 1:17). Die andere Stelle rückt das Wort neben *sofia*, die Weisheit. **ʾĔlohīm** hat seine Gunst zu uns überfließen lassen, „*in aller Weisheit und* fronēsis“ (*Epheser* 1:8). Ist es die Weisheit dessen, der gibt, oder die, die die anderen empfangen? Der Satz lässt beides zu.
+Das Wort steht nur zweimal im Neuen Testament. Ein **malʾākh** kündigt [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] an, was sein Sohn tun wird: „*Widerspenstige zur* fronēsis *der* **tsaddīqīm**“ zurückführen (*Lukas* 1:17). Die andere Stelle rückt das Wort neben *sofia*, die Weisheit. **ʾĔlohīm** hat seine Gunst zu uns überfließen lassen, „*in aller Weisheit und* fronēsis“ (*Epheser* 1:8). Ist es die Weisheit dessen, der gibt, oder die, die die anderen empfangen? Der Satz lässt beides zu.
 
 ## Woher wir das wissen
 

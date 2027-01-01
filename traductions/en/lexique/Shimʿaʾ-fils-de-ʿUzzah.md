@@ -23,13 +23,13 @@ Another [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] is of the same tribe. He is t
 
 House: [[ʿUzzah|ʿUzzāh]], the father.
 
-Son: [[Ḥaggiyyah|Ḥaggiyyāh]].
+Son: [[Ḥaggiyyah|ḤaggiYYāh]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ, son of Mīkhāʾél]]
+- [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ, son of MīkhāʾÉl]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ One other person bears it.
 — · שִׁמְעָא
 
 Several people bear this name; the number 8092 belongs to all of them.
+
+Nature : personne

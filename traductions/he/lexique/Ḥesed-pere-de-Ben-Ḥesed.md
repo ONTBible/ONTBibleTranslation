@@ -28,3 +28,5 @@
 ## Source
 
 2618 · חֶסֶד
+
+Nature : personne

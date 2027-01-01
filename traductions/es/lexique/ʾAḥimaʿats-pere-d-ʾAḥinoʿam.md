@@ -15,7 +15,7 @@
 
 ## El suegro del mèlèkh
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] acaba de llegar a ser **mèlèkh**, y el relato presenta a los que lo rodean. Su **ʾishshāh** es «[[ʾAḥinoʿam-fille-d-ʾAḥimaʿats|ʾĂḥīnoʿam]]*, hija de ʾĂḥīmaʿats*» (*1 Samuel* 14:50). Es todo lo que se sabe de este hombre: su hija se casó con el primer **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. No se indican su ciudad ni su tribu.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] acaba de llegar a ser **mèlèkh**, y el relato presenta a los que lo rodean. Su **ʾishshāh** es «[[ʾAḥinoʿam-fille-d-ʾAḥimaʿats|ʾĂḥīnoʿam]]*, hija de ʾĂḥīmaʿats*» (*1 Samuel* 14:50). Es todo lo que se sabe de este hombre: su hija se casó con el primer **mèlèkh** de [[Yisraʾel|YisřāʾÉl]]. No se indican su ciudad ni su tribu.
 
 Otro [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] es más conocido. Es el hijo del **kohén** [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], un corredor veloz al servicio de [[Dawid|Dāwid]].
 
@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · אֲחִימַעַץ
 
 Varias personas llevan este nombre; el número 290 es el de todas ellas.
+
+Nature : personne

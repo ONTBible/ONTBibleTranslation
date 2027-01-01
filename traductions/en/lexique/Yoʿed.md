@@ -13,11 +13,11 @@
 
 ## Where the two lists part
 
-Yōʿéd is the grandfather of [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], an inhabitant of [[Yerushalayim|Yəřūshālayim]], of the tribe of [[Binyamin|Binyāmin]] (*Nehemiah* 11:7). The book of *Chronicles* also gives a [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], son of [[Meshullam-fils-de-Hodawyah|Məshullām]], in a similar list. But there, the grandfather is called [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] (*1 Chronicles* 9:7). Is it the same [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], with a different ancestor chosen, or another man? The text does not explain it. Yōʿéd is named nowhere else.
+Yōʿéd is the grandfather of [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], an inhabitant of [[Yerushalayim|Yəřūshālayim]], of the tribe of [[Binyamin|Binyāmin]] (*Nehemiah* 11:7). The book of *Chronicles* also gives a [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], son of [[Meshullam-fils-de-Hodawyah|Məshullām]], in a similar list. But there, the grandfather is called [[Hodawyah-pere-de-Meshullam|HōdawYāh]] (*1 Chronicles* 9:7). Is it the same [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], with a different ancestor chosen, or another man? The text does not explain it. Yōʿéd is named nowhere else.
 
 ## See also
 
-House: [[Pedayah-fils-de-Qolayah|Pədāyāh]], the father.
+House: [[Pedayah-fils-de-Qolayah|PədāYāh]], the father.
 
 Son: [[Meshullam-fils-de-Yoʿed|Məshullām]].
 
@@ -29,3 +29,5 @@ Son: [[Meshullam-fils-de-Yoʿed|Məshullām]].
 ## Source
 
 3133 · יוֹעֵד
+
+Nature : personne

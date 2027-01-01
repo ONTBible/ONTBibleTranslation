@@ -33,3 +33,5 @@ Eine weitere Person trägt ihn.
 — · מִקְלוֹת
 
 Mehrere Personen tragen diesen Namen; die Nummer 4732 gehört ihnen allen.
+
+Nature : personne

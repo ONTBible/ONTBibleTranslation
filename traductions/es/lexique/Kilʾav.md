@@ -15,7 +15,7 @@
 
 Kilʾāv es el segundo hijo de [[Dawid|Dāwid]], nacido en [[Ḥevron|Ḥèvřōn]]. Su madre es [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]. El versículo recuerda que antes había sido la **ʾishshāh** de [[Naval|Nāvāl]], un rico ganadero que murió antes de que ella se casara con [[Dawid|Dāwid]] (*2 Samuel* 3:3).
 
-La otra lista de los hijos de [[Dawid|Dāwid]] da en ese lugar otro nombre: «*el segundo, Dāniyyéʾl, de [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]*» (*1 Crónicas* 3:1). El mismo puesto, la misma madre: es probablemente el mismo hijo.
+La otra lista de los hijos de [[Dawid|Dāwid]] da en ese lugar otro nombre: «*el segundo, DāniyyÉʾl, de [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]*» (*1 Crónicas* 3:1). El mismo puesto, la misma madre: es probablemente el mismo hijo.
 
 No se lo nombra en ningún relato, ni siquiera cuando sus hermanos se disputan el trono.
 
@@ -23,7 +23,7 @@ No se lo nombra en ningún relato, ni siquiera cuando sus hermanos se disputan e
 
 Sus padres: [[Dawid|Dāwid]], su padre, y [[ʾAvigayil-de-Karmel|ʾĂvīgayil]], su madre.
 
-Sus hermanos y hermanas: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] y [[Nefeg-fils-de-Dawid|Nèfèg]], y otros.
+Sus hermanos y hermanas: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] y [[Nefeg-fils-de-Dawid|Nèfèg]], y otros.
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Sus hermanos y hermanas: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[ʾAvshalom|ʾAvsh
 ## Source
 
 3609 · כִּלְאָב
+
+Nature : personne

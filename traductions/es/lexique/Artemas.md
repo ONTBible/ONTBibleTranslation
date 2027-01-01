@@ -27,3 +27,5 @@ Duda, pues, entre dos hombres, Artemas y [[Tukhikos]]. Confiaba lo bastante en A
 G734 · Ἀρτεμᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀρτεμάς.
+
+Nature : personne

@@ -27,3 +27,5 @@ In beiden Abschriften der Liste folgt auf Ləvānāh [[Ḥagavah|Ḥăgāvāh]] 
 ## Source
 
 3838 · לְבָנָה
+
+Nature : personne

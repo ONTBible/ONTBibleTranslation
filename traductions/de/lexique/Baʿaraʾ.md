@@ -31,3 +31,5 @@ Der **ʾīsh**: [[Shaḥarayim|Shaḥăřayim]].
 ## Source
 
 1199 · בַּעֲרָא
+
+Nature : personne

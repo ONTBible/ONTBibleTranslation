@@ -30,3 +30,5 @@
 ## Source
 
 8030 · שִׁלְשָׁה
+
+Nature : personne

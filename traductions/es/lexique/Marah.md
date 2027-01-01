@@ -13,7 +13,7 @@ De *mař* (מַר) — ==amargo==. *Māřāh*: ==la amarga==. El propio texto di
 
 ## Tres días sin agua
 
-Acaban de pasar el mar. Han cantado al otro lado. Y [[Mosheh|Moshèh]] hace partir a [[Yisraʾel|Yisřāʾél]] hacia el desierto de [[Shūř]]. «*Caminaron tres días por el desierto, y no encontraron agua*» (*Éxodo* 15:22).
+Acaban de pasar el mar. Han cantado al otro lado. Y [[Mosheh|Moshèh]] hace partir a [[Yisraʾel|YisřāʾÉl]] hacia el desierto de [[Shūř]]. «*Caminaron tres días por el desierto, y no encontraron agua*» (*Éxodo* 15:22).
 
 Tres días de marcha con niños y rebaños, y los odres se vacían. Y ahí está una fuente. Uno se inclina, bebe — y no se puede beber.
 
@@ -57,3 +57,5 @@ La que retoma el nombre: [[Naʿomi|Noʿŏmī]]. Otra portadora de la raíz de lo
 ## Source
 
 4785 · מָרָה
+
+Nature : lieu

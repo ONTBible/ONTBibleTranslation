@@ -24,3 +24,5 @@
 ## Source
 
 1213 · בַּצְלוּת
+
+Nature : personne

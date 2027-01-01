@@ -32,3 +32,5 @@ Son: [[Addi]].
 G2973 · Κωσάμ
 
 This name comes to us only from the Greek of the New Testament: Κωσάμ.
+
+Nature : personne

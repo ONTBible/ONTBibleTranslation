@@ -23,3 +23,5 @@
 ## Source
 
 6270 · עַתְלַי
+
+Nature : personne

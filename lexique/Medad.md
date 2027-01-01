@@ -16,7 +16,7 @@
 
 Médād et [[ʾEldad|ʾÈldād]] étaient inscrits, mais ils ne sont pas venus. ==La **řūaḥ** se pose sur eux quand même, au milieu du camp==, et ils se mettent à parler comme des **nəvīʾīm** (*Nombres* 11:26).
 
-Un garçon court le dire à [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] voudrait qu'on les arrête. [[Mosheh|Moshèh]] répond qu'il aimerait voir tout le peuple de **YHWH** devenir **nəvīʾīm** (*Nombres* 11:29).
+[[Le-garcon-qui-court-avertir-Mosheh|Un garçon]] court le dire à [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] voudrait qu'on les arrête. [[Mosheh|Moshèh]] répond qu'il aimerait voir tout le peuple de **YHWH** devenir **nəvīʾīm** (*Nombres* 11:29).
 
 ## D'où nous le savons
 
@@ -27,3 +27,5 @@ Un garçon court le dire à [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōs
 ## Source
 
 4312 · מֵידָד
+
+Nature : personne

@@ -36,3 +36,5 @@ Brothers: [[Yaflet|Yaflét]], [[Shomer-fils-de-Ḥever|Shōméř]] and [[Ḥotam
 — · שׁוּעָא
 
 The number 7774 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

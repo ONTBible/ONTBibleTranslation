@@ -40,7 +40,7 @@ Als das Wasser fort ist, bekommt der Mensch auch Fleisch zu essen, mit einer Gre
 
 [[ʾAvřāhām]] trägt Dickmilch, Milch und ein Kalb auf. Er selbst bleibt unter dem Baum bei seinen drei Besuchern stehen, „*und sie aßen*“ (Genesis 18:8). Im nächsten Kapitel backt [[Lōt]] ungesäuertes Brot für seine beiden Besucher, „*und sie aßen*“ (19:3). Zwei Männer nehmen Gäste auf, und das Verb hat beide Male dieselbe Form.
 
-Mit einem Essen besiegelt man auch einen Frieden. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] und [[Lavan|Lāvān]] essen miteinander, bevor sie auseinandergehen (31:54). Und auf dem Berg sahen die Ältesten von [[Yisraʾel|Yisřāʾél]] **ʾĔlohīm**, „*und sie aßen und tranken*“ (Exodus 24:11).
+Mit einem Essen besiegelt man auch einen Frieden. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] und [[Lavan|Lāvān]] essen miteinander, bevor sie auseinandergehen (31:54). Und auf dem Berg sahen die Ältesten von [[Yisraʾel|YisřāʾÉl]] **ʾĔlohīm**, „*und sie aßen und tranken*“ (Exodus 24:11).
 
 ## Woher wir das wissen
 

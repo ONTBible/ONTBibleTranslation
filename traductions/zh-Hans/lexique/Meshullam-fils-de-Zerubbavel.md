@@ -16,13 +16,13 @@
 
 ## 第一个写到的
 
-[[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）的孩子里，Məshullām（默舒勒拉¯姆）排在最前面（*历代志上* 3:19）。这个位置一般是长子的。经文没有这样说，也没有说他有孩子。名单往下，是从他的兄弟 [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）接下去的。他父亲替 [[Paras|Pāřas]]（帕¯喇斯）王治理 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°），但是没有作过王。所以 Məshullām（默舒勒拉¯姆）是列王的后代，却不是王的儿子。
+[[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）的孩子里，Məshullām（默舒勒拉¯姆）排在最前面（*历代志上* 3:19）。这个位置一般是长子的。经文没有这样说，也没有说他有孩子。名单往下，是从他的兄弟 [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（海˘纳恩雅¯°）接下去的。他父亲替 [[Paras|Pāřas]]（帕¯喇斯）王治理 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°），但是没有作过王。所以 Məshullām（默舒勒拉¯姆）是列王的后代，却不是王的儿子。
 
 ## 另见
 
 家人：父亲 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）。
 
-兄弟姐妹：[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（舍罗米¯思）、[[Ḥashuvah|Ḥăshuvāh]]（海˘舒瓦¯°）、[[ʾOhel|ʾOhèl]]（奥禾勒）、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]（别咧赫雅¯°）、[[Ḥasadyah|Ḥăsadyāh]]（海˘萨德雅¯°）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（尤¯沙弗·鹤赛德）和 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（阿˘维¯胡¯德）。
+兄弟姐妹：[[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（海˘纳恩雅¯°）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（舍罗米¯思）、[[Ḥashuvah|Ḥăshuvāh]]（海˘舒瓦¯°）、[[ʾOhel|ʾOhèl]]（奥禾勒）、[[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]]（别咧赫雅¯°）、[[Ḥasadyah|ḤăsadYāh]]（海˘萨德雅¯°）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（尤¯沙弗·鹤赛德）和 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（阿˘维¯胡¯德）。
 
 ## 同名的人
 
@@ -31,16 +31,16 @@
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|ʿÈzřāʾ（爱兹喇¯′）家族的 Məshullām（默舒勒拉¯姆）]]
 - [[Meshullam-de-la-famille-de-Bani|Bānī（巴¯尼¯）家族的 Məshullām（默舒勒拉¯姆）]]
 - [[Meshullam-de-la-famille-de-Ginneton|Ginnəthōn（吉恩讷梭¯恩）家族的 Məshullām（默舒勒拉¯姆）]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām（默舒勒拉¯姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām（默舒勒拉¯姆），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām（默舒勒拉¯姆），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām（默舒勒拉¯姆），被差到 ʾIddō（以德多¯）那里的人]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām（默舒勒拉¯姆），ʾÈlpaʿal（艾勒帕亚勒）的儿子]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām（默舒勒拉¯姆），ʾĂvīḥayil（阿˘维¯海易勒）的儿子]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām（默舒勒拉¯姆），Bèřèkhyāh（别咧赫雅¯°）的儿子]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām（默舒勒拉¯姆），Bəsōdəyāh（伯索¯得雅¯°）的儿子]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām（默舒勒拉¯姆），Hōdawyāh（荷¯达邬雅¯°）的儿子]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām（默舒勒拉¯姆），BèřèkhYāh（别咧赫雅¯°）的儿子]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām（默舒勒拉¯姆），BəsōdəYāh（伯索¯得雅¯°）的儿子]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām（默舒勒拉¯姆），HōdawYāh（荷¯达邬雅¯°）的儿子]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām（默舒勒拉¯姆），Məshillémīth（默席勒莱米¯思）的儿子]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām（默舒勒拉¯姆），Shəfatyāh（舍法特雅¯°）的儿子]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām（默舒勒拉¯姆），ShəfatYāh（舍法特雅¯°）的儿子]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām（默舒勒拉¯姆），Yōʿéd（约¯蔼德）的儿子]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām（默舒勒拉¯姆），Shāfān（沙¯法¯恩）的祖父]]
 - [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām（默舒勒拉¯姆），在誓约上盖印的 kohén（科亥恩）]]
@@ -60,3 +60,5 @@
 — · מְשֻׁלָּם
 
 叫这个名字的不止一个人；编号 4918 是他们共用的。
+
+Nature : personne

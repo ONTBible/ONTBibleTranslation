@@ -14,13 +14,13 @@
 
 ## Un verset difficile à lire
 
-*1 Chroniques* 3:21 commence simplement : le fils de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], c'est [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], et [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]. Puis la phrase change : « *les fils de [[Refayah-descendant-de-Zerubbavel|Řəfāyāh]], les fils de ʾAřnān, les fils de [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]], les fils de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]* ». On peut comprendre que ce sont quatre autres maisons sorties de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]. On peut aussi y voir des familles de la maison de [[Dawid|Dāwid]], sans lien précis. ʾAřnān est donc un descendant de [[Dawid|Dāwid]], chef d'une famille dont aucun membre n'est nommé.
+*1 Chroniques* 3:21 commence simplement : le fils de [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], c'est [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]], et [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]]. Puis la phrase change : « *les fils de [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]], les fils de ʾAřnān, les fils de [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]], les fils de [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]]* ». On peut comprendre que ce sont quatre autres maisons sorties de [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]. On peut aussi y voir des familles de la maison de [[Dawid|Dāwid]], sans lien précis. ʾAřnān est donc un descendant de [[Dawid|Dāwid]], chef d'une famille dont aucun membre n'est nommé.
 
 ## Voir aussi
 
-Sa maison : [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] son père.
+Sa maison : [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]] son père.
 
-Ses frères : [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]], [[Refayah-descendant-de-Zerubbavel|Řəfāyāh]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] et [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]].
+Ses frères : [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]], [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]], [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]] et [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]].
 
 ## D'où nous le savons
 
@@ -31,3 +31,5 @@ Ses frères : [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], [[Yeshaʿyah-fils-de-�
 ## Source
 
 770 · אַרְנָן
+
+Nature : personne

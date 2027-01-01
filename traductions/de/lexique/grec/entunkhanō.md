@@ -11,7 +11,7 @@
 
 An einer Wegbiegung läuft man jemandem in die Arme: Das ist (*entunkhanō* / ἐντυγχάνω), auf jemanden treffen. Dann hat das Verb eine genauere Bedeutung angenommen, ==vorgelassen werden, um eine Sache vorzutragen==. Davon erzählt der Statthalter [[Festos|Fēstos]], als er auf [[Shaʾul-de-Tarsos|Shāʾūl]] zeigt: Die ganze Menge der [[Ioudaioi|Yəhūdīm]] „enetukhon *mir in* [[Yerushalayim|Yəřūshālayim]] *und hier und schrie, er dürfe nicht länger leben*“ (*Apostelgeschichte* 25:24).
 
-Anderswo übersetzt man „eintreten für“, und das klingt nach Fürsprache. Man kann aber auch gegen jemanden vorsprechen. [[ʾEliyyahu|ʾÉliyyāhū]], schreibt [[Shaʾul-de-Tarsos|Shāʾūl]], „entunkhanei *bei* **ʾĔlohīm** *gegen* [[Yisraʾel|Yisřāʾél]]“ (*Römer* 11:2). Die Richtung gibt das kleine Wort an, das folgt.
+Anderswo übersetzt man „eintreten für“, und das klingt nach Fürsprache. Man kann aber auch gegen jemanden vorsprechen. [[ʾEliyyahu|ʾÉliYYāhū]], schreibt [[Shaʾul-de-Tarsos|Shāʾūl]], „entunkhanei *bei* **ʾĔlohīm** *gegen* [[Yisraʾel|YisřāʾÉl]]“ (*Römer* 11:2). Die Richtung gibt das kleine Wort an, das folgt.
 
 An den drei anderen Stellen heißt es „für“. Die **Řūaḥ** spricht vor „*für* **qədōshīm**“ (*Römer* 8:27). Der Gesalbte, zur Rechten von **ʾĔlohīm**, „entunkhanei *für uns*“ (*Römer* 8:34). Und der Brief an die Hebräer sagt, dass er immer lebt, „*um zu ihren Gunsten zu* entunkhanein“ (*Hebräer* 7:25).
 

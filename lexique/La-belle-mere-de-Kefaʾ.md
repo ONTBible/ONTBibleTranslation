@@ -23,3 +23,5 @@ Aucune parole d'elle n'est rapportée. Elle ne revient plus dans les récits.
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

@@ -16,7 +16,7 @@
 
 ## Ein Tribut, der ausbleibt
 
-Shalmanʾèsèř ist **mèlèkh** von [[ʾAssur|ʾAshshūř]]. Er zieht gegen [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], den **mèlèkh** von [[Yisraʾel|Yisřāʾél]], der sein Knecht wird und ihm einen Tribut bringt (*2. Könige* 17:3). In einem Jahr kommt der Tribut nicht. Er erfährt, dass [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] [[Mitsrayim|Mitsřayim]] um Hilfe gebeten hat. Er lässt ihn einsperren.
+Shalmanʾèsèř ist **mèlèkh** von [[ʾAssur|ʾAshshūř]]. Er zieht gegen [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], den **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], der sein Knecht wird und ihm einen Tribut bringt (*2. Könige* 17:3). In einem Jahr kommt der Tribut nicht. Er erfährt, dass [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] [[Mitsrayim|Mitsřayim]] um Hilfe gebeten hat. Er lässt ihn einsperren.
 
 ## Drei Jahre vor Shoməřōn
 
@@ -33,3 +33,5 @@ Danach umzingelt er [[Shomron|Shoməřōn]] (*2. Könige* 18:9). Die Stadt fäll
 ## Source
 
 8022 · שַׁלְמַנְאֶסֶר
+
+Nature : personne

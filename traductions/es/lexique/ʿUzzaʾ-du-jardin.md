@@ -17,7 +17,7 @@
 
 [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], **mèlèkh** de [[Yehudah|Yəhūdāh]], muere. Lo entierran «*en el jardín de su casa, en el jardín de ʿUzzāʾ*» (*2 Reyes* 21:18). Dos años más tarde, a su hijo [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] lo matan sus servidores. Lo entierran a su vez en el jardín de ʿUzzāʾ (*2 Reyes* 21:26).
 
-¿Quién era ʿUzzāʾ? Quizá el antiguo dueño del terreno, o el que lo había plantado. También se ha pensado en el **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]], cuyo nombre viene de la misma raíz. El texto solo dice ese nombre.
+¿Quién era ʿUzzāʾ? Quizá el antiguo dueño del terreno, o el que lo había plantado. También se ha pensado en el **mèlèkh** [[ʿUzziyyahu|ʿUzziYYāhū]], cuyo nombre viene de la misma raíz. El texto solo dice ese nombre.
 
 El libro de las *Crónicas* habla solo de «*su casa*», sin nombrar el jardín (*2 Crónicas* 33:20).
 
@@ -34,10 +34,12 @@ Otras tres personas lo llevan.
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí dos veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עֻזָּא.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 5798.
-- [*International Standard Bible Encyclopedia*, «Uzza»](https://www.internationalstandardbible.com/U/uzza-uzzah.html), para la relación con ʿUzziyyāhū.
+- [*International Standard Bible Encyclopedia*, «Uzza»](https://www.internationalstandardbible.com/U/uzza-uzzah.html), para la relación con ʿUzziYYāhū.
 
 ## Source
 
 — · עֻזָּא
 
 Varias personas llevan este nombre; el número 5798 es el de todas ellas.
+
+Nature : personne

@@ -12,7 +12,7 @@ You arrange what is your own: you put it in order, you assign it, you leave it t
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the Hebrew verb underneath is quite different: *kāřath*, “to cut”, in 61 of the 68 uses compared. ==Hebrew cuts a **bəřīth**, Greek arranges it.==
 
-So *Hebrews* 8:10 quotes *Jeremiah* 31:33, where the Hebrew has *kāřath*: “*this is the* **Bəřīth** *that I* diathēsomai *for the house of* [[Yisraʾel|Yisřāʾél]]”.
+So *Hebrews* 8:10 quotes *Jeremiah* 31:33, where the Hebrew has *kāřath*: “*this is the* **Bəřīth** *that I* diathēsomai *for the house of* [[Yisraʾel|YisřāʾÉl]]”.
 
 Without *diathēkē* beside it, the verb keeps its wide meaning. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to those who have stayed with him: “*and I* diatithemai *to you a kingship, as my Father has assigned one to me*” (*Luke* 22:29).
 

@@ -1,4 +1,4 @@
-# Zèřaḥ, Sohn von Řəʿūʾél
+# Zèřaḥ, Sohn von ŘəʿūʾÉl
 
 ## Aussprache
 
@@ -13,7 +13,7 @@
 
 ## Zwei Cousins mit demselben Namen
 
-[[ʿEsaw|ʿÉsāw]] und [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sind Zwillinge. Auf beiden Seiten heißt ein Enkel Zèřaḥ. Bei [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ist der bekannteste [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], der Sohn von [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Bei [[ʿEsaw|ʿÉsāw]] ist es dieser hier, der zweite Sohn von [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genesis* 36:13).
+[[ʿEsaw|ʿÉsāw]] und [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sind Zwillinge. Auf beiden Seiten heißt ein Enkel Zèřaḥ. Bei [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ist der bekannteste [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], der Sohn von [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Bei [[ʿEsaw|ʿÉsāw]] ist es dieser hier, der zweite Sohn von [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] (*Genesis* 36:13).
 
 Er wird *ʾallūf*, Sippenoberhaupt, im Land [[ʾEdom|ʾĔdōm]] (*Genesis* 36:17). *1. Chronik* 1:37 nennt ihn noch einmal, zwischen [[Naḥat-fils-de-Reʿuʾel|Naḥath]] und [[Shammah-fils-de-Reʿuʾel|Shammāh]].
 
@@ -23,7 +23,7 @@ Weiter unten im selben Kapitel heißt ein **mèlèkh**, ein König von [[ʾEdom|
 
 ## Siehe auch
 
-Das Haus: [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], der Vater.
+Das Haus: [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], der Vater.
 
 Die Brüder: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] und [[Mizzah|Mizzāh]].
 
@@ -49,3 +49,5 @@ Fünf weitere Personen tragen ihn.
 — · זֶרַח
 
 Mehrere Personen tragen diesen Namen; die Nummer 2226 gehört ihnen allen.
+
+Nature : personne

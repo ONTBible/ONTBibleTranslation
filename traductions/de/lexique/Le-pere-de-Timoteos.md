@@ -6,7 +6,7 @@
 
 ## Alle wussten es
 
-Sein Sohn hatte die **mīlāh** nicht empfangen, den Schnitt im Fleisch, den die Jungen von [[Yisraʾel|Yisřāʾél]] tragen. Hatte der Vater sie verweigert? Man kann es vermuten, aber der Text erklärt es nicht.
+Sein Sohn hatte die **mīlāh** nicht empfangen, den Schnitt im Fleisch, den die Jungen von [[Yisraʾel|YisřāʾÉl]] tragen. Hatte der Vater sie verweigert? Man kann es vermuten, aber der Text erklärt es nicht.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] will [[Timoteos|Timotheos]] mitnehmen. Er vollzieht an ihm die **mīlāh**, wegen der [[Ioudaioi|Yəhūdīm]] in der Gegend, „*denn alle wussten, dass sein Vater Grieche war*“ (*Apostelgeschichte* 16:3). Der Vater tritt in der Szene nicht auf. Das Verb steht in der Vergangenheit, „war“: Vielleicht ist er schon tot. Das Griechische erlaubt es nicht, das sicher zu sagen.
 
@@ -19,3 +19,5 @@ Als [[Shaʾul-de-Tarsos|Shāʾūl]] später daran erinnert, woher die **ʾĕmūn
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

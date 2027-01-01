@@ -20,11 +20,11 @@ The rabbinic commentators, later, will see in it another name of [[Shelomoh|Shə
 
 The first verse is one of the most debated of the book, and we need to see why.
 
-After the name comes *ha-massāʾ*. It is ==“the oracle”== — literally, the burden that one carries — or it is ==“the [[Massaʾ-fils-de-Yishmaʿeʾl|Massaʾite]]”==: [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]] is a son of [[Yishmāʿéʾl]] (*Genesis* 25:14). ʾĀgūř would then be a sage who is not from [[Yisřāʾél]]. The next chapter raises the same question: it opens on the words of [[Lemuʾel|Ləmūʾél]], *mèlèkh massāʾ*, “king, an oracle” or “king of [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]” (*Proverbs* 31:1). Both readings are possible, and the text does not decide.
+After the name comes *ha-massāʾ*. It is ==“the oracle”== — literally, the burden that one carries — or it is ==“the [[Massaʾ-fils-de-Yishmaʿeʾl|Massaʾite]]”==: [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]] is a son of [[YishmāʿÉʾl]] (*Genesis* 25:14). ʾĀgūř would then be a sage who is not from [[YisřāʾÉl]]. The next chapter raises the same question: it opens on the words of [[Lemuʾel|LəmūʾÉl]], *mèlèkh massāʾ*, “king, an oracle” or “king of [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]” (*Proverbs* 31:1). Both readings are possible, and the text does not decide.
 
 Then: *nəʾum ha-gèvèř* — “word of the man”. It is the formula that opens the oracles of [[Bilʿām]] (*Numbers* 24:3) and the last words of [[Dāwid]] (*2 Samuel* 23:1). The text gives ʾĀgūř the same opening as theirs, and the same word: **gèvèř**.
 
-Finally: *lə-[[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾél]], lə-[[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾél]] wə-[[ʾUkhal|ʾUkhāl]]*. These are two names, those to whom he speaks — or, dividing the same letters in another way, “*I have worn myself out, O* **ʾÉl**, *I have worn myself out, and I am at an end*”. ==The letters carry both.==
+Finally: *lə-[[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾÉl]], lə-[[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾÉl]] wə-[[ʾUkhal|ʾUkhāl]]*. These are two names, those to whom he speaks — or, dividing the same letters in another way, “*I have worn myself out, O* **ʾÉl**, *I have worn myself out, and I am at an end*”. ==The letters carry both.==
 
 ## The man who does not know
 
@@ -53,3 +53,5 @@ What he admits he does not have: **ḥokhmāh**. The one whom tradition recogniz
 ## Source
 
 94 · אָגוּר
+
+Nature : personne

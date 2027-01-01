@@ -12,7 +12,7 @@
 
 In [[Athenai|Athēnai]] bezahlt ein reicher Bürger eine öffentliche Ausgabe aus eigener Tasche. Diese Aufgabe heißt (*leitourgia* / λειτουργία). Das Wort hat sich auf jeden öffentlichen Dienst ausgedehnt, dann auf den Dienst für die Götter. Im Deutschen ist daraus „Liturgie“ geworden, und übrig blieb nur der Gottesdienst.
 
-Das hebräische Wort dahinter ist fast immer (*ʿăvodāh* / עֲבֹדָה | *leitourgia* / λειτουργία), die Arbeit, der Dienst: an 17 von 18 Stellen in der Septuaginta, der griechischen Übersetzung der hebräischen Bibel. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], ein **kohén**, geht nach Hause, „*als die Tage seiner* leitourgias *zu Ende waren*“ (*Lukas* 1:23). ==Es ist ein Dienst auf Zeit, mit einem Anfang und einem Ende.==
+Das hebräische Wort dahinter ist fast immer (*ʿăvodāh* / עֲבֹדָה | *leitourgia* / λειτουργία), die Arbeit, der Dienst: an 17 von 18 Stellen in der Septuaginta, der griechischen Übersetzung der hebräischen Bibel. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], ein **kohén**, geht nach Hause, „*als die Tage seiner* leitourgias *zu Ende waren*“ (*Lukas* 1:23). ==Es ist ein Dienst auf Zeit, mit einem Anfang und einem Ende.==
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] nennt so eine Sammlung für die **qədōshīm**, die in Not sind (*2. Korinther* 9:12). Er rechnet auch damit, selbst ausgegossen zu werden, wie ein Trank, den man darbringt, „*über der Gabe und der* leitourgia *eures Vertrauens*“ (*Philipper* 2:17).
 

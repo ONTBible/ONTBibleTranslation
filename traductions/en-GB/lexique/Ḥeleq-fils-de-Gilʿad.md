@@ -21,7 +21,7 @@ The count serves to divide up the country: “*the land will be shared out*” a
 
 House: [[Gilʿad-fils-de-Makhir|Gilʿād]], the father.
 
-Brothers: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]], [[Shemidaʿ|Shəmīdāʿ]] and [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
+Brothers: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]], [[Shemidaʿ|Shəmīdāʿ]] and [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Brothers: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[ʾAsriʾel-fils-de
 ## Source
 
 2507 · חֵלֶק
+
+Nature : personne

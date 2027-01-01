@@ -21,7 +21,7 @@ Shəmīřāmōth ist einer der [[Lewi|Ləwiyyim]], die [[Dawid|Dāwid]] für den
 
 ## Er bleibt
 
-Nach dem Fest behält man nicht alle Musiker. Shəmīřāmōth schon. Er spielt von nun an vor dem Zelt der Lade, in der Gruppe von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1. Chronik* 16:5). In allen drei Listen folgt auf ihn derselbe Mann, [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]].
+Nach dem Fest behält man nicht alle Musiker. Shəmīřāmōth schon. Er spielt von nun an vor dem Zelt der Lade, in der Gruppe von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1. Chronik* 16:5). In allen drei Listen folgt auf ihn derselbe Mann, [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl]].
 
 Mehr als ein Jahrhundert danach zieht ein [[Shemiramot-Lewi-envoye-par-Yehoshafat|anderer Mann aus Léwī]] mit demselben Namen durch die Städte von [[Yehudah|Yəhūdāh]], um das Volk zu lehren (*2. Chronik* 17:8).
 
@@ -43,3 +43,5 @@ Eine weitere Person trägt ihn.
 — · שְׁמִירָמוֹת
 
 Mehrere Personen tragen diesen Namen; die Nummer 8070 gehört ihnen allen.
+
+Nature : personne

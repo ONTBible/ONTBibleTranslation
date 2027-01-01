@@ -39,6 +39,10 @@ En seize versets, de la naissance à l'exil, le récit écrit sept fois *frère*
 
 Après les eaux, la réponse devient une règle pour tous : la vie de l'**ʾĀdām** sera réclamée « *de la main de l'homme, son* ʾāḥ » (9:5). La tournure veut dire « les uns des autres ». Mais elle garde le mot, et l'on entend : ==tout meurtre touche un frère==.
 
+## Le pluriel
+
+Au pluriel : **ʾaḥīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 630 fois, dont 178 dans la *Genèse*, comptées une par une.
@@ -47,7 +51,7 @@ Après les eaux, la réponse devient une règle pour tous : la vie de l'**ʾĀd�
 
 ## Formes
 
-ʾaḥ · ʾaḥiw · ʾaḥi · ʾaḥikha · ʾaḥim · ʾanshei ʾaḥim · ʾanshé ʾaḥīm
+ʾaḥ · ʾaḥiw · ʾaḥi · ʾaḥikha · ʾanshei ʾaḥim · ʾanshé ʾaḥīm
 
 ## Source
 

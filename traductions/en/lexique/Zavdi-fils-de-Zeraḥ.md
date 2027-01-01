@@ -12,7 +12,7 @@
 
 ## The house pointed out
 
-After the defeat at [[ʿAi|ʿAy]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] gets up early and has [[Yisraʾel|Yisřāʾél]] come forward, tribe by tribe. [[Yehudah|Yəhūdāh]] is taken. Then, in [[Yehudah|Yəhūdāh]], the clan of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Then, in this clan, the house of Zavdī (*Joshua* 7:17).
+After the defeat at [[ʿAi|ʿAy]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] gets up early and has [[Yisraʾel|YisřāʾÉl]] come forward, tribe by tribe. [[Yehudah|Yəhūdāh]] is taken. Then, in [[Yehudah|Yəhūdāh]], the clan of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Then, in this clan, the house of Zavdī (*Joshua* 7:17).
 
 What remains is to bring forward the men of this house, one by one. The lot falls on [[ʿAkhan|ʿĀkhān]], “*son of [[Karmi-fils-de-Zavdi|Kařmī]], son of Zavdī, son of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], of the tribe of [[Yehudah|Yəhūdāh]]*” (*Joshua* 7:18). He is the one who stole what belonged to **YHWH**. Zavdī is his grandfather; he is not accused himself.
 
@@ -47,3 +47,5 @@ Two other people bear it.
 — · זַבְדִּי
 
 Several people bear this name; the number 2067 belongs to all of them.
+
+Nature : personne

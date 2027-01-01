@@ -45,7 +45,7 @@ Since it ends in *a*, the name changes its ending like a Greek name: *Sarras* me
 
 What she was: [[Sarai|Sāřay]].
 
-Her house: [[ʾAvřāhām]] her **ʾīsh**, [[Yitsḥāq]] her son, [[Hāgāř]] and [[Yishmāʿéʾl]], whom she has sent away.
+Her house: [[ʾAvřāhām]] her **ʾīsh**, [[Yitsḥāq]] her son, [[Hāgāř]] and [[YishmāʿÉʾl]], whom she has sent away.
 
 ## How we know this
 
@@ -59,3 +59,5 @@ Her house: [[ʾAvřāhām]] her **ʾīsh**, [[Yitsḥāq]] her son, [[Hāgāř]]
 
 8283 · שָׂרָה
 G4564 · Σάρρα
+
+Nature : personne

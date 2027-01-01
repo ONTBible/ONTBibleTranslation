@@ -1,4 +1,4 @@
-# ʾAsřīʾél, fils de Mənashshèh
+# ʾAsřīʾÉl, fils de Mənashshèh
 
 ## Prononciation
 
@@ -9,13 +9,13 @@
 
 ## Le **Shém**
 
-(*ʾAsřīʾél* / אַשְׂרִיאֵל). On ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, Dieu.
+(*ʾAsřīʾÉl* / אַשְׂרִיאֵל). On ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, Dieu.
 
 ## Fils ou arrière-petit-fils ?
 
-Ici, ʾAsřīʾél est un fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]]. Sa mère est une [[ha-ʾArammiyyah-mere-de-Makhir|femme d'ʾĂřām]], concubine de son père (*1 Chroniques* 7:14).
+Ici, ʾAsřīʾÉl est un fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]]. Sa mère est une [[ha-ʾArammiyyah-mere-de-Makhir|femme d'ʾĂřām]], concubine de son père (*1 Chroniques* 7:14).
 
-Le livre des *Nombres* place un [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]] deux générations plus bas : il est fils de [[Gilʿad-fils-de-Makhir|Gilʿād]], fils de [[Makhir-fils-de-Menashsheh|Mākhīř]], fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]] (*Nombres* 26:29-31). Il s'agit peut-être de la même famille, que deux listes ont rangée autrement. Rien ne permet de choisir.
+Le livre des *Nombres* place un [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]] deux générations plus bas : il est fils de [[Gilʿad-fils-de-Makhir|Gilʿād]], fils de [[Makhir-fils-de-Menashsheh|Mākhīř]], fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]] (*Nombres* 26:29-31). Il s'agit peut-être de la même famille, que deux listes ont rangée autrement. Rien ne permet de choisir.
 
 ## Voir aussi
 
@@ -27,7 +27,7 @@ Son frère : [[Makhir-fils-de-Menashsheh|Mākhīř]].
 
 Une autre personne le porte.
 
-- [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél, fils de Gilʿād]]
+- [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl, fils de Gilʿād]]
 
 ## D'où nous le savons
 
@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · אַשְׂרִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 844 est le leur à toutes.
+
+Nature : personne

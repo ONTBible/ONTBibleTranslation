@@ -15,13 +15,13 @@
 
 ## 在远离故土的地方起的名字
 
-*历代志上* 3 的名单沿着 [[Dawid|Dāwid]]（达¯威德）家，父亲、儿子，一代代写下去，一直写到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）陷落以后。在 [[Sheʾaltiʾel|Shəʾaltīʾél]]（舍阿勒提¯埃勒）后面有六个名字，Yəhōshāmāʿ（耶荷¯沙¯玛¯鄂）是倒数第二个（*历代志上* 3:18）。被掳到 [[Bavel|Bāvèl]]（巴¯苇勒）的那位王，是他的父亲，或者祖父：这句话两样都容许。在这个失去了一切的家里，一个男孩被叫作“**YHWH** 听见了”。关于他，这一节再没有说别的。
+*历代志上* 3 的名单沿着 [[Dawid|Dāwid]]（达¯威德）家，父亲、儿子，一代代写下去，一直写到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）陷落以后。在 [[Sheʾaltiʾel|ShəʾaltīʾÉl]]（舍阿勒提¯埃勒）后面有六个名字，Yəhōshāmāʿ（耶荷¯沙¯玛¯鄂）是倒数第二个（*历代志上* 3:18）。被掳到 [[Bavel|Bāvèl]]（巴¯苇勒）的那位王，是他的父亲，或者祖父：这句话两样都容许。在这个失去了一切的家里，一个男孩被叫作“**YHWH** 听见了”。关于他，这一节再没有说别的。
 
 ## 另见
 
-家人：父亲 [[Sheʾaltiʾel|Shəʾaltīʾél]]（舍阿勒提¯埃勒）。
+家人：父亲 [[Sheʾaltiʾel|ShəʾaltīʾÉl]]（舍阿勒提¯埃勒）。
 
-兄弟：[[Malkiram|Malkīřām]]（玛勒基¯喇¯姆）、[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（珀达¯雅¯°）、[[Shenʾatstsar|Shènʾatstsař]]（榭恩阿茨察尔）、[[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]]（耶喀姆雅¯°）和 [[Nedavyah|Nədavyāh]]（讷达弗雅¯°）。
+兄弟：[[Malkiram|Malkīřām]]（玛勒基¯喇¯姆）、[[Pedayah-pere-de-Zerubbavel|PədāYāh]]（珀达¯雅¯°）、[[Shenʾatstsar|Shènʾatstsař]]（榭恩阿茨察尔）、[[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]]（耶喀姆雅¯°）和 [[Nedavyah|NədavYāh]]（讷达弗雅¯°）。
 
 ## 我们从哪里知道
 
@@ -31,3 +31,5 @@
 ## Source
 
 1953 · יְהוֹשָׁמָע
+
+Nature : personne

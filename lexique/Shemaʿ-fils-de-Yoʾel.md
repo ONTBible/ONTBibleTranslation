@@ -1,4 +1,4 @@
-# Shèmaʿ, fils de Yōʾél
+# Shèmaʿ, fils de YōʾÉl
 
 ## Prononciation
 
@@ -19,7 +19,7 @@ Au temps du **mèlèkh** [[Shaʾul-fils-de-Qish|Shāʾūl]], cette tribu fait la
 
 ## Voir aussi
 
-Sa maison : [[Yoʾel-pere-de-Shemaʿ|Yōʾél]] son père.
+Sa maison : [[Yoʾel-pere-de-Shemaʿ|YōʾÉl]] son père.
 
 Son fils : [[ʿAzaz-fils-de-Shemaʿ|ʿĀzāz]].
 
@@ -43,3 +43,5 @@ Trois autres personnes le portent.
 — · שֶׁמַע
 
 Plusieurs personnes portent ce nom ; le numéro 8087 est le leur à toutes.
+
+Nature : personne

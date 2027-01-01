@@ -26,7 +26,7 @@ Seven times out of ten, when the Septuagint writes *ferō*, the Hebrew word is (
 
 ### The řūaḥ that lifts
 
-Hebrew knows the image of 2 Peter, and *nāsāʾ* is the verb that carries it. [[Yeḥezqeʾl|Yəḥèzqéʾl]] tells it: “*wa-tissāʾénī řūaḥ*”, “*and a* **řūaḥ** *lifted me*” (*Ezekiel* 3:12), and again “*wə-řūaḥ nəsāʾathnī*” two verses later. The Greek there writes another verb, *analambanō*, “to take up, to carry off”.
+Hebrew knows the image of 2 Peter, and *nāsāʾ* is the verb that carries it. [[Yeḥezqeʾl|YəḥèzqÉʾl]] tells it: “*wa-tissāʾénī řūaḥ*”, “*and a* **řūaḥ** *lifted me*” (*Ezekiel* 3:12), and again “*wə-řūaḥ nəsāʾathnī*” two verses later. The Greek there writes another verb, *analambanō*, “to take up, to carry off”.
 
 So the letter and the **nāvīʾ** do not say the same thing with the same words. But they tell the same scene: ==a man who does not move by himself==, and a breath that takes him.
 

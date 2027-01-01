@@ -25,3 +25,5 @@ Die andere Liste setzt an diese Stelle „[[Naʿaray|Naʿăřay]]*, Sohn von [[�
 ## Source
 
 6474 · פַּעֲרַי
+
+Nature : personne

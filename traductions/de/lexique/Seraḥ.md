@@ -36,3 +36,5 @@ Die Brüder: [[Yimnah-fils-d-ʾAsher|Yimnāh]], [[Yishwah|Yishwāh]], [[Yishwi-f
 ## Source
 
 8294 · שֶׂרַח
+
+Nature : personne

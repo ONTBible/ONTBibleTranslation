@@ -24,7 +24,7 @@ En la montaña, [[ʾAvraham|ʾAvřāhām]] levanta los ojos, ve un carnero traba
 
 ### La fórmula de los reyes
 
-Las listas de reyes dicen la sucesión en dos palabras: *wa-yimlokh taḥtāw*, «reinó bajo él», es decir, en su lugar (*Génesis* 36:33; *1 Reyes* 11:43). La Septuaginta la tradujo con *anti*: *ebasileusen ant' autou*. La *bəsōřāh* de *Mattithyāhū* retoma la fórmula cuando un hijo reina en [[Yehudah|Yəhūdāh]] *anti tou patros autou*, «en lugar de su padre», *Mateo* 2:22. El griego de las *Bəsōřōth* habla aquí el griego de las listas hebreas.
+Las listas de reyes dicen la sucesión en dos palabras: *wa-yimlokh taḥtāw*, «reinó bajo él», es decir, en su lugar (*Génesis* 36:33; *1 Reyes* 11:43). La Septuaginta la tradujo con *anti*: *ebasileusen ant' autou*. La *bəsōřāh* de *MattithYāhū* retoma la fórmula cuando un hijo reina en [[Yehudah|Yəhūdāh]] *anti tou patros autou*, «en lugar de su padre», *Mateo* 2:22. El griego de las *Bəsōřōth* habla aquí el griego de las listas hebreas.
 
 ### Porque: a cambio de qué
 
@@ -47,3 +47,4 @@ anth’ hōn
 
 G473 · ἀντί
 Thème : petits mots
+

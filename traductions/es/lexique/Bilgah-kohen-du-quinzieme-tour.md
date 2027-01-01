@@ -31,3 +31,5 @@ Otra persona lo lleva.
 — · בִּלְגָּה
 
 Varias personas llevan este nombre; el número 1083 es el de todas ellas.
+
+Nature : personne

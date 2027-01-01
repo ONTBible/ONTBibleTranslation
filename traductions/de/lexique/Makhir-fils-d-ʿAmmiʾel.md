@@ -1,4 +1,4 @@
-# Mākhīř, Sohn von ʿAmmīʾél
+# Mākhīř, Sohn von ʿAmmīʾÉl
 
 ## Aussprache
 
@@ -15,7 +15,7 @@
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]], der erste **mèlèkh**, ist im Kampf gefallen. Sein Enkel [[Mefivoshet|Məfīvoshèth]] war damals ein Kind von fünf Jahren. Seine Amme hat ihn auf der Flucht fallen lassen, und er kann nicht mehr gehen.
 
-Als [[Dawid|Dāwid]] fragt, wo er ist, antwortet [[Tsivaʾ|Tsīvāʾ]]: „*Er ist im Haus von Mākhīř, Sohn von [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél]], in [[Lo-Devar|Lō Dəvāř]]*“ (*2. Samuel* 9:4). Mākhīř gab also in seinem Haus einem Nachkommen des gestürzten **mèlèkh** Zuflucht. [[Dawid|Dāwid]] lässt ihn holen, nicht um ihn zu töten, sondern um ihn an seinen Tisch zu setzen.
+Als [[Dawid|Dāwid]] fragt, wo er ist, antwortet [[Tsivaʾ|Tsīvāʾ]]: „*Er ist im Haus von Mākhīř, Sohn von [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl]], in [[Lo-Devar|Lō Dəvāř]]*“ (*2. Samuel* 9:4). Mākhīř gab also in seinem Haus einem Nachkommen des gestürzten **mèlèkh** Zuflucht. [[Dawid|Dāwid]] lässt ihn holen, nicht um ihn zu töten, sondern um ihn an seinen Tisch zu setzen.
 
 ## Er gibt einem Flüchtling zu essen
 
@@ -25,7 +25,7 @@ Sie bringen Betten, Schüsseln, Tongeschirr. Sie bringen auch Weizen, Gerste, Bo
 
 ## Siehe auch
 
-Das Haus: [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél]], der Vater.
+Das Haus: [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl]], der Vater.
 
 ## Derselbe Name
 
@@ -45,3 +45,5 @@ Eine weitere Person trägt ihn.
 — · מָכִיר
 
 Mehrere Personen tragen diesen Namen; die Nummer 4353 gehört ihnen allen.
+
+Nature : personne

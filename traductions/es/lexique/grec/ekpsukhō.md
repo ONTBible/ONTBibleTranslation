@@ -11,7 +11,7 @@
 
 Perder el conocimiento, buscar el aire, dar el último aliento: (*ekpsukhō* / ἐκψύχω) abarca todo eso en griego. En pasiva, el verbo se dice de un cuerpo que se ha enfriado del todo.
 
-Solo aparece en *Hechos de los Apóstoles*, para tres muertes. [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] vendió una propiedad, se guardó una parte del dinero y mintió. [[Kefaʾ|Kéfāʾ]] se lo dice. «*Al oír estas palabras,* [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] *cayó y* exepsuxen» (*Hechos de los Apóstoles* 5:5). [[Shappiraʾ|Shappīřāʾ]], su mujer, cae igual un poco más tarde (*Hechos de los Apóstoles* 5:10).
+Solo aparece en *Hechos de los Apóstoles*, para tres muertes. [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] vendió una propiedad, se guardó una parte del dinero y mintió. [[Kefaʾ|Kéfāʾ]] se lo dice. «*Al oír estas palabras,* [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] *cayó y* exepsuxen» (*Hechos de los Apóstoles* 5:5). [[Shappiraʾ|Shappīřāʾ]], su mujer, cae igual un poco más tarde (*Hechos de los Apóstoles* 5:10).
 
 El tercero es un rey. La multitud le grita a [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] que tiene la voz de un **ʾĕlohīm**. Un **malʾākh** del Señor lo golpea, «*porque no le había dado la* **kāvōd** *a* **ʾĔlohīm**; *y, comido por los gusanos,* exepsuxen» (*Hechos de los Apóstoles* 12:23).
 

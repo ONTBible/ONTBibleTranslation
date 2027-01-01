@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · אַמְנוֹן
 
 Varias personas llevan este nombre; el número 550 es el de todas ellas.
+
+Nature : personne

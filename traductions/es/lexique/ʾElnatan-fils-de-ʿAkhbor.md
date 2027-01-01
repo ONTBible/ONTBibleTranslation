@@ -14,15 +14,15 @@
 
 ## El hombre al que envían a Mitsřayim
 
-ʾÈlnāthān es uno de los **sāřīm**, los altos responsables del **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Su padre [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] ya servía en la corte en tiempos de [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+ʾÈlnāthān es uno de los **sāřīm**, los altos responsables del **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Su padre [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] ya servía en la corte en tiempos de [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
-[[ʾUriyyahu|ʾŪřiyyāhū]] ha hablado contra [[Yerushalayim|Yəřūshālayim]] y luego ha huido. ʾÈlnāthān va con unos hombres a buscarlo a [[Mitsrayim|Mitsřayim]]. Lo trae de vuelta, y el **mèlèkh** lo mata (*Jeremías* 26:22-23).
+[[ʾUriyyahu|ʾŪřiYYāhū]] ha hablado contra [[Yerushalayim|Yəřūshālayim]] y luego ha huido. ʾÈlnāthān va con unos hombres a buscarlo a [[Mitsrayim|Mitsřayim]]. Lo trae de vuelta, y el **mèlèkh** lo mata (*Jeremías* 26:22-23).
 
 ## Ante el fuego
 
-Lo encontramos de nuevo en el palacio, en invierno, con los otros responsables. Hay allí un rollo: las palabras de [[Yirmeyahu|Yiřməyāhū]]. El **mèlèkh** manda cortar sus columnas y las arroja a un brasero.
+Lo encontramos de nuevo en el palacio, en invierno, con los otros responsables. Hay allí un rollo: las palabras de [[Yirmeyahu|YiřməYāhū]]. El **mèlèkh** manda cortar sus columnas y las arroja a un brasero.
 
-ʾÈlnāthān y otros dos le suplican que no queme el rollo. «*No los escuchó*» (*Jeremías* 36:25). El hombre que había traído a [[ʾUriyyahu|ʾŪřiyyāhū]] a la muerte intenta, esta vez, salvar un libro. El texto no explica por qué.
+ʾÈlnāthān y otros dos le suplican que no queme el rollo. «*No los escuchó*» (*Jeremías* 36:25). El hombre que había traído a [[ʾUriyyahu|ʾŪřiYYāhū]] a la muerte intenta, esta vez, salvar un libro. El texto no explica por qué.
 
 Un [[ʾElnatan-pere-de-Neḥushtaʾ|ʾÈlnāthān]] de [[Yerushalayim|Yəřūshālayim]] es también el abuelo del **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]] (*2 Reyes* 24:8). Quizá sea él.
 
@@ -50,3 +50,5 @@ Otras cuatro personas lo llevan.
 — · אֶלְנָתָן
 
 Varias personas llevan este nombre; el número 494 es el de todas ellas.
+
+Nature : personne

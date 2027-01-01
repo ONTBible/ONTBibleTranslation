@@ -13,7 +13,7 @@
 
 ## El último del grupo de cabeza
 
-Gente de [[Yehudah|Yəhūdāh]] llevada por la fuerza a [[Bavel|Bāvèl]] puede por fin volver. *Esdras* nombra a once hombres a la cabeza de la caravana. [[Zerubbavel|Zəřubbāvèl]] es el primero, Baʿănāh el undécimo (*Esdras* 2:2). Justo después de su nombre empieza la cuenta del pueblo, familia por familia. Mucho más tarde, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] encuentra esta lista escrita y la copia. Esta vez hay doce nombres, y Baʿănāh sigue siendo el último (*Nehemías* 7:7).
+Gente de [[Yehudah|Yəhūdāh]] llevada por la fuerza a [[Bavel|Bāvèl]] puede por fin volver. *Esdras* nombra a once hombres a la cabeza de la caravana. [[Zerubbavel|Zəřubbāvèl]] es el primero, Baʿănāh el undécimo (*Esdras* 2:2). Justo después de su nombre empieza la cuenta del pueblo, familia por familia. Mucho más tarde, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] encuentra esta lista escrita y la copia. Esta vez hay doce nombres, y Baʿănāh sigue siendo el último (*Nehemías* 7:7).
 
 ## El mismo nombre
 
@@ -35,3 +35,5 @@ Otras tres personas lo llevan.
 — · בַּעֲנָה
 
 Varias personas llevan este nombre; el número 1196 es el de todas ellas.
+
+Nature : personne

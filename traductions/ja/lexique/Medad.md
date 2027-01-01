@@ -27,3 +27,5 @@ Médād（メーダーㇳ゙）と[[ʾEldad|ʾÈldād]]（エㇽ゚ダーㇳ゙�
 ## Source
 
 4312 · מֵידָד
+
+Nature : personne

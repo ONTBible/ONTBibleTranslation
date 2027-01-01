@@ -16,7 +16,7 @@
 
 [[ʿOved|Un autre ʿŌvéd]], le fils de Řūth et de Boʿaz, est le grand-père de Dāwid. Il est lui aussi de la tribu de Yəhūdāh, et il est nommé dans le même chapitre (*1 Chroniques* 2:12).
 
-Celui-ci appartient à une autre branche, celle de Yəřaḥməʾél. Il descend de Yařḥāʿ, un homme qui était en service chez son beau-père. Le mot « servir » est le même en hébreu. Son père est [[ʾEflal|ʾÈflāl]], son fils [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]] (*1 Chroniques* 2:37-38).
+Celui-ci appartient à une autre branche, celle de YəřaḥməʾÉl. Il descend de Yařḥāʿ, un homme qui était en service chez son beau-père. Le mot « servir » est le même en hébreu. Son père est [[ʾEflal|ʾÈflāl]], son fils [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]] (*1 Chroniques* 2:37-38).
 
 ## Voir aussi
 
@@ -29,9 +29,9 @@ Son fils : [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]].
 Quatre autres personnes le portent.
 
 - [[ʿOved|ʿŌvéd, fils de Boʿaz]]
-- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, fils de Shəmaʿyāh]]
+- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, fils de ShəmaʿYāh]]
 - [[ʿOved-gibbor-de-Dawid|ʿŌvéd, gibbōř de Dāwid]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, père de ʿĂzařyāhū]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, père de ʿĂzařYāhū]]
 
 ## D'où nous le savons
 
@@ -44,3 +44,5 @@ Quatre autres personnes le portent.
 — · עוֹבֵד
 
 Plusieurs personnes portent ce nom ; le numéro 5744 est le leur à toutes.
+
+Nature : personne

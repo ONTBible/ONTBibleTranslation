@@ -37,3 +37,5 @@ Der Hafen davor: [[Troas|Trōas]]. Der Hafen danach: [[Neapolis]].
 ## Source
 
 G4543 · Σαμοθρᾴκη
+
+Nature : lieu

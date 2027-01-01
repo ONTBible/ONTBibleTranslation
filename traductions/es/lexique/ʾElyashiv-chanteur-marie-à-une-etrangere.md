@@ -25,7 +25,7 @@ Otras ocho personas lo llevan.
 - [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv de la familia de Zattūʾ]]
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv de la segunda familia de Bānī]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, hijo de Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, hijo de ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, hijo de ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén encargado de los almacenes]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv, kohén del undécimo turno]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, padre de Yəhōḥānān]]
@@ -42,3 +42,5 @@ Otras ocho personas lo llevan.
 — · אֶלְיָשִׁיב
 
 Varias personas llevan este nombre; el número 475 es el de todas ellas.
+
+Nature : personne

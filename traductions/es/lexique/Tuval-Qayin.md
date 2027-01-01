@@ -46,3 +46,5 @@ El antepasado cuyo nombre lleva: [[Qayin]]. El pueblo de nombre cercano: [[Tūva
 ## Source
 
 8423 · תּוּבַל קַיִן
+
+Nature : personne

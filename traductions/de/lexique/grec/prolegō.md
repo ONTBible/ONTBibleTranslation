@@ -23,7 +23,7 @@ Manchmal heißt „vorher“ nur „weiter oben“ oder „schon“. „*Ich hab
 
 ### Die Schrift
 
-Auch die Schrift hat im Voraus gesprochen. [[Kefaʾ|Kéfāʾ]] zitiert, was „*die* **Řūaḥ ha-Qodèsh** *durch den Mund von* [[Dawid|Dāwid]] proeipe“ (*Apostelgeschichte* 1:16). [[Shaʾul-de-Tarsos|Shāʾūl]] sagt ebenso: „*wie es* [[Yeshaʿyahu|Yəshaʿyāhū]] proeirēken *hat*“ (*Römer* 9:29).
+Auch die Schrift hat im Voraus gesprochen. [[Kefaʾ|Kéfāʾ]] zitiert, was „*die* **Řūaḥ ha-Qodèsh** *durch den Mund von* [[Dawid|Dāwid]] proeipe“ (*Apostelgeschichte* 1:16). [[Shaʾul-de-Tarsos|Shāʾūl]] sagt ebenso: „*wie es* [[Yeshaʿyahu|YəshaʿYāhū]] proeirēken *hat*“ (*Römer* 9:29).
 
 ## Woher wir das wissen
 

@@ -23,3 +23,5 @@ The sons of ʾAsnāh are servants of the temple, who came back from [[Bavel|Bāv
 ## Source
 
 619 · אַסְנָה
+
+Nature : personne

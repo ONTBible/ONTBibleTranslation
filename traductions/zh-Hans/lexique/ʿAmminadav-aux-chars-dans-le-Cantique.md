@@ -22,7 +22,7 @@
 
 另有两个人也叫这个名字。
 
-- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv（亚姆米¯纳¯达¯弗），ʿUzzīʾél（伍兹济¯埃勒）子孙的首领]]
+- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv（亚姆米¯纳¯达¯弗），ʿUzzīʾÉl（伍兹济¯埃勒）子孙的首领]]
 - [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv（亚姆米¯纳¯达¯弗），Řām（喇¯姆）的儿子]]
 
 ## 我们从哪里知道
@@ -34,3 +34,5 @@
 ## Source
 
 5993 · עַמִּינָדָב
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʾĂvīmāʾél
+# ʾĂvīmāʾÉl
 
 ## Aussprache
 
@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*ʾĂvīmāʾél* / אֲבִימָאֵל). Das ist ein kleiner Satz, und man kann ihn öffnen. *ʾĂvī*, der Vater. **ʾÉl**, ganz am Ende. In der Mitte eine Silbe, *mā*, wie man sie in den Namen aus dem Süden Arabiens findet. ==„**ʾÉl** ist ein Vater.“==
+(*ʾĂvīmāʾÉl* / אֲבִימָאֵל). Das ist ein kleiner Satz, und man kann ihn öffnen. *ʾĂvī*, der Vater. **ʾÉl**, ganz am Ende. In der Mitte eine Silbe, *mā*, wie man sie in den Namen aus dem Süden Arabiens findet. ==„**ʾÉl** ist ein Vater.“==
 
 Denselben Satz gibt es mit einem anderen Gott. Eine Inschrift aus Saba trägt den Namen *Abmi-ʿAthtar*: „ʿAthtar ist ein Vater“. ==Der Name ist also wirklich von dort.== Kein hebräischer Schreiber hat ihn erfunden.
 
@@ -36,3 +36,5 @@ Der Name, den er in sich trägt: **ʾÉl**.
 ## Source
 
 39 · אֲבִימָאֵל
+
+Nature : personne

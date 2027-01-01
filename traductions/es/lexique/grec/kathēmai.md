@@ -10,7 +10,7 @@
 
 ### Estar sentado
 
-(*kathēmai* / κάθημαι) es hallarse sentado. El verbo describe una posición que dura, y el lugar donde uno está sentado suele decir lo que hace. [[Mattityahu|Mattithyāhū]] está «kathēmenon *en la oficina de los impuestos*» cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo llama (*Mateo* 9:9). [[Bar-Timai|Bař-Tīmay]], ciego, «ekathēto *al borde del camino*» y mendiga (*Marcos* 10:46). Unos cambistas están sentados en el Templo (*Juan* 2:14). Ante la tumba, dos mujeres se quedan sentadas enfrente (*Mateo* 27:61).
+(*kathēmai* / κάθημαι) es hallarse sentado. El verbo describe una posición que dura, y el lugar donde uno está sentado suele decir lo que hace. [[Mattityahu|MattithYāhū]] está «kathēmenon *en la oficina de los impuestos*» cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo llama (*Mateo* 9:9). [[Bar-Timai|Bař-Tīmay]], ciego, «ekathēto *al borde del camino*» y mendiga (*Marcos* 10:46). Unos cambistas están sentados en el Templo (*Juan* 2:14). Ante la tumba, dos mujeres se quedan sentadas enfrente (*Mateo* 27:61).
 
 ### El que se sienta a juzgar o a reinar
 
@@ -22,7 +22,7 @@ El Apocalipsis cuenta por sí solo 33 de los 91 usos. En él vuelve sin cesar un
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo usa 103 de las 110 veces para (*yāshav* / יָשַׁב | *kathēmai* / κάθημαι). Ahora bien, *yāshav* quiere decir a la vez «estar sentado» y «habitar». ==Sentarse en un sitio, para el hebreo, es también vivir en él.==
 
-El griego ya conocía ese uso del verbo, «residir», y el Nuevo Testamento también lo tiene. Vendrá un día «*sobre todos los que están* kathēmenous *sobre la faz de toda la* **ʾèřèts**» (*Lucas* 21:35): son sus habitantes. Del mismo modo, «*el pueblo* kathēmenos *en la oscuridad ha visto una gran luz*» (*Mateo* 4:16). En el hebreo de [[Yeshaʿyahu|Yəshaʿyāhū]], ese pueblo camina en la oscuridad; es la línea siguiente la que tiene *yāshav* (*Isaías* 9:1 (9:2)).
+El griego ya conocía ese uso del verbo, «residir», y el Nuevo Testamento también lo tiene. Vendrá un día «*sobre todos los que están* kathēmenous *sobre la faz de toda la* **ʾèřèts**» (*Lucas* 21:35): son sus habitantes. Del mismo modo, «*el pueblo* kathēmenos *en la oscuridad ha visto una gran luz*» (*Mateo* 4:16). En el hebreo de [[Yeshaʿyahu|YəshaʿYāhū]], ese pueblo camina en la oscuridad; es la línea siguiente la que tiene *yāshav* (*Isaías* 9:1 (9:2)).
 
 ### «Siéntate a mi derecha»
 

@@ -12,7 +12,7 @@
 
 ## El **Shém**
 
-(*ʿOvéd ʾĔdōm* / עֹבֵד אֱדוֹם). El nombre significa «servidor de [[ʾEdom|ʾĔdōm]]». [[ʾEdom|ʾĔdōm]] sería aquí el nombre de un dios. Es también el de un pueblo vecino de [[Yisraʾel|Yisřāʾél]].
+(*ʿOvéd ʾĔdōm* / עֹבֵד אֱדוֹם). El nombre significa «servidor de [[ʾEdom|ʾĔdōm]]». [[ʾEdom|ʾĔdōm]] sería aquí el nombre de un dios. Es también el de un pueblo vecino de [[Yisraʾel|YisřāʾÉl]].
 
 ## El arca que da miedo
 
@@ -28,7 +28,7 @@ La noticia llega hasta el **mèlèkh**. ==Lo que [[Dawid|Dāwid]] ve en casa de 
 
 ## Liras y puertas
 
-Un ʿOvéd ʾĔdōm participa en esa segunda subida. Está entre los que tocan la lira (*1 Crónicas* 15:21). Se lo nombra también con [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəḥiyyāh]] como portero del arca (*1 Crónicas* 15:24).
+Un ʿOvéd ʾĔdōm participa en esa segunda subida. Está entre los que tocan la lira (*1 Crónicas* 15:21). Se lo nombra también con [[Yeʿiʾel-portier-et-joueur-de-lyre|YəḥiYYāh]] como portero del arca (*1 Crónicas* 15:24).
 
 Una vez instalada el arca, él sigue a su servicio. Se lo encuentra entre los músicos de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Crónicas* 16:5). Se lo encuentra también en las puertas, con sesenta y ocho parientes (*1 Crónicas* 16:38).
 
@@ -50,9 +50,9 @@ Mucho más tarde, el **mèlèkh** [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] saq
 
 Su casa: [[Yedutun|Yədūthūn]], su padre.
 
-Sus hermanos: [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]], [[Gedalyahu-fils-de-Yedutun|Gədalyāhū]], [[Tseri|Tsəřī]], [[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]] y [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]].
+Sus hermanos: [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]], [[Gedalyahu-fils-de-Yedutun|GədalYāhū]], [[Tseri|Tsəřī]], [[Yeshaʿyahu-fils-de-Yedutun|YəshaʿYāhū]] y [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū]].
 
-Sus hijos: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] y [[Peʿulletay|Pəʿulləthay]].
+Sus hijos: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] y [[Peʿulletay|Pəʿulləthay]].
 
 ## Cómo lo sabemos
 
@@ -62,3 +62,5 @@ Sus hijos: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-d
 ## Source
 
 5654 · עֹבֵד אֱדוֹם
+
+Nature : personne

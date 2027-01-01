@@ -26,3 +26,5 @@
 ## Source
 
 470 · אֱלִיקָא
+
+Nature : personne

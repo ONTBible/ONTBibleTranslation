@@ -33,7 +33,7 @@ Back in [[Kenaʿan|Kənaʿan]], the father counts him among his losses, with the
 
 ## The father's word
 
-At the end, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] puts them together, him and [[Lewi-fils-de-Yaʿaqov|Léwī]]: “*Shimʿōn and [[Lewi-fils-de-Yaʿaqov|Léwī]], brothers*” — and what they hold in their hands, he calls **kélīm** of violence (*Genesis* 49:5). He refuses to let his **kāvōd** join their **qāhāl**, and he concludes: “*I will divide them in [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], I will scatter them in [[Yisraʾel|Yisřāʾél]]*” (49:6-7).
+At the end, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] puts them together, him and [[Lewi-fils-de-Yaʿaqov|Léwī]]: “*Shimʿōn and [[Lewi-fils-de-Yaʿaqov|Léwī]], brothers*” — and what they hold in their hands, he calls **kélīm** of violence (*Genesis* 49:5). He refuses to let his **kāvōd** join their **qāhāl**, and he concludes: “*I will divide them in [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], I will scatter them in [[Yisraʾel|YisřāʾÉl]]*” (49:6-7).
 
 ## The scattered tribe
 
@@ -41,7 +41,7 @@ Look at what becomes of the tribe that comes from him. It receives its share ==i
 
 The numbers point the same way. At the first count in the desert, the tribe has fifty-nine thousand three hundred men (*Numbers* 1:23); at the second, twenty-two thousand two hundred (26:14). Between the two there is [[Peʿor|Pəʿōř]], and the man who brings a Midyanite woman into the camp is the head of a house of Shimʿōn (25:14). The text does not connect this figure to this man.
 
-When [[Moshèh]] endows the tribes before he dies, ==he does not name Shimʿōn== (*Deuteronomy* 33) — he who, a few chapters earlier, had placed him among those who would stand on Mount [[Gerizim|Gəřizīm]] to endow the people (27:12). And the **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]], in the land that he sees divided again among the tribes, gives him back ==a whole strip==, from east to west, and a gate that bears his name, on the south side of the city (*Ezekiel* 48:24-25, 33).
+When [[Moshèh]] endows the tribes before he dies, ==he does not name Shimʿōn== (*Deuteronomy* 33) — he who, a few chapters earlier, had placed him among those who would stand on Mount [[Gerizim|Gəřizīm]] to endow the people (27:12). And the **nāvīʾ** [[Yeḥezqeʾl|YəḥèzqÉʾl]], in the land that he sees divided again among the tribes, gives him back ==a whole strip==, from east to west, and a gate that bears his name, on the south side of the city (*Ezekiel* 48:24-25, 33).
 
 ## In Greek
 
@@ -89,3 +89,5 @@ Eleven other people bear it.
 G4826 · Συμεών
 
 Several people bear this name; the number 8095 belongs to all of them.
+
+Nature : personne · peuple

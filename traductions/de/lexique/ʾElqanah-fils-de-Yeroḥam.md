@@ -22,7 +22,7 @@ Jedes Jahr zieht er mit den Seinen nach [[Shiloh]] hinauf, um **YHWH** ein Opfer
 
 [[Peninnah|Pəninnāh]] demütigt [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], und das beginnt jedes Jahr von Neuem. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] weint und isst nicht mehr. ʾÈlqānāh versucht, sie zu trösten: „*Warum weinst du, warum isst du nicht, warum ist dein **lév** traurig? Bin ich für dich nicht mehr **tōv** als zehn Söhne?*“ (*1. Samuel* 1:8).
 
-Der Text berichtet keine Antwort. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] steht auf und geht allein beten. Nach der Heimkehr wird sie schwanger, und [[Shemuʾel|Shəmūʾél]] wird geboren.
+Der Text berichtet keine Antwort. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] steht auf und geht allein beten. Nach der Heimkehr wird sie schwanger, und [[Shemuʾel|ShəmūʾÉl]] wird geboren.
 
 ## Ein Vater, der seinen Sohn gehen lässt
 
@@ -40,7 +40,7 @@ Das Haus: [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], der Vater.
 
 Die Frauen: [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] und [[Peninnah|Pəninnāh]].
 
-Der Sohn: [[Shemuʾel|Shəmūʾél]].
+Der Sohn: [[Shemuʾel|ShəmūʾÉl]].
 
 ## Derselbe Name
 
@@ -65,3 +65,5 @@ Sieben weitere Personen tragen ihn.
 — · אֶלְקָנָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 511 gehört ihnen allen.
+
+Nature : personne

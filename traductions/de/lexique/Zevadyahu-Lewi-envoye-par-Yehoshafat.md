@@ -1,4 +1,4 @@
-# Zəvadyāhū, Léwī, von Yəhōshāfāt gesandt
+# ZəvadYāhū, Léwī, von Yəhōshāfāt gesandt
 
 ## Aussprache
 
@@ -11,20 +11,20 @@
 
 ## Der **Shém**
 
-(*Zəvadyāhū* / זְבַדְיָהוּ) bedeutet „**YHWH** hat gegeben“.
+(*ZəvadYāhū* / זְבַדְיָהוּ) bedeutet „**YHWH** hat gegeben“.
 
 ## Der dritte der neun
 
-Zəvadyāhū ist ein Mann aus [[Lewi|Léwī]], dem Stamm, der im Heiligtum dient. Der **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] schickt ihn mit fünfzehn anderen aus, um das Volk in den Städten von [[Yehudah|Yəhūdāh]] zu lehren. Er wird als dritter der [[Lewi|Ləwiyyim]] genannt, nach [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū]] und [[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū]] (*2. Chronik* 17:8).
+ZəvadYāhū ist ein Mann aus [[Lewi|Léwī]], dem Stamm, der im Heiligtum dient. Der **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] schickt ihn mit fünfzehn anderen aus, um das Volk in den Städten von [[Yehudah|Yəhūdāh]] zu lehren. Er wird als dritter der [[Lewi|Ləwiyyim]] genannt, nach [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū]] und [[Netanyahu-de-la-tribu-de-Lewi|NəthanYāhū]] (*2. Chronik* 17:8).
 
-Derselbe **mèlèkh** hat auch einen hohen Verantwortlichen namens [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]], Sohn von [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]], der für die Angelegenheiten des Königreichs zuständig ist (*2. Chronik* 19:11). Nichts zeigt, dass es derselbe Mann ist.
+Derselbe **mèlèkh** hat auch einen hohen Verantwortlichen namens [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]], Sohn von [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl]], der für die Angelegenheiten des Königreichs zuständig ist (*2. Chronik* 19:11). Nichts zeigt, dass es derselbe Mann ist.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū, Sohn von Məshèlèmyāhū]]
-- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū, Sohn von Yishmāʿéʾl]]
+- [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū, Sohn von MəshèlèmYāhū]]
+- [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū, Sohn von YishmāʿÉʾl]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · זְבַדְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2069 gehört ihnen allen.
+
+Nature : personne

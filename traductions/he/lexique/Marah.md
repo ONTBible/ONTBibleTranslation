@@ -57,3 +57,5 @@
 ## Source
 
 4785 · מָרָה
+
+Nature : lieu

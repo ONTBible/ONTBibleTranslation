@@ -13,13 +13,13 @@
 
 ## Un solo Ḥizqī
 
-Esta raíz se encuentra en nombres más largos, como el del rey [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Con esta forma corta, solo hay un hombre en toda la Biblia. Es hijo de [[ʾElpaʿal|ʾÈlpaʿal]], el tercero de siete hermanos nombrados juntos (*1 Crónicas* 8:17-18). El capítulo pone a esos hermanos entre los jefes de familia de [[Binyamin|Binyāmin]] que vivieron en [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 8:28).
+Esta raíz se encuentra en nombres más largos, como el del rey [[Ḥizqiyyahu|ḤizqiYYāhū]]. Con esta forma corta, solo hay un hombre en toda la Biblia. Es hijo de [[ʾElpaʿal|ʾÈlpaʿal]], el tercero de siete hermanos nombrados juntos (*1 Crónicas* 8:17-18). El capítulo pone a esos hermanos entre los jefes de familia de [[Binyamin|Binyāmin]] que vivieron en [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 8:28).
 
 ## Ver también
 
 Su casa: [[ʾElpaʿal|ʾÈlpaʿal]], su padre.
 
-Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] y [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] y [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## Cómo lo sabemos
 
@@ -30,3 +30,5 @@ Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[
 ## Source
 
 2395 · חִזְקִי
+
+Nature : personne

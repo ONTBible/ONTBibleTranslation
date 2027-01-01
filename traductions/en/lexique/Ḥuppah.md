@@ -15,7 +15,7 @@
 
 ## The thirteenth division
 
-This beautiful name is that of a **kohén**, a man who serves at the altar. With him the lot opens the second half of the twenty-four divisions: he has the thirteenth (*1 Chronicles* 24:13). The scribe [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] writes him down, then goes on to [[Yeshevʾav|Yèshèvʾāv]]. No other man in the Bible is called Ḥuppāh. His family is not named among those who come back from [[Bavel|Bāvèl]].
+This beautiful name is that of a **kohén**, a man who serves at the altar. With him the lot opens the second half of the twenty-four divisions: he has the thirteenth (*1 Chronicles* 24:13). The scribe [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh]] writes him down, then goes on to [[Yeshevʾav|Yèshèvʾāv]]. No other man in the Bible is called Ḥuppāh. His family is not named among those who come back from [[Bavel|Bāvèl]].
 
 ## How we know this
 
@@ -26,3 +26,5 @@ This beautiful name is that of a **kohén**, a man who serves at the altar. With
 ## Source
 
 2647 · חֻפָּה
+
+Nature : personne

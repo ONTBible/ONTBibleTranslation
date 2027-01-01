@@ -8,7 +8,7 @@
 
 Ein Schaffell, rau und noch mit der Wolle daran, das ist die (*mēlōtē* / μηλωτή), von *mēlon*, dem Schaf oder der Ziege. Der Brief an die Hebräer erinnert an Menschen von früher: „*Sie zogen umher in* mēlōtais, *in Ziegenfellen, und es fehlte ihnen an allem*“ (*Hebräer* 11:37).
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht das Wort nur fünfmal. ==Jedes Mal ist der Mantel von [[ʾEliyyahu|ʾÉliyyāhū]] gemeint==, auf Hebräisch (*ʾaddèřèth* / אַדֶּרֶת | *mēlōtē* / μηλωτή). [[ʾElishaʿ|ʾĔlīshāʿ]] hebt ihn auf, als er herabfällt, und schlägt damit auf das Wasser (*2. Könige* 2:13-14).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht das Wort nur fünfmal. ==Jedes Mal ist der Mantel von [[ʾEliyyahu|ʾÉliYYāhū]] gemeint==, auf Hebräisch (*ʾaddèřèth* / אַדֶּרֶת | *mēlōtē* / μηλωτή). [[ʾElishaʿ|ʾĔlīshāʿ]] hebt ihn auf, als er herabfällt, und schlägt damit auf das Wasser (*2. Könige* 2:13-14).
 
 ## Woher wir das wissen
 

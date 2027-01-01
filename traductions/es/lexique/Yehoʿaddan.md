@@ -16,15 +16,15 @@
 
 ## La madre de un mèlèkh
 
-Yəhōʿaddān es de [[Yerushalayim|Yəřūshālayim]]. Su hijo [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] se convierte en **mèlèkh** de [[Yehudah|Yəhūdāh]] a los veinticinco años (*2 Crónicas* 25:1). El libro nombra a la madre junto al hijo, como hace con la mayoría de los **məlākhīm** de [[Yehudah|Yəhūdāh]].
+Yəhōʿaddān es de [[Yerushalayim|Yəřūshālayim]]. Su hijo [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]] se convierte en **mèlèkh** de [[Yehudah|Yəhūdāh]] a los veinticinco años (*2 Crónicas* 25:1). El libro nombra a la madre junto al hijo, como hace con la mayoría de los **məlākhīm** de [[Yehudah|Yəhūdāh]].
 
-El reinado empieza después de un asesinato. Al padre, [[Yoʾash|Yōʾāsh]], lo mataron en su cama sus servidores. [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] da muerte a los culpables, pero deja vivir a sus hijos (*2 Crónicas* 25:3-4). *2 Reyes* 14:2 cita también a Yəhōʿaddān, con una ortografía un poco diferente.
+El reinado empieza después de un asesinato. Al padre, [[Yoʾash|Yōʾāsh]], lo mataron en su cama sus servidores. [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]] da muerte a los culpables, pero deja vivir a sus hijos (*2 Crónicas* 25:3-4). *2 Reyes* 14:2 cita también a Yəhōʿaddān, con una ortografía un poco diferente.
 
 ## Ver también
 
 Su **ʾīsh**: [[Yoʾash|Yōʾāsh]].
 
-Su hijo: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]].
+Su hijo: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]].
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Su hijo: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]].
 ## Source
 
 3086 · יְהוֹעַדָּן
+
+Nature : personne

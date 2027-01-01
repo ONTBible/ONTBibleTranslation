@@ -38,3 +38,5 @@ Son: [[ʿAnaq|ʿĂnāq]].
 ## Source
 
 704 · אַרְבַּע
+
+Nature : personne

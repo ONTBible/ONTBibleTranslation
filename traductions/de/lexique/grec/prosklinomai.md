@@ -11,7 +11,7 @@
 
 Man lehnt eine Sache an eine andere, oder man lässt die Schale einer Waage sinken. Sind es Menschen, dann neigen sie jemandem zu und stellen sich auf seine Seite: (*prosklinomai* / προσκλίνομαι).
 
-[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] rät denen zur Vorsicht, die die **shəlīḥīm** töten wollen. Er erinnert an [[Teudas|Theudas]], der sich für etwas Besonderes ausgab, „*dem eine Anzahl Männer* proseklithē, *etwa vierhundert*“ (*Apostelgeschichte* 5:36). [[Teudas|Theudas]] wurde getötet, und alle, die auf ihn hörten, wurden zerstreut.
+[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] rät denen zur Vorsicht, die die **shəlīḥīm** töten wollen. Er erinnert an [[Teudas|Theudas]], der sich für etwas Besonderes ausgab, „*dem eine Anzahl Männer* proseklithē, *etwa vierhundert*“ (*Apostelgeschichte* 5:36). [[Teudas|Theudas]] wurde getötet, und alle, die auf ihn hörten, wurden zerstreut.
 
 ## Woher wir das wissen
 

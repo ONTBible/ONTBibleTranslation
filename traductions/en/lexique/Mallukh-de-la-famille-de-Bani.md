@@ -22,7 +22,7 @@ Four other people bear it.
 
 - [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh of the family of Ḥāřim]]
 - [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh, leader of the people who signs the pledge]]
-- [[Mallukh-fils-de-Ḥashavyah|Mallūkh, son of Ḥăshavyāh]]
+- [[Mallukh-fils-de-Ḥashavyah|Mallūkh, son of ḤăshavYāh]]
 - [[Mallukh-kohen-chef-de-famille|Mallūkh, kohén, head of a family]]
 
 ## How we know this
@@ -37,3 +37,5 @@ Four other people bear it.
 — · מַלּוּךְ
 
 Several people bear this name; the number 4409 belongs to all of them.
+
+Nature : personne

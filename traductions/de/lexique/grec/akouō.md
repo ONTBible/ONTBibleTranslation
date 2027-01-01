@@ -18,7 +18,7 @@ Es meint auch, was man durch andere erfährt. König [[Herodes-melekh-quand-naî
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht unter *akouō* fast immer dasselbe Wort: (*shāmaʿ* / שָׁמַע | *akouō* / ἀκούω), an 754 von 794 verglichenen Stellen. Und *shāmaʿ* bedeutet „hören“, „zuhören“, „verstehen“ und „gehorchen“. Auch im Deutschen steckt „hören“ noch in „gehorchen“. ==Im Hebräischen zeigt sich ein wirklich gehörtes Wort an dem, was man tut.==
 
-Am Fuß des Berges antwortet das Volk [[Mosheh|Moshèh]]: „*Wir werden tun, und wir werden hören*“ (*Exodus* 24:7), mit diesem Verb. Und als man [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fragt, welches das erste der Gebote ist, beginnt er mit demselben Ruf: „Akoue, [[Yisraʾel|Yisřāʾél]]“ (*Markus* 12:29). Das ist der *shəmaʿ* aus *Deuteronomium* 6:4.
+Am Fuß des Berges antwortet das Volk [[Mosheh|Moshèh]]: „*Wir werden tun, und wir werden hören*“ (*Exodus* 24:7), mit diesem Verb. Und als man [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fragt, welches das erste der Gebote ist, beginnt er mit demselben Ruf: „Akoue, [[Yisraʾel|YisřāʾÉl]]“ (*Markus* 12:29). Das ist der *shəmaʿ* aus *Deuteronomium* 6:4.
 
 ### Ohren dafür haben
 

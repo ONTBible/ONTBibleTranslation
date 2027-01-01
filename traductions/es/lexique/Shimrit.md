@@ -35,3 +35,5 @@ Su hijo: [[Yehozavad-fils-de-Shomer|Yəhōzāvād]].
 ## Source
 
 8116 · שִׁמְרִית
+
+Nature : personne

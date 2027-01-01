@@ -29,7 +29,7 @@ Así que la palabra no decide entre un hombre y un ser de lo alto. Solo dice que
 
 ### Allí donde el griego movió algo
 
-Hay cuatro lugares donde *angeloi* traduce una palabra muy distinta: *bəné*, ==los hijos==. Tres veces en *ʾIyyōv*, para los hijos de **ʾĔlohīm** que se presentan ante **YHWH** (*Job* 1:6 ; 2:1) y que gritan de alegría cuando se funda la **ʾèřèts** (*Job* 38:7). La cuarta está en *Deuteronomio* 32:8. El texto hebreo que leemos dice *bəné Yisřāʾél*, «los hijos de Yisřāʾél», y el griego dice «*los* angeloi *de* theos». ==Un fragmento hebreo hallado en Qumrán le da la razón al griego==: dice «los hijos de **ʾĔlohīm**». El traductor tenía, pues, probablemente otro texto ante los ojos.
+Hay cuatro lugares donde *angeloi* traduce una palabra muy distinta: *bəné*, ==los hijos==. Tres veces en *ʾIyyōv*, para los hijos de **ʾĔlohīm** que se presentan ante **YHWH** (*Job* 1:6 ; 2:1) y que gritan de alegría cuando se funda la **ʾèřèts** (*Job* 38:7). La cuarta está en *Deuteronomio* 32:8. El texto hebreo que leemos dice *bəné YisřāʾÉl*, «los hijos de YisřāʾÉl», y el griego dice «*los* angeloi *de* theos». ==Un fragmento hebreo hallado en Qumrán le da la razón al griego==: dice «los hijos de **ʾĔlohīm**». El traductor tenía, pues, probablemente otro texto ante los ojos.
 
 El hebreo distinguía ahí dos cosas: unos enviados, definidos por una misión, y unos hijos, definidos por una pertenencia. El griego los guardó bajo una sola palabra. Y cuando el español recibió «ángel», hizo de él ==una especie de seres==, una naturaleza celeste, allí donde el hebreo decía una función.
 
@@ -49,3 +49,4 @@ angelos · angelou · angelō · angelon · angeloi · angelōn · angelois · a
 
 G32 · ἄγγελος
 Thème : Temple et offrande
+

@@ -14,9 +14,9 @@
 
 ## Ein zu zahlreiches Volk
 
-Ein neuer **mèlèkh** herrscht über [[Mitsrayim|Mitsřayim]]. Er hat [[Yosef-fils-de-Yaʿaqov|Yōséf]] nicht gekannt, den Mann, der das Land vor dem Hunger gerettet hatte. Er sieht nur, dass die Söhne von [[Yisraʾel|Yisřāʾél]] überall sind, und er hat Angst: Im Krieg würden sie sich auf die Seite des Feindes stellen. „*Los, gehen wir klug mit ihm um*“, sagt er über dieses Volk (*Exodus* 1:10).
+Ein neuer **mèlèkh** herrscht über [[Mitsrayim|Mitsřayim]]. Er hat [[Yosef-fils-de-Yaʿaqov|Yōséf]] nicht gekannt, den Mann, der das Land vor dem Hunger gerettet hatte. Er sieht nur, dass die Söhne von [[Yisraʾel|YisřāʾÉl]] überall sind, und er hat Angst: Im Krieg würden sie sich auf die Seite des Feindes stellen. „*Los, gehen wir klug mit ihm um*“, sagt er über dieses Volk (*Exodus* 1:10).
 
-Er setzt **sāřīm** über sie, Aufseher über die Zwangsarbeit. Die Söhne von [[Yisraʾel|Yisřāʾél]] bauen ihm zwei Vorratsstädte, [[Pitom|Pithom]] und [[Raʿamses|Řaʿamsés]] (*Exodus* 1:11). Man macht ihnen das Leben bitter mit Lehm und Ziegeln. Aber je mehr man sie unterdrückt, desto zahlreicher werden sie.
+Er setzt **sāřīm** über sie, Aufseher über die Zwangsarbeit. Die Söhne von [[Yisraʾel|YisřāʾÉl]] bauen ihm zwei Vorratsstädte, [[Pitom|Pithom]] und [[Raʿamses|Řaʿamsés]] (*Exodus* 1:11). Man macht ihnen das Leben bitter mit Lehm und Ziegeln. Aber je mehr man sie unterdrückt, desto zahlreicher werden sie.
 
 ## Der Befehl an die Hebammen
 
@@ -32,7 +32,7 @@ Seine eigene Tochter geht zum Fluss hinunter, um sich zu waschen. Sie sieht ein 
 
 Als er ein Mann geworden ist, tötet [[Mosheh|Moshèh]] einen [[Mitsri|Mitsřī]], der einen seiner Brüder schlug. Pařʿoh erfährt es und will ihn töten lassen. [[Mosheh|Moshèh]] flieht ins Land [[Midyan|Midyān]] (*Exodus* 2:15).
 
-Der **mèlèkh** stirbt lange danach. Die Söhne von [[Yisraʾel|Yisřāʾél]] aber sind immer noch Sklaven, und sie schreien (*Exodus* 2:23).
+Der **mèlèkh** stirbt lange danach. Die Söhne von [[Yisraʾel|YisřāʾÉl]] aber sind immer noch Sklaven, und sie schreien (*Exodus* 2:23).
 
 ## Auf Griechisch
 
@@ -50,10 +50,10 @@ Acht weitere Personen tragen ihn.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, zur Zeit von ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, zur Zeit von Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, zur Zeit von Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, zur Zeit von Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, zur Zeit von ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, der mit dem Weinbecher]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, Vater von Bithyāh]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ zur Zeit von Tsidqiyyāhū]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, Vater von BithYāh]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ zur Zeit von TsidqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -69,3 +69,5 @@ Acht weitere Personen tragen ihn.
 G5328 · Φαραώ
 
 Mehrere Personen tragen diesen Namen; die Nummer 6547 gehört ihnen allen.
+
+Nature : personne

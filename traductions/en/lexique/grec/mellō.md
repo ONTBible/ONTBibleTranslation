@@ -20,7 +20,7 @@ Elsewhere, the thing seems settled. On the road to [[Yerushalayim|Yəřūshālay
 
 ### Delaying
 
-If you are forever about to act, you may end up doing nothing. The verb then takes the meaning of waiting, of delaying. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] asks [[Shaʾul-de-Tarsos|Shāʾūl]]: “*And now, why* melleis? *Get up*” (*Acts of the Apostles* 22:16).
+If you are forever about to act, you may end up doing nothing. The verb then takes the meaning of waiting, of delaying. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] asks [[Shaʾul-de-Tarsos|Shāʾūl]]: “*And now, why* melleis? *Get up*” (*Acts of the Apostles* 22:16).
 
 ### What is coming
 

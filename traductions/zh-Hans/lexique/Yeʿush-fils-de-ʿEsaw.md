@@ -21,7 +21,7 @@
 
 ## 不等儿子，自己就是族长
 
-在他同父异母的兄弟 [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（艾˘利¯法兹）和 [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（叻伍¯埃勒）那边，*ʾallūf*，族长，这个头衔归他们的孩子。[[ʾOholivamah|ʾOhŏlīvāmāh]]（奥荷˘利¯瓦¯玛¯°）的儿子却是自己带着这个头衔：“*ʾallūf Yəʿūsh（阿勒鲁¯夫·耶伍¯什），ʾallūf [[Yaʿlam|Yaʿlām]]（雅鄂拉¯姆），ʾallūf [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]*（廓喇合）”（*创世记* 36:18）。
+在他同父异母的兄弟 [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（艾˘利¯法兹）和 [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（叻伍¯埃勒）那边，*ʾallūf*，族长，这个头衔归他们的孩子。[[ʾOholivamah|ʾOhŏlīvāmāh]]（奥荷˘利¯瓦¯玛¯°）的儿子却是自己带着这个头衔：“*ʾallūf Yəʿūsh（阿勒鲁¯夫·耶伍¯什），ʾallūf [[Yaʿlam|Yaʿlām]]（雅鄂拉¯姆），ʾallūf [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]*（廓喇合）”（*创世记* 36:18）。
 
 ## 一个名字，两种写法
 
@@ -31,7 +31,7 @@
 
 父母：父亲 [[ʿEsaw|ʿÉsāw]]（蔼萨¯邬），母亲 [[ʾOholivamah|ʾOhŏlīvāmāh]]（奥荷˘利¯瓦¯玛¯°）。
 
-兄弟：[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（艾˘利¯法兹）、[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（叻伍¯埃勒）、[[Yaʿlam|Yaʿlām]]（雅鄂拉¯姆）和 [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]（廓喇合）。
+兄弟：[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（艾˘利¯法兹）、[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（叻伍¯埃勒）、[[Yaʿlam|Yaʿlām]]（雅鄂拉¯姆）和 [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]（廓喇合）。
 
 ## 同名的人
 
@@ -53,3 +53,5 @@
 — · יְעוּשׁ
 
 叫这个名字的不止一个人；编号 3266 是他们共用的。
+
+Nature : personne

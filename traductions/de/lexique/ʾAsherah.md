@@ -24,7 +24,7 @@ Die Bedeutung des Namens ist ==umstritten==. Man verbindet ihn oft mit einer Wur
 
 Die Szene, die es am besten zeigt, spielt in der Nacht. **YHWH** sagt zu [[Gidʿōn]]: Reiß den Altar des [[Baʿal]] nieder, der deinem Vater gehört, ==hau die ʾăshéřāh um, die darauf steht==, bau **YHWH** einen Altar und bring den Stier als **ʿolāh** dar ==mit dem Holz der ʾăshéřāh, die du umgehauen hast== (Richter 6:25-26). Der Gegenstand, dem man diente, endet als Brennholz unter der Gabe. Am Morgen will die Stadt [[Gidʿōn]] töten, und sein Vater antwortet: Wenn er ein **ʾĕlohīm** ist, soll er seine Sache selbst führen (6:31).
 
-==Aber auch die Göttin ist da.== Vierhundert **nəvīʾīm** von *hā-ʾĂshéřāh* essen am Tisch von [[ʾĪzèvèl]] (1. Könige 18:19). [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] stellt das Bild von *hā-ʾĂshéřāh* in das Haus von **YHWH** (2. Könige 21:7). Und [[Yoʾshiyyāhū]] schafft sie aus dem Tempel, verbrennt sie im Bachtal des [[Qidron|Qidřōn]], ==zermalmt sie zu Staub== und reißt die Häuser nieder, in denen Frauen für sie webten (2. Könige 23:6-7).
+==Aber auch die Göttin ist da.== Vierhundert **nəvīʾīm** von *hā-ʾĂshéřāh* essen am Tisch von [[ʾĪzèvèl]] (1. Könige 18:19). [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] stellt das Bild von *hā-ʾĂshéřāh* in das Haus von **YHWH** (2. Könige 21:7). Und [[YoʾshiYYāhū]] schafft sie aus dem Tempel, verbrennt sie im Bachtal des [[Qidron|Qidřōn]], ==zermalmt sie zu Staub== und reißt die Häuser nieder, in denen Frauen für sie webten (2. Könige 23:6-7).
 
 Der Gegenstand war bis in das Haus von **YHWH** selbst gelangt. Der Text verbirgt es nicht.
 
@@ -53,3 +53,5 @@ Der, bei dem man sie aufrichtete: [[Baʿal]].
 842 · אֲשֵׁרָה
 
 Der Text verwendet auch zwei Mehrzahlformen: *ʾăshéřīm*, die Pfähle, und *ʾăshéřōth* (Richter 3:7).
+
+Nature : dieu

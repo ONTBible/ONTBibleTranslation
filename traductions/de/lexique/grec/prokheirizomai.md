@@ -15,7 +15,7 @@ Was *prokheiros* ist, liegt griffbereit. Daher kommt (*prokheirizomai* / προ�
 
 ### Dreimal in der Apostelgeschichte
 
-Zweimal ist der Ausgewählte [[Shaʾul-de-Tarsos|Shāʾūl]]. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] sagt zu ihm: „Der **ʾĔlohīm** *unserer Väter hat dich* proekheirisato, *seinen Willen zu erkennen*“ (*Apostelgeschichte* 22:14). Der Herr selbst spricht so zu ihm: „*Ich bin dir erschienen, um dich zum Diener und Zeugen* prokheirisasthai“ (*Apostelgeschichte* 26:16).
+Zweimal ist der Ausgewählte [[Shaʾul-de-Tarsos|Shāʾūl]]. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] sagt zu ihm: „Der **ʾĔlohīm** *unserer Väter hat dich* proekheirisato, *seinen Willen zu erkennen*“ (*Apostelgeschichte* 22:14). Der Herr selbst spricht so zu ihm: „*Ich bin dir erschienen, um dich zum Diener und Zeugen* prokheirisasthai“ (*Apostelgeschichte* 26:16).
 
 Beim dritten Mal ist es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], „*der für euch* prokekheirismenon *Gesalbte*“ (*Apostelgeschichte* 3:20). ==Er ist schon bestimmt==; der Vers wartet darauf, dass er gesandt wird.
 

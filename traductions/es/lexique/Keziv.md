@@ -30,3 +30,5 @@ Es probablemente el mismo sitio que [[ʾAkhziv-de-Yehudah|ʾAkhzīv]], una ciuda
 ## Source
 
 3580 · כְּזִיב
+
+Nature : lieu

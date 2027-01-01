@@ -1,4 +1,4 @@
-# Pəthaḥyāh, Léwī married to a foreign woman
+# PəthaḥYāh, Léwī married to a foreign woman
 
 ## Pronunciation
 
@@ -11,21 +11,21 @@
 
 ## The **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) means “Yāh has opened”, from *pāthaḥ*, to open. Yāh is a short form of **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) means “Yāh has opened”, from *pāthaḥ*, to open. Yāh is a short form of **YHWH**.
 
 ## Perhaps on the platform, later
 
-Pəthaḥyāh is a man of the tribe of [[Lewi|Léwī]]. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]'s inquiry finds him married to a foreign woman. He is named between [[Qelayah|Qélāyāh]] and [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Ezra* 10:23).
+PəthaḥYāh is a man of the tribe of [[Lewi|Léwī]]. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]'s inquiry finds him married to a foreign woman. He is named between [[Qelayah|Qélāyāh]] and [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Ezra* 10:23).
 
-In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the people fast and admit their faults. A [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]], also a [[Lewi|Léwī]], is one of those who call them to stand up and bless God (*Nehemiah* 9:5). It may be the same man.
+In the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], the people fast and admit their faults. A [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh]], also a [[Lewi|Léwī]], is one of those who call them to stand up and bless God (*Nehemiah* 9:5). It may be the same man.
 
 ## The same name
 
 Three other people bear it.
 
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh, Léwī who calls people to bless]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh, son of Məshézavʾél]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh, kohén of the nineteenth division]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh, Léwī who calls people to bless]]
+- [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh, son of MəshézavʾÉl]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh, kohén of the nineteenth division]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Three other people bear it.
 — · פְּתַחְיָה
 
 Several people bear this name; the number 6611 belongs to all of them.
+
+Nature : personne

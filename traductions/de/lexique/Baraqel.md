@@ -27,7 +27,7 @@ Das Buch *Ḥănōkh* führt eine Liste der Anführer, die mit [[Shemiḥazah]] 
 
 Lies die Liste der Herabgestiegenen noch einmal: Fast alle ihre Namen enden auf **ʾÉl**. Sie haben ihren Platz verlassen, und ==ihr Name spricht immer noch von dem, den sie verlassen haben==.
 
-Die *Genesis* gibt ein anderes Beispiel dafür, ohne es zu kommentieren. Im Haus von [[Qayin]] heißen zwei Männer [[Meḥouyaʾel|Məḥūyāʾél]] und [[Metoushaʾel|Məthūshāʾél]] (*Genesis* 4:18). Ihre Linie endet in einem Lied der Rache (4:23-24). Ein alter Lehrer, Rabbi Yehoshua ben Lévi, hat in [[Meḥouyaʾel|Məḥūyāʾél]] das Verb *māḥāh* gehört, auslöschen, und Gott ist es, der spricht: „*Ich lösche sie aus der Welt aus*“. Das ist ein Wortspiel, keine Wortherkunft. Aber es sagt, was beide Erzählungen zeigen: ==**ʾÉl** im Namen zu tragen hat niemanden geschützt==.
+Die *Genesis* gibt ein anderes Beispiel dafür, ohne es zu kommentieren. Im Haus von [[Qayin]] heißen zwei Männer [[Meḥouyaʾel|MəḥūyāʾÉl]] und [[Metoushaʾel|MəthūshāʾÉl]] (*Genesis* 4:18). Ihre Linie endet in einem Lied der Rache (4:23-24). Ein alter Lehrer, Rabbi Yehoshua ben Lévi, hat in [[Meḥouyaʾel|MəḥūyāʾÉl]] das Verb *māḥāh* gehört, auslöschen, und Gott ist es, der spricht: „*Ich lösche sie aus der Welt aus*“. Das ist ein Wortspiel, keine Wortherkunft. Aber es sagt, was beide Erzählungen zeigen: ==**ʾÉl** im Namen zu tragen hat niemanden geschützt==.
 
 ## Siehe auch
 
@@ -41,7 +41,7 @@ Was er ist: einer der **ʿīřīn**. Und die, die von ihnen geboren wurden: die 
 - [*The Book of Enoch*, Übersetzung von R. H. Charles, Kapitel 6](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06) und [Kapitel 8](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_08), für die Liste der Anführer und für das, was sie lehren.
 - [James R. Davila, Einleitung zum *Buch der Giganten*, in *Old Testament Pseudepigrapha: More Noncanonical Scriptures*, Band 2](https://web.archive.org/web/20250713024034/https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/2025-04/Davila-BauckhamExcerptGiants_0.pdf), 2025. Bařaqel ist dort der Vater von Mahaway, unter seinem aramäischen und unter seinem persischen Namen.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort בָּרָק, für den Blitz und die verwandten Wörter.
-- [*Bereshit Rabbah*, 23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2), die große Sammlung der alten Lehrer zur Genesis, für das Wortspiel mit Məḥūyāʾél.
+- [*Bereshit Rabbah*, 23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2), die große Sammlung der alten Lehrer zur Genesis, für das Wortspiel mit MəḥūyāʾÉl.
 
 ## Source
 
@@ -50,3 +50,5 @@ Was er ist: einer der **ʿīřīn**. Und die, die von ihnen geboren wurden: die 
 Langue : araméen
 
 Der Name ist aramäisch. Man liest ihn auf den Fragmenten von Qumran, ohne Vokale (4Q203 und die Liste der Anführer im aramäischen Henochbuch). Er kommt in keinem Buch des hebräischen Textes vor: Er hat also keine Nummer.
+
+Nature : messager

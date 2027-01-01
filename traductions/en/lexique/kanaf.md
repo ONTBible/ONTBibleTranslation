@@ -24,13 +24,13 @@ The beings from above have wings too, and the number changes from one vision to 
 
 - The **kəřuvīm** of the ark of **YHWH** spread theirs and cover the lid (Exodus 25:20).
 - The *səřāfīm* have six: two to hide their face, two to hide their feet, two to fly (Isaiah 6:2).
-- The living beings that [[Yeḥezqeʾl|Yəḥèzqéʾl]] sees have four (Ezekiel 1:6).
+- The living beings that [[Yeḥezqeʾl|YəḥèzqÉʾl]] sees have four (Ezekiel 1:6).
 
 ## The edge you hold, the edge you cut
 
 The edge of a cloak speaks for the one who wears it. Follow this thread through the story of the first kings.
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] grabs the *kānāf* of [[Shemuʾel|Shəmūʾél]]'s cloak, and it tears. “**YHWH** *has torn the kingship of [[Yisraʾel|Yisřāʾél]] from you today*” (1 Samuel 15:27-28). Later, in a cave, [[Dawid|Dāwid]] silently cuts off the *kānāf* of [[Shaʾul-fils-de-Qish|Shāʾūl]]'s cloak, then holds it up from a distance: I could have killed you (1 Samuel 24:5 (24:4) and 24:12 (24:11)).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] grabs the *kānāf* of [[Shemuʾel|ShəmūʾÉl]]'s cloak, and it tears. “**YHWH** *has torn the kingship of [[Yisraʾel|YisřāʾÉl]] from you today*” (1 Samuel 15:27-28). Later, in a cave, [[Dawid|Dāwid]] silently cuts off the *kānāf* of [[Shaʾul-fils-de-Qish|Shāʾūl]]'s cloak, then holds it up from a distance: I could have killed you (1 Samuel 24:5 (24:4) and 24:12 (24:11)).
 
 And one day ten men, out of all languages, will take hold of the *kānāf* of a man of [[Yehudah|Yəhūdāh]]: “*we will go with you*” (Zechariah 8:23).
 
@@ -44,7 +44,7 @@ Wing, hem, corner: each time, ==what stretches to the edge==.
 
 ## See also
 
-*ʿōf*, what flies. **kəřūv**, the guardian with outspread wings. **bəřīth**, the commitment that goes with the gesture of the cloak in [[Yeḥezqeʾl|Yəḥèzqéʾl]].
+*ʿōf*, what flies. **kəřūv**, the guardian with outspread wings. **bəřīth**, the commitment that goes with the gesture of the cloak in [[Yeḥezqeʾl|YəḥèzqÉʾl]].
 
 ## How we know this
 

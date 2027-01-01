@@ -1,4 +1,4 @@
-# Yədāyāh, fils de Ḥăřūmaf
+# YədāYāh, fils de Ḥăřūmaf
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Yədāyāh* / יְדָיָה). Le nom veut peut-être dire « Yāh est loué ». Yāh est une forme courte de **YHWH**.
+(*YədāYāh* / יְדָיָה). Le nom veut peut-être dire « Yāh est loué ». Yāh est une forme courte de **YHWH**.
 
 ## Le mur devant sa porte
 
-Yədāyāh répare la muraille « *en face de sa maison* » (*Néhémie* 3:10). Il est le premier du chantier dont on dit cela. D'autres feront de même plus loin, du côté de l'orient (*Néhémie* 3:23 et 3:28-30). Celui qui bâtit devant chez lui protège d'abord les siens : si l'ennemi passe par là, il entre dans sa maison. Yədāyāh travaille entre [[Refayah-fils-de-Ḥur|Řəfāyāh]], un chef de la ville, et [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]].
+YədāYāh répare la muraille « *en face de sa maison* » (*Néhémie* 3:10). Il est le premier du chantier dont on dit cela. D'autres feront de même plus loin, du côté de l'orient (*Néhémie* 3:23 et 3:28-30). Celui qui bâtit devant chez lui protège d'abord les siens : si l'ennemi passe par là, il entre dans sa maison. YədāYāh travaille entre [[Refayah-fils-de-Ḥur|ŘəfāYāh]], un chef de la ville, et [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]].
 
 ## Voir aussi
 
@@ -23,7 +23,7 @@ Sa maison : [[Ḥarumaf|Ḥăřūmaf]] son père.
 
 Une autre personne le porte.
 
-- [[Yedayah-fils-de-Shimri|Yədāyāh, fils de Shimřī]]
+- [[Yedayah-fils-de-Shimri|YədāYāh, fils de Shimřī]]
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Une autre personne le porte.
 — · יְדָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 3042 est le leur à toutes.
+
+Nature : personne

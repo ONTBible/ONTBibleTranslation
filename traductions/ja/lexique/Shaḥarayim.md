@@ -34,3 +34,5 @@ Shaḥăřayim（シャʿハ˘ライィㇺ）は[[Binyamin|Binyāmin]]（ビン�
 ## Source
 
 7842 · שַׁחֲרַיִם
+
+Nature : personne

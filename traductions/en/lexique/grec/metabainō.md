@@ -8,7 +8,7 @@
 
 ### Leaving here
 
-A whole town comes out to meet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], and “*they begged him to* metabē *from their territory*” (*Matthew* 8:34). The verb (*metabainō* / μεταβαίνω) joins *meta*, which here marks change, and the idea of walking: to leave one place for another. [[Mattityahu|Mattithyāhū]] uses it six times, half of the total.
+A whole town comes out to meet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], and “*they begged him to* metabē *from their territory*” (*Matthew* 8:34). The verb (*metabainō* / μεταβαίνω) joins *meta*, which here marks change, and the idea of walking: to leave one place for another. [[Mattityahu|MattithYāhū]] uses it six times, half of the total.
 
 Those who are sent out must not change roofs: “*Do not* metabainete *from house to house*” (*Luke* 10:7). Even a mountain can be given the order: “Metaba *from here to there, and it* metabēsetai” (*Matthew* 17:20).
 

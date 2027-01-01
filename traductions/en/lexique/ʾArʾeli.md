@@ -32,3 +32,5 @@ Brothers: [[Tsifyon|Tsifyōn]], [[Ḥaggi|Ḥaggī]], [[Shuni|Shūnī]], [[ʾEts
 ## Source
 
 692 · אַרְאֵלִי
+
+Nature : personne · peuple

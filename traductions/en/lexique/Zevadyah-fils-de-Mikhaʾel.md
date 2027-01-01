@@ -1,4 +1,4 @@
-# Zəvadyāh, son of Mīkhāʾél
+# ZəvadYāh, son of MīkhāʾÉl
 
 ## Pronunciation
 
@@ -10,27 +10,27 @@
 
 ## The **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה) means “Yāh has given a present”. Yāh is a short form of **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה) means “Yāh has given a present”. Yāh is a short form of **YHWH**.
 
 ## Eighty men on the road
 
-Zəvadyāh, son of [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], leads eighty men of the family of [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], from [[Bavel|Bāvèl]] to [[Yerushalayim|Yəřūshālayim]] (*Ezra* 8:8). The list counts only the men. But children also make the journey, with all the families' possessions (*Ezra* 8:21).
+ZəvadYāh, son of [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl]], leads eighty men of the family of [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh]], from [[Bavel|Bāvèl]] to [[Yerushalayim|Yəřūshālayim]] (*Ezra* 8:8). The list counts only the men. But children also make the journey, with all the families' possessions (*Ezra* 8:21).
 
 Before leaving, they camped for three days beside a river. Then they fasted to ask for a safe road.
 
 ## See also
 
-House: [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], the father.
+House: [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl]], the father.
 
 ## The same name
 
 Five other people bear it.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, son of ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, son of Bəřiʿāh]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, son of Yəřoḥām]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, son of ʿĂsāhʾél]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén of the family of ʾImméř]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, son of ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, son of Bəřiʿāh]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, son of Yəřoḥām]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, son of ʿĂsāhʾÉl]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén of the family of ʾImméř]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Five other people bear it.
 — · זְבַדְיָה
 
 Several people bear this name; the number 2069 belongs to all of them.
+
+Nature : personne

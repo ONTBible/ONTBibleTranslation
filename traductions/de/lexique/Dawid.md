@@ -17,11 +17,11 @@ Er ist ==der Einzige, der ihn trägt==. Der hebräische Text schreibt diesen Nam
 
 ## Der Hirte
 
-[[Shemuʾel|Shəmūʾél]] kommt mit einem Horn voll Öl nach [[Beit-Leḥem|Béth Lèḥèm]]. [[Yishai|Yishay]] lässt seine Söhne einen nach dem anderen vor ihn treten. Der erste ist groß, und [[Shemuʾel|Shəmūʾél]] glaubt, ihn gefunden zu haben. **YHWH** hält ihn auf: Schau nicht auf sein Aussehen und nicht auf die **gāvoah** seiner **qōmāh**, denn **hā-ʾĀdām** sieht, was vor den Augen ist, ==und **YHWH** sieht in den **lévāv**== (*1. Samuel* 16:7).
+[[Shemuʾel|ShəmūʾÉl]] kommt mit einem Horn voll Öl nach [[Beit-Leḥem|Béth Lèḥèm]]. [[Yishai|Yishay]] lässt seine Söhne einen nach dem anderen vor ihn treten. Der erste ist groß, und [[Shemuʾel|ShəmūʾÉl]] glaubt, ihn gefunden zu haben. **YHWH** hält ihn auf: Schau nicht auf sein Aussehen und nicht auf die **gāvoah** seiner **qōmāh**, denn **hā-ʾĀdām** sieht, was vor den Augen ist, ==und **YHWH** sieht in den **lévāv**== (*1. Samuel* 16:7).
 
 Sieben Söhne gehen vorbei, und keiner ist der richtige. „*Es bleibt noch der Kleine — er ist **řoʿèh** beim Kleinvieh*“ (16:11). Man wird sich nicht setzen, bevor er da ist.
 
-Man holt ihn vom Feld. [[Shemuʾel|Shəmūʾél]] gießt das Öl über ihn, ==mitten unter seinen Brüdern==, und die **řūaḥ** von **YHWH** kommt mit Macht über ihn, ==von diesem Tag an== (16:13). Niemand sagt etwas. Er geht zurück zu den Tieren.
+Man holt ihn vom Feld. [[Shemuʾel|ShəmūʾÉl]] gießt das Öl über ihn, ==mitten unter seinen Brüdern==, und die **řūaḥ** von **YHWH** kommt mit Macht über ihn, ==von diesem Tag an== (16:13). Niemand sagt etwas. Er geht zurück zu den Tieren.
 
 Der Hirte bleibt in seinen Handgriffen. Vor [[Golyat|Golyāth]] wählt er fünf glatte Steine aus dem Bach und legt sie ==in sein **kəlī** eines Hirten== (*1. Samuel* 17:40). Vor dem gequälten [[Shaʾul-fils-de-Qish|Shāʾūl]] nimmt er den *kinnōř* und spielt, und die Qual geht weg (16:23).
 
@@ -31,7 +31,7 @@ Der, über den das Öl gegossen wurde, heißt *māshīaḥ* (*māshīaḥ* / מ�
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] betritt eine Höhle und weiß nicht, dass Dāwid ganz hinten versteckt ist. Die Männer von Dāwid sagen zu ihm: Heute ist der Tag. Er schneidet nur den Zipfel des Mantels ab, und sofort ==schlägt ihn sein **lév**==. Er sagt seinen Männern, dass er die Hand nicht gegen seinen Herrn ausstrecken wird, ==weil er der *māshīaḥ* von **YHWH** ist== (*1. Samuel* 24:7 (24:6)).
 
-Er wird ==dreimal== gesalbt: von [[Shemuʾel|Shəmūʾél]] in [[Beit-Leḥem|Béth Lèḥèm]], von den Männern von [[Yehudah|Yəhūdāh]] in [[Ḥèvřōn]] (*2. Samuel* 2:4) und noch einmal in [[Ḥevron|Ḥèvřōn]] von den Ältesten von [[Yisraʾel|Yisřāʾél]] (5:3). Und das Wort, an das ihn die Stämme von [[Yisřāʾél]] an diesem Tag erinnern, greift seinen ersten Beruf auf: „*Du bist es, der mein Volk weiden wird*“ (5:2). Er ist dreißig Jahre alt. Er nimmt die Festung [[Tsiyyōn]] ein, die ==die Stadt von Dāwid== wird (5:7), und er regiert vierzig Jahre.
+Er wird ==dreimal== gesalbt: von [[Shemuʾel|ShəmūʾÉl]] in [[Beit-Leḥem|Béth Lèḥèm]], von den Männern von [[Yehudah|Yəhūdāh]] in [[Ḥèvřōn]] (*2. Samuel* 2:4) und noch einmal in [[Ḥevron|Ḥèvřōn]] von den Ältesten von [[Yisraʾel|YisřāʾÉl]] (5:3). Und das Wort, an das ihn die Stämme von [[YisřāʾÉl]] an diesem Tag erinnern, greift seinen ersten Beruf auf: „*Du bist es, der mein Volk weiden wird*“ (5:2). Er ist dreißig Jahre alt. Er nimmt die Festung [[Tsiyyōn]] ein, die ==die Stadt von Dāwid== wird (5:7), und er regiert vierzig Jahre.
 
 ## Das versprochene Haus
 
@@ -47,13 +47,13 @@ Dann dreht er den Satz um. Nicht Dāwid wird **YHWH** ein Haus machen: ==**YHWH*
 
 Der Hirte nimmt die **ʾishshāh** eines anderen, [[Bat-Shevaʿ|Bath-Shèvaʿ]], und lässt ihren Mann töten. [[Natan-le-naviʾ|Nāthān]] kommt und erzählt ihm ==eine Geschichte von Schafen==: Ein Armer hatte nur ein Lamm, es aß von seinem Brot und schlief an seiner Seite, und der Reiche hat es genommen (*2. Samuel* 12:3). Dāwid empört sich über den Reichen. [[Natan-le-naviʾ|Nāthān]] sagt zu ihm: „*Der **ʾīsh** bist du*“ (12:7).
 
-Er verteidigt sich nicht: *ḥātāʾthī la-YHWH* (*ḥātāʾthī la-YHWH* / חָטָאתִי לַיהוָה) — ==ich habe das Ziel verfehlt gegenüber **YHWH**==, das Verb **ḥātāʾ** (12:13). Der Rest des Buches ist die Geschichte seines Hauses, das zerreißt — [[ʾAvshālōm]], dann [[ʾĂdoniyyāh]]. Er stirbt alt und wird in der Stadt von Dāwid begraben (*1. Könige* 2:10). Sein Sohn [[Shelomoh|Shəlomoh]] wird das Haus bauen, das er nicht gebaut hat.
+Er verteidigt sich nicht: *ḥātāʾthī la-YHWH* (*ḥātāʾthī la-YHWH* / חָטָאתִי לַיהוָה) — ==ich habe das Ziel verfehlt gegenüber **YHWH**==, das Verb **ḥātāʾ** (12:13). Der Rest des Buches ist die Geschichte seines Hauses, das zerreißt — [[ʾAvshālōm]], dann [[ʾĂdoniYYāh]]. Er stirbt alt und wird in der Stadt von Dāwid begraben (*1. Könige* 2:10). Sein Sohn [[Shelomoh|Shəlomoh]] wird das Haus bauen, das er nicht gebaut hat.
 
 ## Was die nəvīʾīm daraus machen
 
-Die **nəvīʾīm** schreiben nach ihm, und sie behalten seinen Namen, um zu sagen, was kommt. „*Ich werde die Hütte von Dāwid wieder aufrichten, die gefallen ist*“ (*Amos* 9:11). Und [[Yeḥezqeʾl|Yəḥèzqéʾl]], fast vier Jahrhunderte nach seinem Tod: „*Ich werde über sie einen einzigen **řoʿèh** aufstehen lassen, meinen Knecht Dāwid; er ist es, der sie weiden wird*“ (*Ezechiel* 34:23). Der Text sagt nicht, ob der Mann selbst zurückkommt oder ein Sohn seines Hauses, der seinen Namen trägt. Er sagt: ==ein Hirte==.
+Die **nəvīʾīm** schreiben nach ihm, und sie behalten seinen Namen, um zu sagen, was kommt. „*Ich werde die Hütte von Dāwid wieder aufrichten, die gefallen ist*“ (*Amos* 9:11). Und [[Yeḥezqeʾl|YəḥèzqÉʾl]], fast vier Jahrhunderte nach seinem Tod: „*Ich werde über sie einen einzigen **řoʿèh** aufstehen lassen, meinen Knecht Dāwid; er ist es, der sie weiden wird*“ (*Ezechiel* 34:23). Der Text sagt nicht, ob der Mann selbst zurückkommt oder ein Sohn seines Hauses, der seinen Namen trägt. Er sagt: ==ein Hirte==.
 
-Dreiundsiebzig Psalmen tragen *lə-Dāwid* in der Überschrift. Die Präposition kann bedeuten: ==von Dāwid, für Dāwid, in der Art von Dāwid== — die Überschrift entscheidet es nicht. Seine letzten Worte nennen ihn selbst: der **gèvèř**, den man hoch aufgerichtet hat, ==der *māshīaḥ* des **ʾĔlohīm** von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]==, dann *nəʿīm zəmiřōth [[Yisraʾel|Yisřāʾél]]* (*2. Samuel* 23:1). Diese letzten Worte übersetzt man mit ==der liebliche Sänger von [[Yisraʾel|Yisřāʾél]]== oder mit ==der, den die Lieder von [[Yisraʾel|Yisřāʾél]] lieben==: Das Hebräische trägt beides.
+Dreiundsiebzig Psalmen tragen *lə-Dāwid* in der Überschrift. Die Präposition kann bedeuten: ==von Dāwid, für Dāwid, in der Art von Dāwid== — die Überschrift entscheidet es nicht. Seine letzten Worte nennen ihn selbst: der **gèvèř**, den man hoch aufgerichtet hat, ==der *māshīaḥ* des **ʾĔlohīm** von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]==, dann *nəʿīm zəmiřōth [[Yisraʾel|YisřāʾÉl]]* (*2. Samuel* 23:1). Diese letzten Worte übersetzt man mit ==der liebliche Sänger von [[Yisraʾel|YisřāʾÉl]]== oder mit ==der, den die Lieder von [[Yisraʾel|YisřāʾÉl]] lieben==: Das Hebräische trägt beides.
 
 ## In den Bəsōřōth
 
@@ -77,9 +77,9 @@ Das Neue Testament nennt ihn (*Dauid* / Δαυίδ). Wo (*Dāwid* / דָּוִד
 
 ## Siehe auch
 
-Das Haus: [[Yishai|Yishay]], der Vater, [[ʿŌvéd]] und [[Rut|Řūth]] vor ihm, [[Mīkhal]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], [[ʾAvshālōm]], [[ʾĂdoniyyāh]], [[Shelomoh|Shəlomoh]].
+Das Haus: [[Yishai|Yishay]], der Vater, [[ʿŌvéd]] und [[Rut|Řūth]] vor ihm, [[Mīkhal]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], [[ʾAvshālōm]], [[ʾĂdoniYYāh]], [[Shelomoh|Shəlomoh]].
 
-Um ihn herum: [[Shemuʾel|Shəmūʾél]], der ihn salbt, [[Shaʾul-fils-de-Qish|Shāʾūl]], der ihn verfolgt, [[Yehonatan|Yəhōnāthān]], der ihn liebt, [[Golyat|Golyāth]], [[Yōʾāv]], [[Natan-le-naviʾ|Nāthān]].
+Um ihn herum: [[Shemuʾel|ShəmūʾÉl]], der ihn salbt, [[Shaʾul-fils-de-Qish|Shāʾūl]], der ihn verfolgt, [[Yehonatan|Yəhōnāthān]], der ihn liebt, [[Golyat|Golyāth]], [[Yōʾāv]], [[Natan-le-naviʾ|Nāthān]].
 
 Die Orte: [[Beit-Leḥem|Béth Lèḥèm]], [[Ḥèvřōn]], [[Tsiyyōn]], [[Yerushalayim|Yəřūshālayim]].
 
@@ -96,3 +96,5 @@ Was er ist: **řoʿèh**, **mèlèkh**. Die mit ihm singen: [[ʾAsaf-fils-de-Ber
 
 1732 · דָּוִד
 G1138 · Δαυίδ
+
+Nature : personne

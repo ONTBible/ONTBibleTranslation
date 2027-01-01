@@ -13,7 +13,7 @@ Die Hand fährt über eine Fläche und verstreicht etwas darauf: Duftöl auf der
 
 Die hebräische Bibel hat dem Wort ein anderes Gewicht gegeben. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 35 von 40 Stellen (*māshaḥ* / מָשַׁח | *khriō* / χρίω) wieder, „salben“. Man gießt das Öl auf einen **mèlèkh**, einen **kohén** oder einen **nāvīʾ**, um ihn in sein Amt einzusetzen. Von hier kommt *Khristos*, „der Gesalbte“.
 
-In [[Natsrat|Nātsəřath]] liest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus der Schriftrolle von [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Die* **Řūaḥ** *von* **YHWH** *ist auf mir, denn er hat mich* ekhrisen“ (*Lukas* 4:18). Von Öl ist nicht die Rede. [[Kefaʾ|Kéfāʾ]] sagt es anders: **ʾĔlohīm** hat ihn gesalbt „*mit* **Řūaḥ ha-Qodèsh** *und mit Kraft*“ (*Apostelgeschichte* 10:38).
+In [[Natsrat|Nātsəřath]] liest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus der Schriftrolle von [[Yeshaʿyahu|YəshaʿYāhū]]: „*Die* **Řūaḥ** *von* **YHWH** *ist auf mir, denn er hat mich* ekhrisen“ (*Lukas* 4:18). Von Öl ist nicht die Rede. [[Kefaʾ|Kéfāʾ]] sagt es anders: **ʾĔlohīm** hat ihn gesalbt „*mit* **Řūaḥ ha-Qodèsh** *und mit Kraft*“ (*Apostelgeschichte* 10:38).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] dehnt die Geste auf andere aus: **ʾĔlohīm** „*festigt uns zusammen mit euch im Gesalbten und hat uns* khrisas“ (*2. Korinther* 1:21).
 

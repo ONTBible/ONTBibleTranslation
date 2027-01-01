@@ -14,7 +14,7 @@
 
 ## Ziegel für den Pařʿoh
 
-Die Söhne von [[Yisraʾel|Yisřāʾél]] sind in [[Mitsrayim|Mitsřayim]] zahlreich geworden, und der [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] macht sich Sorgen. Er setzt Aufseher über die Fronarbeit ein, um sie unter den Lasten zu erdrücken. Das Volk arbeitet: „*Und es baute Vorratsstädte für [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]], [[Pitom|Pithom]] und Řaʿamsés*“ (*Exodus* 1:11).
+Die Söhne von [[Yisraʾel|YisřāʾÉl]] sind in [[Mitsrayim|Mitsřayim]] zahlreich geworden, und der [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] macht sich Sorgen. Er setzt Aufseher über die Fronarbeit ein, um sie unter den Lasten zu erdrücken. Das Volk arbeitet: „*Und es baute Vorratsstädte für [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]], [[Pitom|Pithom]] und Řaʿamsés*“ (*Exodus* 1:11).
 
 In einer Vorratsstadt lagert man das Korn und die Vorräte.
 
@@ -39,3 +39,5 @@ Der sie bauen lässt: [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]. Der
 ## Source
 
 7486 · רַעַמְסֵס
+
+Nature : lieu

@@ -19,7 +19,7 @@ Primero, un rechazo. [[Shaʾul-de-Tarsos|Shāʾūl]] acaba de decir que los que 
 
 «*De esa clase*» deja sitio a otra. De los 11 usos, 6 están en la segunda carta a los Corintios. [[Shaʾul-de-Tarsos|Shāʾūl]] habla allí de la suya: «*Porque nuestra* kaukhēsis *es esta: el testimonio de nuestra conciencia*» (*2 Corintios* 1:12).
 
-Le viene también de la gente. Les pregunta a los tesalonicenses: «*¿Quién es, en efecto, nuestra esperanza, o nuestra alegría, o nuestra corona de* kaukhēseōs? *¿No lo son también ustedes* […]?» (*1 Tesalonicenses* 2:19). [[Yeḥezqeʾl|Yəḥèzqéʾl]] ya hablaba de una corona de esplendor puesta en una cabeza (*Ezequiel* 16:12), y la Septuaginta, la traducción griega de la Biblia hebrea, pone ahí esta misma palabra.
+Le viene también de la gente. Les pregunta a los tesalonicenses: «*¿Quién es, en efecto, nuestra esperanza, o nuestra alegría, o nuestra corona de* kaukhēseōs? *¿No lo son también ustedes* […]?» (*1 Tesalonicenses* 2:19). [[Yeḥezqeʾl|YəḥèzqÉʾl]] ya hablaba de una corona de esplendor puesta en una cabeza (*Ezequiel* 16:12), y la Septuaginta, la traducción griega de la Biblia hebrea, pone ahí esta misma palabra.
 
 ## Cómo lo sabemos
 

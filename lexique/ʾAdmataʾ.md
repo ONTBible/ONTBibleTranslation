@@ -25,3 +25,5 @@ Voir le roi n'est pas permis à tout le monde. Plus loin, on apprend que quiconq
 ## Source
 
 133 · אַדְמָתָא
+
+Nature : personne

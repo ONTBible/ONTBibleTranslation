@@ -1,4 +1,4 @@
-# Yismakhyāhū
+# YismakhYāhū
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Yismakhyāhū* / יִסְמַכְיָהוּ) significa «**YHWH** sostiene». Se oye ahí *sāmakh*, apoyar la mano, sostener.
+(*YismakhYāhū* / יִסְמַכְיָהוּ) significa «**YHWH** sostiene». Se oye ahí *sāmakh*, apoyar la mano, sostener.
 
 ## Un nombre único
 
-En la lista de los diez vigilantes del Templo, casi todos los nombres son corrientes. Yismakhyāhū es el único de la Biblia que lleva el suyo. Es el octavo, entre [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél]] y [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] (*2 Crónicas* 31:13). Bajo [[Ḥizqiyyahu|Ḥizqiyyāhū]], estos hombres velan por los víveres que el pueblo ha dado para los que sirven en el Templo.
+En la lista de los diez vigilantes del Templo, casi todos los nombres son corrientes. YismakhYāhū es el único de la Biblia que lleva el suyo. Es el octavo, entre [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl]] y [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] (*2 Crónicas* 31:13). Bajo [[Ḥizqiyyahu|ḤizqiYYāhū]], estos hombres velan por los víveres que el pueblo ha dado para los que sirven en el Templo.
 
 ## Cómo lo sabemos
 
@@ -24,3 +24,5 @@ En la lista de los diez vigilantes del Templo, casi todos los nombres son corrie
 ## Source
 
 3253 · יִסְמַכְיָהוּ
+
+Nature : personne

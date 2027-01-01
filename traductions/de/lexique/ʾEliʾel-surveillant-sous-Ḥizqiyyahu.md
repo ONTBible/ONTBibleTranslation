@@ -1,4 +1,4 @@
-# ʾĔlīʾél, Aufseher unter Ḥizqiyyāhū
+# ʾĔlīʾÉl, Aufseher unter ḤizqiYYāhū
 
 ## Aussprache
 
@@ -8,23 +8,23 @@
 
 ## Der **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל) bedeutet „**ʾÉl** ist Gott“ oder „mein Gott ist **ʾÉl**“.
+(*ʾĔlīʾÉl* / אֱלִיאֵל) bedeutet „**ʾÉl** ist Gott“ oder „mein Gott ist **ʾÉl**“.
 
 ## Was bewacht werden muss
 
-Die Gaben sind in den Räumen des Tempels in Sicherheit gebracht worden. Sie sollen die **kohănīm** und die [[Lewi|Ləwiyyim]] ernähren, die kein Gebiet bekommen haben wie die anderen Stämme. Man braucht also zuverlässige Männer, die sie hüten. ʾĔlīʾél ist der siebte der zehn, die man auswählt (*2. Chronik* 31:13). Sein direkter Vorgesetzter ist [[Konanyahu|Kōnanyāhū]]. Man kennt weder seinen Vater noch seine Familie.
+Die Gaben sind in den Räumen des Tempels in Sicherheit gebracht worden. Sie sollen die **kohănīm** und die [[Lewi|Ləwiyyim]] ernähren, die kein Gebiet bekommen haben wie die anderen Stämme. Man braucht also zuverlässige Männer, die sie hüten. ʾĔlīʾÉl ist der siebte der zehn, die man auswählt (*2. Chronik* 31:13). Sein direkter Vorgesetzter ist [[Konanyahu|KōnanYāhū]]. Man kennt weder seinen Vater noch seine Familie.
 
 ## Derselbe Name
 
 Sieben weitere Personen tragen ihn.
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél aus dem Stamm Mənashshèh]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél, Oberhaupt der Söhne von Ḥèvřōn]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, Sohn von Shimʿī]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, Sohn von Shāshāq]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél, gibbōř, zusammen mit ʿŌvéd genannt]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél, der Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél, das siebte der Oberhäupter von Gād]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾÉl aus dem Stamm Mənashshèh]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl, Oberhaupt der Söhne von Ḥèvřōn]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, Sohn von Shimʿī]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, Sohn von Shāshāq]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl, gibbōř, zusammen mit ʿŌvéd genannt]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl, der Maḥăwīm]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl, das siebte der Oberhäupter von Gād]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Sieben weitere Personen tragen ihn.
 — · אֱלִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 447 gehört ihnen allen.
+
+Nature : personne

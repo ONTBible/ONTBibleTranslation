@@ -1,4 +1,4 @@
-# Məshézavʾél, Oberhaupt des Volkes unter Nəḥèmyāh
+# MəshézavʾÉl, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -11,20 +11,20 @@
 
 ## Der **Shém**
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל) bedeutet „**ʾÉl** befreit“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*MəshézavʾÉl* / מְשֵׁיזַבְאֵל) bedeutet „**ʾÉl** befreit“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Dreimal auf wenigen Seiten
 
-Der Name ist nur im Buch *Nehemia* zu lesen. [[Meshezavʾel-grand-pere-de-Meshullam|Ein Məshézavʾél]] ist der Großvater eines Mannes, der an der Mauer baut (*Nehemia* 3:4). [[Meshezavʾel-pere-de-Petaḥyah|Ein anderer]] ist der Vater von [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], der sich beim **mèlèkh** von [[Paras|Pāřas]] um die Angelegenheiten des Volkes kümmert (*Nehemia* 11:24).
+Der Name ist nur im Buch *Nehemia* zu lesen. [[Meshezavʾel-grand-pere-de-Meshullam|Ein MəshézavʾÉl]] ist der Großvater eines Mannes, der an der Mauer baut (*Nehemia* 3:4). [[Meshezavʾel-pere-de-Petaḥyah|Ein anderer]] ist der Vater von [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]], der sich beim **mèlèkh** von [[Paras|Pāřas]] um die Angelegenheiten des Volkes kümmert (*Nehemia* 11:24).
 
-Dieser hier ist der vierundzwanzigste der Oberhäupter, die die Verpflichtung besiegeln, vor [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] (*Nehemia* 10:22 (10:21)). Er könnte der Vater von [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] sein. Der Text sagt es nicht.
+Dieser hier ist der vierundzwanzigste der Oberhäupter, die die Verpflichtung besiegeln, vor [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] (*Nehemia* 10:22 (10:21)). Er könnte der Vater von [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]] sein. Der Text sagt es nicht.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél, Großvater von Məshullām]]
-- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél, Vater von Pəthaḥyāh]]
+- [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl, Großvater von Məshullām]]
+- [[Meshezavʾel-pere-de-Petaḥyah|MəshézavʾÉl, Vater von PəthaḥYāh]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · מְשֵׁיזַבְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 4898 gehört ihnen allen.
+
+Nature : personne

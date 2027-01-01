@@ -43,3 +43,5 @@ Three other people bear it.
 — · נָדָב
 
 Several people bear this name; the number 5070 belongs to all of them.
+
+Nature : personne

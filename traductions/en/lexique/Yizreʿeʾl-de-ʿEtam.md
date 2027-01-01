@@ -1,4 +1,4 @@
-# Yizřəʿèʾl of ʿÉtām
+# YizřəʿÈʾl of ʿÉtām
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Yizřəʿèʾl* / יִזְרְעֶאל). The name means “**ʾÉl** sows”. **ʾÉl** is the name of God in the singular.
+(*YizřəʿÈʾl* / יִזְרְעֶאל). The name means “**ʾÉl** sows”. **ʾÉl** is the name of God in the singular.
 
 ## The name of a town and of two men
 
-Two towns are also called [[Yizreʿeʾl|Yizřəʿèʾl]]. One is in the north. The other is in the mountains of [[Yehudah|Yəhūdāh]] (*Joshua* 15:56), this man's tribe.
+Two towns are also called [[Yizreʿeʾl|YizřəʿÈʾl]]. One is in the north. The other is in the mountains of [[Yehudah|Yəhūdāh]] (*Joshua* 15:56), this man's tribe.
 
 He is the first of the three brothers linked to the town of [[ʿEtam|ʿÉtām]] (*1 Chronicles* 4:3). The other man of this name is [[Yizreʿeʾl-fils-de-Hosheaʿ|a son]] of the **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]]. **YHWH** himself chooses that name for the child (*Hosea* 1:4). Here, no one explains the choice.
 
@@ -23,13 +23,13 @@ He is the first of the three brothers linked to the town of [[ʿEtam|ʿÉtām]] 
 
 House: [[Ḥur-de-Yehudah|Ḥūř]], the father.
 
-Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] and [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] and [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl, son of Hōshéaʿ]]
+- [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl, son of Hōshéaʿ]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · יִזְרְעֶאל
 
 Several people bear this name; the number 3157 belongs to all of them.
+
+Nature : personne

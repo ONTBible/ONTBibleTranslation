@@ -20,7 +20,7 @@
 
 家人：父亲 [[Dawid|Dāwid]]（达¯威德）。
 
-兄弟姐妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（阿姆诺¯恩）、[[Kilʾav|Kilʾāv]]（基勒阿¯弗）、[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（阿˘多尼伊雅¯胡¯）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（舍法特雅¯°）、[[Yitreʿam|Yithřəʿām]]（易思叻亚¯姆）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（沙姆穆¯娅鄂）、[[Shovav-fils-de-Dawid|Shōvāv]]（硕¯瓦¯弗）、[[Natan-fils-de-Dawid|Nāthān]]（纳¯撒¯恩）、[[Shelomoh|Shəlomoh]]（舍罗摩°）、[[Yivḥar|Yivḥāř]]（易弗海¯尔）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（艾˘利¯舒¯娅鄂），还有其他人。
+兄弟姐妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（阿姆诺¯恩）、[[Kilʾav|Kilʾāv]]（基勒阿¯弗）、[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）、[[ʾAdoniyyah|ʾĂdoniYYāhū]]（阿˘多尼伊雅¯胡¯）、[[Shefatyah-fils-de-Dawid|ShəfatYāh]]（舍法特雅¯°）、[[Yitreʿam|Yithřəʿām]]（易思叻亚¯姆）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（沙姆穆¯娅鄂）、[[Shovav-fils-de-Dawid|Shōvāv]]（硕¯瓦¯弗）、[[Natan-fils-de-Dawid|Nāthān]]（纳¯撒¯恩）、[[Shelomoh|Shəlomoh]]（舍罗摩°）、[[Yivḥar|Yivḥāř]]（易弗海¯尔）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（艾˘利¯舒¯娅鄂），还有其他人。
 
 **ʾishshāh**（以什沙¯°）：[[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]]（阿˘维¯海易勒）。
 
@@ -34,8 +34,8 @@
 - [[Yerimot-fils-de-Belaʿ|Yəřīmōth（耶哩¯摩¯思），Bèlaʿ（别拉鄂）的儿子]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth（耶哩¯摩¯思），Hémān（亥玛¯恩）的儿子]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth（耶哩¯摩¯思），Mūshī（穆¯席¯）的儿子]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth（耶哩¯摩¯思），ʿAzřīʾél（亚兹哩¯埃勒）的儿子]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（耶哩¯摩¯思），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth（耶哩¯摩¯思），ʿAzřīʾÉl（亚兹哩¯埃勒）的儿子]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（耶哩¯摩¯思），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 
@@ -49,3 +49,5 @@
 — · יְרִימוֹת
 
 叫这个名字的不止一个人；编号 3406 是他们共用的。
+
+Nature : personne

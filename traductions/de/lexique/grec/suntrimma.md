@@ -14,7 +14,7 @@ Ein gebrochener Knochen, aufgeschürfte Haut: Der (*suntrimma* / σύντριμ�
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt es vor allem (*shèvèř* / שֶׁבֶר | *suntrimma* / σύντριμμα) wieder, den Bruch: an 10 von 16 verglichenen Stellen.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] reiht Worte der Schrift aneinander über Leute, deren Füße eilen, um Blut zu vergießen: „Suntrimma *und Elend auf ihren Wegen*“ (*Römer* 3:16). Der Satz stammt von [[Yeshaʿyahu|Yəshaʿyāhū]], und dort stellt das Hebräische Gewalt und Bruch nebeneinander (*Jesaja* 59:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] reiht Worte der Schrift aneinander über Leute, deren Füße eilen, um Blut zu vergießen: „Suntrimma *und Elend auf ihren Wegen*“ (*Römer* 3:16). Der Satz stammt von [[Yeshaʿyahu|YəshaʿYāhū]], und dort stellt das Hebräische Gewalt und Bruch nebeneinander (*Jesaja* 59:7).
 
 ## Woher wir das wissen
 

@@ -14,13 +14,13 @@
 
 ## Ein Wort, das auch die Schlange beschreibt
 
-An anderer Stelle beschreibt *bāřīaḥ* eine Schlange, die „*fliehende Schlange*“, die die Hand Gottes durchbohrt hat (*Ijob* 26:13). Warum gibt man einem Kind diesen Namen? Der Text erklärt es nicht. Bāřīaḥ ist der dritte genannte Sohn von [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], im Haus von [[Dawid|Dāwid]], mehrere Generationen nach der Rückkehr aus [[Bavel|Bāvèl]] (*1. Chronik* 3:22). Die Liste gibt ihm kein Kind: Sie geht mit seinem Bruder [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] weiter.
+An anderer Stelle beschreibt *bāřīaḥ* eine Schlange, die „*fliehende Schlange*“, die die Hand Gottes durchbohrt hat (*Ijob* 26:13). Warum gibt man einem Kind diesen Namen? Der Text erklärt es nicht. Bāřīaḥ ist der dritte genannte Sohn von [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], im Haus von [[Dawid|Dāwid]], mehrere Generationen nach der Rückkehr aus [[Bavel|Bāvèl]] (*1. Chronik* 3:22). Die Liste gibt ihm kein Kind: Sie geht mit seinem Bruder [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]] weiter.
 
 ## Siehe auch
 
-Das Haus: [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], der Vater.
+Das Haus: [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], der Vater.
 
-Die Brüder: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] und [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
+Die Brüder: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]] und [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Die Brüder: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shem
 ## Source
 
 1282 · בָּרִיחַ
+
+Nature : personne

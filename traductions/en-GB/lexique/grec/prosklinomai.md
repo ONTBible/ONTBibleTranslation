@@ -11,7 +11,7 @@
 
 You lean one thing against another, or you make the pan of a scale tip. When it is people, they lean towards someone and take his side: (*prosklinomai* / προσκλίνομαι).
 
-[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] advises caution to those who want to kill the **shəlīḥīm**. He reminds them of [[Teudas|Theudas]], who claimed to be somebody, “*to whom* proseklithē *a number of men, about four hundred*” (*Acts of the Apostles* 5:36). [[Teudas|Theudas]] was killed, and all who listened to him were scattered.
+[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] advises caution to those who want to kill the **shəlīḥīm**. He reminds them of [[Teudas|Theudas]], who claimed to be somebody, “*to whom* proseklithē *a number of men, about four hundred*” (*Acts of the Apostles* 5:36). [[Teudas|Theudas]] was killed, and all who listened to him were scattered.
 
 ## How we know this
 

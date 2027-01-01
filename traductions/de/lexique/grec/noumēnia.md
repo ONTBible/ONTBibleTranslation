@@ -10,7 +10,7 @@
 
 Der Mond war verschwunden, er kommt wieder: Das ist die (*noumēnia* / νουμηνία), von *neos*, „neu“, und *mēn*, „Monat“. ==Das Wort nennt den Neumond und den ersten Tag des Monats.== Wenn Kalender und Himmel nicht mehr zusammenpassten, sagten die Griechen genauer: „die *noumēnia* nach dem Mond“.
 
-In [[Yisraʾel|Yisřāʾél]] hatte dieser Tag seine Gaben und seine Trompeten (*Numeri* 10:10). Das Hebräische spricht dort vom Anfang der Monate; die Septuaginta, die griechische Übersetzung, setzt dafür *noumēnia*. [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt: „*Niemand soll über euch urteilen wegen Essen oder Trinken, wegen eines Festes, einer* noumēnia *oder der Schabbattage*“ (*Kolosser* 2:16).
+In [[Yisraʾel|YisřāʾÉl]] hatte dieser Tag seine Gaben und seine Trompeten (*Numeri* 10:10). Das Hebräische spricht dort vom Anfang der Monate; die Septuaginta, die griechische Übersetzung, setzt dafür *noumēnia*. [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt: „*Niemand soll über euch urteilen wegen Essen oder Trinken, wegen eines Festes, einer* noumēnia *oder der Schabbattage*“ (*Kolosser* 2:16).
 
 ## Woher wir das wissen
 

@@ -35,3 +35,5 @@
 ## Source
 
 G98 · Ἀδραμυττηνός
+
+Nature : lieu

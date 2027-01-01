@@ -36,3 +36,5 @@
 ## Source
 
 392 · אַכְזִיב
+
+Nature : lieu

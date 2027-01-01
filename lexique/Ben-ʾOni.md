@@ -21,7 +21,7 @@
 
 Le nom ne vit que ==le temps d'une phrase==.
 
-[[Řāḥél]] avait nommé son premier fils [[Yosef-fils-de-Yaʿaqov|Yōséf]], *qu'il ajoute* : « *que **YHWH** m'ajoute un autre fils* » (*Genèse* 30:24). Des années plus tard, sur la route d'Efrat, l'autre fils vient, et l'accouchement est dur. La sage-femme lui dit : « *ne crains pas, car celui-ci aussi est pour toi un fils* » — ==celui qu'elle avait demandé==.
+[[Řāḥél]] avait nommé son premier fils [[Yosef-fils-de-Yaʿaqov|Yōséf]], *qu'il ajoute* : « *que **YHWH** m'ajoute un autre fils* » (*Genèse* 30:24). Des années plus tard, sur la route d'Efrat, l'autre fils vient, et l'accouchement est dur. [[L-accoucheuse-de-Raḥel|La sage-femme]] lui dit : « *ne crains pas, car celui-ci aussi est pour toi un fils* » — ==celui qu'elle avait demandé==.
 
 Et le texte continue : « *comme sa **nèfèsh** sortait — car elle mourait — elle appela son **shém** Bèn-ʾŌnī ; et son père l'appela [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]* » (*Genèse* 35:18). C'est ==le dernier acte de [[Řāḥél]]== : nommer. Elle donne au fils un nom qui tient sa propre force, ou sa propre douleur, au moment où l'une et l'autre la quittent.
 
@@ -48,3 +48,5 @@ L'autre *ʾōnī* du corpus : [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], le pre
 ## Source
 
 1126 · בֶּן־אוֹנִי
+
+Nature : personne

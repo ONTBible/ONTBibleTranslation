@@ -15,7 +15,7 @@
 
 ## Le souvenir d'un massacre
 
-[[Hosheaʿ|Hōshéaʿ]] annonce la guerre à [[Yisraʾel|Yisřāʾél]]. Pour dire à quoi elle ressemblera, il cite un nom que tous ont en tête : « *comme [[Shalman-qui-detruit-Bet-ʾArveʾl|Shalman]] a détruit Béth ʾAřvéʾl, au jour de la guerre, quand la mère fut écrasée sur ses enfants* » (*Osée* 10:14).
+[[Hosheaʿ|Hōshéaʿ]] annonce la guerre à [[Yisraʾel|YisřāʾÉl]]. Pour dire à quoi elle ressemblera, il cite un nom que tous ont en tête : « *comme [[Shalman-qui-detruit-Bet-ʾArveʾl|Shalman]] a détruit Béth ʾAřvéʾl, au jour de la guerre, quand la mère fut écrasée sur ses enfants* » (*Osée* 10:14).
 
 ==Il n'explique rien, parce que ceux qui l'écoutent savent.== Nous, nous avons perdu l'histoire. On ne connaît ni l'année, ni le vainqueur avec certitude. [[Shalman-qui-detruit-Bet-ʾArveʾl|Shalman]] est peut-être le roi [[Shalmanʾeser|Shalmanʾèsèř]], sous un nom raccourci.
 
@@ -32,3 +32,5 @@ Deux lieux portent encore un nom proche, Irbid : l'un dans le [[Galil|Gālīl]],
 ## Source
 
 1009 · בֵּית אַרְבֵאל
+
+Nature : lieu

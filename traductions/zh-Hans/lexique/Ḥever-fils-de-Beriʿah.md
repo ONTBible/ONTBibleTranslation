@@ -14,7 +14,7 @@
 
 ## 同行人里的一个曾孙
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）动身去 [[Mitsrayim|Mitsřayim]]（米茨喇易姆），带着儿子和孙子。Ḥèvèř（鹤苇尔）还要再低一辈：他是 [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]（伯哩¯亚¯°）的儿子，[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]（伯哩¯亚¯°）是 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）的儿子。这一辈的人，名单只写了四个：他，他的兄弟 [[Malkiʾel|Malkīʾél]]（玛勒基¯埃勒），还有 [[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨）的两个儿子（*创世记* 46:12 和 46:17）。
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）动身去 [[Mitsrayim|Mitsřayim]]（米茨喇易姆），带着儿子和孙子。Ḥèvèř（鹤苇尔）还要再低一辈：他是 [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]（伯哩¯亚¯°）的儿子，[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]（伯哩¯亚¯°）是 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）的儿子。这一辈的人，名单只写了四个：他，他的兄弟 [[Malkiʾel|MalkīʾÉl]]（玛勒基¯埃勒），还有 [[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨）的两个儿子（*创世记* 46:12 和 46:17）。
 
 ## 他的家
 
@@ -26,7 +26,7 @@
 
 家人：父亲 [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]（伯哩¯亚¯°）。
 
-兄弟：[[Malkiʾel|Malkīʾél]]（玛勒基¯埃勒）。
+兄弟：[[Malkiʾel|MalkīʾÉl]]（玛勒基¯埃勒）。
 
 儿女：[[Yaflet|Yaflét]]（雅夫莱特）、[[Shomer-fils-de-Ḥever|Shōméř]]（硕¯梅尔）、[[Ḥotam-fils-de-Ḥever|Ḥōthām]]（豁¯撒¯姆）和 [[Shuʿaʾ-fille-de-Ḥever|Shūʿāʾ]]（舒¯亚¯′）。
 
@@ -50,3 +50,5 @@
 — · חֶבֶר
 
 叫这个名字的不止一个人；编号 2268 是他们共用的。
+
+Nature : personne

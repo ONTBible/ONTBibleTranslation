@@ -24,3 +24,5 @@ Why call a child “bought”? The Bible does not say, and it mentions this man 
 ## Source
 
 2081 · זְבִינָא
+
+Nature : personne

@@ -31,3 +31,5 @@
 ## Source
 
 6889 · צֶרֶת
+
+Nature : personne

@@ -14,15 +14,15 @@
 
 ## Scribe du roi
 
-ʾĔlīḥořèf et son frère [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]] sont les deux scribes de [[Shelomoh|Shəlomoh]] (*1 Rois* 4:3). [[Dawid|Dāwid]] n'en avait qu'un. Le royaume avait grandi, et il y avait sans doute plus à écrire.
+ʾĔlīḥořèf et son frère [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh]] sont les deux scribes de [[Shelomoh|Shəlomoh]] (*1 Rois* 4:3). [[Dawid|Dāwid]] n'en avait qu'un. Le royaume avait grandi, et il y avait sans doute plus à écrire.
 
-Ils sont « *fils de [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]* ». C'est probablement un autre nom de [[Serayah-le-secretaire-de-Dawid|Səřāyāh]], le scribe de [[Dawid|Dāwid]]. Le verset nomme à côté d'eux [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], chargé de garder le souvenir des affaires du roi. Lui servait déjà sous [[Dawid|Dāwid]].
+Ils sont « *fils de [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]* ». C'est probablement un autre nom de [[Serayah-le-secretaire-de-Dawid|SəřāYāh]], le scribe de [[Dawid|Dāwid]]. Le verset nomme à côté d'eux [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], chargé de garder le souvenir des affaires du roi. Lui servait déjà sous [[Dawid|Dāwid]].
 
 ## Voir aussi
 
-Sa maison : [[Serayah-le-secretaire-de-Dawid|Səřāyāh]] son père.
+Sa maison : [[Serayah-le-secretaire-de-Dawid|SəřāYāh]] son père.
 
-Son frère : [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]].
+Son frère : [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh]].
 
 ## D'où nous le savons
 
@@ -32,3 +32,5 @@ Son frère : [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]].
 ## Source
 
 456 · אֱלִיחֹרֶף
+
+Nature : personne

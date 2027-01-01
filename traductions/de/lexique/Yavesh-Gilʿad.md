@@ -16,7 +16,7 @@
 
 ## Die Stadt, die fehlte
 
-Die Stämme von [[Yisraʾel|Yisřāʾél]] haben gegen einen der Ihren Krieg geführt, gegen [[Binyamin|Binyāmin]], und ihn fast vernichtet. Aus [[Yavesh|Yāvésh]] ist niemand gekommen, um sich ihnen anzuschließen. Zur Strafe schickt man zwölftausend Männer, die seine Bewohner töten sollen. Vierhundert junge Mädchen werden verschont. Man gibt sie den Männern von [[Binyamin|Binyāmin]], die übrig sind (*Richter* 21:8-14).
+Die Stämme von [[Yisraʾel|YisřāʾÉl]] haben gegen einen der Ihren Krieg geführt, gegen [[Binyamin|Binyāmin]], und ihn fast vernichtet. Aus [[Yavesh|Yāvésh]] ist niemand gekommen, um sich ihnen anzuschließen. Zur Strafe schickt man zwölftausend Männer, die seine Bewohner töten sollen. Vierhundert junge Mädchen werden verschont. Man gibt sie den Männern von [[Binyamin|Binyāmin]], die übrig sind (*Richter* 21:8-14).
 
 ## Das rechte Auge
 
@@ -51,3 +51,5 @@ Ein Mann namens [[Yavesh|Yāvésh]], der Vater von [[Shallum-fils-de-Yavesh|Shal
 ## Source
 
 3003 · יָבֵשׁ גִּלְעָד
+
+Nature : lieu

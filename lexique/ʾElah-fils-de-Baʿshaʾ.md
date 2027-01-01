@@ -13,7 +13,7 @@
 
 ## Deux ans à Tiřtsāh
 
-[[Baʿshaʾ|Baʿshāʾ]] meurt, et on l'enterre à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], la ville d'où il gouvernait. Son fils ʾÉlāh devient **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*1 Rois* 16:6). Il règne deux ans, et le récit ne garde qu'une seule de ses journées : la dernière.
+[[Baʿshaʾ|Baʿshāʾ]] meurt, et on l'enterre à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], la ville d'où il gouvernait. Son fils ʾÉlāh devient **mèlèkh** de [[Yisraʾel|YisřāʾÉl]] (*1 Rois* 16:6). Il règne deux ans, et le récit ne garde qu'une seule de ses journées : la dernière.
 
 ## Ivre chez l'intendant
 
@@ -23,7 +23,7 @@ L'armée est loin : elle assiège [[Gibbeton|Gibbəthōn]], une ville des [[Peli
 
 ## Le même scénario
 
-Vingt-quatre ans plus tôt, son père avait fait pareil. Il avait tué son **mèlèkh**, au bout de deux ans de règne, pendant un siège de la même ville. Le récit range d'ailleurs le père et le fils dans la même phrase : tous deux ont fait dévier [[Yisraʾel|Yisřāʾél]] (*1 Rois* 16:13).
+Vingt-quatre ans plus tôt, son père avait fait pareil. Il avait tué son **mèlèkh**, au bout de deux ans de règne, pendant un siège de la même ville. Le récit range d'ailleurs le père et le fils dans la même phrase : tous deux ont fait dévier [[Yisraʾel|YisřāʾÉl]] (*1 Rois* 16:13).
 
 ## Voir aussi
 
@@ -49,3 +49,5 @@ Quatre autres personnes le portent.
 — · אֵלָה
 
 Plusieurs personnes portent ce nom ; le numéro 425 est le leur à toutes.
+
+Nature : personne

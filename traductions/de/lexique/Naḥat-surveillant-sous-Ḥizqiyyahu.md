@@ -1,4 +1,4 @@
-# Naḥath, Aufseher unter Ḥizqiyyāhū
+# Naḥath, Aufseher unter ḤizqiYYāhū
 
 ## Aussprache
 
@@ -13,13 +13,13 @@
 
 ## Der dritte Aufseher
 
-Naḥath steht zwischen [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū]] und [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]] in der Liste der zehn Männer, die über die Vorratskammern des Tempels wachen (*2. Chronik* 31:13). Ein anderer [[Naḥat-fils-de-Reʿuʾel|Naḥath]] der Bibel ist nicht aus [[Yisraʾel|Yisřāʾél]]: Er ist ein Enkel von [[ʿEsaw|ʿÉsāw]] (*Genesis* 36:13). Dieser hier dient unter [[Ḥizqiyyahu|Ḥizqiyyāhū]], in einem Tempel, der gerade wieder geöffnet wurde. Man kennt seine Familie nicht.
+Naḥath steht zwischen [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazYāhū]] und [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾÉl]] in der Liste der zehn Männer, die über die Vorratskammern des Tempels wachen (*2. Chronik* 31:13). Ein anderer [[Naḥat-fils-de-Reʿuʾel|Naḥath]] der Bibel ist nicht aus [[Yisraʾel|YisřāʾÉl]]: Er ist ein Enkel von [[ʿEsaw|ʿÉsāw]] (*Genesis* 36:13). Dieser hier dient unter [[Ḥizqiyyahu|ḤizqiYYāhū]], in einem Tempel, der gerade wieder geöffnet wurde. Man kennt seine Familie nicht.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Naḥat-fils-de-Reʿuʾel|Naḥath, Sohn von Řəʿūʾél]]
+- [[Naḥat-fils-de-Reʿuʾel|Naḥath, Sohn von ŘəʿūʾÉl]]
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Eine weitere Person trägt ihn.
 — · נַחַת
 
 Mehrere Personen tragen diesen Namen; die Nummer 5184 gehört ihnen allen.
+
+Nature : personne

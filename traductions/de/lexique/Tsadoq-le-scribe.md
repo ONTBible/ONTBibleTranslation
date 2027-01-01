@@ -13,7 +13,7 @@
 
 ## Der zählen und schreiben kann
 
-In die Vorratskammern des Hauses Gottes kommen Weizen, neuer Wein und Öl. Man muss sie einräumen und dann jedem seinen Anteil geben. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] stellt drei Männer an die Spitze dieser Arbeit: einen **kohén**, einen Schreiber und einen Mann aus [[Lewi|Léwī]] (*Nehemia* 13:13).
+In die Vorratskammern des Hauses Gottes kommen Weizen, neuer Wein und Öl. Man muss sie einräumen und dann jedem seinen Anteil geben. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] stellt drei Männer an die Spitze dieser Arbeit: einen **kohén**, einen Schreiber und einen Mann aus [[Lewi|Léwī]] (*Nehemia* 13:13).
 
 Tsādōq ist der Schreiber, der Mann der Schrift. Der Vers beschreibt seine Aufgabe nicht näher. Er sagt nur, dass alle diese Hüter als vertrauenswürdig galten. Mehrere andere Tsādōq leben zur selben Zeit. Nichts sagt, ob er einer von ihnen ist.
 
@@ -21,7 +21,7 @@ Tsādōq ist der Schreiber, der Mann der Schrift. Der Vers beschreibt seine Aufg
 
 Sieben weitere Personen tragen ihn.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, Sohn von Azōr]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, Sohn von Baʿănāʾ]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, Sohn von ʾImméř]]
@@ -40,3 +40,5 @@ Sieben weitere Personen tragen ihn.
 — · צָדוֹק
 
 Mehrere Personen tragen diesen Namen; die Nummer 6659 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Mattān, father of Shəfatyāh
+# Mattān, father of ShəfatYāh
 
 ## Pronunciation
 
@@ -13,13 +13,13 @@
 
 ## One father among four
 
-Four men ask for the death of [[Yirmeyahu|Yiřməyāhū]], and each is named with his father. The first is [[Shefatyah-fils-de-Mattan|Shəfatyāh]], “*son of Mattān*” (*Jeremiah* 38:1). We know nothing else about the father.
+Four men ask for the death of [[Yirmeyahu|YiřməYāhū]], and each is named with his father. The first is [[Shefatyah-fils-de-Mattan|ShəfatYāh]], “*son of Mattān*” (*Jeremiah* 38:1). We know nothing else about the father.
 
 Much earlier, another [[Mattan-kohen-du-Baʿal|Mattān]] was **kohén** of [[Baʿal]] in [[Yerushalayim|Yəřūshālayim]]; he had been killed in front of his altars (*2 Kings* 11:18).
 
 ## See also
 
-Son: [[Shefatyah-fils-de-Mattan|Shəfatyāh]].
+Son: [[Shefatyah-fils-de-Mattan|ShəfatYāh]].
 
 ## The same name
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · מַתָּן
 
 Several people bear this name; the number 4977 belongs to all of them.
+
+Nature : personne

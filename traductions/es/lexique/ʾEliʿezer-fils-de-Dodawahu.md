@@ -14,9 +14,9 @@
 
 ## Los barcos rotos
 
-[[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]], se asocia con [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Mandan construir barcos en el puerto de [[ʿEtsyon-Gever|ʿÈtsyōn Gāvèř]], para ir hasta [[Tarshish|Tařshīsh]], muy lejos por el mar.
+[[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]], se asocia con [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāhū]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]]. Mandan construir barcos en el puerto de [[ʿEtsyon-Gever|ʿÈtsyōn Gāvèř]], para ir hasta [[Tarshish|Tařshīsh]], muy lejos por el mar.
 
-ʾĔlīʿèzèř viene de la ciudad de [[Mareshah-ville-de-Yehudah|Māřéshāh]]. Le lleva a [[Yehoshafat|Yəhōshāfāt]] una palabra de reproche: «*Porque te uniste con ʾĂḥazyāhū, **YHWH** ha roto lo que hiciste*» (*2 Crónicas* 20:37). ==Los barcos se rompen, y ninguno sale hacia [[Tarshish|Tařshīsh]].== El libro no vuelve a hablar de ʾĔlīʿèzèř.
+ʾĔlīʿèzèř viene de la ciudad de [[Mareshah-ville-de-Yehudah|Māřéshāh]]. Le lleva a [[Yehoshafat|Yəhōshāfāt]] una palabra de reproche: «*Porque te uniste con ʾĂḥazYāhū, **YHWH** ha roto lo que hiciste*» (*2 Crónicas* 20:37). ==Los barcos se rompen, y ninguno sale hacia [[Tarshish|Tařshīsh]].== El libro no vuelve a hablar de ʾĔlīʿèzèř.
 
 ## Ver también
 
@@ -48,3 +48,5 @@ Otras diez personas lo llevan.
 — · אֱלִיעֶזֶר
 
 Varias personas llevan este nombre; el número 461 es el de todas ellas.
+
+Nature : personne

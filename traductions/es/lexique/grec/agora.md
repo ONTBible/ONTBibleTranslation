@@ -17,7 +17,7 @@ En Athēnai, [[Shaʾul-de-Tarsos|Shāʾūl]] conversa cada día «*en la* agora 
 
 ### Las plazas de los pueblos
 
-En *Mařqūs* y *Mattithyāhū*, la *agora* se vuelve una escena de pueblo. Unos niños están sentados allí y les gritan a los otros que tocaron la flauta y nadie bailó, *Mateo* 11:16-17. Unos obreros esperan allí, sin nada que hacer, a que los contraten, *Mateo* 20:3. A los escribas les gusta que allí los saluden, *Marcos* 12:38. Y los que vuelven de ella no comen sin haberse lavado, *Marcos* 7:4 — la *agora* es el lugar donde todo el mundo se mezcla.
+En *Mařqūs* y *MattithYāhū*, la *agora* se vuelve una escena de pueblo. Unos niños están sentados allí y les gritan a los otros que tocaron la flauta y nadie bailó, *Mateo* 11:16-17. Unos obreros esperan allí, sin nada que hacer, a que los contraten, *Mateo* 20:3. A los escribas les gusta que allí los saluden, *Marcos* 12:38. Y los que vuelven de ella no comen sin haberse lavado, *Marcos* 7:4 — la *agora* es el lugar donde todo el mundo se mezcla.
 
 ### Lo que el hebreo tenía en su lugar
 

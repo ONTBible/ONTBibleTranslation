@@ -1,4 +1,4 @@
-# Yəḥèzqéʾl, kohén du vingtième tour
+# YəḥèzqÉʾl, kohén du vingtième tour
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 ## Le **Shém**
 
-(*Yəḥèzqéʾl* / יְחֶזְקֵאל) veut dire « Dieu fortifie », il rend fort.
+(*YəḥèzqÉʾl* / יְחֶזְקֵאל) veut dire « Dieu fortifie », il rend fort.
 
 ## Le nom d'un nāvīʾ
 
-Ce **kohén** porte le même nom que [[Yeḥezqeʾl|Yəḥèzqéʾl]], le **nāvīʾ**, celui qui porte la parole de **YHWH** aux exilés de [[Bavel|Bāvèl]]. Le **nāvīʾ** est lui aussi d'une famille de **kohănīm** (*Ézéchiel* 1:3). Mais quatre siècles environ les séparent. Celui-ci vit au temps de [[Dawid|Dāwid]]. Le sort lui donne le vingtième tour de service, après [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh]] (*1 Chroniques* 24:16). On ne sait pas s'ils sont de la même famille.
+Ce **kohén** porte le même nom que [[Yeḥezqeʾl|YəḥèzqÉʾl]], le **nāvīʾ**, celui qui porte la parole de **YHWH** aux exilés de [[Bavel|Bāvèl]]. Le **nāvīʾ** est lui aussi d'une famille de **kohănīm** (*Ézéchiel* 1:3). Mais quatre siècles environ les séparent. Celui-ci vit au temps de [[Dawid|Dāwid]]. Le sort lui donne le vingtième tour de service, après [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh]] (*1 Chroniques* 24:16). On ne sait pas s'ils sont de la même famille.
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Yeḥezqeʾl|Yəḥèzqéʾl, fils de Būzī]]
+- [[Yeḥezqeʾl|YəḥèzqÉʾl, fils de Būzī]]
 
 ## D'où nous le savons
 
@@ -34,3 +34,5 @@ Une autre personne le porte.
 — · יְחֶזְקֵאל
 
 Plusieurs personnes portent ce nom ; le numéro 3168 est le leur à toutes.
+
+Nature : personne

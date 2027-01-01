@@ -11,7 +11,7 @@
 
 ## Der **Shém**
 
-(*Yəhōyākhīn* / יְהוֹיָכִין). Der Name bedeutet „**YHWH** richtet auf, macht fest“. Man nennt ihn auch Yəkhonyāh oder Konyāhū. Es sind dieselben Teile, in anderer Reihenfolge.
+(*Yəhōyākhīn* / יְהוֹיָכִין). Der Name bedeutet „**YHWH** richtet auf, macht fest“. Man nennt ihn auch YəkhonYāh oder KonYāhū. Es sind dieselben Teile, in anderer Reihenfolge.
 
 ## Er kommt aus der Stadt heraus
 
@@ -23,13 +23,13 @@ Diesmal wird die Stadt nicht verbrannt. Aber der Sieger nimmt die Schätze des T
 
 ## Der abgerissene Ring
 
-[[Yirmeyahu|Yiřməyāhū]], der **nāvīʾ**, hatte dieses Ende angekündigt. Ein König trägt an der Hand einen gravierten Ring, der ihm als Unterschrift dient. **YHWH** erklärt: Selbst wenn Konyāhū „*ein Siegel an meiner rechten Hand*“ wäre, würde ich dich dort abreißen (*Jeremia* 22:24). Er wird in einem Land sterben, in dem er nicht geboren ist.
+[[Yirmeyahu|YiřməYāhū]], der **nāvīʾ**, hatte dieses Ende angekündigt. Ein König trägt an der Hand einen gravierten Ring, der ihm als Unterschrift dient. **YHWH** erklärt: Selbst wenn KonYāhū „*ein Siegel an meiner rechten Hand*“ wäre, würde ich dich dort abreißen (*Jeremia* 22:24). Er wird in einem Land sterben, in dem er nicht geboren ist.
 
-In [[Yerushalayim|Yəřūshālayim]] hoffen manche noch. Ein Mann namens [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] verspricht seine Rückkehr binnen zwei Jahren (*Jeremia* 28:3-4). [[Yirmeyahu|Yiřməyāhū]] sagt, dass das falsch ist. Yəhōyākhīn kommt nicht zurück.
+In [[Yerushalayim|Yəřūshālayim]] hoffen manche noch. Ein Mann namens [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] verspricht seine Rückkehr binnen zwei Jahren (*Jeremia* 28:3-4). [[Yirmeyahu|YiřməYāhū]] sagt, dass das falsch ist. Yəhōyākhīn kommt nicht zurück.
 
 ## Man zählt die Jahre nach ihm
 
-Die Leute von [[Yehudah|Yəhūdāh]], die nach [[Bavel|Bāvèl]] geführt wurden, rechnen von seinem Weggang an. [[Yeḥezqeʾl|Yəḥèzqéʾl]] datiert seine erste Vision auf „*das fünfte Jahr des Exils des **mèlèkh** Yōyākhīn*“ (*Ezechiel* 1:2). In *Ester* 2:6 erinnert man sich noch an die, die mit ihm fortgegangen sind.
+Die Leute von [[Yehudah|Yəhūdāh]], die nach [[Bavel|Bāvèl]] geführt wurden, rechnen von seinem Weggang an. [[Yeḥezqeʾl|YəḥèzqÉʾl]] datiert seine erste Vision auf „*das fünfte Jahr des Exils des **mèlèkh** Yōyākhīn*“ (*Ezechiel* 1:2). In *Ester* 2:6 erinnert man sich noch an die, die mit ihm fortgegangen sind.
 
 ## Die Tür geht auf
 
@@ -39,15 +39,15 @@ Siebenunddreißig Jahre nach seinem Weggang herrscht in [[Bavel|Bāvèl]] ein ne
 
 ## Seine Nachkommen
 
-Sein Sohn [[Sheʾaltiʾel|Shəʾaltīʾél]] wurde in dieser Familie im Exil geboren (*1. Chronik* 3:17). Später, bei der Rückkehr, regiert [[Zerubbavel|Zəřubbāvèl]], Sohn von [[Sheʾaltiʾel|Shəʾaltīʾél]], [[Yehudah|Yəhūdāh]]. **YHWH** sagt zu ihm: „*Ich werde dich wie ein Siegel machen*“ (*Haggai* 2:23). Es ist genau das Wort, das gegen Yəhōyākhīn gesagt worden war.
+Sein Sohn [[Sheʾaltiʾel|ShəʾaltīʾÉl]] wurde in dieser Familie im Exil geboren (*1. Chronik* 3:17). Später, bei der Rückkehr, regiert [[Zerubbavel|Zəřubbāvèl]], Sohn von [[Sheʾaltiʾel|ShəʾaltīʾÉl]], [[Yehudah|Yəhūdāh]]. **YHWH** sagt zu ihm: „*Ich werde dich wie ein Siegel machen*“ (*Haggai* 2:23). Es ist genau das Wort, das gegen Yəhōyākhīn gesagt worden war.
 
-Das Evangelium *Matthäus* nennt Yəkhonyāh unter den Vorfahren von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthäus* 1:11-12).
+Das Evangelium *Matthäus* nennt YəkhonYāh unter den Vorfahren von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthäus* 1:11-12).
 
 ## Auf Griechisch
 
 *i-é-cho-NI-ass* — betont wird *NI*.
 
-*Matthäus* nennt ihn (*Iekhonias* / Ἰεχονίας). Darin erkennt man nicht *Yəhōyākhīn*, sondern seinen anderen Namen, *Yəkhonyāh*. Die Laute stehen in derselben Reihenfolge: *Ie-khon-ia*.
+*Matthäus* nennt ihn (*Iekhonias* / Ἰεχονίας). Darin erkennt man nicht *Yəhōyākhīn*, sondern seinen anderen Namen, *YəkhonYāh*. Die Laute stehen in derselben Reihenfolge: *Ie-khon-ia*.
 
 Das *h* am Ende wird nicht geschrieben. Ein *s* schließt den Namen ab, und so lässt er sich deklinieren: *Iekhonian* in *Matthäus* 1:11, *Iekhonias* im nächsten Vers.
 
@@ -55,7 +55,7 @@ Das *h* am Ende wird nicht geschrieben. Ein *s* schließt den Namen ab, und so l
 
 Die Eltern: [[Yehoyaqim|Yəhōyāqīm]], der Vater, und [[Neḥushtaʾ|Nəḥushtāʾ]], die Mutter.
 
-Die Kinder: [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|Tsidqiyyāh]] und [[Sheʾaltiʾel|Shəʾaltīʾél]].
+Die Kinder: [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|TsidqiYYāh]] und [[Sheʾaltiʾel|ShəʾaltīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -67,3 +67,5 @@ Die Kinder: [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|Tsidqiyyāh]] und [[Sheʾalti
 
 3078 · יְהוֹיָכִין
 G2423 · Ἰεχονίας
+
+Nature : personne

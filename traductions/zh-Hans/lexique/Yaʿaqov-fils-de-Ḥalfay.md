@@ -36,7 +36,7 @@
 
 家人：父亲 [[Ḥalfay]]（海勒法伊）；母亲也许是 [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]]（米尔雅¯姆）。
 
-也许是他的兄弟：[[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]]（约¯塞）和 [[Mattityahu|Mattithyāhū]]（玛特提思雅¯胡¯）。
+也许是他的兄弟：[[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]]（约¯塞）和 [[Mattityahu|MattithYāhū]]（玛特提思雅¯胡¯）。
 
 ## 同名的人
 
@@ -59,3 +59,5 @@
 G2385 · Ἰάκωβος
 
 这里给出的希伯来文，是它背后的那个名字。
+
+Nature : personne

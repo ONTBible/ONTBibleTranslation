@@ -27,3 +27,5 @@ For the two in the middle, he says “*who toil*”, in the present. For Persis,
 G4069 · Περσίς
 
 This name comes to us only from the Greek of the New Testament: Περσίς.
+
+Nature : personne

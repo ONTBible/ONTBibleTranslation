@@ -34,3 +34,5 @@ Die Nachbarstädte in der Liste: [[Migdal-ʾEl|Migdal-ʾÉl]], [[Ḥorem|Ḥŏř
 ## Source
 
 3375 · יִרְאוֹן
+
+Nature : lieu

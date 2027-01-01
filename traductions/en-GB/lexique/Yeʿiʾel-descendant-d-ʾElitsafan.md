@@ -1,4 +1,4 @@
-# Yəʿīʾél, descendant of ʾĔlītsāfān
+# YəʿīʾÉl, descendant of ʾĔlītsāfān
 
 ## Pronunciation
 
@@ -10,24 +10,24 @@
 
 ## The **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל): we do not know what this name means. In this verse, the letters of the text read rather as *Yəʿūʾél*.
+(*YəʿīʾÉl* / יְעִיאֵל): we do not know what this name means. In this verse, the letters of the text read rather as *YəʿūʾÉl*.
 
 ## The sons of ʾĔlītsāfān
 
-Yəʿīʾél descends from [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], a leader of the [[Lewi|Ləwiyyim]] of [[Qehat|Qəhāth]] in the time of the desert. His family then had to guard the great ark of the sanctuary, the table and the lampstand (*Numbers* 3:30-31). Centuries later, it again sends two men to clean the Temple: [[Shimri-descendant-d-ʾElitsafan|Shimřī]] and Yəʿīʾél (*2 Chronicles* 29:13).
+YəʿīʾÉl descends from [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], a leader of the [[Lewi|Ləwiyyim]] of [[Qehat|Qəhāth]] in the time of the desert. His family then had to guard the great ark of the sanctuary, the table and the lampstand (*Numbers* 3:30-31). Centuries later, it again sends two men to clean the Temple: [[Shimri-descendant-d-ʾElitsafan|Shimřī]] and YəʿīʾÉl (*2 Chronicles* 29:13).
 
 ## The same name
 
 Eight other people bear it.
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél of the family of ʾĂdonīqām]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél of the family of Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, leader in the tribe of Řəʾūvén]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél, leader of the Ləwiyyim under Yoʾshiyyāhū]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, son of Mattanyāh]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, son of Ḥōthām]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél, gatekeeper and lyre player]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, scribe of ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl of the family of ʾĂdonīqām]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl of the family of Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, leader in the tribe of Řəʾūvén]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|YəʿīʾÉl, leader of the Ləwiyyim under YoʾshiYYāhū]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl, son of MattanYāh]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, son of Ḥōthām]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|YəʿīʾÉl, gatekeeper and lyre player]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, scribe of ʿUzziYYāhū]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Eight other people bear it.
 — · יְעִיאֵל
 
 Several people bear this name; the number 3273 belongs to all of them.
+
+Nature : personne

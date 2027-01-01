@@ -1,4 +1,4 @@
-# Ḥattūsh, hijo de Ḥăshavnəyāh
+# Ḥattūsh, hijo de ḤăshavnəYāh
 
 ## Pronunciación
 
@@ -15,17 +15,17 @@
 
 ## Una parte sin dirección
 
-El libro de Nehemías sigue la muralla de [[Yerushalayim|Yəřūshālayim]] tramo a tramo, y dice quién repara cada uno. Su vecino [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]] trabaja frente a su propia casa. Para Ḥattūsh, el versículo solo da el nombre de su padre, [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]] (*Nehemías* 3:10). No se sabe, pues, dónde vivía. Un [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] figura más tarde entre los **kohănīm** que firman un compromiso (*Nehemías* 10:5 (10:4)). Nada dice que sea él.
+El libro de Nehemías sigue la muralla de [[Yerushalayim|Yəřūshālayim]] tramo a tramo, y dice quién repara cada uno. Su vecino [[Yedayah-fils-de-Ḥarumaf|YədāYāh]] trabaja frente a su propia casa. Para Ḥattūsh, el versículo solo da el nombre de su padre, [[Ḥashavneyah-pere-de-Ḥattush|ḤăshavnəYāh]] (*Nehemías* 3:10). No se sabe, pues, dónde vivía. Un [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] figura más tarde entre los **kohănīm** que firman un compromiso (*Nehemías* 10:5 (10:4)). Nada dice que sea él.
 
 ## Ver también
 
-Su casa: [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]], su padre.
+Su casa: [[Ḥashavneyah-pere-de-Ḥattush|ḤăshavnəYāh]], su padre.
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh, hijo de Shəmaʿyāh]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh, hijo de ShəmaʿYāh]]
 - [[Ḥattush-kohen-chef-de-famille|Ḥattūsh, kohén jefe de familia]]
 - [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh, que sube con ʿÈzřāʾ]]
 
@@ -41,3 +41,5 @@ Otras tres personas lo llevan.
 — · חַטּוּשׁ
 
 Varias personas llevan este nombre; el número 2407 es el de todas ellas.
+
+Nature : personne

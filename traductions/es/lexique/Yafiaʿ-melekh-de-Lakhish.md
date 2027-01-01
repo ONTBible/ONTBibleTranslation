@@ -37,3 +37,5 @@ Otra persona lo lleva.
 — · יָפִיעַ
 
 Varias personas llevan este nombre; el número 3309 es el de todas ellas.
+
+Nature : personne

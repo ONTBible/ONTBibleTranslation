@@ -18,7 +18,7 @@
 
 ## “最后的”
 
-许多年以后，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）也从 [[Bavel|Bāvèl]]（巴¯苇勒）动身。他把跟随他的人一家一家记下来。几乎每一家，他只写一个首领。ʾĂdonīqām（阿˘多尼¯喀¯姆）的子孙，他却写了三个：[[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]]（艾˘利¯斐列特）、[[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]]（耶依¯埃勒）和 [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]]（舍玛鄂雅¯°），带着六十个男人。他又加了一个词：他们是“*最后的*”（*以斯拉记* 8:13）。可以理解为：全家到这时都走了，[[Bavel|Bāvèl]]（巴¯苇勒）再没有他们家的人。也可以理解为：他们比别人到得晚。文本没有说明。
+许多年以后，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）也从 [[Bavel|Bāvèl]]（巴¯苇勒）动身。他把跟随他的人一家一家记下来。几乎每一家，他只写一个首领。ʾĂdonīqām（阿˘多尼¯喀¯姆）的子孙，他却写了三个：[[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]]（艾˘利¯斐列特）、[[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl]]（耶依¯埃勒）和 [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh]]（舍玛鄂雅¯°），带着六十个男人。他又加了一个词：他们是“*最后的*”（*以斯拉记* 8:13）。可以理解为：全家到这时都走了，[[Bavel|Bāvèl]]（巴¯苇勒）再没有他们家的人。也可以理解为：他们比别人到得晚。文本没有说明。
 
 ## 我们从哪里知道
 
@@ -28,3 +28,5 @@
 ## Source
 
 140 · אֲדֹנִיקָם
+
+Nature : personne

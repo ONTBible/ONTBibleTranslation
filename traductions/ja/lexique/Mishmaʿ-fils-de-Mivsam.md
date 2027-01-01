@@ -13,21 +13,21 @@
 
 ## 出発点
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の一覧は、一世代に一人ずつ、息子から息子へと下っていきます。[[Shallum-fils-de-Shaʾul|Shallum]]（シャッル゚ㇺ）、[[Mivsam-fils-de-Shallum|Mivsām]]（ミヴサーㇺ）、Mishmāʿ（ミㇱマーʿァ）。そこでいったん止まり、彼からまた始まります。「*そしてMishmāʿ（ミㇱマーʿァ）の子らは*」（*歴代誌上* 4:25-26）。続くのは、[[Ḥammuʾel|Ḥammūʾél]]（ʿハㇺムーエーㇽ゚）、[[Zakkur-fils-de-Ḥammuʾel|Zakkūř]]（ザックーㇽ）、[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）です。
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の一覧は、一世代に一人ずつ、息子から息子へと下っていきます。[[Shallum-fils-de-Shaʾul|Shallum]]（シャッル゚ㇺ）、[[Mivsam-fils-de-Shallum|Mivsām]]（ミヴサーㇺ）、Mishmāʿ（ミㇱマーʿァ）。そこでいったん止まり、彼からまた始まります。「*そしてMishmāʿ（ミㇱマーʿァ）の子らは*」（*歴代誌上* 4:25-26）。続くのは、[[Ḥammuʾel|ḤammūʾÉl]]（ʿハㇺムーエーㇽ゚）、[[Zakkur-fils-de-Ḥammuʾel|Zakkūř]]（ザックーㇽ）、[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）です。
 
-ですからMishmāʿ（ミㇱマーʿァ）は、部族の一つの枝が自分たちの先祖だと名のっていた人だったのでしょう。[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の息子の一人も、同じ名を持っています（*創世記* 25:14）。
+ですからMishmāʿ（ミㇱマーʿァ）は、部族の一つの枝が自分たちの先祖だと名のっていた人だったのでしょう。[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）の息子の一人も、同じ名を持っています（*創世記* 25:14）。
 
 ## あわせて読む
 
 家：父[[Mivsam-fils-de-Shallum|Mivsām]]（ミヴサーㇺ）。
 
-息子：[[Ḥammuʾel|Ḥammūʾél]]（ʿハㇺムーエーㇽ゚）。
+息子：[[Ḥammuʾel|ḤammūʾÉl]]（ʿハㇺムーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ（ミㇱマーʿァ）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の息子]]
+- [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ（ミㇱマーʿァ）、YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@
 — · מִשְׁמָע
 
 この名を持つ人は何人もいます。4927番は、その全員に共通の番号です。
+
+Nature : personne

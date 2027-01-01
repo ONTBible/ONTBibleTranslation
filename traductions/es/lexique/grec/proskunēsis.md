@@ -12,7 +12,7 @@
 
 El cuerpo baja hasta el suelo ante alguien más grande que uno. Ese gesto es la (*proskunēsis* / προσκύνησις). Para Aristóteles era una costumbre de bárbaros. «Adoración» dice el sentimiento y pierde el gesto. El verbo vecino lo muestra en este relato: los **malʾākhīm** «*cayeron en tierra y se postraron*» (*Apocalipsis de Moisés*, capítulo 27).
 
-El nombre llega en la última frase. [[Mikhaʾel|Mīkhāʾél]] vuelve a subir hacia los **shāmayim** con esta alabanza: «*A él le corresponden* **Kāvōd**, *honor y* proskunēsis» (*Apocalipsis de Moisés*, capítulo 43).
+El nombre llega en la última frase. [[Mikhaʾel|MīkhāʾÉl]] vuelve a subir hacia los **shāmayim** con esta alabanza: «*A él le corresponden* **Kāvōd**, *honor y* proskunēsis» (*Apocalipsis de Moisés*, capítulo 43).
 
 ## Cómo lo sabemos
 

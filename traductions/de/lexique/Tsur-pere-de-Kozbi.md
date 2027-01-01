@@ -14,7 +14,7 @@
 
 ## Ein Oberhaupt von Midyān
 
-Tsūř steht an der Spitze mehrerer Sippen von [[Midyan|Midyān]]. Seine Tochter [[Kozbi|Kozbī]] wird im Lager von [[Yisraʾel|Yisřāʾél]] getötet, zur selben Zeit wie [[Zimri-fils-de-Saluʾ|Zimřī]] (*Numeri* 25:15).
+Tsūř steht an der Spitze mehrerer Sippen von [[Midyan|Midyān]]. Seine Tochter [[Kozbi|Kozbī]] wird im Lager von [[Yisraʾel|YisřāʾÉl]] getötet, zur selben Zeit wie [[Zimri-fils-de-Saluʾ|Zimřī]] (*Numeri* 25:15).
 
 Kurz danach bricht der Krieg aus. Fünf **məlākhīm** von [[Midyan|Midyān]], Männer, die dort herrschen, sterben im Kampf, und einer von ihnen heißt [[Tsur-melekh-de-Midyan|Tsūř]] (*Numeri* 31:8). Ist es der Vater von [[Kozbi|Kozbī]]? Das ist gut möglich, denn das Land, der Name und die Zeit sind dieselben. Aber der Text stellt die Verbindung nicht her.
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · צוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 6698 gehört ihnen allen.
+
+Nature : personne

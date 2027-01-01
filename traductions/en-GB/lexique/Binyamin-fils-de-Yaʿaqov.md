@@ -56,3 +56,5 @@ Four other people bear it.
 — · בִּנְיָמִין
 
 The dictionaries put this name under number 1144, that of Binyāmin, the tribe: there the Hebrew text names the tribe and its territory far more often than the man they take their name from.
+
+Nature : personne · peuple · lieu

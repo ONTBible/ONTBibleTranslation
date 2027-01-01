@@ -13,7 +13,7 @@
 
 ## Ein Tag der Trauer
 
-Es ist der vierundzwanzigste Tag des siebten Monats. Die Leute kommen mit nüchternem Magen, in Sackleinen, mit Erde auf sich: Das sind die Zeichen der Trauer (*Nehemia* 9:1). Bunnī ist einer der acht [[Lewi|Ləwiyyim]], die auf die Stufen steigen und vor allen zu **YHWH** rufen. Er ist der fünfte, zwischen [[Shevanyah-Lewi-sur-les-marches|Shəvanyāh]] und [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] (*Nehemia* 9:4).
+Es ist der vierundzwanzigste Tag des siebten Monats. Die Leute kommen mit nüchternem Magen, in Sackleinen, mit Erde auf sich: Das sind die Zeichen der Trauer (*Nehemia* 9:1). Bunnī ist einer der acht [[Lewi|Ləwiyyim]], die auf die Stufen steigen und vor allen zu **YHWH** rufen. Er ist der fünfte, zwischen [[Shevanyah-Lewi-sur-les-marches|ShəvanYāh]] und [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]] (*Nehemia* 9:4).
 
 Zusammen mit den beiden [[Bani-qui-explique-la-torah|Bānī]] desselben Verses sind das drei fast gleiche Namen von acht.
 
@@ -21,8 +21,8 @@ Zusammen mit den beiden [[Bani-qui-explique-la-torah|Bānī]] desselben Verses s
 
 Zwei weitere Personen tragen ihn.
 
-- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[Bunni-pere-de-Ḥashavyah|Būnnī, Vater von Ḥăshavyāh]]
+- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[Bunni-pere-de-Ḥashavyah|Būnnī, Vater von ḤăshavYāh]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · בֻּנִּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 1138 gehört ihnen allen.
+
+Nature : personne

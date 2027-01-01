@@ -34,3 +34,5 @@ Brothers: [[Piton|Pīthōn]], [[Melekh-fils-de-Mikhah|Mèlèkh]] and [[ʾAḥaz-
 ## Source
 
 8390 · תַּאְרֵעַ
+
+Nature : personne

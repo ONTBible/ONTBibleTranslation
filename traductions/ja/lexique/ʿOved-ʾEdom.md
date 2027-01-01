@@ -12,7 +12,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿOvéd ʾĔdōm* / עֹבֵד אֱדוֹם)（ʿオヴェーㇳ゙・エ˘ドーㇺ）。この名は「[[ʾEdom|ʾĔdōm]]（エ˘ドーㇺ）に仕える者」という意味です。ここの[[ʾEdom|ʾĔdōm]]（エ˘ドーㇺ）は、ある神の名だと考えられています。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の隣の民の名でもあります。
+(*ʿOvéd ʾĔdōm* / עֹבֵד אֱדוֹם)（ʿオヴェーㇳ゙・エ˘ドーㇺ）。この名は「[[ʾEdom|ʾĔdōm]]（エ˘ドーㇺ）に仕える者」という意味です。ここの[[ʾEdom|ʾĔdōm]]（エ˘ドーㇺ）は、ある神の名だと考えられています。[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の隣の民の名でもあります。
 
 ## こわがられる箱
 
@@ -28,7 +28,7 @@
 
 ## 竪琴と門
 
-この二度目の運び上げに、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）という人が加わっています。竪琴を弾く人々の中にいます（*歴代誌上* 15:21）。また、[[Yeʿiʾel-portier-et-joueur-de-lyre|Yəḥiyyāh]]（イェ˘ʿヒッヤー）とともに、箱の門番としても名が挙がっています（*歴代誌上* 15:24）。
+この二度目の運び上げに、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）という人が加わっています。竪琴を弾く人々の中にいます（*歴代誌上* 15:21）。また、[[Yeʿiʾel-portier-et-joueur-de-lyre|YəḥiYYāh]]（イェ˘ʿヒッヤー）とともに、箱の門番としても名が挙がっています（*歴代誌上* 15:24）。
 
 箱が据えられたあとも、彼はその務めにとどまります。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の楽人たちの中にいます（*歴代誌上* 16:5）。また門のところにも、身内の六十八人とともにいます（*歴代誌上* 16:38）。
 
@@ -50,9 +50,9 @@
 
 家：父[[Yedutun|Yədūthūn]]（イェ˘ドゥース゚ーン）。
 
-兄弟：[[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]]（マッティㇲ゚ヤーフー）、[[Gedalyahu-fils-de-Yedutun|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）、[[Tseri|Tsəřī]]（ツェ˘リー）、[[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]]（イェ˘シャʿァヤーフー）、[[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]]（ʿハ˘シャヴヤーフー）。
+兄弟：[[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]]（マッティㇲ゚ヤーフー）、[[Gedalyahu-fils-de-Yedutun|GədalYāhū]]（ゲ˘ダㇽ゚ヤーフー）、[[Tseri|Tsəřī]]（ツェ˘リー）、[[Yeshaʿyahu-fils-de-Yedutun|YəshaʿYāhū]]（イェ˘シャʿァヤーフー）、[[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū]]（ʿハ˘シャヴヤーフー）。
 
-子どもたち：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Sakhar|Sākhāř]]（サーッハーㇽ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]（ʿアㇺミーエーㇽ゚）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（イィッサーッハーㇽ）、[[Peʿulletay|Pəʿulləthay]]（ペ˘ʿウッレ゚˘サ゚ィ）。
+子どもたち：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（シェ˘マʿァヤー）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Sakhar|Sākhāř]]（サーッハーㇽ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]]（ʿアㇺミーエーㇽ゚）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（イィッサーッハーㇽ）、[[Peʿulletay|Pəʿulləthay]]（ペ˘ʿウッレ゚˘サ゚ィ）。
 
 ## どうして分かるのか
 
@@ -62,3 +62,5 @@
 ## Source
 
 5654 · עֹבֵד אֱדוֹם
+
+Nature : personne

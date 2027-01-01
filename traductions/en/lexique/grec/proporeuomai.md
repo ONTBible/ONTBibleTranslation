@@ -10,7 +10,7 @@
 
 At the front of a company, someone leads the march. That is (*proporeuomai* / προπορεύομαι), from *pro*, “in front”, and *poreuomai*, “to go”. Among the Greeks, “those who go in front” means the vanguard.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] speaks to his newborn son: “*for* proporeusē *before the Lord, to prepare his ways*” (*Luke* 1:76). The child is [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] speaks to his newborn son: “*for* proporeusē *before the Lord, to prepare his ways*” (*Luke* 1:76). The child is [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
 
 The other use is a request made to [[ʾAharon|ʾAhăřon]] in the wilderness, while [[Mosheh|Moshèh]] is slow to return: “*Make us* **ʾĕlohīm** *who* proporeusontai *us*” (*Acts of the Apostles* 7:40). In *Exodus* 32:1, the Hebrew says “*who will go before us*”: *before us* is (*ləfānénū* / לְפָנֵינוּ), a word built on the word for the face. The reason follows: “*this* [[Mosheh|Moshèh]] […], *we do not know what has happened to him*”.
 

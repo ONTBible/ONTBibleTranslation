@@ -25,3 +25,5 @@ Danach kommt Yaʿnay, ohne jeden Titel, neben [[Shafat-de-la-tribu-de-Gad|Shāf�
 ## Source
 
 3285 · יַעְנַי
+
+Nature : personne

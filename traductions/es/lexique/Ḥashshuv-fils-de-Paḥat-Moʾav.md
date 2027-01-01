@@ -16,7 +16,7 @@
 
 ## La torre de los Hornos
 
-Ḥashshūv trabaja con [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]]. Entre los dos reparan un tramo de la muralla y una torre, que llamaban la torre de los Hornos (*Nehemías* 3:11). Quizá se cocía el pan en ese barrio. Cuando la muralla está terminada, un cortejo camina sobre ella cantando, y pasa por encima de esa torre (*Nehemías* 12:38). Otro [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] construye al otro lado de la ciudad, delante de su casa.
+Ḥashshūv trabaja con [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh]]. Entre los dos reparan un tramo de la muralla y una torre, que llamaban la torre de los Hornos (*Nehemías* 3:11). Quizá se cocía el pan en ese barrio. Cuando la muralla está terminada, un cortejo camina sobre ella cantando, y pasa por encima de esa torre (*Nehemías* 12:38). Otro [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] construye al otro lado de la ciudad, delante de su casa.
 
 ## Ver también
 
@@ -26,7 +26,7 @@ Su casa: [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]], su padre.
 
 Otras tres personas lo llevan.
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, jefe del pueblo bajo NəḥèmYāh]]
 - [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv, hijo de ʿAzřīqām]]
 - [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv, vecino de Binyāmin]]
 
@@ -41,3 +41,5 @@ Otras tres personas lo llevan.
 — · חַשּׁוּב
 
 Varias personas llevan este nombre; el número 2815 es el de todas ellas.
+
+Nature : personne

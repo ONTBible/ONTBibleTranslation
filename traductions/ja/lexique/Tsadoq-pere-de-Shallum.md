@@ -33,7 +33,7 @@
 
 ほかに7人がこの名を持っています。
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（ツァードーʿㇰ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（ツァードーʿㇰ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 - [[Tsadoq-fils-d-Azor|Tsādōq（ツァードーʿㇰ）、Azōr（アゾーㇽ′）の息子]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq（ツァードーʿㇰ）、Baʿănāʾ（バʿア˘ナーʾ）の息子]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq（ツァードーʿㇰ）、ʾImméř（イㇺメーㇽ）の息子]]
@@ -52,3 +52,5 @@
 — · צָדוֹק
 
 この名を持つ人は何人もいます。6659番は、その全員に共通の番号です。
+
+Nature : personne

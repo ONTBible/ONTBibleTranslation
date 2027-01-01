@@ -10,7 +10,7 @@
 
 A winding river, a twisting path, a bent piece of iron: Greek says (*skolios* / σκολιός), curved, crooked. The opposite is *euthus*, straight. The Greeks also said it of an unjust judgment.
 
-*Luke* keeps the picture of the road. He quotes [[Yeshaʿyahu|Yəshaʿyāhū]] on the way to be prepared in the wilderness: “*the* skolia *places will become a straight road*” (*Luke* 3:5).
+*Luke* keeps the picture of the road. He quotes [[Yeshaʿyahu|YəshaʿYāhū]] on the way to be prepared in the wilderness: “*the* skolia *places will become a straight road*” (*Luke* 3:5).
 
 Elsewhere, the word is about people. [[Kefaʾ|Kéfāʾ]] urges his listeners: “*Be saved from this* skolias *generation*” (*Acts of the Apostles* 2:40). [[Shaʾul-de-Tarsos|Shāʾūl]] writes almost the same thing to the Philippians, who live “*in the middle of a* skolias *and perverted generation*” (*Philippians* 2:15). The expression comes from the song of [[Mosheh|Moshèh]], where the Hebrew says *dōř ʿiqqésh*, a twisted generation (*Deuteronomy* 32:5).
 

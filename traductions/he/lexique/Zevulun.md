@@ -64,3 +64,5 @@
 
 2074 · זְבוּלֻן
 G2194 · Ζαβουλών
+
+Nature : personne · peuple · lieu

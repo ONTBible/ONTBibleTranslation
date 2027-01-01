@@ -1,4 +1,4 @@
-# Shəvūʾél, hijo de Hémān
+# ShəvūʾÉl, hijo de Hémān
 
 ## Pronunciación
 
@@ -12,23 +12,23 @@
 
 ## El **Shém**
 
-(*Shəvūʾél* / שְׁבוּאֵל): no se sabe qué significa este nombre. Solo se reconoce en él **ʾÉl**, Dios.
+(*ShəvūʾÉl* / שְׁבוּאֵל): no se sabe qué significa este nombre. Solo se reconoce en él **ʾÉl**, Dios.
 
 ## Dos hombres, dos escrituras
 
-El cuarto hijo de [[Heman-le-chanteur|Hémān]] se llama Shəvūʾél en la lista de los hermanos (*1 Crónicas* 25:4). Pasa a ser [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]] en el decimotercer turno de canto (*1 Crónicas* 25:20). Lo mismo le ocurre a otro hombre de [[Lewi|Léwī]], [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], un descendiente de [[Mosheh|Moshèh]]. Está escrito de una manera en *1 Crónicas* 23:16, y de la otra en 24:20. Eran, pues, dos formas de un solo nombre.
+El cuarto hijo de [[Heman-le-chanteur|Hémān]] se llama ShəvūʾÉl en la lista de los hermanos (*1 Crónicas* 25:4). Pasa a ser [[Shevuʾel-fils-de-Gereshom|ShūvāʾÉl]] en el decimotercer turno de canto (*1 Crónicas* 25:20). Lo mismo le ocurre a otro hombre de [[Lewi|Léwī]], [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], un descendiente de [[Mosheh|Moshèh]]. Está escrito de una manera en *1 Crónicas* 23:16, y de la otra en 24:20. Eran, pues, dos formas de un solo nombre.
 
 ## Ver también
 
 Su casa: [[Heman-le-chanteur|Hémān]], su padre.
 
-Sus hermanos: [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] y [[Hotir|Hōthīř]], y otros.
+Sus hermanos: [[Buqqiyyahu|BuqqiYYāhū]], [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] y [[Hotir|Hōthīř]], y otros.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Shevuʾel-fils-de-Gereshom|Shəvūʾél, hijo de Géřəshom]]
+- [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl, hijo de Géřəshom]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · שְׁבוּאֵל
 
 Varias personas llevan este nombre; el número 7619 es el de todas ellas.
+
+Nature : personne

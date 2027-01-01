@@ -42,3 +42,5 @@ G1042 · Γαββαθα
 Langue : araméen
 
 这里给出的阿拉米文写法没有标元音。
+
+Nature : lieu

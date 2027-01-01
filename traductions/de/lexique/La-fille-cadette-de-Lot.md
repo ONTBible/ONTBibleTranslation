@@ -23,3 +23,5 @@ Von diesem Sohn stammen die Leute von [[ʿAmmon|ʿAmmōn]], östlich vom [[Yarde
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

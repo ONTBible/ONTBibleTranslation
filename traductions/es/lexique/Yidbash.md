@@ -12,13 +12,13 @@
 
 ## Un hermano de ʿÉtām
 
-Yidbāsh es el tercero de tres hermanos, con [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] y [[Yishmaʾ|Yishmāʾ]] (*1 Crónicas* 4:3). El principio del versículo es oscuro. Dice palabra por palabra: «*y estos, el padre de [[ʿEtam|ʿÉtām]]*». Se entiende que los tres son hijos del hombre que fundó [[ʿEtam|ʿÉtām]], o que la fundaron juntos. [[ʿEtam|ʿÉtām]] es una ciudad de [[Yehudah|Yəhūdāh]]. Más tarde, el rey [[Reḥavʿam|Řəḥavʿām]] la rodeó de muros (*2 Crónicas* 11:6).
+Yidbāsh es el tercero de tres hermanos, con [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]] y [[Yishmaʾ|Yishmāʾ]] (*1 Crónicas* 4:3). El principio del versículo es oscuro. Dice palabra por palabra: «*y estos, el padre de [[ʿEtam|ʿÉtām]]*». Se entiende que los tres son hijos del hombre que fundó [[ʿEtam|ʿÉtām]], o que la fundaron juntos. [[ʿEtam|ʿÉtām]] es una ciudad de [[Yehudah|Yəhūdāh]]. Más tarde, el rey [[Reḥavʿam|Řəḥavʿām]] la rodeó de muros (*2 Crónicas* 11:6).
 
 ## Ver también
 
 Su casa: [[Ḥur-de-Yehudah|Ḥūř]], su padre.
 
-Sus hermanos y hermanas: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] y [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Sus hermanos y hermanas: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] y [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ Sus hermanos y hermanas: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥu
 ## Source
 
 3031 · יִדְבָּשׁ
+
+Nature : personne

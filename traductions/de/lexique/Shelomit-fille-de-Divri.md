@@ -14,7 +14,7 @@
 
 ## Die einzige Frau, die das Buch mit Namen nennt
 
-Shəlomīth ist aus dem Stamm [[Dan|Dān]]. Sie hat einen Sohn von einem Mann aus [[Mitsrayim|Mitsřayim]]. Eines Tages schlägt sich dieser Sohn im Lager mit einem Mann aus [[Yisraʾel|Yisřāʾél]]. Er spricht den **shém** von **YHWH** aus und flucht (*Levitikus* 24:11).
+Shəlomīth ist aus dem Stamm [[Dan|Dān]]. Sie hat einen Sohn von einem Mann aus [[Mitsrayim|Mitsřayim]]. Eines Tages schlägt sich dieser Sohn im Lager mit einem Mann aus [[Yisraʾel|YisřāʾÉl]]. Er spricht den **shém** von **YHWH** aus und flucht (*Levitikus* 24:11).
 
 Man hält ihn eingesperrt, bis man weiß, was **YHWH** entscheidet. Dann führt man ihn aus dem Lager hinaus, und das Volk tötet ihn mit Steinwürfen (*Levitikus* 24:23). Die Erzählung verschweigt den Namen des Sohnes und gibt den der Mutter an. Sie sagt nicht, was aus ihr wird.
 
@@ -29,7 +29,7 @@ Vier weitere Personen tragen ihn.
 - [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth, Kind von Řəḥavʿām]]
 - [[Shelomit-fille-de-Zerubbavel|Shəlomīth, Tochter von Zəřubbāvèl]]
 - [[Shelomit-fils-de-Yitshar|Shəlomīth, Sohn von Yitshāř]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, Sohn von Yōsifyāh]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, Sohn von YōsifYāh]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Vier weitere Personen tragen ihn.
 — · שְׁלֹמִית
 
 Mehrere Personen tragen diesen Namen; die Nummer 8019 gehört ihnen allen.
+
+Nature : personne

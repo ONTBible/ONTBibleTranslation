@@ -17,9 +17,9 @@ Miyyāmin es un jefe de **kohănīm**, los que sirven en el santuario. Sube de [
 
 ## El jefe que falta
 
-La lista de *Nehemías* 12:12-21 sigue siempre el mismo modelo: la familia, y luego el hombre que la dirige. «*Por [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]*». Por Minyāmīn, nada. ==El texto pasa enseguida a la familia siguiente== (*Nehemías* 12:17). Probablemente un nombre se cayó al recopiar la lista.
+La lista de *Nehemías* 12:12-21 sigue siempre el mismo modelo: la familia, y luego el hombre que la dirige. «*Por [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]*». Por Minyāmīn, nada. ==El texto pasa enseguida a la familia siguiente== (*Nehemías* 12:17). Probablemente un nombre se cayó al recopiar la lista.
 
-La familia existía todavía en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], ya que un Miyyāmin pone su sello en el documento. ¿Era su jefe, o un hombre que firmaba con el nombre del antepasado? No se sabe.
+La familia existía todavía en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], ya que un Miyyāmin pone su sello en el documento. ¿Era su jefe, o un hombre que firmaba con el nombre del antepasado? No se sabe.
 
 ## El mismo nombre
 
@@ -40,3 +40,5 @@ Otras dos personas lo llevan.
 — · מִיָּמִן
 
 Varias personas llevan este nombre; el número 4326 es el de todas ellas.
+
+Nature : personne

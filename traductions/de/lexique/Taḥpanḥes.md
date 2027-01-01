@@ -17,21 +17,21 @@ Taḥpanḥés bewacht den Eingang von [[Mitsrayim|Mitsřayim]] auf der Ostseite
 
 ## Die auf der Flucht sind
 
-[[Yerushalayim|Yəřūshālayim]] ist gerade zerstört worden. [[Bavel|Bāvèl]] hat einen Statthalter dagelassen, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], und der ist eben getötet worden. Die Übrigen haben Angst vor der Strafe (*Jeremia* 41:18). [[Yirmeyahu|Yiřməyāhū]] sagt ihnen, sie sollen nicht fortgehen. Sie gehen trotzdem, und ==sie nehmen ihn mit==, ihn und [[Barukh|Bāřūkh]]. „*Sie kamen bis nach* Taḥpanḥés“ (*Jeremia* 43:5-7).
+[[Yerushalayim|Yəřūshālayim]] ist gerade zerstört worden. [[Bavel|Bāvèl]] hat einen Statthalter dagelassen, [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], und der ist eben getötet worden. Die Übrigen haben Angst vor der Strafe (*Jeremia* 41:18). [[Yirmeyahu|YiřməYāhū]] sagt ihnen, sie sollen nicht fortgehen. Sie gehen trotzdem, und ==sie nehmen ihn mit==, ihn und [[Barukh|Bāřūkh]]. „*Sie kamen bis nach* Taḥpanḥés“ (*Jeremia* 43:5-7).
 
 ## Die Steine unter dem Pflaster
 
-[[Parʿoh|Pařʿoh]] hat ein Haus in der Stadt. **YHWH** sagt zu [[Yirmeyahu|Yiřməyāhū]], er soll große Steine nehmen und sie vor dem Eingang vergraben, unter dem Pflaster aus Ziegeln. Männer aus [[Yehudah|Yəhūdāh]] sollen ihm dabei zusehen.
+[[Parʿoh|Pařʿoh]] hat ein Haus in der Stadt. **YHWH** sagt zu [[Yirmeyahu|YiřməYāhū]], er soll große Steine nehmen und sie vor dem Eingang vergraben, unter dem Pflaster aus Ziegeln. Männer aus [[Yehudah|Yəhūdāh]] sollen ihm dabei zusehen.
 
 Dann soll er sprechen: [[Nevukhadnettsar|Nəvūkhadnètstsař]] wird bis hierher kommen, und „*ich werde seinen Thron über diese Steine stellen*“ (*Jeremia* 43:8-10). Sie glaubten, eine Grenze zwischen sich und [[Bavel|Bāvèl]] gebracht zu haben. [[Bavel|Bāvèl]] wird die Grenze überschreiten.
 
 ## Die Terrasse aus Ziegeln
 
-1886 hat der Archäologe Flinders Petrie den Hügel ausgegraben. Er fand dort eine Festung und vor der Festung eine große Terrasse aus Ziegeln. Er meinte, das sei das Pflaster von [[Yirmeyahu|Yiřməyāhū]]. Es ist möglich, bewiesen ist es nicht. Die Leute der Gegend nannten die Ruine „das Schloss der Tochter des [[Ioudaioi|Yəhūdī]]“.
+1886 hat der Archäologe Flinders Petrie den Hügel ausgegraben. Er fand dort eine Festung und vor der Festung eine große Terrasse aus Ziegeln. Er meinte, das sei das Pflaster von [[Yirmeyahu|YiřməYāhū]]. Es ist möglich, bewiesen ist es nicht. Die Leute der Gegend nannten die Ruine „das Schloss der Tochter des [[Ioudaioi|Yəhūdī]]“.
 
 ## Siehe auch
 
-Die dort ankommen: [[Yirmeyahu|Yiřməyāhū]], [[Barukh|Bāřūkh]], [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]. Vor dem sie fliehen: [[Nevukhadnettsar|Nəvūkhadnètstsař]].
+Die dort ankommen: [[Yirmeyahu|YiřməYāhū]], [[Barukh|Bāřūkh]], [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]. Vor dem sie fliehen: [[Nevukhadnettsar|Nəvūkhadnètstsař]].
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Die dort ankommen: [[Yirmeyahu|Yiřməyāhū]], [[Barukh|Bāřūkh]], [[Yoḥana
 ## Source
 
 8471 · תַּחְפַּנְחֵס
+
+Nature : lieu

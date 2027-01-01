@@ -22,7 +22,7 @@ La parte puede ser una falta. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les reprocha a 
 
 Puede ser una prueba: «*así como ustedes son* koinōnoi *de los sufrimientos, así también del consuelo*» (*2 Corintios* 1:7).
 
-Y puede, por último, tomarse a la mesa. En [[Yisraʾel|Yisřāʾél]], pregunta [[Shaʾul-de-Tarsos|Shāʾūl]], «*los que comen los sacrificios, ¿no son* koinōnoi *del altar?*» (*1 Corintios* 10:18).
+Y puede, por último, tomarse a la mesa. En [[Yisraʾel|YisřāʾÉl]], pregunta [[Shaʾul-de-Tarsos|Shāʾūl]], «*los que comen los sacrificios, ¿no son* koinōnoi *del altar?*» (*1 Corintios* 10:18).
 
 ## Cómo lo sabemos
 

@@ -14,7 +14,7 @@
 
 十二人に、一人が欠けています。[[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]（イェ˘フーダー） [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]（イㇲカリオーテーㇲ′）が死んだからです。[[Kefaʾ|Kéfāʾ]]（ケーファーʾ）は、代わりの人を立てようと言います。[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（ヨーʿハーナーン）の**təvīlāh**（テ˘ヴィーラ゚ー）、水に浸すあの時から最後の日まで、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）に従ってきた人でなければなりません。
 
-ふさわしい人が二人います。Yōséf（ヨーセーㇷ）と[[Mattityah-choisi-par-le-sort|Mattithyāh]]（マッティㇲ゚ヤー）です（*使徒言行録* 1:23）。人々は祈り、くじを引きます。くじはもう一人に当たります。ですからYōséf（ヨーセーㇷ）は、初めからすべてを見ていたのです。この日より前にも後にも、彼のことを語る書はありません。
+ふさわしい人が二人います。Yōséf（ヨーセーㇷ）と[[Mattityah-choisi-par-le-sort|MattithYāh]]（マッティㇲ゚ヤー）です（*使徒言行録* 1:23）。人々は祈り、くじを引きます。くじはもう一人に当たります。ですからYōséf（ヨーセーㇷ）は、初めからすべてを見ていたのです。この日より前にも後にも、彼のことを語る書はありません。
 
 ## ギリシア語で
 
@@ -31,11 +31,11 @@
 ほかに9人がこの名を持っています。
 
 - [[Yosef-de-Harimataia|Harimathaia（ハリマサ゚イア′）のYōséf（ヨーセーㇷ）]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf（ヨーセーㇷ）、Shəvanyāh（シェ˘ヴァンヤー）の一族の人]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf（ヨーセーㇷ）、ShəvanYāh（シェ˘ヴァンヤー）の一族の人]]
 - [[Yosef-de-la-seconde-famille-de-Bani|Yōséf（ヨーセーㇷ）、Bānī（バーニー）の第二の一族の人]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf（ヨーセーㇷ）、ʾĀsāf（アーサーㇷ）の息子]]
 - [[Yosef-fils-de-Ionan|Yōséf（ヨーセーㇷ）、Iōnan（イオーナン′）の息子]]
-- [[Yosef-fils-de-Mattityah|Yōséf（ヨーセーㇷ）、Mattithyāh（マッティㇲ゚ヤー）の息子]]
+- [[Yosef-fils-de-Mattityah|Yōséf（ヨーセーㇷ）、MattithYāh（マッティㇲ゚ヤー）の息子]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf（ヨーセーㇷ）、Yaʿăqov（ヤʿア˘ʿコヴ）の息子]]
 - [[Yosef-pere-de-Yigʾal|Yōséf（ヨーセーㇷ）、Yigʾāl（イィㇰ゙アーㇽ゚）の父]]
 - [[Yosef-epoux-de-Miryam|Yōséf（ヨーセーㇷ）、Miřyām（ミㇽヤーㇺ）の夫]]
@@ -54,3 +54,5 @@ G923 · Βαρσαββᾶς
 G2459 · Ἰοῦστος
 
 ここに示したヘブライ語は、その後ろにある名です。
+
+Nature : personne

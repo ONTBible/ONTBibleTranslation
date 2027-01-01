@@ -20,7 +20,7 @@ By a river, at [[Filippoi]], the Lord opens the **lév** of [[Ludia]] “*to* pr
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses this verb for (*shāmař* / שָׁמַר | *prosekhō* / προσέχω), “to keep, to guard”, in 16 of the 50 uses compared. The Hebrew says: “*watch yourself*”, (*hishshāmèř ləkhā* / הִשָּׁמֶר לְךָ), “*so that you do not forget*” (*Deuteronomy* 4:9).
 
-The same turn of phrase comes back in Greek in the mouth of [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], in front of his angry colleagues: “prosekhete *yourselves*” (*Acts of the Apostles* 5:35). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] uses it against the leaven of the [[Farisaioi|Pəřūshīm]], which is hypocrisy (*Luke* 12:1).
+The same turn of phrase comes back in Greek in the mouth of [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], in front of his angry colleagues: “prosekhete *yourselves*” (*Acts of the Apostles* 5:35). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] uses it against the leaven of the [[Farisaioi|Pəřūshīm]], which is hypocrisy (*Luke* 12:1).
 
 ### Becoming attached
 

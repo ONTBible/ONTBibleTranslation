@@ -44,3 +44,5 @@
 ## Source
 
 567 · אֱמֹרִי
+
+Nature : peuple

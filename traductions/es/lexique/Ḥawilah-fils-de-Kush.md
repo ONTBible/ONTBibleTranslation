@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · חֲוִילָה
 
 Varias personas llevan este nombre; el número 2341 es el de todas ellas.
+
+Nature : personne

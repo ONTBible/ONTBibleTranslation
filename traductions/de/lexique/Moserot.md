@@ -39,3 +39,5 @@ Der, der dort stirbt: [[ʾAharon|ʾAhăřon]]. Der Berg, auf den die andere Erz�
 ## Source
 
 4149 · מֹסֵרוֹת
+
+Nature : lieu

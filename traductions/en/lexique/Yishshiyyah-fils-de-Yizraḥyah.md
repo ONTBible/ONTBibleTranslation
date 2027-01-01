@@ -1,4 +1,4 @@
-# Yishshiyyāh, son of Yizřaḥyāh
+# YishshiYYāh, son of YizřaḥYāh
 
 ## Pronunciation
 
@@ -10,27 +10,27 @@
 
 ## The **Shém**
 
-(*Yishshiyyāh* / יִשִּׁיָּה) means “Yāh will lend”. Yāh is a short form of **YHWH**.
+(*YishshiYYāh* / יִשִּׁיָּה) means “Yāh will lend”. Yāh is a short form of **YHWH**.
 
 ## A surprising count
 
-Yishshiyyāh is the last of the sons of [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]. When you count the sons, you find four. Yet the verse concludes: “*five, all of them leaders*” (*1 Chronicles* 7:3).
+YishshiYYāh is the last of the sons of [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]]. When you count the sons, you find four. Yet the verse concludes: “*five, all of them leaders*” (*1 Chronicles* 7:3).
 
-Perhaps it counts the father with them: [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] and his four sons make five. The text does not explain it. The family is of the tribe of [[Yissakhar|Yissākhāř]].
+Perhaps it counts the father with them: [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]] and his four sons make five. The text does not explain it. The family is of the tribe of [[Yissakhar|Yissākhāř]].
 
 ## See also
 
-House: [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], the father.
+House: [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]], the father.
 
-Brothers: [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]], [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh]] and [[Yoʾel-fils-de-Yizraḥyah|Yōʾél]].
+Brothers: [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl]], [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh]] and [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl]].
 
 ## The same name
 
 Three other people bear it.
 
-- [[Yishshiyyah-de-la-famille-de-Ḥarim|Yishshiyyāh of the family of Ḥāřim]]
-- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh, son of Řəḥavyāh]]
-- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh, son of ʿUzzīʾél]]
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|YishshiYYāh of the family of Ḥāřim]]
+- [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh, son of ŘəḥavYāh]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh, son of ʿUzzīʾÉl]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Three other people bear it.
 — · יִשִּׁיָּה
 
 Several people bear this name; the number 3449 belongs to all of them.
+
+Nature : personne

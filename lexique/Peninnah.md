@@ -35,3 +35,5 @@ Son **ʾīsh** : [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]].
 ## Source
 
 6444 · פְּנִנָּה
+
+Nature : personne

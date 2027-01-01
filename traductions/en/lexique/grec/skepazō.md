@@ -10,7 +10,7 @@
 
 A blanket over someone, a shelter from the heat, armor on a body: to cover in order to protect is (*skepazō* / σκεπάζω). The verb is also used of a powerful man who protects another.
 
-**ʾĔlohīm** has sent to the Garden for three sheets of fine linen and silk. He says to [[Mikhaʾel|Mīkhāʾél]] and to three other **malʾākhīm**: “Cover *with the sheets the body* of [[ʾadam|ʾĀdām]]” (*Apocalypse of Moses*, chapter 40). They are also to pour a scented oil over him. Then the body of [[Hevel|Hèvèl]] is brought, and other sheets are used for him.
+**ʾĔlohīm** has sent to the Garden for three sheets of fine linen and silk. He says to [[Mikhaʾel|MīkhāʾÉl]] and to three other **malʾākhīm**: “Cover *with the sheets the body* of [[ʾadam|ʾĀdām]]” (*Apocalypse of Moses*, chapter 40). They are also to pour a scented oil over him. Then the body of [[Hevel|Hèvèl]] is brought, and other sheets are used for him.
 
 ## How we know this
 

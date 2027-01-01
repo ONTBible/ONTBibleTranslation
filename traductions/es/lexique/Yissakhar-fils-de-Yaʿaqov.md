@@ -51,3 +51,5 @@ Otra persona lo lleva.
 — · יִשָּׂשכָר
 
 El nombre está clasificado con el número 3485, junto con la tribu: el texto la nombra mucho más a menudo que al hombre de quien ella recibe su nombre.
+
+Nature : personne · peuple

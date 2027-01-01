@@ -14,7 +14,7 @@
 
 ## Der dritte Sohn von Řām
 
-ʿÉqèř wird ein einziges Mal genannt, nach seinen Brüdern [[Maʿats]] und [[Yamin-fils-de-Ram|Yāmīn]]. Ihr Vater [[Ram-fils-de-Yeraḥmeʾel|Řām]] ist der Erstgeborene von [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1. Chronik* 2:27).
+ʿÉqèř wird ein einziges Mal genannt, nach seinen Brüdern [[Maʿats]] und [[Yamin-fils-de-Ram|Yāmīn]]. Ihr Vater [[Ram-fils-de-Yeraḥmeʾel|Řām]] ist der Erstgeborene von [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] (*1. Chronik* 2:27).
 
 Mit diesen drei Namen ist der Zweig von [[Ram-fils-de-Yeraḥmeʾel|Řām]] schon zu Ende. Der nächste Vers geht zu einer anderen Familie über. Bedeutet der Name von ʿÉqèř, dass Fremde in die Familie gekommen waren? Man kann sich das fragen. Der Text sagt nichts davon.
 
@@ -33,3 +33,5 @@ Die Brüder: [[Maʿats]] und [[Yamin-fils-de-Ram|Yāmīn]].
 ## Source
 
 6134 · עֵקֶר
+
+Nature : personne

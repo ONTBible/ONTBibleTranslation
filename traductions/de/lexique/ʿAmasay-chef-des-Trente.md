@@ -39,3 +39,5 @@ Drei weitere Personen tragen ihn.
 — · עֲמָשַׂי
 
 Mehrere Personen tragen diesen Namen; die Nummer 6022 gehört ihnen allen.
+
+Nature : personne

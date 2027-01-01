@@ -10,7 +10,7 @@
 
 Ein Mann fragt, was er tun soll, und [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erinnert ihn an die Gebote. Er antwortet: „*Lehrer, das alles habe ich seit meiner* neotētos *befolgt*“ (*Markus* 10:20). Die (*neotēs* / νεότης) ist die Jugend, die Zeit, in der man *neos* ist.
 
-„Seit meiner Jugend“ ist eine Wendung, die im Hebräischen gut bekannt ist. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt so an 29 von 38 verglichenen Stellen (*nəʿūřīm* / נְעוּרִים | *neotēs* / νεότης) wieder. Auch [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]] sagt, dass er **YHWH** „*mi-nəʿuřāy*“ fürchtet, seit seiner Jugend (*1. Könige* 18:12).
+„Seit meiner Jugend“ ist eine Wendung, die im Hebräischen gut bekannt ist. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt so an 29 von 38 verglichenen Stellen (*nəʿūřīm* / נְעוּרִים | *neotēs* / νεότης) wieder. Auch [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadYāhū]] sagt, dass er **YHWH** „*mi-nəʿuřāy*“ fürchtet, seit seiner Jugend (*1. Könige* 18:12).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] sagt damit vor dem König [[Agrippas]], dass alle [[Ioudaioi|Yəhūdīm]] sein Leben kennen (*Apostelgeschichte* 26:4). Und [[Timoteos|Timotheos]] bekommt den Rat: „*Niemand soll deine* neotētos *verachten*“ (*1. Timotheus* 4:12).
 

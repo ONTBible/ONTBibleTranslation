@@ -21,7 +21,7 @@
 
 家人：父亲 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（雅¯季¯姆）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（济赫哩¯）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（扎弗迪¯）、[[ʾEliʿenay|ʾĔlīʿénay]]（艾˘利¯蔼纳伊）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（齐勒乐撒伊）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（艾˘利¯埃勒）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（亚˘达¯雅¯°）和 [[Beraʾyah|Bəřāʾyāh]]（伯喇¯′雅¯°）。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（雅¯季¯姆）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（济赫哩¯）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（扎弗迪¯）、[[ʾEliʿenay|ʾĔlīʿénay]]（艾˘利¯蔼纳伊）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（齐勒乐撒伊）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]]（艾˘利¯埃勒）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]]（亚˘达¯雅¯°）和 [[Beraʾyah|BəřāʾYāh]]（伯喇¯′雅¯°）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@
 ## Source
 
 8119 · שִׁמְרָת
+
+Nature : personne

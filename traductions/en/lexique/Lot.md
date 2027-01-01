@@ -8,7 +8,7 @@
 
 ## The **Shém**
 
-(*Lōt* / לוֹט). You can hear a rare verb in it, *lūt*, ==to wrap==. The sword of [[Golyat|Golyāth]] is “*wrapped in a cloak*” (*1 Samuel* 21:10 (21:9)). [[ʾEliyyahu|ʾÉliyyāhū]] wraps his face when he hears the voice (*1 Kings* 19:13). In *Isaiah* 25:7, *lōt* is even a noun: ==the veil== laid over all the peoples.
+(*Lōt* / לוֹט). You can hear a rare verb in it, *lūt*, ==to wrap==. The sword of [[Golyat|Golyāth]] is “*wrapped in a cloak*” (*1 Samuel* 21:10 (21:9)). [[ʾEliyyahu|ʾÉliYYāhū]] wraps his face when he hears the voice (*1 Kings* 19:13). In *Isaiah* 25:7, *lōt* is even a noun: ==the veil== laid over all the peoples.
 
 ==The text never makes this connection itself==, and the origin of the name remains obscure. But the ear hears it, in a man who will see so late where he is living.
 
@@ -35,7 +35,7 @@ That evening, he opens his house to two strangers. He protects them, to the poin
 
 At dawn, they have to flee. ==And he lingers.== Then the **malʾākhīm** take him by the hand, him, his **ʾishshāh** and his two daughters, “*through the compassion of **YHWH** for him*” (*Genesis* 19:16). He will say himself that a great **ḥèsèd** has kept his **nèfèsh** alive (*Genesis* 19:19).
 
-He ends up in a cave, with his daughters. They believe that no man is left on the earth, make him drunk, and have two sons by him: [[Moʾav|Mōʾāv]] and [[Ben-ʿAmmi|Bèn-ʿAmmī]] (*Genesis* 19:30-38). Two peoples will come from them. And **YHWH** will forbid [[Yisraʾel|Yisřāʾél]] to touch their land, for he has given it “*to the sons of Lōt*” (*Deuteronomy* 2:9 and 2:19).
+He ends up in a cave, with his daughters. They believe that no man is left on the earth, make him drunk, and have two sons by him: [[Moʾav|Mōʾāv]] and [[Ben-ʿAmmi|Bèn-ʿAmmī]] (*Genesis* 19:30-38). Two peoples will come from them. And **YHWH** will forbid [[Yisraʾel|YisřāʾÉl]] to touch their land, for he has given it “*to the sons of Lōt*” (*Deuteronomy* 2:9 and 2:19).
 
 ## In Greek
 
@@ -61,3 +61,5 @@ The places: [[Sedom|Sədom]] where he settles, [[Tsoʿař]] where he takes refug
 
 3876 · לוֹט
 G3091 · Λώτ
+
+Nature : personne

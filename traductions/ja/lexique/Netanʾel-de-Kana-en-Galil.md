@@ -11,23 +11,23 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Nəthanʾél* / נְתַנְאֵל | *Nathanaēl* / Ναθαναήλ)（ネ˘サ゚ンエーㇽ゚）。ヘブライ語の名で、ギリシア語はそれをほぼそのまま写しています。「**ʾÉl**（エーㇽ゚）は与えた」。**ʾÉl**（エーㇽ゚）は神の名の一つです。
+(*NəthanʾÉl* / נְתַנְאֵל | *Nathanaēl* / Ναθαναήλ)（ネ˘サ゚ンエーㇽ゚）。ヘブライ語の名で、ギリシア語はそれをほぼそのまま写しています。「**ʾÉl**（エーㇽ゚）は与えた」。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## 「Nātsəřath（ナーツェ˘ラㇲ゚）から？」
 
 [[Filippos-l-un-des-Douze|Filippos]]（フィリ゚ッポㇲ）は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）に出会ったばかりです。走って行って、それをNəthanʾél（ネ˘サ゚ンエーㇽ゚）に告げます。[[Mosheh|Moshèh]]（モシェ）と、**YHWH**の言葉を伝えた**nəvīʾīm**（ネ˘ヴィーイーㇺ）とが語っている、その人を、わたしたちは見つけた。[[Natsrat|Nātsəřath]]（ナーツェ˘ラㇲ゚）から来た人だ、と。
 
-Nəthanʾél（ネ˘サ゚ンエーㇽ゚）は納得しません。「[[Natsrat|Nātsəřath]]（ナーツェ˘ラㇲ゚）*から、何かよいものが来るだろうか*」（*ヨハネ福音書* 1:46）。彼自身は、同じ[[Galil|Gālīl]]（ガーリ゚ーㇽ゚）の村Kana（カナ）の人です（*ヨハネ福音書* 21:2）。[[Filippos-l-un-des-Douze|Filippos]]（フィリ゚ッポㇲ）は言い争いません。「*来て、見なさい*」。
+NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）は納得しません。「[[Natsrat|Nātsəřath]]（ナーツェ˘ラㇲ゚）*から、何かよいものが来るだろうか*」（*ヨハネ福音書* 1:46）。彼自身は、同じ[[Galil|Gālīl]]（ガーリ゚ーㇽ゚）の村Kana（カナ）の人です（*ヨハネ福音書* 21:2）。[[Filippos-l-un-des-Douze|Filippos]]（フィリ゚ッポㇲ）は言い争いません。「*来て、見なさい*」。
 
 ## いちじくの木の下で
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）は、彼が近づいて来るのを見て言います。「*見なさい、まことの[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の人だ。この人には偽りがない*」（*ヨハネ福音書* 1:47）。Nəthanʾél（ネ˘サ゚ンエーㇽ゚）は驚きます。どうしてわたしを知っているのですか。「[[Filippos-l-un-des-Douze|Filippos]]（フィリ゚ッポㇲ）*があなたを呼ぶ前に、あなたがいちじくの木の下にいたとき、わたしはあなたを見た*」（*ヨハネ福音書* 1:48）。
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）は、彼が近づいて来るのを見て言います。「*見なさい、まことの[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の人だ。この人には偽りがない*」（*ヨハネ福音書* 1:47）。NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）は驚きます。どうしてわたしを知っているのですか。「[[Filippos-l-un-des-Douze|Filippos]]（フィリ゚ッポㇲ）*があなたを呼ぶ前に、あなたがいちじくの木の下にいたとき、わたしはあなたを見た*」（*ヨハネ福音書* 1:48）。
 
-そのいちじくの木の下で何があったのかは、分かっていません。けれども、Nəthanʾél（ネ˘サ゚ンエーㇽ゚）にはこの言葉で十分でした。「*Rabbi、あなたは神の子です。あなたは[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）です*」、つまり、その王です、と（*ヨハネ福音書* 1:49）。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）は、もっと大きなことを見るだろう、と彼に約束します。
+そのいちじくの木の下で何があったのかは、分かっていません。けれども、NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）にはこの言葉で十分でした。「*Rabbi、あなたは神の子です。あなたは[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）です*」、つまり、その王です、と（*ヨハネ福音書* 1:49）。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）は、もっと大きなことを見るだろう、と彼に約束します。
 
 ## 湖の岸で
 
-書の終わりに、彼はまた現れます。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）は死に、それから生きている姿を見せました。Nəthanʾél（ネ˘サ゚ンエーㇽ゚）は、[[Kefaʾ|Kéfāʾ]]（ケーファーʾ）、[[Toma|Toma]]（トマ）、ほかの四人とともに、一晩じゅう漁をします。何もとれません。朝になると、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）が岸で待っています（*ヨハネ福音書* 21:2-4）。
+書の終わりに、彼はまた現れます。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）は死に、それから生きている姿を見せました。NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）は、[[Kefaʾ|Kéfāʾ]]（ケーファーʾ）、[[Toma|Toma]]（トマ）、ほかの四人とともに、一晩じゅう漁をします。何もとれません。朝になると、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）が岸で待っています（*ヨハネ福音書* 21:2-4）。
 
 十二人のどの一覧にも、彼の名はありません。彼のことを語るのは、*ヨハネ福音書*だけです。
 
@@ -43,16 +43,16 @@ Nəthanʾél（ネ˘サ゚ンエーㇽ゚）は納得しません。「[[Natsrat
 
 ほかに10人がこの名を持っています。
 
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Yədaʿyāh（イェ˘ダʿァヤー）の第二の一族の人]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Tsūʿāř（ツゥーʿアーㇽ）の息子]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Yishay（イィシャィ）の息子]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、ラッパを吹くkohén（コヘーン）]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、城壁の祝いの奏者]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、書記Shəmaʿyāh（シェ˘マʿァヤー）の父]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、YədaʿYāh（イェ˘ダʿァヤー）の第二の一族の人]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Tsūʿāř（ツゥーʿアーㇽ）の息子]]
+- [[Netanʾel-fils-de-Yishay|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Yishay（イィシャィ）の息子]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、KōnanYāhū（コーナンヤーフー）の兄弟]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、ラッパを吹くkohén（コヘーン）]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、城壁の祝いの奏者]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、書記Shəmaʿyāh（シェ˘マʿァヤー）の父]]
 
 ## どうして分かるのか
 
@@ -66,3 +66,5 @@ Nəthanʾél（ネ˘サ゚ンエーㇽ゚）は納得しません。「[[Natsrat
 G3482 · Ναθαναήλ
 
 ここに示したヘブライ語は、その後ろにある名です。
+
+Nature : personne

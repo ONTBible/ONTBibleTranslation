@@ -28,7 +28,7 @@ Her brothers: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-
 
 One other person bears it.
 
-- [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh, wife of ʿOthnīʾél]]
+- [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh, wife of ʿOthnīʾÉl]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · עַכְסָה
 
 Several people bear this name; the number 5915 belongs to all of them.
+
+Nature : personne

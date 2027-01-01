@@ -16,7 +16,7 @@ Cinq jours après, les accusateurs arrivent. Leur avocat commence par des compli
 
 ## « Pour l'instant, va-t'en »
 
-Fēlix revient avec [[Drousilla]], sa **ʾishshāh**, qui est Yəhūdīth, du peuple de [[Yisraʾel|Yisřāʾél]]. Il fait venir [[Shaʾul-de-Tarsos|Shāʾūl]]. Celui-ci parle de la **tsədāqāh**, la conduite droite, de la maîtrise de soi et du jugement à venir. ==Le juge prend peur devant son prisonnier.== Il l'arrête : « *Pour l'instant, va-t'en* » (*Actes* 24:25).
+Fēlix revient avec [[Drousilla]], sa **ʾishshāh**, qui est Yəhūdīth, du peuple de [[Yisraʾel|YisřāʾÉl]]. Il fait venir [[Shaʾul-de-Tarsos|Shāʾūl]]. Celui-ci parle de la **tsədāqāh**, la conduite droite, de la maîtrise de soi et du jugement à venir. ==Le juge prend peur devant son prisonnier.== Il l'arrête : « *Pour l'instant, va-t'en* » (*Actes* 24:25).
 
 Il le rappelle pourtant souvent. Le texte donne la raison : il espère que [[Shaʾul-de-Tarsos|Shāʾūl]] lui donnera de l'argent (*Actes* 24:26).
 
@@ -38,3 +38,5 @@ Sa **ʾishshāh** : [[Drousilla]].
 G5344 · Φῆλιξ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Φῆλιξ.
+
+Nature : personne

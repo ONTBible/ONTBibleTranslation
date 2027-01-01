@@ -38,3 +38,5 @@ El que viene de allí: [[Mikhah|Mīkhāh]]. Las ciudades vecinas: [[Gat|Gath]] y
 4182 · מוֹרֶשֶׁת גַּת
 
 El nombre del habitante, *Mōřashtī*, tiene el número 4183.
+
+Nature : lieu

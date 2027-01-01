@@ -31,3 +31,5 @@ Its **mèlèkh**: [[Yovav-melekh-de-Madon|Yōvāv]]. The one who calls on him: [
 ## Source
 
 4068 · מָדוֹן
+
+Nature : lieu

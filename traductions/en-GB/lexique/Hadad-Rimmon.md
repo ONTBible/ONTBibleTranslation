@@ -16,15 +16,15 @@
 
 ## A mourning that stayed famous
 
-[[Zekharyah-le-naviʾ|Zəkhařyāh]] announces a day when all [[Yerushalayim|Yəřūshālayim]] will weep. He looks for a comparison everyone knows: “*like the mourning of Hădad-Řimmōn, in the plain of* [[Megiddo|Məgiddōn]]” (*Zechariah* 12:11). He does not explain it. Today, ==we no longer know which mourning he was speaking of==.
+[[Zekharyah-le-naviʾ|ZəkhařYāh]] announces a day when all [[Yerushalayim|Yəřūshālayim]] will weep. He looks for a comparison everyone knows: “*like the mourning of Hădad-Řimmōn, in the plain of* [[Megiddo|Məgiddōn]]” (*Zechariah* 12:11). He does not explain it. Today, ==we no longer know which mourning he was speaking of==.
 
-- It may be a place. The **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] was killed near [[Megiddo|Məgiddō]], and he was mourned for a long time.
+- It may be a place. The **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] was killed near [[Megiddo|Məgiddō]], and he was mourned for a long time.
 - It may be a rite, weeping for a god.
-- An old translation into Aramaic sees a man in it, the one said to have killed the **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]]. It then counts two mournings: the one for [[ʾAḥʾav|ʾAḥʾāv]], and the one for [[Yoʾshiyyahu|Yoʾshiyyāhū]] in the plain.
+- An old translation into Aramaic sees a man in it, the one said to have killed the **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]]. It then counts two mournings: the one for [[ʾAḥʾav|ʾAḥʾāv]], and the one for [[Yoʾshiyyahu|YoʾshiYYāhū]] in the plain.
 
 ## See also
 
-The plain: [[Megiddo|Məgiddō]]. The one who is perhaps mourned there: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+The plain: [[Megiddo|Məgiddō]]. The one who is perhaps mourned there: [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 ## How we know this
 

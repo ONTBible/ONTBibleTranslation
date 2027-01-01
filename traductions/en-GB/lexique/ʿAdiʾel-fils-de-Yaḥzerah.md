@@ -1,4 +1,4 @@
-# ʿĂdīʾél, son of Yaḥzéřāh
+# ʿĂdīʾÉl, son of Yaḥzéřāh
 
 ## Pronunciation
 
@@ -9,13 +9,13 @@
 
 ## The **Shém**
 
-(*ʿĂdīʾél* / עֲדִיאֵל) means “**ʾÉl** is an ornament”, a jewel one wears. **ʾÉl** is the name of God in the singular.
+(*ʿĂdīʾÉl* / עֲדִיאֵל) means “**ʾÉl** is an ornament”, a jewel one wears. **ʾÉl** is the name of God in the singular.
 
 ## A name that changes from one list to the other
 
-His son [[Maʿsay]] is one of the **kohănīm** settled in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. It is to introduce this son that *1 Chronicles* 9:12 names ʿĂdīʾél.
+His son [[Maʿsay]] is one of the **kohănīm** settled in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. It is to introduce this son that *1 Chronicles* 9:12 names ʿĂdīʾÉl.
 
-The list in *Nehemiah* gives an almost identical line. It ends with the same ancestor, [[ʾImmer-pere-de-Meshillemit|ʾImméř]]. But in the place of ʿĂdīʾél, it writes ʿĂzařʾél (*Nehemiah* 11:13). He may be the same man under two names. The text does not explain it.
+The list in *Nehemiah* gives an almost identical line. It ends with the same ancestor, [[ʾImmer-pere-de-Meshillemit|ʾImméř]]. But in the place of ʿĂdīʾÉl, it writes ʿĂzařʾÉl (*Nehemiah* 11:13). He may be the same man under two names. The text does not explain it.
 
 ## See also
 
@@ -27,8 +27,8 @@ Son: [[Maʿsay]].
 
 Two other people bear it.
 
-- [[ʿAdiʾel-de-la-tribu-de-Shimʿon|ʿĂdīʾél of the tribe of Shimʿōn]]
-- [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél, father of ʿAzmāwèth]]
+- [[ʿAdiʾel-de-la-tribu-de-Shimʿon|ʿĂdīʾÉl of the tribe of Shimʿōn]]
+- [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾÉl, father of ʿAzmāwèth]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Two other people bear it.
 — · עֲדִיאֵל
 
 Several people bear this name; the number 5717 belongs to all of them.
+
+Nature : personne

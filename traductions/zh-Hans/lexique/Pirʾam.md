@@ -27,3 +27,5 @@ Piřʾām（皮尔阿¯姆）是上去攻打 [[Givʿon|Givʿōn]]（吉弗俄¯�
 ## Source
 
 6502 · פִּרְאָם
+
+Nature : personne

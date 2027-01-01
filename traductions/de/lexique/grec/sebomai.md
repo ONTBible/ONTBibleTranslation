@@ -14,11 +14,11 @@ Vor etwas, das größer ist als er, bleibt jemand stehen und wagt es nicht. Das 
 
 ### Nur mit den Lippen
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nimmt [[Yeshaʿyahu|Yəshaʿyāhū]] auf: „*Vergeblich* sebontai *sie mich, denn was sie lehren, sind Gebote* von **ʾănāshīm**“ (*Matthäus* 15:9; *Markus* 7:7). Im Hebräischen spricht der Vers von **yiřʾāh**: Ihre **yiřʾāh** vor **YHWH** ist nur ein angelerntes Menschengebot (*Jesaja* 29:13). „Vergeblich“ sagt er nicht: Das kommt aus dem griechischen Text.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nimmt [[Yeshaʿyahu|YəshaʿYāhū]] auf: „*Vergeblich* sebontai *sie mich, denn was sie lehren, sind Gebote* von **ʾănāshīm**“ (*Matthäus* 15:9; *Markus* 7:7). Im Hebräischen spricht der Vers von **yiřʾāh**: Ihre **yiřʾāh** vor **YHWH** ist nur ein angelerntes Menschengebot (*Jesaja* 29:13). „Vergeblich“ sagt er nicht: Das kommt aus dem griechischen Text.
 
 ### Die, die ʾĔlohīm verehren
 
-Die acht anderen Stellen stehen in der Apostelgeschichte. Sechsmal bezeichnet das Wort Menschen, Frauen und Männer, nach dem, was sie verehren. [[Ludia]], die mit Purpur handelt, ist „sebomenē **ʾĔlohīm**“ (*Apostelgeschichte* 16:14). In [[Thessalonike|Thessalonikē]] ist es „*eine große Menge von* sebomenōn [[Hellenes|Hellēnes]]“ (*Apostelgeschichte* 17:4). Gewöhnlich sieht man in ihnen **gōyim**, die sich vom **ʾĔlohīm** von [[Yisraʾel|Yisřāʾél]] angezogen fühlen. Aber ein Vers spricht von „sebomenōn *Proselyten*“ (*Apostelgeschichte* 13:43), und die Grenze zwischen den beiden Gruppen ist nicht scharf.
+Die acht anderen Stellen stehen in der Apostelgeschichte. Sechsmal bezeichnet das Wort Menschen, Frauen und Männer, nach dem, was sie verehren. [[Ludia]], die mit Purpur handelt, ist „sebomenē **ʾĔlohīm**“ (*Apostelgeschichte* 16:14). In [[Thessalonike|Thessalonikē]] ist es „*eine große Menge von* sebomenōn [[Hellenes|Hellēnes]]“ (*Apostelgeschichte* 17:4). Gewöhnlich sieht man in ihnen **gōyim**, die sich vom **ʾĔlohīm** von [[Yisraʾel|YisřāʾÉl]] angezogen fühlen. Aber ein Vers spricht von „sebomenōn *Proselyten*“ (*Apostelgeschichte* 13:43), und die Grenze zwischen den beiden Gruppen ist nicht scharf.
 
 Dasselbe Verb gilt auch für andere Kulte. In [[Efesos]] sorgt sich ein Silberschmied um [[Artemis|Artémis]], „*die ganz* [[Asia]] *und die bewohnte Welt* sebetai“ (*Apostelgeschichte* 19:27).
 

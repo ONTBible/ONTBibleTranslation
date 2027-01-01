@@ -49,3 +49,5 @@ Otra persona lo lleva.
 — · חֶצְרוֹן
 
 Varias personas llevan este nombre; el número 2696 es el de todas ellas.
+
+Nature : personne

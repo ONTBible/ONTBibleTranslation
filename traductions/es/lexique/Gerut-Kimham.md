@@ -17,7 +17,7 @@
 
 ## El último alto
 
-[[Yerushalayim|Yəřūshālayim]] está destruida. [[Bavel|Bāvèl]] ha nombrado a un gobernador, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], y [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] acaba de asesinarlo. Los que quedan tienen miedo de que los castiguen. [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] se los lleva: soldados, mujeres, niños.
+[[Yerushalayim|Yəřūshālayim]] está destruida. [[Bavel|Bāvèl]] ha nombrado a un gobernador, [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], y [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]] acaba de asesinarlo. Los que quedan tienen miedo de que los castiguen. [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] se los lleva: soldados, mujeres, niños.
 
 «*Fueron y se detuvieron en Géřūth Kimhām, que está al lado de [[Beit-Leḥem|Béth Lèḥèm]], para ir a [[Mitsrayim|Mitsřayim]]*» (*Jeremías* 41:17). Es quizá una posada en el camino.
 
@@ -36,3 +36,5 @@ Aquel cuyo nombre lleva: [[Kimham|Kimhām]]. La ciudad vecina: [[Beit-Leḥem|B�
 ## Source
 
 1628 · גֵּרוּת כִּמְהָם
+
+Nature : lieu

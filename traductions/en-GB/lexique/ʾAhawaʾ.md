@@ -37,3 +37,5 @@ The one who leads the journey: [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. The one
 ## Source
 
 163 · אַהֲוָא
+
+Nature : lieu

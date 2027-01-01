@@ -1,4 +1,4 @@
-# ʿĀdīn, jefe del pueblo bajo Nəḥèmyāh
+# ʿĀdīn, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -35,3 +35,5 @@ Otra persona lo lleva.
 — · עָדִין
 
 Varias personas llevan este nombre; el número 5720 es el de todas ellas.
+
+Nature : personne

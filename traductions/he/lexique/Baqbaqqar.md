@@ -26,3 +26,5 @@
 ## Source
 
 1230 · בַּקְבַּקַּר
+
+Nature : personne

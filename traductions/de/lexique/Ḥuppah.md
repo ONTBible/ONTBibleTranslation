@@ -15,7 +15,7 @@
 
 ## Die dreizehnte Dienstabteilung
 
-Dieser schöne Name gehört einem **kohén**, einem Mann, der am Altar dient. Mit ihm eröffnet das Los die zweite Hälfte der vierundzwanzig Dienstabteilungen: Er hat die dreizehnte (*1. Chronik* 24:13). Der Schreiber [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] trägt ihn ein und geht dann zu [[Yeshevʾav|Yèshèvʾāv]] über. Kein anderer Mann der Bibel heißt Ḥuppāh. Seine Familie wird nicht unter denen genannt, die aus [[Bavel|Bāvèl]] zurückkehren.
+Dieser schöne Name gehört einem **kohén**, einem Mann, der am Altar dient. Mit ihm eröffnet das Los die zweite Hälfte der vierundzwanzig Dienstabteilungen: Er hat die dreizehnte (*1. Chronik* 24:13). Der Schreiber [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh]] trägt ihn ein und geht dann zu [[Yeshevʾav|Yèshèvʾāv]] über. Kein anderer Mann der Bibel heißt Ḥuppāh. Seine Familie wird nicht unter denen genannt, die aus [[Bavel|Bāvèl]] zurückkehren.
 
 ## Woher wir das wissen
 
@@ -26,3 +26,5 @@ Dieser schöne Name gehört einem **kohén**, einem Mann, der am Altar dient. Mi
 ## Source
 
 2647 · חֻפָּה
+
+Nature : personne

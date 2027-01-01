@@ -31,3 +31,5 @@ Ses frères : [[Parshandataʾ|Pařshandāthāʾ]], [[ʾAspataʾ|ʾAspāthāʾ]],
 ## Source
 
 1813 · דַּלְפוֹן
+
+Nature : personne

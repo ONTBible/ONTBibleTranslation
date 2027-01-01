@@ -33,3 +33,5 @@
 ## Source
 
 G963 · Βηθανία
+
+Nature : lieu

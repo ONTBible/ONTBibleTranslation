@@ -12,7 +12,7 @@ When you have come off worse, something remains: a defeat, a loss. That is the (
 
 Members of the **qāhāl** of [[Korinthos]] are dragging one another before the judges. [[Shaʾul-de-Tarsos|Shāʾūl]] writes to them: “*It is already altogether a* hēttēma *for you to have lawsuits with one another*” (*1 Corinthians* 6:7). He asks at once: “*Why not rather let yourselves be wronged?*”
 
-To the Romans, he speaks of those of [[Yisraʾel|Yisřāʾél]] who stumbled: “*if their misstep is the wealth of the world, and their* hēttēma *the wealth of the* **gōyim**” (*Romans* 11:12). “*How much more*”, he goes on, their *plērōma*, their fullness. Because of that word, some hear “diminishing” here, while others keep “defeat”.
+To the Romans, he speaks of those of [[Yisraʾel|YisřāʾÉl]] who stumbled: “*if their misstep is the wealth of the world, and their* hēttēma *the wealth of the* **gōyim**” (*Romans* 11:12). “*How much more*”, he goes on, their *plērōma*, their fullness. Because of that word, some hear “diminishing” here, while others keep “defeat”.
 
 ## How we know this
 

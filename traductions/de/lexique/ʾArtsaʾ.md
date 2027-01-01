@@ -27,3 +27,5 @@ Gehörte ʾAřtsāʾ zur Verschwörung? Der Text sagt es nicht. Er sagt auch nic
 ## Source
 
 777 · אַרְצָא
+
+Nature : personne

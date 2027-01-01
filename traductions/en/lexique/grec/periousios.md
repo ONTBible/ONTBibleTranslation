@@ -12,7 +12,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gave himself, says the letter to [[Titos]], to “*purify for himself a* periousios *people, eager for beautiful works*” (*Titus* 2:14).
 
-In everyday Greek, (*periousios* / περιούσιος) is said of someone who has more than he needs. The expression “*periousios* people” is found in the Septuagint, the Greek translation of the Hebrew Bible. Three uses compared, and all three times (*səgullāh* / סְגֻלָּה | *periousios* / περιούσιος), “the possession”. **YHWH** chose [[Yisraʾel|Yisřāʾél]] “*to be for him a people of* səgullāh, *among all the peoples*” (*Deuteronomy* 7:6).
+In everyday Greek, (*periousios* / περιούσιος) is said of someone who has more than he needs. The expression “*periousios* people” is found in the Septuagint, the Greek translation of the Hebrew Bible. Three uses compared, and all three times (*səgullāh* / סְגֻלָּה | *periousios* / περιούσιος), “the possession”. **YHWH** chose [[Yisraʾel|YisřāʾÉl]] “*to be for him a people of* səgullāh, *among all the peoples*” (*Deuteronomy* 7:6).
 
 ## How we know this
 

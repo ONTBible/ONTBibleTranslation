@@ -45,3 +45,5 @@ Otras dos personas lo llevan.
 — · רֶקֶם
 
 Varias personas llevan este nombre; el número 7552 es el de todas ellas.
+
+Nature : personne

@@ -22,3 +22,5 @@
 ## Source
 
 1577 · גָּמוּל
+
+Nature : personne

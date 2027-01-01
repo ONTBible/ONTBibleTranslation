@@ -32,3 +32,5 @@
 ## Source
 
 5548 · סַלְכָה
+
+Nature : lieu

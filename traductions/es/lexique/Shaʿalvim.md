@@ -43,3 +43,5 @@ Sus vecinos: [[Dan|Dān]], [[ʾAyyalon|ʾAyyālōn]]. Los que se quedan en ella:
 ## Source
 
 8169 · שַׁעַלְבִים
+
+Nature : lieu

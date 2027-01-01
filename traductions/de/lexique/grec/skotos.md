@@ -14,11 +14,11 @@ Mitten am Tag „*kam* skotos *über die ganze* **ʾèřèts**, *bis zur neunten
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet das Wort sehr regelmäßig. An 68 von 87 verglichenen Stellen steht (*ḥoshèkh* / חֹשֶׁךְ | *skotos* / σκότος). ==Es ist die Dunkelheit, die vor dem ersten Wort über der Tiefe lag== (*Genesis* 1:2).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] scheint an diese Szene zu denken, wenn er von **ʾĔlohīm** spricht, „*der gesagt hat: Aus* skotous *wird das Licht leuchten*“ (*2. Korinther* 4:6). Auch bei [[Yoʾel|Yōʾél]], den [[Kefaʾ|Kéfāʾ]] zitiert, hat das Hebräische *ḥoshèkh*: „*Die Sonne wird in* skotos *verwandelt werden*“ (*Apostelgeschichte* 2:20).
+[[Shaʾul-de-Tarsos|Shāʾūl]] scheint an diese Szene zu denken, wenn er von **ʾĔlohīm** spricht, „*der gesagt hat: Aus* skotous *wird das Licht leuchten*“ (*2. Korinther* 4:6). Auch bei [[Yoʾel|YōʾÉl]], den [[Kefaʾ|Kéfāʾ]] zitiert, hat das Hebräische *ḥoshèkh*: „*Die Sonne wird in* skotos *verwandelt werden*“ (*Apostelgeschichte* 2:20).
 
 ### Eine Dunkelheit, in der man wohnt
 
-Das Wort meint auch eine Lage. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] kündigt ein Licht aus der Höhe an, „*um denen zu leuchten, die im* skotei *und im Schatten des Todes sitzen*“ (*Lukas* 1:79). Anderswo entscheidet man sich für ihn: „*Die Menschen haben den* skotos *mehr geliebt als das Licht*“ (*Johannes* 3:19).
+Das Wort meint auch eine Lage. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] kündigt ein Licht aus der Höhe an, „*um denen zu leuchten, die im* skotei *und im Schatten des Todes sitzen*“ (*Lukas* 1:79). Anderswo entscheidet man sich für ihn: „*Die Menschen haben den* skotos *mehr geliebt als das Licht*“ (*Johannes* 3:19).
 
 Der Brief an die Epheser sagt nicht einmal mehr „in“: „*Ihr wart einst* skotos, *und jetzt seid ihr Licht im Herrn*“ (*Epheser* 5:8).
 

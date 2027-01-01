@@ -35,3 +35,5 @@ La ciudad de antes: [[Filippoi]]. Las ciudades de después: [[Apollonia]] y [[Th
 ## Source
 
 G295 · Ἀμφίπολις
+
+Nature : lieu

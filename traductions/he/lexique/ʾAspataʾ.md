@@ -32,3 +32,5 @@
 ## Source
 
 630 · אַסְפָּתָא
+
+Nature : personne

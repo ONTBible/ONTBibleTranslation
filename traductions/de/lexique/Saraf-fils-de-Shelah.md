@@ -8,7 +8,7 @@
 
 ## Der **Shém**
 
-(*Sāřāf* / שָׂרָף). Der Name bedeutet „brennend“. Dasselbe Wort bezeichnet die Schlange, die [[Mosheh|Moshèh]] in der Wüste formt (*Numeri* 21:8), und die Wesen mit sechs Flügeln, die [[Yeshaʿyahu|Yəshaʿyāhū]] sieht (*Jesaja* 6:2).
+(*Sāřāf* / שָׂרָף). Der Name bedeutet „brennend“. Dasselbe Wort bezeichnet die Schlange, die [[Mosheh|Moshèh]] in der Wüste formt (*Numeri* 21:8), und die Wesen mit sechs Flügeln, die [[Yeshaʿyahu|YəshaʿYāhū]] sieht (*Jesaja* 6:2).
 
 ## Mit Yōʾāsh, in Mōʾāv
 
@@ -29,3 +29,5 @@ Die Brüder: [[ʿEr-fils-de-Shelah|ʿÉř]], [[Laʿdah|Laʿdāh]], [[Yoqim|Yōq�
 ## Source
 
 8315 · שָׂרָף
+
+Nature : personne

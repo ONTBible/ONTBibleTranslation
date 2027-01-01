@@ -22,7 +22,7 @@ Near [[Sukhar]], in [[Shomron|Shoməřōn]], there is “*the* khōriou *that* [
 
 Seven of the ten uses are in *Acts of the Apostles*, and money is often close by. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], who handed over [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], “*acquired a* khōrion *with the wages of injustice*” (*Acts of the Apostles* 1:18). He falls, his body bursts open, and the people who live in [[Yerushalayim|Yəřūshālayim]] call the place “Khōrion *of Blood*” (*Acts of the Apostles* 1:19).
 
-Further on, those who own *khōria* sell them and bring the money for those who are in need (*Acts of the Apostles* 4:34). [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] sells too, but keeps part of the money. [[Kefaʾ|Kéfāʾ]] asks him why he has “*held back part of the price of the* khōriou” (*Acts of the Apostles* 5:3).
+Further on, those who own *khōria* sell them and bring the money for those who are in need (*Acts of the Apostles* 4:34). [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] sells too, but keeps part of the money. [[Kefaʾ|Kéfāʾ]] asks him why he has “*held back part of the price of the* khōriou” (*Acts of the Apostles* 5:3).
 
 ## How we know this
 

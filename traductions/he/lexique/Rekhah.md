@@ -30,3 +30,5 @@
 ## Source
 
 7397 b · רֵכָה
+
+Nature : lieu

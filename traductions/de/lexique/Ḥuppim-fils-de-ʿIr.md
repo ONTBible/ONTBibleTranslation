@@ -43,3 +43,5 @@ Eine weitere Person trägt ihn.
 — · חֻפִּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 2650 gehört ihnen allen.
+
+Nature : personne

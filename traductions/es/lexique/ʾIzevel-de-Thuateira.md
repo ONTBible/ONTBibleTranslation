@@ -53,3 +53,5 @@ La reina: [[ʾIzevel|ʾĪzèvèl]]. La ciudad: [[Thuateira|Thuateira]]. Otra muj
 G2403 · Ἰεζάβελ
 
 El número hebreo del nombre, 348, es el de la reina.
+
+Nature : personne

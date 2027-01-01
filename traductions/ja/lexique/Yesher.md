@@ -29,3 +29,5 @@ Yéshèř（イェーシェㇽ）は、[[Kalev-fils-de-Ḥetsron|Kālév]]（カ
 ## Source
 
 3475 · יֵשֶׁר
+
+Nature : personne

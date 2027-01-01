@@ -26,3 +26,5 @@ Kleopas answers: “*Are you the only one staying in [[Yerushalayim|Yəřūshāl
 G2810 · Κλεοπᾶς
 
 This name comes to us only from the Greek of the New Testament: Κλεόπας.
+
+Nature : personne

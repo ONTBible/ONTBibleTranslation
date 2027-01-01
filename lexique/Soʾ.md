@@ -12,7 +12,7 @@
 
 ## L'aide qui ne vient pas
 
-Le petit royaume de [[Yisraʾel|Yisřāʾél]] paie chaque année un tribut à [[ʾAssur|ʾAshshūř]]. Son **mèlèkh**, [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], veut s'en libérer. Il envoie des messagers à Sōʾ, **mèlèkh** de [[Mitsrayim|Mitsřayim]], et cesse de payer (*2 Rois* 17:4).
+Le petit royaume de [[Yisraʾel|YisřāʾÉl]] paie chaque année un tribut à [[ʾAssur|ʾAshshūř]]. Son **mèlèkh**, [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], veut s'en libérer. Il envoie des messagers à Sōʾ, **mèlèkh** de [[Mitsrayim|Mitsřayim]], et cesse de payer (*2 Rois* 17:4).
 
 [[ʾAssur|ʾAshshūř]] l'apprend et met [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] en prison. Puis [[Shomron|Shoməřōn]] est encerclée pendant trois ans. Le texte ne parle d'aucune réponse de Sōʾ, et d'aucune armée venue de [[Mitsrayim|Mitsřayim]]. On ne sait pas avec certitude quel **mèlèkh** se cache derrière ce nom si court. Aucun autre verset ne le nomme.
 
@@ -25,3 +25,5 @@ Le petit royaume de [[Yisraʾel|Yisřāʾél]] paie chaque année un tribut à [
 ## Source
 
 5471 · סוֹא
+
+Nature : personne

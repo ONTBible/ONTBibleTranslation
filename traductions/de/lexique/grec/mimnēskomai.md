@@ -18,7 +18,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt mit d
 
 Wenn er sich erinnert, kann eine Tat folgen. Während des **mabbūl** „*erinnerte sich* **ʾĔlohīm** *an* [[Noaḥ]]“; im selben Satz lässt er eine **řūaḥ** über die **ʾèřèts** ziehen, und das Wasser sinkt (*Genesis* 8:1). **YHWH** erinnert sich an [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], und sie wird mit einem Sohn schwanger (*1. Samuel* 1:19-20). Nirgends steht, dass er sie vergessen hatte: ==Sich an jemanden erinnern heißt, sich ihm zuzuwenden und zu handeln==.
 
-[[Miryam-mère-de-Yeshuaʿ|Miřyām]] singt in dieser Sprache: „*Er hat seinem Knecht* [[Yisraʾel|Yisřāʾél]] *geholfen,* mnēsthēnai *seiner Güte*“, das heißt: indem er sich an sie erinnerte (*Lukas* 1:54).
+[[Miryam-mère-de-Yeshuaʿ|Miřyām]] singt in dieser Sprache: „*Er hat seinem Knecht* [[Yisraʾel|YisřāʾÉl]] *geholfen,* mnēsthēnai *seiner Güte*“, das heißt: indem er sich an sie erinnerte (*Lukas* 1:54).
 
 ### „Erinnere dich an mich“
 

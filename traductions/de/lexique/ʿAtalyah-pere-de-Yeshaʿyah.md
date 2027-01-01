@@ -1,4 +1,4 @@
-# ʿĂthalyāh, Vater von Yəshaʿyāh
+# ʿĂthalYāh, Vater von YəshaʿYāh
 
 ## Aussprache
 
@@ -10,23 +10,23 @@
 
 ## Der **Shém**
 
-(*ʿĂthalyāh* / עֲתַלְיָה). Der Name bedeutet vielleicht „Yāh ist erhöht“. Yāh ist eine Kurzform von **YHWH**.
+(*ʿĂthalYāh* / עֲתַלְיָה). Der Name bedeutet vielleicht „Yāh ist erhöht“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Der Name einer Königin
 
-Dieser Name wird Männern und Frauen gegeben. Die bekannteste ist eine Königin von [[Yehudah|Yəhūdāh]], [[ʿAtalyah|ʿĂthalyāh]], die die Macht ergriff, indem sie die Königsfamilie töten ließ (*2. Könige* 11:1).
+Dieser Name wird Männern und Frauen gegeben. Die bekannteste ist eine Königin von [[Yehudah|Yəhūdāh]], [[ʿAtalyah|ʿĂthalYāh]], die die Macht ergriff, indem sie die Königsfamilie töten ließ (*2. Könige* 11:1).
 
-Dieser hier ist ein Mann aus der Familie von [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], die nach [[Bavel|Bāvèl]] verbannt war. Sein Sohn [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]] führt mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] siebzig Männer daraus zurück (*Esra* 8:7). Mehr weiß man nicht über ihn.
+Dieser hier ist ein Mann aus der Familie von [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], die nach [[Bavel|Bāvèl]] verbannt war. Sein Sohn [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh]] führt mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] siebzig Männer daraus zurück (*Esra* 8:7). Mehr weiß man nicht über ihn.
 
 ## Siehe auch
 
-Der Sohn: [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]].
+Der Sohn: [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh, Sohn von Yəřoḥām]]
+- [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh, Sohn von Yəřoḥām]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · עֲתַלְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6271 gehört ihnen allen.
+
+Nature : personne

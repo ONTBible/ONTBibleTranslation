@@ -13,7 +13,7 @@
 
 ## Near the scales
 
-The gold and silver of [[Bavel|Bāvèl]] had been entrusted, at the start, to **kohănīm** and [[Lewi|Ləwiyyim]]. On arrival, it is the same. The **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] and [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]] receive the load, and two [[Lewi|Ləwiyyim]] are with them: Yōzāvād, son of [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], and [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]] (*Ezra* 8:33).
+The gold and silver of [[Bavel|Bāvèl]] had been entrusted, at the start, to **kohănīm** and [[Lewi|Ləwiyyim]]. On arrival, it is the same. The **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] and [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]] receive the load, and two [[Lewi|Ləwiyyim]] are with them: Yōzāvād, son of [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], and [[Noʿadyah-fils-de-Binnuy|NōʿadYāh]] (*Ezra* 8:33).
 
 A [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] of [[Lewi|Léwī]] is named soon after among the men married to foreign women (*Ezra* 10:23). He is perhaps the same man.
 
@@ -28,13 +28,13 @@ Ten other people bear it.
 - [[Yozavad-de-Gederah|Yōzāvād of Gədéřāh]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād, Léwī married to a foreign woman]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād, in charge of the outside work]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, leader of the Ləwiyyim under Yoʾshiyyāhū]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, leader of the Ləwiyyim under YoʾshiYYāhū]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād, son of Shimʿāth]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād, kohén of the family of Pashḥūř]]
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād, first of the name in the family of Mənashshèh]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād, who explains the tōřāh]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād, second of the name in the family of Mənashshèh]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, overseer under Ḥizqiyyāhū]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Ten other people bear it.
 — · יוֹזָבָד
 
 Several people bear this name; the number 3107 belongs to all of them.
+
+Nature : personne

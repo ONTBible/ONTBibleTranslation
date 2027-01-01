@@ -15,7 +15,7 @@
 
 ## A name written before the birth
 
-**YHWH** asks [[Yeshaʿyahu|Yəshaʿyāhū]] to take a large panel and write these four words on it, in ordinary letters that everyone can read. Two reliable men serve as witnesses.
+**YHWH** asks [[Yeshaʿyahu|YəshaʿYāhū]] to take a large panel and write these four words on it, in ordinary letters that everyone can read. Two reliable men serve as witnesses.
 
 Only then is a son conceived and born. **YHWH** says: call him that. Before the child knows how to say “*my father*” and “*my mother*”, the riches of [[Dammeseq|Dammèsèq]] and the plunder of [[Shomron|Shoməřōn]] will be carried before the **mèlèkh** of [[ʾAssur|ʾAshshūř]] (*Isaiah* 8:4). These are the two cities that were threatening [[Yerushalayim|Yəřūshālayim]] at the time. ==You only have to watch the child grow to know how much time they have left.==
 
@@ -27,3 +27,5 @@ Only then is a son conceived and born. **YHWH** says: call him that. Before the 
 ## Source
 
 4122 · מַהֵר שָׁלָל חָשׁ בַּז
+
+Nature : personne

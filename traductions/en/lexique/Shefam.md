@@ -33,3 +33,5 @@ The one who may come from there: [[Zavdi-gardien-du-vin-de-Dawid|Zavdī]].
 ## Source
 
 8221 · שְׁפָם
+
+Nature : lieu

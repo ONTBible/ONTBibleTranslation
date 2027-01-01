@@ -22,15 +22,15 @@ La table des nations les rattache à la maison de [[Mitsřayim]] : elle nomme le
 
 ## Des voisins qu'on n'évite pas
 
-Ils traversent tout le récit, de [[Shimshon|Shimshōn]] à [[Shaʾul-fils-de-Qish|Shāʾūl]] et à [[Dawid|Dāwid]]. Plus de la moitié de leurs mentions sont dans le premier livre de Samuel, au temps où [[Yisraʾel|Yisřāʾél]] se cherche un roi.
+Ils traversent tout le récit, de [[Shimshon|Shimshōn]] à [[Shaʾul-fils-de-Qish|Shāʾūl]] et à [[Dawid|Dāwid]]. Plus de la moitié de leurs mentions sont dans le premier livre de Samuel, au temps où [[Yisraʾel|YisřāʾÉl]] se cherche un roi.
 
 On les croit toujours ennemis, et ce n'est pas exact. Leur roi [[ʾAvimelekh|ʾĂvīmèlèkh]] conclut une **bəřīth** avec [[ʾAvraham|ʾAvřāhām]], puis avec [[Yitsḥaq|Yitsḥāq]] (Genèse 21:32 ; 26:28). Et quand [[Dawid|Dāwid]] fuit [[Shaʾul-fils-de-Qish|Shāʾūl]], c'est chez [[ʾAkhish|ʾĀkhīsh]], roi de [[Gat|Gath]], qu'il trouve refuge avec ses six cents hommes (1 Samuel 27:2).
 
 ## La phrase d'ʿĀmōs
 
-« *N'ai-je pas fait monter [[Yisraʾel|Yisřāʾél]] de la terre de [[Mitsřayim]], et les Pəlishtīm de [[Kaftorim|Kaftōř]], et [[ʾAram|ʾĂřām]] de [[Qir|Qīř]] ?* » (Amos 9:7).
+« *N'ai-je pas fait monter [[Yisraʾel|YisřāʾÉl]] de la terre de [[Mitsřayim]], et les Pəlishtīm de [[Kaftorim|Kaftōř]], et [[ʾAram|ʾĂřām]] de [[Qir|Qīř]] ?* » (Amos 9:7).
 
-**YHWH** parle de lui-même, et il met ==trois sorties sur la même ligne==. Celui qui a conduit [[Yisraʾel|Yisřāʾél]] a conduit aussi ses adversaires. Le verset s'adresse à [[Yisraʾel|Yisřāʾél]], et il commence par une autre comparaison : « *N'êtes-vous pas pour moi comme les fils de [[Koush|Kūsh]] ?* »
+**YHWH** parle de lui-même, et il met ==trois sorties sur la même ligne==. Celui qui a conduit [[Yisraʾel|YisřāʾÉl]] a conduit aussi ses adversaires. Le verset s'adresse à [[Yisraʾel|YisřāʾÉl]], et il commence par une autre comparaison : « *N'êtes-vous pas pour moi comme les fils de [[Koush|Kūsh]] ?* »
 
 ## Voir aussi
 
@@ -47,3 +47,5 @@ Où le corpus les reprend : *Amos* 9, et tout le cycle des Juges et des rois.
 ## Source
 
 6430 · פְּלִשְׁתִּים
+
+Nature : peuple

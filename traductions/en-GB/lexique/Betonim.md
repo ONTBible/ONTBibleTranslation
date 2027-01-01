@@ -30,3 +30,5 @@ The tribe that receives it: [[Gad-fils-de-Yaʿaqov|Gād]]. The towns of the same
 ## Source
 
 993 · בְּטֹנִים
+
+Nature : lieu

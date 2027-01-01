@@ -26,3 +26,5 @@ Their word spreads like a sore that eats away, he says, and it makes people fall
 G5372 · Φίλητος
 
 This name comes to us only from the Greek of the New Testament: Φίλητος.
+
+Nature : personne

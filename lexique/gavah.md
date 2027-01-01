@@ -21,7 +21,7 @@ Un mur, un aigle, les **shāmayim**. ==Rien de tout cela n'est coupable d'être 
 
 Le français a gardé la trace de la même pente : de *haut*, il a fait *hautain*. L'hébreu, lui, garde un seul verbe pour les deux.
 
-Le plus souvent, il précise ce qui monte : ==le **lév**==, le lieu où l'on décide. Un roi puissant entre au sanctuaire brûler l'encens qui ne lui revient pas : « *son **lév** monta jusqu'à détruire* » (*gāvah libbō* / גָּבַהּ לִבּוֹ), *2 Chroniques* 26:16. Le prince de [[Tsor|Tsoř]] s'entend dire : « *ton **lév** est monté, et tu as dit : je suis **ʾÉl*** » (*Ézéchiel* 28:2).
+Le plus souvent, il précise ce qui monte : ==le **lév**==, le lieu où l'on décide. Un roi puissant entre au sanctuaire brûler l'encens qui ne lui revient pas : « *son **lév** monta jusqu'à détruire* » (*gāvah libbō* / גָּבַהּ לִבּוֹ), *2 Chroniques* 26:16. [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|Le prince]] de [[Tsor|Tsoř]] s'entend dire : « *ton **lév** est monté, et tu as dit : je suis **ʾÉl*** » (*Ézéchiel* 28:2).
 
 Quelquefois le verbe suffit tout seul. « *Les filles de [[Tsiyyon|Tsiyyōn]] sont hautes* », dit *Ésaïe* 3:16, « *elles marchent le cou tendu* ». Personne ne pense à leur taille.
 

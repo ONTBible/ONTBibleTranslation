@@ -11,7 +11,7 @@
 
 Ein Buch ist zu dieser Zeit eine Rolle. Um zu lesen, hält man die beiden Enden und zieht die Hände auseinander. Diese Handbewegung ist (*anaptussō* / ἀναπτύσσω), entrollen, entfalten.
 
-In [[Natsrat|Nātsəřath]] reicht man [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] an einem *shabbāth* eine Rolle: „*Und man gab ihm ein Buch des* **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]*, und als er es entrollt hatte, fand er die Stelle, wo geschrieben stand…*“ (*Lukas* 4:17). Bei „aufschlagen“ denkt man an Seiten. Hier muss man den Text bis zur richtigen Stelle weiterrollen.
+In [[Natsrat|Nātsəřath]] reicht man [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] an einem *shabbāth* eine Rolle: „*Und man gab ihm ein Buch des* **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]]*, und als er es entrollt hatte, fand er die Stelle, wo geschrieben stand…*“ (*Lukas* 4:17). Bei „aufschlagen“ denkt man an Seiten. Hier muss man den Text bis zur richtigen Stelle weiterrollen.
 
 So entfaltet man auf Griechisch auch ausgestreckte Arme oder den Flügel eines Heeres, den man dehnt. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat das Wort selten: nur fünf verglichene Stellen.
 

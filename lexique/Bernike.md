@@ -31,3 +31,5 @@ Quand il a fini, le roi se lève, puis le gouverneur, puis Bernikē (*Actes* 26:
 G959 · Βερνίκη
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Βερνίκη.
+
+Nature : personne

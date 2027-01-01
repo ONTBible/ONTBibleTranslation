@@ -30,3 +30,5 @@ Los otros dos amigos hablan tres veces. Tsofař solo habla dos. El texto no expl
 ## Source
 
 6691 · צֹפַר
+
+Nature : personne

@@ -16,7 +16,7 @@
 
 聖書には、ほかに十六人のShimʿī（シㇺʿイー）がいます。その中には、聖所の人々も、ぶどう畑の番人も、ののしりながら[[Dawid|Dāwid]]（ダーウィㇳ゙）に石を投げた男もいます（*サムエル記下* 16:5-6）。
 
-このShimʿī（シㇺʿイー）は、*ルカ福音書*によれば[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫です。父は[[Iosekh|Iōsēkh]]（イオーセーッㇸ′）、息子は[[Mattityah-fils-de-Shimʿi|Mattithyāh]]（マッティㇲ゚ヤー）です（*ルカ福音書* 3:26）。
+このShimʿī（シㇺʿイー）は、*ルカ福音書*によれば[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫です。父は[[Iosekh|Iōsēkh]]（イオーセーッㇸ′）、息子は[[Mattityah-fils-de-Shimʿi|MattithYāh]]（マッティㇲ゚ヤー）です（*ルカ福音書* 3:26）。
 
 ## ギリシア語で
 
@@ -30,7 +30,7 @@
 
 家：父[[Iosekh|Iōsēkh]]（イオーセーッㇸ′）。
 
-息子：[[Mattityah-fils-de-Shimʿi|Mattithyāh]]（マッティㇲ゚ヤー）。
+息子：[[Mattityah-fils-de-Shimʿi|MattithYāh]]（マッティㇲ゚ヤー）。
 
 ## 同じ名の人
 
@@ -47,9 +47,9 @@
 - [[Shimʿi-fils-de-Gereshon|Shimʿī（シㇺʿイー）、Géřəshōn（ゲーレ˘ショーン）の息子]]
 - [[Shimʿi-fils-de-Gog|Shimʿī（シㇺʿイー）、Gōg（ゴーㇰ゙）の息子]]
 - [[Shimʿi-fils-de-Livni|Shimʿī（シㇺʿイー）、Livnī（リ゚ヴニー）の息子]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī（シㇺʿイー）、Pədāyāh（ペ˘ダーヤー）の息子]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī（シㇺʿイー）、PədāYāh（ペ˘ダーヤー）の息子]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī（シㇺʿイー）、Zakkūř（ザックーㇽ）の息子]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī（シㇺʿイー）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī（シㇺʿイー）、KōnanYāhū（コーナンヤーフー）の兄弟]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī（シㇺʿイー）、Dāwid（ダーウィㇳ゙）のぶどう畑の番人]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī（シㇺʿイー）、Mořdŏkhay（モㇽド˘ッハィ）の祖父]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī（シㇺʿイー）、Yāqīm（ヤーʿキーㇺ）の父]]
@@ -66,3 +66,5 @@
 G4584 · Σεμεΐν
 
 ここに示したヘブライ語は、その後ろにある名です。
+
+Nature : personne

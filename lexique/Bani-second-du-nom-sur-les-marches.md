@@ -21,9 +21,9 @@ Dix autres personnes le portent.
 - [[Bani-de-la-seconde-famille-de-Bani|Bānī de la seconde famille de Bānī]]
 - [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī, ancêtre d'une famille du premier retour]]
 - [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī, ancêtre de la famille de Maʿăday]]
-- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī, chef du peuple sous Nəḥèmyāh]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī, chef du peuple sous NəḥèmYāh]]
 - [[Bani-fils-de-Shemer|Bānī, fils de Shèmèř]]
-- [[Bani-fils-de-Ḥashavyah|Bānī, fils de Ḥăshavyāh]]
+- [[Bani-fils-de-Ḥashavyah|Bānī, fils de ḤăshavYāh]]
 - [[Bani-le-Gadi|Bānī, le Gādī]]
 - [[Bani-pere-d-ʾImri|Bānī, père d'ʾImřī]]
 - [[Bani-pere-de-Reḥum|Bānī, père de Řəḥūm]]
@@ -41,3 +41,5 @@ Dix autres personnes le portent.
 — · בָּנִי
 
 Plusieurs personnes portent ce nom ; le numéro 1137 est le leur à toutes.
+
+Nature : personne

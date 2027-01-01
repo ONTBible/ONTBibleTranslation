@@ -10,7 +10,7 @@
 
 Keine Flamme mehr, nur noch ein dünner Rauchfaden. Das Griechische sagt (*tufomai* / τύφομαι): rauchen, langsam verglimmen. Man sagte es von einer Stadt, die noch schwelt, und von Bienen, die man einräuchert.
 
-*Matthäus* zitiert [[Yeshaʿyahu|Yəshaʿyāhū]], der vom Knecht spricht: „*Ein geknicktes Rohr wird er nicht zerbrechen, und einen* tufomenon *Flachsdocht wird er nicht auslöschen*“ (*Matthäus* 12:20). Das Hebräische nennt diesen Flachs „*schwach*“ (*Jesaja* 42:3); die Septuaginta, die griechische Übersetzung der hebräischen Bibel, lässt ihn rauchen, mit einem anderen Verb.
+*Matthäus* zitiert [[Yeshaʿyahu|YəshaʿYāhū]], der vom Knecht spricht: „*Ein geknicktes Rohr wird er nicht zerbrechen, und einen* tufomenon *Flachsdocht wird er nicht auslöschen*“ (*Matthäus* 12:20). Das Hebräische nennt diesen Flachs „*schwach*“ (*Jesaja* 42:3); die Septuaginta, die griechische Übersetzung der hebräischen Bibel, lässt ihn rauchen, mit einem anderen Verb.
 
 ## Woher wir das wissen
 

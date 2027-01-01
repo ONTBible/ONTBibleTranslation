@@ -1,4 +1,4 @@
-# Yéshūaʿ, hijo de ʾĂzanyāh
+# Yéshūaʿ, hijo de ʾĂzanYāh
 
 ## Pronunciación
 
@@ -15,13 +15,13 @@
 
 ## En la obra del templo
 
-Yéshūaʿ es un hombre de [[Lewi|Léwī]], de los que ayudan en el servicio del santuario. Su nombre es también el de su familia, vuelta de [[Bavel|Bāvèl]] con la primera caravana (*Esdras* 2:40). El segundo año, se empieza a reconstruir la casa de Dios. Yéshūaʿ, sus hijos y sus hermanos están de pie con [[Qadmiʾel|Qadmīʾél]], «*como uno solo*», para dirigir a los obreros (*Esdras* 3:9).
+Yéshūaʿ es un hombre de [[Lewi|Léwī]], de los que ayudan en el servicio del santuario. Su nombre es también el de su familia, vuelta de [[Bavel|Bāvèl]] con la primera caravana (*Esdras* 2:40). El segundo año, se empieza a reconstruir la casa de Dios. Yéshūaʿ, sus hijos y sus hermanos están de pie con [[Qadmiʾel|QadmīʾÉl]], «*como uno solo*», para dirigir a los obreros (*Esdras* 3:9).
 
 ## Explicar el libro
 
 Decenas de años más tarde, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] abre el libro de la ley ante el pueblo, y todos se levantan. Trece hombres pasan entre ellos para hacer comprender lo que se lee. Yéshūaʿ es el primer nombrado (*Nehemías* 8:7). El mismo mes, el pueblo ayuna, con tierra sobre la cabeza. Yéshūaʿ sube con otros al estrado de los [[Lewi|Ləwiyyim]], y claman a **YHWH** «*con voz fuerte*» (*Nehemías* 9:4). Luego le dicen al pueblo que se levante.
 
-El pueblo firma por fin un compromiso. Entre los [[Lewi|Ləwiyyim]], el primer sello es el de Yéshūaʿ, hijo de [[ʾAzanyah|ʾĂzanyāh]] (*Nehemías* 10:10 (10:9)).
+El pueblo firma por fin un compromiso. Entre los [[Lewi|Ləwiyyim]], el primer sello es el de Yéshūaʿ, hijo de [[ʾAzanyah|ʾĂzanYāh]] (*Nehemías* 10:10 (10:9)).
 
 ## ¿Un hombre o varios?
 
@@ -29,7 +29,7 @@ La obra y la lectura del libro están muy alejadas en el tiempo. ¿Vivió un sol
 
 ## Ver también
 
-Su casa: [[ʾAzanyah|ʾĂzanyāh]], su padre.
+Su casa: [[ʾAzanyah|ʾĂzanYāh]], su padre.
 
 ## El mismo nombre
 
@@ -39,7 +39,7 @@ Otras ocho personas lo llevan.
 - [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ del noveno grupo de kohănīm]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ, repartidor en las ciudades de los kohănīm]]
 - [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ, hijo de ʾĔlīʿèzèř]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, hijo de Qadmīʾél]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, hijo de QadmīʾÉl]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ, padre de Yōzāvād]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ, padre de ʿÉzèř]]
 - [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, hijo de Yəhōtsādāq]]
@@ -55,3 +55,5 @@ Otras ocho personas lo llevan.
 — · יֵשׁוּעַ
 
 Varias personas llevan este nombre; el número 3442 es el de todas ellas.
+
+Nature : personne · peuple

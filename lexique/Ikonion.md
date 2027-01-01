@@ -47,3 +47,5 @@ D'où ils viennent : [[Antiokheia-de-Pisidia|Antiokheia]]. Où ils fuient : [[Lu
 G2430 · Ἰκόνιον
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

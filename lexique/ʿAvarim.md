@@ -17,7 +17,7 @@
 
 Ces montagnes se dressent à l'orient de la mer Morte, en face de [[Yeriḥo|Yəřīḥō]]. Le mont [[Nevo|Nəvō]] en fait partie.
 
-[[Yisraʾel|Yisřāʾél]] y campe à la fin de sa route, juste avant de descendre dans la plaine du [[Yarden|Yařdén]] (*Nombres* 33:47-48). **YHWH** dit à [[Mosheh|Moshèh]] : « *Monte sur cette montagne des ʿĂvāřīm et regarde le pays que j'ai donné aux fils de [[Yisraʾel|Yisřāʾél]]* » (*Nombres* 27:12). Il le verra, puis il mourra, comme son frère [[ʾAharon|ʾAhăřon]] (*Nombres* 27:13).
+[[Yisraʾel|YisřāʾÉl]] y campe à la fin de sa route, juste avant de descendre dans la plaine du [[Yarden|Yařdén]] (*Nombres* 33:47-48). **YHWH** dit à [[Mosheh|Moshèh]] : « *Monte sur cette montagne des ʿĂvāřīm et regarde le pays que j'ai donné aux fils de [[Yisraʾel|YisřāʾÉl]]* » (*Nombres* 27:12). Il le verra, puis il mourra, comme son frère [[ʾAharon|ʾAhăřon]] (*Nombres* 27:13).
 
 « *Tu verras le pays en face de toi, mais tu n'y entreras pas* » (*Deutéronome* 32:52).
 
@@ -36,3 +36,5 @@ Le sommet : [[Nevo|Nəvō]]. Celui qui y monte : [[Mosheh|Moshèh]]. Le pays : [
 ## Source
 
 5682 · עֲבָרִים
+
+Nature : lieu

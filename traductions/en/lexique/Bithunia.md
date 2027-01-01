@@ -40,3 +40,5 @@ The four other countries of the letter: [[Pontos]], [[Galatia]], [[Kappadokia]],
 ## Source
 
 G978 · Βιθυνία
+
+Nature : lieu

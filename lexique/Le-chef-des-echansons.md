@@ -33,3 +33,5 @@ Il ne dit pas que ce jeune homme lui avait demandé de l'aide. Il dit seulement 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

@@ -26,7 +26,7 @@
 
 ## 宝物の番人たち
 
-[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代、別の子孫[[Shevuʾel-fils-de-Gereshom|Shəvūʾél]]（シェ˘ヴゥーエーㇽ゚）が、**YHWH**の家の宝物の責任者になっています（*歴代誌上* 26:24）。「Géřəshom（ゲーレ˘ショㇺ）の息子」は、ここでは、何世代もあとの、その一族の人だという意味です。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代、別の子孫[[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]]（シェ˘ヴゥーエーㇽ゚）が、**YHWH**の家の宝物の責任者になっています（*歴代誌上* 26:24）。「Géřəshom（ゲーレ˘ショㇺ）の息子」は、ここでは、何世代もあとの、その一族の人だという意味です。
 
 ## あわせて読む
 
@@ -34,7 +34,7 @@
 
 兄弟：[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）。
 
-子ども：[[Yehonatan-fils-de-Gereshom|Yəhōnāthān]]（イェ˘ホーナーサ゚ーン）、[[Shevuʾel-fils-de-Gereshom|Shəvūʾél]]（シェ˘ヴゥーエーㇽ゚）。
+子ども：[[Yehonatan-fils-de-Gereshom|Yəhōnāthān]]（イェ˘ホーナーサ゚ーン）、[[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]]（シェ˘ヴゥーエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -55,3 +55,5 @@
 — · גֵּרְשֹׁם
 
 この名を持つ人は何人もいます。1647番は、その全員に共通の番号です。
+
+Nature : personne

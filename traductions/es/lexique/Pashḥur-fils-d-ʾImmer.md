@@ -15,13 +15,13 @@
 
 ## Una noche en el cepo
 
-Pashḥūř es **kohén**. Tiene un cargo importante: es el primer supervisor en la casa de **YHWH**. Allí oye a [[Yirmeyahu|Yiřməyāhū]] anunciar la desgracia de la ciudad.
+Pashḥūř es **kohén**. Tiene un cargo importante: es el primer supervisor en la casa de **YHWH**. Allí oye a [[Yirmeyahu|YiřməYāhū]] anunciar la desgracia de la ciudad.
 
-Golpea al **nāvīʾ**. Luego lo pone en el cepo, en la puerta alta de [[Binyamin|Binyāmin]], en la casa misma de **YHWH** (*Jeremías* 20:2). Ese cepo eran unos maderos que mantenían el cuerpo bloqueado. [[Yirmeyahu|Yiřməyāhū]] se queda allí hasta el día siguiente.
+Golpea al **nāvīʾ**. Luego lo pone en el cepo, en la puerta alta de [[Binyamin|Binyāmin]], en la casa misma de **YHWH** (*Jeremías* 20:2). Ese cepo eran unos maderos que mantenían el cuerpo bloqueado. [[Yirmeyahu|YiřməYāhū]] se queda allí hasta el día siguiente.
 
 ## Terror por todas partes
 
-Por la mañana, Pashḥūř lo suelta. [[Yirmeyahu|Yiřməyāhū]] le dice: «*No es Pashḥūř como **YHWH** te ha llamado, sino Māgōř mi-Sāvīv*» (*Jeremías* 20:3). Estas palabras significan «terror por todas partes».
+Por la mañana, Pashḥūř lo suelta. [[Yirmeyahu|YiřməYāhū]] le dice: «*No es Pashḥūř como **YHWH** te ha llamado, sino Māgōř mi-Sāvīv*» (*Jeremías* 20:3). Estas palabras significan «terror por todas partes».
 
 Explica ese nombre. Pashḥūř se volverá un terror para sí mismo y para sus amigos. Los verá caer por la espada. Todo [[Yehudah|Yəhūdāh]] será entregado al **mèlèkh** de [[Bavel|Bāvèl]].
 
@@ -32,9 +32,9 @@ Explica ese nombre. Pashḥūř se volverá un terror para sí mismo y para sus 
 Otras cuatro personas lo llevan.
 
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř, antepasado de una familia de kohănīm]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, hijo de Malkiyyāh enviado por Tsidqiyyāhū]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, hijo de MalkiYYāh enviado por TsidqiYYāhū]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř, kohén que sella el compromiso]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, padre de Gədalyāhū]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, padre de GədalYāhū]]
 
 ## Cómo lo sabemos
 
@@ -48,3 +48,5 @@ Otras cuatro personas lo llevan.
 — · פַּשְׁחוּר
 
 Varias personas llevan este nombre; el número 6583 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shāfāt, Sohn von Shəmaʿyāh
+# Shāfāt, Sohn von ShəmaʿYāh
 
 ## Aussprache
 
@@ -13,13 +13,13 @@
 
 ## Fünf Namen für sechs
 
-Shāfāt beschließt die Liste der Söhne von [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], im Haus von [[Dawid|Dāwid]]. Direkt nach ihm zählt der Vers zusammen: „*sechs*“ (*1. Chronik* 3:22). Aber wenn man nachzählt, findet man fünf Namen: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] und Shāfāt. Vielleicht ist ein Name beim Abschreiben verloren gegangen. Oder die Zahl schließt auch ihren Vater [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]] ein. Der bekannteste Shāfāt ist [[Shafat-pere-d-ʾElishaʿ|der Vater]] des **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]] (*1. Könige* 19:16).
+Shāfāt beschließt die Liste der Söhne von [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], im Haus von [[Dawid|Dāwid]]. Direkt nach ihm zählt der Vers zusammen: „*sechs*“ (*1. Chronik* 3:22). Aber wenn man nachzählt, findet man fünf Namen: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]] und Shāfāt. Vielleicht ist ein Name beim Abschreiben verloren gegangen. Oder die Zahl schließt auch ihren Vater [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]] ein. Der bekannteste Shāfāt ist [[Shafat-pere-d-ʾElishaʿ|der Vater]] des **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]] (*1. Könige* 19:16).
 
 ## Siehe auch
 
-Das Haus: [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], der Vater.
+Das Haus: [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], der Vater.
 
-Die Brüder: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]] und [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]].
+Die Brüder: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]] und [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]].
 
 ## Derselbe Name
 
@@ -41,3 +41,5 @@ Vier weitere Personen tragen ihn.
 — · שָׁפָט
 
 Mehrere Personen tragen diesen Namen; die Nummer 8202 gehört ihnen allen.
+
+Nature : personne

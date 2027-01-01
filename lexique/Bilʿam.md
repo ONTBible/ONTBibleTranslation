@@ -17,7 +17,7 @@ Le verbe *bālaʿ* est celui qui se dit quand ==la terre ouvre sa bouche== et av
 
 ## Celui qu'on fait venir de loin
 
-[[Yisřāʾél]] campe dans les plaines de [[Mōʾāv]]. [[Bālāq]], **mèlèkh** de [[Moʾav|Mōʾāv]], a vu ce qui est arrivé aux [[ʾĔmořī]]. Il envoie des messagers — des **malʾākhīm**, le même mot que pour les envoyés de **YHWH** — chercher Bilʿām, fils de [[Beʿor-pere-de-Bilʿam|Bəʿōř]], à [[Petor|Pəthōř]], ==sur le fleuve==, au pays d'[[ʾĂřām]] (*Nombres* 22:5 ; *Deutéronome* 23:5 (23:4)).
+[[YisřāʾÉl]] campe dans les plaines de [[Mōʾāv]]. [[Bālāq]], **mèlèkh** de [[Moʾav|Mōʾāv]], a vu ce qui est arrivé aux [[ʾĔmořī]]. Il envoie des messagers — des **malʾākhīm**, le même mot que pour les envoyés de **YHWH** — chercher Bilʿām, fils de [[Beʿor-pere-de-Bilʿam|Bəʿōř]], à [[Petor|Pəthōř]], ==sur le fleuve==, au pays d'[[ʾĂřām]] (*Nombres* 22:5 ; *Deutéronome* 23:5 (23:4)).
 
 Il attend de lui une chose précise : « *je sais que celui que tu dotes est doté, et que celui que tu frappes est frappé* » (*Nombres* 22:6). Ils ont dans la main ==le salaire de la divination== (22:7). La nuit, **ʾĔlohīm** vient à Bilʿām : « *tu n'iras pas avec eux ; tu ne frapperas pas ce peuple, car il est doté* » (22:12).
 
@@ -33,15 +33,15 @@ Puis **YHWH** ==découvre les yeux de Bilʿām==, et il voit (22:31). ==L'homme 
 
 Trois fois, sur trois hauteurs, [[Balaq|Bālāq]] bâtit sept autels. Trois fois, Bilʿām ouvre la bouche pour frapper et ==dote==.
 
-« *Comment vouerais-je au malheur celui qu'**ʾÉl** n'y a pas voué ?* » (*Nombres* 23:8). « *Voici un peuple qui demeure à part, et ne se compte pas parmi les* **gōyim** » (23:9). « *Qu'elles sont* **tōv**, *tes tentes, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], tes demeures, [[Yisraʾel|Yisřāʾél]]* » (24:5). Et le dernier : « *je le vois, mais pas maintenant ; je le regarde, mais pas de près : une étoile est en marche hors de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], un sceptre se lève hors de [[Yisraʾel|Yisřāʾél]]* » (24:17).
+« *Comment vouerais-je au malheur celui qu'**ʾÉl** n'y a pas voué ?* » (*Nombres* 23:8). « *Voici un peuple qui demeure à part, et ne se compte pas parmi les* **gōyim** » (23:9). « *Qu'elles sont* **tōv**, *tes tentes, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], tes demeures, [[Yisraʾel|YisřāʾÉl]]* » (24:5). Et le dernier : « *je le vois, mais pas maintenant ; je le regarde, mais pas de près : une étoile est en marche hors de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], un sceptre se lève hors de [[Yisraʾel|YisřāʾÉl]]* » (24:17).
 
-Il se présente lui-même ainsi : « *parole de l'homme à l'œil* shəthum ; *parole de celui qui entend les paroles d'**ʾÉl**, qui voit la vision de Shadday* » (24:3-4). *Shəthum* ne paraît que dans ces deux poèmes, et les anciens traducteurs se contredisent. La Septante comprend ==« celui qui voit vraiment »==, et Rashi un œil ==percé, ouvert==. La Vulgate comprend l'inverse : un œil ==bouché==. L'homme qui voit la vision n'a pas vu l'épée au milieu de sa route : le récit porte les deux. Et le verbe de la vision est *ḥāzāh* — celui du **ḥozèh**.
+Il se présente lui-même ainsi : « *parole de l'homme à l'œil* shəthum ; *parole de celui qui entend les paroles d'**ʾÉl**, qui voit la vision de* **Shadday** » (24:3-4). *Shəthum* ne paraît que dans ces deux poèmes, et les anciens traducteurs se contredisent. La Septante comprend ==« celui qui voit vraiment »==, et Rashi un œil ==percé, ouvert==. La Vulgate comprend l'inverse : un œil ==bouché==. L'homme qui voit la vision n'a pas vu l'épée au milieu de sa route : le récit porte les deux. Et le verbe de la vision est *ḥāzāh* — celui du **ḥozèh**.
 
 ## Ce qu'il est, et ce qu'il n'est pas
 
 Le texte hébreu ==ne l'appelle jamais **nāvīʾ**==. *Josué* 13:22 l'appelle ==*ha-qōsém*, le devin== : celui qui lit les signes contre salaire. Il porte le **dāvāř** qu'on lui met dans la bouche, sans que ce soit sa fonction. Le grec de la Bəřīth Ḥădāshāh, lui, emploie pour lui le mot *profētēs* (προφήτης) (*2 Pierre* 2:16) : le grec n'a qu'un mot là où l'hébreu en tenait deux.
 
-Et ce qu'il n'a pas pu faire par la parole, il l'obtient autrement. *Nombres* 31:16 dit que les femmes de [[Midyan|Midyān]] ont fait tomber [[Yisraʾel|Yisřāʾél]] à [[Peʿor|Pəʿōř]] « *sur le* **dāvāř** *de Bilʿām* ». Il meurt par l'épée avec les **məlākhīm** de [[Midyan|Midyān]], dont [[Ḥur-melekh-de-Midyan|Ḥūř]] (*Nombres* 31:8).
+Et ce qu'il n'a pas pu faire par la parole, il l'obtient autrement. *Nombres* 31:16 dit que les femmes de [[Midyan|Midyān]] ont fait tomber [[Yisraʾel|YisřāʾÉl]] à [[Peʿor|Pəʿōř]] « *sur le* **dāvāř** *de Bilʿām* ». Il meurt par l'épée avec les **məlākhīm** de [[Midyan|Midyān]], dont [[Ḥur-melekh-de-Midyan|Ḥūř]] (*Nombres* 31:8).
 
 On s'en souvient longtemps : « **YHWH** *ton* **ʾĔlohīm** *a changé pour toi la* qəlālāh *en dotation, parce que* **YHWH** *ton* **ʾĔlohīm** *t'aime* » (*Deutéronome* 23:6 (23:5)). La *qəlālāh* vient de *qālal*, être léger : c'est la parole qui ==allège==, qui retire à quelqu'un de sa **kāvōd**. Puis *Michée* 6:5 ; *Néhémie* 13:2 ; et, dans la Bəřīth Ḥădāshāh, *2 Pierre* 2:15-16 et *Jude* 11, qui font de lui ==l'homme qui a aimé le salaire==.
 
@@ -49,7 +49,7 @@ On s'en souvient longtemps : « **YHWH** *ton* **ʾĔlohīm** *a changé pour t
 
 En 1967, à Deir ʿAlla, à l'orient du [[Yařdén]], des fouilles ont rendu les morceaux d'un enduit de plâtre couvert d'écriture. Le texte date d'environ 800 avant notre ère, dans une langue proche de l'hébreu et de l'araméen. Il s'ouvre sur « *le livre de Bilʿām, fils de [[Beʿor-pere-de-Bilʿam|Bəʿōř]]* », et l'appelle ==un voyant des dieux== : le mot est de la même racine que **ḥozèh**.
 
-Le récit n'est pas celui des *Nombres*. Des dieux viennent à Bilʿām la nuit, il se lève, il jeûne et il pleure, puis il raconte ce qu'ils préparent. ==On racontait donc Bilʿām, fils de [[Beʿor-pere-de-Bilʿam|Bəʿōř]], en dehors d'[[Yisřāʾél]]==, et déjà comme un homme qui voit la nuit.
+Le récit n'est pas celui des *Nombres*. Des dieux viennent à Bilʿām la nuit, il se lève, il jeûne et il pleure, puis il raconte ce qu'ils préparent. ==On racontait donc Bilʿām, fils de [[Beʿor-pere-de-Bilʿam|Bəʿōř]], en dehors d'[[YisřāʾÉl]]==, et déjà comme un homme qui voit la nuit.
 
 ## En grec
 
@@ -59,7 +59,7 @@ Le Nouveau Testament l'appelle (*Balaam* / Βαλαάμ). Le grec n'a pas de let
 
 ## Voir aussi
 
-Celui qui le paie : [[Bālāq]]. Ceux qu'il ne peut pas défaire : [[Yisřāʾél]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
+Celui qui le paie : [[Bālāq]]. Ceux qu'il ne peut pas défaire : [[YisřāʾÉl]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 Ceux avec qui il meurt : les rois de [[Midyan|Midyān]], dont [[Ḥur-melekh-de-Midyan|Ḥūř]]. Celui que la terre avale du même verbe : [[Qořaḥ]].
 
@@ -80,3 +80,5 @@ Ceux avec qui il meurt : les rois de [[Midyan|Midyān]], dont [[Ḥur-melekh-de-
 G903 · Βαλαάμ
 
 Les dictionnaires comptent à part, sous la lettre *b*, une ville lévitique du même nom (*1 Chroniques* 6:55 (6:70)).
+
+Nature : personne

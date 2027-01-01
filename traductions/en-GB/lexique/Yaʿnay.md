@@ -25,3 +25,5 @@ Yaʿnay comes next, with no title at all, beside [[Shafat-de-la-tribu-de-Gad|Sh�
 ## Source
 
 3285 · יַעְנַי
+
+Nature : personne

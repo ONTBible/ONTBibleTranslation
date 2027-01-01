@@ -52,3 +52,5 @@ Lo que toca su historia: Ur de los [[Kasdīm]] y el culto de la luna, y el viaje
 
 8646 · תֶּרַח
 G2291 · Θάρα
+
+Nature : personne

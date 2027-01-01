@@ -26,3 +26,5 @@ Les fils de Ḥařshāʾ sont des serviteurs du temple. Ils rentrent de [[Bavel|
 ## Source
 
 2797 · חַרְשָׁא
+
+Nature : personne

@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Buch hat noch keine nummerierten Verse. Wer sagen will, welches Stück er liest, muss die Worte selbst nennen. Genau das tut die Erzählung in der *Apostelgeschichte*, als ein Mann auf seinem Wagen sitzt und [[Yeshaʿyahu|Yəshaʿyāhū]] liest: „*Die* periokhē *der Schrift, die er las, war diese: Wie ein Schaf wurde er zum Schlachten geführt*“ (*Apostelgeschichte* 8:32).
+Ein Buch hat noch keine nummerierten Verse. Wer sagen will, welches Stück er liest, muss die Worte selbst nennen. Genau das tut die Erzählung in der *Apostelgeschichte*, als ein Mann auf seinem Wagen sitzt und [[Yeshaʿyahu|YəshaʿYāhū]] liest: „*Die* periokhē *der Schrift, die er las, war diese: Wie ein Schaf wurde er zum Schlachten geführt*“ (*Apostelgeschichte* 8:32).
 
 Die (*periokhē* / περιοχή) kommt von *periekhō*, „umgeben, enthalten“. Zuerst ist sie eine Einfassung, ein Umriss, dann ==der Teil eines Buches, den man abgrenzt==. Das Wort diente auch für die Zusammenfassung eines Werkes.
 

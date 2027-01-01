@@ -38,33 +38,33 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 |---|---|---|
 | 07 | *Yəhōshuaʿ* (Josué) | Yəhōshuaʿ |
 | 08 | *Shofətīm* (Juges) | Shofətīm |
-| 09 | *Shəmūʾél* (Samuel) | Shəmūʾél |
+| 09 | *ShəmūʾÉl* (Samuel) | ShəmūʾÉl |
 | 10 | *Məlākhīm* (Rois) | Məlākhīm |
 
 **Nəvīʾīm Aharonim** (arc émotionnel : destruction → vision → consolation) :
 
 | # | Livre | Court | Note |
 |---|---|---|---|
-| 11 | *Yiřməyāhū* (Jérémie) | Yiřməyāhū | |
-| 12 | *ʾÉkhāh* (Lamentations) | ʾÉkhāh | Attaché à Yiřməyāhū — lien historique direct |
-| 13 | *Yəḥèzqéʾl* (Ézéchiel) | Yəḥèzqéʾl | |
-| 14 | *Yəshaʿyāhū* (Ésaïe) | Yəshaʿyāhū | En dernier : clôture sur la consolation |
+| 11 | *YiřməYāhū* (Jérémie) | YiřməYāhū | |
+| 12 | *ʾÉkhāh* (Lamentations) | ʾÉkhāh | Attaché à YiřməYāhū — lien historique direct |
+| 13 | *YəḥèzqÉʾl* (Ézéchiel) | YəḥèzqÉʾl | |
+| 14 | *YəshaʿYāhū* (Ésaïe) | YəshaʿYāhū | En dernier : clôture sur la consolation |
 
 **Trei Asar** (les Douze — arc de la crise assyrienne à la clôture prophétique) :
 
 | # | Livre | Court |
 |---|---|---|
 | 15 | *Hōshéaʿ* (Osée) | Hōshéaʿ |
-| 16 | *Yōʾél* (Joël) | Yōʾél |
+| 16 | *YōʾÉl* (Joël) | YōʾÉl |
 | 17 | *ʿĀmōs* (Amos) | ʿĀmōs |
-| 18 | *ʿOvadyāh* (Abdias) | ʿOvadyāh |
+| 18 | *ʿOvadYāh* (Abdias) | ʿOvadYāh |
 | 19 | *Yōnāh* (Jonas) | Yōnāh |
 | 20 | *Mīkhāh* (Michée) | Mīkhāh |
 | 21 | *Naḥūm* (Nahoum) | Naḥūm |
 | 22 | *Ḥăvaqqūq* (Habacuc) | Ḥăvaqqūq |
-| 23 | *Tsəfanyāh* (Sophonie) | Tsəfanyāh |
+| 23 | *TsəfanYāh* (Sophonie) | TsəfanYāh |
 | 24 | *Ḥaggay* (Aggée) | Ḥaggay |
-| 25 | *Zəkhařyāh* (Zacharie) | Zəkhařyāh |
+| 25 | *ZəkhařYāh* (Zacharie) | ZəkhařYāh |
 | 26 | *Malʾākhī* (Malachie) | Malʾākhī |
 
 ### Kənèsèth — Kəthūvīm (27-37)
@@ -86,13 +86,13 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 | 32 | *Qohèlèth* (Ecclésiaste) | Qohèlèth | Soukkot |
 | 33 | *ʾÈstéř* (Esther) | ʾÈstéř | Pourim |
 
-*Note : ʾÉkhāh (Lamentations) est placé en Nəvīʾīm après Yiřməyāhū — le regroupement des Megillot est rabbinique post-70 EC, pas Second Temple.*
+*Note : ʾÉkhāh (Lamentations) est placé en Nəvīʾīm après YiřməYāhū — le regroupement des Megillot est rabbinique post-70 EC, pas Second Temple.*
 
 **Récits historiques tardifs :**
 
 | # | Livre | Court | Note |
 |---|---|---|---|
-| 34 | *ʿÈzřāʾ-Nəḥèmyāh* | ʿÈzřāʾ-Nəḥèmyāh | |
+| 34 | *ʿÈzřāʾ-NəḥèmYāh* | ʿÈzřāʾ-NəḥèmYāh | |
 | 35 | *Divřé ha-Yāmīm* (Chroniques) | Divřé ha-Yāmīm | En dernier : son dernier verset ouvre sur le retour |
 
 **Corpus étendu :**
@@ -111,7 +111,7 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 | 38 | *Ḥănōkh* (Hénoch) | Ḥănōkh | Antédiluvien — 7e génération d'Adam | Architecture céleste, calendrier cosmique, Fils de l'Homme |
 | 39 | *Ḥăzōn ʾAvřāhām* (Apocalypse d'Abraham) | ʾAvřāhām | Patriarcal (~2000 av. EC) | Ascension et vision du Conseil divin |
 | 40 | *Tsawwāʾath Léwī* (Testament de Lévi araméen de Qumrân) | Léwī | Patriarcal — fils de Yaʿaqov | **Placement provisoire** — voir note ci-dessous |
-| 41 | *Dāniyyéʾl* (Daniel) | Dāniyyéʾl | Exil babylonien (~600-535 av. EC) | Porte narrative (ch. 1-6) puis visions (ch. 7-12) |
+| 41 | *DāniyyÉʾl* (Daniel) | DāniyyÉʾl | Exil babylonien (~600-535 av. EC) | Porte narrative (ch. 1-6) puis visions (ch. 7-12) |
 | 42 | *Ḥăzōn ʿÈzřāʾ* (2 Ezra) | Ḥăzōn ʿÈzřāʾ | Post-destruction | Ch. 3-14 uniquement — lamentation et questionnement |
 | 43 | *Ḥăzōn Bāřūkh* (Apocalypse de Baruch syriaque) | Bāřūkh | Post-destruction | Consolation et restauration eschatologique — **mot final des Nistāřōth** |
 
@@ -126,7 +126,7 @@ Conteneur : `44. eduyot` (numéro de son premier livre).
 | # | Livre | Court | Groupe | Note |
 |---|---|---|---|---|
 | 44 | *Mařqūs* | Mařqūs | Eduyot | Première *besorah* rédigée |
-| 45 | *Mattithyāhū* | Mattithyāhū | Eduyot | |
+| 45 | *MattithYāhū* | MattithYāhū | Eduyot | |
 | 46 | *Lūqās* | Lūqās | Eduyot | |
 | 47 | *Bə-řéʾshīth ha-Yōḥānān* | Bə-řéʾshīth ha-Yōḥānān | Séparée | *Besorah* cosmique-inaugurale — écho de *Bə-řéʾshīth* 1 |
 
@@ -187,7 +187,9 @@ Conteneur : `62. igerot-aharei-hahurban`
 
 Le lecteur qui appuie longuement sur un verset reçoit le texte **dans sa
 langue** — l'hébreu du Westminster, le grec du SBLGNT, le guèze de Dillmann.
-Cinq livres ne peuvent rien lui donner, et il faut qu'il sache ==pourquoi==.
+Deux livres ne peuvent rien lui donner. Trois autres ne lui donnent qu'un texte
+partiel ou de seconde main : *Tōlədōth*, *Sefar Gibbarayaʾ* et *Ḥăzōn ʾAvřāhām*.
+Dans les deux cas, il faut qu'il sache ==pourquoi==.
 
 **Ce n'est pas une erreur, c'est un fait d'histoire de la transmission.** Un
 écran vide laisserait croire à une lacune du corpus ; ces phrases disent ce qui
@@ -199,9 +201,9 @@ et que l'une se résoudra :
 
 - **le témoin n'existe pas** — le livre ne survit dans aucun manuscrit de sa
   langue, et rien ne le fera revenir ;
-- **le fichier n'existe pas** — le témoin est là, à Qumrân, mais aucune édition
-  n'en est encore librement réutilisable. Qumran-Digital établit l'araméen et
-  ne l'aura pas avant ==2030 environ==. Ces livres-là recevront leur source.
+- **le fichier n'est pas là** — le témoin est à Qumrân, et l'ONT ne l'a pas encore
+  importé. L'araméen de Lévi existe en CC BY-NC (`ETCBC/dss`) : il viendra quand
+  le livre s'écrira.
 
 Dire « perdu » d'un livre dont les fragments sont sous vitrine serait faux, et
 c'est l'erreur exacte qu'une session a commise trois jours de suite : ==dire
@@ -211,9 +213,9 @@ c'est l'erreur exacte qu'une session a commise trois jours de suite : ==dire
 |---|---|---|---|
 | 06 | *Yōvəlīm* | Son hébreu n'a laissé que des fragments à Qumrân ; le livre entier ne survit qu'en guèze. | fichier ==À confirmer par l'auteur== |
 | 36 | *Tōlədōth ʾĀdām wə-Ḥawwāh* | Aucun manuscrit antique ne le porte : il ne nous vient que par des témoins médiévaux. | témoin |
-| 37 | *Sefar Gibbarayaʾ* | Ses fragments araméens de Qumrân existent bien ; aucune édition n'en est encore librement réutilisable. | fichier |
-| 39 | *Ḥăzōn ʾAvřāhām* | Il ne nous est parvenu qu'en slavon, et aucune édition n'en est lisible par machine. | fichier |
-| 40 | *Tsawwāʾath Léwī* | Son araméen est attesté à Qumrân ; aucune édition n'en est encore librement réutilisable. | fichier |
+| 37 | *Sefar Gibbarayaʾ* | Il ne nous reste que des fragments araméens, trouvés à Qumrân : ils ne couvrent qu'une partie des versets. | témoin |
+| 39 | *Ḥăzōn ʾAvřāhām* | Il ne nous est parvenu qu'en slavon, traduit d'un grec perdu. | témoin |
+| 40 | *Tsawwāʾath Léwī* | Son araméen est attesté à Qumrân ; l'ONT ne l'a pas encore importé. | fichier |
 
 **Quatre de ces cinq phrases reposent sur la feuille d'introduction du livre**,
 qui est l'organe où le §2.7 établit sa chaîne de transmission — *Tōlədōth*
@@ -231,3 +233,23 @@ proposée et marquée, non arrêtée.
 importé (`sources/syr-ocp/`), sur décision de l'auteur. Quand ses **parashiyyot**
 seront écrites, le lecteur recevra le texte, et non plus une phrase sur son
 absence.
+
+*Tōlədōth ʾĀdām wə-Ḥawwāh*, lui, ==reste dans ce tableau et reçoit un texte==,
+sur décision de l'auteur du 24 décembre 2026 (« Oui, avec l'avertissement ») :
+le grec de l'*Apocalypse de Moïse*, édité par Tischendorf
+(`sources/grc-tischendorf/`). La phrase demeure vraie et reste affichée
+au-dessus du grec — ce grec est l'un des témoins médiévaux qu'elle nomme. Le
+grec n'a pas de versets : une table dit quel chapitre fait face à quel verset
+(`sources/vis-a-vis/`), et un verset sans vis-à-vis ne montre rien.
+
+*Sefar Gibbarayaʾ* ==reste dans ce tableau et reçoit un texte== depuis le
+31 décembre 2026 : l'araméen de Qumrân, dans la transcription de M. Abegg
+(`sources/arc-abegg/`, CC BY-NC 4.0). Gloire l'a demandé ce jour-là : tout texte
+dont un livre se sert se récupère dans sa langue. Quarante-quatre versets sur
+cent quatre-vingts ont un fragment en face ; la phrase dit au lecteur pourquoi
+les autres n'ont rien. *Tōlədōth* reçoit le même jour un second texte, le latin
+de la *Vita Adae et Evae* (`sources/lat-meyer/`).
+
+*Ḥăzōn ʾAvřāhām* ==reste dans ce tableau et reçoit un texte== le même jour : le
+slavon des deux manuscrits publiés par Tikhonravov en 1863, transcrit par l'ONT
+(`sources/cu-silvestre/`, `sources/cu-volokolamsk/`).

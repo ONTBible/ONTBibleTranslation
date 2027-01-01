@@ -16,13 +16,13 @@ A transparent name: **ʾÉl**, and *ʿāzař* (*ʿāzař* / עָזַר) — ==to
 
 He is the third son of [[ʾAhăřon]] and [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] (*Exodus* 6:23). He was not the heir.
 
-The two eldest, [[Nādāv]] and [[ʾĂvīhūʾ]], die before **YHWH**. That same day, [[Mosheh|Moshèh]] says to [[ʾAharon|ʾAhăřon]] and to the two sons who remain: ==do not let your hair hang loose, do not tear your clothes==. All [[Yisraʾel|Yisřāʾél]] will weep over the fire; they will not leave the entrance of the tent, “*for the anointing oil of* **YHWH** *is on you*” (*Leviticus* 10:6-7). What keeps them from weeping for their brothers is the office they already carry.
+The two eldest, [[Nādāv]] and [[ʾĂvīhūʾ]], die before **YHWH**. That same day, [[Mosheh|Moshèh]] says to [[ʾAharon|ʾAhăřon]] and to the two sons who remain: ==do not let your hair hang loose, do not tear your clothes==. All [[Yisraʾel|YisřāʾÉl]] will weep over the fire; they will not leave the entrance of the tent, “*for the anointing oil of* **YHWH** *is on you*” (*Leviticus* 10:6-7). What keeps them from weeping for their brothers is the office they already carry.
 
 The text adds further on: “*they had no sons*” (*Numbers* 3:4). So the office comes down to him and to [[ʾItamar|ʾĪthāmāř]], ==and they carry it out under their father's eyes== — *ʿal-pəné [[ʾAharon|ʾAhăřon]] ʾăvīhèm*. He also receives a charge: he is ==the leader of the leaders of [[Léwī]]==, and he watches over those who guard the **qodèsh** (*Numbers* 3:32).
 
 ## The censers
 
-After the revolt of [[Qořaḥ]], two hundred and fifty men were consumed with their censers. ʾÈlʿāzāř gathers these bronze censers from the midst of the fire, and they are hammered into plates to cover the altar. ==A reminder for the sons of [[Yisraʾel|Yisřāʾél]]== (*zikkāřōn* / זִכָּרוֹן): that no one foreign to [[ʾAharon|ʾAhăřon]]'s seed should come near to make the incense go up, “*and that he should not be like [[Qoraḥ|Qořaḥ]] and his ʿédāh*” (*Numbers* 17:2-5 (16:37-40)).
+After the revolt of [[Qořaḥ]], two hundred and fifty men were consumed with their censers. ʾÈlʿāzāř gathers these bronze censers from the midst of the fire, and they are hammered into plates to cover the altar. ==A reminder for the sons of [[Yisraʾel|YisřāʾÉl]]== (*zikkāřōn* / זִכָּרוֹן): that no one foreign to [[ʾAharon|ʾAhăřon]]'s seed should come near to make the incense go up, “*and that he should not be like [[Qoraḥ|Qořaḥ]] and his ʿédāh*” (*Numbers* 17:2-5 (16:37-40)).
 
 ## The mountain
 
@@ -38,9 +38,9 @@ With [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], he divides the land (*Joshua* 14:1
 
 ## See also
 
-The same **shém**, borne by others: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř of Béth-ʿAnyāh]], whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] calls out of the tomb; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, the poor man]] lying at the rich man's gate (*Luke* 16:20); [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, the exorcist]], whom *Yōséf bén Mattithyāhū* (Josephus) describes.
+The same **shém**, borne by others: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř of Béth-ʿAnyāh]], whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] calls out of the tomb; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, the poor man]] lying at the rich man's gate (*Luke* 16:20); [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, the exorcist]], whom *Yōséf bén MattithYāhū* (Josephus) describes.
 
-The books of *Shəmūʾél* also give it to the son of [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], set apart to guard the ark of **YHWH** at [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Samuel* 7:1), and to one of the three **gibbořīm** of [[Dāwid]], whose hand, tired, ==sticks to the sword== — it is the verb **dāvaq** (*2 Samuel* 23:10).
+The books of *ShəmūʾÉl* also give it to the son of [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], set apart to guard the ark of **YHWH** at [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Samuel* 7:1), and to one of the three **gibbořīm** of [[Dāwid]], whose hand, tired, ==sticks to the sword== — it is the verb **dāvaq** (*2 Samuel* 23:10).
 
 His house: [[ʾAhăřon]] his father, [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] his mother, [[Nādāv]] and [[ʾĂvīhūʾ]] his brothers, [[Pinḥas|Pīnəḥās]] his son.
 
@@ -75,3 +75,5 @@ Nine other people bear it.
 Several people bear this name; the number 499 belongs to all of them.
 
 This number stands for all those who bear the name.
+
+Nature : personne

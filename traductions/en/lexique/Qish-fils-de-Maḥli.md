@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Qīsh* / קִישׁ): we do not know what this name means. The father of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** (king) of [[Yisraʾel|Yisřāʾél]], is also called [[Qish|Qīsh]].
+(*Qīsh* / קִישׁ): we do not know what this name means. The father of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** (king) of [[Yisraʾel|YisřāʾÉl]], is also called [[Qish|Qīsh]].
 
 ## Two brothers, a single line
 
@@ -19,7 +19,7 @@ The brother dies without a son. He leaves daughters, and they marry their cousin
 
 ## A name for the drawing of lots
 
-[[Dawid|Dāwid]] has lots drawn for the order of service among the families of [[Lewi|Ləwiyyim]]. The list goes first through [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] and notes that he had no son. Then comes Qīsh, with [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]] (*1 Chronicles* 24:29). The verse announces “*the sons of Qīsh*”, in the plural, but it names only one.
+[[Dawid|Dāwid]] has lots drawn for the order of service among the families of [[Lewi|Ləwiyyim]]. The list goes first through [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] and notes that he had no son. Then comes Qīsh, with [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl]] (*1 Chronicles* 24:29). The verse announces “*the sons of Qīsh*”, in the plural, but it names only one.
 
 ## See also
 
@@ -27,7 +27,7 @@ House: [[Maḥli-fils-de-Merari|Maḥlī]], the father.
 
 Brothers: [[Livni-fils-de-Maḥli|Livnī]] and [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]].
 
-Son: [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]].
+Son: [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl]].
 
 ## The same name
 
@@ -49,3 +49,5 @@ Three other people bear it.
 — · קִישׁ
 
 Several people bear this name; the number 7027 belongs to all of them.
+
+Nature : personne

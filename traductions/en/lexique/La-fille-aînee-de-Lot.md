@@ -24,7 +24,7 @@ The narrator tells this without a word of judgment. He states only the elder dau
 
 ## Her son
 
-She gives birth to a boy and gives him his name, [[Moʾav|Mōʾāv]]. To the ear, this name resembles the Hebrew words for “come from the father”. The people of [[Moʾav|Mōʾāv]], a neighbor of [[Yisraʾel|Yisřāʾél]], traces its origin back to him (*Genesis* 19:37).
+She gives birth to a boy and gives him his name, [[Moʾav|Mōʾāv]]. To the ear, this name resembles the Hebrew words for “come from the father”. The people of [[Moʾav|Mōʾāv]], a neighbor of [[Yisraʾel|YisřāʾÉl]], traces its origin back to him (*Genesis* 19:37).
 
 ## How we know this
 
@@ -33,3 +33,5 @@ She gives birth to a boy and gives him his name, [[Moʾav|Mōʾāv]]. To the ear
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

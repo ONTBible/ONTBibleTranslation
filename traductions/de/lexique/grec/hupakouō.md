@@ -20,7 +20,7 @@ Daher „gehorchen“. ==Den Ruf hören und ihm folgen ist eine einzige Bewegung
 
 Das Hebräische macht es genauso. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *hupakouō* vor allem (*shāmaʿ* / שָׁמַע | *hupakouō* / ὑπακούω) wieder, an 18 von 25 verglichenen Stellen. *Shāmaʿ* bedeutet hören, verstehen und gehorchen. Der widerspenstige Sohn im *Deuteronomium* ist der, „*der nicht auf die Stimme seines Vaters und nicht auf die Stimme seiner Mutter hört*“ (*Deuteronomium* 21:18). Seine Ohren sind in Ordnung; er tut nur nichts von dem, was er hört.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] rückt das Verb neben ein Nomen derselben Familie, *akoē*, „was man hört“: „*Nicht alle* hupēkousan *der guten Nachricht*“, und dann zitiert er [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Wer hat dem vertraut, was wir zu hören gaben?*“ (*Römer* 10:16).
+[[Shaʾul-de-Tarsos|Shāʾūl]] rückt das Verb neben ein Nomen derselben Familie, *akoē*, „was man hört“: „*Nicht alle* hupēkousan *der guten Nachricht*“, und dann zitiert er [[Yeshaʿyahu|YəshaʿYāhū]]: „*Wer hat dem vertraut, was wir zu hören gaben?*“ (*Römer* 10:16).
 
 ### Wer folgt
 

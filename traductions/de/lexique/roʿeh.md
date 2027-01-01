@@ -34,7 +34,7 @@ Und **YHWH** trägt ihn selbst. Am Abend seines Lebens spricht [[Yaʿaqov-fils-d
 
 ## Das Kapitel der schlechten Hirten
 
-Das Verb und sein Partizip stehen ==einunddreißigmal== in einem einzigen Kapitel, *Ezechiel* 34. **YHWH** spricht dort gegen die **řoʿīm** von [[Yisraʾel|Yisřāʾél]], ==die sich selbst weiden==: Sie essen das Fett, sie kleiden sich mit der Wolle, und die Herde weiden sie nicht (34:2-3). Dann sagt er: „*Hier bin ich, ich selbst, und ich werde meine Schafe suchen*“ (34:11).
+Das Verb und sein Partizip stehen ==einunddreißigmal== in einem einzigen Kapitel, *Ezechiel* 34. **YHWH** spricht dort gegen die **řoʿīm** von [[Yisraʾel|YisřāʾÉl]], ==die sich selbst weiden==: Sie essen das Fett, sie kleiden sich mit der Wolle, und die Herde weiden sie nicht (34:2-3). Dann sagt er: „*Hier bin ich, ich selbst, und ich werde meine Schafe suchen*“ (34:11).
 
 Daran misst man einen **řoʿèh**: ==was aus der Herde wird==, nicht was sie ihm einbringt.
 
@@ -61,7 +61,7 @@ Die ONT zählt im **nāvīʾ** fünf Dimensionen: den **řoʿèh**, den **shāl�
 - [[Gad-le-naviʾ|Gād]] ist „*der* **nāvīʾ**, *der* **ḥozèh** *von [[Dawid|Dāwid]]*“ (*2. Samuel* 24:11).
 - Bei Jesaja ist der, der die Botschaft bringt, auch gesandt (*Jesaja* 61:1).
 
-[[Hosheaʿ|Hōshéaʿ]] kommt mit einem einzigen Verb vom Hirten zum **nāvīʾ**. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] „*hütete*“ für eine **ʾishshāh** die Herden von [[Lavan|Lāvān]]; und [[Yisraʾel|Yisřāʾél]] „*wurde durch einen* **nāvīʾ** *gehütet*“ (*Hosea* 12:13-14 (12:12-13)). ==Der **nāvīʾ** trägt die, die man ihm anvertraut.== Im Abendland ist aus dieser einen Dimension ein eigener Beruf geworden: der Pastor.
+[[Hosheaʿ|Hōshéaʿ]] kommt mit einem einzigen Verb vom Hirten zum **nāvīʾ**. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] „*hütete*“ für eine **ʾishshāh** die Herden von [[Lavan|Lāvān]]; und [[Yisraʾel|YisřāʾÉl]] „*wurde durch einen* **nāvīʾ** *gehütet*“ (*Hosea* 12:13-14 (12:12-13)). ==Der **nāvīʾ** trägt die, die man ihm anvertraut.== Im Abendland ist aus dieser einen Dimension ein eigener Beruf geworden: der Pastor.
 
 ## Woher wir das wissen
 
@@ -72,7 +72,7 @@ Die ONT zählt im **nāvīʾ** fünf Dimensionen: den **řoʿèh**, den **shāl�
 
 ## Formes
 
-roʿim · roʿeh tsoʾn · Roʿeh
+roʿeh tsoʾn · Roʿeh
 
 ## Source
 

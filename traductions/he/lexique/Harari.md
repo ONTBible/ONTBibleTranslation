@@ -32,3 +32,5 @@
 ## Source
 
 2043 · הֲרָרִי
+
+Nature : peuple

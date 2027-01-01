@@ -20,7 +20,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, emplea *sofos* donde 
 
 En una buena mitad de los usos, sin embargo, la palabra llega con una reserva. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le da gracias al Padre por haber ocultado estas cosas «*a* sofōn *y a inteligentes*», y haberlas descubierto a unos pequeñitos (*Mateo* 11:25).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*destruiré la sabiduría de los* sofōn» (*1 Corintios* 1:19). Más adelante da un consejo al revés: si alguien se cree *sofos*, «*que se vuelva loco, para volverse* sofos» (*1 Corintios* 3:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*destruiré la sabiduría de los* sofōn» (*1 Corintios* 1:19). Más adelante da un consejo al revés: si alguien se cree *sofos*, «*que se vuelva loco, para volverse* sofos» (*1 Corintios* 3:18).
 
 ### Se ve en los actos
 

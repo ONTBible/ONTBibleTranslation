@@ -21,7 +21,7 @@ Səthūř（瑟素¯尔）是 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯�
 
 ## 另见
 
-家人：父亲 [[Mikhaʾel-pere-de-Setur|Mīkhāʾél]]（米¯桦¯埃勒）。
+家人：父亲 [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl]]（米¯桦¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@ Səthūř（瑟素¯尔）是 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯�
 ## Source
 
 5639 · סְתוּר
+
+Nature : personne

@@ -23,17 +23,17 @@ Nəvūzařʾădān es *řav tabbāḥīm*, jefe de la guardia, al servicio de [[
 
 ## Los que parten, los que se quedan
 
-Se lleva a [[Bavel|Bāvèl]] a los habitantes que quedaban en la ciudad (*2 Reyes* 25:11). Elige también a unos responsables, entre ellos [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], el primero de los **kohănīm**. Los conduce ante su señor, a [[Rivlah|Řivlāh]], y los matan.
+Se lleva a [[Bavel|Bāvèl]] a los habitantes que quedaban en la ciudad (*2 Reyes* 25:11). Elige también a unos responsables, entre ellos [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], el primero de los **kohănīm**. Los conduce ante su señor, a [[Rivlah|Řivlāh]], y los matan.
 
 Con los más pobres, que no poseían nada, hace otra cosa: «*les dio viñas y campos, aquel día*» (*Jeremías* 39:10). Alguien tiene que cultivar la tierra.
 
-## Desata a Yiřməyāhū
+## Desata a YiřməYāhū
 
-Su **mèlèkh** le dio una orden acerca de [[Yirmeyahu|Yiřməyāhū]]: no le hagas ningún mal, y actúa con él como él te diga (*Jeremías* 39:12).
+Su **mèlèkh** le dio una orden acerca de [[Yirmeyahu|YiřməYāhū]]: no le hagas ningún mal, y actúa con él como él te diga (*Jeremías* 39:12).
 
 En [[Ramah|Řāmāh]], el **nāvīʾ** está encadenado en medio de los prisioneros. Nəvūzařʾădān lo hace venir. Le dice, él, el extranjero, que **YHWH** ha hecho lo que había anunciado. Y luego: «*Te desato hoy de las cadenas que tienes en las manos*» (*Jeremías* 40:4).
 
-Le deja elegir. Venir a [[Bavel|Bāvèl]], donde velará por él, o quedarse. [[Yirmeyahu|Yiřməyāhū]] se queda. El jefe de la guardia le da víveres y un regalo, y lo deja partir a casa de [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] (*Jeremías* 40:5).
+Le deja elegir. Venir a [[Bavel|Bāvèl]], donde velará por él, o quedarse. [[Yirmeyahu|YiřməYāhū]] se queda. El jefe de la guardia le da víveres y un regalo, y lo deja partir a casa de [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] (*Jeremías* 40:5).
 
 ## Vuelve
 
@@ -47,3 +47,5 @@ Cuatro años más tarde, se lo encuentra de nuevo en el país. Se lleva todavía
 ## Source
 
 5018 · נְבוּזַרְאֲדָן
+
+Nature : personne

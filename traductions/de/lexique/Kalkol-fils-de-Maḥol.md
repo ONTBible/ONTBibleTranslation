@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · כַּלְכֹּל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3633 gehört ihnen allen.
+
+Nature : personne

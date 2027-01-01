@@ -33,7 +33,7 @@ Las generaciones del *Génesis* vuelven a una misma frase: «*y engendró hijos 
 
 A veces pasa un nombre. La última de la casa de [[Lamekh-fils-de-Metoushael|Lèmèkh]] se llama [[Naʿămāh]], «*la hermana de* [[Tuval-Qayin|Tūval-Qayin]]» (4:22). El texto no dice nada más de ella.
 
-Otra no tiene nombre, y lo que le ocurre no se olvida. [[Yiftaḥ|Yiftāḥ]] hizo un voto demasiado deprisa. Ella sale de la casa a recibirlo, con panderos. «*No tenía más que a ella, ni hijo ni* bath» (*Jueces* 11:34). Cada año, las hijas de [[Yisraʾel|Yisřāʾél]] irán a llorarla cuatro días (11:40).
+Otra no tiene nombre, y lo que le ocurre no se olvida. [[Yiftaḥ|Yiftāḥ]] hizo un voto demasiado deprisa. Ella sale de la casa a recibirlo, con panderos. «*No tenía más que a ella, ni hijo ni* bath» (*Jueces* 11:34). Cada año, las hijas de [[Yisraʾel|YisřāʾÉl]] irán a llorarla cuatro días (11:40).
 
 ## Cinco hermanas
 
@@ -70,7 +70,7 @@ Hay otro *bath*, una medida para el aceite o el vino (*Isaías* 5:10). Se escrib
 
 ## Formes
 
-bat · banot · benot · bat-tishʿim shanah · benot ha-ʾadam
+bat · bat-tishʿim shanah
 
 ## Source
 

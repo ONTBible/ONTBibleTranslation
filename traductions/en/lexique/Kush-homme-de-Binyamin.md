@@ -31,3 +31,5 @@ One other person bears it.
 ## Source
 
 3568 b · כּוּשׁ
+
+Nature : personne

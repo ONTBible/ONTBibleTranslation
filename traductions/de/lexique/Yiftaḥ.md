@@ -18,15 +18,15 @@ Er flieht in das Land Tōv. Männer ohne Bindungen sammeln sich um ihn und ziehe
 
 ## „Ihr habt mich gehasst“
 
-Die Söhne von [[ʿAmmon|ʿAmmōn]] greifen [[Yisraʾel|Yisřāʾél]] an. Da holen die Ältesten von [[Gilʿad|Gilʿād]] den, den man verjagt hat. Yiftāḥ antwortet ihnen: „*Habt ihr mich nicht gehasst und aus dem Haus meines Vaters verjagt? Warum kommt ihr jetzt zu mir, da ihr in Not seid?*“ (*Richter* 11:7).
+Die Söhne von [[ʿAmmon|ʿAmmōn]] greifen [[Yisraʾel|YisřāʾÉl]] an. Da holen die Ältesten von [[Gilʿad|Gilʿād]] den, den man verjagt hat. Yiftāḥ antwortet ihnen: „*Habt ihr mich nicht gehasst und aus dem Haus meines Vaters verjagt? Warum kommt ihr jetzt zu mir, da ihr in Not seid?*“ (*Richter* 11:7).
 
 Er verhandelt. Wenn er siegt, wird er ihr Oberhaupt sein. Die Ältesten schwören es vor **YHWH**, und das Volk stellt ihn in [[Mitspah-de-Gilʿad|Mitspāh]] an seine Spitze.
 
 ## Boten vor dem Schwert
 
-Zuerst schickt Yiftāḥ Boten zum **mèlèkh** der Söhne von [[ʿAmmon|ʿAmmōn]]: „*Was ist zwischen dir und mir, dass du zu mir kommst, um in meinem Land zu kämpfen?*“ (*Richter* 11:12). Der andere fordert Land. [[Yisraʾel|Yisřāʾél]] habe es genommen, als es aus [[Mitsrayim|Mitsřayim]] heraufzog.
+Zuerst schickt Yiftāḥ Boten zum **mèlèkh** der Söhne von [[ʿAmmon|ʿAmmōn]]: „*Was ist zwischen dir und mir, dass du zu mir kommst, um in meinem Land zu kämpfen?*“ (*Richter* 11:12). Der andere fordert Land. [[Yisraʾel|YisřāʾÉl]] habe es genommen, als es aus [[Mitsrayim|Mitsřayim]] heraufzog.
 
-Yiftāḥ erzählt ihm die Geschichte des Landes, Punkt für Punkt. [[Yisraʾel|Yisřāʾél]] wohnt dort seit dreihundert Jahren, fügt er hinzu; warum habt ihr in dieser ganzen Zeit nichts zurückgeholt? Er schließt: **YHWH**, der Richter, soll heute zwischen uns richten (*Richter* 11:27). Der **mèlèkh** hört nicht darauf.
+Yiftāḥ erzählt ihm die Geschichte des Landes, Punkt für Punkt. [[Yisraʾel|YisřāʾÉl]] wohnt dort seit dreihundert Jahren, fügt er hinzu; warum habt ihr in dieser ganzen Zeit nichts zurückgeholt? Er schließt: **YHWH**, der Richter, soll heute zwischen uns richten (*Richter* 11:27). Der **mèlèkh** hört nicht darauf.
 
 ## Die Tür seines Hauses
 
@@ -34,7 +34,7 @@ Die **Řūaḥ** von **YHWH**, sein Atem, kommt auf Yiftāḥ. Er zieht gegen [[
 
 Er siegt. Er kehrt nach [[Mitspah-de-Gilʿad|Mitspāh]] heim. ==Seine Tochter kommt ihm mit Tamburinen und Tänzen entgegen. Sie ist sein einziges Kind.== Er zerreißt seine Kleider: „*Ich habe meinen Mund zu **YHWH** hin geöffnet, und ich kann nicht zurück*“ (*Richter* 11:35).
 
-Sie nimmt es an. Sie bittet nur um zwei Monate, um mit ihren Freundinnen in den Bergen zu weinen, sie, die keinen Mann haben wird. Als sie zurückkommt, „*tat er mit ihr, was er versprochen hatte*“ (*Richter* 11:39). Mehr sagt die Erzählung nicht. Viele verstehen es so, dass sie gestorben ist. Andere meinen, dass sie ohne Mann geblieben ist, denn der Vers fügt hinzu, dass sie keinen Mann erkannt hatte. Jedes Jahr gehen die Töchter von [[Yisraʾel|Yisřāʾél]] vier Tage lang für sie singen.
+Sie nimmt es an. Sie bittet nur um zwei Monate, um mit ihren Freundinnen in den Bergen zu weinen, sie, die keinen Mann haben wird. Als sie zurückkommt, „*tat er mit ihr, was er versprochen hatte*“ (*Richter* 11:39). Mehr sagt die Erzählung nicht. Viele verstehen es so, dass sie gestorben ist. Andere meinen, dass sie ohne Mann geblieben ist, denn der Vers fügt hinzu, dass sie keinen Mann erkannt hatte. Jedes Jahr gehen die Töchter von [[Yisraʾel|YisřāʾÉl]] vier Tage lang für sie singen.
 
 ## Ein falsch ausgesprochenes Wort
 
@@ -42,7 +42,7 @@ Die Männer von [[ʾEfrayim|ʾÈfřayim]] drohen, das Haus von Yiftāḥ zu verb
 
 Die Leute von [[Gilʿad|Gilʿād]] bewachen die Übergänge des [[Yarden|Yařdén]]. Jeden Fliehenden lassen sie *shibbolèth* sagen. Wer *sibbolèth* sagt, ist aus [[ʾEfrayim|ʾÈfřayim]], und man tötet ihn (*Richter* 12:6). Zweiundvierzigtausend Männer fallen.
 
-Yiftāḥ richtet [[Yisraʾel|Yisřāʾél]] sechs Jahre lang, dann stirbt er. *1. Samuel* 12:11 nennt ihn unter denen, die **YHWH** gesandt hat, um das Volk zu befreien. Auch der Brief an die *Hebräer* nennt ihn (*Hebräer* 11:32).
+Yiftāḥ richtet [[Yisraʾel|YisřāʾÉl]] sechs Jahre lang, dann stirbt er. *1. Samuel* 12:11 nennt ihn unter denen, die **YHWH** gesandt hat, um das Volk zu befreien. Auch der Brief an die *Hebräer* nennt ihn (*Hebräer* 11:32).
 
 ## Auf Griechisch
 
@@ -69,3 +69,5 @@ Das Haus: [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]], der Vater.
 G2422 · Ἰεφθάε
 
 Die Nummer 3316 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne · lieu

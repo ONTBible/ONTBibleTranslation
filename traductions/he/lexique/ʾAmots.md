@@ -43,3 +43,5 @@
 ## Source
 
 531 · אָמוֹץ
+
+Nature : personne

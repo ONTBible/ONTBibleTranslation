@@ -30,3 +30,5 @@
 ## Source
 
 7746 · שׁוּחָה
+
+Nature : personne

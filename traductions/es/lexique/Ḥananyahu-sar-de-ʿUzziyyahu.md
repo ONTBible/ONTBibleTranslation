@@ -1,4 +1,4 @@
-# Ḥănanyāhū, sař de ʿUzziyyāhū
+# ḤănanYāhū, sař de ʿUzziYYāhū
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Ḥănanyāhū* / חֲנַנְיָהוּ) significa «**YHWH** ha mostrado su favor».
+(*ḤănanYāhū* / חֲנַנְיָהוּ) significa «**YHWH** ha mostrado su favor».
 
 ## Por encima del escriba y del oficial
 
-El ejército de [[ʿUzziyyahu|ʿUzziyyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], está bien organizado. [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél]] cuenta a los hombres, [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū]] es su oficial. Los dos trabajan bajo la dirección de Ḥănanyāhū, «*uno de los **sāřīm** del **mèlèkh***», uno de sus altos jefes (*2 Crónicas* 26:11).
+El ejército de [[ʿUzziyyahu|ʿUzziYYāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], está bien organizado. [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl]] cuenta a los hombres, [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū]] es su oficial. Los dos trabajan bajo la dirección de ḤănanYāhū, «*uno de los **sāřīm** del **mèlèkh***», uno de sus altos jefes (*2 Crónicas* 26:11).
 
 El ejército cuenta 307 500 hombres. El **mèlèkh** les proporciona escudos, lanzas, cascos, corazas, arcos y piedras de honda (*2 Crónicas* 26:13-14).
 
@@ -23,7 +23,7 @@ El ejército cuenta 307 500 hombres. El **mèlèkh** les proporciona escudos, la
 
 Otra persona lo lleva.
 
-- [[Ḥananyahu-pere-de-Tsidqiyyahu|Ḥănanyāhū, padre de Tsidqiyyāhū]]
+- [[Ḥananyahu-pere-de-Tsidqiyyahu|ḤănanYāhū, padre de TsidqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otra persona lo lleva.
 — · חֲנַנְיָהוּ
 
 Varias personas llevan este nombre; el número 2608 es el de todas ellas.
+
+Nature : personne

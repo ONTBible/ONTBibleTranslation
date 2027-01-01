@@ -1,4 +1,4 @@
-# Būnnī, Vater von Ḥăshavyāh
+# Būnnī, Vater von ḤăshavYāh
 
 ## Aussprache
 
@@ -13,18 +13,18 @@
 
 ## Der letzte Name der Linie
 
-[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]] ist der erste der [[Lewi|Ləwiyyim]], die in [[Yerushalayim|Yəřūshālayim]] genannt werden, zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Das sind die Männer aus dem Stamm [[Lewi|Léwī]], die im Heiligtum helfen. Vier Vorfahren werden angegeben, und Būnnī ist der entfernteste (*Nehemia* 11:15). Das Buch der *Chronik* schreibt dieselbe Linie ab, aber sie endet anders: Statt Būnnī schreibt es „*von den Söhnen von [[Merari|Məřāřī]]*“ (*1. Chronik* 9:14). [[Merari|Məřāřī]] ist einer der drei Zweige des Stammes.
+[[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]] ist der erste der [[Lewi|Ləwiyyim]], die in [[Yerushalayim|Yəřūshālayim]] genannt werden, zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Das sind die Männer aus dem Stamm [[Lewi|Léwī]], die im Heiligtum helfen. Vier Vorfahren werden angegeben, und Būnnī ist der entfernteste (*Nehemia* 11:15). Das Buch der *Chronik* schreibt dieselbe Linie ab, aber sie endet anders: Statt Būnnī schreibt es „*von den Söhnen von [[Merari|Məřāřī]]*“ (*1. Chronik* 9:14). [[Merari|Məřāřī]] ist einer der drei Zweige des Stammes.
 
 ## Siehe auch
 
-Der Sohn: [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]].
+Der Sohn: [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
 - [[Bunni-Lewi-sur-les-marches|Bunnī, Léwī auf den Stufen]]
-- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī, Oberhaupt des Volkes unter NəḥèmYāh]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · בּוּנִּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 1138 gehört ihnen allen.
+
+Nature : personne

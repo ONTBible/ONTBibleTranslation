@@ -1,4 +1,4 @@
-# ʿĂthalyāh
+# ʿĂthalYāh
 
 ## Aussprache
 
@@ -10,7 +10,7 @@
 
 ## Der **Shém**
 
-(*ʿĂthalyāh* / עֲתַלְיָה) — das Ende ist sicher: *-yah*, die Kurzform von **YHWH**. Der Anfang ist es nicht. Die hebräische Bibel kennt keine Wurzel *ʿatal*. Man vergleicht diesen Anfang mit einem akkadischen Wort, *etellu*, ==der Fürst, der Herr==: Der Name würde dann ==**YHWH** ist Herr== sagen. Andere übersetzen „**YHWH** ist erhöht“. Der Vergleich ist nicht bewiesen, und die ONT hält ihn nicht für gesichert.
+(*ʿĂthalYāh* / עֲתַלְיָה) — das Ende ist sicher: *-yah*, die Kurzform von **YHWH**. Der Anfang ist es nicht. Die hebräische Bibel kennt keine Wurzel *ʿatal*. Man vergleicht diesen Anfang mit einem akkadischen Wort, *etellu*, ==der Fürst, der Herr==: Der Name würde dann ==**YHWH** ist Herr== sagen. Andere übersetzen „**YHWH** ist erhöht“. Der Vergleich ist nicht bewiesen, und die ONT hält ihn nicht für gesichert.
 
 Der Name ist nicht den Frauen vorbehalten: Der Text gibt ihn auch einem Mann aus [[Binyāmin]] und einem Familienvater, der mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] zurückgekehrt ist. Die, die man kennt, ist ==die einzige Frau, die über [[Yehudah|Yəhūdāh]] geherrscht hat==.
 
@@ -18,17 +18,17 @@ Der Name ist nicht den Frauen vorbehalten: Der Text gibt ihn auch einem Mann aus
 
 Sie ist aus dem Haus von [[ʾAḥʾāv]], und der Text nennt ihre Abstammung auf zwei Weisen: ==Tochter von [[ʾAḥʾav|ʾAḥʾāv]]== (*2. Könige* 8:18), ==Tochter von [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]== (*2. Könige* 8:26). Das Wort *bath* kann die Tochter oder die Enkelin bezeichnen; der Text behält beides. Sie trägt **YHWH** in ihrem Namen, ==in einem Haus, das [[Baʿal]] dient==.
 
-Man gibt sie [[Yoram-fils-de-Yehoshafat|Yōřām]] zur Frau, dem Sohn von [[Yehoshafat|Yəhōshāfāt]], König von [[Yehudah|Yəhūdāh]]. Ihr gemeinsamer Sohn [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] herrscht ein Jahr, ==und sie ist seine Ratgeberin, um das Böse zu tun==.
+Man gibt sie [[Yoram-fils-de-Yehoshafat|Yōřām]] zur Frau, dem Sohn von [[Yehoshafat|Yəhōshāfāt]], König von [[Yehudah|Yəhūdāh]]. Ihr gemeinsamer Sohn [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]] herrscht ein Jahr, ==und sie ist seine Ratgeberin, um das Böse zu tun==.
 
 Dann erschlägt [[Yéhūʾ]] ihren Sohn. Der Vers besteht aus drei Verben: ==Sie sah, dass ihr Sohn tot war, sie stand auf, und sie brachte die ganze Nachkommenschaft der **mamlākhāh** um==. Ihre eigenen Enkel.
 
-Einer allein entkommt. [[Yehoshevaʿ|Yəhōshèvaʿ]], die Schwester des toten Königs, ==stiehlt das Kind [[Yōʾāsh]]== aus der Mitte der Söhne, die man tötet, und versteckt es mit seiner Amme in der Bettenkammer. Sechs Jahre lang wächst es versteckt im Haus von **YHWH** auf, während ʿĂthalyāh ==über das Land herrscht==.
+Einer allein entkommt. [[Yehoshevaʿ|Yəhōshèvaʿ]], die Schwester des toten Königs, ==stiehlt das Kind [[Yōʾāsh]]== aus der Mitte der Söhne, die man tötet, und versteckt es mit seiner Amme in der Bettenkammer. Sechs Jahre lang wächst es versteckt im Haus von **YHWH** auf, während ʿĂthalYāh ==über das Land herrscht==.
 
 Der Text gibt ihr nicht, was er jedem König gibt: weder das Alter bei der Thronbesteigung, noch die angekündigte Dauer, noch das Urteil, noch das Grab. ==Ihre Herrschaft hat keinen Rahmen.== Sie ist nur das, was geschieht, während ein Kind heranwächst.
 
 Im siebten Jahr lässt der **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] die Befehlshaber der Wache kommen, schließt mit ihnen eine **bəřīth** im Haus von **YHWH** und zeigt ihnen ==den Sohn des Königs==. Er übergibt ihnen die Lanzen und die Schilde ==des Königs [[Dāwid]]==, die dort aufbewahrt wurden. Man führt das Kind heraus, man setzt ihm das Diadem auf und gibt ihm das Zeugnis, man salbt es. Man klatscht in die Hände: „==Es lebe der König!==“
 
-ʿĂthalyāh hört den Lärm der Wache und des Volkes. Sie geht in das Haus von **YHWH** hinein, und sie sieht: ==der König, an der Säule stehend, nach dem Brauch==, die Befehlshaber, die Trompeten, das ganze Volk des Landes in Freude. Sie zerreißt ihre Kleider und ruft: „*Qèshèř, qèshèř!*“ — ==Verschwörung! Verschwörung!==
+ʿĂthalYāh hört den Lärm der Wache und des Volkes. Sie geht in das Haus von **YHWH** hinein, und sie sieht: ==der König, an der Säule stehend, nach dem Brauch==, die Befehlshaber, die Trompeten, das ganze Volk des Landes in Freude. Sie zerreißt ihre Kleider und ruft: „*Qèshèř, qèshèř!*“ — ==Verschwörung! Verschwörung!==
 
 „Nicht im Haus von **YHWH**“, sagt der **kohén**. Man führt sie durch den Eingang der Pferde hinaus, und sie stirbt dort, im Haus des Königs. Das Haus von [[Baʿal]] wird am selben Tag niedergerissen. Und der Text schließt mit einem Satz: ==Die Stadt blieb ruhig==.
 
@@ -36,7 +36,7 @@ Im siebten Jahr lässt der **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyā
 
 ## Siehe auch
 
-Das Haus, aus dem sie stammt: [[ʾAḥʾāv]], [[ʾĪzèvèl]]. Das Haus, in das sie einheiratet: [[Yehoshafat|Yəhōshāfāt]], [[Yoram-fils-de-Yehoshafat|Yōřām]], [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]. Das Kind, das ihr entkommt: [[Yōʾāsh]].
+Das Haus, aus dem sie stammt: [[ʾAḥʾāv]], [[ʾĪzèvèl]]. Das Haus, in das sie einheiratet: [[Yehoshafat|Yəhōshāfāt]], [[Yoram-fils-de-Yehoshafat|Yōřām]], [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]]. Das Kind, das ihr entkommt: [[Yōʾāsh]].
 
 ## Woher wir das wissen
 
@@ -51,3 +51,5 @@ Das Haus, aus dem sie stammt: [[ʾAḥʾāv]], [[ʾĪzèvèl]]. Das Haus, in das
 ## Source
 
 6271 · עֲתַלְיָה
+
+Nature : personne

@@ -16,9 +16,9 @@ Not everyone agrees. Flavius Josephus thought of the Aeolians, who were Greeks. 
 
 ## The color of the ship
 
-*Yəḥèzqéʾl* sings of the city of [[Tsor|Tsoř]] as a magnificent ship, just before he makes it sink. Each people has supplied a part. The sail is of linen from [[Mitsrayim|Mitsřayim]]. And the cloth stretched above the deck? “*The violet and the purple of the islands of ʾĔlīshāh covered you*” (*Ezekiel* 27:7).
+*YəḥèzqÉʾl* sings of the city of [[Tsor|Tsoř]] as a magnificent ship, just before he makes it sink. Each people has supplied a part. The sail is of linen from [[Mitsrayim|Mitsřayim]]. And the cloth stretched above the deck? “*The violet and the purple of the islands of ʾĔlīshāh covered you*” (*Ezekiel* 27:7).
 
-The two words are *təkhélèth*, a violet blue, and *ʾařgāmān*, a purple red. ==[[Yisraʾel|Yisřāʾél]] uses the same two shades for the dwelling it builds in the desert== (*Exodus* 26:1). So they dressed a sanctuary, and here a merchants' ship.
+The two words are *təkhélèth*, a violet blue, and *ʾařgāmān*, a purple red. ==[[Yisraʾel|YisřāʾÉl]] uses the same two shades for the dwelling it builds in the desert== (*Exodus* 26:1). So they dressed a sanctuary, and here a merchants' ship.
 
 ## See also
 
@@ -36,3 +36,5 @@ In the same song about [[Tsor|Tsoř]]: [[ʾArwadi|ʾAřwādī]] at the oars, [[T
 ## Source
 
 473 · אֱלִישָׁה
+
+Nature : personne · lieu

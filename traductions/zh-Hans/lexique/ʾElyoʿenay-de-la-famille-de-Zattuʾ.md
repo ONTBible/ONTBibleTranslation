@@ -1,4 +1,4 @@
-# Zattūʾ（扎特图¯′）家族的 ʾÈlyōʿénay（艾勒约¯蔼纳伊）
+# Zattūʾ（扎特图¯′）家族的 ʾÈlYōʿénay（艾勒约¯蔼纳伊）
 
 ## 读音
 
@@ -9,21 +9,21 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי）（艾勒约¯蔼纳伊）的意思是“我的眼睛望着 **YHWH**”。
+（*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי）（艾勒约¯蔼纳伊）的意思是“我的眼睛望着 **YHWH**”。
 
 ## 家里的头一个
 
-第一次从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的时候，[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（扎特图¯′）家族有 945 人（*以斯拉记* 2:8）。后来，这一家有六个人因为娶了外族女人被记下来。ʾÈlyōʿénay（艾勒约¯蔼纳伊）写在第一个（*以斯拉记* 10:27）。往上几行，另一个 [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）也是同样的情形。那一个是 **kohén**（科亥恩），在圣所供职的人（*以斯拉记* 10:22）。除了名字和婚事，这两个人没有什么关联。
+第一次从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的时候，[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（扎特图¯′）家族有 945 人（*以斯拉记* 2:8）。后来，这一家有六个人因为娶了外族女人被记下来。ʾÈlYōʿénay（艾勒约¯蔼纳伊）写在第一个（*以斯拉记* 10:27）。往上几行，另一个 [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay]]（艾勒约¯蔼纳伊）也是同样的情形。那一个是 **kohén**（科亥恩），在圣所供职的人（*以斯拉记* 10:22）。除了名字和婚事，这两个人没有什么关联。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|Shimʿōn（席姆俄¯恩）支派的 ʾÈlyōʿénay（艾勒约¯蔼纳伊）]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay（艾勒约¯蔼纳伊），Bèkhèř（别淮尔）的儿子]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay（艾勒约¯蔼纳伊），Nəʿařyāh（讷亚尔雅¯°）的儿子]]
-- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay（艾勒约¯蔼纳伊），庆典上的吹号人]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay（艾勒约¯蔼纳伊），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
+- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|Shimʿōn（席姆俄¯恩）支派的 ʾÈlYōʿénay（艾勒约¯蔼纳伊）]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay（艾勒约¯蔼纳伊），Bèkhèř（别淮尔）的儿子]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay（艾勒约¯蔼纳伊），NəʿařYāh（讷亚尔雅¯°）的儿子]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlYōʿénay（艾勒约¯蔼纳伊），庆典上的吹号人]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay（艾勒约¯蔼纳伊），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 
@@ -36,3 +36,5 @@
 — · אֶלְיוֹעֵינַי
 
 叫这个名字的不止一个人；编号 454 是他们共用的。
+
+Nature : personne

@@ -41,3 +41,5 @@ Two other people bear it.
 — · אֲחִימַעַץ
 
 Several people bear this name; the number 290 belongs to all of them.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、城壁の祝いの奏者
+# NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、城壁の祝いの奏者
 
 ## 発音
 
@@ -11,32 +11,32 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Nəthanʾél* / נְתַנְאֵל)（ネ˘サ゚ンエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は与えた」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
+(*NəthanʾÉl* / נְתַנְאֵל)（ネ˘サ゚ンエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は与えた」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## 名の上での兄弟
 
-Nəthanʾél（ネ˘サ゚ンエーㇽ゚）は、祭りの第一の行列で楽器を奏でます（*ネヘミヤ記* 12:36）。彼はラッパを吹く[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）の「兄弟」で、その[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）は[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（ヨーナーサ゚ーン）の息子です。ところで、Yōnāthān（ヨーナーサ゚ーン）は「**YHWH**は与えた」という意味です。Nəthanʾél（ネ˘サ゚ンエーㇽ゚）がその息子だとすれば、父と子は、与えるという同じ動詞を使った、ほとんど同じ名を持っていることになります。一方は**YHWH**の名を、もう一方は**ʾÉl**（エーㇽ゚）の名を言います。
+NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）は、祭りの第一の行列で楽器を奏でます（*ネヘミヤ記* 12:36）。彼はラッパを吹く[[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（ゼ˘ッハㇽヤー）の「兄弟」で、その[[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（ゼ˘ッハㇽヤー）は[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（ヨーナーサ゚ーン）の息子です。ところで、Yōnāthān（ヨーナーサ゚ーン）は「**YHWH**は与えた」という意味です。NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）がその息子だとすれば、父と子は、与えるという同じ動詞を使った、ほとんど同じ名を持っていることになります。一方は**YHWH**の名を、もう一方は**ʾÉl**（エーㇽ゚）の名を言います。
 
 ## あわせて読む
 
 家：父[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（ヨーナーサ゚ーン）。
 
-兄弟：[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）、[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]]（ʿア˘ザㇽエーㇽ゚）、[[Milalay|Milălay]]（ミラ゚˘ラ゚ィ）、[[Gilalay|Gilălay]]（ギラ゚˘ラ゚ィ）、[[Maʿay|Māʿay]]（マーʿアィ）、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（イェ˘フーダー）、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（ʿハ˘ナーニー）。
+兄弟：[[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（ゼ˘ッハㇽヤー）、[[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]]（シェ˘マʿァヤー）、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]]（ʿア˘ザㇽエーㇽ゚）、[[Milalay|Milălay]]（ミラ゚˘ラ゚ィ）、[[Gilalay|Gilălay]]（ギラ゚˘ラ゚ィ）、[[Maʿay|Māʿay]]（マーʿアィ）、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（イェ˘フーダー）、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（ʿハ˘ナーニー）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
 - [[Netanʾel-de-Kana-en-Galil|Gālīl（ガーリ゚ーㇽ゚）のKana（カナ）のNəthanʾél（ネ˘サ゚ンエーㇽ゚）]]
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Yədaʿyāh（イェ˘ダʿァヤー）の第二の一族の人]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Tsūʿāř（ツゥーʿアーㇽ）の息子]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Yishay（イィシャィ）の息子]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、ラッパを吹くkohén（コヘーン）]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、書記Shəmaʿyāh（シェ˘マʿァヤー）の父]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、YədaʿYāh（イェ˘ダʿァヤー）の第二の一族の人]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Tsūʿāř（ツゥーʿアーㇽ）の息子]]
+- [[Netanʾel-fils-de-Yishay|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Yishay（イィシャィ）の息子]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、KōnanYāhū（コーナンヤーフー）の兄弟]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、ラッパを吹くkohén（コヘーン）]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、書記Shəmaʿyāh（シェ˘マʿァヤー）の父]]
 
 ## どうして分かるのか
 
@@ -49,3 +49,5 @@ Nəthanʾél（ネ˘サ゚ンエーㇽ゚）は、祭りの第一の行列で楽
 — · נְתַנְאֵל
 
 この名を持つ人は何人もいます。5417番は、その全員に共通の番号です。
+
+Nature : personne

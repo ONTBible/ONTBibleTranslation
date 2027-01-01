@@ -39,3 +39,5 @@
 ## Source
 
 3310 · יַפְלֵט
+
+Nature : personne

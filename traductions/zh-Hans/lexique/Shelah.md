@@ -44,3 +44,5 @@ Shélāh（谢拉¯°）长大了，什么也没有发生。[[Tamar-belle-fille-
 ## Source
 
 7956 · שֵׁלָה
+
+Nature : personne

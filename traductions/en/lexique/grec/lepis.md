@@ -10,7 +10,7 @@
 
 You peel an onion, crack an egg, scrape a fish: what comes off is a (*lepis* / λεπίς). The word comes from *lepō*, “peel”. Greek even says it of the flakes that fly off copper under the hammer.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] had not been able to see for three days. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] lays his hands on him, “*and at once something like* lepides *fell from his eyes, and he could see again*” (*Acts of the Apostles* 9:18). The story says “like”: it is making a comparison, it is not describing a substance.
+[[Shaʾul-de-Tarsos|Shāʾūl]] had not been able to see for three days. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] lays his hands on him, “*and at once something like* lepides *fell from his eyes, and he could see again*” (*Acts of the Apostles* 9:18). The story says “like”: it is making a comparison, it is not describing a substance.
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the word translates (*qasqèsèth* / קַשְׂקֶשֶׂת | *lepis* / λεπίς), the scale of a fish, five times out of five. Scales, together with fins, are what make a water creature fit to eat (*Leviticus* 11:9).
 

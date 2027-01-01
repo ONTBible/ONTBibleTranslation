@@ -1,4 +1,4 @@
-# Zəvadyāh, hijo de ʾÈlpaʿal
+# ZəvadYāh, hijo de ʾÈlpaʿal
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה). El nombre significa «Yāh ha hecho un regalo». *Yāh* es una forma corta de **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה). El nombre significa «Yāh ha hecho un regalo». *Yāh* es una forma corta de **YHWH**.
 
 ## A la cabeza de siete hermanos
 
-Después de los hijos de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], la lista pasa a los de [[ʾElpaʿal|ʾÈlpaʿal]]. Zəvadyāh es nombrado el primero, y [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] el último (*1 Crónicas* 8:17-18). Dos versículos más arriba, [[Zevadyah-fils-de-Beriʿah|un hijo de Bəřiʿāh]] ya se llamaba así (*1 Crónicas* 8:15).
+Después de los hijos de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], la lista pasa a los de [[ʾElpaʿal|ʾÈlpaʿal]]. ZəvadYāh es nombrado el primero, y [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] el último (*1 Crónicas* 8:17-18). Dos versículos más arriba, [[Zevadyah-fils-de-Beriʿah|un hijo de Bəřiʿāh]] ya se llamaba así (*1 Crónicas* 8:15).
 
 Un tercer hombre de este nombre se une a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]], cuando este huye del rey [[Shaʾul-fils-de-Qish|Shāʾūl]]. Es [[Zevadyah-fils-de-Yeroḥam|el hijo de Yəřoḥām]] (*1 Crónicas* 12:8 (12:7)).
 
@@ -28,11 +28,11 @@ Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[
 
 Otras cinco personas lo llevan.
 
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, hijo de Bəřiʿāh]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, hijo de Mīkhāʾél]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, hijo de Yəřoḥām]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, hijo de ʿĂsāhʾél]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén de la familia de ʾImméř]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, hijo de Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, hijo de MīkhāʾÉl]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, hijo de Yəřoḥām]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, hijo de ʿĂsāhʾÉl]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén de la familia de ʾImméř]]
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Otras cinco personas lo llevan.
 — · זְבַדְיָה
 
 Varias personas llevan este nombre; el número 2069 es el de todas ellas.
+
+Nature : personne

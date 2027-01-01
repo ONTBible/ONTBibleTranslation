@@ -33,3 +33,5 @@ When the troop comes down from the mountains, he is there, beside [[Gaʿal]]. ==
 ## Source
 
 2083 · זְבֻל
+
+Nature : personne

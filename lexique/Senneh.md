@@ -36,3 +36,5 @@ Le rocher d'en face : [[Botsets|Bōtséts]]. Le lieu du combat : [[Mikhmas|Mikhm
 ## Source
 
 5573 · סֶנֶּה
+
+Nature : lieu

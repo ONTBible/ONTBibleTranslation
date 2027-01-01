@@ -26,7 +26,7 @@ In sieben von zehn Fällen, in denen die Septuaginta *ferō* schreibt, steht im 
 
 ### Die řūaḥ, die hochhebt
 
-Das Hebräische kennt das Bild aus dem zweiten Petrusbrief, und dort trägt es das Verb *nāsāʾ*. [[Yeḥezqeʾl|Yəḥèzqéʾl]] erzählt: „*wa-tissāʾénī řūaḥ*“, „*und eine* **řūaḥ** *hob mich hoch*“ (*Ezechiel* 3:12), und zwei Verse weiter noch einmal „*wə-řūaḥ nəsāʾathnī*“. Das Griechische schreibt dort ein anderes Verb, *analambanō*, „aufnehmen, wegnehmen“.
+Das Hebräische kennt das Bild aus dem zweiten Petrusbrief, und dort trägt es das Verb *nāsāʾ*. [[Yeḥezqeʾl|YəḥèzqÉʾl]] erzählt: „*wa-tissāʾénī řūaḥ*“, „*und eine* **řūaḥ** *hob mich hoch*“ (*Ezechiel* 3:12), und zwei Verse weiter noch einmal „*wə-řūaḥ nəsāʾathnī*“. Das Griechische schreibt dort ein anderes Verb, *analambanō*, „aufnehmen, wegnehmen“.
 
 Der Brief und der **nāvīʾ** sagen also nicht dasselbe mit denselben Wörtern. Aber sie erzählen dieselbe Szene: ==ein Mensch, der sich nicht von selbst fortbewegt==, und ein Hauch, der ihn mitnimmt.
 

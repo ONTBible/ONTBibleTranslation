@@ -68,7 +68,7 @@
 
 ## Formes
 
-tsiyyi · tsiyyim · le-tsiyyim
+tsiyyi
 
 ## Source
 

@@ -15,7 +15,7 @@ Tradition has often translated it “only begotten”. The Greek first of all sa
 
 ### The only one
 
-The letter to the Hebrews says it of [[Yitsḥaq|Yitsḥāq]], whom [[ʾAvraham|ʾAvřāhām]] was offering (*Hebrews* 11:17). Yet he had a first son, [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 16:15). In *Genesis*, the Hebrew calls [[Yitsḥaq|Yitsḥāq]] *yāḥīd* (יָחִיד), the only one (*Genesis* 22:2). The Septuagint, the Greek translation of the Hebrew Bible, puts another word there, *agapētos*, “loved”. But *yāḥīd* lies beneath all four uses of *monogenēs* that could be compared in that translation. Four is not many.
+The letter to the Hebrews says it of [[Yitsḥaq|Yitsḥāq]], whom [[ʾAvraham|ʾAvřāhām]] was offering (*Hebrews* 11:17). Yet he had a first son, [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 16:15). In *Genesis*, the Hebrew calls [[Yitsḥaq|Yitsḥāq]] *yāḥīd* (יָחִיד), the only one (*Genesis* 22:2). The Septuagint, the Greek translation of the Hebrew Bible, puts another word there, *agapētos*, “loved”. But *yāḥīd* lies beneath all four uses of *monogenēs* that could be compared in that translation. Four is not many.
 
 In the writings of John, the word is for the Son: “**ʾĔlohīm** *has sent his son, the* monogenē, *into the world, so that we may live through him*” (*1 John* 4:9).
 

@@ -1,4 +1,4 @@
-# Bèřèkhyāh, Sohn von ʾĀsāʾ
+# BèřèkhYāh, Sohn von ʾĀsāʾ
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה) bedeutet „Yāh segnet“. *Yāh* ist eine Kurzform von **YHWH**.
+(*BèřèkhYāh* / בֶּרֶכְיָה) bedeutet „Yāh segnet“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Das Dorf der Sänger
 
-Bèřèkhyāh schließt die Liste der [[Lewi|Ləwiyyim]], vor der der Torhüter. Der Vers endet mit diesen Worten: „*der in den Dörfern von [[Netofah|Nətofāthī]] wohnt*“ (*1. Chronik* 9:16). Sie können von ihm sprechen oder von seinem Großvater [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
+BèřèkhYāh schließt die Liste der [[Lewi|Ləwiyyim]], vor der der Torhüter. Der Vers endet mit diesen Worten: „*der in den Dörfern von [[Netofah|Nətofāthī]] wohnt*“ (*1. Chronik* 9:16). Sie können von ihm sprechen oder von seinem Großvater [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
 
-In diesen Dörfern wohnten Sänger. An dem Tag, an dem man die endlich wieder aufgebaute Mauer von [[Yerushalayim|Yəřūshālayim]] feiert, holt man sie bis von dort (*Nehemia* 12:28). Der Vers sagt nicht, ob Bèřèkhyāh sang.
+In diesen Dörfern wohnten Sänger. An dem Tag, an dem man die endlich wieder aufgebaute Mauer von [[Yerushalayim|Yəřūshālayim]] feiert, holt man sie bis von dort (*Nehemia* 12:28). Der Vers sagt nicht, ob BèřèkhYāh sang.
 
 ## Siehe auch
 
@@ -26,9 +26,9 @@ Das Haus: [[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]], der Vater.
 
 Drei weitere Personen tragen ihn.
 
-- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh, Sohn von Məshézavʾél]]
-- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh, Sohn von Zəřubbāvèl]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh, Sohn von ʿIddōʾ]]
+- [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh, Sohn von MəshézavʾÉl]]
+- [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh, Sohn von Zəřubbāvèl]]
+- [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh, Sohn von ʿIddōʾ]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Drei weitere Personen tragen ihn.
 — · בֶּרֶכְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1296 gehört ihnen allen.
+
+Nature : personne

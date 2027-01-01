@@ -28,9 +28,9 @@ Die Grenze ist gewaltig. *Deuteronomium* 11:24 und *Josua* 1:4 wiederholen sie. 
 
 ## Ein Stein mitten im Wasser
 
-Viel später schreibt [[Yirmeyahu|Yiřməyāhū]] auf eine Schriftrolle das ganze Unglück, das über [[Bāvèl]] kommen wird. Wer sie mitnimmt, soll sie dort laut vorlesen. Dann wird er einen Stein daran binden, und ==er wird sie mitten in den Pəřāth werfen== (*Jeremia* 51:63). So wird die Stadt versinken.
+Viel später schreibt [[Yirmeyahu|YiřməYāhū]] auf eine Schriftrolle das ganze Unglück, das über [[Bāvèl]] kommen wird. Wer sie mitnimmt, soll sie dort laut vorlesen. Dann wird er einen Stein daran binden, und ==er wird sie mitten in den Pəřāth werfen== (*Jeremia* 51:63). So wird die Stadt versinken.
 
-Es ist derselbe Name, Pəřāth, wie beim Garten (*Genesis* 2:14). ==Der Fluss des Anfangs ist auch der, in dem man ein Wort vom Ende versenkt.== [[Yirmeyahu|Yiřməyāhū]] weist nicht darauf hin. Aber er kennt die erste Seite: An anderer Stelle nimmt er, um ein verwüstetes Land zu beschreiben, ihre Worte wieder auf, *thohū wā-vohū* (*Jeremia* 4:23).
+Es ist derselbe Name, Pəřāth, wie beim Garten (*Genesis* 2:14). ==Der Fluss des Anfangs ist auch der, in dem man ein Wort vom Ende versenkt.== [[Yirmeyahu|YiřməYāhū]] weist nicht darauf hin. Aber er kennt die erste Seite: An anderer Stelle nimmt er, um ein verwüstetes Land zu beschreiben, ihre Worte wieder auf, *thohū wā-vohū* (*Jeremia* 4:23).
 
 ## Auf Griechisch
 
@@ -60,3 +60,5 @@ Pəřāth
 
 6578 · פְּרָת
 G2166 · Εὐφράτης
+
+Nature : lieu

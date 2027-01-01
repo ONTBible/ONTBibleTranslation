@@ -28,3 +28,5 @@ We do not know where Béth Gādéř was. Some have thought of [[Geder|Gèdèř]]
 ## Source
 
 1013 · בֵּית גָּדֵר
+
+Nature : lieu

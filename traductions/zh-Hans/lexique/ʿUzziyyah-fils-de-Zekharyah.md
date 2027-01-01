@@ -1,4 +1,4 @@
-# ʿUzziyyāh（伍兹济伊雅¯°），Zəkhařyāh（泽桦尔雅¯°）的儿子
+# ʿUzziYYāh（伍兹济伊雅¯°），ZəkhařYāh（泽桦尔雅¯°）的儿子
 
 ## 读音
 
@@ -11,15 +11,15 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʿUzziyyāh* / עֻזִּיָּה）（伍兹济伊雅¯°）的意思是“我的力量就是 **YHWH**”。
+（*ʿUzziYYāh* / עֻזִּיָּה）（伍兹济伊雅¯°）的意思是“我的力量就是 **YHWH**”。
 
 ## 来定居的那个人的父亲
 
-从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，ʿUzziyyāh（伍兹济伊雅¯°）的儿子 [[ʿAtayah|ʿĂthāyāh]]（亚˘撒¯雅¯°）来住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。ʿUzziyyāh（伍兹济伊雅¯°）是不是早就住在那里，甚至那时是不是还活着，文本都没有说（*尼希米记* 11:4）。它只写了他的位置：[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派，列出的五位祖先中的第一位。三百年前，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）有一位 **mèlèkh**（麦列赫），就是王，也叫这个名字。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，ʿUzziYYāh（伍兹济伊雅¯°）的儿子 [[ʿAtayah|ʿĂthāyāh]]（亚˘撒¯雅¯°）来住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。ʿUzziYYāh（伍兹济伊雅¯°）是不是早就住在那里，甚至那时是不是还活着，文本都没有说（*尼希米记* 11:4）。它只写了他的位置：[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派，列出的五位祖先中的第一位。三百年前，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）有一位 **mèlèkh**（麦列赫），就是王，也叫这个名字。
 
 ## 另见
 
-家人：父亲 [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh]]（泽桦尔雅¯°）。
+家人：父亲 [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh]]（泽桦尔雅¯°）。
 
 儿子：[[ʿAtayah|ʿĂthāyāh]]（亚˘撒¯雅¯°）。
 
@@ -27,8 +27,8 @@
 
 另有两个人也叫这个名字。
 
-- [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh（伍兹济伊雅¯°），ʾŪřīʾél（乌¯哩¯埃勒）的儿子]]
-- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh（伍兹济伊雅¯°），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
+- [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziYYāh（伍兹济伊雅¯°），ʾŪřīʾÉl（乌¯哩¯埃勒）的儿子]]
+- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziYYāh（伍兹济伊雅¯°），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@
 — · עֻזִּיָּה
 
 叫这个名字的不止一个人；编号 5818 是他们共用的。
+
+Nature : personne

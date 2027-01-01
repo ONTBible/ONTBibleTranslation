@@ -24,3 +24,5 @@ Es ist der neunte Monat, mitten in der Regenzeit. Alle Männer haben drei Tage, 
 ## Source
 
 5819 · עֲזִיזָא
+
+Nature : personne

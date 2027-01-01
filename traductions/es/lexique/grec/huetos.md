@@ -14,7 +14,7 @@ El griego tiene varias palabras para la lluvia. *Psekas* es la llovizna; *ombros
 
 ### La lluvia se da y se retiene
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, *huetos* traduce dos palabras hebreas para la lluvia: (*mātāř* / מָטָר | *huetos* / ὑετός), 27 de los 49 usos comparados, y *gèshèm*, 18 usos. La primera es la de [[ʾEliyyahu|ʾÉliyyāhū]] ante el rey [[ʾAḥʾav|ʾAḥʾāv]]: ni rocío ni *mātāř*, si no es por su palabra (*1 Reyes* 17:1).
+En la Septuaginta, la traducción griega de la Biblia hebrea, *huetos* traduce dos palabras hebreas para la lluvia: (*mātāř* / מָטָר | *huetos* / ὑετός), 27 de los 49 usos comparados, y *gèshèm*, 18 usos. La primera es la de [[ʾEliyyahu|ʾÉliYYāhū]] ante el rey [[ʾAḥʾav|ʾAḥʾāv]]: ni rocío ni *mātāř*, si no es por su palabra (*1 Reyes* 17:1).
 
 La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] recuerda esa historia: «*oró de nuevo, y el* **shāmayim** *dio* hueton, *y la* **ʾèřèts** *hizo brotar su fruto*» (*Santiago* 5:18).
 

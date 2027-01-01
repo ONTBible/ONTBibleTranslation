@@ -13,7 +13,7 @@ Un pueblo sometido le trae a su vencedor lo que le debe: es el (*foros* / φόρ
 
 ### En dinero o en hombres
 
-En la Septuaginta, siete de los ocho usos traducen (*mas* / מַס | *foros* / φόρος). Ahora bien, el *mas* es el trabajo forzado, un impuesto que se paga ==en hombres==. El rey [[Shelomoh|Shəlomoh]] lo impone a todo [[Yisraʾel|Yisřāʾél]], treinta mil **ʾīsh** (*1 Reyes* 5:27 (5:13)).
+En la Septuaginta, siete de los ocho usos traducen (*mas* / מַס | *foros* / φόρος). Ahora bien, el *mas* es el trabajo forzado, un impuesto que se paga ==en hombres==. El rey [[Shelomoh|Shəlomoh]] lo impone a todo [[Yisraʾel|YisřāʾÉl]], treinta mil **ʾīsh** (*1 Reyes* 5:27 (5:13)).
 
 ### La pregunta trampa
 

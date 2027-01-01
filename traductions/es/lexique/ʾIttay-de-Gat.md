@@ -47,3 +47,5 @@ Otra persona lo lleva.
 — · אִתַּי
 
 Varias personas llevan este nombre; el número 863 es el de todas ellas.
+
+Nature : personne

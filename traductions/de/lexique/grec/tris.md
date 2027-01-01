@@ -21,7 +21,7 @@
 
 In [[Yafo|Yāfō]] kommt ein großes Tuch vom **shāmayim** herab, voller Tiere, und eine Stimme sagt [[Kefaʾ|Kéfāʾ]], er soll essen. „*Das geschah bis zu* tris“ (*Apostelgeschichte* 10:16).
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entsprechen alle fünf verglichenen Stellen (*paʿam* / פַּעַם | *tris* / τρίς), dem Schlag, dem Pochen. So zählt das Hebräische, wie oft etwas geschieht. [[ʾEliyyahu|ʾÉliyyāhū]] streckt sich drei *pəʿāmīm* über das tote Kind und ruft **YHWH** an (*1. Könige* 17:21).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entsprechen alle fünf verglichenen Stellen (*paʿam* / פַּעַם | *tris* / τρίς), dem Schlag, dem Pochen. So zählt das Hebräische, wie oft etwas geschieht. [[ʾEliyyahu|ʾÉliYYāhū]] streckt sich drei *pəʿāmīm* über das tote Kind und ruft **YHWH** an (*1. Könige* 17:21).
 
 ## Woher wir das wissen
 

@@ -16,11 +16,11 @@
 
 Der Pəʿōř liegt in [[Moʾav|Mōʾāv]], östlich des [[Yarden|Yařdén]]. Sein Gipfel „*blickt zur Wüste hin*“ (*Numeri* 23:28).
 
-Der König [[Balaq|Bālāq]] führt [[Bilʿam|Bilʿām]] dorthin, den Mann, den er bezahlt, damit er [[Yisraʾel|Yisřāʾél]] verflucht. Es ist der dritte Gipfel, auf dem er es versucht. Man baut sieben Altäre. [[Bilʿam|Bilʿām]] blickt hinunter, sieht die Zelte von [[Yisraʾel|Yisřāʾél]], und ==statt zu verfluchen, wünscht er Gutes== (*Numeri* 24:1-9).
+Der König [[Balaq|Bālāq]] führt [[Bilʿam|Bilʿām]] dorthin, den Mann, den er bezahlt, damit er [[Yisraʾel|YisřāʾÉl]] verflucht. Es ist der dritte Gipfel, auf dem er es versucht. Man baut sieben Altäre. [[Bilʿam|Bilʿām]] blickt hinunter, sieht die Zelte von [[Yisraʾel|YisřāʾÉl]], und ==statt zu verfluchen, wünscht er Gutes== (*Numeri* 24:1-9).
 
 ## Der Gott des Berges
 
-Was das Wort nicht geschafft hat, schafft ein Fest. Das Volk lagert am Fuß der Berge. Frauen aus [[Moʾav|Mōʾāv]] laden es ein, zu Ehren ihrer Götter zu essen. „[[Yisraʾel|Yisřāʾél]] *band sich an* [[Baʿal]] *Pəʿōř*“ (*Numeri* 25:3), das heißt an den Herrn des Pəʿōř. Eine Seuche tötet vierundzwanzigtausend Menschen (*Numeri* 25:9).
+Was das Wort nicht geschafft hat, schafft ein Fest. Das Volk lagert am Fuß der Berge. Frauen aus [[Moʾav|Mōʾāv]] laden es ein, zu Ehren ihrer Götter zu essen. „[[Yisraʾel|YisřāʾÉl]] *band sich an* [[Baʿal]] *Pəʿōř*“ (*Numeri* 25:3), das heißt an den Herrn des Pəʿōř. Eine Seuche tötet vierundzwanzigtausend Menschen (*Numeri* 25:9).
 
 Der Name bleibt wie eine Wunde. Noch Jahre später heißt es „*die Schuld von Pəʿōř, von der wir bis auf diesen Tag nicht gereinigt sind*“ (*Josua* 22:17).
 
@@ -41,3 +41,5 @@ Die auf den Gipfel steigen: [[Balaq|Bālāq]] und [[Bilʿam|Bilʿām]]. Das Land
 ## Source
 
 6465 · פְּעוֹר
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Shəfatyāh, Sohn von Mattān
+# ShəfatYāh, Sohn von Mattān
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Shəfatyāh* / שְׁפַטְיָה) bedeutet „**YHWH** hat gerichtet“.
+(*ShəfatYāh* / שְׁפַטְיָה) bedeutet „**YHWH** hat gerichtet“.
 
 ## Vier Männer vor dem mèlèkh
 
-Shəfatyāh ist der erste der vier hohen Beamten, die [[Yirmeyahu|Yiřməyāhū]] zum Volk sprechen hören (*Jeremia* 38:1). Ihrer Meinung nach entmutigt er die Soldaten und will nur das Unglück der Stadt. Sie fordern seinen Tod.
+ShəfatYāh ist der erste der vier hohen Beamten, die [[Yirmeyahu|YiřməYāhū]] zum Volk sprechen hören (*Jeremia* 38:1). Ihrer Meinung nach entmutigt er die Soldaten und will nur das Unglück der Stadt. Sie fordern seinen Tod.
 
-Der **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] antwortet ihnen: „*Hier ist er, er ist in eurer Hand*“ (*Jeremia* 38:5). Sie töten ihn nicht mit eigenen Händen: Sie lassen ihn in einer Zisterne ohne Wasser, wo er im Schlamm versinkt.
+Der **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] antwortet ihnen: „*Hier ist er, er ist in eurer Hand*“ (*Jeremia* 38:5). Sie töten ihn nicht mit eigenen Händen: Sie lassen ihn in einer Zisterne ohne Wasser, wo er im Schlamm versinkt.
 
 ## Siehe auch
 
@@ -26,11 +26,11 @@ Das Haus: [[Mattan-pere-de-Shefatyah|Mattān]], der Vater.
 
 Fünf weitere Personen tragen ihn.
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh, Vorfahr von 372 zurückgekehrten Männern]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh, Vorfahr von Dienern von Shəlomoh]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh, Sohn von Dāwid]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh, Sohn von Mahălalʾél]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh, Sohn von Řəʿūʾél]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh, Vorfahr von 372 zurückgekehrten Männern]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh, Vorfahr von Dienern von Shəlomoh]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh, Sohn von Dāwid]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh, Sohn von MahălalʾÉl]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh, Sohn von ŘəʿūʾÉl]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Fünf weitere Personen tragen ihn.
 — · שְׁפַטְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8203 gehört ihnen allen.
+
+Nature : personne

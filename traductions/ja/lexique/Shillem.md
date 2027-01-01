@@ -26,7 +26,7 @@ Shillém（シッレ゚ーㇺ）は、[[Naftali|Naftālī]]（ナㇷターリ゚
 
 家：父[[Naftali|Naftālī]]（ナㇷターリ゚ー）。
 
-兄弟：[[Yaḥtseʾel|Yaḥtsəʾél]]（ヤʿㇵツェ˘エーㇽ゚）、[[Guni-fils-de-Naftali|Gūnī]]（グーニー）、[[Yetser-fils-de-Naftali|Yétsèř]]（イェーツェㇽ）。
+兄弟：[[Yaḥtseʾel|YaḥtsəʾÉl]]（ヤʿㇵツェ˘エーㇽ゚）、[[Guni-fils-de-Naftali|Gūnī]]（グーニー）、[[Yetser-fils-de-Naftali|Yétsèř]]（イェーツェㇽ）。
 
 ## どうして分かるのか
 
@@ -37,3 +37,5 @@ Shillém（シッレ゚ーㇺ）は、[[Naftali|Naftālī]]（ナㇷターリ゚
 ## Source
 
 8006 · שִׁלֵּם
+
+Nature : personne

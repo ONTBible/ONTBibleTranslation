@@ -33,3 +33,5 @@ Celui qui l'y envoie : [[Gad-le-naviʾ|Gād]]. Celui qui s'y cache : [[Dawid|Dā
 ## Source
 
 2802 · חֶרֶת
+
+Nature : lieu

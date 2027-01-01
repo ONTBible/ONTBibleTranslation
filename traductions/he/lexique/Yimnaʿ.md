@@ -29,3 +29,5 @@
 ## Source
 
 3234 · יִמְנָע
+
+Nature : personne

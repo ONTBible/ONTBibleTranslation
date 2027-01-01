@@ -30,3 +30,5 @@ Su casa: [[Hagri|Hagřī]], su padre.
 ## Source
 
 4006 · מִבְחָר
+
+Nature : personne

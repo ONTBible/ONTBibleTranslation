@@ -20,9 +20,9 @@ Dort wohnt [[ʾIyyov|ʾIyyōv]].
 
 Das Buch, das seinen **shém** trägt, beginnt so: *ʾīsh hāyāh bə-ʾèřèts-ʿŪts* — ==ein **ʾīsh** war im Land ʿŪts== (*Ijob* 1:1). Vier Wörter im Hebräischen, und das Buch ist aufgeschlagen.
 
-Diese geographische Einzelheit ist mehr als eine Einzelheit. Die härteste Frage des Korpus — die des **ʾīsh** **tsaddīq**, der ohne Grund leidet und Rechenschaft verlangt — ==wird nicht von [[Yisraʾel|Yisřāʾél]] aus gestellt==. Sie wird ==aus dem Inneren der semitischen Welt== gestellt, bei einem Mann, den das Buch „*größer als alle Söhne des Ostens*“ nennt (*Ijob* 1:3).
+Diese geographische Einzelheit ist mehr als eine Einzelheit. Die härteste Frage des Korpus — die des **ʾīsh** **tsaddīq**, der ohne Grund leidet und Rechenschaft verlangt — ==wird nicht von [[Yisraʾel|YisřāʾÉl]] aus gestellt==. Sie wird ==aus dem Inneren der semitischen Welt== gestellt, bei einem Mann, den das Buch „*größer als alle Söhne des Ostens*“ nennt (*Ijob* 1:3).
 
-Die Völkertafel hatte lange vorher einen ʿŪts bei [[Shem-fils-de-Noaḥ|Shém]] eingeordnet. Die ONT bringt beides zusammen: ==Das Leiden des **tsaddīq** ist eine Frage, die weiter reicht als [[Yisraʾel|Yisřāʾél]].==
+Die Völkertafel hatte lange vorher einen ʿŪts bei [[Shem-fils-de-Noaḥ|Shém]] eingeordnet. Die ONT bringt beides zusammen: ==Das Leiden des **tsaddīq** ist eine Frage, die weiter reicht als [[Yisraʾel|YisřāʾÉl]].==
 
 ## Siehe auch
 
@@ -50,3 +50,5 @@ Zwei weitere Personen tragen ihn.
 ## Source
 
 5780 · עוּץ
+
+Nature : personne · lieu

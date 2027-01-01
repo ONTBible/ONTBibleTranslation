@@ -25,7 +25,7 @@ La frase se queda ahí. Y todo el mundo entiende: ==«no tomaré nada»==. En un
 
 ¿Por qué? Piensa en el que jura en español: *que me parta un rayo si miento*. La desgracia va delante y el «si» detrás, y nadie duda: está diciendo que no miente. Quita ahora el rayo. Queda *si miento…*, y un silencio. Así se suele explicar el juramento hebreo: ==la desgracia se calla==.
 
-A veces se ve a medias. [[ʿEli-kohen-à-Shiloh|ʿÉlī]] le dice al joven [[Shemuʾel|Shəmūʾél]]: «*Que así te haga* **ʾĔlohīm**, *y más todavía, ==si== me escondes una palabra*» (1 Samuel 3:17). Los gramáticos advierten, con todo, que la explicación no es segura.
+A veces se ve a medias. [[ʿEli-kohen-à-Shiloh|ʿÉlī]] le dice al joven [[Shemuʾel|ShəmūʾÉl]]: «*Que así te haga* **ʾĔlohīm**, *y más todavía, ==si== me escondes una palabra*» (1 Samuel 3:17). Los gramáticos advierten, con todo, que la explicación no es segura.
 
 **YHWH** jura de la misma manera: «*==Si== entran en mi descanso…*» (Salmo 95:11). Es decir: no entrarán.
 

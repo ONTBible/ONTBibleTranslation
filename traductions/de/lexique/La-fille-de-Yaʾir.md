@@ -31,3 +31,5 @@ Man hört sie nicht sprechen. Man weiß nicht, was sie von diesem Tag verstanden
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

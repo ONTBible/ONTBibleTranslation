@@ -17,15 +17,15 @@
 
 ## 勝った国の名
 
-同じ節で、六つの名のうち四つは、**YHWH**の短い形を含んでいます。[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（ペ˘ダーヤー）、[[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]]（イェ˘ʿカㇺヤー）、[[Yehoshamaʿ|Yəhōshāmāʿ]]（イェ˘ホーシャーマーʿァ）、[[Nedavyah|Nədavyāh]]（ネ˘ダヴヤー）です。その真ん中で、Shènʾatstsař（シェンアッツァㇽ）は[[Bavel|Bāvèl]]（バーヴェㇽ゚）の名を持っています（*歴代誌上* 3:18）。[[Dawid|Dāwid]]（ダーウィㇳ゙）の家のこの家族は、そのころ、そこで捕らわれの暮らしをしていました。
+同じ節で、六つの名のうち四つは、**YHWH**の短い形を含んでいます。[[Pedayah-pere-de-Zerubbavel|PədāYāh]]（ペ˘ダーヤー）、[[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]]（イェ˘ʿカㇺヤー）、[[Yehoshamaʿ|Yəhōshāmāʿ]]（イェ˘ホーシャーマーʿァ）、[[Nedavyah|NədavYāh]]（ネ˘ダヴヤー）です。その真ん中で、Shènʾatstsař（シェンアッツァㇽ）は[[Bavel|Bāvèl]]（バーヴェㇽ゚）の名を持っています（*歴代誌上* 3:18）。[[Dawid|Dāwid]]（ダーウィㇳ゙）の家のこの家族は、そのころ、そこで捕らわれの暮らしをしていました。
 
 帰還のとき、**YHWH**の家の品々は、[[Sheshbatstsar-chef-de-Yehudah|Shéshbatstsař]]（シェーㇱバッツァㇽ）という名の[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の長に渡されます（*エズラ記* 1:8）。二つの名は似ています。同じ人でしょうか。そう言っている節はありません。
 
 ## あわせて読む
 
-家：父[[Sheʾaltiʾel|Shəʾaltīʾél]]（シェ˘アㇽ゚ティーエーㇽ゚）。
+家：父[[Sheʾaltiʾel|ShəʾaltīʾÉl]]（シェ˘アㇽ゚ティーエーㇽ゚）。
 
-兄弟：[[Malkiram|Malkīřām]]（マㇽ゚キーラーㇺ）、[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（ペ˘ダーヤー）、[[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]]（イェ˘ʿカㇺヤー）、[[Yehoshamaʿ|Yəhōshāmāʿ]]（イェ˘ホーシャーマーʿァ）、[[Nedavyah|Nədavyāh]]（ネ˘ダヴヤー）。
+兄弟：[[Malkiram|Malkīřām]]（マㇽ゚キーラーㇺ）、[[Pedayah-pere-de-Zerubbavel|PədāYāh]]（ペ˘ダーヤー）、[[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]]（イェ˘ʿカㇺヤー）、[[Yehoshamaʿ|Yəhōshāmāʿ]]（イェ˘ホーシャーマーʿァ）、[[Nedavyah|NədavYāh]]（ネ˘ダヴヤー）。
 
 ## どうして分かるのか
 
@@ -36,3 +36,5 @@
 ## Source
 
 8137 · שֶׁנְאַצַּר
+
+Nature : personne

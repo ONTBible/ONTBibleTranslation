@@ -16,7 +16,7 @@
 
 ## La petite fille au nom de refus
 
-Elle est le deuxième enfant de [[Gomer-fille-de-Divlayim|Gomèř]] et la seule fille. **YHWH** donne la raison de son nom : « *Je n'aurai plus pitié de la maison de [[Yisraʾel|Yisřāʾél]]* » (*Osée* 1:6). La suite nous apprend qu'elle a été allaitée jusqu'au bout, avant la naissance de son petit frère (*Osée* 1:8).
+Elle est le deuxième enfant de [[Gomer-fille-de-Divlayim|Gomèř]] et la seule fille. **YHWH** donne la raison de son nom : « *Je n'aurai plus pitié de la maison de [[Yisraʾel|YisřāʾÉl]]* » (*Osée* 1:6). La suite nous apprend qu'elle a été allaitée jusqu'au bout, avant la naissance de son petit frère (*Osée* 1:8).
 
 Le nom ne reste pas tel quel. Au chapitre suivant, il faut dire aux sœurs : « *Řuḥāmāh* », prise en pitié (*Osée* 2:3, soit 2:1 dans les Bibles françaises). ==Le « non » est tombé.==
 
@@ -24,7 +24,7 @@ Le nom ne reste pas tel quel. Au chapitre suivant, il faut dire aux sœurs : «�
 
 Ses parents : [[Hosheaʿ|Hōshéaʿ]] son père et [[Gomer-fille-de-Divlayim|Gomèř]] sa mère.
 
-Ses frères : [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] et [[Loʾ-ʿAmmi|Loʾ ʿAmmī]].
+Ses frères : [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]] et [[Loʾ-ʿAmmi|Loʾ ʿAmmī]].
 
 ## D'où nous le savons
 
@@ -34,3 +34,5 @@ Ses frères : [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] et [[Loʾ-ʿAmmi|L
 ## Source
 
 3819 · לֹא רֻחָמָה
+
+Nature : personne

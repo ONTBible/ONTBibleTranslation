@@ -32,3 +32,5 @@
 ## Source
 
 2458 · חֶלְאָה
+
+Nature : personne

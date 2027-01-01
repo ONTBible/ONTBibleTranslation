@@ -23,3 +23,5 @@
 ## Source
 
 1114 · בִּלְשָׁן
+
+Nature : personne

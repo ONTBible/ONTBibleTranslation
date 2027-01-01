@@ -31,3 +31,5 @@ Eine weitere Person trägt ihn.
 — · בִּלְגָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1083 gehört ihnen allen.
+
+Nature : personne

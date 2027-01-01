@@ -28,3 +28,5 @@ War er der Schwiegervater von [[Mosheh|Moshèh]] oder der Bruder seiner **ʾishs
 ## Source
 
 2246 · חֹבָב
+
+Nature : personne

@@ -35,3 +35,5 @@ Der sich für sie müht: [[Epafras|Epafras]].
 G2404 · Ἱεράπολις
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

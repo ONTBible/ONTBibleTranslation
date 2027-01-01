@@ -24,7 +24,7 @@ Years later, [[Dawid|Dāwid]] will go and fetch these bones, and will have them 
 
 ## A city that no one takes
 
-It holds the passage between the valley of the [[Yarden|Yařdén]] and that of [[Yizreʿeʾl|Yizřəʿèʾl]]. It is given to [[Menashsheh|Mənashshèh]]. But its inhabitants, people of [[Kenaʿan|Kənaʿan]], have chariots fitted with iron (*Joshua* 17:16), and [[Menashsheh|Mənashshèh]] does not drive them out (*Judges* 1:27). Under [[Shelomoh|Shəlomoh]], it is part of the kingdom, in the district of [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]] (*1 Kings* 4:12).
+It holds the passage between the valley of the [[Yarden|Yařdén]] and that of [[Yizreʿeʾl|YizřəʿÈʾl]]. It is given to [[Menashsheh|Mənashshèh]]. But its inhabitants, people of [[Kenaʿan|Kənaʿan]], have chariots fitted with iron (*Joshua* 17:16), and [[Menashsheh|Mənashshèh]] does not drive them out (*Judges* 1:27). Under [[Shelomoh|Shəlomoh]], it is part of the kingdom, in the district of [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]] (*1 Kings* 4:12).
 
 ## What the hill has given back
 
@@ -44,3 +44,5 @@ The son who died with [[Shaʾul-fils-de-Qish|Shāʾūl]]: [[Yehonatan|Yəhōnāt
 ## Source
 
 1052 · בֵּית שְׁאָן
+
+Nature : lieu

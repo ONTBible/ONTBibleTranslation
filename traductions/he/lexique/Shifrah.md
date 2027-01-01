@@ -29,3 +29,5 @@
 ## Source
 
 8236 · שִׁפְרָה
+
+Nature : personne

@@ -19,7 +19,7 @@ Sākhāř（萨¯桦¯尔）是 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·
 
 家人：父亲 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）。
 
-兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（耶荷¯扎¯瓦¯德）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（约¯阿¯合）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（讷撒恩埃勒）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]（亚姆米¯埃勒）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（易斯萨¯桦¯尔）和 [[Peʿulletay|Pəʿulləthay]]（珀伍勒乐撒伊）。
+兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（舍玛鄂雅¯°）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（耶荷¯扎¯瓦¯德）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（约¯阿¯合）、[[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]]（讷撒恩埃勒）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]]（亚姆米¯埃勒）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（易斯萨¯桦¯尔）和 [[Peʿulletay|Pəʿulləthay]]（珀伍勒乐撒伊）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@ Sākhāř（萨¯桦¯尔）是 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·
 — · שָׂכָר
 
 编号 7940 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne

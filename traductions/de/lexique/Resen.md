@@ -39,3 +39,5 @@ Der Erbauer, nach einer der beiden Lesarten: [[Nimrod|Nimřod]].
 ## Source
 
 7449 · רֶסֶן
+
+Nature : lieu

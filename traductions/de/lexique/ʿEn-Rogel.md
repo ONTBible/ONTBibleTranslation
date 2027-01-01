@@ -21,7 +21,7 @@ Die Quelle liegt gleich vor [[Yerushalayim|Yəřūshālayim]], am Fuß der Stadt
 
 ## Das unterbrochene Fest
 
-Jahre später ist [[Dawid|Dāwid]] alt. Sein Sohn [[ʾAdoniyyah|ʾĂdoniyyāhū]] will herrschen. Er lädt Gäste in die Nähe der Quelle ein, an den Stein [[Zoḥelet|Zoḥèlèth]], und schlachtet Schafe, Rinder und Mastkälber (*1. Könige* 1:9).
+Jahre später ist [[Dawid|Dāwid]] alt. Sein Sohn [[ʾAdoniyyah|ʾĂdoniYYāhū]] will herrschen. Er lädt Gäste in die Nähe der Quelle ein, an den Stein [[Zoḥelet|Zoḥèlèth]], und schlachtet Schafe, Rinder und Mastkälber (*1. Könige* 1:9).
 
 Sie sind gerade mit dem Essen fertig, da hören sie Lärm in der Stadt (*1. Könige* 1:41). ==Eben hat man [[Shelomoh|Shəlomoh]] zum König gemacht, an einer anderen Quelle, [[Giḥon-source-de-Yerushalayim|Giḥōn]].== Die Gäste stehen zitternd auf, und jeder geht seiner Wege (*1. Könige* 1:49).
 
@@ -31,7 +31,7 @@ Oft erkennt man sie im Brunnen Bir Ayyub, südlich der Altstadt, im Tal. Andere 
 
 ## Siehe auch
 
-Die, die die Nachricht weitergibt: [[La-servante-de-ʿEn-Rogel|die Dienerin]]. Der, der dort feiert: [[ʾAdoniyyah|ʾĂdoniyyāhū]].
+Die, die die Nachricht weitergibt: [[La-servante-de-ʿEn-Rogel|die Dienerin]]. Der, der dort feiert: [[ʾAdoniyyah|ʾĂdoniYYāhū]].
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Die, die die Nachricht weitergibt: [[La-servante-de-ʿEn-Rogel|die Dienerin]]. D
 ## Source
 
 5883 · עֵין רֹגֵל
+
+Nature : lieu

@@ -43,3 +43,5 @@ Shaʿalvīm（沙亚勒维¯姆）和邻近的 [[ʾAyyalon|ʾAyyālōn]]（阿�
 ## Source
 
 8169 · שַׁעַלְבִים
+
+Nature : lieu

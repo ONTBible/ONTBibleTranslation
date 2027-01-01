@@ -14,7 +14,7 @@ What you see may be there before everyone's eyes, or only before the eyes of the
 
 The look: the one who sits on the throne is “*like, in* horasei, *a stone of jasper and carnelian*” (*Revelation* 4:3).
 
-The vision: “*your young men will see* horaseis” (*Acts of the Apostles* 2:17). [[Kefaʾ|Kéfāʾ]] is quoting [[Yoʾel|Yōʾél]] there.
+The vision: “*your young men will see* horaseis” (*Acts of the Apostles* 2:17). [[Kefaʾ|Kéfāʾ]] is quoting [[Yoʾel|YōʾÉl]] there.
 
 The Septuagint, the Greek translation of the Hebrew Bible, divides the word in the same way. Out of 40 uses compared, 13 stand for (*ḥāzōn* / חָזוֹן | *horasis* / ὅρασις), the vision, and 12 stand for *mařʾèh* (מַרְאֶה), the appearance. ==Two Hebrew words meet in a single Greek word.==
 

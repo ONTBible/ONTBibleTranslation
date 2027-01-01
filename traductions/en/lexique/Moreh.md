@@ -31,7 +31,7 @@ There is a third use, and at first it is puzzling.
 
 **Mōřèh** is also ==the early rain==: the one that falls in autumn, that softens ground turned to stone and that ==opens the plowing season==. Without it, one cannot even break the soil. All the rest of the year depends on it.
 
-*Yōʾél* names it in a verse that has the word twice (*Joel* 2:23). The second time, there is no ambiguity — the Hebrew writes *gèshèm mōřèh ū-malqōsh* (*gèshèm mōřèh ū-malqōsh* / גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ): the rain, that of the beginning and that of the end, the two limits of the farming year.
+*YōʾÉl* names it in a verse that has the word twice (*Joel* 2:23). The second time, there is no ambiguity — the Hebrew writes *gèshèm mōřèh ū-malqōsh* (*gèshèm mōřèh ū-malqōsh* / גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ): the rain, that of the beginning and that of the end, the two limits of the farming year.
 
 Now look at what the rain does. ==It is thrown from above to below.== It is the archer's gesture, turned toward the earth. The common name of this rain, *yōřèh* (*yōřèh* / יוֹרֶה), in *Deuteronomy* 11:14, is formed from the same verb.
 
@@ -44,7 +44,7 @@ The connection, in any case, is ancient. The Talmud explains the name of the rai
 
 ### And the first half of the verse cannot be decided
 
-The same sentence of *Yōʾél* begins with *nāthān lākhèm ʾèth-ha-mōřèh li-tsdāqāh* (*ha-mōřèh li-tsdāqāh* / הַמּוֹרֶה לִצְדָקָה), and there ==the Hebrew leaves both readings available==:
+The same sentence of *YōʾÉl* begins with *nāthān lākhèm ʾèth-ha-mōřèh li-tsdāqāh* (*ha-mōřèh li-tsdāqāh* / הַמּוֹרֶה לִצְדָקָה), and there ==the Hebrew leaves both readings available==:
 
 - ==he has given you the early rain for **tsədāqāh**== — the rain as an act of adjustment, which puts the cycle of the seasons back in its place;
 - ==he has given you the **mōřèh** of **tsədāqāh**== — the one who shows where the right order passes.
@@ -67,13 +67,13 @@ Not “here is what is forbidden”, but ==“here is where to look, here is whe
 
 The word also refers to a person. When foreign settlers populate Samaria, they are sent a deported **kohén**, and among them he is ==*mōřèh*==: he shows them how to stand before **YHWH** (*2 Kings* 17:28).
 
-The most beautiful passage is in *Yəshaʿyāhū*. “*Your eyes will see your **mōřèh**, and your ears will hear a word behind you: this is the way, walk in it*” (*Isaiah* 30:20-21). The one who teaches first stands in front, where he can be seen. Then he moves behind, and only his voice remains, saying ==which way==. Teaching is still a way that is shown.
+The most beautiful passage is in *YəshaʿYāhū*. “*Your eyes will see your **mōřèh**, and your ears will hear a word behind you: this is the way, walk in it*” (*Isaiah* 30:20-21). The one who teaches first stands in front, where he can be seen. Then he moves behind, and only his voice remains, saying ==which way==. Teaching is still a way that is shown.
 
 ## What “teacher” has dropped
 
 The English word means someone who ==possesses knowledge== and passes it on. We measure his skill by what he knows, and one can know a great deal without having lived through anything.
 
-Hebrew puts the **mōřèh** beside **daʿath**. “*To whom will he teach* (yōřèh) déʿāh*?*”, asks *Yəshaʿyāhū* (*Isaiah* 28:9), with a word of the same family. And the lips of the **kohén** “*keep* **daʿath**” when people seek *tōřāh* from his mouth (*Malachi* 2:7). Now this knowing is also said of the **ʾādām** and of [[Ḥawwah|Ḥawwāh]], his **ʾishshāh** (*Genesis* 4:1). It is to know ==from having come near==, not from having read.
+Hebrew puts the **mōřèh** beside **daʿath**. “*To whom will he teach* (yōřèh) déʿāh*?*”, asks *YəshaʿYāhū* (*Isaiah* 28:9), with a word of the same family. And the lips of the **kohén** “*keep* **daʿath**” when people seek *tōřāh* from his mouth (*Malachi* 2:7). Now this knowing is also said of the **ʾādām** and of [[Ḥawwah|Ḥawwāh]], his **ʾishshāh** (*Genesis* 4:1). It is to know ==from having come near==, not from having read.
 
 In other words:
 
@@ -116,7 +116,7 @@ The name comes back twice, and never as a mere point on a map.
 
 ## Its place among the five
 
-[[Shemuʾel|Shəmūʾél]], as he hands over the leading of the people to a king, still promises them one thing: “*I will teach you the way that is **tōv** and straight*” (*1 Samuel* 12:23). It is the verb of the **mōřèh**, in the mouth of a **nāvīʾ**.
+[[Shemuʾel|ShəmūʾÉl]], as he hands over the leading of the people to a king, still promises them one thing: “*I will teach you the way that is **tōv** and straight*” (*1 Samuel* 12:23). It is the verb of the **mōřèh**, in the mouth of a **nāvīʾ**.
 
 So the ONT places teaching among the five tasks it counts for the **nāvīʾ**, and this one is ==the one that remains after him==. The **məvasséř** carries outward, the **ḥozèh** enters into what is veiled, the **řoʿèh** leads. The **mōřèh** ==builds what will last==: people able to receive, and so to pass on in their turn.
 

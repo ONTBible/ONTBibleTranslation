@@ -33,7 +33,7 @@
 
 息子：[[Kéfāʾ]]（ケーファーʾ）。
 
-同じ**shém**（シェーㇺ）を持つほかの人：[[Yoḥanan-fils-de-Zekharyah|Yōḥānān（ヨーʿハーナーン）、Zəkhařyāh（ゼ˘ッハㇽヤー）の息子]]、[[Yoḥanan-fils-de-Zavdai|Yōḥānān（ヨーʿハーナーン）、Zavday（ザヴダィ）の息子]]。
+同じ**shém**（シェーㇺ）を持つほかの人：[[Yoḥanan-fils-de-Zekharyah|Yōḥānān（ヨーʿハーナーン）、ZəkhařYāh（ゼ˘ッハㇽヤー）の息子]]、[[Yoḥanan-fils-de-Zavdai|Yōḥānān（ヨーʿハーナーン）、Zavday（ザヴダィ）の息子]]。
 
 *マタイ福音書*が彼に与える名の**nāvīʾ**（ナーヴィーʾ）：[[Yōnāh]]（ヨーナー）。
 
@@ -46,12 +46,12 @@
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān（ヨーʿハーナーン）、Qāřéaḥ（ʿカーレーァʿㇵ）の息子]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān（ヨーʿハーナーン）、Rēsa（レーサ′）の息子]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān（ヨーʿハーナーン）、Yōyādāʿ（ヨーヤーダーʿァ）の息子]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（ヨーʿハーナーン）、Yoʾshiyyāhū（ヨʾシッヤーフー）の息子]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（ヨーʿハーナーン）、YoʾshiYYāhū（ヨʾシッヤーフー）の息子]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān（ヨーʿハーナーン）、Zavday（ザヴダィ）の息子]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（ヨーʿハーナーン）、Zəkhařyāh（ゼ˘ッハㇽヤー）の息子]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（ヨーʿハーナーン）、ZəkhařYāh（ゼ˘ッハㇽヤー）の息子]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān（ヨーʿハーナーン）、ha-Qātān（ハ＝ʿカーターン）の息子]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（ヨーʿハーナーン）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（ヨーʿハーナーン）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（ヨーʿハーナーン）、ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（ヨーʿハーナーン）、ʿĂzařYāh（ʿア˘ザㇽヤー）の息子]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān（ヨーʿハーナーン）、Gād（ガーㇳ゙）の長たちの八番目]]
 
 ## どうして分かるのか
@@ -65,3 +65,5 @@
 G2491 · Ἰωάννης
 
 この名はヘブライ語にあります（3110）が、別の人々のもので、まずQāřéaḥの息子Yōḥānānです。この人の名は、ギリシア語のἸωάννουからしか伝わっていません。
+
+Nature : personne

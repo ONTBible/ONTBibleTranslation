@@ -1,4 +1,4 @@
-# Yōʾél, Sohn von Zikhřī
+# YōʾÉl, Sohn von Zikhřī
 
 ## Aussprache
 
@@ -8,11 +8,11 @@
 
 ## Der **Shém**
 
-(*Yōʾél* / יוֹאֵל). Gewöhnlich versteht man ihn so: „**YHWH** ist Gott“. *Yō* ist eine Kurzform von **YHWH**, und **ʾÉl** bedeutet Gott.
+(*YōʾÉl* / יוֹאֵל). Gewöhnlich versteht man ihn so: „**YHWH** ist Gott“. *Yō* ist eine Kurzform von **YHWH**, und **ʾÉl** bedeutet Gott.
 
 ## Der Verantwortliche für die Leute aus Binyāmin
 
-Die Liste zählt 928 Männer aus [[Binyamin|Binyāmin]] in [[Yerushalayim|Yəřūshālayim]]. Sie fügt hinzu: „*Und Yōʾél, Sohn von [[Zikhri-pere-de-Yoʾel|Zikhřī]], war über sie gesetzt*“ (*Nehemia* 11:9). Das hebräische Wort, *pāqīd*, bezeichnet jemanden, dem man eine Aufgabe anvertraut hat. [[Yehudah-second-sur-la-ville|Yəhūdāh]], der mit ihm genannt wird, ist der Zweite über die ganze Stadt. Der Text erzählt nicht, was sie Tag für Tag taten.
+Die Liste zählt 928 Männer aus [[Binyamin|Binyāmin]] in [[Yerushalayim|Yəřūshālayim]]. Sie fügt hinzu: „*Und YōʾÉl, Sohn von [[Zikhri-pere-de-Yoʾel|Zikhřī]], war über sie gesetzt*“ (*Nehemia* 11:9). Das hebräische Wort, *pāqīd*, bezeichnet jemanden, dem man eine Aufgabe anvertraut hat. [[Yehudah-second-sur-la-ville|Yəhūdāh]], der mit ihm genannt wird, ist der Zweite über die ganze Stadt. Der Text erzählt nicht, was sie Tag für Tag taten.
 
 ## Siehe auch
 
@@ -22,19 +22,19 @@ Das Haus: [[Zikhri-pere-de-Yoʾel|Zikhřī]], der Vater.
 
 Dreizehn weitere Personen tragen ihn.
 
-- [[Yoʾel-de-la-famille-de-Nevo|Yōʾél aus der Familie von Nəvō]]
-- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél, Oberhaupt im Stamm Gād]]
-- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél, Oberhaupt im Stamm Shimʿōn]]
-- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél, Oberhaupt der Söhne von Géřəshōm]]
-- [[Yoʾel-fils-de-Pedayahu|Yōʾél, Sohn von Pədāyāhū]]
-- [[Yoʾel|Yōʾél, Sohn von Pəthūʾél]]
-- [[Yoʾel-fils-de-Shemuʾel|Yōʾél, Sohn von Shəmūʾél]]
-- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél, Sohn von Yizřaḥyāh]]
-- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél, Sohn von ʿĂzařyāhū]]
-- [[Yoʾel-frere-de-Natan|Yōʾél, Bruder von Nāthān]]
-- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél, Hüter der Schätze mit Zéthām]]
-- [[Yoʾel-pere-de-Shemaʿ|Yōʾél, Vater von Shèmaʿ]]
-- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél, Vater von Shəmaʿyāh]]
+- [[Yoʾel-de-la-famille-de-Nevo|YōʾÉl aus der Familie von Nəvō]]
+- [[Yoʾel-chef-dans-la-tribu-de-Gad|YōʾÉl, Oberhaupt im Stamm Gād]]
+- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|YōʾÉl, Oberhaupt im Stamm Shimʿōn]]
+- [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl, Oberhaupt der Söhne von Géřəshōm]]
+- [[Yoʾel-fils-de-Pedayahu|YōʾÉl, Sohn von PədāYāhū]]
+- [[Yoʾel|YōʾÉl, Sohn von PəthūʾÉl]]
+- [[Yoʾel-fils-de-Shemuʾel|YōʾÉl, Sohn von ShəmūʾÉl]]
+- [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl, Sohn von YizřaḥYāh]]
+- [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl, Sohn von ʿĂzařYāhū]]
+- [[Yoʾel-frere-de-Natan|YōʾÉl, Bruder von Nāthān]]
+- [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl, Hüter der Schätze mit Zéthām]]
+- [[Yoʾel-pere-de-Shemaʿ|YōʾÉl, Vater von Shèmaʿ]]
+- [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl, Vater von ShəmaʿYāh]]
 
 ## Woher wir das wissen
 
@@ -47,3 +47,5 @@ Dreizehn weitere Personen tragen ihn.
 — · יוֹאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3100 gehört ihnen allen.
+
+Nature : personne

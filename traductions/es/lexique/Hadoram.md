@@ -36,3 +36,5 @@ Su casa: [[Yoqtān]], su padre; [[ʿÉvèř]], su abuelo. Sus vecinos en la list
 ## Source
 
 1913 a · הֲדוֹרָם
+
+Nature : personne

@@ -16,21 +16,21 @@
 
 ʿOmřī（ʿオㇺリー）は、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）の息子[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）の、九人の息子の五番目です（*歴代誌上* 7:8）。部族の中の一つの家の長です。
 
-ずっと後に、[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（ʿオㇺリー）という軍の指揮官が、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、王になります。[[Shomron|Shoməřōn]]（ショメ˘ローン）の町を建てたのは、その人です（*列王記上* 16:24）。聖書は、その人がどの部族の出だったのかを語っていません。こちらの[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（ʿオㇺリー）と結びつけるものも、何もありません。
+ずっと後に、[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（ʿオㇺリー）という軍の指揮官が、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、王になります。[[Shomron|Shoməřōn]]（ショメ˘ローン）の町を建てたのは、その人です（*列王記上* 16:24）。聖書は、その人がどの部族の出だったのかを語っていません。こちらの[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（ʿオㇺリー）と結びつけるものも、何もありません。
 
 ## あわせて読む
 
 家：父[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）。
 
-兄弟：[[Zemirah|Zəmīřāh]]（ゼ˘ミーラー）、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（ヨーʿアーㇱ）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）、[[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（ʿアーレ゚メㇲ゚）。
+兄弟：[[Zemirah|Zəmīřāh]]（ゼ˘ミーラー）、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（ヨーʿアーㇱ）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]]（ア˘ヴィッヤー）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）、[[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（ʿアーレ゚メㇲ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
 - [[ʿOmri-fils-d-ʾImri|ʿOmřī（ʿオㇺリー）、ʾImřī（イㇺリー）の息子]]
-- [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī（ʿオㇺリー）、Mīkhāʾél（ミーッハーエーㇽ゚）の息子]]
-- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī（ʿオㇺリー）、Yisřāʾél（イィㇲラーエーㇽ゚）のmèlèkh（メレ゚ッㇸ）]]
+- [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī（ʿオㇺリー）、MīkhāʾÉl（ミーッハーエーㇽ゚）の息子]]
+- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī（ʿオㇺリー）、YisřāʾÉl（イィㇲラーエーㇽ゚）のmèlèkh（メレ゚ッㇸ）]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@
 — · עׇמְרִי
 
 この名を持つ人は何人もいます。6018番は、その全員に共通の番号です。
+
+Nature : personne

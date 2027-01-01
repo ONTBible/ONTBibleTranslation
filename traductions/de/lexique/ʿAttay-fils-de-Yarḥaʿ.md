@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · עַתַּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 6262 gehört ihnen allen.
+
+Nature : personne

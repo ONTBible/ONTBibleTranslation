@@ -37,8 +37,8 @@
 另有四个人也叫这个名字。
 
 - [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd（亚姆米¯胡¯德），ʿOmřī（俄姆哩¯）的儿子]]
-- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd（亚姆米¯胡¯德），Pədahʾél（珀达贺埃勒）的父亲]]
-- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd（亚姆米¯胡¯德），Shəmūʾél（舍穆¯埃勒）的父亲]]
+- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd（亚姆米¯胡¯德），PədahʾÉl（珀达贺埃勒）的父亲]]
+- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd（亚姆米¯胡¯德），ShəmūʾÉl（舍穆¯埃勒）的父亲]]
 - [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd（亚姆米¯胡¯德），Talmay（塔勒玛伊）的父亲]]
 
 ## 我们从哪里知道
@@ -52,3 +52,5 @@
 — · עַמִּיהוּד
 
 叫这个名字的不止一个人；编号 5989 是他们共用的。
+
+Nature : personne

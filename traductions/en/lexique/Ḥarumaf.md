@@ -14,11 +14,11 @@
 
 ## The father of the one who builds at home
 
-Ḥăřūmaf has a son, [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]], who repairs the wall of [[Yerushalayim|Yəřūshālayim]]. He does it “*opposite his house*” (*Nehemiah* 3:10). So the family lived against the wall, or very close to it. The book does not say whether Ḥăřūmaf still lived there. His name is not found in any other passage.
+Ḥăřūmaf has a son, [[Yedayah-fils-de-Ḥarumaf|YədāYāh]], who repairs the wall of [[Yerushalayim|Yəřūshālayim]]. He does it “*opposite his house*” (*Nehemiah* 3:10). So the family lived against the wall, or very close to it. The book does not say whether Ḥăřūmaf still lived there. His name is not found in any other passage.
 
 ## See also
 
-Son: [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]].
+Son: [[Yedayah-fils-de-Ḥarumaf|YədāYāh]].
 
 ## How we know this
 
@@ -29,3 +29,5 @@ Son: [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]].
 ## Source
 
 2739 · חֲרוּמַף
+
+Nature : personne

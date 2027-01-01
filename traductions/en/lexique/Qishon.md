@@ -24,11 +24,11 @@ The song that follows the battle tells of the water: “*The torrent of Qīshōn
 
 ## After the fire on the Kařmèl
 
-[[ʾEliyyahu|ʾÉliyyāhū]] has challenged the **nəvīʾīm** of the [[Baʿal]] on the mountain. The fire has fallen. The people seize them. [[ʾEliyyahu|ʾÉliyyāhū]] has them brought down to the torrent of Qīshōn, and there he slaughters them (*1 Kings* 18:40). The drought had lasted for years. That evening, the rain comes back.
+[[ʾEliyyahu|ʾÉliYYāhū]] has challenged the **nəvīʾīm** of the [[Baʿal]] on the mountain. The fire has fallen. The people seize them. [[ʾEliyyahu|ʾÉliYYāhū]] has them brought down to the torrent of Qīshōn, and there he slaughters them (*1 Kings* 18:40). The drought had lasted for years. That evening, the rain comes back.
 
 ## See also
 
-The battle: [[Devorah|Dəvōřāh]], [[Baraq|Bāřāq]], [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]. The plain: [[Megiddo|Məgiddō]]. The mountain: [[Karmel|Kařmèl]], and [[ʾEliyyahu|ʾÉliyyāhū]].
+The battle: [[Devorah|Dəvōřāh]], [[Baraq|Bāřāq]], [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]. The plain: [[Megiddo|Məgiddō]]. The mountain: [[Karmel|Kařmèl]], and [[ʾEliyyahu|ʾÉliYYāhū]].
 
 ## How we know this
 
@@ -39,3 +39,5 @@ The battle: [[Devorah|Dəvōřāh]], [[Baraq|Bāřāq]], [[Siseraʾ-chef-de-l-ar
 ## Source
 
 7028 · קִישׁוֹן
+
+Nature : lieu

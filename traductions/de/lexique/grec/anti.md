@@ -24,7 +24,7 @@ Auf dem Berg hebt [[ʾAvraham|ʾAvřāhām]] die Augen, sieht einen Widder, der 
 
 ### Die Formel der Könige
 
-Die Königslisten drücken die Nachfolge in zwei Wörtern aus: *wa-yimlokh taḥtāw*, „er regierte unter ihm“, das heißt an seiner Stelle (*Genesis* 36:33; *1. Könige* 11:43). Die Septuaginta hat das mit *anti* übersetzt: *ebasileusen ant' autou*. Die *bəsōřāh* von *Mattithyāhū* nimmt die Formel auf, als ein Sohn in [[Yehudah|Yəhūdāh]] regiert, *anti tou patros autou*, „an der Stelle seines Vaters“, *Matthäus* 2:22. Das Griechisch der *Bəsōřōth* klingt hier wie das Griechisch der hebräischen Königslisten.
+Die Königslisten drücken die Nachfolge in zwei Wörtern aus: *wa-yimlokh taḥtāw*, „er regierte unter ihm“, das heißt an seiner Stelle (*Genesis* 36:33; *1. Könige* 11:43). Die Septuaginta hat das mit *anti* übersetzt: *ebasileusen ant' autou*. Die *bəsōřāh* von *MattithYāhū* nimmt die Formel auf, als ein Sohn in [[Yehudah|Yəhūdāh]] regiert, *anti tou patros autou*, „an der Stelle seines Vaters“, *Matthäus* 2:22. Das Griechisch der *Bəsōřōth* klingt hier wie das Griechisch der hebräischen Königslisten.
 
 ### Weil: im Tausch wofür
 
@@ -47,3 +47,4 @@ anth’ hōn
 
 G473 · ἀντί
 Thème : petits mots
+

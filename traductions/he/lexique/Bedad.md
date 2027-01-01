@@ -30,3 +30,5 @@
 ## Source
 
 911 · בְּדַד
+
+Nature : personne

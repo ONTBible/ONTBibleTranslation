@@ -18,7 +18,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gebraucht 
 
 ### In der Offenbarung
 
-Neun der zehn Stellen stehen in der *Offenbarung*. Vier lebendige Wesen sagen ohne Pause: „**Qādōsh**, **qādōsh**, **qādōsh**, **YHWH** **ʾĔlohīm**, *der* pantokratōr“ (*Offenbarung* 4:8). Es ist der Ruf, den [[Yeshaʿyahu|Yəshaʿyāhū]] gehört hat, und dort sagt das Hebräische „**YHWH** *tsəvāʾōth*“ (*Jesaja* 6:3).
+Neun der zehn Stellen stehen in der *Offenbarung*. Vier lebendige Wesen sagen ohne Pause: „**Qādōsh**, **qādōsh**, **qādōsh**, **YHWH** **ʾĔlohīm**, *der* pantokratōr“ (*Offenbarung* 4:8). Es ist der Ruf, den [[Yeshaʿyahu|YəshaʿYāhū]] gehört hat, und dort sagt das Hebräische „**YHWH** *tsəvāʾōth*“ (*Jesaja* 6:3).
 
 Am Ende des Buches hat die Stadt keinen Tempel, „*denn der Herr* **ʾĔlohīm**, *der* pantokratōr, *ist ihr Tempel, und das Lamm*“ (*Offenbarung* 21:22).
 

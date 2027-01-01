@@ -44,3 +44,5 @@
 ## Source
 
 1807 · דְּלִילָה
+
+Nature : personne

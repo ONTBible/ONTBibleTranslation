@@ -12,13 +12,13 @@
 
 ## Aus dem Stamm Gād
 
-Mākhī ist der letzte Vater, der auf der Liste der zwölf Kundschafter genannt wird. Sein Sohn [[Geʾuʾel|Gəʾūʾél]] vertritt dort [[Gad-fils-de-Yaʿaqov|Gād]] (*Numeri* 13:15).
+Mākhī ist der letzte Vater, der auf der Liste der zwölf Kundschafter genannt wird. Sein Sohn [[Geʾuʾel|GəʾūʾÉl]] vertritt dort [[Gad-fils-de-Yaʿaqov|Gād]] (*Numeri* 13:15).
 
 Später wird dieser Stamm sich nicht in [[Kenaʿan|Kənaʿan]] selbst niederlassen. Er wird darum bitten, auf der anderen Seite des [[Yarden|Yařdén]] zu bleiben, im Osten, weil das Land dort gut für die Herden ist (*Numeri* 32:1-5). Von Mākhī selbst kennt man nur den Namen. Niemand sonst trägt ihn in der Bibel.
 
 ## Siehe auch
 
-Der Sohn: [[Geʾuʾel|Gəʾūʾél]].
+Der Sohn: [[Geʾuʾel|GəʾūʾÉl]].
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Der Sohn: [[Geʾuʾel|Gəʾūʾél]].
 ## Source
 
 4352 · מָכִי
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 The verb *trekhō* means “to run”: the (*trokhos* / τροχός) is the wheel, the thing that runs. Chariot wheel, potter's wheel, a child's hoop, the wheel used for torture: Greek calls them all by this name.
 
-In the Septuagint, the Greek translation of the Hebrew Bible, 21 of the 25 uses compared stand for (*ʾōfān* / אוֹפָן | *trokhos* / τροχός), the word for the wheels that [[Yeḥezqeʾl|Yəḥèzqéʾl]] sees (*Ezekiel* 1:16).
+In the Septuagint, the Greek translation of the Hebrew Bible, 21 of the 25 uses compared stand for (*ʾōfān* / אוֹפָן | *trokhos* / τροχός), the word for the wheels that [[Yeḥezqeʾl|YəḥèzqÉʾl]] sees (*Ezekiel* 1:16).
 
 The tongue, writes [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], “*sets on fire the* trokhon *of the* geneseōs” (*James* 3:6). *Genesis* means birth, existence. It is understood as the course of a life, or as the circle of everything that is born.
 

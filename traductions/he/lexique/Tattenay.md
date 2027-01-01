@@ -34,3 +34,5 @@
 ## Source
 
 8674 · תַּתְּנַי
+
+Nature : personne

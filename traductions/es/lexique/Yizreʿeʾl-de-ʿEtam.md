@@ -1,4 +1,4 @@
-# Yizřəʿèʾl de ʿÉtām
+# YizřəʿÈʾl de ʿÉtām
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Yizřəʿèʾl* / יִזְרְעֶאל). El nombre significa «**ʾÉl** siembra». **ʾÉl** es el nombre de Dios en singular.
+(*YizřəʿÈʾl* / יִזְרְעֶאל). El nombre significa «**ʾÉl** siembra». **ʾÉl** es el nombre de Dios en singular.
 
 ## El nombre de una ciudad y de dos hombres
 
-Dos ciudades se llaman también [[Yizreʿeʾl|Yizřəʿèʾl]]. Una está al septentrión. La otra está en las montañas de [[Yehudah|Yəhūdāh]] (*Josué* 15:56), la tribu de este hombre.
+Dos ciudades se llaman también [[Yizreʿeʾl|YizřəʿÈʾl]]. Una está al septentrión. La otra está en las montañas de [[Yehudah|Yəhūdāh]] (*Josué* 15:56), la tribu de este hombre.
 
 Es el primero de los tres hermanos ligados a la ciudad de [[ʿEtam|ʿÉtām]] (*1 Crónicas* 4:3). El otro hombre de este nombre es [[Yizreʿeʾl-fils-de-Hosheaʿ|un hijo]] del **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]]. **YHWH** mismo elige ese nombre para el niño (*Oseas* 1:4). Aquí, nadie explica la elección.
 
@@ -23,13 +23,13 @@ Es el primero de los tres hermanos ligados a la ciudad de [[ʿEtam|ʿÉtām]] (*
 
 Su casa: [[Ḥur-de-Yehudah|Ḥūř]], su padre.
 
-Sus hermanos y hermanas: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] y [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Sus hermanos y hermanas: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] y [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl, hijo de Hōshéaʿ]]
+- [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl, hijo de Hōshéaʿ]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · יִזְרְעֶאל
 
 Varias personas llevan este nombre; el número 3157 es el de todas ellas.
+
+Nature : personne

@@ -19,7 +19,7 @@ The interesting part begins when you put a “not” in front of it.
 
 The great promises are built with these two little words. After the waters, **ʾĔlohīm** says to [[Noaḥ]]: “*never again will all flesh be cut off by the waters of the **mabbūl**, and never again will there be a **mabbūl** to destroy the **ʾèřèts***” (*wə-loʾ yihyèh ʿōd mabbūl* / וְלֹא יִהְיֶה עוֹד מַבּוּל, *Genesis* 9:11). ==Twice *loʾ… ʿōd* in a single verse==, and a third time four verses further on.
 
-The same two words change a name: “*your **shém** will no longer be called [[ʾAvřām]], your **shém** will be [[ʾAvřāhām]]*” (17:5). And [[Yeshaʿyahu|Yəshaʿyāhū]] uses them for weapons: “*a **gōy** will no longer lift the sword against a **gōy**, and they will no longer learn war*” (*Isaiah* 2:4).
+The same two words change a name: “*your **shém** will no longer be called [[ʾAvřām]], your **shém** will be [[ʾAvřāhām]]*” (17:5). And [[Yeshaʿyahu|YəshaʿYāhū]] uses them for weapons: “*a **gōy** will no longer lift the sword against a **gōy**, and they will no longer learn war*” (*Isaiah* 2:4).
 
 ## Without the “not”, what lasts
 

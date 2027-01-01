@@ -46,3 +46,5 @@ The cities that were not spared: [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]]
 ## Source
 
 6820 · צוֹעַר
+
+Nature : lieu

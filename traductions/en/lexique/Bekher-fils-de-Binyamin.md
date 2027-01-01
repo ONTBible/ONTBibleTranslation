@@ -19,7 +19,7 @@ A clan of the same name is found in another tribe, that of [[ʾEfrayim|ʾÈfřay
 
 ## Nine sons and two villages
 
-*1 Chronicles* 7:6 puts him back among the sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], then gives him nine sons. Two of them, [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] and [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]], bear names of villages of the land of [[Binyamin|Binyāmin]]. It is at [[ʿAnatot|ʿĂnāthōth]] that the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] will be born (*Jeremiah* 1:1).
+*1 Chronicles* 7:6 puts him back among the sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], then gives him nine sons. Two of them, [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] and [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]], bear names of villages of the land of [[Binyamin|Binyāmin]]. It is at [[ʿAnatot|ʿĂnāthōth]] that the **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] will be born (*Jeremiah* 1:1).
 
 His descendants are twenty thousand two hundred, all **gibbōřīm**, ready to fight (*1 Chronicles* 7:9).
 
@@ -27,9 +27,9 @@ His descendants are twenty thousand two hundred, all **gibbōřīm**, ready to f
 
 House: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], the father.
 
-Brothers: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] and [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Brothers: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] and [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
-Children: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] and [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
+Children: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] and [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
 
 ## The same name
 
@@ -48,3 +48,5 @@ One other person bears it.
 — · בֶּכֶר
 
 Several people bear this name; the number 1071 belongs to all of them.
+
+Nature : personne

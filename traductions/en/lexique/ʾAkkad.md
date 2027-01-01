@@ -42,3 +42,5 @@ So the chapter does not sort the peoples as our scholars sort languages. It says
 390 · אַכַּד
 
 This name is found in *Genesis* 10:10.
+
+Nature : lieu

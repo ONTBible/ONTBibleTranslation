@@ -1,4 +1,4 @@
-# Pashḥūř（帕什户¯尔），Malkiyyāh（玛勒基伊雅¯°）的儿子，Tsidqiyyāhū（齐德季伊雅¯胡¯）所差的人
+# Pashḥūř（帕什户¯尔），MalkiYYāh（玛勒基伊雅¯°）的儿子，TsidqiYYāhū（齐德季伊雅¯胡¯）所差的人
 
 ## 读音
 
@@ -15,19 +15,19 @@
 
 ## 他来提问
 
-[[Bavel|Bāvèl]]（巴¯苇勒）的军队攻打 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。**mèlèkh**（麦列赫） [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）派两个人到 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）那里去：Pashḥūř（帕什户¯尔），和 **kohén**（科亥恩） [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（策法恩雅¯°）。也许 **YHWH** 会像从前那样行一件奇事，敌人就会退走（*耶利米书* 21:2）。
+[[Bavel|Bāvèl]]（巴¯苇勒）的军队攻打 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。**mèlèkh**（麦列赫） [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（齐德季伊雅¯胡¯）派两个人到 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）那里去：Pashḥūř（帕什户¯尔），和 **kohén**（科亥恩） [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]（策法恩雅¯°）。也许 **YHWH** 会像从前那样行一件奇事，敌人就会退走（*耶利米书* 21:2）。
 
 回答很严厉：**YHWH** 自己要攻打这座城。留在城里的必死。出去向 [[Kasdim|Kasdīm]]（卡斯迪¯姆），也就是 [[Bavel|Bāvèl]]（巴¯苇勒）的人，投降的，可以保住性命。
 
 ## 他要求处死他
 
-后来，Pashḥūř（帕什户¯尔）听见 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）对全体百姓又说了同样的话。他和另外三个人一起去见 **mèlèkh**（麦列赫）：“*把这个人处死吧*”（*耶利米书* 38:4）。照他们说，他使剩下的士兵手都软了。
+后来，Pashḥūř（帕什户¯尔）听见 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）对全体百姓又说了同样的话。他和另外三个人一起去见 **mèlèkh**（麦列赫）：“*把这个人处死吧*”（*耶利米书* 38:4）。照他们说，他使剩下的士兵手都软了。
 
-[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）让步了。他们用绳子把 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）放进一个满是淤泥的水窖。当初来求 **YHWH** 一句话的人，如今要叫传这话的人闭嘴。
+[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（齐德季伊雅¯胡¯）让步了。他们用绳子把 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）放进一个满是淤泥的水窖。当初来求 **YHWH** 一句话的人，如今要叫传这话的人闭嘴。
 
 ## 另见
 
-家人：父亲 [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]（玛勒基伊雅¯°）。
+家人：父亲 [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh]]（玛勒基伊雅¯°）。
 
 ## 同名的人
 
@@ -36,7 +36,7 @@
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř（帕什户¯尔），一个 kohănīm（科哈˘尼¯姆）家族的祖先]]
 - [[Pashḥur-fils-d-ʾImmer|Pashḥūř（帕什户¯尔），ʾImméř（以姆梅尔）的儿子]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř（帕什户¯尔），在誓约上盖印的 kohén（科亥恩）]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř（帕什户¯尔），Gədalyāhū（葛达勒雅¯胡¯）的父亲]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř（帕什户¯尔），GədalYāhū（葛达勒雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -50,3 +50,5 @@
 — · פַּשְׁחוּר
 
 叫这个名字的不止一个人；编号 6583 是他们共用的。
+
+Nature : personne

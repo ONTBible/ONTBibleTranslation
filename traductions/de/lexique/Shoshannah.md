@@ -37,3 +37,5 @@ Das hebräische Wort ist der Name einer Blume, der Lilie. Das Griechische behäl
 G4677 · Σουσάννα
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

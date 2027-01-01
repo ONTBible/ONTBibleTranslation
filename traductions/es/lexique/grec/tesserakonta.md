@@ -13,7 +13,7 @@
 
 «*Después de ayunar* tesserakonta *días y* tesserakonta *noches, tuvo hambre*» (*Mateo* 4:2). El número es (*tesserakonta* / τεσσεράκοντα), «cuarenta». *Marcos* y *Lucas* cuentan los mismos días para [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en el desierto (*Marcos* 1:13, *Lucas* 4:2). Después de haber sufrido, se muestra vivo a sus **shəlīḥīm** «*durante* tesserakonta *días*» (*Hechos de los Apóstoles* 1:3).
 
-Quien conoce la *Tōřāh* ya se ha encontrado con esa cuenta. La lluvia del **mabbūl** cae cuarenta días y cuarenta noches (*Génesis* 7:12). [[Mosheh|Moshèh]] se queda otros tantos en la montaña (*Éxodo* 24:18), y [[ʾEliyyahu|ʾÉliyyāhū]] camina otros tantos hasta el [[Ḥorev|Ḥořév]] (*1 Reyes* 19:8). El hebreo escribe ahí *ʾařbāʿīm* (אַרְבָּעִים). Ninguno de esos relatos explica el número.
+Quien conoce la *Tōřāh* ya se ha encontrado con esa cuenta. La lluvia del **mabbūl** cae cuarenta días y cuarenta noches (*Génesis* 7:12). [[Mosheh|Moshèh]] se queda otros tantos en la montaña (*Éxodo* 24:18), y [[ʾEliyyahu|ʾÉliYYāhū]] camina otros tantos hasta el [[Ḥorev|Ḥořév]] (*1 Reyes* 19:8). El hebreo escribe ahí *ʾařbāʿīm* (אַרְבָּעִים). Ninguno de esos relatos explica el número.
 
 ### Cuarenta años
 

@@ -19,7 +19,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, haben 
 
 Ein Haar ist fast nichts. Die Griechen sagen „um ein Haar“, wie wir. Und doch kann man nicht einmal seine Farbe ändern: „*Du kannst keinen einzigen* trikha *weiß oder schwarz machen*“ (*Matthäus* 5:36). Und die auf unserem Kopf sind alle gezählt (*Matthäus* 10:30).
 
-Auf See, vor dem Schiffbruch, ermutigt [[Shaʾul-de-Tarsos|Shāʾūl]] seine Gefährten zu essen: „*Keinem von euch wird ein* thrix *vom Kopf verloren gehen*“ (*Apostelgeschichte* 27:34). Die Wendung ist alt. Schon [[Shelomoh|Shəlomoh]] versprach seinem Bruder [[ʾAdoniyyah|ʾĂdoniyyāh]] das Leben, wenn er sich gut verhielte: Kein einziges seiner Haare sollte zur Erde fallen (*1. Könige* 1:52).
+Auf See, vor dem Schiffbruch, ermutigt [[Shaʾul-de-Tarsos|Shāʾūl]] seine Gefährten zu essen: „*Keinem von euch wird ein* thrix *vom Kopf verloren gehen*“ (*Apostelgeschichte* 27:34). Die Wendung ist alt. Schon [[Shelomoh|Shəlomoh]] versprach seinem Bruder [[ʾAdoniyyah|ʾĂdoniYYāh]] das Leben, wenn er sich gut verhielte: Kein einziges seiner Haare sollte zur Erde fallen (*1. Könige* 1:52).
 
 ### Um Füße abzutrocknen
 

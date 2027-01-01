@@ -1,4 +1,4 @@
-# Shəmaʿyāhū（舍玛鄂雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的 Léwī（莱威¯）
+# ShəmaʿYāhū（舍玛鄂雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的 Léwī（莱威¯）
 
 ## 读音
 
@@ -12,11 +12,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shəmaʿyāhū* / שְׁמַעְיָהוּ）（舍玛鄂雅¯胡¯）的意思是“Yāhū 听见了”，来自 *shāmaʿ*，听见。*Yāhū* 是 **YHWH** 的简短形式。
+（*ShəmaʿYāhū* / שְׁמַעְיָהוּ）（舍玛鄂雅¯胡¯）的意思是“Yāhū 听见了”，来自 *shāmaʿ*，听见。*Yāhū* 是 **YHWH** 的简短形式。
 
 ## 一座城一座城地去教导
 
-[[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）作 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **mèlèkh**（麦列赫）已经三年了。他派十六个人到各城去教导：五位 **sāřīm**（萨¯哩¯姆），就是他的首领，然后是九个 [[Lewi|Ləwiyyim]]（乐威伊易姆）和两位 **kohănīm**（科哈˘尼¯姆），就是在圣所供职的人。九个 [[Lewi|Ləwiyyim]]（乐威伊易姆）里，Shəmaʿyāhū（舍玛鄂雅¯胡¯）排第一（*历代志下* 17:8）。
+[[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）作 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **mèlèkh**（麦列赫）已经三年了。他派十六个人到各城去教导：五位 **sāřīm**（萨¯哩¯姆），就是他的首领，然后是九个 [[Lewi|Ləwiyyim]]（乐威伊易姆）和两位 **kohănīm**（科哈˘尼¯姆），就是在圣所供职的人。九个 [[Lewi|Ləwiyyim]]（乐威伊易姆）里，ShəmaʿYāhū（舍玛鄂雅¯胡¯）排第一（*历代志下* 17:8）。
 
 他们不是空着手去的。他们带着“***YHWH** 的 tōřāh（托¯喇¯°）之书*”（*历代志下* 17:9），就是他写成文字的教导。他们走遍所有的城，教导百姓。
 
@@ -24,10 +24,10 @@
 
 另有四个人也叫这个名字。
 
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū（舍玛鄂雅¯胡¯），在 kohănīm（科哈˘尼¯姆）各城里分发的人]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū（舍玛鄂雅¯胡¯），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū（舍玛鄂雅¯胡¯），ʾŪřiyyāhū（乌¯哩伊雅¯胡¯）的父亲]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū（舍玛鄂雅¯胡¯），Dəlāyāhū（得拉¯雅¯胡¯）的父亲]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū（舍玛鄂雅¯胡¯），在 kohănīm（科哈˘尼¯姆）各城里分发的人]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū（舍玛鄂雅¯胡¯），KōnanYāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū（舍玛鄂雅¯胡¯），ʾŪřiYYāhū（乌¯哩伊雅¯胡¯）的父亲]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū（舍玛鄂雅¯胡¯），DəlāYāhū（得拉¯雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@
 — · שְׁמַעְיָהוּ
 
 叫这个名字的不止一个人；编号 8098 是他们共用的。
+
+Nature : personne

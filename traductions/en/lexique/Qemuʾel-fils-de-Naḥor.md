@@ -1,4 +1,4 @@
-# Qəmūʾél, son of Nāḥōř
+# QəmūʾÉl, son of Nāḥōř
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Qəmūʾél* / קְמוּאֵל). We do not know what this name means.
+(*QəmūʾÉl* / קְמוּאֵל). We do not know what this name means.
 
 ## The third of the eight
 
-[[Milkah|Milkāh]] gives eight sons to [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. For six of them, the list mentions no child. Qəmūʾél is one of the two exceptions: he is the “*father of [[ʾAram-fils-de-Qemuʾel|ʾĂřām]]*” (*Genesis* 22:21). The other is [[Betuʾel|Bəthūʾél]], father of [[Rivqah|Řivqāh]].
+[[Milkah|Milkāh]] gives eight sons to [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. For six of them, the list mentions no child. QəmūʾÉl is one of the two exceptions: he is the “*father of [[ʾAram-fils-de-Qemuʾel|ʾĂřām]]*” (*Genesis* 22:21). The other is [[Betuʾel|BəthūʾÉl]], father of [[Rivqah|Řivqāh]].
 
 The Bible says no more about him. Two other men bear his name: one from the tribe of [[ʾEfrayim|ʾÈfřayim]], the other from that of [[Lewi|Léwī]].
 
@@ -23,7 +23,7 @@ The Bible says no more about him. Two other men bear his name: one from the trib
 
 Parents: [[Naḥor-fils-de-Teraḥ|Nāḥōř]], the father, and [[Milkah|Milkāh]], the mother.
 
-Brothers: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] and [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
+Brothers: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|BəthūʾÉl]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] and [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
 
 Son: [[ʾAram-fils-de-Qemuʾel|ʾĂřām]].
 
@@ -31,8 +31,8 @@ Son: [[ʾAram-fils-de-Qemuʾel|ʾĂřām]].
 
 Two other people bear it.
 
-- [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél of the tribe of Léwī]]
-- [[Qemuʾel-fils-de-Shiftan|Qəmūʾél, son of Shiftān]]
+- [[Qemuʾel-de-la-tribu-de-Lewi|QəmūʾÉl of the tribe of Léwī]]
+- [[Qemuʾel-fils-de-Shiftan|QəmūʾÉl, son of Shiftān]]
 
 ## How we know this
 
@@ -46,3 +46,5 @@ Two other people bear it.
 — · קְמוּאֵל
 
 Several people bear this name; the number 7055 belongs to all of them.
+
+Nature : personne

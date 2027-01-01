@@ -10,7 +10,7 @@
 
 ## Wie man „am meisten“ sagt
 
-[[Shemuʾel|Shəmūʾél]] sucht einen König unter acht Brüdern. Einer fehlt noch. „*Es bleibt* ha-qātān“, sagt der Vater, „*der Kleine*“ (1. Samuel 16:11). Gemeint ist: der Jüngste. So spricht auch heute eine Mutter von „unserem Kleinen“, selbst wenn er längst größer ist als sie.
+[[Shemuʾel|ShəmūʾÉl]] sucht einen König unter acht Brüdern. Einer fehlt noch. „*Es bleibt* ha-qātān“, sagt der Vater, „*der Kleine*“ (1. Samuel 16:11). Gemeint ist: der Jüngste. So spricht auch heute eine Mutter von „unserem Kleinen“, selbst wenn er längst größer ist als sie.
 
 Das Deutsche hängt einfach etwas an: klein, kleiner, am kleinsten. Das biblische Hebräisch hat solche Endungen nicht. Es hilft sich anders:
 
@@ -24,7 +24,7 @@ Und es hat *məʾod* (מְאֹד). Das stellt man hinter etwas, wenn davon viel 
 
 Fast immer übersetzt man *məʾod* mit „sehr“. Zwei Verse zeigen, was es am Anfang war.
 
-Das *Shəmaʿ* verlangt, **YHWH** mit dem ganzen **lévāv** zu lieben, mit der ganzen **nèfèsh** und *bə-khol məʾodèkhā*, „*mit deinem ganzen* məʾod“ (Deuteronomium 6:5). Nur von einem einzigen König, [[Yoʾshiyyahu|Yoʾshiyyāhū]], heißt es, er habe das getan, mit denselben drei Wörtern (2. Könige 23:25).
+Das *Shəmaʿ* verlangt, **YHWH** mit dem ganzen **lévāv** zu lieben, mit der ganzen **nèfèsh** und *bə-khol məʾodèkhā*, „*mit deinem ganzen* məʾod“ (Deuteronomium 6:5). Nur von einem einzigen König, [[Yoʾshiyyahu|YoʾshiYYāhū]], heißt es, er habe das getan, mit denselben drei Wörtern (2. Könige 23:25).
 
 „Mit deinem ganzen Sehr“ kann niemand sagen. Hier ist *məʾod* ein Nomen: ==die Fülle, die Kraft==, alles, was einer aufbieten kann. In den Nachbarsprachen lebt diese Bedeutung weiter: Im Akkadischen heißt *maʾādu* „zahlreich sein“.
 
@@ -42,7 +42,7 @@ Reicht ein *məʾod* nicht, sagt man es zweimal. In der hebräischen Bibel gesch
 
 - Die Wasser des **mabbūl** steigen *məʾod məʾod*, und die hohen Berge verschwinden (Genesis 7:19).
 - **ʾÉl Shadday** verspricht [[ʾAvram|ʾAvřām]], ihn *bi-mʾod məʾod* zu mehren (Genesis 17:2).
-- In [[Mitsrayim|Mitsřayim]] werden die Söhne von [[Yisraʾel|Yisřāʾél]] so zahlreich, dass das Land voll von ihnen ist (Exodus 1:7).
+- In [[Mitsrayim|Mitsřayim]] werden die Söhne von [[Yisraʾel|YisřāʾÉl]] so zahlreich, dass das Land voll von ihnen ist (Exodus 1:7).
 
 Gut oder schlecht ist das Wort also nicht. Es misst.
 

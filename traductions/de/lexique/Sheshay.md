@@ -37,3 +37,5 @@ Die Brüder: [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]] und [[Talmay-fils-de-ʿA
 ## Source
 
 8344 · שֵׁשַׁי
+
+Nature : personne

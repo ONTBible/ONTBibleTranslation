@@ -16,7 +16,7 @@ Die Wasser des **mabbūl** steigen. Sie tragen die Arche, sie bedecken den Boden
 
 ## Was hoch ist
 
-Sieh dir an, wobei das Wort gewöhnlich steht. Bei Mauern, denen der Städte des [[Bashan|Bāshān]] (*Deuteronomium* 3:5). Bei Toren, Türmen, Hügeln. Bei einem Pfahl von fünfzig Ellen, aufgerichtet, um einen Mann daran zu hängen (*Ester* 5:14). Beim Altar aus Holz, den [[Yeḥezqeʾl|Yəḥèzqéʾl]] sah, „*drei Ellen hoch*“ (*Ezechiel* 41:22).
+Sieh dir an, wobei das Wort gewöhnlich steht. Bei Mauern, denen der Städte des [[Bashan|Bāshān]] (*Deuteronomium* 3:5). Bei Toren, Türmen, Hügeln. Bei einem Pfahl von fünfzig Ellen, aufgerichtet, um einen Mann daran zu hängen (*Ester* 5:14). Beim Altar aus Holz, den [[Yeḥezqeʾl|YəḥèzqÉʾl]] sah, „*drei Ellen hoch*“ (*Ezechiel* 41:22).
 
 Und in diesem Vers aus einem Lied, das einmal um die Welt geht und jedem seinen Platz gibt:
 
@@ -32,9 +32,9 @@ Auch von Menschen kann man das Wort sagen, und dann ändert sich der Ton. „*Ma
 
 Wenn der Hochmut innen sitzt, nennt das Hebräische den Ort dazu: „*hoch von **lév***“ (*gəvah lév* / גְּבַהּ לֵב), *Sprichwörter* 16:5. Oder die Augen, oder die **řūaḥ**: „*Besser eine geduldige **řūaḥ** als eine hohe **řūaḥ***“ (*Kohelet* 7:8).
 
-## Der Irrtum von Shəmūʾél
+## Der Irrtum von ShəmūʾÉl
 
-[[Shemuʾel|Shəmūʾél]] kommt zu [[Yishai|Yishay]], um einen König zu bestimmen. Der älteste Sohn tritt ein, groß und kräftig, und [[Shemuʾel|Shəmūʾél]] denkt: Der ist es. **YHWH** hält ihn auf:
+[[Shemuʾel|ShəmūʾÉl]] kommt zu [[Yishai|Yishay]], um einen König zu bestimmen. Der älteste Sohn tritt ein, groß und kräftig, und [[Shemuʾel|ShəmūʾÉl]] denkt: Der ist es. **YHWH** hält ihn auf:
 
 > „*Schau nicht auf sein Aussehen und nicht auf seine hohe **qōmāh**, denn ich habe ihn verworfen. Der **ʾādām** sieht, was vor den Augen ist, und **YHWH** sieht den **lévāv**.*“
 

@@ -13,7 +13,7 @@
 
 ## 写在家谱册里
 
-Bařqōs（巴尔廓¯斯）是一些圣殿仆人的祖先。他的家族数在 [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]]（西¯瑟喇¯′）家前面（*以斯拉记* 2:53）。我们能两次读到这一家，要归功于 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）。他把百姓召集到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的时候，找到了最先归来的人的名册，就把它抄了下来（*尼希米记* 7:5 和 7:55）。
+Bařqōs（巴尔廓¯斯）是一些圣殿仆人的祖先。他的家族数在 [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]]（西¯瑟喇¯′）家前面（*以斯拉记* 2:53）。我们能两次读到这一家，要归功于 [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）。他把百姓召集到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的时候，找到了最先归来的人的名册，就把它抄了下来（*尼希米记* 7:5 和 7:55）。
 
 ## 我们从哪里知道
 
@@ -23,3 +23,5 @@ Bařqōs（巴尔廓¯斯）是一些圣殿仆人的祖先。他的家族数在 
 ## Source
 
 1302 · בַּרְקוֹס
+
+Nature : personne

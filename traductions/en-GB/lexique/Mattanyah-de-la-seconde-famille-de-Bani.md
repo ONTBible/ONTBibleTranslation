@@ -1,4 +1,4 @@
-# Mattanyāh of the second family of Bānī
+# MattanYāh of the second family of Bānī
 
 ## Pronunciation
 
@@ -10,25 +10,25 @@
 
 ## The **Shém**
 
-(*Mattanyāh* / מַתַּנְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
+(*MattanYāh* / מַתַּנְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## His neighbour has almost the same name
 
-“*Mattanyāh, [[Mattenay-de-la-seconde-famille-de-Bani|Mattənay]]*”: in the Hebrew verse, the two names follow each other (*Ezra* 10:37). [[Mattenay-de-la-seconde-famille-de-Bani|The second]] is a short form of the first. Both are of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]. Were they close relatives? The book says nothing about it.
+“*MattanYāh, [[Mattenay-de-la-seconde-famille-de-Bani|Mattənay]]*”: in the Hebrew verse, the two names follow each other (*Ezra* 10:37). [[Mattenay-de-la-seconde-famille-de-Bani|The second]] is a short form of the first. Both are of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]. Were they close relatives? The book says nothing about it.
 
-Mattanyāh is the tenth of this family. He is also the fourth of that name on the list of men married to foreign women.
+MattanYāh is the tenth of this family. He is also the fourth of that name on the list of men married to foreign women.
 
 ## The same name
 
 Seven other people bear it.
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh of the family of Paḥath Mōʾāv]]
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh of the family of Zattūʾ]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh of the family of ʿÉlām]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh, great-grandfather of ʿUzzī]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh, grandfather of Ḥānān]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh, father of Yəʿīʾél]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh, who leads the praise]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|MattanYāh of the family of Paḥath Mōʾāv]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|MattanYāh of the family of Zattūʾ]]
+- [[Mattanyah-de-la-famille-de-ʿElam|MattanYāh of the family of ʿÉlām]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh, great-grandfather of ʿUzzī]]
+- [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh, grandfather of Ḥānān]]
+- [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh, father of YəʿīʾÉl]]
+- [[Mattanyah-qui-entonne-la-louange|MattanYāh, who leads the praise]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Seven other people bear it.
 — · מַתַּנְיָה
 
 Several people bear this name; the number 4983 belongs to all of them.
+
+Nature : personne

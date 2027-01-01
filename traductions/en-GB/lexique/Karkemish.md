@@ -20,7 +20,7 @@ A king of [[ʾAssur|ʾAshshūř]] has taken it, and he boasts of it: “*Is not*
 
 ## A king dies for a war that is not his own
 
-[[Nekho|Nəkhō]], king of [[Mitsrayim|Mitsřayim]], goes up to fight at Kařkəmīsh. [[Yoʾshiyyahu|Yoʾshiyyāhū]], king of [[Yehudah|Yəhūdāh]], blocks his way. [[Nekho|Nəkhō]] sends word that he is not coming against him. [[Yoʾshiyyahu|Yoʾshiyyāhū]] does not listen. At [[Megiddo|Məgiddō]], the archers hit him. He is brought back to [[Yerushalayim|Yəřūshālayim]], and he dies (*2 Chronicles* 35:20-24).
+[[Nekho|Nəkhō]], king of [[Mitsrayim|Mitsřayim]], goes up to fight at Kařkəmīsh. [[Yoʾshiyyahu|YoʾshiYYāhū]], king of [[Yehudah|Yəhūdāh]], blocks his way. [[Nekho|Nəkhō]] sends word that he is not coming against him. [[Yoʾshiyyahu|YoʾshiYYāhū]] does not listen. At [[Megiddo|Məgiddō]], the archers hit him. He is brought back to [[Yerushalayim|Yəřūshālayim]], and he dies (*2 Chronicles* 35:20-24).
 
 A few years later, [[Nekho|Nəkhō]]'s army is still on the bank of the river. [[Nevukhadnettsar|Nəvūkhadřèʾtstsař]] crushes it “*at Kařkəmīsh*”, in year four of [[Yehoyaqim|Yəhōyāqīm]] (*Jeremiah* 46:2). ==That day, the land changes masters.== The army of [[Bavel|Bāvèl]] will soon be at the gates of [[Yerushalayim|Yəřūshālayim]].
 
@@ -38,3 +38,5 @@ Its ruins are on the west bank of the [[Prat|Pəřāth]], on the border between 
 ## Source
 
 3751 · כַּרְכְּמִישׁ
+
+Nature : lieu

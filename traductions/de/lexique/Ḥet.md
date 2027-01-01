@@ -27,7 +27,7 @@ So ==kauft der, dem das ganze Land versprochen ist, dort nur ein Grab==. Es ist 
 
 [[ʿEsaw|ʿÉsāw]] dagegen heiratet bei ihnen (*Genesis* 26:34). Seine Mutter hält es nicht mehr aus: „*Mich ekelt das Leben an, wegen der Töchter von Ḥéth*“ (*Genesis* 27:46). Das nächste Kapitel nennt sie „*Töchter von [[Kenaʿan|Kənaʿan]]*“ (*Genesis* 28:1). Für die Erzählung ist das ein und dasselbe.
 
-[[Ḥitti|Ḥittī]] wird man bis ins Heer von [[Dawid|Dāwid]] wiederfinden: [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], der Mann von Bath-shèvaʿ, ist einer (*2. Samuel* 11:3).
+[[Ḥitti|Ḥittī]] wird man bis ins Heer von [[Dawid|Dāwid]] wiederfinden: [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], der Mann von Bath-shèvaʿ, ist einer (*2. Samuel* 11:3).
 
 ## Siehe auch
 
@@ -42,3 +42,5 @@ Das Haus: [[Kenaʿan|Kənaʿan]], sein Vater, [[Ḥām]], sein Großvater, [[Tsi
 ## Source
 
 2845 · חֵת
+
+Nature : personne

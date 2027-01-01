@@ -24,3 +24,5 @@
 ## Source
 
 5167 · נַחֲמָנִי
+
+Nature : personne

@@ -53,10 +53,6 @@
 - [המילון האשורי, *The Assyrian Dictionary of the Oriental Institute of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), כרך N, חלק ראשון, עמוד 34. שתי השורות הראשונות של *Enūma eliš* מצוטטות ומתורגמות שם, בפועל *nabû*, "לקרוא בשם".
 - [*בראשית רבה*, כו, ז](https://www.sefaria.org/Bereshit_Rabbah.26.7), האוסף הגדול של החכמים הקדומים על בראשית, לדברי רבי אחא. [רש"י](https://www.sefaria.org/Rashi_on_Genesis.6.4) חוזר עליהם במאה האחת־עשרה.
 
-## Formes
-
-shémōth
-
 ## Source
 
 8034 · שֵׁם

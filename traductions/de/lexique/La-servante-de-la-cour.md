@@ -23,3 +23,5 @@ Ist es dieselbe Frau? In *Matthäus* 26:71 sind es zwei, die ihn erkennen, eine 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

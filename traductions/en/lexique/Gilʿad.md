@@ -25,15 +25,15 @@ The first time the corpus names the mountain of Gilʿād (*Genesis* 31:21), two 
 
 ## The balm
 
-Gilʿād is also ==the country of balm==, the *tsŏřī* (*tsŏřī* / צֳרִי), a resin that heals. The merchants who will buy [[Yosef-fils-de-Yaʿaqov|Yōséf]] come from Gilʿād, their camels loaded with *tsŏřī*, and are going down toward [[Mitsřayim]] (*Genesis* 37:25). Hence the question of [[Yirmeyahu|Yiřməyāhū]] before the wound of his people: “is there no *tsŏřī* in Gilʿād? is there no physician there?” (*Jeremiah* 8:22). The verse goes on: why then ==does the healing not come up==?
+Gilʿād is also ==the country of balm==, the *tsŏřī* (*tsŏřī* / צֳרִי), a resin that heals. The merchants who will buy [[Yosef-fils-de-Yaʿaqov|Yōséf]] come from Gilʿād, their camels loaded with *tsŏřī*, and are going down toward [[Mitsřayim]] (*Genesis* 37:25). Hence the question of [[Yirmeyahu|YiřməYāhū]] before the wound of his people: “is there no *tsŏřī* in Gilʿād? is there no physician there?” (*Jeremiah* 8:22). The verse goes on: why then ==does the healing not come up==?
 
 ## Those who come from there
 
-Three men, at least, come from this country beyond the river. [[Yiftaḥ|Yiftāḥ]] the Gilʿādī, son of a *zōnāh*, driven out by his brothers and called back by the elders of Gilʿād (*Judges* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] of Gilʿād, who holds the office of **shofét** (*Judges* 10:3). And [[ʾÉliyyāhū]] the [[Tishbi|Tishbī]], ==one of the residents of Gilʿād== — *toshāv*, one who lives in a place without owning land there —, who stands up before [[ʾAḥʾāv]] without the story having introduced him (*1 Kings* 17:1).
+Three men, at least, come from this country beyond the river. [[Yiftaḥ|Yiftāḥ]] the Gilʿādī, son of a *zōnāh*, driven out by his brothers and called back by the elders of Gilʿād (*Judges* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] of Gilʿād, who holds the office of **shofét** (*Judges* 10:3). And [[ʾÉliYYāhū]] the [[Tishbi|Tishbī]], ==one of the residents of Gilʿād== — *toshāv*, one who lives in a place without owning land there —, who stands up before [[ʾAḥʾāv]] without the story having introduced him (*1 Kings* 17:1).
 
 ## See also
 
-Those who confront each other there: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] and [[Lāvān]]. Those who come from there: [[Yaʾir-de-Gilʿad|Yāʾīř]], [[ʾÉliyyāhū]]. The neighboring country: [[Bāshān]].
+Those who confront each other there: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] and [[Lāvān]]. Those who come from there: [[Yaʾir-de-Gilʿad|Yāʾīř]], [[ʾÉliYYāhū]]. The neighboring country: [[Bāshān]].
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Those who confront each other there: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] an
 1568 · גִּלְעָד
 
 The witness heap of *Genesis* 31, *Galʿéd*, has another number (1567): it is another name, even when the story brings them together.
+
+Nature : lieu

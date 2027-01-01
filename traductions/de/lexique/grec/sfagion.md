@@ -12,7 +12,7 @@
 
 Der (*sfagion* / σφάγιον) ist das Tier, dem man als Gabe die Kehle durchschneidet, das Opfertier. Das Griechische verwendet das Wort vor allem in der Mehrzahl, *sfagia*. Man sagte es auch von Menschen, die für ihr Land als Opfer gegeben wurden.
 
-Vor seinen Richtern zitiert [[Stefanos]] die **nəvīʾīm**: „*Habt ihr mir etwa* sfagia *und Opfer gebracht, vierzig Jahre in der Wüste, Haus* von [[Yisraʾel|Yisřāʾél]]?“ (*Apostelgeschichte* 7:42). So, wie das Griechische fragt, erwartet es die Antwort „nein“. Im Hebräischen von *Amos* 5:25 steht das Wort *zəvāḥīm*, die Opfer.
+Vor seinen Richtern zitiert [[Stefanos]] die **nəvīʾīm**: „*Habt ihr mir etwa* sfagia *und Opfer gebracht, vierzig Jahre in der Wüste, Haus* von [[Yisraʾel|YisřāʾÉl]]?“ (*Apostelgeschichte* 7:42). So, wie das Griechische fragt, erwartet es die Antwort „nein“. Im Hebräischen von *Amos* 5:25 steht das Wort *zəvāḥīm*, die Opfer.
 
 ## Woher wir das wissen
 

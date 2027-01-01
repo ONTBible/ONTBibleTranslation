@@ -35,3 +35,5 @@ Su dominio: [[Nimřod]], que la tiene, con [[Bāvèl]] y [[ʾAkkad]], en [[Shin�
 ## Source
 
 751 · אֶרֶךְ
+
+Nature : lieu

@@ -14,7 +14,7 @@ Ein Mann kommt auf der Straße angelaufen und fällt vor [[Yeshuaʿ-de-Natsrat|Y
 
 Kurz vorher hatte das eine ganze Menge getan. Als sie ihn sahen, waren alle ergriffen, „*und*, prostrekhontes, *grüßten sie ihn*“ (*Markus* 9:15).
 
-Der dritte Lauf geht neben einem Wagen her. Die **Řūaḥ** hat [[Filippos-un-des-Sept|Filippos]] gesagt, er soll zu ihm aufschließen. „Prosdramōn, *hörte* [[Filippos-un-des-Sept|Filippos]] *ihn den* **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] *lesen und sagte: Verstehst du denn, was du liest?*“ (*Apostelgeschichte* 8:30). Der Mann las also laut.
+Der dritte Lauf geht neben einem Wagen her. Die **Řūaḥ** hat [[Filippos-un-des-Sept|Filippos]] gesagt, er soll zu ihm aufschließen. „Prosdramōn, *hörte* [[Filippos-un-des-Sept|Filippos]] *ihn den* **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] *lesen und sagte: Verstehst du denn, was du liest?*“ (*Apostelgeschichte* 8:30). Der Mann las also laut.
 
 ## Woher wir das wissen
 

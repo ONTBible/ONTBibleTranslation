@@ -31,3 +31,5 @@ El dios: [[Dagon|Dāgōn]]. La otra ciudad del mismo nombre: [[Bet-Dagon-d-ʾAsh
 ## Source
 
 1016 · בֵּית דָּגוֹן
+
+Nature : lieu

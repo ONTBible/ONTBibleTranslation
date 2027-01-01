@@ -16,9 +16,9 @@
 
 ## A seal and a walk
 
-Məshullām is the sixteenth of the **kohănīm** who seal the people's pledge, just before [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]] (*Nehemiah* 10:8 (10:7)). [[Meshullam-chef-du-peuple-sous-Neḥemyah|Another Məshullām]], a chief of the people, seals the same document.
+Məshullām is the sixteenth of the **kohănīm** who seal the people's pledge, just before [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]] (*Nehemiah* 10:8 (10:7)). [[Meshullam-chef-du-peuple-sous-Neḥemyah|Another Məshullām]], a chief of the people, seals the same document.
 
-On the day when the finished wall is celebrated, two choirs set out on top of it, each in its own direction. In the first walk “[[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]]*, [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]] and Məshullām*” (*Nehemiah* 12:33). This may be our **kohén**. But so many men named Məshullām live in [[Yerushalayim|Yəřūshālayim]] at that time that we cannot be sure of it.
+On the day when the finished wall is celebrated, two choirs set out on top of it, each in its own direction. In the first walk “[[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh]]*, [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]] and Məshullām*” (*Nehemiah* 12:33). This may be our **kohén**. But so many men named Məshullām live in [[Yerushalayim|Yəřūshālayim]] at that time that we cannot be sure of it.
 
 ## The same name
 
@@ -27,16 +27,16 @@ On the day when the finished wall is celebrated, two choirs set out on top of it
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām of the family of ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām of the family of Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām of the family of Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, standing to the left of ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, sent to ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, son of ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, son of ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, son of Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, son of Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, son of Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, son of BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, son of BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, son of HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, son of Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, son of Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, son of ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, son of Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, son of Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, grandfather of Shāfān]]
@@ -56,3 +56,5 @@ On the day when the finished wall is celebrated, two choirs set out on top of it
 — · מְשֻׁלָּם
 
 Several people bear this name; the number 4918 belongs to all of them.
+
+Nature : personne

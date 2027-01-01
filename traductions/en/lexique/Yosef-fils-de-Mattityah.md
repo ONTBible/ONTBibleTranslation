@@ -1,4 +1,4 @@
-# Yōséf, son of Mattithyāh
+# Yōséf, son of MattithYāh
 
 ## Pronunciation
 
@@ -14,7 +14,7 @@
 
 The list of *Luke* 3 contains three of them. The first is [[Yosef-epoux-de-Miryam|the husband of Miřyām]]. This one comes six names further up: so he is an ancestor of the first, and already bore his name (*Luke* 3:24). The [[Yosef-fils-de-Ionan|third]] is much further away, a few generations after [[Dawid|Dāwid]].
 
-In families, people liked to take up the names of those who came before. This one is the son of [[Mattityah-fils-de-ʿAmos|Mattithyāh]] and the father of [[Ianna]]. We know nothing more about him.
+In families, people liked to take up the names of those who came before. This one is the son of [[Mattityah-fils-de-ʿAmos|MattithYāh]] and the father of [[Ianna]]. We know nothing more about him.
 
 ## In Greek
 
@@ -24,7 +24,7 @@ In families, people liked to take up the names of those who came before. This on
 
 ## See also
 
-House: [[Mattityah-fils-de-ʿAmos|Mattithyāh]], the father.
+House: [[Mattityah-fils-de-ʿAmos|MattithYāh]], the father.
 
 Son: [[Ianna]].
 
@@ -33,7 +33,7 @@ Son: [[Ianna]].
 Nine other people bear it.
 
 - [[Yosef-de-Harimataia|Yōséf of Harimathaia]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf of the family of Shəvanyāh]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf of the family of ShəvanYāh]]
 - [[Yosef-de-la-seconde-famille-de-Bani|Yōséf of the second family of Bānī]]
 - [[Yosef-appele-Barsabbas|Yōséf, called Barsabbas]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf, son of ʾĀsāf]]
@@ -54,3 +54,5 @@ Nine other people bear it.
 G2501 · Ἰωσήφ
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

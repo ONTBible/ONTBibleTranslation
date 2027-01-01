@@ -1,4 +1,4 @@
-# Shəvanyāhū
+# ShəvanYāhū
 
 ## Prononciation
 
@@ -13,11 +13,11 @@
 
 ## Le **Shém**
 
-(*Shəvanyāhū* / שְׁבַנְיָהוּ) : on ne sait pas bien ce que ce nom veut dire. La fin, Yāhū, est une forme courte de **YHWH**.
+(*ShəvanYāhū* / שְׁבַנְיָהוּ) : on ne sait pas bien ce que ce nom veut dire. La fin, Yāhū, est une forme courte de **YHWH**.
 
 ## Le premier des sept
 
-Shəvanyāhū est **kohén** : il sert au sanctuaire. Quand [[Dawid|Dāwid]] fait venir le coffre de **ʾĔlohīm**, sept **kohănīm** sonnent de la trompette devant lui. Shəvanyāhū est nommé le premier (*1 Chroniques* 15:24). La plupart des autres noms de la journée sont ceux de [[Lewi|Ləwiyyim]] : porteurs, chanteurs, portiers. Ce verset donne la part des **kohănīm**. Leurs trompettes annoncent que le coffre arrive.
+ShəvanYāhū est **kohén** : il sert au sanctuaire. Quand [[Dawid|Dāwid]] fait venir le coffre de **ʾĔlohīm**, sept **kohănīm** sonnent de la trompette devant lui. ShəvanYāhū est nommé le premier (*1 Chroniques* 15:24). La plupart des autres noms de la journée sont ceux de [[Lewi|Ləwiyyim]] : porteurs, chanteurs, portiers. Ce verset donne la part des **kohănīm**. Leurs trompettes annoncent que le coffre arrive.
 
 ## D'où nous le savons
 
@@ -31,3 +31,5 @@ Shəvanyāhū est **kohén** : il sert au sanctuaire. Quand [[Dawid|Dāwid]] fai
 — · שְׁבַנְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 7645 est le leur à toutes.
+
+Nature : personne

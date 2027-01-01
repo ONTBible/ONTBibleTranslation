@@ -1,4 +1,4 @@
-# Ḥashshūv, Oberhaupt des Volkes unter Nəḥèmyāh
+# Ḥashshūv, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -16,7 +16,7 @@
 
 ## Männer von der Baustelle
 
-Ḥashshūv ist der zweiunddreißigste der Oberhäupter des Volkes, neben [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]] (*Nehemia* 10:24 (10:23)).
+Ḥashshūv ist der zweiunddreißigste der Oberhäupter des Volkes, neben [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh]] (*Nehemia* 10:24 (10:23)).
 
 Zwei Männer namens Ḥashshūv haben an der Mauer gearbeitet. [[Ḥashshuv-fils-de-Paḥat-Moʾav|Der eine]], aus der Familie von [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]], hat auch den Ofenturm ausgebessert (*Nehemia* 3:11). [[Ḥashshuv-voisin-de-Binyamin|Der andere]] hat mit [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]] die Mauer vor ihrem Haus ausgebessert (*Nehemia* 3:23). Das Oberhaupt aus der Urkunde ist vielleicht einer von beiden. Der Text nennt keinen Vater, mit dem man es prüfen könnte.
 
@@ -39,3 +39,5 @@ Drei weitere Personen tragen ihn.
 — · חַשּׁוּב
 
 Mehrere Personen tragen diesen Namen; die Nummer 2815 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Zikhřī, Vater von Yōʾél
+# Zikhřī, Vater von YōʾÉl
 
 ## Aussprache
 
@@ -13,17 +13,17 @@
 
 ## Wegen seines Sohnes genannt
 
-Der Sohn von Zikhřī, [[Yoʾel-fils-de-Zikhri|Yōʾél]], ist für die Männer aus [[Binyamin|Binyāmin]] verantwortlich, die in [[Yerushalayim|Yəřūshālayim]] wohnen (*Nehemia* 11:9). Yōʾél ist ein verbreiteter Name, und der des Vaters sagt, von welchem man spricht. Das Buch der *Chronik* nennt drei Zikhřī im Stamm [[Binyamin|Binyāmin]] (*1. Chronik* 8:19, 23 und 27). Der Name war dort also häufig. Keiner von ihnen wird als Vater eines Yōʾél angegeben.
+Der Sohn von Zikhřī, [[Yoʾel-fils-de-Zikhri|YōʾÉl]], ist für die Männer aus [[Binyamin|Binyāmin]] verantwortlich, die in [[Yerushalayim|Yəřūshālayim]] wohnen (*Nehemia* 11:9). YōʾÉl ist ein verbreiteter Name, und der des Vaters sagt, von welchem man spricht. Das Buch der *Chronik* nennt drei Zikhřī im Stamm [[Binyamin|Binyāmin]] (*1. Chronik* 8:19, 23 und 27). Der Name war dort also häufig. Keiner von ihnen wird als Vater eines YōʾÉl angegeben.
 
 ## Siehe auch
 
-Der Sohn: [[Yoʾel-fils-de-Zikhri|Yōʾél]].
+Der Sohn: [[Yoʾel-fils-de-Zikhri|YōʾÉl]].
 
 ## Derselbe Name
 
 Elf weitere Personen tragen ihn.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī aus der Familie von ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī aus der Familie von ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī aus dem Stamm Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, Sohn von ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, Sohn von Shimʿī]]
@@ -33,7 +33,7 @@ Elf weitere Personen tragen ihn.
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, Sohn von Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř von ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, Vater von ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, Vater von ʿĂmasyāh]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, Vater von ʿĂmasYāh]]
 
 ## Woher wir das wissen
 
@@ -47,3 +47,5 @@ Elf weitere Personen tragen ihn.
 — · זִכְרִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 2147 gehört ihnen allen.
+
+Nature : personne

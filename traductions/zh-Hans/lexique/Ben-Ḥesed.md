@@ -31,3 +31,5 @@ Bèn-Ḥèsèd（别恩-鹤赛德）是 [[Shelomoh|Shəlomoh]]（舍罗摩°）�
 ## Source
 
 1136 · בֶּן־חֶסֶד
+
+Nature : personne

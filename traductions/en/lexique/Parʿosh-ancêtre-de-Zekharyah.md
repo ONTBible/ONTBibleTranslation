@@ -1,4 +1,4 @@
-# Pařʿosh, ancestor of Zəkhařyāh
+# Pařʿosh, ancestor of ZəkhařYāh
 
 ## Pronunciation
 
@@ -14,7 +14,7 @@
 
 ## A family that comes back in two stages
 
-A group of one hundred and fifty men leaves [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Their leader is [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]], “*of the sons of Pařʿosh*” (*Ezra* 8:3). So Pařʿosh is the ancestor whose name the family keeps.
+A group of one hundred and fifty men leaves [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Their leader is [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh]], “*of the sons of Pařʿosh*” (*Ezra* 8:3). So Pařʿosh is the ancestor whose name the family keeps.
 
 A family [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] had already come back the first time, with [[Zerubbavel|Zəřubbāvèl]]: 2,172 men, at the head of the list of the people (*Ezra* 2:3). It is very probably the same one. One part had left, another had stayed in [[Bavel|Bāvèl]].
 
@@ -23,8 +23,8 @@ A family [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] had alr
 Three other people bear it.
 
 - [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh, ancestor of a family of the first return]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, leader of the people under Nəḥèmyāh]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh, father of Pədāyāh]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, leader of the people under NəḥèmYāh]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh, father of PədāYāh]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Three other people bear it.
 — · פַּרְעֹשׁ
 
 Several people bear this name; the number 6551 belongs to all of them.
+
+Nature : personne · peuple

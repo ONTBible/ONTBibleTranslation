@@ -1,4 +1,4 @@
-# Yaʾăzanyāh, Sohn von ʿAzzuř
+# YaʾăzanYāh, Sohn von ʿAzzuř
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Yaʾăzanyāh* / יַאֲזַנְיָה). Der Name bedeutet „Yāh hört“. *Yāh* ist eine Kurzform von **YHWH**.
+(*YaʾăzanYāh* / יַאֲזַנְיָה). Der Name bedeutet „Yāh hört“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Topf und das Fleisch
 
-Yaʾăzanyāh ist einer der **sāřīm** des Volkes, eines seiner Oberhäupter. In einer Vision sieht [[Yeḥezqeʾl|Yəḥèzqéʾl]] ihn am Osttor des Tempels, unter fünfundzwanzig Männern (*Ezechiel* 11:1).
+YaʾăzanYāh ist einer der **sāřīm** des Volkes, eines seiner Oberhäupter. In einer Vision sieht [[Yeḥezqeʾl|YəḥèzqÉʾl]] ihn am Osttor des Tempels, unter fünfundzwanzig Männern (*Ezechiel* 11:1).
 
 Sie haben ein eigenes Bild, um von der Gefahr zu sprechen: „*Sie ist der Topf, und wir sind das Fleisch*“ (*Ezechiel* 11:3). „Sie“, das ist die Stadt. Sie meinen wohl, dass ihre Mauern sie schützen, wie der Topf das Fleisch vor dem Feuer bewahrt. **YHWH** kehrt das Bild um: Das Fleisch sind die Toten, mit denen sie die Straßen gefüllt haben, und sie selbst werden hinausgezerrt werden (*Ezechiel* 11:7).
 
@@ -26,7 +26,7 @@ Das Haus: [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř]], der Vater.
 
 Eine weitere Person trägt ihn.
 
-- [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh, Sohn von Yiřməyāhū, dem Řékhāvī]]
+- [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh, Sohn von YiřməYāhū, dem Řékhāvī]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · יַאֲזַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2970 gehört ihnen allen.
+
+Nature : personne

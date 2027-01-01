@@ -1,4 +1,4 @@
-# ʿĂsāyāh, der Älteste der Shīlōnī
+# ʿĂsāYāh, der Älteste der Shīlōnī
 
 ## Aussprache
 
@@ -10,22 +10,22 @@
 
 ## Der **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה). Der Name bedeutet „Yāh hat gemacht“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה). Der Name bedeutet „Yāh hat gemacht“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Wer sind die Shīlōnī?
 
-Unter den Bewohnern von [[Yerushalayim|Yəřūshālayim]], nach der Rückkehr aus [[Bavel|Bāvèl]], findet man „*von den [[Shiloh|Shīlōnī]] ʿĂsāyāh, den Erstgeborenen, und seine Söhne*“ (*1. Chronik* 9:5).
+Unter den Bewohnern von [[Yerushalayim|Yəřūshālayim]], nach der Rückkehr aus [[Bavel|Bāvèl]], findet man „*von den [[Shiloh|Shīlōnī]] ʿĂsāYāh, den Erstgeborenen, und seine Söhne*“ (*1. Chronik* 9:5).
 
-Gewöhnlich ist ein [[Shiloh|Shīlōnī]] ein Mann aus der Stadt [[Shiloh]]. Aber die Namen, die um diesen herum stehen, sind die von Familien aus [[Yehudah|Yəhūdāh]]. Es handelt sich also vielleicht um die Nachkommen von [[Shelah|Shélāh]], einem Sohn von [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Im Hebräischen ähneln sich die beiden Wörter. *Nehemia* 11:5 nennt an derselben Stelle einen gewissen [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], vielleicht denselben Mann.
+Gewöhnlich ist ein [[Shiloh|Shīlōnī]] ein Mann aus der Stadt [[Shiloh]]. Aber die Namen, die um diesen herum stehen, sind die von Familien aus [[Yehudah|Yəhūdāh]]. Es handelt sich also vielleicht um die Nachkommen von [[Shelah|Shélāh]], einem Sohn von [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Im Hebräischen ähneln sich die beiden Wörter. *Nehemia* 11:5 nennt an derselben Stelle einen gewissen [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]], vielleicht denselben Mann.
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh aus dem Stamm Shimʿōn]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh, Oberhaupt der Söhne von Məřāřī]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh, Sohn von Ḥaggiyyāh]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh, Knecht von Yoʾshiyyāhū]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh aus dem Stamm Shimʿōn]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh, Oberhaupt der Söhne von Məřāřī]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh, Sohn von ḤaggiYYāh]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāYāh, Knecht von YoʾshiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Vier weitere Personen tragen ihn.
 — · עֲשָׂיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6222 gehört ihnen allen.
+
+Nature : personne

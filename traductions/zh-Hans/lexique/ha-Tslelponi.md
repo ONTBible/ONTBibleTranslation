@@ -13,7 +13,7 @@
 
 ## 没有被忘记的姐妹
 
-这一节提到三个兄弟，和 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 [[ʿEtam|ʿÉtām]]（蔼塔¯姆）城有关：[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（易兹叻爱′勒）、[[Yishmaʾ|Yishmāʾ]]（易什玛¯′）和 [[Yidbash|Yidbāsh]]（易德巴¯什）。接着又加上一句：“*他们姐妹的 **shém**（谢姆）是 ha-Tslèlpōnī*（哈-茨列勒波¯尼¯）”（*历代志上* 4:3）。
+这一节提到三个兄弟，和 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 [[ʿEtam|ʿÉtām]]（蔼塔¯姆）城有关：[[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]]（易兹叻爱′勒）、[[Yishmaʾ|Yishmāʾ]]（易什玛¯′）和 [[Yidbash|Yidbāsh]]（易德巴¯什）。接着又加上一句：“*他们姐妹的 **shém**（谢姆）是 ha-Tslèlpōnī*（哈-茨列勒波¯尼¯）”（*历代志上* 4:3）。
 
 在这类名单里，女人很少。写到她们，通常因为是谁的母亲，或者是谁的妻子。写到她，却没有丈夫，也没有孩子。文本没有说为什么。
 
@@ -21,7 +21,7 @@
 
 家人：父亲 [[Ḥur-de-Yehudah|Ḥūř]]（户¯尔）。
 
-兄弟：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（乌¯哩¯）、[[Shoval-fils-de-Ḥur|Shōvāl]]（硕¯瓦¯勒）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（萨勒玛¯′）、[[Ḥaref|Ḥāřéf]]（海¯嘞夫）、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（易兹叻爱′勒）、[[Yishmaʾ|Yishmāʾ]]（易什玛¯′）、[[Yidbash|Yidbāsh]]（易德巴¯什）、[[Penuʾel-pere-de-Gedor|Pənūʾél]]（珀努¯埃勒）和 [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（蔼择尔）。
+兄弟：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（乌¯哩¯）、[[Shoval-fils-de-Ḥur|Shōvāl]]（硕¯瓦¯勒）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（萨勒玛¯′）、[[Ḥaref|Ḥāřéf]]（海¯嘞夫）、[[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]]（易兹叻爱′勒）、[[Yishmaʾ|Yishmāʾ]]（易什玛¯′）、[[Yidbash|Yidbāsh]]（易德巴¯什）、[[Penuʾel-pere-de-Gedor|PənūʾÉl]]（珀努¯埃勒）和 [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（蔼择尔）。
 
 ## 我们从哪里知道
 
@@ -31,3 +31,5 @@
 ## Source
 
 6753 · הַצְלֶלְפּוֹנִי
+
+Nature : personne

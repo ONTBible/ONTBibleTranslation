@@ -11,13 +11,13 @@
 
 „Bin ich Prophet?“, sagst du, wenn jemand wissen will, was morgen kommt. Beim Propheten denken wir an die Zukunft. Ein **nāvīʾ** schaut zuerst auf heute.
 
-Blättere durch die Bücher der **nəvīʾīm**, und du findest auf jeder Seite das, ==was gerade ist==. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] sieht Händler, die ihre Waagen fälschen (Amos 8:5). [[Yirmeyahu|Yiřməyāhū]] sieht einen König, der seinen Palast bauen lässt und die Arbeit nicht bezahlt (Jeremia 22:13). [[Yeshaʿyahu|Yəshaʿyāhū]] sieht die ausgeplünderte Witwe, während der Gottesdienst fehlerlos weiterläuft (Jesaja 1:13-17 und 10:2).
+Blättere durch die Bücher der **nəvīʾīm**, und du findest auf jeder Seite das, ==was gerade ist==. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] sieht Händler, die ihre Waagen fälschen (Amos 8:5). [[Yirmeyahu|YiřməYāhū]] sieht einen König, der seinen Palast bauen lässt und die Arbeit nicht bezahlt (Jeremia 22:13). [[Yeshaʿyahu|YəshaʿYāhū]] sieht die ausgeplünderte Witwe, während der Gottesdienst fehlerlos weiterläuft (Jesaja 1:13-17 und 10:2).
 
 Dann sprechen sie den **mishpāt** über das, was sie sehen: Sie sagen, wo die **bəřīth** gehalten wird und wo man sie verrät.
 
 ## Und die Zukunft?
 
-Von ihr reden sie auch, sogar oft. Aber sie kommt ==als Folge==. **YHWH** erklärt es [[Yirmeyahu|Yiřməyāhū]]: Hat er einem **gōy** angekündigt, ihn zu zerstören, und dieser **gōy** kehrt von seinem Bösen um, dann rückt auch er von dem ab, was er gesagt hatte (Jeremia 18:7-8). Genau das geschieht in [[Ninweh|Nīnəwéh]] (Jona 3:10).
+Von ihr reden sie auch, sogar oft. Aber sie kommt ==als Folge==. **YHWH** erklärt es [[Yirmeyahu|YiřməYāhū]]: Hat er einem **gōy** angekündigt, ihn zu zerstören, und dieser **gōy** kehrt von seinem Bösen um, dann rückt auch er von dem ab, was er gesagt hatte (Jeremia 18:7-8). Genau das geschieht in [[Ninweh|Nīnəwéh]] (Jona 3:10).
 
 Der **nāvīʾ** (*nāvīʾ* / נָבִיא) sagt also, wohin der Weg führt, auf dem ihr gerade geht. Er sagt es, ==damit ihr einen anderen nehmt==.
 
@@ -53,7 +53,7 @@ Auch deshalb heißt in der ONT das Buch, das du als „Apostelgeschichte“ find
 
 ## Woher wir das wissen
 
-- ==Der hebräische Text== des Codex Leningradensis, um 1008. Das Wort steht dort 316-mal, davon 95-mal bei Yiřməyāhū; *nəvīʾāh* 6-mal.
+- ==Der hebräische Text== des Codex Leningradensis, um 1008. Das Wort steht dort 316-mal, davon 95-mal bei YiřməYāhū; *nəvīʾāh* 6-mal.
 - [T. Jonathan Stökl, „נָבִיא/נְבִיאָה“](https://sahd-online.com/words/nabi2/), *Semantics of Ancient Hebrew Database*, 2010, überarbeitet 2024. Er stellt die Debatte zwischen „der, der ruft“ (Fleming) und „der, den man ruft“ (Huehnergard) dar. Er fügt hinzu, dass das Wort nicht in allen Büchern dieselbe Bedeutung behalten hat.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort נָבִיא. Sie übersetzen zuerst mit ==Sprecher==, einer, der für einen anderen spricht.
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), Band N/1, S. 31 und 32, unter den Stichwörtern *nabû*: rufen, in ein Amt berufen, ausrufen. Die Inschrift von Ḥammurapi wird dort zitiert.
@@ -62,7 +62,7 @@ Auch deshalb heißt in der ONT das Buch, das du als „Apostelgeschichte“ find
 
 ## Formes
 
-naviʾ · neviʾim · Neviʾim · nəvīʾīm
+naviʾ
 
 ## Source
 

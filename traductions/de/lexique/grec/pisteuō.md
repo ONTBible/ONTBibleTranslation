@@ -22,7 +22,7 @@ Man sieht es an [[ʾAvraham|ʾAvřāhām]]: **YHWH** verspricht ihm Nachkommen, 
 
 ### Jemandem glauben, auf jemanden hin vertrauen
 
-Das Griechische baut dieses Verb auf mehrere Arten in den Satz ein. Man glaubt einem Menschen: Man hält für wahr, was er sagt. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] wird stumm, „*weil du meinen Worten nicht* episteusas“, sagt ihm der **malʾākh** (*Lukas* 1:20).
+Das Griechische baut dieses Verb auf mehrere Arten in den Satz ein. Man glaubt einem Menschen: Man hält für wahr, was er sagt. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] wird stumm, „*weil du meinen Worten nicht* episteusas“, sagt ihm der **malʾākh** (*Lukas* 1:20).
 
 Man vertraut auch „auf jemanden hin“, mit dem kleinen Wort *eis*. Diese Wendung liest man unter anderem bei [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], bei dem 98 der 241 Stellen des Verbs stehen: „*Viele* episteusan *auf ihn hin*“ (*Johannes* 8:30).
 

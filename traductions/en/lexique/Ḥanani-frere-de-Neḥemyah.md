@@ -1,4 +1,4 @@
-# Ḥănānī, brother of Nəḥèmyāh
+# Ḥănānī, brother of NəḥèmYāh
 
 ## Pronunciation
 
@@ -12,17 +12,17 @@
 
 ## The news that brings tears
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is in [[Shushan|Shūshan]], far from [[Yerushalayim|Yəřūshālayim]]. Ḥănānī, “*one of my brothers*”, arrives from [[Yehudah|Yəhūdāh]] with a few men (*Nehemiah* 1:2). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] asks them for news. It is bad: the wall is breached, the gates have burned. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] sits down and weeps. ==A few months later, he asks the **mèlèkh**, the king, for permission to go and rebuild the city== (*Nehemiah* 2:5).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] is in [[Shushan|Shūshan]], far from [[Yerushalayim|Yəřūshālayim]]. Ḥănānī, “*one of my brothers*”, arrives from [[Yehudah|Yəhūdāh]] with a few men (*Nehemiah* 1:2). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] asks them for news. It is bad: the wall is breached, the gates have burned. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] sits down and weeps. ==A few months later, he asks the **mèlèkh**, the king, for permission to go and rebuild the city== (*Nehemiah* 2:5).
 
 ## Guardian of Yəřūshālayim
 
-The wall is rebuilt. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] entrusts the guarding of the city to two men: Ḥănānī, “*my brother*”, and [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh]], the **sař** of the fortress, its commander (*Nehemiah* 7:2). The gates will open only when the sun is hot (*Nehemiah* 7:3). In Hebrew, “brother” can also refer to a more distant relative. Here, the word comes back twice, and nothing requires us to understand it otherwise.
+The wall is rebuilt. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] entrusts the guarding of the city to two men: Ḥănānī, “*my brother*”, and [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh]], the **sař** of the fortress, its commander (*Nehemiah* 7:2). The gates will open only when the sun is hot (*Nehemiah* 7:3). In Hebrew, “brother” can also refer to a more distant relative. Here, the word comes back twice, and nothing requires us to understand it otherwise.
 
 ## See also
 
-House: [[Ḥakhalyah|Ḥăkhalyāh]], the father.
+House: [[Ḥakhalyah|ḤăkhalYāh]], the father.
 
-Brother: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]].
+Brother: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]].
 
 ## The same name
 
@@ -45,3 +45,5 @@ Four other people bear it.
 — · חֲנָנִי
 
 Several people bear this name; the number 2607 belongs to all of them.
+
+Nature : personne

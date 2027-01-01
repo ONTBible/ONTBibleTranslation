@@ -35,3 +35,5 @@
 ## Source
 
 8583 · תֹּעִי
+
+Nature : personne

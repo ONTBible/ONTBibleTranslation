@@ -43,3 +43,5 @@ Otra persona lo lleva.
 — · דְּדָן
 
 Varias personas llevan este nombre; el número 1719 es el de todas ellas.
+
+Nature : personne · peuple

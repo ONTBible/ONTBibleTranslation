@@ -1,4 +1,4 @@
-# Pədāyāh, hijo de Qōlāyāh
+# PədāYāh, hijo de QōlāYāh
 
 ## Pronunciación
 
@@ -9,15 +9,15 @@
 
 ## El **Shém**
 
-(*Pədāyāh* / פְּדָיָה) significa «**YHWH** ha rescatado», como se paga para dejar libre a alguien.
+(*PədāYāh* / פְּדָיָה) significa «**YHWH** ha rescatado», como se paga para dejar libre a alguien.
 
 ## Una familia de Binyāmin
 
-Pədāyāh es el tercer antepasado de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]] (*Nehemías* 11:7). Su tribu, [[Binyamin|Binyāmin]], vive muy cerca de [[Yerushalayim|Yəřūshālayim]], por el lado del septentrión. Después de la vuelta de [[Bavel|Bāvèl]], una parte de su gente se queda en los pueblos, en [[Gevaʿ|Gèvaʿ]], en [[Bet-ʾEl|Béth ʾÉl]], en [[ʿAnatot|ʿĂnāthōth]] (*Nehemías* 11:31-32). Otros vienen a habitar la ciudad, como [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]. El texto no dice dónde había vivido Pədāyāh.
+PədāYāh es el tercer antepasado de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]] (*Nehemías* 11:7). Su tribu, [[Binyamin|Binyāmin]], vive muy cerca de [[Yerushalayim|Yəřūshālayim]], por el lado del septentrión. Después de la vuelta de [[Bavel|Bāvèl]], una parte de su gente se queda en los pueblos, en [[Gevaʿ|Gèvaʿ]], en [[Bet-ʾEl|Béth ʾÉl]], en [[ʿAnatot|ʿĂnāthōth]] (*Nehemías* 11:31-32). Otros vienen a habitar la ciudad, como [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]. El texto no dice dónde había vivido PədāYāh.
 
 ## Ver también
 
-Su casa: [[Qolayah-fils-de-Maʿaseyah|Qōlāyāh]], su padre.
+Su casa: [[Qolayah-fils-de-Maʿaseyah|QōlāYāh]], su padre.
 
 Su hijo: [[Yoʿed|Yōʿéd]].
 
@@ -25,11 +25,11 @@ Su hijo: [[Yoʿed|Yōʿéd]].
 
 Otras cinco personas lo llevan.
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh, Léwī guardián de los almacenes]]
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh, de pie a la izquierda de ʿÈzřāʾ]]
-- [[Pedayah-fils-de-Parʿosh|Pədāyāh, hijo de Pařʿosh]]
-- [[Pedayah-pere-de-Zevudah|Pədāyāh, padre de Zəvūdāh]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh, padre de Zəřubbāvèl]]
+- [[Pedayah-Lewi-gardien-des-reserves|PədāYāh, Léwī guardián de los almacenes]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh, de pie a la izquierda de ʿÈzřāʾ]]
+- [[Pedayah-fils-de-Parʿosh|PədāYāh, hijo de Pařʿosh]]
+- [[Pedayah-pere-de-Zevudah|PədāYāh, padre de Zəvūdāh]]
+- [[Pedayah-pere-de-Zerubbavel|PədāYāh, padre de Zəřubbāvèl]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras cinco personas lo llevan.
 — · פְּדָיָה
 
 Varias personas llevan este nombre; el número 6305 es el de todas ellas.
+
+Nature : personne

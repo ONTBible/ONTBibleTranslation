@@ -1,4 +1,4 @@
-# ʿAvdəʾél
+# ʿAvdəʾÉl
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*ʿAvdəʾél* / עַבְדְּאֵל) bedeutet „Knecht von **ʾÉl**“.
+(*ʿAvdəʾÉl* / עַבְדְּאֵל) bedeutet „Knecht von **ʾÉl**“.
 
 ## Der Vater eines Mannes, der jemanden verhaften soll
 
-Der **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] hat gerade die Schriftrolle von [[Yirmeyahu|Yiřməyāhū]] verbrannt. Jetzt will er die haben, die sie geschrieben haben. Er gibt drei Männern den Befehl, und der dritte ist [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]], „*Sohn von ʿAvdəʾél*“ (*Jeremia* 36:26).
+Der **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] hat gerade die Schriftrolle von [[Yirmeyahu|YiřməYāhū]] verbrannt. Jetzt will er die haben, die sie geschrieben haben. Er gibt drei Männern den Befehl, und der dritte ist [[Shelemyahu-fils-de-ʿAvdeʾel|ShèlèmYāhū]], „*Sohn von ʿAvdəʾÉl*“ (*Jeremia* 36:26).
 
-ʿAvdəʾél wird nur dort genannt. Kein anderer Mann trägt diesen Namen in den hebräischen Büchern.
+ʿAvdəʾÉl wird nur dort genannt. Kein anderer Mann trägt diesen Namen in den hebräischen Büchern.
 
 ## Siehe auch
 
-Der Sohn: [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]].
+Der Sohn: [[Shelemyahu-fils-de-ʿAvdeʾel|ShèlèmYāhū]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Der Sohn: [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]].
 ## Source
 
 5655 · עַבְדְּאֵל
+
+Nature : personne

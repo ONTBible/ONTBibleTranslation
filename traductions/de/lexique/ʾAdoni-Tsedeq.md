@@ -14,7 +14,7 @@
 
 ## Die Angst in Yəřūshālayim
 
-ʾĂdonī-Tsèdèq ist der **mèlèkh**, der König, von [[Yerushalayim|Yəřūshālayim]]. Er erfährt, dass [[Yeriḥo|Yəřīḥō]] und [[ʿAi|ʿAy]] gefallen sind. Schlimmer noch: [[Givʿon|Givʿōn]], eine große Stadt von Kriegern, hat gerade mit [[Yisraʾel|Yisřāʾél]] Frieden geschlossen (*Josua* 10:1-2).
+ʾĂdonī-Tsèdèq ist der **mèlèkh**, der König, von [[Yerushalayim|Yəřūshālayim]]. Er erfährt, dass [[Yeriḥo|Yəřīḥō]] und [[ʿAi|ʿAy]] gefallen sind. Schlimmer noch: [[Givʿon|Givʿōn]], eine große Stadt von Kriegern, hat gerade mit [[Yisraʾel|YisřāʾÉl]] Frieden geschlossen (*Josua* 10:1-2).
 
 Er ruft vier andere Könige: „*Zieht herauf zu mir und helft mir, schlagen wir [[Givʿon|Givʿōn]]*“ (*Josua* 10:4).
 
@@ -33,3 +33,5 @@ Die fünf Könige verstecken sich in einer Höhle, in [[Maqqedah|Maqqédāh]]. M
 ## Source
 
 139 · אֲדֹנִי־צֶדֶק
+
+Nature : personne

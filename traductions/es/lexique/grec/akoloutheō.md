@@ -25,7 +25,7 @@ De 89 usos, 78 están en los cuatro relatos de la vida de [[Yeshuaʿ-de-Natsrat|
 
 La Septuaginta emplea poco este verbo: solo seis usos comparados, y cinco de ellos traducen (*hālakh* / הָלַךְ | *akoloutheō* / ἀκολουθέω), «caminar». El hebreo no necesita un verbo aparte. Dice «caminar detrás».
 
-Uno de esos cinco usos se parece mucho a la escena de las redes. [[ʾElishaʿ|ʾĔlīshāʿ]] está arando. [[ʾEliyyahu|ʾÉliyyāhū]] le echa encima su manto. Él abandona los bueyes, pide despedirse con un beso de su padre y de su madre, «*y caminaré detrás de ti*» (*1 Reyes* 19:20).
+Uno de esos cinco usos se parece mucho a la escena de las redes. [[ʾElishaʿ|ʾĔlīshāʿ]] está arando. [[ʾEliyyahu|ʾÉliYYāhū]] le echa encima su manto. Él abandona los bueyes, pide despedirse con un beso de su padre y de su madre, «*y caminaré detrás de ti*» (*1 Reyes* 19:20).
 
 ### Lo que sigue sin piernas
 

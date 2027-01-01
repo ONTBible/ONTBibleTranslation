@@ -23,7 +23,7 @@ With *pote*, “when”, it makes a question, “until when”: “heōs *when w
 
 ### The little Hebrew word underneath
 
-In the Septuagint, the Greek translation of the Hebrew Bible, the tie is very firm: 1,006 of the 1,087 uses compared have (*ʿad* / עַד | *heōs* / ἕως), “up to”. It too serves for place and for time. [[Shemuʾel|Shəmūʾél]] sets up a stone and says: “ʿad *here,* **YHWH** *has come to our help*” (*1 Samuel* 7:12). You can hear it as the place or as the moment.
+In the Septuagint, the Greek translation of the Hebrew Bible, the tie is very firm: 1,006 of the 1,087 uses compared have (*ʿad* / עַד | *heōs* / ἕως), “up to”. It too serves for place and for time. [[Shemuʾel|ShəmūʾÉl]] sets up a stone and says: “ʿad *here,* **YHWH** *has come to our help*” (*1 Samuel* 7:12). You can hear it as the place or as the moment.
 
 ### A measure
 

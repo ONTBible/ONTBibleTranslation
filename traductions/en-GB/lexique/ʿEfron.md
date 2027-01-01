@@ -30,7 +30,7 @@ The story then describes what changes hands, with the precision of a deed of sal
 
 ## His name stays attached to the field
 
-ʿÈfřōn does not appear again, but people go on saying “*the field of ʿÈfřōn*”. [[Yitsḥaq|Yitsḥāq]] and [[Yishmaʿeʾl|Yishmāʿéʾl]] bury their father [[ʾAvraham|ʾAvřāhām]] there (*Genesis* 25:9).
+ʿÈfřōn does not appear again, but people go on saying “*the field of ʿÈfřōn*”. [[Yitsḥaq|Yitsḥāq]] and [[Yishmaʿeʾl|YishmāʿÉʾl]] bury their father [[ʾAvraham|ʾAvřāhām]] there (*Genesis* 25:9).
 
 Much later, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] is about to die in [[Mitsrayim|Mitsřayim]]. He asks his sons to carry him “*into the cave that is in the field of ʿÈfřōn the [[Ḥitti|Ḥittī]]*” (*Genesis* 49:29). He lists those who rest there: [[ʾAvraham|ʾAvřāhām]] and [[Sarah|Sāřāh]], [[Yitsḥaq|Yitsḥāq]] and [[Rivqah|Řivqāh]], and [[Leʾah|Léʾāh]]. His sons make the journey and lay him there in his turn (*Genesis* 50:13).
 
@@ -49,3 +49,5 @@ House: [[Tsoḥar|Tsoḥař]], the father.
 — · עֶפְרוֹן
 
 The number 6085 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

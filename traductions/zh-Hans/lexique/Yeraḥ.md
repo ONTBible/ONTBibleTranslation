@@ -35,3 +35,5 @@ Yèřaḥ（业喇合）是 [[Yoqtān]]（约刻塔¯恩）的第四个儿子（
 ## Source
 
 3392 · יֶרַח
+
+Nature : personne · peuple

@@ -14,7 +14,7 @@
 
 ## Ein Name oder ein Verb?
 
-[[ʾAgur|ʾĀgūř]], ein Weiser, von dem man nur die Seite kennt, die er hinterlassen hat, wendet sich an zwei Personen. Zuerst an [[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾél]], den er zweimal ruft. Dann an ʾUkhāl, ein einziges Mal, zuletzt (*Sprichwörter* 30:1). Vielleicht sind es seine Schüler.
+[[ʾAgur|ʾĀgūř]], ein Weiser, von dem man nur die Seite kennt, die er hinterlassen hat, wendet sich an zwei Personen. Zuerst an [[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾÉl]], den er zweimal ruft. Dann an ʾUkhāl, ein einziges Mal, zuletzt (*Sprichwörter* 30:1). Vielleicht sind es seine Schüler.
 
 Das alte Hebräisch wurde ohne Vokale geschrieben. Mit anderen Vokalen ergeben die Buchstaben von ʾUkhāl ein Verb: „und ich bin am Ende“. Der Satz würde dann niemanden nennen. Beide Lesarten gibt es, und nichts anderes in der Bibel erlaubt eine Wahl.
 
@@ -27,3 +27,5 @@ Das alte Hebräisch wurde ohne Vokale geschrieben. Mit anderen Vokalen ergeben d
 ## Source
 
 401 · אֻכָל
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Ḥilqiyyāh, steht rechts von ʿÈzřāʾ
+# ḤilqiYYāh, steht rechts von ʿÈzřāʾ
 
 ## Aussprache
 
@@ -11,20 +11,20 @@
 
 ## Der **Shém**
 
-(*Ḥilqiyyāh* / חִלְקִיָּה) bedeutet „mein Anteil ist **YHWH**“. Der Anteil ist das, was bei einer Verteilung jedem zufällt. Yāh, am Ende, ist eine Kurzform von **YHWH**.
+(*ḤilqiYYāh* / חִלְקִיָּה) bedeutet „mein Anteil ist **YHWH**“. Der Anteil ist das, was bei einer Verteilung jedem zufällt. Yāh, am Ende, ist eine Kurzform von **YHWH**.
 
 ## „ʾĀmén, ʾāmén“
 
-Ḥilqiyyāh ist der fünfte der sechs Männer, die rechts von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] stehen (*Nehemia* 8:4). Bevor er liest, segnet [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] **YHWH**. Das ganze Volk hebt die Hände und antwortet zweimal „*ʾāmén*“: Das ist sicher, das ist wahr. Dann verneigt sich jeder, das Gesicht zur Erde (*Nehemia* 8:6).
+ḤilqiYYāh ist der fünfte der sechs Männer, die rechts von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] stehen (*Nehemia* 8:4). Bevor er liest, segnet [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] **YHWH**. Das ganze Volk hebt die Hände und antwortet zweimal „*ʾāmén*“: Das ist sicher, das ist wahr. Dann verneigt sich jeder, das Gesicht zur Erde (*Nehemia* 8:6).
 
-Ein anderer [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] ist Oberhaupt von **kohănīm** zur Zeit der ersten Rückkehr. Nichts sagt, aus welcher Familie dieser hier ist.
+Ein anderer [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh]] ist Oberhaupt von **kohănīm** zur Zeit der ersten Rückkehr. Nichts sagt, aus welcher Familie dieser hier ist.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh, Sohn von ʾAmtsī]]
-- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh, mit Zəřubbāvèl zurückgekehrt]]
+- [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh, Sohn von ʾAmtsī]]
+- [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh, mit Zəřubbāvèl zurückgekehrt]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · חִלְקִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2518 gehört ihnen allen.
+
+Nature : personne

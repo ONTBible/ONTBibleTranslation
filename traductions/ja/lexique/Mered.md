@@ -13,7 +13,7 @@
 
 ## Pařʿoh（パㇽʿオ）の婿
 
-Mèřèd（メレㇳ゙）は[[ʿEzrah|ʿÈzřāh]]（ʿエㇲ゙ラー）の息子です。妻が二人います。一人は「[[Yehudiyyah|Yəhudiyyāh]]（イェ˘フディッヤー）」、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の女と呼ばれます。もう一人は[[Bityah|Bithyāh]]（ビㇲ゚ヤー）、「*Mèřèd（メレㇳ゙）がめとった、[[Parʿoh-pere-de-Bityah|Pařʿoh]]（パㇽʿオ）の娘*」です（*歴代誌上* 4:18）。[[Parʿoh|Pařʿoh]]（パㇽʿオ）とは、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の王の称号です。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の男が、どうしてその娘と結婚したのでしょうか。それを語る物語はありません。
+Mèřèd（メレㇳ゙）は[[ʿEzrah|ʿÈzřāh]]（ʿエㇲ゙ラー）の息子です。妻が二人います。一人は「[[Yehudiyyah|Yəhudiyyāh]]（イェ˘フディッヤー）」、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の女と呼ばれます。もう一人は[[Bityah|BithYāh]]（ビㇲ゚ヤー）、「*Mèřèd（メレㇳ゙）がめとった、[[Parʿoh-pere-de-Bityah|Pařʿoh]]（パㇽʿオ）の娘*」です（*歴代誌上* 4:18）。[[Parʿoh|Pařʿoh]]（パㇽʿオ）とは、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の王の称号です。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の男が、どうしてその娘と結婚したのでしょうか。それを語る物語はありません。
 
 この家からは、いくつもの町が出ます。[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]（エㇱテ˘モァʿ）、[[Gedor-ville-de-Yehudah|Gədōř]]（ゲ˘ドーㇽ）、[[Sokho|Sōkhō]]（ソーッホー）、[[Zanoaḥ|Zānōaḥ]]（ザーノーァʿㇵ）です。息子たちは、その町々の「父」と呼ばれています。
 
@@ -25,9 +25,9 @@ Mèřèd（メレㇳ゙）は[[ʿEzrah|ʿÈzřāh]]（ʿエㇲ゙ラー）の息
 
 兄弟：[[Yeter-fils-de-ʿEzrah|Yèthèř]]（イェセ゚ㇽ）、[[ʿEfer-fils-de-ʿEzrah|ʿÉfèř]]（ʿエーフェㇽ）、[[Yalon|Yālōn]]（ヤーロ゚ーン）。
 
-妻：[[Bityah|Bithyāh]]（ビㇲ゚ヤー）、[[Yehudiyyah|Yəhudiyyāh]]（イェ˘フディッヤー）。
+妻：[[Bityah|BithYāh]]（ビㇲ゚ヤー）、[[Yehudiyyah|Yəhudiyyāh]]（イェ˘フディッヤー）。
 
-子ども：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（ミㇽヤーㇺ）、[[Shammay-fils-de-Mered|Shammay]]（シャㇺマィ）、[[Yishbaḥ]]（イィㇱバʿㇵ）、[[Yered-pere-de-Gedor|Yèřèd]]（イェレㇳ゙）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yequtiʾel|Yəqūthīʾél]]（イェ˘ʿクース゚ィーエーㇽ゚）。
+子ども：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（ミㇽヤーㇺ）、[[Shammay-fils-de-Mered|Shammay]]（シャㇺマィ）、[[Yishbaḥ]]（イィㇱバʿㇵ）、[[Yered-pere-de-Gedor|Yèřèd]]（イェレㇳ゙）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yequtiʾel|YəqūthīʾÉl]]（イェ˘ʿクース゚ィーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -38,3 +38,5 @@ Mèřèd（メレㇳ゙）は[[ʿEzrah|ʿÈzřāh]]（ʿエㇲ゙ラー）の息
 ## Source
 
 4778 · מֶרֶד
+
+Nature : personne

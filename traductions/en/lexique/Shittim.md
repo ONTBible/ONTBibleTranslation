@@ -14,7 +14,7 @@
 
 ## The last camp
 
-It is the last stage of the desert. [[Yisraʾel|Yisřāʾél]] is camping in the plains of [[Moʾav|Mōʾāv]], east of the [[Yarden|Yařdén]]. On the other side of the river is [[Yeriḥo|Yəřīḥō]].
+It is the last stage of the desert. [[Yisraʾel|YisřāʾÉl]] is camping in the plains of [[Moʾav|Mōʾāv]], east of the [[Yarden|Yařdén]]. On the other side of the river is [[Yeriḥo|Yəřīḥō]].
 
 ## The disaster
 
@@ -30,7 +30,7 @@ The **nāvīʾ** [[Mikhah|Mīkhāh]] remembers it: “*from Shittīm to* [[Gilga
 
 ## The valley of the acacias
 
-[[Yoʾel|Yōʾél]] announces a spring that comes out of the house of **YHWH** and waters “*the valley of Shittīm*” (*Joel* 4:18 (3:18)). The water starts from [[Yerushalayim|Yəřūshālayim]]: so this would be another valley, west of the [[Yarden|Yařdén]]. The text does not say more.
+[[Yoʾel|YōʾÉl]] announces a spring that comes out of the house of **YHWH** and waters “*the valley of Shittīm*” (*Joel* 4:18 (3:18)). The water starts from [[Yerushalayim|Yəřūshālayim]]: so this would be another valley, west of the [[Yarden|Yařdén]]. The text does not say more.
 
 ## See also
 
@@ -45,3 +45,5 @@ Those who die there: [[Zimri-fils-de-Saluʾ|Zimřī]], [[Kozbi|Kozbī]]. The one
 ## Source
 
 7851 · שִׁטִּים
+
+Nature : lieu

@@ -19,7 +19,7 @@ Puwwāh（浦邬娃¯°）是 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易�
 
 ## 总在一起出现的两个名字
 
-在所有的名单里，Puwwāh（浦邬娃¯°）都紧跟在他兄弟 [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（托¯拉¯鄂）后面。而过了很久以后，同一个支派里有一个人解救了 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒），带领它二十三年。他叫“[[Puʾah-fils-de-Dodo|Pūʾāh]]（浦¯阿¯°）*的儿子 [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*（托¯拉¯鄂）”（*士师记* 10:1-2）。
+在所有的名单里，Puwwāh（浦邬娃¯°）都紧跟在他兄弟 [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（托¯拉¯鄂）后面。而过了很久以后，同一个支派里有一个人解救了 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒），带领它二十三年。他叫“[[Puʾah-fils-de-Dodo|Pūʾāh]]（浦¯阿¯°）*的儿子 [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*（托¯拉¯鄂）”（*士师记* 10:1-2）。
 
 两个兄弟的名字，变成了一个父亲和一个儿子的名字。可见 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔）支派一直在用这些名字给孩子起名。这一家是不是我们这位 Puwwāh（浦邬娃¯°）的后代，*士师记*没有说。
 
@@ -41,3 +41,5 @@ Puwwāh（浦邬娃¯°）是 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易�
 — · פֻּוָּה
 
 叫这个名字的不止一个人；编号 6312 是他们共用的。
+
+Nature : personne

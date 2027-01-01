@@ -14,9 +14,9 @@
 
 ## Der König von Shoməřōn
 
-Er ist König von [[Yisřāʾél]], zu der Zeit, als das Königreich im Norden zerfällt. Mənaḥém, Sohn von [[Gadi|Gādī]], zieht von [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] herauf, erschlägt in [[Shomron|Shoməřōn]] [[Shallum-fils-de-Yavesh|Shallum]], der nur einen Monat geherrscht hat, und nimmt seinen Platz ein (*2. Könige* 15:14). Eine Stadt, [[Tifsaḥ]], öffnet ihm ihre Tore nicht: Er schlägt sie ==und schlitzt ihren schwangeren Frauen den Bauch auf== (15:16). Er herrscht zehn Jahre und tut den **řaʿ**; der Text sagt, dass er nicht von den Verfehlungen von [[Yarovʿam|Yāřovʿām]] abweicht, ==alle seine Tage== (15:18).
+Er ist König von [[YisřāʾÉl]], zu der Zeit, als das Königreich im Norden zerfällt. Mənaḥém, Sohn von [[Gadi|Gādī]], zieht von [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] herauf, erschlägt in [[Shomron|Shoməřōn]] [[Shallum-fils-de-Yavesh|Shallum]], der nur einen Monat geherrscht hat, und nimmt seinen Platz ein (*2. Könige* 15:14). Eine Stadt, [[Tifsaḥ]], öffnet ihm ihre Tore nicht: Er schlägt sie ==und schlitzt ihren schwangeren Frauen den Bauch auf== (15:16). Er herrscht zehn Jahre und tut den **řaʿ**; der Text sagt, dass er nicht von den Verfehlungen von [[Yarovʿam|Yāřovʿām]] abweicht, ==alle seine Tage== (15:18).
 
-[[Tiglat-Pilʾeser|Pūl]], König von [[ʾAssur|ʾAshshūř]], dringt in das Land ein. Mənaḥém gibt ihm tausend Talente Silber, ==damit dessen Hand ihm hilft, die **mamlākhāh** zu halten==, und er erhebt sie von den Wohlhabenden von [[Yisraʾel|Yisřāʾél]], fünfzig Schekel pro Kopf (15:19-20). [[Tiglat-Pilʾeser|Pūl]] ist der andere Name von Tiglat-Pileser III., der von 745 bis 727 herrscht. Auch seine Annalen nennen ==*Menihimmu* von *Samerina*== unter den Königen, die Tribut zahlen. Man weiß nicht, ob es dieselbe Zahlung ist.
+[[Tiglat-Pilʾeser|Pūl]], König von [[ʾAssur|ʾAshshūř]], dringt in das Land ein. Mənaḥém gibt ihm tausend Talente Silber, ==damit dessen Hand ihm hilft, die **mamlākhāh** zu halten==, und er erhebt sie von den Wohlhabenden von [[Yisraʾel|YisřāʾÉl]], fünfzig Schekel pro Kopf (15:19-20). [[Tiglat-Pilʾeser|Pūl]] ist der andere Name von Tiglat-Pileser III., der von 745 bis 727 herrscht. Auch seine Annalen nennen ==*Menihimmu* von *Samerina*== unter den Königen, die Tribut zahlen. Man weiß nicht, ob es dieselbe Zahlung ist.
 
 Der Name sagt ==der tröstet==. Die Erzählung sagt nichts, was tröstet, und sie kommentiert den Abstand nicht.
 
@@ -45,3 +45,5 @@ Eine weitere Person trägt ihn.
 Mehrere Personen tragen diesen Namen; die Nummer 4505 gehört ihnen allen.
 
 Der hebräische Text nennt so nur diesen König, achtmal, immer in *2. Könige* 15.
+
+Nature : personne

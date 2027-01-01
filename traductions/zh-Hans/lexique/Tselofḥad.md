@@ -44,3 +44,5 @@ Tsəlofḥād（策罗夫海¯德）属于 [[Menashsheh|Mənashshèh]]（默纳�
 ## Source
 
 6765 · צְלׇפְחָד
+
+Nature : personne

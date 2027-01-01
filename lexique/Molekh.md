@@ -22,9 +22,9 @@ La Septante y lit un titre : en *Lévitique* 18:21, elle traduit *arkhōn* (ἄ�
 
 Aucun verset ne décrit le Molèkh. On ne lui donne ni récit, ni statue, ni parole. Le texte décrit ==un geste== : *lə-haʿăvīř* (לְהַעֲבִיר), ==faire passer== un fils ou une fille ==par le feu==, pour le Molèkh.
 
-Le geste a un lieu : le [[Tofet|Tofèth]], dans la vallée de [[Hinnom|Bèn-Hinnom]], au pied de [[Yerushalayim|Yəřūshālayim]]. [[Yoʾshiyyāhū]] le rend impur ==pour que personne n'y fasse plus passer son enfant== (*2 Rois* 23:10).
+Le geste a un lieu : le [[Tofet|Tofèth]], dans la vallée de [[Hinnom|Bèn-Hinnom]], au pied de [[Yerushalayim|Yəřūshālayim]]. [[YoʾshiYYāhū]] le rend impur ==pour que personne n'y fasse plus passer son enfant== (*2 Rois* 23:10).
 
-La *Tōřāh* l'interdit en le liant au **Shém** : donner de sa semence pour la faire passer au Molèkh, c'est ==profaner le **Shém**== de son **ʾĔlohīm** (*Lévitique* 18:21). Et [[Yirmeyahu|Yiřməyāhū]] fait dire à **YHWH** une phrase très dure : ce geste, ==« je ne l'ai pas ordonné, et il n'est pas monté sur mon **lév** »== (*Jérémie* 32:35).
+La *Tōřāh* l'interdit en le liant au **Shém** : donner de sa semence pour la faire passer au Molèkh, c'est ==profaner le **Shém**== de son **ʾĔlohīm** (*Lévitique* 18:21). Et [[Yirmeyahu|YiřməYāhū]] fait dire à **YHWH** une phrase très dure : ce geste, ==« je ne l'ai pas ordonné, et il n'est pas monté sur mon **lév** »== (*Jérémie* 32:35).
 
 En *1 Rois* 11:7, le Molèkh est ==l'horreur des fils d'[[ʿAmmōn]]== — là où les versets voisins nomment [[Milkom]]. Un dieu sous deux noms, ou deux dieux : le texte ne le dit pas.
 
@@ -60,3 +60,5 @@ Les dieux voisins : [[Kemosh|Kəmōsh]], [[Baʿal]].
 
 4432 · מֹלֶךְ
 G3434 · Μολόχ
+
+Nature : dieu

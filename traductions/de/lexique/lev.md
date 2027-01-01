@@ -56,7 +56,7 @@ Das Wort hat eine kurze Form, **lév**, und eine lange, **lévāv** (לֵבָב)
 - Exodus 14:5, „*der* **lévāv** *von [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] drehte sich um*“;
 - Exodus 14:8, „**YHWH** *machte steif den* **lév** *von [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]*“.
 
-Die lange Form steht im *Shəmaʿ*: **YHWH** lieben „*mit deinem ganzen* **lévāv**“ (Deuteronomium 6:5). Und sie steht dort, wo [[Shemuʾel|Shəmūʾél]] einen stattlichen Burschen schon für den künftigen König hält und **YHWH** ablehnt: „*Der Mensch schaut auf die Augen, und* **YHWH** *schaut auf den* **lévāv**“ (1. Samuel 16:7).
+Die lange Form steht im *Shəmaʿ*: **YHWH** lieben „*mit deinem ganzen* **lévāv**“ (Deuteronomium 6:5). Und sie steht dort, wo [[Shemuʾel|ShəmūʾÉl]] einen stattlichen Burschen schon für den künftigen König hält und **YHWH** ablehnt: „*Der Mensch schaut auf die Augen, und* **YHWH** *schaut auf den* **lévāv**“ (1. Samuel 16:7).
 
 ## Zwei Wörter, die nur so aussehen
 

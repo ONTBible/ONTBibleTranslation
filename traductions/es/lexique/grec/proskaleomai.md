@@ -21,7 +21,7 @@ En los relatos, el verbo puede preparar unas palabras o una misión. [[Yeshuaʿ-
 
 Tres pasajes de *Hechos de los Apóstoles* dan este verbo a **ʾĔlohīm** o a su **Řūaḥ**. La **Řūaḥ ha-Qodèsh** pide que aparten a [[Barnabas]] y a [[Shaʾul-de-Tarsos|Shāʾūl]] «*para la obra a la que los* proskeklēmai» (*Hechos de los Apóstoles* 13:2). Más tarde, una visión lleva al grupo a concluir que es llamado a [[Makedonia]] (*Hechos de los Apóstoles* 16:10).
 
-En [[Yerushalayim|Yəřūshālayim]], [[Kefaʾ|Kéfāʾ]] le dice a la multitud que la promesa es también para los que están lejos, «*para cuantos el Señor, nuestro* **ʾĔlohīm**, proskalesētai» (*Hechos de los Apóstoles* 2:39). Acababa de citar a [[Yoʾel|Yōʾél]]. Su cita se detiene antes del final del versículo, que habla de «*los que* **YHWH** *llama*» (*Joel* 3:5 (2:32)). El hebreo tiene ahí *qāřāʾ*, el verbo corriente para llamar; la Septuaginta, la traducción griega de la Biblia hebrea, ya pone *proskaleomai*.
+En [[Yerushalayim|Yəřūshālayim]], [[Kefaʾ|Kéfāʾ]] le dice a la multitud que la promesa es también para los que están lejos, «*para cuantos el Señor, nuestro* **ʾĔlohīm**, proskalesētai» (*Hechos de los Apóstoles* 2:39). Acababa de citar a [[Yoʾel|YōʾÉl]]. Su cita se detiene antes del final del versículo, que habla de «*los que* **YHWH** *llama*» (*Joel* 3:5 (2:32)). El hebreo tiene ahí *qāřāʾ*, el verbo corriente para llamar; la Septuaginta, la traducción griega de la Biblia hebrea, ya pone *proskaleomai*.
 
 ## Cómo lo sabemos
 

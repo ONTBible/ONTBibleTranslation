@@ -21,7 +21,7 @@ Les Grecs le disaient aussi des choses. Une ruelle *tuflē* n'a pas d'issue. Un 
 
 La Septante, la traduction grecque de la Bible hébraïque, met *tuflos* pour (*ʿiwwéř* / עִוֵּר | *tuflos* / τυφλός) dix-neuf fois sur les vingt-trois emplois comparés. La *Tōřāh* le protège : « *devant un* ʿiwwéř *tu ne mettras pas d'obstacle* » (*Lévitique* 19:14). *Deutéronome* 27:18 maudit celui qui l'égare en chemin.
 
-Un verset change en passant d'une langue à l'autre. À [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] trouve dans le rouleau d'[[Yeshaʿyahu|Yəshaʿyāhū]] cette annonce : « *aux* tuflois, *le retour de la vue* » (*Luc* 4:18). L'hébreu parle à cet endroit de ceux qui sont liés, et d'une ouverture (*Ésaïe* 61:1).
+Un verset change en passant d'une langue à l'autre. À [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] trouve dans le rouleau d'[[Yeshaʿyahu|YəshaʿYāhū]] cette annonce : « *aux* tuflois, *le retour de la vue* » (*Luc* 4:18). L'hébreu parle à cet endroit de ceux qui sont liés, et d'une ouverture (*Ésaïe* 61:1).
 
 ### Voir peu à peu
 

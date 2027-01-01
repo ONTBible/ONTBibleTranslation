@@ -37,3 +37,5 @@ One other person bears it.
 — · נֵרְגַּל שַׁרְאֶצֶר
 
 Several people bear this name; the number 5371 belongs to all of them.
+
+Nature : personne

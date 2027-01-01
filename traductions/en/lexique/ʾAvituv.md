@@ -30,3 +30,5 @@ Brothers: [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Tsivyaʾ|Tsivyāʾ]], [[Mesh
 ## Source
 
 36 · אֲבִיטוּב
+
+Nature : personne

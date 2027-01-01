@@ -23,3 +23,5 @@ Er erlässt mit seinen Großen einen Befehl. Niemand soll essen und trinken, wed
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

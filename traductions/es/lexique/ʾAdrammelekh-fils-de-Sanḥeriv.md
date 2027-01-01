@@ -17,7 +17,7 @@
 
 [[Sanḥeriv|Sanḥéřīv]] ha vuelto a [[Ninweh|Nīnəwéh]] después de fracasar ante [[Yerushalayim|Yəřūshālayim]]. Está postrado en la casa de [[Nisrokh|Nisřokh]], su dios. ʾAdřammèlèkh y su hermano [[Sarʾetser|Sařʾètsèř]] «*lo golpearon con la espada*» (*2 Reyes* 19:37).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] lo había anunciado: ese hombre caería por la espada en su propio país (*2 Reyes* 19:7). Los dos hijos escapan al país de [[ʾArarat|ʾĂřāřāt]]. ʾAdřammèlèkh no llega a ser **mèlèkh**: es otro hermano el que reina.
+[[Yeshaʿyahu|YəshaʿYāhū]] lo había anunciado: ese hombre caería por la espada en su propio país (*2 Reyes* 19:7). Los dos hijos escapan al país de [[ʾArarat|ʾĂřāřāt]]. ʾAdřammèlèkh no llega a ser **mèlèkh**: es otro hermano el que reina.
 
 ## Ver también
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · אַדְרַמֶּלֶךְ
 
 Varias personas llevan este nombre; el número 152 es el de todas ellas.
+
+Nature : personne

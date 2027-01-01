@@ -14,11 +14,11 @@ Un cuerpo enfermo, una herida, pero también un destrozo: los griegos emplean (*
 
 ### El altar reparado
 
-La Septuaginta, la traducción griega de la Biblia hebrea, es clara: de 20 usos comparados, 18 tienen (*řāfāʾ* / רָפָא | *iaomai* / ἰάομαι), sanar. El hebreo también lo extiende a las cosas. [[ʾEliyyahu|ʾÉliyyāhū]] «sana» el altar de **YHWH**, que estaba derribado (*1 Reyes* 18:30): ==el mismo verbo vale para un enfermo y para unas piedras==.
+La Septuaginta, la traducción griega de la Biblia hebrea, es clara: de 20 usos comparados, 18 tienen (*řāfāʾ* / רָפָא | *iaomai* / ἰάομαι), sanar. El hebreo también lo extiende a las cosas. [[ʾEliyyahu|ʾÉliYYāhū]] «sana» el altar de **YHWH**, que estaba derribado (*1 Reyes* 18:30): ==el mismo verbo vale para un enfermo y para unas piedras==.
 
 ### Un pueblo, una herida
 
-También se puede sanar a un pueblo entero. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: el **lév** del pueblo se ha engrosado. Ha cerrado los ojos, no vaya a ser que vea, que entienda, que se vuelva, «*y yo los* iasomai» (*Mateo* 13:15).
+También se puede sanar a un pueblo entero. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita a [[Yeshaʿyahu|YəshaʿYāhū]]: el **lév** del pueblo se ha engrosado. Ha cerrado los ojos, no vaya a ser que vea, que entienda, que se vuelva, «*y yo los* iasomai» (*Mateo* 13:15).
 
 Una carta retoma otro versículo del mismo libro, donde el hebreo tiene también *řāfāʾ* (*Isaías* 53:5): «*por su herida ustedes* iathēte», ustedes fueron sanados (*1 Pedro* 2:24).
 

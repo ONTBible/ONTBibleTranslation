@@ -1,4 +1,4 @@
-# ʿAmmīʾél, son of ʿOvéd ʾĔdōm
+# ʿAmmīʾÉl, son of ʿOvéd ʾĔdōm
 
 ## Pronunciation
 
@@ -10,24 +10,24 @@
 
 ## The **Shém**
 
-(*ʿAmmīʾél* / עַמִּיאֵל) means “God is of my kin”.
+(*ʿAmmīʾÉl* / עַמִּיאֵל) means “God is of my kin”.
 
 ## A sixth son
 
-The book counts the sons of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] as you count on your fingers: the eldest, the second, the third… The sixth is ʿAmmīʾél (*1 Chronicles* 26:5). Two others still come after him. All of them will serve at the gates of the house of **YHWH**, on the south side and in front of the storerooms. The Bible speaks of this ʿAmmīʾél only in this verse.
+The book counts the sons of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] as you count on your fingers: the eldest, the second, the third… The sixth is ʿAmmīʾÉl (*1 Chronicles* 26:5). Two others still come after him. All of them will serve at the gates of the house of **YHWH**, on the south side and in front of the storerooms. The Bible speaks of this ʿAmmīʾÉl only in this verse.
 
 ## See also
 
 House: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], the father.
 
-Brothers: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] and [[Peʿulletay|Pəʿulləthay]].
+Brothers: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] and [[Peʿulletay|Pəʿulləthay]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél, son of Gəmallī]]
-- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél, father of Mākhīř]]
+- [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾÉl, son of Gəmallī]]
+- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl, father of Mākhīř]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · עַמִּיאֵל
 
 Several people bear this name; the number 5988 belongs to all of them.
+
+Nature : personne

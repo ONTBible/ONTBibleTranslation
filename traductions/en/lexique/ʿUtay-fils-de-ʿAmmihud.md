@@ -40,3 +40,5 @@ One other person bears it.
 — · עוּתַי
 
 Several people bear this name; the number 5793 belongs to all of them.
+
+Nature : personne

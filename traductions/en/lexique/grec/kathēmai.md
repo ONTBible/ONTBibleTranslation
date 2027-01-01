@@ -10,7 +10,7 @@
 
 ### Being seated
 
-To (*kathēmai* / κάθημαι) is to be sitting. The verb describes a position that lasts, and the place where you sit often says what you are doing. [[Mattityahu|Mattithyāhū]] is “kathēmenon *at the toll booth*” when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] calls him (*Matthew* 9:9). [[Bar-Timai|Bař-Tīmay]], who is blind, “ekathēto *at the side of the road*” and begs (*Mark* 10:46). Money changers are sitting in the Temple (*John* 2:14). In front of the tomb, two women stay there, sitting across from it (*Matthew* 27:61).
+To (*kathēmai* / κάθημαι) is to be sitting. The verb describes a position that lasts, and the place where you sit often says what you are doing. [[Mattityahu|MattithYāhū]] is “kathēmenon *at the toll booth*” when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] calls him (*Matthew* 9:9). [[Bar-Timai|Bař-Tīmay]], who is blind, “ekathēto *at the side of the road*” and begs (*Mark* 10:46). Money changers are sitting in the Temple (*John* 2:14). In front of the tomb, two women stay there, sitting across from it (*Matthew* 27:61).
 
 ### The one who sits in judgment
 
@@ -22,7 +22,7 @@ Revelation alone has 33 of the 91 uses. A throne keeps coming back in it, “*an
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it 103 times out of 110 for (*yāshav* / יָשַׁב | *kathēmai* / κάθημαι). Now *yāshav* means both “to be seated” and “to dwell”. ==To sit down somewhere, for Hebrew, is also to live there.==
 
-Greek already knew this use of the verb, “to reside”, and the New Testament has it too. A day will come “*upon all those who are* kathēmenous *on the face of the whole* **ʾèřèts**” (*Luke* 21:35): these are its inhabitants. In the same way, “*the people* kathēmenos *in the darkness has seen a great light*” (*Matthew* 4:16). In the Hebrew of [[Yeshaʿyahu|Yəshaʿyāhū]], this people is walking in the darkness; it is the next line that has *yāshav* (*Isaiah* 9:1 (9:2)).
+Greek already knew this use of the verb, “to reside”, and the New Testament has it too. A day will come “*upon all those who are* kathēmenous *on the face of the whole* **ʾèřèts**” (*Luke* 21:35): these are its inhabitants. In the same way, “*the people* kathēmenos *in the darkness has seen a great light*” (*Matthew* 4:16). In the Hebrew of [[Yeshaʿyahu|YəshaʿYāhū]], this people is walking in the darkness; it is the next line that has *yāshav* (*Isaiah* 9:1 (9:2)).
 
 ### “Sit at my right hand”
 

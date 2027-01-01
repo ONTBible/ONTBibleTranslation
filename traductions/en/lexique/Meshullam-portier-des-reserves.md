@@ -16,7 +16,7 @@
 
 ## Guarding what has been set aside
 
-Near the gates, there are rooms where supplies are stored. Someone is needed to watch over them. Məshullām is one of the six gatekeepers who stand guard “*over the storerooms of the gates*” (*Nehemiah* 12:25). He is named between [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]] and [[Talmon|Talmōn]]. In another list of gatekeepers, with [[Talmon|Talmōn]] and [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]], we find a certain [[Shallum-fils-de-Qoreʾ|Shallūm]] (*1 Chronicles* 9:17). The two names are alike, and he may be the same man.
+Near the gates, there are rooms where supplies are stored. Someone is needed to watch over them. Məshullām is one of the six gatekeepers who stand guard “*over the storerooms of the gates*” (*Nehemiah* 12:25). He is named between [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh]] and [[Talmon|Talmōn]]. In another list of gatekeepers, with [[Talmon|Talmōn]] and [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]], we find a certain [[Shallum-fils-de-Qoreʾ|Shallūm]] (*1 Chronicles* 9:17). The two names are alike, and he may be the same man.
 
 ## The same name
 
@@ -25,16 +25,16 @@ Near the gates, there are rooms where supplies are stored. Someone is needed to 
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām of the family of ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām of the family of Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām of the family of Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, standing to the left of ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, sent to ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, son of ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, son of ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, son of Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, son of Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, son of Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, son of BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, son of BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, son of HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, son of Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, son of Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, son of ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, son of Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, son of Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, grandfather of Shāfān]]
@@ -54,3 +54,5 @@ Near the gates, there are rooms where supplies are stored. Someone is needed to 
 — · מְשֻׁלָּם
 
 Several people bear this name; the number 4918 belongs to all of them.
+
+Nature : personne

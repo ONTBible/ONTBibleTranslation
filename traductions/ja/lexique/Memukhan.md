@@ -36,3 +36,5 @@
 ## Source
 
 4462 · מְמוּכָן
+
+Nature : personne

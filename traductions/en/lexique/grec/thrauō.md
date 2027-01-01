@@ -11,7 +11,7 @@
 
 A stone that flies into pieces, a bird's wing that is broken: (*thrauō* / θραύω) means to shatter. The Greeks also say it of a hope, or of someone's courage.
 
-In [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads in the scroll of [[Yeshaʿyahu|Yəshaʿyāhū]] that he has been sent to “*let the* tethrausmenous *go free*” (*Luke* 4:18), those who have been broken. These words come from *Isaiah* 58:6. The Hebrew there has *řətsūtsīm*, “the crushed”, and the verse speaks of untying bonds and breaking the yoke.
+In [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads in the scroll of [[Yeshaʿyahu|YəshaʿYāhū]] that he has been sent to “*let the* tethrausmenous *go free*” (*Luke* 4:18), those who have been broken. These words come from *Isaiah* 58:6. The Hebrew there has *řətsūtsīm*, “the crushed”, and the verse speaks of untying bonds and breaking the yoke.
 
 ## How we know this
 

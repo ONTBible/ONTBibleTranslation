@@ -1,4 +1,4 @@
-# Yəřīmōth, son of ʿAzřīʾél
+# Yəřīmōth, son of ʿAzřīʾÉl
 
 ## Pronunciation
 
@@ -14,11 +14,11 @@
 
 ## Leader of Naftālī
 
-When [[Dawid|Dāwid]] reigns over all [[Yisraʾel|Yisřāʾél]], each tribe keeps a leader of its own. For [[Naftali|Naftālī]], it is Yəřīmōth, son of [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]] (*1 Chronicles* 27:19). The same book names four other men called Yəřīmōth, including [[Yerimot-fils-de-Heman|a son of Hémān]] who sings at the sanctuary at the same time (*1 Chronicles* 25:4). One is a singer, the other leads a tribe of the north.
+When [[Dawid|Dāwid]] reigns over all [[Yisraʾel|YisřāʾÉl]], each tribe keeps a leader of its own. For [[Naftali|Naftālī]], it is Yəřīmōth, son of [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾÉl]] (*1 Chronicles* 27:19). The same book names four other men called Yəřīmōth, including [[Yerimot-fils-de-Heman|a son of Hémān]] who sings at the sanctuary at the same time (*1 Chronicles* 25:4). One is a singer, the other leads a tribe of the north.
 
 ## See also
 
-House: [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]], the father.
+House: [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾÉl]], the father.
 
 ## The same name
 
@@ -29,7 +29,7 @@ Six other people bear it.
 - [[Yerimot-fils-de-Dawid|Yəřīmōth, son of Dāwid]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth, son of Hémān]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth, son of Mūshī]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, overseer under Ḥizqiyyāhū]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Six other people bear it.
 — · יְרִימוֹת
 
 Several people bear this name; the number 3406 belongs to all of them.
+
+Nature : personne

@@ -33,7 +33,7 @@ Die Schwelle bewachen oder den tragen, der dahinter ist: Beides heißt, ==ganz n
 
 ## Wie sehen sie aus?
 
-Nicht überall gleich. Flügel haben sie. Auf den Wänden des Hauses, das [[Yeḥezqeʾl|Yəḥèzqéʾl]] sieht, haben sie ==zwei Gesichter== (Ezechiel 41:18). In seiner großen Vision haben sie ==vier== (Ezechiel 10:14), und er braucht eine Weile, bis er begreift, was er da vor sich hat: „*Und ich erkannte, dass es* kəřuvīm *waren*“ (Ezechiel 10:20).
+Nicht überall gleich. Flügel haben sie. Auf den Wänden des Hauses, das [[Yeḥezqeʾl|YəḥèzqÉʾl]] sieht, haben sie ==zwei Gesichter== (Ezechiel 41:18). In seiner großen Vision haben sie ==vier== (Ezechiel 10:14), und er braucht eine Weile, bis er begreift, was er da vor sich hat: „*Und ich erkannte, dass es* kəřuvīm *waren*“ (Ezechiel 10:20).
 
 Die Nachbarvölker kannten ähnliche Wesen, aus mehreren Lebewesen zusammengesetzt, und stellten sie an die Tore ihrer Tempel.
 
@@ -55,7 +55,7 @@ Das Wort kommt nur ein einziges Mal vor, in der Mehrzahl: (*Kheroubin* / Χερ�
 
 ## Woher wir das wissen
 
-- ==Der hebräische Text== des Codex Leningradensis, um 1008. Das Wort steht dort 91-mal, davon 31-mal bei Yəḥèzqéʾl.
+- ==Der hebräische Text== des Codex Leningradensis, um 1008. Das Wort steht dort 91-mal, davon 31-mal bei YəḥèzqÉʾl.
 - [Alice Wood, „כְּרוּב“](https://sahd-online.com/words/krub/), *Semantics of Ancient Hebrew Database*, 2014, überarbeitet 2026. Sie hält die Herkunft für unsicher, die Verbindung mit *kurību* für möglich und das Bewachen des geweihten Raumes für ihre erste Aufgabe.
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), Band K, S. 559, unter dem Stichwort *kurību*: „Gestalt eines Schutzgeistes mit nicht menschlichen Zügen“. Die Inschriften von Asarhaddon werden dort zitiert.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort כְּרוּב, für die Einteilung der Stellen.
@@ -64,7 +64,7 @@ Das Wort kommt nur ein einziges Mal vor, in der Mehrzahl: (*Kheroubin* / Χερ�
 
 ## Formes
 
-keruvim · kəřuvīm · kəřūv
+kəřūv
 
 ## Source
 

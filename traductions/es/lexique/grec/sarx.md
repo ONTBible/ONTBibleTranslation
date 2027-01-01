@@ -23,7 +23,7 @@ El griego tenía, pues, dos palabras donde el hebreo solo tiene una; el español
 
 ### Lo que el hebreo pone en esta palabra
 
-«*Todo* **bāsāř** *es hierba*» (*kol ha-bāsāř ḥātsīř* / כָּל הַבָּשָׂר חָצִיר), grita una voz en [[Yeshaʿyahu|Yəshaʿyāhū]], y dos versículos más adelante: «*y el* **Dāvāř** *de nuestro* **ʾĔlohīm** *se mantiene en pie* **lə-ʿōlām**» (*ū-dəvař ʾĔlohénū yāqūm lə-ʿōlām* / וּדְבַר אֱלֹהֵינוּ יָקוּם לְעוֹלָם), *Isaías* 40:6 y 40:8. Nada dice ahí que el **bāsāř** sea malo; es frágil, y pasa.
+«*Todo* **bāsāř** *es hierba*» (*kol ha-bāsāř ḥātsīř* / כָּל הַבָּשָׂר חָצִיר), grita una voz en [[Yeshaʿyahu|YəshaʿYāhū]], y dos versículos más adelante: «*y el* **Dāvāř** *de nuestro* **ʾĔlohīm** *se mantiene en pie* **lə-ʿōlām**» (*ū-dəvař ʾĔlohénū yāqūm lə-ʿōlām* / וּדְבַר אֱלֹהֵינוּ יָקוּם לְעוֹלָם), *Isaías* 40:6 y 40:8. Nada dice ahí que el **bāsāř** sea malo; es frágil, y pasa.
 
 En otro lugar, el mismo libro opone el **bāsāř** a algo distinto de él: «*sus caballos son* **bāsāř**, *y no* **řūaḥ**» (*wə-sūséhèm bāsāř wə-loʾ řūaḥ* / וְסוּסֵיהֶם בָּשָׂר וְלֹא רוּחַ), *Isaías* 31:3. El mismo versículo acababa de decir: «[[Mitsrayim|Mitsřayim]] *es* **ʾādām**, *y no* **ʾÉl**». ==Lo que se pone frente al **bāsāř** no es un alma alojada dentro: es lo que está del lado de **ʾÉl**.==
 

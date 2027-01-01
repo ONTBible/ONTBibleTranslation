@@ -29,3 +29,5 @@
 ## Source
 
 8488 · תֵּימְנִי
+
+Nature : personne

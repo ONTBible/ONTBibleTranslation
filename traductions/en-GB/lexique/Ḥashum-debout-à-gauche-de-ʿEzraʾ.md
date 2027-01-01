@@ -24,7 +24,7 @@ A family called [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] 
 Two other people bear it.
 
 - [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum, ancestor of a family of the first return]]
-- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum, leader of the people under Nəḥèmyāh]]
+- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Two other people bear it.
 — · חָשֻׁם
 
 Several people bear this name; the number 2828 belongs to all of them.
+
+Nature : personne

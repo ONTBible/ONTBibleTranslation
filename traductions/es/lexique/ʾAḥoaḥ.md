@@ -22,7 +22,7 @@ Pero a unos guerreros del tiempo de [[Dawid|Dāwid]] los llaman «*el ʾĂḥō�
 
 El más conocido es [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]], hijo de [[Dodo-pere-d-ʾElʿazar|Dōdō]], «*el ʾĂḥōḥī*» (*1 Crónicas* 11:12). Es uno de los tres primeros **gibbōřīm** de [[Dawid|Dāwid]], sus combatientes más fuertes.
 
-Un día, los [[Pelishtim|Pəlishtīm]] se reúnen para la guerra, y los hombres de [[Yisraʾel|Yisřāʾél]] se retiran. [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]] se levanta y golpea, hasta que su mano no puede más. ==Se queda pegada a la espada.== Cuando el pueblo vuelve detrás de él, ya solo queda recoger el botín (*2 Samuel* 23:9-10).
+Un día, los [[Pelishtim|Pəlishtīm]] se reúnen para la guerra, y los hombres de [[Yisraʾel|YisřāʾÉl]] se retiran. [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]] se levanta y golpea, hasta que su mano no puede más. ==Se queda pegada a la espada.== Cuando el pueblo vuelve detrás de él, ya solo queda recoger el botín (*2 Samuel* 23:9-10).
 
 ## Otros dos guerreros
 
@@ -34,7 +34,7 @@ Un día, los [[Pelishtim|Pəlishtīm]] se reúnen para la guerra, y los hombres 
 
 Su casa: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], su padre.
 
-Sus hermanos: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]] y [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]].
+Sus hermanos: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]] y [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]].
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Sus hermanos: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿăm
 ## Source
 
 265 · אֲחוֹחַ
+
+Nature : personne

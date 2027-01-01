@@ -33,3 +33,5 @@ Pōřāthāʾ（ポーラーサ゚ーʾ）は、[[Haman|Hāmān]]（ハーマー
 ## Source
 
 6334 · פּוֹרָתָא
+
+Nature : personne

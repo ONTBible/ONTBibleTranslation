@@ -40,7 +40,7 @@ For [[Qayin]], it is harder still: “*when you ==serve== the **ʾădāmāh**, i
 
 ## “Let my people go”
 
-The whole book of *Exodus* turns around this word. [[Mitsřayim]] makes the sons of [[Yisraʾel|Yisřāʾél]] serve “*with harshness*” (1:13). And [[Mosheh|Moshèh]] comes to [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], again and again, with one sentence.
+The whole book of *Exodus* turns around this word. [[Mitsřayim]] makes the sons of [[Yisraʾel|YisřāʾÉl]] serve “*with harshness*” (1:13). And [[Mosheh|Moshèh]] comes to [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], again and again, with one sentence.
 
 You probably know the first half of it. “Let my people go” has been sung for generations, first by people who were slaves themselves. In the book, the sentence goes on: “*let my people go, and let them ==serve== me in the desert*” (7:16). ==It is the same verb as for the labour under [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]].==
 

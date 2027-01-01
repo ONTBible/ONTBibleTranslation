@@ -25,3 +25,5 @@ Trece jefes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] se nombran uno tras otro,
 ## Source
 
 4877 · מְשׁוֹבָב
+
+Nature : personne

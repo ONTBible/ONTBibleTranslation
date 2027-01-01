@@ -21,7 +21,7 @@ Shəmīřāmōth es uno de los [[Lewi|Ləwiyyim]] que [[Dawid|Dāwid]] hace eleg
 
 ## Se queda
 
-Después de la fiesta, no se conserva a todos los músicos. A Shəmīřāmōth sí. Toca en adelante ante la tienda del arca, en el equipo de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Crónicas* 16:5). En las tres listas, lo sigue el mismo hombre, [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]].
+Después de la fiesta, no se conserva a todos los músicos. A Shəmīřāmōth sí. Toca en adelante ante la tienda del arca, en el equipo de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Crónicas* 16:5). En las tres listas, lo sigue el mismo hombre, [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl]].
 
 Más de un siglo después, [[Shemiramot-Lewi-envoye-par-Yehoshafat|otro hombre de Léwī]] del mismo nombre recorre las ciudades de [[Yehudah|Yəhūdāh]] para enseñar al pueblo (*2 Crónicas* 17:8).
 
@@ -43,3 +43,5 @@ Otra persona lo lleva.
 — · שְׁמִירָמוֹת
 
 Varias personas llevan este nombre; el número 8070 es el de todas ellas.
+
+Nature : personne

@@ -41,3 +41,5 @@ G2804 · Κλαύδιος
 G2541 · Καῖσαρ
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κλαύδιος.
+
+Nature : personne

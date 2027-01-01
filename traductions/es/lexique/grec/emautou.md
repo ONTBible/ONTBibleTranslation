@@ -20,7 +20,7 @@ Dieciséis de los treinta y siete usos están en [[Yoḥanan-fils-de-Zavdai|Yō�
 
 ### Siete mil hombres guardados
 
-La carta a los Romanos trae la respuesta de **ʾĔlohīm** a [[ʾEliyyahu|ʾÉliyyāhū]]: «*He dejado para* emautō *siete mil hombres*» (*Romanos* 11:4). El hebreo decía que los dejaría «*en* [[Yisraʾel|Yisřāʾél]]» (*1 Reyes* 19:18). El griego de la carta añade: para mí mismo.
+La carta a los Romanos trae la respuesta de **ʾĔlohīm** a [[ʾEliyyahu|ʾÉliYYāhū]]: «*He dejado para* emautō *siete mil hombres*» (*Romanos* 11:4). El hebreo decía que los dejaría «*en* [[Yisraʾel|YisřāʾÉl]]» (*1 Reyes* 19:18). El griego de la carta añade: para mí mismo.
 
 ## Cómo lo sabemos
 

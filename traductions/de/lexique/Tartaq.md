@@ -32,3 +32,5 @@ Der Gott, der mit ihm genannt wird: [[Nivḥaz]]. Ihre Leute: die aus [[ʿAwwaʾ
 ## Source
 
 8662 · תַּרְתָּק
+
+Nature : dieu

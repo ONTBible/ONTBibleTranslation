@@ -20,7 +20,7 @@ Man kann auch „auf“ einen Menschen hoffen, und diese Wendung kannten schon d
 
 ### Die gōyim und sein Name
 
-*Matthäus* zitiert den **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]: „*und auf seinen* **shém** *werden* **gōyim** elpiousin“ (*Matthäus* 12:21). So steht es in der Septuaginta. Im Hebräischen hieß es anders: „*und auf seine* Tōřāh *werden die Inseln warten*“ (*Jesaja* 42:4). Das Verb ist dort *yāḥal*.
+*Matthäus* zitiert den **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]]: „*und auf seinen* **shém** *werden* **gōyim** elpiousin“ (*Matthäus* 12:21). So steht es in der Septuaginta. Im Hebräischen hieß es anders: „*und auf seine* Tōřāh *werden die Inseln warten*“ (*Jesaja* 42:4). Das Verb ist dort *yāḥal*.
 
 ## Woher wir das wissen
 

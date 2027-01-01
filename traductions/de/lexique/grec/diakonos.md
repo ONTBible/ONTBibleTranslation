@@ -22,9 +22,9 @@ Dann wird aus dem Wort ein Amt. Ein Brief grüßt eine Gemeinschaft „*mit ihre
 
 ### Wer in der Nähe bleibt
 
-Das Hebräische hat für diese Haltung ein Wort: *məshāřéth* (מְשָׁרֵת), einer, der jemandem dient und dabei in seiner Nähe bleibt. „[[Mosheh|Moshèh]] *stand auf, mit* [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], *seinem* məshāřéth“ (*məshāřəthō* / מְשָׁרְתוֹ), *Exodus* 24:13. Wenn [[Mosheh|Moshèh]] ins Lager zurückkehrt, „*wich sein* məshāřéth, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], *Sohn von Nūn, ein* naʿař, *nicht aus dem Zelt*“, *Exodus* 33:11. Und [[ʾElishaʿ|ʾĔlīshāʿ]] lässt seine Rinder stehen, geht hinter [[ʾEliyyahu|ʾÉliyyāhū]] her „*und diente ihm*“ (*wa-yəshāřəthéhū* / וַיְשָׁרְתֵהוּ), *1. Könige* 19:21.
+Das Hebräische hat für diese Haltung ein Wort: *məshāřéth* (מְשָׁרֵת), einer, der jemandem dient und dabei in seiner Nähe bleibt. „[[Mosheh|Moshèh]] *stand auf, mit* [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], *seinem* məshāřéth“ (*məshāřəthō* / מְשָׁרְתוֹ), *Exodus* 24:13. Wenn [[Mosheh|Moshèh]] ins Lager zurückkehrt, „*wich sein* məshāřéth, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], *Sohn von Nūn, ein* naʿař, *nicht aus dem Zelt*“, *Exodus* 33:11. Und [[ʾElishaʿ|ʾĔlīshāʿ]] lässt seine Rinder stehen, geht hinter [[ʾEliyyahu|ʾÉliYYāhū]] her „*und diente ihm*“ (*wa-yəshāřəthéhū* / וַיְשָׁרְתֵהוּ), *1. Könige* 19:21.
 
-Die Septuaginta gibt dieses Verb, *shāřath*, meistens mit *leitourgeō* wieder. Das ist das Wort für den Dienst der **kohănīm** im Heiligtum, und sie schreibt es auch für ʾĔlīshāʿ hinter ʾÉliyyāhū. ==Das Hebräische hatte nur ein Verb für den Dienst an einem Menschen und den Dienst im Heiligtum==, und die Septuaginta folgt ihm darin.
+Die Septuaginta gibt dieses Verb, *shāřath*, meistens mit *leitourgeō* wieder. Das ist das Wort für den Dienst der **kohănīm** im Heiligtum, und sie schreibt es auch für ʾĔlīshāʿ hinter ʾÉliYYāhū. ==Das Hebräische hatte nur ein Verb für den Dienst an einem Menschen und den Dienst im Heiligtum==, und die Septuaginta folgt ihm darin.
 
 ### Die Leute des Königs
 

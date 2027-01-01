@@ -42,3 +42,5 @@ Two other people bear it.
 — · עוּץ
 
 Several people bear this name; the number 5780 belongs to all of them.
+
+Nature : personne

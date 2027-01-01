@@ -10,7 +10,7 @@
 
 ### Un apodo sacado de un gesto
 
-Sumerge a la gente en el agua del [[Yarden|Yařdén]]. Por eso lo llaman (*baptistēs* / βαπτιστής), «el que sumerge». El final de la palabra, *-tēs*, sirve en griego para nombrar a un hombre por lo que hace. Los doce usos designan todos al mismo: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], hijo de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]].
+Sumerge a la gente en el agua del [[Yarden|Yařdén]]. Por eso lo llaman (*baptistēs* / βαπτιστής), «el que sumerge». El final de la palabra, *-tēs*, sirve en griego para nombrar a un hombre por lo que hace. Los doce usos designan todos al mismo: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], hijo de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]].
 
 «Bautista» se volvió en español un nombre propio. ==En griego se oye el oficio.== *Mateo* lo presenta así: «*En aquellos días llega* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *el* baptistēs, *proclamando en el desierto de* [[Yehudah|Yəhūdāh]]» (*Mateo* 3:1).
 

@@ -13,7 +13,7 @@
 
 ## Beaten in front of the tribunal
 
-In [[Korinthos]], some [[Ioudaioi|Yəhūdīm]], men of the people of [[Yisraʾel|Yisřāʾél]], drag [[Shaʾul-de-Tarsos|Shāʾūl]] before the governor, [[Gallion|Galliōn]]. He refuses to judge and drives them away. Then “*all*” of them seize Sōsthenēs, the leader of the synagogue, and beat him on the spot (*Acts of the Apostles* 18:17). The text does not say who these “all” are, nor why they beat him. [[Gallion|Galliōn]] lets it happen.
+In [[Korinthos]], some [[Ioudaioi|Yəhūdīm]], men of the people of [[Yisraʾel|YisřāʾÉl]], drag [[Shaʾul-de-Tarsos|Shāʾūl]] before the governor, [[Gallion|Galliōn]]. He refuses to judge and drives them away. Then “*all*” of them seize Sōsthenēs, the leader of the synagogue, and beat him on the spot (*Acts of the Apostles* 18:17). The text does not say who these “all” are, nor why they beat him. [[Gallion|Galliōn]] lets it happen.
 
 Later, [[Shaʾul-de-Tarsos|Shāʾūl]] writes to [[Korinthos]] with a “*Sōsthenēs, the brother*” (*1 Corinthians* 1:1). He is perhaps the same man, who had gone over to [[Shaʾul-de-Tarsos|Shāʾūl]]'s side. Nothing proves it.
 
@@ -27,3 +27,5 @@ Later, [[Shaʾul-de-Tarsos|Shāʾūl]] writes to [[Korinthos]] with a “*Sōsth
 G4988 · Σωσθένης
 
 This name comes to us only from the Greek of the New Testament: Σωσθένης.
+
+Nature : personne

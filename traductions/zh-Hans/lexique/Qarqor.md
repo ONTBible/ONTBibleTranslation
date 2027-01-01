@@ -32,3 +32,5 @@ Qařqoř（喀尔廓尔）在 [[Yarden|Yařdén]]（雅尔代恩）河东边的�
 ## Source
 
 7174 · קַרְקֹר
+
+Nature : lieu

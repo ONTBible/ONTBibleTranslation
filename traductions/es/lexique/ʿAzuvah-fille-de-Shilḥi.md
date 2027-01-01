@@ -45,3 +45,5 @@ Otra persona lo lleva.
 — · עֲזוּבָה
 
 Varias personas llevan este nombre; el número 5806 es el de todas ellas.
+
+Nature : personne

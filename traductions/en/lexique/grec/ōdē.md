@@ -8,7 +8,7 @@
 
 A voice sings words: that is an (*ōdē* / ᾠδή). The Greeks give this name to the song of mourning as well as the song of victory, to the tunes of one kind of work or another, and even to the song of birds. The English word “ode” comes from it, but it hardly means anything now but a poem that you read.
 
-In the Septuagint, the Greek translation of the Hebrew Bible, the 25 uses compared all stand for (*shīř* / שִׁיר | *ōdē* / ᾠδή), “song”, or its feminine form *shīřāh*. It is a *shīřāh* that [[Mosheh|Moshèh]] and the sons of [[Yisraʾel|Yisřāʾél]] sing in *Exodus* 15:1, after the sea.
+In the Septuagint, the Greek translation of the Hebrew Bible, the 25 uses compared all stand for (*shīř* / שִׁיר | *ōdē* / ᾠδή), “song”, or its feminine form *shīřāh*. It is a *shīřāh* that [[Mosheh|Moshèh]] and the sons of [[Yisraʾel|YisřāʾÉl]] sing in *Exodus* 15:1, after the sea.
 
 Revelation remembers it. Some who have been victorious, standing on a sea of glass, or at its edge, “*sing the* ōdēn *of* [[Mosheh|Moshèh]] […] *and the* ōdēn *of the lamb*” (*Revelation* 15:3).
 

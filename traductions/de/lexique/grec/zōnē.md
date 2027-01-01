@@ -8,7 +8,7 @@
 
 Ein Band aus Leder oder Stoff hält das Gewand am Körper zusammen: Das ist die (*zōnē* / ζώνη), der Gürtel. Unser Wort „Zone“ kommt daher. Man steckt sein Geld hinein, und die Zwölf sollen ohne Geld aufbrechen: kein Gold, kein Silber, kein Kupfer „*in euren* zōnas“ (*Matthäus* 10:9).
 
-An einem Gürtel kann man einen Mann erkennen. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] trägt „*eine* zōnēn *aus Leder um die Hüften*“ (*Matthäus* 3:4). Ein König hatte [[ʾEliyyahu|ʾÉliyyāhū]] an seinem Haar und seinem Ledergürtel erkannt (*2. Könige* 1:8). [[Agabos]] nimmt die von [[Shaʾul-de-Tarsos|Shāʾūl]], bindet sich damit Füße und Hände und kündigt an, dass der Mann, „*dem diese* zōnē *gehört*“, ebenso gebunden wird (*Apostelgeschichte* 21:11).
+An einem Gürtel kann man einen Mann erkennen. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] trägt „*eine* zōnēn *aus Leder um die Hüften*“ (*Matthäus* 3:4). Ein König hatte [[ʾEliyyahu|ʾÉliYYāhū]] an seinem Haar und seinem Ledergürtel erkannt (*2. Könige* 1:8). [[Agabos]] nimmt die von [[Shaʾul-de-Tarsos|Shāʾūl]], bindet sich damit Füße und Hände und kündigt an, dass der Mann, „*dem diese* zōnē *gehört*“, ebenso gebunden wird (*Apostelgeschichte* 21:11).
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an sechs von zehn Stellen (*ʾavnét* / אַבְנֵט | *zōnē* / ζώνη), „den Gürtel“, wieder. Er gehört zu den Gewändern des **kohén** (*Exodus* 28:4). In der *Offenbarung* ist die *zōnē* aus Gold und wird auf der Brust getragen (*Offenbarung* 1:13).
 

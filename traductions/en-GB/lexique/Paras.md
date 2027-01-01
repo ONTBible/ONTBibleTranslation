@@ -20,23 +20,23 @@ The book of [[ʾÈstéř]] takes place entirely at its court, and there it teach
 
 ## The word on the wall
 
-One evening, in [[Bāvèl]], the king drinks from the gold **kélīm** taken from the house of [[Yerushalayim|Yəřūshālayim]]. A hand writes on the plaster of the wall. [[Dāniyyéʾl]] reads the inscription and explains its last word: *pəřés* — “*your kingdom is divided, and given to [[Madai|Māday]] and to Pāřas*” (*Daniel* 5:28). The word that judges and the name of the one who is coming are ==the same consonants==. That very night, the kingdom changes hands.
+One evening, in [[Bāvèl]], the king drinks from the gold **kélīm** taken from the house of [[Yerushalayim|Yəřūshālayim]]. A hand writes on the plaster of the wall. [[DāniyyÉʾl]] reads the inscription and explains its last word: *pəřés* — “*your kingdom is divided, and given to [[Madai|Māday]] and to Pāřas*” (*Daniel* 5:28). The word that judges and the name of the one who is coming are ==the same consonants==. That very night, the kingdom changes hands.
 
 ## The *sař* of Pāřas
 
-*Daniel* 10 looks at the same empire from another place. An envoy the text does not name comes to [[Dāniyyéʾl]], and explains to him why he is late: “*the **sař** of the kingdom of Pāřas stood against me for twenty-one days; and look, [[Mīkhāʾél]], one of the first **sāřīm**, came to my help*” (*Daniel* 10:13).
+*Daniel* 10 looks at the same empire from another place. An envoy the text does not name comes to [[DāniyyÉʾl]], and explains to him why he is late: “*the **sař** of the kingdom of Pāřas stood against me for twenty-one days; and look, [[MīkhāʾÉl]], one of the first **sāřīm**, came to my help*” (*Daniel* 10:13).
 
 **Sař** (*sař* / שַׂר) is a word for an office: the commander of an army, the high official of a court. The Bible uses it for men, and here for a figure that is not seen, ==attached to a kingdom==. The same verse ends on “*the kings of Pāřas*”, with whom the envoy stayed; the text names both in a single sentence and does not say what connects them.
 
-Twenty-one days: this is the exact length of the mourning [[Daniyyeʾl|Dāniyyéʾl]] has just kept, ==three weeks== without fine bread, without meat or wine (*Daniel* 10:2-3). The text sets the two lengths side by side, and says no more about it.
+Twenty-one days: this is the exact length of the mourning [[Daniyyeʾl|DāniyyÉʾl]] has just kept, ==three weeks== without fine bread, without meat or wine (*Daniel* 10:2-3). The text sets the two lengths side by side, and says no more about it.
 
 And what follows widens the scene: “*I am going back to fight the **sař** of Pāřas; and when I go out, look, the **sař** of [[Yāwān]] will come*” (*Daniel* 10:20). The succession of empires, Pāřas then [[Yawan|Yāwān]], is told ==from that side== too.
 
-What this **sař** is, the text does not say. It does not call him a **malʾākh**, and says neither where he comes from nor how the fight is carried on. An older verse touches the question without settling it: *Deuteronomy* 32:8 says that ʿÈlyōn fixed the borders of the peoples “*according to the number of the sons of [[Yisraʾel|Yisřāʾél]]*”. A manuscript from Qumran reads there “*of the sons of* **ʾĔlohīm**”, and the Septuagint “of the **malʾākhīm** of God”. The manuscripts do not agree, and *Daniel* does not decide.
+What this **sař** is, the text does not say. It does not call him a **malʾākh**, and says neither where he comes from nor how the fight is carried on. An older verse touches the question without settling it: *Deuteronomy* 32:8 says that ʿÈlyōn fixed the borders of the peoples “*according to the number of the sons of [[Yisraʾel|YisřāʾÉl]]*”. A manuscript from Qumran reads there “*of the sons of* **ʾĔlohīm**”, and the Septuagint “of the **malʾākhīm** of God”. The manuscripts do not agree, and *Daniel* does not decide.
 
 ## See also
 
-Its kings: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Its neighbour and partner: [[Madai|Māday]]. The one it replaces: [[Bāvèl]]; the one that will replace it: [[Yāwān]]. The **sař** of [[Daniyyeʾl|Dāniyyéʾl]]'s people: [[Mīkhāʾél]].
+Its kings: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Its neighbour and partner: [[Madai|Māday]]. The one it replaces: [[Bāvèl]]; the one that will replace it: [[Yāwān]]. The **sař** of [[Daniyyeʾl|DāniyyÉʾl]]'s people: [[MīkhāʾÉl]].
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Its kings: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Its ne
 ## Source
 
 6539 + 6540 · פָּרַס
+
+Nature : peuple · lieu

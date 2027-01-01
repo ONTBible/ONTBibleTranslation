@@ -20,7 +20,7 @@ The English “offer” does not have this height, unless you say “offer up”
 
 ### Carrying a load
 
-The verb also means to take a weight on yourself. “*He himself carried our failings in his body on the wood*” (*1 Peter* 2:24). You can understand that he carried them, or that he took them up there. Behind the sentence we hear [[Yeshaʿyahu|Yəshaʿyāhū]], where the servant has “*carried the failing of a great number*” (*Isaiah* 53:12); the Septuagint already uses this verb there, and the Hebrew has *nāsāʾ*, “to lift, to carry”.
+The verb also means to take a weight on yourself. “*He himself carried our failings in his body on the wood*” (*1 Peter* 2:24). You can understand that he carried them, or that he took them up there. Behind the sentence we hear [[Yeshaʿyahu|YəshaʿYāhū]], where the servant has “*carried the failing of a great number*” (*Isaiah* 53:12); the Septuagint already uses this verb there, and the Hebrew has *nāsāʾ*, “to lift, to carry”.
 
 ## How we know this
 

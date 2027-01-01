@@ -44,3 +44,5 @@ Eine weitere Person trägt ihn.
 — · חוֹתָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 2369 gehört ihnen allen.
+
+Nature : personne

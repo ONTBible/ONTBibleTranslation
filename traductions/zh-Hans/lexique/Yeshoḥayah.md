@@ -27,3 +27,5 @@
 ## Source
 
 3439 · יְשׁוֹחָיָה
+
+Nature : personne

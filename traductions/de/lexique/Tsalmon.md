@@ -28,3 +28,5 @@ Die andere Liste nennt an derselben Stelle „*ʿĪlay den [[ʾAḥoaḥ|ʾĂḥ
 — · צַלְמוֹן
 
 Die Nummer 6756 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

@@ -19,3 +19,5 @@ Le verset le dit deux fois : « *car il avait pris une femme de [[Koush|Kūsh]
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

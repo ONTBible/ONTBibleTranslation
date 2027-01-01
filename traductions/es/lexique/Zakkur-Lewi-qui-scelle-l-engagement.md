@@ -14,9 +14,9 @@
 
 ## El duodécimo de los Ləwiyyim
 
-Zakkūř pone su sello en el compromiso del pueblo, delante de [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]] (*Nehemías* 10:13 (10:12)).
+Zakkūř pone su sello en el compromiso del pueblo, delante de [[Shereveyah-Lewi-qui-scelle-l-engagement|ShéřévəYāh]] (*Nehemías* 10:13 (10:12)).
 
-Otro [[Zakkur-fils-de-Mattanyah|Zakkūř]] es el padre de [[Ḥanan-fils-de-Zakkur|Ḥānān]], un hombre de confianza a quien [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] encarga repartir el grano, el vino y el aceite entre los [[Lewi|Ləwiyyim]] (*Nehemías* 13:13). Los dos Zakkūř vivieron más o menos en la misma época. El texto no los relaciona, y el nombre era común: un tercero reconstruyó un trozo de la muralla (*Nehemías* 3:2).
+Otro [[Zakkur-fils-de-Mattanyah|Zakkūř]] es el padre de [[Ḥanan-fils-de-Zakkur|Ḥānān]], un hombre de confianza a quien [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] encarga repartir el grano, el vino y el aceite entre los [[Lewi|Ləwiyyim]] (*Nehemías* 13:13). Los dos Zakkūř vivieron más o menos en la misma época. El texto no los relaciona, y el nombre era común: un tercero reconstruyó un trozo de la muralla (*Nehemías* 3:2).
 
 ## El mismo nombre
 
@@ -25,9 +25,9 @@ Otras siete personas lo llevan.
 - [[Zakkur-de-la-famille-de-Bigway|Zakkūř de la familia de Bigway]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, hijo de ʾImřī]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, hijo de ʾĀsāf]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř, hijo de Mattanyāh]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, hijo de Yaʿăziyyāhū]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, hijo de Ḥammūʾél]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, hijo de MattanYāh]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, hijo de YaʿăziYYāhū]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, hijo de ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, padre de Shammūaʿ]]
 
 ## Cómo lo sabemos
@@ -42,3 +42,5 @@ Otras siete personas lo llevan.
 — · זַכּוּר
 
 Varias personas llevan este nombre; el número 2139 es el de todas ellas.
+
+Nature : personne

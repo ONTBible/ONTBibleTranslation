@@ -36,3 +36,5 @@ Bāsəmath（巴¯瑟玛思）的丈夫 [[ʾAḥimaʿats-gendre-de-Shelomoh|ʾĂ
 — · בָּשְׂמַת
 
 编号 1315 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne

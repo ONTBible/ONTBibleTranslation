@@ -16,7 +16,7 @@
 
 Die Rückkehr aus [[Bāvèl]] hat stattgefunden, die Fundamente des Hauses von **YHWH** sind gelegt, und die Baustelle steht still. Sie steht still ==bis zum zweiten Jahr der Herrschaft von Dāřəyāwèsh, König von [[Paras|Pāřas]]== (*Esra* 4:24).
 
-Seine Jahre dienen nun den **nəvīʾīm** der Rückkehr als Kalender: „*im zweiten Jahr des Königs Dāřəyāwèsh, im sechsten Monat, am ersten Tag*“ kommt der **Dāvāř** von **YHWH** durch [[Ḥaggai|Ḥaggay]] (*Haggai* 1:1), dann, im achten Monat, durch [[Zekharyah-le-naviʾ|Zəkhařyāh]] (*Sacharja* 1:1). Dreiundzwanzig Tage nach dem ersten Wort geht die Arbeit weiter (*Haggai* 1:15). Der König sagt dort kein Wort. ==Er ist ein Datum== — und unter diesem Datum stehen [[Zerubbavel|Zəřubbāvèl]] und [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] auf, um zu bauen (*Esra* 5:1-2).
+Seine Jahre dienen nun den **nəvīʾīm** der Rückkehr als Kalender: „*im zweiten Jahr des Königs Dāřəyāwèsh, im sechsten Monat, am ersten Tag*“ kommt der **Dāvāř** von **YHWH** durch [[Ḥaggai|Ḥaggay]] (*Haggai* 1:1), dann, im achten Monat, durch [[Zekharyah-le-naviʾ|ZəkhařYāh]] (*Sacharja* 1:1). Dreiundzwanzig Tage nach dem ersten Wort geht die Arbeit weiter (*Haggai* 1:15). Der König sagt dort kein Wort. ==Er ist ein Datum== — und unter diesem Datum stehen [[Zerubbavel|Zəřubbāvèl]] und [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] auf, um zu bauen (*Esra* 5:1-2).
 
 ## Die wiedergefundene Schriftrolle
 
@@ -38,7 +38,7 @@ Trotzdem stellen beide Könige dieses Namens eine Schrift auf, die niemand ände
 
 Der Text nennt noch einen *Dāřəyāwèsh ha-[[Paras|Pāřəsī]]*, mit dem ein Verzeichnis von Familienoberhäuptern und **kohănīm** datiert wird (*Nehemia* 12:22). Der Text sagt nicht, ob es dieser hier ist; das Wörterbuch von Brown, Driver und Briggs sieht darin einen späteren König, den letzten dieses Namens.
 
-Sein Reich: [[Pāřas]], und [[Madai|Māday]], wo man die Schriftrolle wiederfindet. Der, dessen Erlass er wiederfindet und bestätigt: [[Kōřèsh]]. Die, deren Wort er datiert: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Die, die unter ihm bauen: [[Zerubbavel|Zəřubbāvèl]], [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]].
+Sein Reich: [[Pāřas]], und [[Madai|Māday]], wo man die Schriftrolle wiederfindet. Der, dessen Erlass er wiederfindet und bestätigt: [[Kōřèsh]]. Die, deren Wort er datiert: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|ZəkhařYāh]]. Die, die unter ihm bauen: [[Zerubbavel|Zəřubbāvèl]], [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]].
 
 ## Derselbe Name
 
@@ -59,3 +59,5 @@ Zwei weitere Personen tragen ihn.
 1867 + 1868 · דָּרְיָוֶשׁ
 
 1867 für das Hebräische, 1868 für das Aramäische. Unter der einen wie unter der anderen Nummer nennt der Text ihn am häufigsten — siebenmal von zehn unter 1867, neunmal von fünfzehn unter 1868.
+
+Nature : personne

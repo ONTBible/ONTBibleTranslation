@@ -10,7 +10,7 @@
 
 You dig under a wall, and the wall falls. *Skaptō* is to dig; (*kataskaptō* / κατασκάπτω) is to undermine, then to level to the ground. In Greek, this second meaning is the more common one: to destroy entirely.
 
-Both uses are in quotations from Scripture. [[ʾEliyyahu|ʾÉliyyāhū]] complains of [[Yisraʾel|Yisřāʾél]]: “*Lord, they have killed your* **nəvīʾīm**, *they* kateskapsan *your altars*” (*Romans* 11:3). He believes he is alone.
+Both uses are in quotations from Scripture. [[ʾEliyyahu|ʾÉliYYāhū]] complains of [[Yisraʾel|YisřāʾÉl]]: “*Lord, they have killed your* **nəvīʾīm**, *they* kateskapsan *your altars*” (*Romans* 11:3). He believes he is alone.
 
 The other saying goes the opposite way. The tent of [[Dawid|Dāwid]] has fallen; “*its* kateskammena, *I will build them again, and I will set it upright*” (*Acts of the Apostles* 15:16). There the word means what has been torn down, the ruins. In the two Hebrew verses quoted, *1 Kings* 19:10 and *Amos* 9:11, you read the same root, that of *hāřas*, to tear down.
 

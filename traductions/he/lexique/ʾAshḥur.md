@@ -39,3 +39,5 @@
 ## Source
 
 806 · אַשְׁחוּר
+
+Nature : personne

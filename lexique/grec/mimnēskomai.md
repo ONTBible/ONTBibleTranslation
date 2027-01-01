@@ -18,7 +18,7 @@ La Septante, la traduction grecque de la Bible hébraïque, rend par ce verbe l'
 
 Quand c'est lui qui se souvient, un acte peut suivre. Pendant le **mabbūl**, « **ʾĔlohīm** *se souvint de* [[Noaḥ]] » ; dans la même phrase il fait passer une **řūaḥ** sur l'**ʾèřèts**, et les eaux baissent (*Genèse* 8:1). **YHWH** se souvient de [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], et elle conçoit un fils (*1 Samuel* 1:19-20). Rien ne dit qu'il les avait oubliés : ==se souvenir de quelqu'un, c'est se tourner vers lui pour agir==.
 
-[[Miryam-mère-de-Yeshuaʿ|Miřyām]] chante dans cette langue : « *Il a secouru* [[Yisraʾel|Yisřāʾél]] *son serviteur,* mnēsthēnai *de sa bonté* », c'est-à-dire en se souvenant d'elle (*Luc* 1:54).
+[[Miryam-mère-de-Yeshuaʿ|Miřyām]] chante dans cette langue : « *Il a secouru* [[Yisraʾel|YisřāʾÉl]] *son serviteur,* mnēsthēnai *de sa bonté* », c'est-à-dire en se souvenant d'elle (*Luc* 1:54).
 
 ### « Souviens-toi de moi »
 

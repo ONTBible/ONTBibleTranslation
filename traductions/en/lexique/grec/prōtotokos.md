@@ -15,7 +15,7 @@ One son opens the line: the (*prōtotokos* / πρωτότοκος) is the firstb
 
 ### The firstborn, a rank
 
-The Septuagint, the Greek translation of the Hebrew Bible, nearly always uses it for (*bəkhoř* / בְּכֹר | *prōtotokos* / πρωτότοκος): 95 of the 106 uses compared. Now ==the *bəkhoř* can be a rank that you are given==. **YHWH** says of a whole people: “*My son, my* bəkhoř, *is* [[Yisraʾel|Yisřāʾél]]” (*Exodus* 4:22). And of [[Dawid|Dāwid]]: “*I will make him the* bəkhoř” (*Psalms* 89:28).
+The Septuagint, the Greek translation of the Hebrew Bible, nearly always uses it for (*bəkhoř* / בְּכֹר | *prōtotokos* / πρωτότοκος): 95 of the 106 uses compared. Now ==the *bəkhoř* can be a rank that you are given==. **YHWH** says of a whole people: “*My son, my* bəkhoř, *is* [[Yisraʾel|YisřāʾÉl]]” (*Exodus* 4:22). And of [[Dawid|Dāwid]]: “*I will make him the* bəkhoř” (*Psalms* 89:28).
 
 The letters speak of the Anointed One in this way: “prōtotokos *among many brothers*” (*Romans* 8:29), “prōtotokos *of all creation*” (*Colossians* 1:15). That last phrase may say that he comes before it, or that he holds over it the rank of the firstborn.
 

@@ -14,7 +14,7 @@
 
 ## La última trompeta
 
-El arca de **ʾĔlohīm** deja la casa de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], donde ha estado tres meses. Unos **kohănīm** caminan delante y tocan la trompeta. Son siete, y a ʾĔlīʿèzèř se le nombra el último, después de [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] (*1 Crónicas* 15:24). No se sabe nada más de él. Su trabajo es tocar, para que todo el mundo sepa que pasa el arca.
+El arca de **ʾĔlohīm** deja la casa de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], donde ha estado tres meses. Unos **kohănīm** caminan delante y tocan la trompeta. Son siete, y a ʾĔlīʿèzèř se le nombra el último, después de [[Benayahu-musicien-devant-le-coffre|BənāYāhū]] (*1 Crónicas* 15:24). No se sabe nada más de él. Su trabajo es tocar, para que todo el mundo sepa que pasa el arca.
 
 ## El mismo nombre
 
@@ -42,3 +42,5 @@ Otras diez personas lo llevan.
 — · אֱלִיעֶזֶר
 
 Varias personas llevan este nombre; el número 461 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yaʾăzanyāhū
+# YaʾăzanYāhū
 
 ## Aussprache
 
@@ -11,13 +11,13 @@
 
 ## Der **Shém**
 
-(*Yaʾăzanyāhū* / יַאֲזַנְיָהוּ). Der Name bedeutet „Yāhū hört“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*YaʾăzanYāhū* / יַאֲזַנְיָהוּ). Der Name bedeutet „Yāhū hört“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## In der dunklen Kammer
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] ist in [[Bavel|Bāvèl]], und er sieht sich in den Tempel von [[Yerushalayim|Yəřūshālayim]] versetzt. Er gräbt ein Loch in eine Wand, er findet eine Tür, er geht hinein. Ringsum sind kriechende Tiere und Götzenbilder in die Wand geritzt.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] ist in [[Bavel|Bāvèl]], und er sieht sich in den Tempel von [[Yerushalayim|Yəřūshālayim]] versetzt. Er gräbt ein Loch in eine Wand, er findet eine Tür, er geht hinein. Ringsum sind kriechende Tiere und Götzenbilder in die Wand geritzt.
 
-Siebzig Älteste von [[Yisraʾel|Yisřāʾél]] stehen vor diesen Bildern, jeder mit seiner Räucherpfanne in der Hand. Nur einer in ihrer Mitte wird mit Namen genannt: Yaʾăzanyāhū (*Ezechiel* 8:11). Sie sagen sich: „**YHWH** *sieht uns nicht*“ (*Ezechiel* 8:12). ==Der Mann, dessen Name sagt, dass **YHWH** hört, steht mitten unter ihnen.==
+Siebzig Älteste von [[Yisraʾel|YisřāʾÉl]] stehen vor diesen Bildern, jeder mit seiner Räucherpfanne in der Hand. Nur einer in ihrer Mitte wird mit Namen genannt: YaʾăzanYāhū (*Ezechiel* 8:11). Sie sagen sich: „**YHWH** *sieht uns nicht*“ (*Ezechiel* 8:12). ==Der Mann, dessen Name sagt, dass **YHWH** hört, steht mitten unter ihnen.==
 
 ## Siehe auch
 
@@ -34,3 +34,5 @@ Das Haus: [[Shafan-pere-de-Yaʾazanyahu|Shāfān]], der Vater.
 — · יַאֲזַנְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2970 gehört ihnen allen.
+
+Nature : personne

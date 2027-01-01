@@ -13,13 +13,13 @@
 
 ## Die Stadt des letzten Königs
 
-Pāʿū liegt in [[ʾEdom|ʾĔdōm]], dem Land südlich und östlich des Toten Meeres. Acht Könige folgen dort aufeinander, und nie geht der Thron vom Vater auf den Sohn über. Bei mehreren von ihnen nennt die Liste die Stadt. Der letzte, [[Hadad-mari-de-Mehetavʾel|Hădad]], ist in Pāʿū. Die *Genesis* schreibt seinen Namen [[Hadad-mari-de-Mehetavʾel|Hădař]], mit einem anderen Buchstaben am Ende. Der Text nennt auch seine **ʾishshāh**, [[Mehetavʾel-fille-de-Matred|Məhétavʾél]] (*Genesis* 36:39).
+Pāʿū liegt in [[ʾEdom|ʾĔdōm]], dem Land südlich und östlich des Toten Meeres. Acht Könige folgen dort aufeinander, und nie geht der Thron vom Vater auf den Sohn über. Bei mehreren von ihnen nennt die Liste die Stadt. Der letzte, [[Hadad-mari-de-Mehetavʾel|Hădad]], ist in Pāʿū. Die *Genesis* schreibt seinen Namen [[Hadad-mari-de-Mehetavʾel|Hădař]], mit einem anderen Buchstaben am Ende. Der Text nennt auch seine **ʾishshāh**, [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]] (*Genesis* 36:39).
 
 Nach ihm nennt die Liste keine Könige mehr, nur noch Sippenoberhäupter. Keine andere Erzählung führt nach Pāʿū, und niemand hat die Stadt wiedergefunden.
 
 ## Siehe auch
 
-Die dort leben: [[Hadad-mari-de-Mehetavʾel|Hădad]] und [[Mehetavʾel-fille-de-Matred|Məhétavʾél]]. Das Land: [[ʾEdom|ʾĔdōm]].
+Die dort leben: [[Hadad-mari-de-Mehetavʾel|Hădad]] und [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]]. Das Land: [[ʾEdom|ʾĔdōm]].
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Die dort leben: [[Hadad-mari-de-Mehetavʾel|Hădad]] und [[Mehetavʾel-fille-de-
 ## Source
 
 6464 · פָּעוּ
+
+Nature : lieu

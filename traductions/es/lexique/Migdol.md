@@ -10,19 +10,19 @@
 
 ## Entre la torre y el mar
 
-[[Yisraʾel|Yisřāʾél]] acaba de salir de [[Mitsrayim|Mitsřayim]]. **YHWH** dice a [[Mosheh|Moshèh]] que dé media vuelta y acampe «*entre Migdol y el mar*» (*Éxodo* 14:2).
+[[Yisraʾel|YisřāʾÉl]] acaba de salir de [[Mitsrayim|Mitsřayim]]. **YHWH** dice a [[Mosheh|Moshèh]] que dé media vuelta y acampe «*entre Migdol y el mar*» (*Éxodo* 14:2).
 
 El lugar parece una trampa. [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] pensará: «*Andan perdidos por el país, el desierto se ha cerrado sobre ellos*» (*Éxodo* 14:3). Los perseguirá. ==Es desde allí desde donde el pueblo cruzará el mar.==
 
 ## La puerta de Mitsřayim
 
-Siglos más tarde, [[Yerushalayim|Yəřūshālayim]] está destruida. Gente de [[Yehudah|Yəhūdāh]] se refugia en [[Mitsrayim|Mitsřayim]], y algunos se instalan en Migdol. [[Yirmeyahu|Yiřməyāhū]] les habla (*Jeremías* 44:1).
+Siglos más tarde, [[Yerushalayim|Yəřūshālayim]] está destruida. Gente de [[Yehudah|Yəhūdāh]] se refugia en [[Mitsrayim|Mitsřayim]], y algunos se instalan en Migdol. [[Yirmeyahu|YiřməYāhū]] les habla (*Jeremías* 44:1).
 
-La ciudad está al borde del país, del lado por donde se llega desde [[Kenaʿan|Kənaʿan]]. Para decir «todo [[Mitsrayim|Mitsřayim]]», [[Yeḥezqeʾl|Yəḥèzqéʾl]] dice: de Migdol a [[Seweneh|Səwénéh]] (*Ezequiel* 29:10 y 30:6).
+La ciudad está al borde del país, del lado por donde se llega desde [[Kenaʿan|Kənaʿan]]. Para decir «todo [[Mitsrayim|Mitsřayim]]», [[Yeḥezqeʾl|YəḥèzqÉʾl]] dice: de Migdol a [[Seweneh|Səwénéh]] (*Ezequiel* 29:10 y 30:6).
 
 ## ¿Una torre o dos?
 
-No se sabe si el campamento del *Éxodo* y la ciudad de [[Yirmeyahu|Yiřməyāhū]] son el mismo lugar. Un país puede tener varias torres. Unos textos de [[Mitsrayim|Mitsřayim]] conocen una fortaleza de este nombre en el camino de la costa, cerca del actual canal de Suez.
+No se sabe si el campamento del *Éxodo* y la ciudad de [[Yirmeyahu|YiřməYāhū]] son el mismo lugar. Un país puede tener varias torres. Unos textos de [[Mitsrayim|Mitsřayim]] conocen una fortaleza de este nombre en el camino de la costa, cerca del actual canal de Suez.
 
 ## Ver también
 
@@ -38,3 +38,5 @@ El que acampa allí: [[Mosheh|Moshèh]]. La ciudad vecina: [[Taḥpanḥes|Taḥ
 ## Source
 
 4024 · מִגְדֹּל
+
+Nature : lieu

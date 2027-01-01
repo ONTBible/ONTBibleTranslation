@@ -33,3 +33,5 @@ Brothers and sisters: [[Basemat|Bāsəmath]] and [[Reḥavʿam|Řəḥavʿām]].
 ## Source
 
 2955 · טָפַת
+
+Nature : personne

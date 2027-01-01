@@ -1,4 +1,4 @@
-# Yəshaʿyāh of the family of Məřāřī
+# YəshaʿYāh of the family of Məřāřī
 
 ## Pronunciation
 
@@ -11,21 +11,21 @@
 
 ## The **Shém**
 
-(*Yəshaʿyāh* / יְשַׁעְיָה) means “the deliverance of Yāh”. Yāh is a short form of **YHWH**.
+(*YəshaʿYāh* / יְשַׁעְיָה) means “the deliverance of Yāh”. Yāh is a short form of **YHWH**.
 
-## Come with Ḥăshavyāh
+## Come with ḤăshavYāh
 
-Yəshaʿyāh descends from [[Merari|Məřāřī]], one of the three sons of [[Lewi-fils-de-Yaʿaqov|Léwī]]. He is living at [[Kasifyaʾ|Kāsifyāʾ]], or near there, when envoys from [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] come to ask for men for the sanctuary of [[Yerushalayim|Yəřūshālayim]].
+YəshaʿYāh descends from [[Merari|Məřāřī]], one of the three sons of [[Lewi-fils-de-Yaʿaqov|Léwī]]. He is living at [[Kasifyaʾ|Kāsifyāʾ]], or near there, when envoys from [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] come to ask for men for the sanctuary of [[Yerushalayim|Yəřūshālayim]].
 
-He leaves. The verse names him with [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]], and counts twenty men of their kin, brothers and sons (*Ezra* 8:19).
+He leaves. The verse names him with [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]], and counts twenty men of their kin, brothers and sons (*Ezra* 8:19).
 
 ## The same name
 
 Three other people bear it.
 
-- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh, son of ʿĂthalyāh]]
-- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh, son of Ḥănanyāh]]
-- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh, father of ʾĪthīʾél]]
+- [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh, son of ʿĂthalYāh]]
+- [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh, son of ḤănanYāh]]
+- [[Yeshaʿyah-pere-d-ʾItiʾel|YəshaʿYāh, father of ʾĪthīʾÉl]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Three other people bear it.
 — · יְשַׁעְיָה
 
 Several people bear this name; the number 3470 belongs to all of them.
+
+Nature : personne

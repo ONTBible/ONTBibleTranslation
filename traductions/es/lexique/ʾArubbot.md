@@ -34,3 +34,5 @@ El administrador: [[Ben-Ḥesed|Bèn-Ḥèsèd]]. El rey: [[Shelomoh|Shəlomoh]]
 ## Source
 
 700 · אֲרֻבּוֹת
+
+Nature : lieu

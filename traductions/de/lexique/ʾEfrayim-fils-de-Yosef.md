@@ -20,7 +20,7 @@
 
 Dann führt [[Yosef-fils-de-Yaʿaqov|Yōséf]] sie vor ihn: den Älteren, [[Menashsheh-fils-de-Yosef|Mənashshèh]], zur rechten Hand des alten Mannes; den Jüngeren, ʾÈfřayim, zu seiner linken. Der alte Mann ==kreuzt die Hände== (*sikkél ʾèth-yādāw*). Er legt die rechte auf den Kopf von ʾÈfřayim, „*der der Jüngere war*“, und die linke auf [[Menashsheh-fils-de-Yosef|Mənashshèh]] (Genesis 48:14). [[Yosef-fils-de-Yaʿaqov|Yōséf]] will die Geste berichtigen. Der Vater lehnt ab: „*Ich weiß, mein Sohn, ich weiß*“ (Genesis 48:19).
 
-Und er stattet sie aus: „*Mit dir wird [[Yisraʾel|Yisřāʾél]] ausstatten und sagen: **ʾĔlohīm** mache dich wie ʾÈfřayim und wie [[Menashsheh-fils-de-Yosef|Mənashshèh]]*“ (Genesis 48:20). ==Er stellt ʾÈfřayim voran.== Wieder ist es der Jüngere, der vorgeht — wie [[Yitsḥāq]] vor [[Yishmaʿeʾl|Yishmāʿéʾl]], wie [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] vor [[ʿÉsāw]].
+Und er stattet sie aus: „*Mit dir wird [[Yisraʾel|YisřāʾÉl]] ausstatten und sagen: **ʾĔlohīm** mache dich wie ʾÈfřayim und wie [[Menashsheh-fils-de-Yosef|Mənashshèh]]*“ (Genesis 48:20). ==Er stellt ʾÈfřayim voran.== Wieder ist es der Jüngere, der vorgeht — wie [[Yitsḥāq]] vor [[Yishmaʿeʾl|YishmāʿÉʾl]], wie [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] vor [[ʿÉsāw]].
 
 ## Ein Vater in Trauer
 
@@ -32,7 +32,7 @@ Dann geht er zu seiner Frau, ein Sohn wird geboren, und er nennt ihn [[Beriʿah-
 
 Sein älterer Bruder: [[Menashsheh-fils-de-Yosef|Mənashshèh]].
 
-Der, der die Hände kreuzt: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], den die Erzählung hier [[Yisraʾel|Yisřāʾél]] nennt.
+Der, der die Hände kreuzt: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], den die Erzählung hier [[Yisraʾel|YisřāʾÉl]] nennt.
 
 Was aus seinem Namen wird: [[ʾÈfřayim]], der Stamm, dann das Reich des Nordens.
 
@@ -48,3 +48,5 @@ Das Wort, das sein **shém** trägt: **ʿŏnī**, die Beugung des Landes, in dem
 — · אֶפְרַיִם
 
 Der Name bezeichnet viel öfter den Stamm und das Reich als den Mann, von dem sie ihn haben.
+
+Nature : personne · peuple

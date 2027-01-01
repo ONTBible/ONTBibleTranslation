@@ -34,3 +34,5 @@ Su hijo: [[ʾAvidan|ʾĂvīdān]].
 ## Source
 
 1441 · גִּדְעֹנִי
+
+Nature : personne

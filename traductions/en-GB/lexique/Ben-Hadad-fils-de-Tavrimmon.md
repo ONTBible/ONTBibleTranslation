@@ -14,13 +14,13 @@
 
 ## An ally who is bought
 
-Bèn-Hădad reigns at [[Dammeseq|Dammèsèq]]. He has an agreement with [[Baʿshaʾ|Baʿshāʾ]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]]. But [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** of [[Yehudah|Yəhūdāh]], is threatened by [[Baʿshaʾ|Baʿshāʾ]]. He sends him silver and gold with this message: “*Go, break your **bəřīth** with [[Baʿshaʾ|Baʿshāʾ]]*”, your commitment to him (*1 Kings* 15:19).
+Bèn-Hădad reigns at [[Dammeseq|Dammèsèq]]. He has an agreement with [[Baʿshaʾ|Baʿshāʾ]], **mèlèkh** of [[Yisraʾel|YisřāʾÉl]]. But [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** of [[Yehudah|Yəhūdāh]], is threatened by [[Baʿshaʾ|Baʿshāʾ]]. He sends him silver and gold with this message: “*Go, break your **bəřīth** with [[Baʿshaʾ|Baʿshāʾ]]*”, your commitment to him (*1 Kings* 15:19).
 
 Bèn-Hădad accepts. He sends his troops against [[Dan|Dān]] and all the land of [[Naftali|Naftālī]] (*1 Kings* 15:20).
 
 ## The same one, or his son?
 
-In the time of [[ʾAḥʾav|ʾAḥʾāv]], a Bèn-Hădad attacks [[Yisraʾel|Yisřāʾél]]. Is he still the son of [[Tavrimmon|Tavřimmon]]? He says that his father took cities from the father of [[ʾAḥʾav|ʾAḥʾāv]] (*1 Kings* 20:34). Many therefore see him as another **mèlèkh** of the same name. The text does not decide.
+In the time of [[ʾAḥʾav|ʾAḥʾāv]], a Bèn-Hădad attacks [[Yisraʾel|YisřāʾÉl]]. Is he still the son of [[Tavrimmon|Tavřimmon]]? He says that his father took cities from the father of [[ʾAḥʾav|ʾAḥʾāv]] (*1 Kings* 20:34). Many therefore see him as another **mèlèkh** of the same name. The text does not decide.
 
 ## Drunk at noon
 
@@ -30,7 +30,7 @@ At noon, he is drinking with his allies in the tents. A small troop comes out of
 
 ## “He is my brother”
 
-His servants explain the defeat: the god of [[Yisraʾel|Yisřāʾél]] is a god of the mountains; on the plain, we will win. The next year, therefore, they fight on the plain, near [[ʾAfeq-de-la-guerre-d-ʾAram|ʾĂféq]]. They lose again, and Bèn-Hădad goes from room to room to hide (*1 Kings* 20:30).
+His servants explain the defeat: the god of [[Yisraʾel|YisřāʾÉl]] is a god of the mountains; on the plain, we will win. The next year, therefore, they fight on the plain, near [[ʾAfeq-de-la-guerre-d-ʾAram|ʾĂféq]]. They lose again, and Bèn-Hădad goes from room to room to hide (*1 Kings* 20:30).
 
 His men go out with sackcloth around their waists and ropes on their heads. They ask for his life. “*Is he still alive? He is my brother*”, answers [[ʾAḥʾav|ʾAḥʾāv]] (*1 Kings* 20:32). ==He has him get up into his chariot, makes a **bəřīth** with him, and lets him go.== A **nāvīʾ** reproaches him for it at once.
 
@@ -46,8 +46,8 @@ House: [[Tavrimmon|Tavřimmon]], the father.
 
 Two other people bear it.
 
-- [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad, son of Ḥăzāʾél]]
-- [[Ben-Hadad-maître-de-Ḥazaʾel|Bèn-Hădad, master of Ḥăzāʾél]]
+- [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad, son of ḤăzāʾÉl]]
+- [[Ben-Hadad-maître-de-Ḥazaʾel|Bèn-Hădad, master of ḤăzāʾÉl]]
 
 ## How we know this
 
@@ -60,3 +60,5 @@ Two other people bear it.
 — · בֶּן־הֲדַד
 
 Several people bear this name; the number 1130 belongs to all of them.
+
+Nature : personne

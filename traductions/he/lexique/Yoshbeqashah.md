@@ -32,3 +32,5 @@
 ## Source
 
 3436 · יׇשְׁבְּקָשָׁה
+
+Nature : personne

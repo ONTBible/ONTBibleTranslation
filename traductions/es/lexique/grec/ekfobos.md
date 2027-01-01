@@ -10,7 +10,7 @@
 
 Aquel de quien el miedo se ha apoderado por entero está (*ekfobos* / ἔκφοβος). *Fobos* es el miedo; *ek* lo refuerza. La palabra solo aparece dos veces, y las dos en una montaña.
 
-[[Kefaʾ|Kéfāʾ]] propone levantar tres tiendas, una para [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], una para [[Mosheh|Moshèh]], una para [[ʾEliyyahu|ʾÉliyyāhū]]. El relato explica enseguida: «*no sabía qué responder, porque se habían quedado* ekfoboi» (*Marcos* 9:6).
+[[Kefaʾ|Kéfāʾ]] propone levantar tres tiendas, una para [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], una para [[Mosheh|Moshèh]], una para [[ʾEliyyahu|ʾÉliYYāhū]]. El relato explica enseguida: «*no sabía qué responder, porque se habían quedado* ekfoboi» (*Marcos* 9:6).
 
 La otra montaña es aquella que ni siquiera un animal debía tocar. La carta a los Hebreos le hace decir a [[Mosheh|Moshèh]]: «*Estoy* ekfobos *y temblando*» (*Hebreos* 12:21). En *Deuteronomio* 9:19 ya dice «*tuve miedo*», pero ante la ira de **YHWH**, y sin hablar de temblar. La Septuaginta, la traducción griega de la Biblia hebrea, usa ahí justamente *ekfobos*.
 

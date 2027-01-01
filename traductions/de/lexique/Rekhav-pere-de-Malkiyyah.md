@@ -1,4 +1,4 @@
-# Řékhāv, Vater von Malkiyyāh
+# Řékhāv, Vater von MalkiYYāh
 
 ## Aussprache
 
@@ -14,11 +14,11 @@
 
 ## Die Leute aus den Zelten?
 
-[[Malkiyyah-fils-de-Rekhav|Malkiyyāh]], Sohn von Řékhāv, baut das Misttor wieder auf (*Nehemia* 3:14). Ein älterer [[Rekhav-pere-de-Yehonadav|Řékhāv]] hat einer bekannten Familie seinen Namen gegeben. Seine Nachkommen tranken keinen Wein, bauten keine Häuser und lebten in Zelten (*Jeremia* 35:6-10). Wenn [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]] aus dieser Familie ist, so ist er nun Bauherr und Vorsteher eines Bezirks, der „Haus des Weinbergs“ heißt. Der Text sagt nicht, ob es so ist.
+[[Malkiyyah-fils-de-Rekhav|MalkiYYāh]], Sohn von Řékhāv, baut das Misttor wieder auf (*Nehemia* 3:14). Ein älterer [[Rekhav-pere-de-Yehonadav|Řékhāv]] hat einer bekannten Familie seinen Namen gegeben. Seine Nachkommen tranken keinen Wein, bauten keine Häuser und lebten in Zelten (*Jeremia* 35:6-10). Wenn [[Malkiyyah-fils-de-Rekhav|MalkiYYāh]] aus dieser Familie ist, so ist er nun Bauherr und Vorsteher eines Bezirks, der „Haus des Weinbergs“ heißt. Der Text sagt nicht, ob es so ist.
 
 ## Siehe auch
 
-Der Sohn: [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]].
+Der Sohn: [[Malkiyyah-fils-de-Rekhav|MalkiYYāh]].
 
 ## Derselbe Name
 
@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · רֵכָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 7394 gehört ihnen allen.
+
+Nature : personne

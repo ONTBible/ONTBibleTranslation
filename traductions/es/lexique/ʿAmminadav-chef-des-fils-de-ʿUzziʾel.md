@@ -1,4 +1,4 @@
-# ʿAmmīnādāv, jefe de los hijos de ʿUzzīʾél
+# ʿAmmīnādāv, jefe de los hijos de ʿUzzīʾÉl
 
 ## Pronunciación
 
@@ -14,7 +14,7 @@
 
 ## El último de los seis jefes
 
-ʿAmmīnādāv trae a ciento doce hombres, los hijos de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] (*1 Crónicas* 15:10). Con él, la cuenta de los portadores está completa: seis jefes, y ochocientos sesenta y dos hombres. [[Dawid|Dāwid]] los llama junto con los dos **kohănīm**, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] y [[ʾEvyatar|ʾÈvyāthāř]] (*1 Crónicas* 15:11). Un hombre más antiguo lleva el mismo nombre: el [[ʿAmminadav-fils-de-Ram|suegro]] de [[ʾAharon|ʾAhăřon]], en el tiempo de la salida de [[Mitsrayim|Mitsřayim]] (*Éxodo* 6:23).
+ʿAmmīnādāv trae a ciento doce hombres, los hijos de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]] (*1 Crónicas* 15:10). Con él, la cuenta de los portadores está completa: seis jefes, y ochocientos sesenta y dos hombres. [[Dawid|Dāwid]] los llama junto con los dos **kohănīm**, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] y [[ʾEvyatar|ʾÈvyāthāř]] (*1 Crónicas* 15:11). Un hombre más antiguo lleva el mismo nombre: el [[ʿAmminadav-fils-de-Ram|suegro]] de [[ʾAharon|ʾAhăřon]], en el tiempo de la salida de [[Mitsrayim|Mitsřayim]] (*Éxodo* 6:23).
 
 ## El mismo nombre
 
@@ -34,3 +34,5 @@ Otras dos personas lo llevan.
 — · עַמִּינָדָב
 
 Varias personas llevan este nombre; el número 5992 es el de todas ellas.
+
+Nature : personne

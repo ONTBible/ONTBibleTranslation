@@ -8,7 +8,7 @@
 
 A strip of leather or cloth holds the garment tight around the body: this is the (*zōnē* / ζώνη), the belt. The English word “zone” comes from it. People slip their coins into it, and the Twelve must leave without any: no gold, no silver, no copper “*in your* zōnas” (*Matthew* 10:9).
 
-A belt can tell you who a man is. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] wears “*a* zōnēn *of leather around his waist*” (*Matthew* 3:4). A king had recognized [[ʾEliyyahu|ʾÉliyyāhū]] by his hair and his leather belt (*2 Kings* 1:8). [[Agabos]] takes the one that belongs to [[Shaʾul-de-Tarsos|Shāʾūl]], ties his own feet and hands with it, and announces that the man “*whose* zōnē *this is*” will be tied up in the same way (*Acts of the Apostles* 21:11).
+A belt can tell you who a man is. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] wears “*a* zōnēn *of leather around his waist*” (*Matthew* 3:4). A king had recognized [[ʾEliyyahu|ʾÉliYYāhū]] by his hair and his leather belt (*2 Kings* 1:8). [[Agabos]] takes the one that belongs to [[Shaʾul-de-Tarsos|Shāʾūl]], ties his own feet and hands with it, and announces that the man “*whose* zōnē *this is*” will be tied up in the same way (*Acts of the Apostles* 21:11).
 
 In the Septuagint, the Greek translation of the Hebrew Bible, six times out of ten the word stands for (*ʾavnét* / אַבְנֵט | *zōnē* / ζώνη), “the belt”. It is part of the clothing of the **kohén** (*Exodus* 28:4). In *Revelation*, it is made of gold and worn across the chest (*Revelation* 1:13).
 

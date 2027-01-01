@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · אַיָּה
 
 Varias personas llevan este nombre; el número 345 es el de todas ellas.
+
+Nature : personne

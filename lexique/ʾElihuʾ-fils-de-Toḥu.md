@@ -12,13 +12,13 @@
 
 (*ʾĔlīhūʾ* / אֱלִיהוּא). Le nom veut dire « il est mon **ʾÉl** », il est mon Dieu.
 
-## L'arrière-grand-père de Shəmūʾél
+## L'arrière-grand-père de ShəmūʾÉl
 
-Ce livre s'ouvre sur un homme de la montagne d'[[ʾEfrayim|ʾÈfřayim]], [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], le père de [[Shemuʾel|Shəmūʾél]]. Avant de raconter son histoire, il nomme quatre de ses ancêtres. ʾĔlīhūʾ est le deuxième en remontant : il est le grand-père d'[[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]] (*1 Samuel* 1:1).
+Ce livre s'ouvre sur un homme de la montagne d'[[ʾEfrayim|ʾÈfřayim]], [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], le père de [[Shemuʾel|ShəmūʾÉl]]. Avant de raconter son histoire, il nomme quatre de ses ancêtres. ʾĔlīhūʾ est le deuxième en remontant : il est le grand-père d'[[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]] (*1 Samuel* 1:1).
 
 ## Trois noms pour un seul homme ?
 
-Les *Chroniques* donnent deux fois la même famille, et l'homme qui se tient à sa place n'y porte pas le même nom. En *1 Chroniques* 6:12 (6:27), c'est ʾĔlīʾāv, « **ʾÉl** est père ». En *1 Chroniques* 6:19 (6:34), c'est ʾĔlīʾél, « mon Dieu est **ʾÉl** ».
+Les *Chroniques* donnent deux fois la même famille, et l'homme qui se tient à sa place n'y porte pas le même nom. En *1 Chroniques* 6:12 (6:27), c'est ʾĔlīʾāv, « **ʾÉl** est père ». En *1 Chroniques* 6:19 (6:34), c'est ʾĔlīʾÉl, « mon Dieu est **ʾÉl** ».
 
 Les trois noms commencent de la même façon, et le père de [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]] n'est pas trois hommes. On pense donc que c'est le même, sous trois formes de son nom. Aucun des textes ne l'explique.
 
@@ -35,7 +35,7 @@ Son fils : [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]].
 Deux autres personnes le portent.
 
 - [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ, chef de mille de Mənashshèh]]
-- [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ, fils de Bařakhʾél]]
+- [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ, fils de BařakhʾÉl]]
 
 ## D'où nous le savons
 
@@ -49,3 +49,5 @@ Deux autres personnes le portent.
 — · אֱלִיהוּא
 
 Plusieurs personnes portent ce nom ; le numéro 453 est le leur à toutes.
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 ## The nephew who kills a giant
 
-His father [[Shimʿah-fils-de-Yishay|Shimʿāh]] is a brother of [[Dawid|Dāwid]]. At [[Gat|Gath]], [[L-homme-immense-de-Gat|a man of very great height]], with six fingers on each hand and six toes on each foot, insults [[Yisraʾel|Yisřāʾél]]. It is Yəhōnāthān who strikes him down (*2 Samuel* 21:21; *1 Chronicles* 20:7).
+His father [[Shimʿah-fils-de-Yishay|Shimʿāh]] is a brother of [[Dawid|Dāwid]]. At [[Gat|Gath]], [[L-homme-immense-de-Gat|a man of very great height]], with six fingers on each hand and six toes on each foot, insults [[Yisraʾel|YisřāʾÉl]]. It is Yəhōnāthān who strikes him down (*2 Samuel* 21:21; *1 Chronicles* 20:7).
 
 The scene recalls another one. His uncle [[Dawid|Dāwid]], when very young, had answered the insults of another giant from [[Gat|Gath]], [[Golyat|Golyāth]].
 
@@ -36,10 +36,10 @@ Brother: [[Yonadav|Yōnādāv]].
 Six other people bear it.
 
 - [[Yehonatan|Yəhōnāthān, son of Shāʾūl]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān of the family of Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān of the family of ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, sent by Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, son of Géřəshom]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, son of ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, son of ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, the scribe]]
 
 ## How we know this
@@ -54,3 +54,5 @@ Six other people bear it.
 — · יְהוֹנָתָן
 
 Several people bear this name; the number 3083 belongs to all of them.
+
+Nature : personne

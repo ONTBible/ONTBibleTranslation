@@ -14,19 +14,19 @@
 
 ## Después de ʾĂḥīthofèl
 
-El consejero más escuchado de [[Dawid|Dāwid]] era [[ʾAḥitofel|ʾĂḥīthofèl]]. Lo traicionó para seguir a [[ʾAvshalom|ʾAvshālōm]], el hijo rebelde. Luego, viendo que ya no se escuchaba su consejo, se ahorcó (*2 Samuel* 17:23). Había que reemplazarlo. «*Después de [[ʾAḥitofel|ʾĂḥīthofèl]], Yəhōyādāʿ, hijo de [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]], y [[ʾEvyatar|ʾÈvyāthāř]]*» (*1 Crónicas* 27:34). Son, pues, dos los que ocupan su lugar. [[ʾEvyatar|ʾÈvyāthāř]] es un **kohén**, un hombre que sirve en el altar. De Yəhōyādāʿ, solo se sabe el nombre y el padre.
+El consejero más escuchado de [[Dawid|Dāwid]] era [[ʾAḥitofel|ʾĂḥīthofèl]]. Lo traicionó para seguir a [[ʾAvshalom|ʾAvshālōm]], el hijo rebelde. Luego, viendo que ya no se escuchaba su consejo, se ahorcó (*2 Samuel* 17:23). Había que reemplazarlo. «*Después de [[ʾAḥitofel|ʾĂḥīthofèl]], Yəhōyādāʿ, hijo de [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū]], y [[ʾEvyatar|ʾÈvyāthāř]]*» (*1 Crónicas* 27:34). Son, pues, dos los que ocupan su lugar. [[ʾEvyatar|ʾÈvyāthāř]] es un **kohén**, un hombre que sirve en el altar. De Yəhōyādāʿ, solo se sabe el nombre y el padre.
 
 ## Ver también
 
-Su casa: [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]], su padre.
+Su casa: [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū]], su padre.
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Yehoyadaʿ-kohen-avant-Tsefanyah|Yəhōyādāʿ, kohén antes que Tsəfanyāh]]
+- [[Yehoyadaʿ-kohen-avant-Tsefanyah|Yəhōyādāʿ, kohén antes que TsəfanYāh]]
 - [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ, marido de Yəhōshèvaʿ]]
-- [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ, padre de Bənāyāhū]]
+- [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ, padre de BənāYāhū]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras tres personas lo llevan.
 — · יְהוֹיָדָע
 
 Varias personas llevan este nombre; el número 3077 es el de todas ellas.
+
+Nature : personne

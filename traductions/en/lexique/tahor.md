@@ -41,7 +41,7 @@ In the story, the distinction is older than Sinai. Before the waters come, [[Noa
 
 ## Learning to tell them apart
 
-The **kohănīm** have the task of “*separating between… the tāméʾ and the tāhōř*”, and of teaching this to the people (Leviticus 10:10-11). [[Yeḥezqeʾl|Yəḥèzqéʾl]] says it again much later (Ezekiel 44:23). To tell one thing from another when the two are touching: that is the very work of **bīnāh**.
+The **kohănīm** have the task of “*separating between… the tāméʾ and the tāhōř*”, and of teaching this to the people (Leviticus 10:10-11). [[Yeḥezqeʾl|YəḥèzqÉʾl]] says it again much later (Ezekiel 44:23). To tell one thing from another when the two are touching: that is the very work of **bīnāh**.
 
 ## How we know this
 
@@ -53,7 +53,7 @@ The **kohănīm** have the task of “*separating between… the tāméʾ and th
 
 ## Formes
 
-tahor · tehorah · təhōřāh · təhořāh · tehorim · təhōřīm
+tahor · tehorah · təhōřāh · təhořāh
 
 ## Source
 

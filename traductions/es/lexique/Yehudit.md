@@ -34,3 +34,5 @@ Su **ʾīsh**: [[ʿEsaw|ʿÉsāw]].
 ## Source
 
 3067 · יְהוּדִית
+
+Nature : personne

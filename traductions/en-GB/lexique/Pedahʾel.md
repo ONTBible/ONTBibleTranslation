@@ -1,4 +1,4 @@
-# Pədahʾél
+# PədahʾÉl
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*Pədahʾél* / פְּדַהְאֵל). The name means “**ʾÉl** has redeemed”: God has paid to set free.
+(*PədahʾÉl* / פְּדַהְאֵל). The name means “**ʾÉl** has redeemed”: God has paid to set free.
 
 ## The list closes
 
-Pədahʾél, son of [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]], is the last of the ten leaders appointed. He represents [[Naftali|Naftālī]] (*Numbers* 34:28).
+PədahʾÉl, son of [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]], is the last of the ten leaders appointed. He represents [[Naftali|Naftālī]] (*Numbers* 34:28).
 
-The next verse sums up their task: “*These are the ones whom **YHWH** ordered to share out the inheritance to the sons of [[Yisraʾel|Yisřāʾél]], in the land of [[Kenaʿan|Kənaʿan]]*” (*Numbers* 34:29). When the lots are drawn, [[Naftali|Naftālī]]'s will also come out towards the end, second to last (*Joshua* 19:32).
+The next verse sums up their task: “*These are the ones whom **YHWH** ordered to share out the inheritance to the sons of [[Yisraʾel|YisřāʾÉl]], in the land of [[Kenaʿan|Kənaʿan]]*” (*Numbers* 34:29). When the lots are drawn, [[Naftali|Naftālī]]'s will also come out towards the end, second to last (*Joshua* 19:32).
 
 ## See also
 
@@ -30,3 +30,5 @@ House: [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]], the father.
 ## Source
 
 6300 · פְּדַהְאֵל
+
+Nature : personne

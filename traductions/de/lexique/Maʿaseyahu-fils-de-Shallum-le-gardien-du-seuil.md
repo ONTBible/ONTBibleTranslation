@@ -1,4 +1,4 @@
-# Maʿăséyāhū, Sohn von Shallum, dem Hüter der Schwelle
+# MaʿăséYāhū, Sohn von Shallum, dem Hüter der Schwelle
 
 ## Aussprache
 
@@ -11,13 +11,13 @@
 
 ## Der **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) bedeutet „Werk von Yāhū“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) bedeutet „Werk von Yāhū“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Sein Raum liegt im Erdgeschoss
 
-Um zu sagen, wo der Raum liegt, in den er die [[Rekhav-pere-de-Yehonadav|Řékhāvīm]] führt, nennt [[Yirmeyahu|Yiřməyāhū]] die Räume daneben: gleich nebenan der Raum der **sāřīm**, der hohen Beamten; darunter der von Maʿăséyāhū, „*Sohn von [[Shallum-pere-de-Maʿaseyahu|Shallum]], Hüter der Schwelle*“ (*Jeremia* 35:4).
+Um zu sagen, wo der Raum liegt, in den er die [[Rekhav-pere-de-Yehonadav|Řékhāvīm]] führt, nennt [[Yirmeyahu|YiřməYāhū]] die Räume daneben: gleich nebenan der Raum der **sāřīm**, der hohen Beamten; darunter der von MaʿăséYāhū, „*Sohn von [[Shallum-pere-de-Maʿaseyahu|Shallum]], Hüter der Schwelle*“ (*Jeremia* 35:4).
 
-Die Schwelle zu hüten war ein wichtiges Amt. Drei Männer hatten es inne, und sie nahmen das Geld entgegen, das das Volk zum Haus von **YHWH** brachte (*2. Könige* 22:4; 25:18). Der Satz sagt nicht klar, ob der Hüter Maʿăséyāhū ist oder sein Vater [[Shallum-pere-de-Maʿaseyahu|Shallum]].
+Die Schwelle zu hüten war ein wichtiges Amt. Drei Männer hatten es inne, und sie nahmen das Geld entgegen, das das Volk zum Haus von **YHWH** brachte (*2. Könige* 22:4; 25:18). Der Satz sagt nicht klar, ob der Hüter MaʿăséYāhū ist oder sein Vater [[Shallum-pere-de-Maʿaseyahu|Shallum]].
 
 ## Siehe auch
 
@@ -27,11 +27,11 @@ Das Haus: [[Shallum-pere-de-Maʿaseyahu|Shallum]], der Vater.
 
 Fünf weitere Personen tragen ihn.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, Oberhaupt der Stadt Yəřūshālayim]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, Sohn von ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, Sohn von ʿĂdāyāhū]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, Harfenspieler unter Dāwid]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, Beamter von ʿUzziyyāhū]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, Oberhaupt der Stadt Yəřūshālayim]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, Sohn von ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, Sohn von ʿĂdāYāhū]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, Harfenspieler unter Dāwid]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, Beamter von ʿUzziYYāhū]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Fünf weitere Personen tragen ihn.
 — · מַעֲשֵׂיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 4641 gehört ihnen allen.
+
+Nature : personne

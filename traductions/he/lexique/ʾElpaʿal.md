@@ -37,3 +37,5 @@
 ## Source
 
 508 · אֶלְפַּעַל
+
+Nature : personne

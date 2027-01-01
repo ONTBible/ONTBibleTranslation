@@ -40,3 +40,5 @@
 ## Source
 
 5878 · עֵין חֲרֹד
+
+Nature : lieu

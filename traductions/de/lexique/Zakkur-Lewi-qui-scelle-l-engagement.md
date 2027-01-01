@@ -14,9 +14,9 @@
 
 ## Der zwölfte der Ləwiyyim
 
-Zakkūř setzt sein Siegel auf die Verpflichtung des Volkes, vor [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]] (*Nehemia* 10:13 (10:12)).
+Zakkūř setzt sein Siegel auf die Verpflichtung des Volkes, vor [[Shereveyah-Lewi-qui-scelle-l-engagement|ShéřévəYāh]] (*Nehemia* 10:13 (10:12)).
 
-Ein anderer [[Zakkur-fils-de-Mattanyah|Zakkūř]] ist der Vater von [[Ḥanan-fils-de-Zakkur|Ḥānān]], einem Vertrauensmann, dem [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] die Aufgabe gibt, Getreide, Wein und Öl unter den [[Lewi|Ləwiyyim]] zu verteilen (*Nehemia* 13:13). Die beiden Zakkūř haben ungefähr zur selben Zeit gelebt. Der Text bringt sie nicht miteinander in Verbindung, und der Name war verbreitet: Ein dritter hat ein Stück der Mauer wieder aufgebaut (*Nehemia* 3:2).
+Ein anderer [[Zakkur-fils-de-Mattanyah|Zakkūř]] ist der Vater von [[Ḥanan-fils-de-Zakkur|Ḥānān]], einem Vertrauensmann, dem [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] die Aufgabe gibt, Getreide, Wein und Öl unter den [[Lewi|Ləwiyyim]] zu verteilen (*Nehemia* 13:13). Die beiden Zakkūř haben ungefähr zur selben Zeit gelebt. Der Text bringt sie nicht miteinander in Verbindung, und der Name war verbreitet: Ein dritter hat ein Stück der Mauer wieder aufgebaut (*Nehemia* 3:2).
 
 ## Derselbe Name
 
@@ -25,9 +25,9 @@ Sieben weitere Personen tragen ihn.
 - [[Zakkur-de-la-famille-de-Bigway|Zakkūř aus der Familie von Bigway]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, Sohn von ʾImřī]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, Sohn von ʾĀsāf]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř, Sohn von Mattanyāh]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, Sohn von Yaʿăziyyāhū]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, Sohn von Ḥammūʾél]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, Sohn von MattanYāh]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, Sohn von YaʿăziYYāhū]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, Sohn von ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, Vater von Shammūaʿ]]
 
 ## Woher wir das wissen
@@ -42,3 +42,5 @@ Sieben weitere Personen tragen ihn.
 — · זַכּוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2139 gehört ihnen allen.
+
+Nature : personne

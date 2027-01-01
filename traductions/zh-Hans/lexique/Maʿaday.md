@@ -22,3 +22,5 @@ Maʿăday（玛亚˘达伊）排在 [[Bani-ancêtre-de-la-famille-de-Maʿaday|B�
 ## Source
 
 4572 · מַעֲדַי
+
+Nature : personne

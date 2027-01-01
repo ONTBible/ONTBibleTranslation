@@ -36,3 +36,5 @@ Otras dos personas lo llevan.
 — · אֲחִימֶלֶךְ
 
 Varias personas llevan este nombre; el número 288 es el de todas ellas.
+
+Nature : personne

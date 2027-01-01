@@ -8,7 +8,7 @@
 
 Ein Tautropfen löst sich und fällt. Etwas fällt vom Felsen. (*Apopiptō* / ἀποπίπτω) heißt ==abfallen, sich lösen und fallen==: *piptō*, fallen, mit *apo*, „weg von“.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] sieht nichts mehr, seit jenem Augenblick auf dem Weg. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] kommt ins Haus und legt ihm die Hände auf. „*Und sofort* apepesan *es ihm von den Augen wie Schuppen, und er konnte wieder sehen*“ (*Apostelgeschichte* 9:18). Der Text schreibt „wie“: Er vergleicht, er behauptet nicht, dass es Schuppen waren.
+[[Shaʾul-de-Tarsos|Shāʾūl]] sieht nichts mehr, seit jenem Augenblick auf dem Weg. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] kommt ins Haus und legt ihm die Hände auf. „*Und sofort* apepesan *es ihm von den Augen wie Schuppen, und er konnte wieder sehen*“ (*Apostelgeschichte* 9:18). Der Text schreibt „wie“: Er vergleicht, er behauptet nicht, dass es Schuppen waren.
 
 ## Woher wir das wissen
 

@@ -37,3 +37,5 @@ Otra persona lo lleva.
 — · נֵרְגַּל שַׁרְאֶצֶר
 
 Varias personas llevan este nombre; el número 5371 es el de todas ellas.
+
+Nature : personne

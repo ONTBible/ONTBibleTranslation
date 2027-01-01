@@ -22,9 +22,9 @@ The Septuagint reads a title there: in *Leviticus* 18:21, it translates *arkhōn
 
 No verse describes the Molèkh. He is given no story, no statue, no word. The text describes ==an act==: *lə-haʿăvīř* (לְהַעֲבִיר), ==to make== a son or a daughter ==pass through the fire==, for the Molèkh.
 
-The act has a place: the [[Tofet|Tofèth]], in the valley of [[Hinnom|Bèn-Hinnom]], at the foot of [[Yerushalayim|Yəřūshālayim]]. [[Yoʾshiyyāhū]] makes it impure ==so that no one may make his child pass through there again== (*2 Kings* 23:10).
+The act has a place: the [[Tofet|Tofèth]], in the valley of [[Hinnom|Bèn-Hinnom]], at the foot of [[Yerushalayim|Yəřūshālayim]]. [[YoʾshiYYāhū]] makes it impure ==so that no one may make his child pass through there again== (*2 Kings* 23:10).
 
-The *Tōřāh* forbids it by linking it to the **Shém**: to give of one's offspring to make it pass to the Molèkh is ==to profane the **Shém**== of one's **ʾĔlohīm** (*Leviticus* 18:21). And [[Yirmeyahu|Yiřməyāhū]] has **YHWH** say a very harsh sentence: this act, ==“I did not command it, and it did not come up on my **lév**”== (*Jeremiah* 32:35).
+The *Tōřāh* forbids it by linking it to the **Shém**: to give of one's offspring to make it pass to the Molèkh is ==to profane the **Shém**== of one's **ʾĔlohīm** (*Leviticus* 18:21). And [[Yirmeyahu|YiřməYāhū]] has **YHWH** say a very harsh sentence: this act, ==“I did not command it, and it did not come up on my **lév**”== (*Jeremiah* 32:35).
 
 In *1 Kings* 11:7, the Molèkh is ==the horror of the sons of [[ʿAmmōn]]== — where the neighboring verses name [[Milkom]]. One god under two names, or two gods: the text does not say.
 
@@ -60,3 +60,5 @@ The neighboring gods: [[Kemosh|Kəmōsh]], [[Baʿal]].
 
 4432 · מֹלֶךְ
 G3434 · Μολόχ
+
+Nature : dieu

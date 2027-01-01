@@ -15,7 +15,7 @@
 
 ## Among those who explain
 
-Shabbəthay is the sixth of the thirteen men who help the people understand the *tōřāh*, between [[ʿAqquv-qui-explique-la-torah|ʿAqqūv]] and [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Nehemiah* 8:7).
+Shabbəthay is the sixth of the thirteen men who help the people understand the *tōřāh*, between [[ʿAqquv-qui-explique-la-torah|ʿAqqūv]] and [[Hodiyyah-qui-explique-la-torah|HōdiYYāh]] (*Nehemiah* 8:7).
 
 A [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]], “*the [[Lewi|Léwī]]*”, was already involved in the matter of the marriages with foreign women (*Ezra* 10:15). [[Shabbetay-charge-des-travaux-du-dehors|Another]], a leader of [[Lewi|Ləwiyyim]], directs the outside work of the temple (*Nehemiah* 11:16). The name is rare, and all three live in the same period. They may be a single man, but the text does not say so.
 
@@ -38,3 +38,5 @@ Two other people bear it.
 — · שַׁבְּתַי
 
 Several people bear this name; the number 7678 belongs to all of them.
+
+Nature : personne

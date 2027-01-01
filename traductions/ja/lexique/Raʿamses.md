@@ -14,7 +14,7 @@
 
 ## Pařʿoh（パㇽʿオ）のためのれんが
 
-[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）で[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の子らの数が増え、[[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]（パㇽʿオ）は不安になります。重い荷で押しつぶそうと、労役の監督たちを民の上に置きます。民は働きます。「*そして民は、[[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]（パㇽʿオ）のために、たくわえの町[[Pitom|Pithom]]（ピソ゚ㇺ）とŘaʿamsés（ラʿアㇺセーㇲ）を建てた*」（*出エジプト記* 1:11）。
+[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）で[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の子らの数が増え、[[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]（パㇽʿオ）は不安になります。重い荷で押しつぶそうと、労役の監督たちを民の上に置きます。民は働きます。「*そして民は、[[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]（パㇽʿオ）のために、たくわえの町[[Pitom|Pithom]]（ピソ゚ㇺ）とŘaʿamsés（ラʿアㇺセーㇲ）を建てた*」（*出エジプト記* 1:11）。
 
 たくわえの町とは、穀物や食べ物をしまっておくための町です。
 
@@ -39,3 +39,5 @@
 ## Source
 
 7486 · רַעַמְסֵס
+
+Nature : lieu

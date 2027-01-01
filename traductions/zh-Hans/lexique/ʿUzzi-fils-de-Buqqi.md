@@ -14,9 +14,9 @@
 
 ## 一个看不见的家族
 
-ʿUzzī（伍兹济¯）出自 **kohănīm**（科哈˘尼¯姆）的家族，就是在圣所供职的人。他是 [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]]（布刻季¯）的儿子，[[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]]（泽喇合雅¯°）的父亲（*历代志上* 5:31-32 (6:5-6)）。把 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）算作第一代，他就是第六代。
+ʿUzzī（伍兹济¯）出自 **kohănīm**（科哈˘尼¯姆）的家族，就是在圣所供职的人。他是 [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]]（布刻季¯）的儿子，[[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]]（泽喇合雅¯°）的父亲（*历代志上* 5:31-32 (6:5-6)）。把 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）算作第一代，他就是第六代。
 
-[[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）小时候，圣所在 [[Shiloh]]（席罗°）。那时的 **kohén**（科亥恩）叫 [[ʿEli-kohen-à-Shiloh|ʿÉlī]]（蔼利¯；*撒母耳记上* 1:9）。==可是 [[ʿEli-kohen-à-Shiloh|ʿÉlī]]（蔼利¯）不在 ʿUzzī（伍兹济¯）的这份名单里。==可见在 [[Shiloh]]（席罗°）供职的是另一支。那段时间 ʿUzzī（伍兹济¯）家在做什么？文本没有说。
+[[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）小时候，圣所在 [[Shiloh]]（席罗°）。那时的 **kohén**（科亥恩）叫 [[ʿEli-kohen-à-Shiloh|ʿÉlī]]（蔼利¯；*撒母耳记上* 1:9）。==可是 [[ʿEli-kohen-à-Shiloh|ʿÉlī]]（蔼利¯）不在 ʿUzzī（伍兹济¯）的这份名单里。==可见在 [[Shiloh]]（席罗°）供职的是另一支。那段时间 ʿUzzī（伍兹济¯）家在做什么？文本没有说。
 
 ## 留在名册里
 
@@ -26,13 +26,13 @@
 
 家人：父亲 [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]]（布刻季¯）。
 
-儿子：[[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]]（泽喇合雅¯°）。
+儿子：[[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]]（泽喇合雅¯°）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|Yədaʿyāh（耶达鄂雅¯°）家族的 ʿUzzī（伍兹济¯）]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|YədaʿYāh（耶达鄂雅¯°）家族的 ʿUzzī（伍兹济¯）]]
 - [[ʿUzzi-fils-de-Belaʿ|ʿUzzī（伍兹济¯），Bèlaʿ（别拉鄂）的儿子]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī（伍兹济¯），Bānī（巴¯尼¯）的儿子]]
 - [[ʿUzzi-fils-de-Mikhri|ʿUzzī（伍兹济¯），Mikhřī（米赫哩¯）的儿子]]
@@ -51,3 +51,5 @@
 — · עֻזִּי
 
 叫这个名字的不止一个人；编号 5813 是他们共用的。
+
+Nature : personne

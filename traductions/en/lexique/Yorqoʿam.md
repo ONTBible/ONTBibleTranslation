@@ -32,3 +32,5 @@ House: [[Raḥam|Řaḥam]], the father.
 ## Source
 
 3421 · יָרְקֳעָם
+
+Nature : personne

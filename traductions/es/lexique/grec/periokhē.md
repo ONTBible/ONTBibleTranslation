@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un libro no tiene todavía versículos numerados. Para decir qué trozo se lee, hay que dar sus palabras. Es lo que hace el relato de *Hechos de los Apóstoles*, cuando un hombre lee a [[Yeshaʿyahu|Yəshaʿyāhū]] sentado en su carro: «*la* periokhē *de la Escritura que leía era esta: Como una oveja fue llevado al matadero*» (*Hechos de los Apóstoles* 8:32).
+Un libro no tiene todavía versículos numerados. Para decir qué trozo se lee, hay que dar sus palabras. Es lo que hace el relato de *Hechos de los Apóstoles*, cuando un hombre lee a [[Yeshaʿyahu|YəshaʿYāhū]] sentado en su carro: «*la* periokhē *de la Escritura que leía era esta: Como una oveja fue llevado al matadero*» (*Hechos de los Apóstoles* 8:32).
 
 La (*periokhē* / περιοχή) viene de *periekhō*, «rodear, contener». Es primero un recinto, un contorno, y luego ==la parte de un libro que se delimita==. La palabra sirvió también para el contenido resumido de una obra.
 

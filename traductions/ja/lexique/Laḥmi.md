@@ -31,3 +31,5 @@ Laḥmī（ラ゚ʿㇵミー）は[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱテ�
 ## Source
 
 3902 · לַחְמִי
+
+Nature : personne

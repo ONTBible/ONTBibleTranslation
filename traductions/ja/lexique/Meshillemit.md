@@ -34,3 +34,5 @@ Məshillémīth（メ˘シッレ゚ーミーㇲ゚）は[[ʾImmer-pere-de-Meshil
 ## Source
 
 4921 · מְשִׁלֵּמִית
+
+Nature : personne

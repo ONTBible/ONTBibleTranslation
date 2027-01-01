@@ -1,4 +1,4 @@
-# ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yəhallèlʾél（耶哈勒列勒埃勒）的儿子
+# ʿĂzařYāhū（亚˘扎尔雅¯胡¯），YəhallèlʾÉl（耶哈勒列勒埃勒）的儿子
 
 ## 读音
 
@@ -11,28 +11,28 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʿĂzařyāhū* / עֲזַרְיָהוּ）（亚˘扎尔雅¯胡¯）的意思是“**YHWH** 帮助了”。
+（*ʿĂzařYāhū* / עֲזַרְיָהוּ）（亚˘扎尔雅¯胡¯）的意思是“**YHWH** 帮助了”。
 
 ## 第四个站起来的人
 
-**mèlèkh**（麦列赫） [[ʾAḥaz|ʾĀḥāz]]（阿¯海¯兹）关了圣殿的门。他的儿子 [[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）作王的头一个月就把门重新打开。他把 **kohănīm**（科哈˘尼¯姆）和 [[Lewi|Ləwiyyim]]（乐威伊易姆）召集到东边的广场上，对他们说：“*我的孩子们，不要再懈怠了*”（*历代志下* 29:11）。ʿĂzařyāhū（亚˘扎尔雅¯胡¯）属于 [[Merari|Məřāřī]]（默喇¯哩¯）那一支。有十四个 [[Lewi|Ləwiyyim]]（乐威伊易姆）站起来响应，他是第四个（*历代志下* 29:12）。
+**mèlèkh**（麦列赫） [[ʾAḥaz|ʾĀḥāz]]（阿¯海¯兹）关了圣殿的门。他的儿子 [[Ḥizqiyyahu|ḤizqiYYāhū]]（希兹季伊雅¯胡¯）作王的头一个月就把门重新打开。他把 **kohănīm**（科哈˘尼¯姆）和 [[Lewi|Ləwiyyim]]（乐威伊易姆）召集到东边的广场上，对他们说：“*我的孩子们，不要再懈怠了*”（*历代志下* 29:11）。ʿĂzařYāhū（亚˘扎尔雅¯胡¯）属于 [[Merari|Məřāřī]]（默喇¯哩¯）那一支。有十四个 [[Lewi|Ləwiyyim]]（乐威伊易姆）站起来响应，他是第四个（*历代志下* 29:12）。
 
 ## 另见
 
-家人：父亲 [[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél]]（耶哈勒列勒埃勒）。
+家人：父亲 [[Yehallelʾel-pere-de-ʿAzaryahu|YəhallèlʾÉl]]（耶哈勒列勒埃勒）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Nāthān（纳¯撒¯恩）的儿子]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yəhōḥānān（耶荷¯海¯纳¯恩）的儿子]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yəřoḥām（耶啰海¯姆）的儿子]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），ʿŌdéd（俄¯代德）的儿子]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），ʿŌvéd（俄¯韦德）的儿子]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），ʿUzziyyāhū（伍兹济伊雅¯胡¯）时期为首的 kohén（科亥恩）]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期为首的 kohén（科亥恩）]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yōʾél（约¯埃勒）的父亲]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），Nāthān（纳¯撒¯恩）的儿子]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），Yəhōḥānān（耶荷¯海¯纳¯恩）的儿子]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），Yəřoḥām（耶啰海¯姆）的儿子]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），ʿŌdéd（俄¯代德）的儿子]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），ʿŌvéd（俄¯韦德）的儿子]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），ʿUzziYYāhū（伍兹济伊雅¯胡¯）时期为首的 kohén（科亥恩）]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期为首的 kohén（科亥恩）]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），YōʾÉl（约¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@
 — · עֲזַרְיָהוּ
 
 叫这个名字的不止一个人；编号 5838 是他们共用的。
+
+Nature : personne

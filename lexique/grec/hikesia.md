@@ -11,7 +11,7 @@
 
 Le grec appelle *hiketēs* le suppliant, celui qui vient demander secours. Sa prière est l'(*hikesia* / ἱκεσία). Une cité entière peut en faire une, par des supplications publiques.
 
-[[Shet|Shéth]] et sa mère [[Ḥawwah|Ḥawwāh]] pleurent près du Jardin. Ils demandent l'huile de l'arbre pour [[ʾadam|ʾĀdām]] malade. [[Mikhaʾel|Mīkhāʾél]] vient leur répondre : « *Ne te fatigue pas à prier dans cette* hikesia *au sujet de l'arbre où coule l'huile* » (*Apocalypse de Moïse*, chapitre 13).
+[[Shet|Shéth]] et sa mère [[Ḥawwah|Ḥawwāh]] pleurent près du Jardin. Ils demandent l'huile de l'arbre pour [[ʾadam|ʾĀdām]] malade. [[Mikhaʾel|MīkhāʾÉl]] vient leur répondre : « *Ne te fatigue pas à prier dans cette* hikesia *au sujet de l'arbre où coule l'huile* » (*Apocalypse de Moïse*, chapitre 13).
 
 La demande est refusée pour maintenant. Il parle ensuite des derniers temps, où tout **bāsāř** se relèvera.
 

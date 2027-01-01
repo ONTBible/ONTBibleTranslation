@@ -13,7 +13,7 @@
 
 ## Qəʿīlāh（客依¯拉¯°）的另一半
 
-Bawway（巴邬娃伊）是 **sař**（萨尔），就是首领，管理 [[Qeʿilah|Qəʿīlāh]]（客依¯拉¯°）地区的一半。另一半由 [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]]（海˘沙弗雅¯°）管理。这两半的人并排修 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙（*尼希米记* 3:17-18）。
+Bawway（巴邬娃伊）是 **sař**（萨尔），就是首领，管理 [[Qeʿilah|Qəʿīlāh]]（客依¯拉¯°）地区的一半。另一半由 [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]]（海˘沙弗雅¯°）管理。这两半的人并排修 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙（*尼希米记* 3:17-18）。
 
 过了六节，[[Binnuy-fils-de-Ḥenadad|Binnūy]]（比恩努¯伊），也是 [[Ḥenadad-pere-de-Binnuy|Ḥénādād]]（黑纳¯达¯德）的儿子，修了“*第二段*”（*尼希米记* 3:24）。在希伯来文里，这两个名字很像。也许是同一个人，名字被抄错了，也许是两兄弟。
 
@@ -30,3 +30,5 @@ Bawway（巴邬娃伊）是 **sař**（萨尔），就是首领，管理 [[Qeʿi
 ## Source
 
 942 · בַּוַּי
+
+Nature : personne

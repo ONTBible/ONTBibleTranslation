@@ -1,4 +1,4 @@
-# Qavtsəʾél
+# QavtsəʾÉl
 
 ## Prononciation
 
@@ -12,19 +12,19 @@
 
 ## Le **Shém**
 
-(*Qavtsəʾél* / קַבְצְאֵל). Le nom dit sans doute « **ʾÉl** rassemble ». On y entend *qāvats*, rassembler, le geste du berger qui ramène ses bêtes.
+(*QavtsəʾÉl* / קַבְצְאֵל). Le nom dit sans doute « **ʾÉl** rassemble ». On y entend *qāvats*, rassembler, le geste du berger qui ramène ses bêtes.
 
 ## Au bout du pays
 
-C'est une ville du midi de [[Yehudah|Yəhūdāh]], tout près de la frontière d'[[ʾEdom|ʾĔdōm]]. Quand le texte compte les villes de la tribu, il commence par ce bout-là, et Qavtsəʾél vient en premier (*Josué* 15:21).
+C'est une ville du midi de [[Yehudah|Yəhūdāh]], tout près de la frontière d'[[ʾEdom|ʾĔdōm]]. Quand le texte compte les villes de la tribu, il commence par ce bout-là, et QavtsəʾÉl vient en premier (*Josué* 15:21).
 
-Un homme en a fait connaître le nom. [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] vient de là. Un jour de neige, il descend dans une citerne et y tue un lion (*2 Samuel* 23:20). Il commandera un jour l'armée de [[Shelomoh|Shəlomoh]].
+Un homme en a fait connaître le nom. [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] vient de là. Un jour de neige, il descend dans une citerne et y tue un lion (*2 Samuel* 23:20). Il commandera un jour l'armée de [[Shelomoh|Shəlomoh]].
 
-Après l'exil, des gens de [[Yehudah|Yəhūdāh]] s'y installent de nouveau. Le nom s'écrit alors *Yəqavtsəʾél* (*Néhémie* 11:25). Personne ne sait plus où était la ville.
+Après l'exil, des gens de [[Yehudah|Yəhūdāh]] s'y installent de nouveau. Le nom s'écrit alors *YəqavtsəʾÉl* (*Néhémie* 11:25). Personne ne sait plus où était la ville.
 
 ## Voir aussi
 
-Celui qui en vient : [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. Le pays : [[Yehudah|Yəhūdāh]], et [[ʾEdom|ʾĔdōm]] de l'autre côté.
+Celui qui en vient : [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]]. Le pays : [[Yehudah|Yəhūdāh]], et [[ʾEdom|ʾĔdōm]] de l'autre côté.
 
 ## D'où nous le savons
 
@@ -35,3 +35,5 @@ Celui qui en vient : [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. Le pays : [[Y
 ## Source
 
 6909 · קַבְצְאֵל
+
+Nature : lieu

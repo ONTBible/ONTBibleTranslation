@@ -15,7 +15,7 @@ Ein Mann sieht Zeichen auf einer Schriftrolle. Er erkennt sie, und die Wörter s
 
 ### Mit lauter Stimme
 
-Bei „lesen“ denken wir an ein stilles Auge. Hier hört man das Lesen. [[Filippos-un-des-Sept|Filippos]] läuft neben einem Wagen her, er hört den Mann darin [[Yeshaʿyahu|Yəshaʿyāhū]] lesen und spielt mit den beiden Verben: „Ginōskeis *du denn, was du* anaginōskeis?“ (*Apostelgeschichte* 8:30), verstehst du, was du liest?
+Bei „lesen“ denken wir an ein stilles Auge. Hier hört man das Lesen. [[Filippos-un-des-Sept|Filippos]] läuft neben einem Wagen her, er hört den Mann darin [[Yeshaʿyahu|YəshaʿYāhū]] lesen und spielt mit den beiden Verben: „Ginōskeis *du denn, was du* anaginōskeis?“ (*Apostelgeschichte* 8:30), verstehst du, was du liest?
 
 In [[Natsrat|Nātsəřath]] geht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] an einem *shabbāth* in die Synagoge „*und stand auf, um zu lesen*“ (*Lukas* 4:16). Auch die Briefe von [[Shaʾul-de-Tarsos|Shāʾūl]] sind dafür gemacht. Wenn der Kolosserbrief bei ihnen vorgelesen ist, soll er auch bei ihren Nachbarn vorgelesen werden (*Kolosser* 4:16).
 

@@ -1,4 +1,4 @@
-# ʿÈzřāʾ, Sohn von Səřāyāh
+# ʿÈzřāʾ, Sohn von SəřāYāh
 
 ## Aussprache
 
@@ -14,7 +14,7 @@
 
 ## Ein geübter Schreiber
 
-ʿÈzřāʾ lebt in [[Bavel|Bāvèl]], in einer Familie von **kohănīm**, denen, die im Heiligtum dienen. Das Buch geht vom Sohn zum Vater zurück, über sechzehn Namen, bis zu [[ʾAharon|ʾAhăřon]], dem ersten von ihnen. Es nennt ihn Sohn von [[Serayah-fils-d-ʿAzaryah|Səřāyāh]]; das Wort kann auch Nachkomme bedeuten.
+ʿÈzřāʾ lebt in [[Bavel|Bāvèl]], in einer Familie von **kohănīm**, denen, die im Heiligtum dienen. Das Buch geht vom Sohn zum Vater zurück, über sechzehn Namen, bis zu [[ʾAharon|ʾAhăřon]], dem ersten von ihnen. Es nennt ihn Sohn von [[Serayah-fils-d-ʿAzaryah|SəřāYāh]]; das Wort kann auch Nachkomme bedeuten.
 
 Er ist „*ein geübter Schreiber in der* tōřāh *von [[Mosheh|Moshèh]]*“ (*Esra* 7:6). Die *tōřāh*, das sind die Weisungen, die **YHWH** seinem Volk gegeben hat. ʿÈzřāʾ hat drei Dinge beschlossen: sie zu erforschen, sie zu tun und sie zu lehren (*Esra* 7:10). Der **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] lässt ihn nach [[Yerushalayim|Yəřūshālayim]] ziehen, mit Gold, Silber und einem Brief. Er beauftragt ihn auch, Richter zu ernennen.
 
@@ -28,7 +28,7 @@ Da fasten sie, und sie brechen auf. Vier Monate nach dem Aufbruch aus [[Bavel|B�
 
 Dort berichtet man ihm, dass Männer Frauen aus anderen Völkern geheiratet haben, sogar **kohănīm** und Oberhäupter. Er zerreißt sein Gewand und seinen Mantel. Er reißt sich Haare vom Kopf und aus dem Bart, dann bleibt er niedergeschlagen sitzen bis zum Abend (*Esra* 9:3-4).
 
-Er betet weinend vor dem Haus Gottes, und eine Menge weint mit ihm. [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] schlägt vor, diese Frauen und ihre Kinder wegzuschicken. ʿÈzřāʾ lässt die Oberhäupter schwören. Dann zieht er sich in einen Raum zurück, ohne zu essen und zu trinken (*Esra* 10:6). Alle werden aufgerufen, innerhalb von drei Tagen zu kommen. Bald sind die Männer von [[Yehudah|Yəhūdāh]] auf dem Platz, zitternd, im Regen. Er spricht im Stehen zu ihnen, und sie willigen ein.
+Er betet weinend vor dem Haus Gottes, und eine Menge weint mit ihm. [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh]] schlägt vor, diese Frauen und ihre Kinder wegzuschicken. ʿÈzřāʾ lässt die Oberhäupter schwören. Dann zieht er sich in einen Raum zurück, ohne zu essen und zu trinken (*Esra* 10:6). Alle werden aufgerufen, innerhalb von drei Tagen zu kommen. Bald sind die Männer von [[Yehudah|Yəhūdāh]] auf dem Platz, zitternd, im Regen. Er spricht im Stehen zu ihnen, und sie willigen ein.
 
 ## Auf dem hölzernen Podest
 
@@ -44,7 +44,7 @@ Als die Mauer fertig ist, gehen zwei Züge oben auf ihr herum und singen. ʿÈz�
 
 ## Siehe auch
 
-Das Haus: [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], der Vater.
+Das Haus: [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], der Vater.
 
 Der Bruder: [[Yehotsadaq|Yəhōtsādāq]].
 
@@ -66,3 +66,5 @@ Eine weitere Person trägt ihn.
 — · עֶזְרָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 5830 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yəhallèlʾél, Vater von Zīf
+# YəhallèlʾÉl, Vater von Zīf
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Yəhallèlʾél* / יְהַלֶּלְאֵל). Der Name bedeutet „er wird **ʾÉl** loben“, er wird Gott besingen. Das Verb ist das von *halləlū Yāh*, „lobt Yāh“ (*Psalmen* 113:1).
+(*YəhallèlʾÉl* / יְהַלֶּלְאֵל). Der Name bedeutet „er wird **ʾÉl** loben“, er wird Gott besingen. Das Verb ist das von *halləlū Yāh*, „lobt Yāh“ (*Psalmen* 113:1).
 
 ## Vier Söhne und kein genannter Vater
 
-Die Zeile beginnt mit ihm: „*und die Söhne von Yəhallèlʾél: [[Zif|Zīf]] und [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] und [[ʾAsarʾel|ʾĂsařʾél]]*“ (*1. Chronik* 4:16). Der Vers davor spricht von [[ʾElah-fils-de-Kalev|ʾÉlāh]], dem Sohn von [[Kalev|Kālév]]. Yəhallèlʾél ist vielleicht aus diesem Haus, aber die Verbindung steht nicht da. Der andere [[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél]] der Bibel gehört zum Stamm [[Lewi|Léwī]] (*2. Chronik* 29:12).
+Die Zeile beginnt mit ihm: „*und die Söhne von YəhallèlʾÉl: [[Zif|Zīf]] und [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] und [[ʾAsarʾel|ʾĂsařʾÉl]]*“ (*1. Chronik* 4:16). Der Vers davor spricht von [[ʾElah-fils-de-Kalev|ʾÉlāh]], dem Sohn von [[Kalev|Kālév]]. YəhallèlʾÉl ist vielleicht aus diesem Haus, aber die Verbindung steht nicht da. Der andere [[Yehallelʾel-pere-de-ʿAzaryahu|YəhallèlʾÉl]] der Bibel gehört zum Stamm [[Lewi|Léwī]] (*2. Chronik* 29:12).
 
 ## Siehe auch
 
@@ -23,13 +23,13 @@ Das Haus: [[ʾElah-fils-de-Kalev|ʾÉlāh]], vielleicht der Vater.
 
 Vielleicht sein Bruder: [[Qenaz-fils-de-ʾElah|Qənaz]].
 
-Die Kinder: [[Zif|Zīf]], [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] und [[ʾAsarʾel|ʾĂsařʾél]].
+Die Kinder: [[Zif|Zīf]], [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] und [[ʾAsarʾel|ʾĂsařʾÉl]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél, Vater von ʿĂzařyāhū]]
+- [[Yehallelʾel-pere-de-ʿAzaryahu|YəhallèlʾÉl, Vater von ʿĂzařYāhū]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · יְהַלֶּלְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3094 gehört ihnen allen.
+
+Nature : personne

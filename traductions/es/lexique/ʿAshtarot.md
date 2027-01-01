@@ -45,3 +45,5 @@ Su rey: [[ʿŌg]]; su ciudad gemela: [[ʾÈdřèʿī]]; su región: [[Bāshān]]
 6252 · עַשְׁתָּרוֹת
 
 El mismo número lleva la ciudad y el plural de la diosa (*Jueces* 2:13; 10:6; *1 Samuel* 7:3-4; 12:10; 31:10). El hombre de ʿAshtāřōth, *hā-ʿĂshtəřāthī*, lleva el suyo, 6254.
+
+Nature : lieu

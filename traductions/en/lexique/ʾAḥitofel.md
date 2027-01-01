@@ -38,7 +38,7 @@ But [[ʾAvshalom|ʾAvshālōm]] also wants to hear [[Ḥushay|Ḥūshay]]. [[Ḥ
 
 The text does not explain his act. Perhaps he had understood that the revolt was lost and that [[Dawid|Dāwid]] would come back. His son [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]] is counted among [[Dawid|Dāwid]]'s elite fighters (*2 Samuel* 23:34).
 
-Beside the **mèlèkh**, others take the counselor's place: [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]], son of [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]], and [[ʾEvyatar|ʾÈvyāthāř]] (*1 Chronicles* 27:34).
+Beside the **mèlèkh**, others take the counselor's place: [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]], son of [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū]], and [[ʾEvyatar|ʾÈvyāthāř]] (*1 Chronicles* 27:34).
 
 ## See also
 
@@ -52,3 +52,5 @@ Son: [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]].
 ## Source
 
 302 · אֲחִיתֹפֶל
+
+Nature : personne

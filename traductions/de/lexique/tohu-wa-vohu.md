@@ -40,7 +40,7 @@ Davon erzählt der Rest des Kapitels. **ʾĔlohīm** trennt, gibt Namen und schi
 
 ## Wenn ein Land dorthin zurückfällt
 
-Bei [[Yirmeyahu|Yiřməyāhū]] stehen die beiden Wörter wieder zusammen, und es ist furchtbar. „*Ich sah die **ʾèřèts**, und siehe:* thohū wā-vohū; *und die **shāmayim**: Ihr Licht war nicht mehr*“ (*Jeremia* 4:23).
+Bei [[Yirmeyahu|YiřməYāhū]] stehen die beiden Wörter wieder zusammen, und es ist furchtbar. „*Ich sah die **ʾèřèts**, und siehe:* thohū wā-vohū; *und die **shāmayim**: Ihr Licht war nicht mehr*“ (*Jeremia* 4:23).
 
 Er redet weiter, und vor seinen Augen löst sich das erste Kapitel auf. Das Licht ist weg. Kein **ʾādām** ist mehr da. Alle Vögel sind geflohen. Der Obstgarten ist eine Wüste, und „*alle seine Städte waren niedergerissen*“ (*Jeremia* 4:25-26). ==Hier kann niemand mehr leben.==
 

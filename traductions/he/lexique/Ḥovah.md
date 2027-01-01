@@ -38,3 +38,5 @@
 ## Source
 
 2327 · חוֹבָה
+
+Nature : lieu

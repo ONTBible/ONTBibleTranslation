@@ -46,3 +46,5 @@
 ## Source
 
 569 · אַמְרָפֶל
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Ḥăshavyāh（海˘沙弗雅¯°），Mattanyāh（玛特塔恩雅¯°）的儿子
+# ḤăshavYāh（海˘沙弗雅¯°），MattanYāh（玛特塔恩雅¯°）的儿子
 
 ## 读音
 
@@ -11,17 +11,17 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Ḥăshavyāh* / חֲשַׁבְיָה）（海˘沙弗雅¯°）的意思是“Yāh 顾念了”。*Yāh* 是 **YHWH** 的简短形式。
+（*ḤăshavYāh* / חֲשַׁבְיָה）（海˘沙弗雅¯°）的意思是“Yāh 顾念了”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 负责人的祖父
 
-[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）重新住满人的时候，有一个 [[Lewi|Léwī]]（莱威¯）族的人叫 [[ʿUzzi-fils-de-Bani|ʿUzzī]]（伍兹济¯），管着城里别的 [[Lewi|Ləwiyyim]]（乐威伊易姆）。Ḥăshavyāh（海˘沙弗雅¯°）是他的祖父（*尼希米记* 11:22）。这家人从 [[Dawid|Dāwid]]（达¯威德）的时代就歌唱：他们是 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的后代。往前七节还有[[Ḥashavyah-fils-de-Bunni|另一个 Ḥăshavyāh（海˘沙弗雅¯°）]]，也在 [[Lewi|Ləwiyyim]]（乐威伊易姆）当中（*尼希米记* 11:15）。但他的父亲叫 [[Bunni-pere-de-Ḥashavyah|Būnnī]]（布¯恩尼¯），不是 [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]（玛特塔恩雅¯°）。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）重新住满人的时候，有一个 [[Lewi|Léwī]]（莱威¯）族的人叫 [[ʿUzzi-fils-de-Bani|ʿUzzī]]（伍兹济¯），管着城里别的 [[Lewi|Ləwiyyim]]（乐威伊易姆）。ḤăshavYāh（海˘沙弗雅¯°）是他的祖父（*尼希米记* 11:22）。这家人从 [[Dawid|Dāwid]]（达¯威德）的时代就歌唱：他们是 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的后代。往前七节还有[[Ḥashavyah-fils-de-Bunni|另一个 ḤăshavYāh（海˘沙弗雅¯°）]]，也在 [[Lewi|Ləwiyyim]]（乐威伊易姆）当中（*尼希米记* 11:15）。但他的父亲叫 [[Bunni-pere-de-Ḥashavyah|Būnnī]]（布¯恩尼¯），不是 [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]]（玛特塔恩雅¯°）。
 
 ## 另见
 
-家人：父亲 [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]（玛特塔恩雅¯°）。
+家人：父亲 [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]]（玛特塔恩雅¯°）。
 
-兄弟：[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]（舍玛鄂雅¯°）。
+兄弟：[[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh]]（舍玛鄂雅¯°）。
 
 儿子：[[Bani-fils-de-Ḥashavyah|Bānī]]（巴¯尼¯）。
 
@@ -29,12 +29,12 @@
 
 另有六个人也叫这个名字。
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥilqiyyāh（希勒季伊雅¯°）家族的 Ḥăshavyāh（海˘沙弗雅¯°）]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（海˘沙弗雅¯°），在 Qəʿīlāh（客依¯拉¯°）的首领]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh（海˘沙弗雅¯°），ʾĂmatsyāh（阿˘玛茨雅¯°）的儿子]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh（海˘沙弗雅¯°），Būnnī（布¯恩尼¯）的儿子]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh（海˘沙弗雅¯°），Qəmūʾél（客穆¯埃勒）的儿子]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh（海˘沙弗雅¯°），从 Kāsifyāʾ（卡¯西夫雅¯′）来的人]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤilqiYYāh（希勒季伊雅¯°）家族的 ḤăshavYāh（海˘沙弗雅¯°）]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh（海˘沙弗雅¯°），在 Qəʿīlāh（客依¯拉¯°）的首领]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh（海˘沙弗雅¯°），ʾĂmatsYāh（阿˘玛茨雅¯°）的儿子]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh（海˘沙弗雅¯°），Būnnī（布¯恩尼¯）的儿子]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh（海˘沙弗雅¯°），QəmūʾÉl（客穆¯埃勒）的儿子]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh（海˘沙弗雅¯°），从 Kāsifyāʾ（卡¯西夫雅¯′）来的人]]
 
 ## 我们从哪里知道
 
@@ -48,3 +48,5 @@
 — · חֲשַׁבְיָה
 
 叫这个名字的不止一个人；编号 2811 是他们共用的。
+
+Nature : personne

@@ -40,3 +40,5 @@ Maḥlōn（マʿㇵロ゚ーン）は、[[Yehudah|Yəhūdāh]]（イェ˘フー
 ## Source
 
 4248 · מַחְלוֹן
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shèlèmyāh, der kohén, Hüter der Vorratskammern
+# ShèlèmYāh, der kohén, Hüter der Vorratskammern
 
 ## Aussprache
 
@@ -10,22 +10,22 @@
 
 ## Der **Shém**
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה) verbindet *Yāh*, eine Kurzform von **YHWH**, und wohl *shèlèm*, das Dankmahl, das man **YHWH** darbringt. Über die genaue Bedeutung ist man sich nicht einig.
+(*ShèlèmYāh* / שֶׁלֶמְיָה) verbindet *Yāh*, eine Kurzform von **YHWH**, und wohl *shèlèm*, das Dankmahl, das man **YHWH** darbringt. Über die genaue Bedeutung ist man sich nicht einig.
 
 ## Vorratskammern, die bewacht werden müssen
 
 Das Volk sollte einen Teil seines Getreides, seines Weins und seines Öls für die bringen, die im Haus Gottes dienen. Man gab ihnen nichts mehr. Sie waren wieder fortgegangen, um ihre Felder zu bestellen (*Nehemia* 13:10).
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] lässt sie zurückkommen, und die Vorratskammern füllen sich. Nun braucht es verlässliche Leute, die sie bewachen. Shèlèmyāh, ein **kohén**, wird als erster genannt. Mit den anderen hat er die Aufgabe, „*unter ihren Brüdern zu verteilen*“ (*Nehemia* 13:13).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] lässt sie zurückkommen, und die Vorratskammern füllen sich. Nun braucht es verlässliche Leute, die sie bewachen. ShèlèmYāh, ein **kohén**, wird als erster genannt. Mit den anderen hat er die Aufgabe, „*unter ihren Brüdern zu verteilen*“ (*Nehemia* 13:13).
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh aus der zweiten Familie von Bānī]]
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh, Sohn von Ḥănanyāh]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh, Vater von Yəhūkhal]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh, Vater von Ḥănanyāh]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|ShèlèmYāh aus der zweiten Familie von Bānī]]
+- [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh, Sohn von ḤănanYāh]]
+- [[Shelemyah-pere-de-Yehukhal|ShèlèmYāh, Vater von Yəhūkhal]]
+- [[Shelemyah-pere-de-Ḥananyah|ShèlèmYāh, Vater von ḤănanYāh]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Vier weitere Personen tragen ihn.
 — · שֶׁלֶמְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8018 gehört ihnen allen.
+
+Nature : personne

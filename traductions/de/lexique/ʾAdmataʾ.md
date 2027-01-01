@@ -25,3 +25,5 @@ Den König zu sehen ist nicht jedem erlaubt. Weiter hinten erfährt man: Wer ung
 ## Source
 
 133 · אַדְמָתָא
+
+Nature : personne

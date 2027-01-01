@@ -44,3 +44,5 @@ Der gräbt: [[Yitsḥaq|Yitsḥāq]]. Die das Wasser für sich fordern: [[Gerar|
 — · רְחֹבוֹת
 
 Die Nummer 7344 dient auch für [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]].
+
+Nature : lieu

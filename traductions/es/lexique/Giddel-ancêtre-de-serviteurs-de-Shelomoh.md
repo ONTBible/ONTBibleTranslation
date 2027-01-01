@@ -32,3 +32,5 @@ Otra persona lo lleva.
 — · גִּדֵּל
 
 Varias personas llevan este nombre; el número 1435 es el de todas ellas.
+
+Nature : personne

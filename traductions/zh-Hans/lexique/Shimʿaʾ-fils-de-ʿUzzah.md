@@ -23,13 +23,13 @@ Shimʿāʾ（席姆亚¯′）是 [[ʿUzzah|ʿUzzāh]]（伍兹扎¯°）的儿�
 
 家人：父亲 [[ʿUzzah|ʿUzzāh]]（伍兹扎¯°）。
 
-儿子：[[Ḥaggiyyah|Ḥaggiyyāh]]（海格吉伊雅¯°）。
+儿子：[[Ḥaggiyyah|ḤaggiYYāh]]（海格吉伊雅¯°）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ（席姆亚¯′），Mīkhāʾél（米¯桦¯埃勒）的儿子]]
+- [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ（席姆亚¯′），MīkhāʾÉl（米¯桦¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@ Shimʿāʾ（席姆亚¯′）是 [[ʿUzzah|ʿUzzāh]]（伍兹扎¯°）的儿�
 — · שִׁמְעָא
 
 叫这个名字的不止一个人；编号 8092 是他们共用的。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Pəthaḥyāh, Léwī, der zum Segnen aufruft
+# PəthaḥYāh, Léwī, der zum Segnen aufruft
 
 ## Aussprache
 
@@ -11,21 +11,21 @@
 
 ## Der **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) bedeutet „Yāh hat geöffnet“, von *pāthaḥ*, öffnen. Yāh ist eine Kurzform von **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) bedeutet „Yāh hat geöffnet“, von *pāthaḥ*, öffnen. Yāh ist eine Kurzform von **YHWH**.
 
 ## Der letzte der acht
 
-Das Volk fastet und hat gerade seine Fehler bekannt. Acht [[Lewi|Ləwiyyim]] laden es ein, aufzustehen und den **shém** Gottes zu segnen, seinen Namen, voll von **kāvōd**. Pəthaḥyāh ist der achte (*Nehemia* 9:5).
+Das Volk fastet und hat gerade seine Fehler bekannt. Acht [[Lewi|Ləwiyyim]] laden es ein, aufzustehen und den **shém** Gottes zu segnen, seinen Namen, voll von **kāvōd**. PəthaḥYāh ist der achte (*Nehemia* 9:5).
 
-Kurz zuvor, zur Zeit von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], hatte ein Mann aus [[Lewi|Léwī]] namens [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]] eine Fremde geheiratet (*Esra* 10:23). Am Tag des Fastens hatten sich die Anwesenden gerade von den Fremden getrennt (*Nehemia* 9:2). Vielleicht ist es derselbe Mann. Der Text sagt es nicht.
+Kurz zuvor, zur Zeit von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], hatte ein Mann aus [[Lewi|Léwī]] namens [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh]] eine Fremde geheiratet (*Esra* 10:23). Am Tag des Fastens hatten sich die Anwesenden gerade von den Fremden getrennt (*Nehemia* 9:2). Vielleicht ist es derselbe Mann. Der Text sagt es nicht.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh, Léwī, verheiratet mit einer Fremden]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh, Sohn von Məshézavʾél]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh, kohén der neunzehnten Dienstabteilung]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh, Léwī, verheiratet mit einer Fremden]]
+- [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh, Sohn von MəshézavʾÉl]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh, kohén der neunzehnten Dienstabteilung]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Drei weitere Personen tragen ihn.
 — · פְּתַחְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6611 gehört ihnen allen.
+
+Nature : personne

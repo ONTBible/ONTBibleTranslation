@@ -19,7 +19,7 @@
 
 [[Yaʾir-fils-de-Seguv|Yāʾīř]], de la tribu de [[Menashsheh|Mənashshèh]], «*fue y tomó sus aldeas, y las llamó Ḥawwoth Yāʾīř*» (*Números* 32:41). ==Llevan su nombre «*hasta el día de hoy*»== (*Deuteronomio* 3:14).
 
-Más tarde, otro [[Yaʾir-de-Gilʿad|Yāʾīř]] juzga a [[Yisraʾel|Yisřāʾél]]. Tiene treinta hijos, que montan treinta asnillos y tienen treinta ciudades. A esas ciudades también las llaman Ḥawwoth Yāʾīř (*Jueces* 10:4). Ese es [[Yaʾir-de-Gilʿad|Yāʾīř]], un hombre de [[Gilʿad|Gilʿād]].
+Más tarde, otro [[Yaʾir-de-Gilʿad|Yāʾīř]] juzga a [[Yisraʾel|YisřāʾÉl]]. Tiene treinta hijos, que montan treinta asnillos y tienen treinta ciudades. A esas ciudades también las llaman Ḥawwoth Yāʾīř (*Jueces* 10:4). Ese es [[Yaʾir-de-Gilʿad|Yāʾīř]], un hombre de [[Gilʿad|Gilʿād]].
 
 ## ¿Cuántas, y dónde?
 
@@ -36,3 +36,5 @@ Bajo [[Shelomoh|Shəlomoh]], dependen de [[Ben-Gever|Bèn-Gèvèř]], que envía
 ## Source
 
 2334 · חַוֺּת יָאִיר
+
+Nature : lieu

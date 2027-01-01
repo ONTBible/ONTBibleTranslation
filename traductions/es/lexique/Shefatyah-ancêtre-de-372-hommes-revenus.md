@@ -1,4 +1,4 @@
-# Shəfatyāh, antepasado de 372 hombres que volvieron
+# ShəfatYāh, antepasado de 372 hombres que volvieron
 
 ## Pronunciación
 
@@ -10,25 +10,25 @@
 
 ## El **Shém**
 
-(*Shəfatyāh* / שְׁפַטְיָה) significa «**YHWH** ha juzgado»: ha hecho justicia a alguien.
+(*ShəfatYāh* / שְׁפַטְיָה) significa «**YHWH** ha juzgado»: ha hecho justicia a alguien.
 
 ## La segunda familia de la lista
 
-Cuando el pueblo vuelve de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]], se cuentan las familias. La de Shəfatyāh viene en segundo lugar, después de los hijos de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]: 372 hombres (*Esdras* 2:4). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], que copia la lista, da el mismo número (*Nehemías* 7:9). Más adelante, otra familia lleva también este nombre, entre [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|los sirvientes de Shəlomoh]] (*Esdras* 2:57).
+Cuando el pueblo vuelve de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]], se cuentan las familias. La de ShəfatYāh viene en segundo lugar, después de los hijos de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]: 372 hombres (*Esdras* 2:4). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], que copia la lista, da el mismo número (*Nehemías* 7:9). Más adelante, otra familia lleva también este nombre, entre [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|los sirvientes de Shəlomoh]] (*Esdras* 2:57).
 
 ## Ochenta hombres más
 
-Una parte de la familia se quedó en [[Bavel|Bāvèl]]. Muchos años después, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] prepara una segunda partida. [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]], hijo de [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], viene del clan de Shəfatyāh con ochenta hombres (*Esdras* 8:8). El libro cuenta el camino: podía haber enemigos emboscados, y sin embargo los viajeros llegan sanos y salvos a [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:31-32).
+Una parte de la familia se quedó en [[Bavel|Bāvèl]]. Muchos años después, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] prepara una segunda partida. [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh]], hijo de [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl]], viene del clan de ShəfatYāh con ochenta hombres (*Esdras* 8:8). El libro cuenta el camino: podía haber enemigos emboscados, y sin embargo los viajeros llegan sanos y salvos a [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:31-32).
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh, antepasado de servidores de Shəlomoh]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh, hijo de Dāwid]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh, hijo de Mahălalʾél]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh, hijo de Mattān]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh, hijo de Řəʿūʾél]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh, antepasado de servidores de Shəlomoh]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh, hijo de Dāwid]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh, hijo de MahălalʾÉl]]
+- [[Shefatyah-fils-de-Mattan|ShəfatYāh, hijo de Mattān]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh, hijo de ŘəʿūʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras cinco personas lo llevan.
 — · שְׁפַטְיָה
 
 Varias personas llevan este nombre; el número 8203 es el de todas ellas.
+
+Nature : personne

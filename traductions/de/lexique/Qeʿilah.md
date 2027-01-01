@@ -31,13 +31,13 @@ Der **kohén** [[ʾEvyatar|ʾÈvyāthāř]] ist da. [[Dawid|Dāwid]] stellt wied
 
 ## Nach dem Exil
 
-Als man die Mauer von [[Yerushalayim|Yəřūshālayim]] wieder aufrichtet, ist der Bezirk Qəʿīlāh in zwei Hälften geteilt. Ihre beiden Oberhäupter kommen, um daran zu arbeiten, [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]] und [[Bawway]] (*Nehemia* 3:17-18).
+Als man die Mauer von [[Yerushalayim|Yəřūshālayim]] wieder aufrichtet, ist der Bezirk Qəʿīlāh in zwei Hälften geteilt. Ihre beiden Oberhäupter kommen, um daran zu arbeiten, [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]] und [[Bawway]] (*Nehemia* 3:17-18).
 
 Man setzt die Stadt in Khirbet Qeila an, nordwestlich von [[Ḥevron|Ḥèvřōn]].
 
 ## Siehe auch
 
-Der sie rettet: [[Dawid|Dāwid]]. Der ihn dort sucht: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Der **kohén**: [[ʾEvyatar|ʾÈvyāthāř]]. Die Oberhäupter: [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]], [[Bawway]].
+Der sie rettet: [[Dawid|Dāwid]]. Der ihn dort sucht: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Der **kohén**: [[ʾEvyatar|ʾÈvyāthāř]]. Die Oberhäupter: [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]], [[Bawway]].
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Der sie rettet: [[Dawid|Dāwid]]. Der ihn dort sucht: [[Shaʾul-fils-de-Qish|Sh�
 ## Source
 
 7084 · קְעִילָה
+
+Nature : lieu

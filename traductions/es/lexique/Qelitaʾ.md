@@ -14,7 +14,7 @@
 
 ## Un hombre de Léwī en tiempos de ʿÈzřāʾ
 
-Qəlītāʾ es el noveno de los trece hombres que hacen comprender la *tōřāh* al pueblo (*Nehemías* 8:7). Pone después su sello en el compromiso escrito de todos, con los demás [[Lewi|Ləwiyyim]], justo después de [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Nehemías* 10:11 (10:10)).
+Qəlītāʾ es el noveno de los trece hombres que hacen comprender la *tōřāh* al pueblo (*Nehemías* 8:7). Pone después su sello en el compromiso escrito de todos, con los demás [[Lewi|Ləwiyyim]], justo después de [[Hodiyyah-qui-explique-la-torah|HōdiYYāh]] (*Nehemías* 10:11 (10:10)).
 
 El libro de *Esdras* habla también de un hombre de [[Lewi|Léwī]] llamado [[Qelayah|Qélāyāh]], «*es decir, Qəlītāʾ*». Se había casado con una extranjera (*Esdras* 10:23). Quizá es el mismo hombre. En ese caso, promete más tarde, con los demás, no volver a hacer tales matrimonios (*Nehemías* 10:31 (10:30)).
 
@@ -29,3 +29,5 @@ El libro de *Esdras* habla también de un hombre de [[Lewi|Léwī]] llamado [[Qe
 — · קְלִיטָא
 
 El número 7042 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

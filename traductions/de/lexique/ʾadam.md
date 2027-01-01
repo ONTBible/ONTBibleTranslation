@@ -43,7 +43,7 @@ Er wird mit Mühe von ihr essen. Dann wird er zu ihr zurückkehren, „*denn von
 
 ## Sohn von ʾādām
 
-Für „ein Mensch“ sagt das Hebräische auch *bèn ʾādām*, „Sohn von **ʾādām**“, ein Menschenkind. So spricht **YHWH** zu [[Yeḥezqeʾl|Yəḥèzqéʾl]], dreiundneunzigmal.
+Für „ein Mensch“ sagt das Hebräische auch *bèn ʾādām*, „Sohn von **ʾādām**“, ein Menschenkind. So spricht **YHWH** zu [[Yeḥezqeʾl|YəḥèzqÉʾl]], dreiundneunzigmal.
 
 Ein Psalm wundert sich: „*Was ist der Sohn* von **ʾādām**, *dass du dich um ihn kümmerst?*“ (Psalmen 8:5 (8:4)). Das Wort erinnert daran, woher einer kommt. Der Psalm staunt, dass er trotzdem nicht vergessen wird.
 

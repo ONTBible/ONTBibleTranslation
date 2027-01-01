@@ -68,3 +68,5 @@ The word of his birth: **ʿŏnī**, the bending low that **YHWH** has seen.
 G4502 · Ῥουβήν
 
 This number also stands for the man, about twenty times; the Hebrew text names the tribe there more often, about fifty times.
+
+Nature : personne · peuple

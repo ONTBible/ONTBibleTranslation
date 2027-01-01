@@ -12,7 +12,7 @@ A young sheep in its first year, which people shear or offer: (*amnos* / ἀμν
 
 The New Testament has the word only four times, and each time the image is used to speak of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] sees him coming and says: “*Look, the* amnos *of* **ʾĔlohīm**, *the one who takes away the* **ḥattāʾth** *of the world*” (*John* 1:29). The verb can mean “take away” or “carry”. And nothing tells us which lamb he has in mind.
 
-The minister who has come from [[Koush|Kūsh]] is reading a passage of [[Yeshaʿyahu|Yəshaʿyāhū]]: “*like an* amnos *without a voice before the one who shears it*” (*Acts of the Apostles* 8:32). The Hebrew speaks there of a ewe, *řāḥél* (*Isaiah* 53:7). As for the Lamb of the Apocalypse, it has another Greek name, *arnion* (*Revelation* 5:6).
+The minister who has come from [[Koush|Kūsh]] is reading a passage of [[Yeshaʿyahu|YəshaʿYāhū]]: “*like an* amnos *without a voice before the one who shears it*” (*Acts of the Apostles* 8:32). The Hebrew speaks there of a ewe, *řāḥél* (*Isaiah* 53:7). As for the Lamb of the Apocalypse, it has another Greek name, *arnion* (*Revelation* 5:6).
 
 ## How we know this
 

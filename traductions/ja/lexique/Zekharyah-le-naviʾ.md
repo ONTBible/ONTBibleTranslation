@@ -1,4 +1,4 @@
-# Zəkhařyāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）
+# ZəkhařYāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）
 
 ## 発音
 
@@ -11,11 +11,11 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Zəkhařyāh* / זְכַרְיָה)（ゼ˘ッハㇽヤー）— *zākhař*(זָכַר)、==思い出す==、と*Yāh*。==**YHWH**は思い出した。==ヘブライ語で思い出すとは、心に浮かんでくる姿のことではありません。==思い出した人のために動くこと==です。**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）が[[Noaḥ]]（ノァʿㇵ）を思い出すと、水が引いていきます（*創世記* 8:1）。
+(*ZəkhařYāh* / זְכַרְיָה)（ゼ˘ッハㇽヤー）— *zākhař*(זָכַר)、==思い出す==、と*Yāh*。==**YHWH**は思い出した。==ヘブライ語で思い出すとは、心に浮かんでくる姿のことではありません。==思い出した人のために動くこと==です。**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）が[[Noaḥ]]（ノァʿㇵ）を思い出すと、水が引いていきます（*創世記* 8:1）。
 
 *zākhāř*（ザーッハーㇽ；זָכָר）、男、雄、と取り違えないでください。同じ文字で書きますが、辞典は二つの別の語としています。
 
-ヘブライ語聖書は、この**shém**（シェーㇺ）を==たくさんの男たち==につけています。門番、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）、歌い手、一族の長、六か月しか治めない[[Yisřāʾél]]（イィㇲラーエーㇽ゚）の王（*列王記下* 15:8）。ここで語っている人は、*ha-nāvīʾ*（ナーヴィーʾ）という称号とともに紹介され（*ゼカリヤ書* 1:1, 7）、*エズラ記* 5:1は彼を**nəvīʾīm**（ネ˘ヴィーイーㇺ）の中に置いています。
+ヘブライ語聖書は、この**shém**（シェーㇺ）を==たくさんの男たち==につけています。門番、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）、歌い手、一族の長、六か月しか治めない[[YisřāʾÉl]]（イィㇲラーエーㇽ゚）の王（*列王記下* 15:8）。ここで語っている人は、*ha-nāvīʾ*（ナーヴィーʾ）という称号とともに紹介され（*ゼカリヤ書* 1:1, 7）、*エズラ記* 5:1は彼を**nəvīʾīm**（ネ˘ヴィーイーㇺ）の中に置いています。
 
 ## 帰還の時代のnāvīʾ（ナーヴィーʾ）
 
@@ -29,17 +29,17 @@
 
 ## 誰の息子か
 
-この書は、彼の先を二代挙げています。「[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddō]]（ʿイッドー）*の息子[[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]（ベレッㇸヤー）の息子、**nāvīʾ**（ナーヴィーʾ）のZəkhařyāh*（ゼ˘ッハㇽヤー）」（*ゼカリヤ書* 1:1、7）。ところが*エズラ記*は、[[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]（ベレッㇸヤー）なしに、彼を==[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddō]]（ʿイッドー）の息子==と呼びます（*エズラ記* 5:1、6:14）。そして*ネヘミヤ記* 12:16は、[[Bāvèl]]（バーヴェㇽ゚）から帰った**kohănīm**（コハ˘ニーㇺ）の家の一覧で、Zəkhařyāh（ゼ˘ッハㇽヤー）という人を[[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddō]]（ʿイッドー）の家に入れています。==もし同じ人なら、彼は**kohén**（コヘーン）の家族の出だったことになります。==
+この書は、彼の先を二代挙げています。「[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddō]]（ʿイッドー）*の息子[[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh]]（ベレッㇸヤー）の息子、**nāvīʾ**（ナーヴィーʾ）のZəkhařyāh*（ゼ˘ッハㇽヤー）」（*ゼカリヤ書* 1:1、7）。ところが*エズラ記*は、[[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh]]（ベレッㇸヤー）なしに、彼を==[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddō]]（ʿイッドー）の息子==と呼びます（*エズラ記* 5:1、6:14）。そして*ネヘミヤ記* 12:16は、[[Bāvèl]]（バーヴェㇽ゚）から帰った**kohănīm**（コハ˘ニーㇺ）の家の一覧で、ZəkhařYāh（ゼ˘ッハㇽヤー）という人を[[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddō]]（ʿイッドー）の家に入れています。==もし同じ人なら、彼は**kohén**（コヘーン）の家族の出だったことになります。==
 
-成り立つ読み方は二つあります。*エズラ記*は、父ではなく祖父の名を挙げているのかもしれません。「〜の息子」は孫にも言い、[[Lāvān]]（ラ゚ーヴァーン）は[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）の孫なのに「[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）の息子」と呼ばれています（*創世記* 29:5）。あるいは、二人の人が混ざってしまったのかもしれません。[[Yeverekhyahu|Yəvèřèkhyāhū]]（イェ˘ヴェレッㇸヤーフー）の息子で、別の[[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）という人が[[Yeshaʿyahu|Yəshaʿyāhū]]（イェ˘シャʿァヤーフー）の書で証人になっていて（*イザヤ書* 8:2）、その父の名がほとんど同じなのです。さらに*マタイ福音書* 23:35は、「Bèřèkhyāh（ベレッㇸヤー）の息子」という言葉を、また別の人、庭で殺された**kohén**（コヘーン）に与えています。[[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]]（ゼ˘ッハㇽヤー）を見てください。
+成り立つ読み方は二つあります。*エズラ記*は、父ではなく祖父の名を挙げているのかもしれません。「〜の息子」は孫にも言い、[[Lāvān]]（ラ゚ーヴァーン）は[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）の孫なのに「[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）の息子」と呼ばれています（*創世記* 29:5）。あるいは、二人の人が混ざってしまったのかもしれません。[[Yeverekhyahu|YəvèřèkhYāhū]]（イェ˘ヴェレッㇸヤーフー）の息子で、別の[[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）という人が[[Yeshaʿyahu|YəshaʿYāhū]]（イェ˘シャʿァヤーフー）の書で証人になっていて（*イザヤ書* 8:2）、その父の名がほとんど同じなのです。さらに*マタイ福音書* 23:35は、「BèřèkhYāh（ベレッㇸヤー）の息子」という言葉を、また別の人、庭で殺された**kohén**（コヘーン）に与えています。[[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh]]（ゼ˘ッハㇽヤー）を見てください。
 
 ## この名を持つ書
 
-*Zəkhařyāh*（ゼ˘ッハㇽヤー）の書は、**Nəvīʾīm**（ネ˘ヴィーイーㇺ）の十二の小さな書の一つです。1章から8章は、**Nistāřōth**（ニㇲターローㇲ゚）、つまり覆われたものの書へと==一つの門==を開きます。夜の幻と、それを説き明かす、遣わされた者がいるのです。[[Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）も、同じように見て、たずねます（*ダニエル書* 7:16）。
+*ZəkhařYāh*（ゼ˘ッハㇽヤー）の書は、**Nəvīʾīm**（ネ˘ヴィーイーㇺ）の十二の小さな書の一つです。1章から8章は、**Nistāřōth**（ニㇲターローㇲ゚）、つまり覆われたものの書へと==一つの門==を開きます。夜の幻と、それを説き明かす、遣わされた者がいるのです。[[DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）も、同じように見て、たずねます（*ダニエル書* 7:16）。
 
 ## あわせて読む
 
-同じ**shém**（シェーㇺ）を持つほかの人たち：[[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]、庭で石を投げられて殺された**kohén**（コヘーン）。[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]、*hékhāl*の**kohén**（コヘーン）。このほか、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の王の一人、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）のある王の祖父、[[Yeshaʿyahu|Yəshaʿyāhū]]（イェ˘シャʿァヤーフー）が証人に立てる男、そして門番たち、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）、歌い手たちの名でもあります。
+同じ**shém**（シェーㇺ）を持つほかの人たち：[[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]、庭で石を投げられて殺された**kohén**（コヘーン）。[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]、*hékhāl*の**kohén**（コヘーン）。このほか、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の王の一人、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）のある王の祖父、[[Yeshaʿyahu|YəshaʿYāhū]]（イェ˘シャʿァヤーフー）が証人に立てる男、そして門番たち、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）、歌い手たちの名でもあります。
 
 帰還の時代の仲間：[[Ḥaggai|Ḥaggay]]（ʿハッガィ）。二人が語りかける相手：[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）と、**kohén gādōl**（コヘーン・ガードーㇽ゚）の[[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]]（イェ˘ホーシュァʿ）。彼の言葉の年を示す王：[[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]（ダーレ˘ヤーウェㇱ）。
 
@@ -49,23 +49,23 @@
 
 ほかに17人がこの名を持っています。
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿIddōʾ（ʿイッドーʾ）の一族の人]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂmařyāh（ア˘マㇽヤー）の息子]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh（ゼ˘ッハㇽヤー）、Bévay（ベーヴァィ）の息子]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pashḥūř（パㇱʿフーㇽ）の息子]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōnāthān（ヨーナーサ゚ーン）の息子]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh（ゼ˘ッハㇽヤー）、Shilonī（シロ゚ニー）の息子]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh（ゼ˘ッハㇽヤー）、祝いでラッパを吹く人]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂvī（ア˘ヴィー）の父]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh（ゼ˘ッハㇽヤー）、神殿の工事の監督]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿIddōʾ（ʿイッドーʾ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh（ゼ˘ッハㇽヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾĂmařYāh（ア˘マㇽヤー）の息子]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh（ゼ˘ッハㇽヤー）、Bévay（ベーヴァィ）の息子]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh（ゼ˘ッハㇽヤー）、Pashḥūř（パㇱʿフーㇽ）の息子]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yōnāthān（ヨーナーサ゚ーン）の息子]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh（ゼ˘ッハㇽヤー）、Shilonī（シロ゚ニー）の息子]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh（ゼ˘ッハㇽヤー）、祝いでラッパを吹く人]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾĂvī（ア˘ヴィー）の父]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh（ゼ˘ッハㇽヤー）、神殿の工事の監督]]
 
 ## どうして分かるのか
 
@@ -82,3 +82,5 @@
 ヘブライ語本文では、彼の名を挙げる*エズラ記*のアラム語の二つの節（*エズラ記* 5:1、6:14）に、もう一つの文字つきの番号`2148 b`があります。
 
 番号`2148 a`は、この名を持つほかの人々にも使われます。Yəhōyādāʿの息子である**kohén**、王、門番たち、歌い手たちです。この番号でヘブライ語本文がいちばん多く名を挙げているのは、**nāvīʾ**です。
+
+Nature : personne

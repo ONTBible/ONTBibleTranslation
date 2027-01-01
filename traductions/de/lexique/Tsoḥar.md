@@ -33,3 +33,5 @@ Der Sohn: [[ʿEfron|ʿÈfřōn]].
 — · צֹחַר
 
 Die Nummer 6714 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

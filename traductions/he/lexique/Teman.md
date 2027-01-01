@@ -53,3 +53,5 @@
 ## Source
 
 8487 · תֵּימָן
+
+Nature : personne · peuple · lieu

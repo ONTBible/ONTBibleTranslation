@@ -10,7 +10,7 @@
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the link is firm: 38 of the 41 uses compared stand for (*dəvash* / דְּבַשׁ | *meli* / μέλι). This is the honey of the promised land, “*an* **ʾèřèts** *flowing with milk and* dəvash” (*Deuteronomy* 6:3).
 
-In Revelation, a small book is eaten: “*in my mouth it was sweet as* meli”, and afterward bitter in the belly (*Revelation* 10:10). [[Yeḥezqeʾl|Yəḥèzqéʾl]] too had eaten a scroll, and he had found it sweet “*as* dəvash” (*Ezekiel* 3:3).
+In Revelation, a small book is eaten: “*in my mouth it was sweet as* meli”, and afterward bitter in the belly (*Revelation* 10:10). [[Yeḥezqeʾl|YəḥèzqÉʾl]] too had eaten a scroll, and he had found it sweet “*as* dəvash” (*Ezekiel* 3:3).
 
 ## How we know this
 

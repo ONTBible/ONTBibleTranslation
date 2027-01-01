@@ -32,3 +32,5 @@ El país: [[Bashan|Bāshān]]. Su rey: [[ʿOg|ʿŌg]]. Su otra ciudad: [[ʾEdre�
 ## Source
 
 5548 · סַלְכָה
+
+Nature : lieu

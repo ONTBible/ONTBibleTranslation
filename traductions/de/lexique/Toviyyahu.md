@@ -1,4 +1,4 @@
-# Tōviyyāhū
+# TōviYYāhū
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Tōviyyāhū* / טוֹבִיָּהוּ) bedeutet „Yāhū ist mein Gut“. Yāhū ist eine Kurzform von **YHWH**. Der Anfang des Namens kommt von **tōv**, das, was gut ist.
+(*TōviYYāhū* / טוֹבִיָּהוּ) bedeutet „Yāhū ist mein Gut“. Yāhū ist eine Kurzform von **YHWH**. Der Anfang des Namens kommt von **tōv**, das, was gut ist.
 
 ## Mit einem Buch unterwegs
 
-Im dritten Jahr seiner Herrschaft will [[Yehoshafat|Yəhōshāfāt]], dass sein Volk unterrichtet wird. Er schickt sechzehn Männer los. Tōviyyāhū ist der vorletzte der neun [[Lewi|Ləwiyyim]] in der Gruppe (*2. Chronik* 17:8).
+Im dritten Jahr seiner Herrschaft will [[Yehoshafat|Yəhōshāfāt]], dass sein Volk unterrichtet wird. Er schickt sechzehn Männer los. TōviYYāhū ist der vorletzte der neun [[Lewi|Ləwiyyim]] in der Gruppe (*2. Chronik* 17:8).
 
 Diese Männer bleiben nicht in [[Yerushalayim|Yəřūshālayim]]. Sie gehen zu den Leuten, von einer Stadt zur anderen, mit dem Buch der *tōřāh*, der Unterweisung von **YHWH**. Dann wendet sich die Erzählung den Nachbarreichen zu: Sie haben Angst, und keines führt Krieg gegen [[Yehoshafat|Yəhōshāfāt]] (*2. Chronik* 17:10).
 
@@ -31,3 +31,5 @@ Diese Männer bleiben nicht in [[Yerushalayim|Yəřūshālayim]]. Sie gehen zu d
 — · טוֹבִיָּהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2900 gehört ihnen allen.
+
+Nature : personne

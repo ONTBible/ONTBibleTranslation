@@ -10,7 +10,7 @@
 
 ## Deux générations plus haut
 
-Un homme se lève pour sauver [[Yisraʾel|Yisřāʾél]] après la mort d'[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]]. Le livre des *Juges* le présente avec son père et son grand-père : « [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*, fils de [[Puʾah-fils-de-Dodo|Pūʾāh]], fils de Dōdō* » (*Juges* 10:1).
+Un homme se lève pour sauver [[Yisraʾel|YisřāʾÉl]] après la mort d'[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]]. Le livre des *Juges* le présente avec son père et son grand-père : « [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*, fils de [[Puʾah-fils-de-Dodo|Pūʾāh]], fils de Dōdō* » (*Juges* 10:1).
 
 Dōdō est ce grand-père. Il est de la tribu de [[Yissakhar|Yissākhāř]]. Le verset ne dit rien d'autre de lui, et son nom n'est écrit que là. Deux combattants du temps de [[Dawid|Dāwid]] ont un père qui s'appelle aussi Dōdō.
 
@@ -36,3 +36,5 @@ Deux autres personnes le portent.
 — · דּוֹדוֹ
 
 Plusieurs personnes portent ce nom ; le numéro 1734 est le leur à toutes.
+
+Nature : personne

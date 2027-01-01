@@ -19,7 +19,7 @@ El mismo gesto puede ser una burla. Unos soldados golpean a [[Yeshuaʿ-de-Natsra
 
 ### Doblar la rodilla
 
-La Septuaginta, la traducción griega de la Biblia hebrea, traduce así (*bèřèkh* / בֶּרֶךְ | *gonu* / γόνυ), la rodilla, en nueve de los diez usos comparados. ==Doblar la rodilla es decir de quién se depende.== En tiempos de [[ʾEliyyahu|ʾÉliyyāhū]], siete mil hombres «*no doblaron la* gonu *ante* [[Baʿal]]» (*Romanos* 11:4). En el libro de [[Yeshaʿyahu|Yəshaʿyāhū]], **YHWH** jura que toda rodilla se doblará ante él (*Isaías* 45:23). Una carta retoma esas palabras para [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*que al* **shém** *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *toda* gonu *se doble*» (*Filipenses* 2:10).
+La Septuaginta, la traducción griega de la Biblia hebrea, traduce así (*bèřèkh* / בֶּרֶךְ | *gonu* / γόνυ), la rodilla, en nueve de los diez usos comparados. ==Doblar la rodilla es decir de quién se depende.== En tiempos de [[ʾEliyyahu|ʾÉliYYāhū]], siete mil hombres «*no doblaron la* gonu *ante* [[Baʿal]]» (*Romanos* 11:4). En el libro de [[Yeshaʿyahu|YəshaʿYāhū]], **YHWH** jura que toda rodilla se doblará ante él (*Isaías* 45:23). Una carta retoma esas palabras para [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*que al* **shém** *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *toda* gonu *se doble*» (*Filipenses* 2:10).
 
 ### Enderezar
 

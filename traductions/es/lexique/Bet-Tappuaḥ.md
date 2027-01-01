@@ -36,3 +36,5 @@ Un hombre de [[Yehudah|Yəhūdāh]] que lleva el nombre de la fruta: [[Tappuaḥ
 ## Source
 
 1054 · בֵּית תַּפּוּחַ
+
+Nature : lieu

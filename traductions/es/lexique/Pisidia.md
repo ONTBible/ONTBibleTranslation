@@ -35,3 +35,5 @@ La ciudad de donde parte el camino: [[Perge|Pergē]]. Aquella adonde llega: [[An
 G4099 · Πισιδία
 
 Este nombre solo nos llega por el griego.
+
+Nature : lieu

@@ -39,3 +39,5 @@ El hombre curado en [[Lustra]]: [[L-infirme-de-Lustra|el lisiado de Lustra]].
 ## Source
 
 G1191 · Δέρβη
+
+Nature : lieu

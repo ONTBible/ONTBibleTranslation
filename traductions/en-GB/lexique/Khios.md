@@ -34,3 +34,5 @@ The stop before: [[Mitulene|Mitulēnē]]. The stop after: [[Samos]].
 ## Source
 
 G5508 · Χίος
+
+Nature : lieu

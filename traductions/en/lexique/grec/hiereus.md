@@ -18,7 +18,7 @@ Someone presents the offering of others to the one they honor: that is the (*hie
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the word has a single great use. Out of 682 uses compared, 668 stand for (**kohén** / כֹּהֵן | *hiereus* / ἱερεύς). He is the one you read behind almost all the *hiereis* of the New Testament.
 
-You can watch him at work. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to a man healed of leprosy: “*Go and show yourself to the* hierei, *and offer for your purification what* [[Mosheh|Moshèh]] *prescribed*” (*Mark* 1:44). The **kohén** looks at the man, and the offering passes through him. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] is one of them, and he belongs to a division that has its turn of service (*Luke* 1:5).
+You can watch him at work. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to a man healed of leprosy: “*Go and show yourself to the* hierei, *and offer for your purification what* [[Mosheh|Moshèh]] *prescribed*” (*Mark* 1:44). The **kohén** looks at the man, and the offering passes through him. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] is one of them, and he belongs to a division that has its turn of service (*Luke* 1:5).
 
 ### Another order
 

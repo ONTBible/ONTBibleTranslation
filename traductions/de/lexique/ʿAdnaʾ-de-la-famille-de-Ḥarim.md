@@ -33,3 +33,5 @@ Eine weitere Person trägt ihn.
 — · עַדְנָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 5733 gehört ihnen allen.
+
+Nature : personne

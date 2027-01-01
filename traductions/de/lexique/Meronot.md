@@ -13,15 +13,15 @@
 
 ## Zwei Männer von dort
 
-Der erste heißt [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]]. Ihm sind die Eselinnen von [[Dawid|Dāwid]] anvertraut (*1. Chronik* 27:30).
+Der erste heißt [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū]]. Ihm sind die Eselinnen von [[Dawid|Dāwid]] anvertraut (*1. Chronik* 27:30).
 
-Der zweite lebt Jahrhunderte später. [[Yadon|Yādōn]] bessert die Mauer von [[Yerushalayim|Yəřūshālayim]] aus, neben [[Melatyah|Məlatyāh]] und Männern aus [[Givʿon|Givʿōn]] und [[Mitspah|Mitspāh]] (*Nehemia* 3:7).
+Der zweite lebt Jahrhunderte später. [[Yadon|Yādōn]] bessert die Mauer von [[Yerushalayim|Yəřūshālayim]] aus, neben [[Melatyah|MəlatYāh]] und Männern aus [[Givʿon|Givʿōn]] und [[Mitspah|Mitspāh]] (*Nehemia* 3:7).
 
 Diese beiden Städte liegen nahe beieinander, im Land von [[Binyamin|Binyāmin]]. Méřonoth war vielleicht nicht weit davon. Seine Lage hat man nicht wiedergefunden.
 
 ## Siehe auch
 
-Die beiden Männer: [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]] und [[Yadon|Yādōn]].
+Die beiden Männer: [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū]] und [[Yadon|Yādōn]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Die beiden Männer: [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]
 ## Source
 
 4824 · מֵרֹנֹתִי
+
+Nature : lieu

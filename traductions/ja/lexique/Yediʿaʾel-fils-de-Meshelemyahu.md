@@ -1,4 +1,4 @@
-# Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子
+# YədīʿăʾÉl（イェ˘ディーʿア˘エーㇽ゚）、MəshèlèmYāhū（メ˘シェレ゚ㇺヤーフー）の息子
 
 ## 発音
 
@@ -10,25 +10,25 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yədīʿăʾél* / יְדִיעֲאֵל)（イェ˘ディーʿア˘エーㇽ゚）は、知るという動詞*yādaʿ*（ヤーダʿァ）と、神を表す**ʾÉl**（エーㇽ゚）とを合わせた名です。「神を知る者」とも「神が知っている者」とも取れます。
+(*YədīʿăʾÉl* / יְדִיעֲאֵל)（イェ˘ディーʿア˘エーㇽ゚）は、知るという動詞*yādaʿ*（ヤーダʿァ）と、神を表す**ʾÉl**（エーㇽ゚）とを合わせた名です。「神を知る者」とも「神が知っている者」とも取れます。
 
 ## 助言者の弟
 
-Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）は、[[Qoraḥ|Qořaḥ]]（ʿコラʿㇵ）の一族の門番[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）の次男です（*歴代誌上* 26:2）。長子の[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）は良い助言をすることで知られ、北に自分の受け持ちの門をもらいます（*歴代誌上* 26:14）。次男については、生まれた順のほかは語られません。彼は、この家の息子と兄弟十八人の一人で、「*力ある人々*」に数えられています（*歴代誌上* 26:9）。
+YədīʿăʾÉl（イェ˘ディーʿア˘エーㇽ゚）は、[[Qoraḥ|Qořaḥ]]（ʿコラʿㇵ）の一族の門番[[Meshelemyahu|MəshèlèmYāhū]]（メ˘シェレ゚ㇺヤーフー）の次男です（*歴代誌上* 26:2）。長子の[[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）は良い助言をすることで知られ、北に自分の受け持ちの門をもらいます（*歴代誌上* 26:14）。次男については、生まれた順のほかは語られません。彼は、この家の息子と兄弟十八人の一人で、「*力ある人々*」に数えられています（*歴代誌上* 26:9）。
 
 ## あわせて読む
 
-家：父[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）。
+家：父[[Meshelemyahu|MəshèlèmYāhū]]（メ˘シェレ゚ㇺヤーフー）。
 
-兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]（ゼ˘ヴァㇳ゙ヤーフー）、[[Yatniʾel|Yathnīʾél]]（ヤㇲ゚ニーエーㇽ゚）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（イェ˘ホーʿハーナーン）、[[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）。
+兄弟：[[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）、[[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]]（ゼ˘ヴァㇳ゙ヤーフー）、[[Yatniʾel|YathnīʾÉl]]（ヤㇲ゚ニーエーㇽ゚）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（イェ˘ホーʿハーナーン）、[[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）、Mənashshèh（メ˘ナッシェ）の千人の長]]
-- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）、Binyāmin（ビンヤーミン）の息子]]
-- [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）、Shimřī（シㇺリー）の息子]]
+- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|YədīʿăʾÉl（イェ˘ディーʿア˘エーㇽ゚）、Mənashshèh（メ˘ナッシェ）の千人の長]]
+- [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl（イェ˘ディーʿア˘エーㇽ゚）、Binyāmin（ビンヤーミン）の息子]]
+- [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl（イェ˘ディーʿア˘エーㇽ゚）、Shimřī（シㇺリー）の息子]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@ Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）は、[[Qoraḥ|Qořa�
 — · יְדִיעֲאֵל
 
 この名を持つ人は何人もいます。3043番は、その全員に共通の番号です。
+
+Nature : personne

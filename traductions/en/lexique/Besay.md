@@ -23,3 +23,5 @@ The family of Bésay serves at the temple and returns from [[Bavel|Bāvèl]]. In
 ## Source
 
 1153 · בֵּסַי
+
+Nature : personne

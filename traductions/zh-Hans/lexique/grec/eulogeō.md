@@ -20,7 +20,7 @@
 
 它向下走。**ʾĔlohīm**（艾˘罗熙¯姆）差来他的仆人，“eulogounta *你们，使你们各人离开自己的恶行*”（*使徒行传* 3:26）。
 
-它也向上走。[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（泽桦尔雅¯°）的口开了，他说话，“eulogōn **ʾĔlohīm**（艾˘罗熙¯姆）”（*路加福音* 1:64）。面对五个饼两条鱼，[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）举目望着 **shāmayim**（沙¯玛易姆），然后“eulogēsen，*掰开饼，递给门徒*”（*马太福音* 14:19）。
+它也向上走。[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]（泽桦尔雅¯°）的口开了，他说话，“eulogōn **ʾĔlohīm**（艾˘罗熙¯姆）”（*路加福音* 1:64）。面对五个饼两条鱼，[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）举目望着 **shāmayim**（沙¯玛易姆），然后“eulogēsen，*掰开饼，递给门徒*”（*马太福音* 14:19）。
 
 它还从一个人走向另一个人。[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂）向 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）喊道：“*你在* **nāshīm**（纳¯席¯姆）*中是* eulogēmenē”（*路加福音* 1:42）。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）又把这事推广到加害于人的人身上：“eulogeite *那些逼迫人的*，eulogeite，*不要咒诅*”（*罗马书* 12:14）。
 

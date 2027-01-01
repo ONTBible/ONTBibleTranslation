@@ -33,3 +33,5 @@ Er sagt nicht, dass dieser junge Mann ihn um Hilfe gebeten hatte. Er sagt nur, d
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

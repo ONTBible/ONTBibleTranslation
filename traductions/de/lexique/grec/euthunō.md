@@ -17,7 +17,7 @@ Ein Steuermann hält sein Schiff auf Kurs, ein Wagenlenker seinen Wagen, ein Hir
 
 Man kann auch gerade machen, was es nicht ist. Denen, die ihn fragen, wer er ist, antwortet [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: „*Ich bin die Stimme von einem, der in der Wüste ruft:* Euthunate *den Weg von* **YHWH**“ (*Johannes* 1:23).
 
-Er zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]. Im Hebräischen von *Jesaja* 40:3 folgen zwei Befehle aufeinander, einer für den Weg, einer für die Straße. Der zweite, *yashshərū* (יַשְּׁרוּ), verlangt, sie zu ebnen. Das Zitat behält nur einen der beiden.
+Er zitiert [[Yeshaʿyahu|YəshaʿYāhū]]. Im Hebräischen von *Jesaja* 40:3 folgen zwei Befehle aufeinander, einer für den Weg, einer für die Straße. Der zweite, *yashshərū* (יַשְּׁרוּ), verlangt, sie zu ebnen. Das Zitat behält nur einen der beiden.
 
 ## Woher wir das wissen
 

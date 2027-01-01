@@ -41,3 +41,5 @@ Ein Krieger von [[Dawid|Dāwid]], der wohl von dort kam: [[ʿAzmawet-de-Baḥuri
 ## Source
 
 980 · בַּחֻרִים
+
+Nature : lieu

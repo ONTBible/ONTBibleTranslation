@@ -23,3 +23,5 @@
 ## Source
 
 179 · אוֹבִיל
+
+Nature : personne

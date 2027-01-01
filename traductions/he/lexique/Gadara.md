@@ -39,3 +39,5 @@
 ## Source
 
 G1046 · Γαδαρηνός
+
+Nature : lieu

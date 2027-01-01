@@ -21,13 +21,13 @@ Zèvaḥ est **mèlèkh** de [[Midyan|Midyān]], avec [[Tsalmunnaʿ|Tsalmunnāʿ
 
 [[Gidʿon|Gidʿōn]] a une question pour eux : « *Où sont les hommes que vous avez tués à [[Tavor|Tāvōř]] ?* » Zèvaḥ et [[Tsalmunnaʿ|Tsalmunnāʿ]] répondent sans détour : « *Tels toi, tels eux : chacun avait l'allure des fils du **mèlèkh*** » (*Juges* 8:18).
 
-==« *C'étaient mes frères, les fils de ma mère* », dit [[Gidʿon|Gidʿōn]].== S'ils les avaient laissés en vie, il ne les tuerait pas (*Juges* 8:19).
+==« *C'étaient mes frères, les fils de* [[La-mere-de-Gidʿon|ma mère]] », dit [[Gidʿon|Gidʿōn]].== S'ils les avaient laissés en vie, il ne les tuerait pas (*Juges* 8:19).
 
 ## Mourir de la main d'un homme
 
 Il ordonne à son fils aîné de les tuer. Le garçon a peur. Les deux prisonniers demandent que [[Gidʿon|Gidʿōn]] le fasse lui-même, et il le fait (*Juges* 8:21).
 
-Le butin montre leur richesse : des anneaux d'or, des pendants, des vêtements de pourpre (*Juges* 8:26). Un psaume se souvient d'eux et souhaite leur sort aux ennemis de [[Yisraʾel|Yisřāʾél]] (*Psaumes* 83:12 (83:11)).
+Le butin montre leur richesse : des anneaux d'or, des pendants, des vêtements de pourpre (*Juges* 8:26). Un psaume se souvient d'eux et souhaite leur sort aux ennemis de [[Yisraʾel|YisřāʾÉl]] (*Psaumes* 83:12 (83:11)).
 
 ## D'où nous le savons
 
@@ -38,3 +38,5 @@ Le butin montre leur richesse : des anneaux d'or, des pendants, des vêtements d
 ## Source
 
 2078 · זֶבַח
+
+Nature : personne

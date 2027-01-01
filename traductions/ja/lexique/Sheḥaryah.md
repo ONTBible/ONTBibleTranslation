@@ -1,4 +1,4 @@
-# Shəḥařyāh（シェ˘ʿハㇽヤー）
+# ShəḥařYāh（シェ˘ʿハㇽヤー）
 
 ## 発音
 
@@ -12,17 +12,17 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəḥařyāh* / שְׁחַרְיָה)（シェ˘ʿハㇽヤー）。名の終わりは*Yāh*、**YHWH**の短い形です。初めの部分は動詞*shāḥař*、朝早くから探す、から来ています。意味は「Yāhは探し求めた」となりそうです。
+(*ShəḥařYāh* / שְׁחַרְיָה)（シェ˘ʿハㇽヤー）。名の終わりは*Yāh*、**YHWH**の短い形です。初めの部分は動詞*shāḥař*、朝早くから探す、から来ています。意味は「Yāhは探し求めた」となりそうです。
 
 ## 夜明けに探す
 
-この動詞は「あけぼの」という語から来ています。見つけるために早く起きる人の、熱心さを言います。Shəḥařyāh（シェ˘ʿハㇽヤー）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）の二番目の息子です（*歴代誌上* 8:26）。同じ一覧の[[Shaḥarayim|Shaḥăřayim]]（シャʿハ˘ライィㇺ）も、あけぼのに近い名を持っています。この息子については、ほかに何も書かれていません。
+この動詞は「あけぼの」という語から来ています。見つけるために早く起きる人の、熱心さを言います。ShəḥařYāh（シェ˘ʿハㇽヤー）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）の二番目の息子です（*歴代誌上* 8:26）。同じ一覧の[[Shaḥarayim|Shaḥăřayim]]（シャʿハ˘ライィㇺ）も、あけぼのに近い名を持っています。この息子については、ほかに何も書かれていません。
 
 ## あわせて読む
 
 家：父[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）。
 
-兄弟：[[Shamsheray|Shamshəřay]]（シャㇺシェ˘ラィ）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]（ʿア˘サ゚ㇽ゚ヤー）、[[Yaʿareshyah|Yaʿăřèshyāh]]（ヤʿア˘レㇱヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（エーリ゚ッヤー）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）。
+兄弟：[[Shamsheray|Shamshəřay]]（シャㇺシェ˘ラィ）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]]（ʿア˘サ゚ㇽ゚ヤー）、[[Yaʿareshyah|YaʿăřèshYāh]]（ヤʿア˘レㇱヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]]（エーリ゚ッヤー）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）。
 
 ## どうして分かるのか
 
@@ -33,3 +33,5 @@
 ## Source
 
 7841 · שְׁחַרְיָה
+
+Nature : personne

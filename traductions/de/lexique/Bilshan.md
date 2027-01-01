@@ -23,3 +23,5 @@ Bilshān kehrt aus [[Bavel|Bāvèl]] nach [[Yerushalayim|Yəřūshālayim]] heim
 ## Source
 
 1114 · בִּלְשָׁן
+
+Nature : personne

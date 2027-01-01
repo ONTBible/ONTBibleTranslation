@@ -24,15 +24,15 @@ El segundo es ==una pequeña ciudad de las alturas de [[Yehudah|Yəhūdāh]]== (
 
 ## Lo que el corpus hace con él
 
-Tres años sin lluvia. [[ʾÉliyyāhū]] hace reunir a todo [[Yisřāʾél]] en el Kařmèl, con cuatrocientos cincuenta **nəvīʾīm** de [[Baʿal]] y cuatrocientos de la [[ʾAsherah|ʾĂshéřāh]] (*1 Reyes* 18:19). Dice al pueblo: «¿Hasta cuándo ==cojearán sobre dos ramas==? Si **YHWH** es el **ʾĔlohīm**, síganlo; si es [[Baʿal]], síganlo.» Y el pueblo ==no le responde una palabra==.
+Tres años sin lluvia. [[ʾÉliYYāhū]] hace reunir a todo [[YisřāʾÉl]] en el Kařmèl, con cuatrocientos cincuenta **nəvīʾīm** de [[Baʿal]] y cuatrocientos de la [[ʾAsherah|ʾĂshéřāh]] (*1 Reyes* 18:19). Dice al pueblo: «¿Hasta cuándo ==cojearán sobre dos ramas==? Si **YHWH** es el **ʾĔlohīm**, síganlo; si es [[Baʿal]], síganlo.» Y el pueblo ==no le responde una palabra==.
 
 Los **nəvīʾīm** de [[Baʿal]] gritan desde la mañana hasta el mediodía: «¡[[Baʿal]], respóndenos!» ==Ni una voz, nadie que responda.== ==Cojean== alrededor de su altar — el mismo verbo, *pāsaḥ*, que decía al pueblo cojeando sobre dos ramas. Pasa el mediodía. ==Ni una voz, nadie que responda, nadie que escuche.==
 
-Un altar de **YHWH** se encontraba ya en esa montaña, ==y lo habían derribado==. [[ʾEliyyahu|ʾÉliyyāhū]] lo levanta de nuevo con doce piedras, ==según el número de las tribus de los hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]==, aquel a quien el **dāvāř** había dicho: [[Yisraʾel|Yisřāʾél]] será tu **shém**. Hace cavar una zanja, derrama el agua tres veces.
+Un altar de **YHWH** se encontraba ya en esa montaña, ==y lo habían derribado==. [[ʾEliyyahu|ʾÉliYYāhū]] lo levanta de nuevo con doce piedras, ==según el número de las tribus de los hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]==, aquel a quien el **dāvāř** había dicho: [[Yisraʾel|YisřāʾÉl]] será tu **shém**. Hace cavar una zanja, derrama el agua tres veces.
 
 A la hora en que sube la *minḥāh* de la tarde, habla. El fuego de **YHWH** cae, y devora la **ʿolāh**, la leña, ==las piedras, el polvo==, y lame el agua de la zanja. El pueblo cae rostro en tierra: «*YHWH hūʾ hā-ʾĔlohīm* — ==¡**YHWH**, él es el **ʾĔlohīm**==!» Dos veces.
 
-Luego [[ʾEliyyahu|ʾÉliyyāhū]] vuelve a subir a la cumbre. Se inclina hacia la tierra, el rostro entre las rodillas, y envía a su servidor a mirar ==hacia el lado del mar==. Siete veces. A la séptima, una nube pequeña sube del mar, ==grande como la palma de una mano==. Llega la lluvia.
+Luego [[ʾEliyyahu|ʾÉliYYāhū]] vuelve a subir a la cumbre. Se inclina hacia la tierra, el rostro entre las rodillas, y envía a su servidor a mirar ==hacia el lado del mar==. Siete veces. A la séptima, una nube pequeña sube del mar, ==grande como la palma de una mano==. Llega la lluvia.
 
 [[ʾĔlīshāʿ]] está allí después. Es al Kařmèl adonde la mujer de [[Shunem|Shūném]] viene a buscarlo cuando su hijo ha muerto (*2 Reyes* 4:25).
 
@@ -42,9 +42,9 @@ Luego [[ʾEliyyahu|ʾÉliyyāhū]] vuelve a subir a la cumbre. Se inclina hacia 
 
 ## Ver también
 
-El que hace bajar allí el fuego: [[ʾÉliyyāhū]]. El que permanece allí después de él: [[ʾĔlīshāʿ]], y su servidor [[Géḥăzī]]. El dios que no responde: [[Baʿal]]. La que había alimentado a sus **nəvīʾīm**: [[ʾĪzèvèl]].
+El que hace bajar allí el fuego: [[ʾÉliYYāhū]]. El que permanece allí después de él: [[ʾĔlīshāʿ]], y su servidor [[Géḥăzī]]. El dios que no responde: [[Baʿal]]. La que había alimentado a sus **nəvīʾīm**: [[ʾĪzèvèl]].
 
-Adonde [[ʾEliyyahu|ʾÉliyyāhū]] huye después: [[Ḥořév]].
+Adonde [[ʾEliyyahu|ʾÉliYYāhū]] huye después: [[Ḥořév]].
 
 ## Cómo lo sabemos
 
@@ -56,3 +56,5 @@ Adonde [[ʾEliyyahu|ʾÉliyyāhū]] huye después: [[Ḥořév]].
 ## Source
 
 3760 · כַּרְמֶל
+
+Nature : lieu

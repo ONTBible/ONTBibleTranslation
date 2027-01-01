@@ -10,7 +10,7 @@
 
 Sich streiten, jemandem die Stirn bieten: Das ist (*erizō* / ἐρίζω). Das Verb kommt von *eris*, dem Streit.
 
-Es steht nur ein einziges Mal, und zwar für etwas, das nicht geschehen wird. *Matthäus* wendet Worte von [[Yeshaʿyahu|Yəshaʿyāhū]] über den Knecht von **ʾĔlohīm** auf [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] an: „*Er wird nicht* erisei *und nicht schreien, und niemand wird seine Stimme auf den Straßen hören*“ (*Matthäus* 12:19).
+Es steht nur ein einziges Mal, und zwar für etwas, das nicht geschehen wird. *Matthäus* wendet Worte von [[Yeshaʿyahu|YəshaʿYāhū]] über den Knecht von **ʾĔlohīm** auf [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] an: „*Er wird nicht* erisei *und nicht schreien, und niemand wird seine Stimme auf den Straßen hören*“ (*Matthäus* 12:19).
 
 Das Hebräische spricht an dieser Stelle nicht von Streit, und die Septuaginta, seine griechische Übersetzung, auch nicht. Im Hebräischen heißt es, dass der Knecht nicht schreien, die Stimme nicht erheben und sie draußen nicht hören lassen wird (*Jesaja* 42:2). Woher der Streit im Griechischen von *Matthäus* kommt, weiß man nicht.
 

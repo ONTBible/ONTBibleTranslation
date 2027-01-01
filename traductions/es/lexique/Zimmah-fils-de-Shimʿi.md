@@ -21,7 +21,7 @@ Otra lista, unos versículos más arriba, baja en el otro sentido. Zimmāh viene
 
 Su casa: [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], su padre.
 
-Quizá sus hermanos: [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|Ḥăzīʾél]] y [[Haran-fils-de-Shimʿi|Hāřān]].
+Quizá sus hermanos: [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|ḤăzīʾÉl]] y [[Haran-fils-de-Shimʿi|Hāřān]].
 
 Su hijo: [[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]].
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · זִמָּה
 
 Varias personas llevan este nombre; el número 2155 es el de todas ellas.
+
+Nature : personne

@@ -32,3 +32,5 @@ One other person bears it.
 — · מִנְיָמִין
 
 Several people bear this name; the number 4509 belongs to all of them.
+
+Nature : personne

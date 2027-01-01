@@ -14,7 +14,7 @@ Un viñador poda sus cepas, un orfebre recorta su metal: los griegos dicen (*per
 
 ### El gesto de la **bəřīth**
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, ocho de los diez usos comparados traducen (*mūl* / מוּל | *peritemnō* / περιτέμνω), el verbo de la **mīlāh**. El gesto lleva entonces consigo un compromiso: «*Esta es mi* **bəřīth** *que guardarán* […]: *que todo varón entre ustedes sea circuncidado*» (*Génesis* 17:10). [[ʾAvraham|ʾAvřāhām]] lo cumple en [[Yitsḥaq|Yitsḥāq]] «*al octavo día*» (*Hechos de los Apóstoles* 7:8). También al octavo día vienen a *peritemein* al hijo de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] (*Lucas* 1:59).
+En la Septuaginta, la traducción griega de la Biblia hebrea, ocho de los diez usos comparados traducen (*mūl* / מוּל | *peritemnō* / περιτέμνω), el verbo de la **mīlāh**. El gesto lleva entonces consigo un compromiso: «*Esta es mi* **bəřīth** *que guardarán* […]: *que todo varón entre ustedes sea circuncidado*» (*Génesis* 17:10). [[ʾAvraham|ʾAvřāhām]] lo cumple en [[Yitsḥaq|Yitsḥāq]] «*al octavo día*» (*Hechos de los Apóstoles* 7:8). También al octavo día vienen a *peritemein* al hijo de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] (*Lucas* 1:59).
 
 ### La cuestión de los **gōyim**
 

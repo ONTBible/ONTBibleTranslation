@@ -17,7 +17,7 @@
 
 Die Liste der Männer, die mit fremden Frauen verheiratet sind, nennt siebzehn **kohănīm**. ʾÈlʿāsāh ist der siebzehnte. Er gehört zur Familie von [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] und kommt nach [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Esra* 10:22). Nach ihm geht der Text zu den [[Lewi|Ləwiyyim]] über.
 
-Zur Zeit von [[Yirmeyahu|Yiřməyāhū]] hatte ein anderer [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] einen Brief von [[Yerushalayim|Yəřūshālayim]] zu den Verbannten in [[Bavel|Bāvèl]] gebracht (*Jeremia* 29:3).
+Zur Zeit von [[Yirmeyahu|YiřməYāhū]] hatte ein anderer [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] einen Brief von [[Yerushalayim|Yəřūshālayim]] zu den Verbannten in [[Bavel|Bāvèl]] gebracht (*Jeremia* 29:3).
 
 ## Derselbe Name
 
@@ -38,3 +38,5 @@ Drei weitere Personen tragen ihn.
 — · אֶלְעָשָׂה
 
 Mehrere Personen tragen diesen Namen; die Nummer 501 gehört ihnen allen.
+
+Nature : personne

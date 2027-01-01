@@ -31,3 +31,5 @@
 ## Source
 
 6837 · צִפְיוֹן
+
+Nature : personne

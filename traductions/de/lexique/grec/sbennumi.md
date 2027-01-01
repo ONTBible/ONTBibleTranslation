@@ -13,7 +13,7 @@ Das Feuer wird kleiner, dann ist keines mehr da. Das Verb (*sbennumi* / σβέν
 
 ### Der glimmende Docht
 
-*Matthäus* 12:20 nimmt ein Wort von [[Yeshaʿyahu|Yəshaʿyāhū]] auf: „*Ein geknicktes Rohr wird er nicht zerbrechen, und einen glimmenden Docht wird er nicht* sbesei“. Im Hebräischen steht hier das Verb *kāvāh* (*Jesaja* 42:3). *Kāvāh* steht auch hinter dem Satz „*Das Feuer* sbennutai *nicht*“ (*Markus* 9:48), der aus dem letzten Satz desselben Buches stammt (*Jesaja* 66:24).
+*Matthäus* 12:20 nimmt ein Wort von [[Yeshaʿyahu|YəshaʿYāhū]] auf: „*Ein geknicktes Rohr wird er nicht zerbrechen, und einen glimmenden Docht wird er nicht* sbesei“. Im Hebräischen steht hier das Verb *kāvāh* (*Jesaja* 42:3). *Kāvāh* steht auch hinter dem Satz „*Das Feuer* sbennutai *nicht*“ (*Markus* 9:48), der aus dem letzten Satz desselben Buches stammt (*Jesaja* 66:24).
 
 Junge Frauen, denen das Öl ausgeht, sagen es von ihren Lampen: „*Unsere Lampen* sbennuntai“ (*Matthäus* 25:8). Mit dem Schild des Vertrauens kann man alle brennenden Pfeile des Bösen *sbesai* (*Epheser* 6:16).
 

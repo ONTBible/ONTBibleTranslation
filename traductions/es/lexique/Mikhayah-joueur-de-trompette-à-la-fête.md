@@ -1,4 +1,4 @@
-# Mīkhāyāh, trompetista en la fiesta
+# MīkhāYāh, trompetista en la fiesta
 
 ## Pronunciación
 
@@ -9,17 +9,17 @@
 
 ## El **Shém**
 
-(*Mīkhāyāh* / מִיכָיָה) es una pregunta: «¿Quién es como Yāh?» *Yāh* es una forma corta de **YHWH**.
+(*MīkhāYāh* / מִיכָיָה) es una pregunta: «¿Quién es como Yāh?» *Yāh* es una forma corta de **YHWH**.
 
 ## Una pregunta en medio de las trompetas
 
-Siete **kohănīm** están de pie en la casa de Dios con trompetas, al final de la gran marcha sobre el muro. Mīkhāyāh es el cuarto, el del medio (*Nehemías* 12:41). No hay que confundirlo con el [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]] del versículo 35, que es un antepasado lejano de uno de los músicos. Este está vivo, y sopla.
+Siete **kohănīm** están de pie en la casa de Dios con trompetas, al final de la gran marcha sobre el muro. MīkhāYāh es el cuarto, el del medio (*Nehemías* 12:41). No hay que confundirlo con el [[Mikhaʾ-ancêtre-d-ʿUzzi|MīkhāYāh]] del versículo 35, que es un antepasado lejano de uno de los músicos. Este está vivo, y sopla.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Mikhayah-pere-d-ʿAkhbor|Mīkhāyāh, padre de ʿAkhbōř]]
+- [[Mikhayah-pere-d-ʿAkhbor|MīkhāYāh, padre de ʿAkhbōř]]
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ Otra persona lo lleva.
 — · מִיכָיָה
 
 Varias personas llevan este nombre; el número 4320 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Mattithyāh, steht rechts von ʿÈzřāʾ
+# MattithYāh, steht rechts von ʿÈzřāʾ
 
 ## Aussprache
 
@@ -10,23 +10,23 @@
 
 ## Der **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה) bedeutet „Gabe von Yāh“. Yāh ist eine Kurzform von **YHWH**.
+(*MattithYāh* / מַתִּתְיָה) bedeutet „Gabe von Yāh“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Der Erste neben dem Vorleser
 
-Man hat eigens für die Lesung ein Podest aus Holz gebaut. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] steigt hinauf. Dann nennt der Text die, die „*neben ihm*“ stehen, und Mattithyāh ist der Erste (*Nehemia* 8:4). Er steht rechts.
+Man hat eigens für die Lesung ein Podest aus Holz gebaut. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] steigt hinauf. Dann nennt der Text die, die „*neben ihm*“ stehen, und MattithYāh ist der Erste (*Nehemia* 8:4). Er steht rechts.
 
-Zur Zeit von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] hatte ein anderer [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] eine fremde Frau geheiratet (*Esra* 10:43). Ein dritter, [[Mattityah-fils-de-Shallum|ein Mann aus Léwī]], kümmert sich um die Kuchen, die für den Tempel auf der Platte gebacken werden (*1. Chronik* 9:31). Nichts erlaubt es zu sagen, dass einer von ihnen dieser hier ist.
+Zur Zeit von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] hatte ein anderer [[Mattityah-de-la-famille-de-Nevo|MattithYāh]] eine fremde Frau geheiratet (*Esra* 10:43). Ein dritter, [[Mattityah-fils-de-Shallum|ein Mann aus Léwī]], kümmert sich um die Kuchen, die für den Tempel auf der Platte gebacken werden (*1. Chronik* 9:31). Nichts erlaubt es zu sagen, dass einer von ihnen dieser hier ist.
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh aus der Familie von Nəvō]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh, durch das Los gewählt]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh, Sohn von Shallūm]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh, Sohn von Shimʿī]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh, Sohn von ʿĀmōs]]
+- [[Mattityah-de-la-famille-de-Nevo|MattithYāh aus der Familie von Nəvō]]
+- [[Mattityah-choisi-par-le-sort|MattithYāh, durch das Los gewählt]]
+- [[Mattityah-fils-de-Shallum|MattithYāh, Sohn von Shallūm]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh, Sohn von Shimʿī]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh, Sohn von ʿĀmōs]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Fünf weitere Personen tragen ihn.
 — · מַתִּתְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4993 gehört ihnen allen.
+
+Nature : personne

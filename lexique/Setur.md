@@ -21,7 +21,7 @@ Səthūř est l'envoyé de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (
 
 ## Voir aussi
 
-Sa maison : [[Mikhaʾel-pere-de-Setur|Mīkhāʾél]] son père.
+Sa maison : [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl]] son père.
 
 ## D'où nous le savons
 
@@ -32,3 +32,5 @@ Sa maison : [[Mikhaʾel-pere-de-Setur|Mīkhāʾél]] son père.
 ## Source
 
 5639 · סְתוּר
+
+Nature : personne

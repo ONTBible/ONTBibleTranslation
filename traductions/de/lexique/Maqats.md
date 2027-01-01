@@ -30,3 +30,5 @@ Der Verwalter: [[Ben-Deqer|bèn Dèqèř]]. Der **mèlèkh**: [[Shelomoh|Shəlom
 ## Source
 
 4739 · מָקַץ
+
+Nature : lieu

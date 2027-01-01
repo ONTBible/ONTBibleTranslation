@@ -18,7 +18,7 @@ Chez les Grecs, être « dans le nombre », c'était aussi avoir un rang. Les 
 
 ### Le sable de la mer
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend presque partout (*mispāř* / מִסְפָּר | *arithmos* / ἀριθμός) : 111 emplois sur 125. [[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Quand le nombre des fils* d'[[Yisraʾel|Yisřāʾél]] *serait comme le sable de la mer, c'est le reste qui sera sauvé* » (*Romains* 9:27). Le début ressemble davantage à *Osée* 2:1 (1:10), où l'hébreu porte bien *mispāř*, pour un sable qui ne se mesure ni ne se compte.
+Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend presque partout (*mispāř* / מִסְפָּר | *arithmos* / ἀριθμός) : 111 emplois sur 125. [[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|YəshaʿYāhū]] : « *Quand le nombre des fils* d'[[Yisraʾel|YisřāʾÉl]] *serait comme le sable de la mer, c'est le reste qui sera sauvé* » (*Romains* 9:27). Le début ressemble davantage à *Osée* 2:1 (1:10), où l'hébreu porte bien *mispāř*, pour un sable qui ne se mesure ni ne se compte.
 
 ### Un nombre à calculer
 

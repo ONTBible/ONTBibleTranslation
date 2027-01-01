@@ -34,7 +34,7 @@ The word often goes with the **Řūaḥ**. [[Yoḥanan-fils-de-Zekharyah|Yōḥ�
 
 ### Three times
 
-Around the throne, four living beings repeat day and night: “Hagios, hagios, hagios, *the Lord* **ʾĔlohīm**, *the Almighty*” (*Revelation* 4:8). [[Yeshaʿyahu|Yəshaʿyāhū]] had heard a cry that begins the same way, three times **qādōsh** (*Isaiah* 6:3).
+Around the throne, four living beings repeat day and night: “Hagios, hagios, hagios, *the Lord* **ʾĔlohīm**, *the Almighty*” (*Revelation* 4:8). [[Yeshaʿyahu|YəshaʿYāhū]] had heard a cry that begins the same way, three times **qādōsh** (*Isaiah* 6:3).
 
 ## How we know this
 

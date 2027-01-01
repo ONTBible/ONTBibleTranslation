@@ -69,3 +69,5 @@ Zwei weitere Personen tragen ihn.
 G2283 · Θαμάρ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8559 gehört ihnen allen.
+
+Nature : personne

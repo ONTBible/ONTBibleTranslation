@@ -42,3 +42,5 @@ El vencido: [[ʾAdoni-Vezeq|ʾĂdonī-Vèzèq]]. El que cuenta allí a sus hombr
 ## Source
 
 966 · בֶּזֶק
+
+Nature : lieu

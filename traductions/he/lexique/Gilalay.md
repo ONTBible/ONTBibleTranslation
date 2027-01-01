@@ -29,3 +29,5 @@
 ## Source
 
 1562 · גִּלֲלַי
+
+Nature : personne

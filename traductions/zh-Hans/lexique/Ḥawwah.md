@@ -70,3 +70,5 @@ ONT 还译了一卷带着她 **shém**（谢姆）的书：*Tōlədōth ʾĀdām
 
 2332 · חַוָּה
 G2096 · Εὕα
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## « Un seul homme »
 
-[[Gidʿon|Gidʿōn]] a soixante-dix fils, nés de plusieurs femmes. ʾĂvīmèlèkh, lui, est né d'une concubine qui vit à [[Shekhem|Shəkhèm]] (*Juges* 8:31). Quand le père meurt, il va trouver la famille de sa mère et fait poser une question à toute la ville : vaut-il mieux que soixante-dix hommes vous gouvernent, ou un seul ? « *Souvenez-vous que je suis vos os et votre chair* » (*Juges* 9:2).
+[[Gidʿon|Gidʿōn]] a soixante-dix fils, nés de plusieurs femmes. ʾĂvīmèlèkh, lui, est né d'[[La-concubine-de-Gidʿon|une concubine]] qui vit à [[Shekhem|Shəkhèm]] (*Juges* 8:31). Quand le père meurt, il va trouver la famille de sa mère et fait poser une question à toute la ville : vaut-il mieux que soixante-dix hommes vous gouvernent, ou un seul ? « *Souvenez-vous que je suis votre os et votre chair* » (*Juges* 9:2).
 
 ## Une seule pierre
 
@@ -57,3 +57,5 @@ Une autre personne le porte.
 — · אֲבִימֶלֶךְ
 
 Plusieurs personnes portent ce nom ; le numéro 40 est le leur à toutes.
+
+Nature : personne

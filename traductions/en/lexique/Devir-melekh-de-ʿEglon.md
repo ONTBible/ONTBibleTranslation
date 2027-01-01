@@ -29,3 +29,5 @@ The five allied kings are defeated and put to death near the cave of [[Maqqedah|
 — · דְּבִיר
 
 The number 1688 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

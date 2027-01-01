@@ -1,4 +1,4 @@
-# ʾĂmařyāhū, distributeur dans les villes des kohănīm
+# ʾĂmařYāhū, distributeur dans les villes des kohănīm
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 ## Le **Shém**
 
-(*ʾĂmařyāhū* / אֲמַרְיָהוּ) veut dire « Yāhū a promis », de *ʾāmař*, dire. Yāhū est une forme courte de **YHWH**.
+(*ʾĂmařYāhū* / אֲמַרְיָהוּ) veut dire « Yāhū a promis », de *ʾāmař*, dire. Yāhū est une forme courte de **YHWH**.
 
 ## Chacun reçoit sa part
 
-Tous les **kohănīm** n'habitent pas près du Temple. Beaucoup vivent dans leurs propres villes. ʾĂmařyāhū et cinq autres hommes leur portent ce qui leur revient sur les dons du peuple (*2 Chroniques* 31:15). Il est le cinquième des six. Leur chef est [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]], le portier. Un [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]] plus ancien avait été **kohén** en chef, sous le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] (*2 Chroniques* 19:11).
+Tous les **kohănīm** n'habitent pas près du Temple. Beaucoup vivent dans leurs propres villes. ʾĂmařYāhū et cinq autres hommes leur portent ce qui leur revient sur les dons du peuple (*2 Chroniques* 31:15). Il est le cinquième des six. Leur chef est [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]], le portier. Un [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařYāhū]] plus ancien avait été **kohén** en chef, sous le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] (*2 Chroniques* 19:11).
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū, kohén en chef sous Yəhōshāfāt]]
+- [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařYāhū, kohén en chef sous Yəhōshāfāt]]
 
 ## D'où nous le savons
 
@@ -35,3 +35,5 @@ Une autre personne le porte.
 — · אֲמַרְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 568 est le leur à toutes.
+
+Nature : personne

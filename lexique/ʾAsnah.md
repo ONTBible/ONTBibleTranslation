@@ -23,3 +23,5 @@ Les fils d'ʾAsnāh sont des serviteurs du temple, revenus de [[Bavel|Bāvèl]] 
 ## Source
 
 619 · אַסְנָה
+
+Nature : personne

@@ -14,7 +14,7 @@ Bei einem Essen beobachtet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Gäste, „*wi
 
 ### Wenn ʾĔlohīm wählt
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es an 101 von 104 Stellen für (*bāḥař* / בָּחַר | *eklegomai* / ἐκλέγομαι), „wählen“. Es ist das Verb aus *Deuteronomium* 7:7, wo **YHWH** [[Yisraʾel|Yisřāʾél]] gewählt hat, das kleinste aller Völker.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es an 101 von 104 Stellen für (*bāḥař* / בָּחַר | *eklegomai* / ἐκλέγομαι), „wählen“. Es ist das Verb aus *Deuteronomium* 7:7, wo **YHWH** [[Yisraʾel|YisřāʾÉl]] gewählt hat, das kleinste aller Völker.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt im selben Sinn: „*Das Schwache in der Welt hat* **ʾĔlohīm** exelexato, *um das Starke zu beschämen*“ (*1. Korinther* 1:27).
 

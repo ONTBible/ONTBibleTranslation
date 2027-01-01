@@ -32,3 +32,5 @@ Die Brüder: [[Parshandataʾ|Pařshandāthāʾ]], [[Dalfon|Dalfōn]], [[ʾAspata
 ## Source
 
 742 · אֲרִדַי
+
+Nature : personne

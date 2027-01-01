@@ -1,4 +1,4 @@
-# Yəqamyāh（イェ˘ʿカㇺヤー）、Shallūm（シャッル゚ーㇺ）の息子
+# YəqamYāh（イェ˘ʿカㇺヤー）、Shallūm（シャッル゚ーㇺ）の息子
 
 ## 発音
 
@@ -11,11 +11,11 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yəqamyāh* / יְקַמְיָה)（イェ˘ʿカㇺヤー）。この名は「Yāhは立ち上がる」という意味です。*qūm*（ʿクーㇺ）、起き上がる、まっすぐ立つ、から来ています。*Yāh*は**YHWH**の短い形です。
+(*YəqamYāh* / יְקַמְיָה)（イェ˘ʿカㇺヤー）。この名は「Yāhは立ち上がる」という意味です。*qūm*（ʿクーㇺ）、起き上がる、まっすぐ立つ、から来ています。*Yāh*は**YHWH**の短い形です。
 
 ## 最後の人の父
 
-Yəqamyāh（イェ˘ʿカㇺヤー）は[[Shallum-fils-de-Sismay|Shallūm]]（シャッル゚ーㇺ）の息子で、系図の最後の名[[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ]]（エ˘リ゚ーシャーマーʿァ）の父です（*歴代誌上* 2:41）。
+YəqamYāh（イェ˘ʿカㇺヤー）は[[Shallum-fils-de-Sismay|Shallūm]]（シャッル゚ーㇺ）の息子で、系図の最後の名[[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ]]（エ˘リ゚ーシャーマーʿァ）の父です（*歴代誌上* 2:41）。
 
 同じ名の人は、ほかに一人だけいます。[[Bavel|Bāvèl]]（バーヴェㇽ゚）へ捕らえ移された[[Yeqamyah-de-la-maison-de-Dawid|王Yəkhonyāh（イェ˘ッホンヤー）の子孫]]で、次の章に名が挙がっています（*歴代誌上* 3:18）。二人とも[[Yehudah|Yəhūdāh]]（イェ˘フーダー）部族の人ですが、別々の枝に属しています。
 
@@ -29,7 +29,7 @@ Yəqamyāh（イェ˘ʿカㇺヤー）は[[Shallum-fils-de-Sismay|Shallūm]]（�
 
 ほかに1人がこの名を持っています。
 
-- [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh（イェ˘ʿカㇺヤー）、Dāwid（ダーウィㇳ゙）の家の人]]
+- [[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh（イェ˘ʿカㇺヤー）、Dāwid（ダーウィㇳ゙）の家の人]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@ Yəqamyāh（イェ˘ʿカㇺヤー）は[[Shallum-fils-de-Sismay|Shallūm]]（�
 — · יְקַמְיָה
 
 この名を持つ人は何人もいます。3359番は、その全員に共通の番号です。
+
+Nature : personne

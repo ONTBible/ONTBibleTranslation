@@ -33,3 +33,5 @@ The city of the pools: [[Ḥeshbon|Ḥèshbōn]].
 ## Source
 
 1337 · בַּת רַבִּים
+
+Nature : lieu

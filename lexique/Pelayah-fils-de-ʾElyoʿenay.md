@@ -1,4 +1,4 @@
-# Pəlāyāh
+# PəlāYāh
 
 ## Prononciation
 
@@ -9,17 +9,17 @@
 
 ## Le **Shém**
 
-(*Pəlāyāh* / פְּלָיָה). Le nom veut peut-être dire « Yāh a mis à part », il a fait une chose hors du commun. *Yāh* est une forme courte de **YHWH**.
+(*PəlāYāh* / פְּלָיָה). Le nom veut peut-être dire « Yāh a mis à part », il a fait une chose hors du commun. *Yāh* est une forme courte de **YHWH**.
 
 ## Le troisième des sept
 
-Pəlāyāh est un fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], de la maison de [[Dawid|Dāwid]]. Il vient après [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]] et avant [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]] (*1 Chroniques* 3:24). Au temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], un homme au nom presque semblable, [[Pelaʾyah-qui-explique-la-torah|Pəlāʾyāh]], aide le peuple à comprendre la loi qu'on lit à voix haute (*Néhémie* 8:7). Il s'écrit avec une lettre de plus, et rien ne relie les deux hommes.
+PəlāYāh est un fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], de la maison de [[Dawid|Dāwid]]. Il vient après [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]] et avant [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]] (*1 Chroniques* 3:24). Au temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], un homme au nom presque semblable, [[Pelaʾyah-qui-explique-la-torah|PəlāʾYāh]], aide le peuple à comprendre la loi qu'on lit à voix haute (*Néhémie* 8:7). Il s'écrit avec une lettre de plus, et rien ne relie les deux hommes.
 
 ## Voir aussi
 
-Sa maison : [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] son père.
+Sa maison : [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] son père.
 
-Ses frères : [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] et [[ʿAnani|ʿĂnānī]].
+Ses frères : [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] et [[ʿAnani|ʿĂnānī]].
 
 ## D'où nous le savons
 
@@ -32,3 +32,5 @@ Ses frères : [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de
 — · פְּלָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6411 est le leur à toutes.
+
+Nature : personne

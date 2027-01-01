@@ -31,3 +31,5 @@
 ## Source
 
 7525 · רִצְיָא
+
+Nature : personne

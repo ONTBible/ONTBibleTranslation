@@ -27,7 +27,7 @@ Zèvaḥ is **mèlèkh** of [[Midyan|Midyān]], with [[Tsalmunnaʿ|Tsalmunnāʿ]
 
 He orders his eldest son to kill them. The boy is afraid. The two prisoners ask [[Gidʿon|Gidʿōn]] to do it himself, and he does it (*Judges* 8:21).
 
-The plunder shows how rich they were: gold rings, pendants, purple garments (*Judges* 8:26). A psalm remembers them and wishes their fate on the enemies of [[Yisraʾel|Yisřāʾél]] (*Psalms* 83:12 (83:11)).
+The plunder shows how rich they were: gold rings, pendants, purple garments (*Judges* 8:26). A psalm remembers them and wishes their fate on the enemies of [[Yisraʾel|YisřāʾÉl]] (*Psalms* 83:12 (83:11)).
 
 ## How we know this
 
@@ -38,3 +38,5 @@ The plunder shows how rich they were: gold rings, pendants, purple garments (*Ju
 ## Source
 
 2078 · זֶבַח
+
+Nature : personne

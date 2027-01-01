@@ -64,3 +64,5 @@
 
 836 · אָשֵׁר
 G768 · Ἀσήρ
+
+Nature : personne · peuple

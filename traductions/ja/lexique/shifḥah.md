@@ -49,10 +49,6 @@
 - [*The Code of Hammurabi*、Robert Francis Harperの訳](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29)、1904年、144条から147条。
 - [コトバンク「軽んじる」](https://kotobank.jp/word/%E8%BB%BD%E3%82%93%E3%81%98%E3%82%8B-468506)、国語辞典の項。
 
-## Formes
-
-shəfāḥōth
-
 ## Source
 
 8198 · שִׁפְחָה

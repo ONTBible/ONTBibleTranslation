@@ -41,3 +41,5 @@ La vendedora de púrpura: [[Ludia|Ludia]]. El nombre dado a la mujer que enseña
 G2363 · Θυάτειρα
 
 Este nombre solo nos llega por el griego.
+
+Nature : lieu

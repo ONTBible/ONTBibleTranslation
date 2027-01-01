@@ -31,3 +31,5 @@
 ## Source
 
 37 · אֲבִיטָל
+
+Nature : personne

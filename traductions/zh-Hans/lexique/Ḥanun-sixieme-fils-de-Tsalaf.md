@@ -14,7 +14,7 @@
 
 ## 第六个
 
-介绍 [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]]（海¯努¯恩）的方式很少见：“[[Tsalaf|Tsālāf]]（察¯拉¯夫）*的第六个儿子 [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]]*（海¯努¯恩）”（*尼希米记* 3:30）。这么说，他至少有五个哥哥。工地上却没有写他们任何一个的名字。为什么要记下他的排行？书里没有解释。他和 [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]]（海˘纳恩雅¯°）一起修城墙的第二段。[[Ḥanun-avec-les-gens-de-Zanoaḥ|另一个 Ḥānūn（海¯努¯恩）]] 重修了谷门，在城的另一头（*尼希米记* 3:13）。
+介绍 [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]]（海¯努¯恩）的方式很少见：“[[Tsalaf|Tsālāf]]（察¯拉¯夫）*的第六个儿子 [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]]*（海¯努¯恩）”（*尼希米记* 3:30）。这么说，他至少有五个哥哥。工地上却没有写他们任何一个的名字。为什么要记下他的排行？书里没有解释。他和 [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh]]（海˘纳恩雅¯°）一起修城墙的第二段。[[Ḥanun-avec-les-gens-de-Zanoaḥ|另一个 Ḥānūn（海¯努¯恩）]] 重修了谷门，在城的另一头（*尼希米记* 3:13）。
 
 ## 另见
 
@@ -38,3 +38,5 @@
 — · חָנוּן
 
 叫这个名字的不止一个人；编号 2586 是他们共用的。
+
+Nature : personne

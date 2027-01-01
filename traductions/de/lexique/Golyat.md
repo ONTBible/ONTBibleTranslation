@@ -16,7 +16,7 @@ Der Text führt ihn nicht zuerst mit seinem Namen ein, sondern mit seinem Platz:
 
 Er ist aus [[Gat|Gath]]. Der hebräische Text gibt ihm sechs Ellen und eine Spanne; andere alte Texte, eine hebräische Handschrift aus Qumran (4QSamᵃ), die Septuaginta und der Geschichtsschreiber Josephus, zählen vier Ellen und eine Spanne. Die Erzählung aber ==wiegt ihn mehr, als dass sie ihn misst==: ein Schuppenpanzer von fünftausend Schekel Bronze, ein Lanzenschaft wie ein Weberbaum, eine Spitze aus Eisen von sechshundert Schekel (*1. Samuel* 17:5-7).
 
-Vierzig Tage lang, morgens und abends, steht er da und fordert die Reihen von [[Yisřāʾél]] heraus (*1. Samuel* 17:16). Vierzig Tage, so lange dauert auch der Regen zur Zeit von [[Noaḥ]], und so lange ist [[Mosheh|Moshèh]] auf dem Berg.
+Vierzig Tage lang, morgens und abends, steht er da und fordert die Reihen von [[YisřāʾÉl]] heraus (*1. Samuel* 17:16). Vierzig Tage, so lange dauert auch der Regen zur Zeit von [[Noaḥ]], und so lange ist [[Mosheh|Moshèh]] auf dem Berg.
 
 Wer da kommt, ist kein Soldat. Es ist der jüngste Sohn von [[Yishai|Yishay]], von seinem Vater geschickt, um seinen Brüdern Brot zu bringen. Er lehnt die Rüstung von [[Shaʾul-fils-de-Qish|Shāʾūl]] ab, nimmt seinen Stab, sucht sich im Bach fünf glatte Steine aus und steckt sie in seine Hirtentasche — seinen **kəlī** (*1. Samuel* 17:40).
 
@@ -43,3 +43,5 @@ Die Stadt: [[Gat|Gath]]. Das Volk: [[Pelishtim|Pəlishtīm]]. Der, der ihn töte
 ## Source
 
 1555 · גָּלְיָת
+
+Nature : personne

@@ -18,7 +18,7 @@
 
 In der Wüste ordnet sich das Lager um den *Mishkān*, und jeder Stamm hat seine Seite. *Numeri* 2:3 beginnt im Osten: „*die, die vorn lagern, gegen Sonnenaufgang* (*qédmāh mizřāḥāh*): *das Feldzeichen des Lagers von Yəhūdāh*“. Wenn das Lager aufbricht, ==zieht dieser Stamm als erster los== (*Numeri* 10:14). Sein Oberhaupt heißt [[Naḥshon|Naḥshōn]], Sohn von [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]], und dessen Schwester [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] ist die **ʾishshāh** von [[ʾAharon|ʾAhăřon]].
 
-Er ist auch ==der größte== der Stämme bei der Zählung in der Wüste: vierundsiebzigtausendsechshundert Männer (*Numeri* 1:27). [[Kālév]], einer der zwölf, die das Land erkunden sollten, gehört dazu (*Numeri* 13:6), und auch [[Betsalʾel|Bətsalʾél]], der Erbauer des *Mishkān* (*Exodus* 31:2).
+Er ist auch ==der größte== der Stämme bei der Zählung in der Wüste: vierundsiebzigtausendsechshundert Männer (*Numeri* 1:27). [[Kālév]], einer der zwölf, die das Land erkunden sollten, gehört dazu (*Numeri* 13:6), und auch [[Betsalʾel|BətsalʾÉl]], der Erbauer des *Mishkān* (*Exodus* 31:2).
 
 Als das Land verteilt ist, ist sein Anteil der erste, den *Josua* im Westen des [[Yarden|Yařdén]] beschreibt, und der ausführlichste: die Südgrenze an der Wüste [[Tsin]], die Westgrenze am großen Meer, dann die Städte, Bezirk für Bezirk (*Josua* 15). Das sind die Hügel des Südens. [[Yerushalayim|Yəřūshālayim]] liegt an seiner Grenze, [[Beit-Leḥem|Béth Lèḥèm]] in seinen Hügeln, und [[Dāwid]] geht aus ihm hervor.
 
@@ -26,17 +26,17 @@ Als das Land verteilt ist, ist sein Anteil der erste, den *Josua* im Westen des 
 
 ## Das Königreich des Südens
 
-Nach [[Shelomoh|Shəlomoh]] zerfällt das Land in zwei Teile. Ganz [[Yisraʾel|Yisřāʾél]] macht [[Yarovʿam|Yāřovʿām]] zum König, und der Text stellt fest: „*Niemand folgte dem Haus von [[Dawid|Dāwid]] außer dem Stamm Yəhūdāh allein*“ (*lə-vaddō*), *1. Könige* 12:20. Der nächste Vers zählt [[Binyāmin]] dazu (12:21). ==Yəhūdāh wird der Name des südlichen Hauses==, das [[Yerushalayim|Yəřūshālayim]] behält, gegenüber von [[Yisřāʾél]] und [[ʾÈfřayim]] im Norden.
+Nach [[Shelomoh|Shəlomoh]] zerfällt das Land in zwei Teile. Ganz [[Yisraʾel|YisřāʾÉl]] macht [[Yarovʿam|Yāřovʿām]] zum König, und der Text stellt fest: „*Niemand folgte dem Haus von [[Dawid|Dāwid]] außer dem Stamm Yəhūdāh allein*“ (*lə-vaddō*), *1. Könige* 12:20. Der nächste Vers zählt [[Binyāmin]] dazu (12:21). ==Yəhūdāh wird der Name des südlichen Hauses==, das [[Yerushalayim|Yəřūshālayim]] behält, gegenüber von [[YisřāʾÉl]] und [[ʾÈfřayim]] im Norden.
 
-Es ist auch der Name einer Sprache. Als das Heer von [[ʾAssur|ʾAshshūř]] vor den Mauern lagert, flehen die Männer des Königs den assyrischen Gesandten an: „*Sprich mit deinen Knechten aramäisch, wir verstehen es; sprich nicht* yəhūdīth *mit uns vor den Ohren des Volkes, das auf der Mauer ist*“ (*2. Könige* 18:26). Sie wollen nicht, dass das Volk auf der Mauer hört, was man ihm zu sagen kommt. Mehr als ein Jahrhundert nach der Verschleppung empört sich [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], dass Kinder kein *yəhūdīth* mehr sprechen können (*Nehemia* 13:24).
+Es ist auch der Name einer Sprache. Als das Heer von [[ʾAssur|ʾAshshūř]] vor den Mauern lagert, flehen die Männer des Königs den assyrischen Gesandten an: „*Sprich mit deinen Knechten aramäisch, wir verstehen es; sprich nicht* yəhūdīth *mit uns vor den Ohren des Volkes, das auf der Mauer ist*“ (*2. Könige* 18:26). Sie wollen nicht, dass das Volk auf der Mauer hört, was man ihm zu sagen kommt. Mehr als ein Jahrhundert nach der Verschleppung empört sich [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], dass Kinder kein *yəhūdīth* mehr sprechen können (*Nehemia* 13:24).
 
-Die Könige von [[ʾAssur|ʾAshshūř]] kennen diesen Namen. In seinem Bericht über den Feldzug von 701 nennt Sanherib den König [[Ḥizqiyyāhū]] „*Hiskija, den* Iaudai“, den Mann aus Yəhūdāh, und rühmt sich, ihm sechsundvierzig befestigte Städte genommen zu haben.
+Die Könige von [[ʾAssur|ʾAshshūř]] kennen diesen Namen. In seinem Bericht über den Feldzug von 701 nennt Sanherib den König [[ḤizqiYYāhū]] „*Hiskija, den* Iaudai“, den Mann aus Yəhūdāh, und rühmt sich, ihm sechsundvierzig befestigte Städte genommen zu haben.
 
 Danach fällt das Königreich unter [[Bāvèl]]. Das Haus von **YHWH** brennt, und der Text sagt das Ende in einer Zeile: „*Und Yəhūdāh ging ins Exil, fort von seiner* **ʾădāmāh**“ (*2. Könige* 25:21).
 
 ## Der Name eines ganzen Volkes
 
-Bei der Rückkehr ist das Land kein Königreich mehr: Es ist eine Provinz des Perserreichs. Das Aramäische von *Esra* schreibt es *Yəhūd* (יְהוּד) — „*wir sind in die Provinz Yəhūd gegangen*“ (*Esra* 5:8). Und in [[Bāvèl]] stellt man [[Dāniyyéʾl]] dem König vor als „*einen Mann von den Söhnen des Exils von Yəhūd*“ (*Daniel* 2:25).
+Bei der Rückkehr ist das Land kein Königreich mehr: Es ist eine Provinz des Perserreichs. Das Aramäische von *Esra* schreibt es *Yəhūd* (יְהוּד) — „*wir sind in die Provinz Yəhūd gegangen*“ (*Esra* 5:8). Und in [[Bāvèl]] stellt man [[DāniyyÉʾl]] dem König vor als „*einen Mann von den Söhnen des Exils von Yəhūd*“ (*Daniel* 2:25).
 
 Dann weitet sich der Name auf alle aus. *Ester* 2:5 stellt [[Mordekhai|Mořdŏkhay]] als „*einen* **ʾīsh** yəhūdī“ vor — und derselbe Vers sagt, er sei ==aus dem Stamm [[Binyāmin]]==. Der Name eines Stammes ist der Name aller geworden: Von *yəhūdī* kommt unser Wort „Jude“.
 
@@ -54,9 +54,9 @@ In allen dreien sind die beiden *h* von *Yəhūdāh* verschwunden: Das Griechisc
 
 Der Mann, dessen Namen der Stamm trägt: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, Sohn von Yaʿăqov]]. Derselbe **shém**, von anderen getragen: [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh, Bruder von Yéshūaʿ]], [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]].
 
-Seine Städte: [[Yerushalayim|Yəřūshālayim]], [[Beit-Leḥem|Béth Lèḥèm]]. Die, die aus ihm hervorgehen: [[Dāwid]], [[Kālév]], [[Betsalʾel|Bətsalʾél]].
+Seine Städte: [[Yerushalayim|Yəřūshālayim]], [[Beit-Leḥem|Béth Lèḥèm]]. Die, die aus ihm hervorgehen: [[Dāwid]], [[Kālév]], [[Betsalʾel|BətsalʾÉl]].
 
-Seine Nachbarn: [[Binyāmin]], der bei ihm bleibt; [[Yisřāʾél]] und [[ʾÈfřayim]], das Königreich gegenüber. Wer es einnimmt: [[Bāvèl]].
+Seine Nachbarn: [[Binyāmin]], der bei ihm bleibt; [[YisřāʾÉl]] und [[ʾÈfřayim]], das Königreich gegenüber. Wer es einnimmt: [[Bāvèl]].
 
 ## Woher wir das wissen
 
@@ -73,3 +73,5 @@ G2449 · Ἰουδαία
 G2455 · Ἰούδας
 
 Diese Nummer gilt auch für den Mann, den Sohn von Yaʿăqov. Das Aramäische von *Daniel* und *Esra* schreibt das Land יְהוּד, *Yəhūd*, unter seiner eigenen Nummer, 3061.
+
+Nature : personne · peuple · lieu

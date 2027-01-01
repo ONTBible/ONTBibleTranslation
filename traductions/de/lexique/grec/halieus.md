@@ -15,7 +15,7 @@ In den Erzählungen sind es immer Fischer. [[Kefaʾ|Shimʿōn]] und sein Bruder 
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lässt ihrem Beruf den Namen und ändert, was gefischt wird: „*Kommt hinter mir her, und ich mache euch zu* halieis *von Menschen*“ (*Matthäus* 4:19).
 
-Das Bild war nicht neu. In *Jeremia* 16:16 schickt **YHWH** viele Fischer, um die Söhne von [[Yisraʾel|Yisřāʾél]] zu fischen, und danach Jäger. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet dort dieses Wort, an einer der drei Stellen, die man vergleichen konnte.
+Das Bild war nicht neu. In *Jeremia* 16:16 schickt **YHWH** viele Fischer, um die Söhne von [[Yisraʾel|YisřāʾÉl]] zu fischen, und danach Jäger. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet dort dieses Wort, an einer der drei Stellen, die man vergleichen konnte.
 
 ## Woher wir das wissen
 

@@ -25,3 +25,5 @@ Diesem jungen Sklaven gelingt alles, und sein Herr sieht es. Er vertraut ihm sei
 ## Source
 
 6318 · פּוֹטִיפַר
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## El padre de aquel a quien no quieren oír
 
-A Yimlāh solo se lo conoce por su hijo, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. Dos reyes quieren ir juntos a la guerra: [[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], y [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Antes de salir, buscan la palabra de **YHWH**.
+A Yimlāh solo se lo conoce por su hijo, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. Dos reyes quieren ir juntos a la guerra: [[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], y [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Antes de salir, buscan la palabra de **YHWH**.
 
 [[ʾAḥʾav|ʾAḥʾāv]] conoce a un hombre capaz de darla. Pero lo confiesa sin rodeos: «*Yo lo odio, porque no anuncia sobre mí **tōv**, sino **řaʿ***» (*1 Reyes* 22:8). Habla del bien y de la desgracia. El nombre que da después es «[[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], hijo de Yimlāh».
 
@@ -34,3 +34,5 @@ Su hijo: [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]].
 ## Source
 
 3229 · יִמְלָה
+
+Nature : personne

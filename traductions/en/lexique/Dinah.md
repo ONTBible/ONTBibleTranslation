@@ -28,7 +28,7 @@ Everyone is heard in this story, except her. The Bible does not report one word 
 
 ## See also
 
-Parents: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], the father, and [[Leʾah|Léʾāh]], the mother.
+Parents: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]], the father, and [[Leʾah|Léʾāh]], the mother.
 
 Brothers: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] and [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
@@ -41,3 +41,5 @@ Brothers: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqo
 ## Source
 
 1783 · דִּינָה
+
+Nature : personne

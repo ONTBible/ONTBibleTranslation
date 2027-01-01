@@ -1,4 +1,4 @@
-# Səmakhyāhū
+# SəmakhYāhū
 
 ## Pronunciación
 
@@ -11,17 +11,17 @@
 
 ## El **Shém**
 
-(*Səmakhyāhū* / סְמַכְיָהוּ) significa «**YHWH** ha sostenido», como se sostiene a alguien para que no caiga.
+(*SəmakhYāhū* / סְמַכְיָהוּ) significa «**YHWH** ha sostenido», como se sostiene a alguien para que no caiga.
 
 ## El último del versículo
 
-Səmakhyāhū es nombrado con [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]], al final del versículo. El texto los llama «*hombres de valor*» (*1 Crónicas* 26:7). Se lo cuenta entre los hijos de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], pero el hebreo dice «sus hermanos». La palabra puede designar a hermanos o a parientes más lejanos. Vive en tiempos de [[Dawid|Dāwid]] y guarda las puertas con el resto de la casa de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Es el único que lleva este nombre.
+SəmakhYāhū es nombrado con [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]], al final del versículo. El texto los llama «*hombres de valor*» (*1 Crónicas* 26:7). Se lo cuenta entre los hijos de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], pero el hebreo dice «sus hermanos». La palabra puede designar a hermanos o a parientes más lejanos. Vive en tiempos de [[Dawid|Dāwid]] y guarda las puertas con el resto de la casa de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Es el único que lleva este nombre.
 
 ## Ver también
 
-Su casa: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], su padre.
+Su casa: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], su padre.
 
-Sus hermanos: [[ʿOtni|ʿOthnī]], [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]] y [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]].
+Sus hermanos: [[ʿOtni|ʿOthnī]], [[Refaʾel|ŘəfāʾÉl]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]] y [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]].
 
 ## Cómo lo sabemos
 
@@ -31,3 +31,5 @@ Sus hermanos: [[ʿOtni|ʿOthnī]], [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-S
 ## Source
 
 5565 · סְמַכְיָהוּ
+
+Nature : personne

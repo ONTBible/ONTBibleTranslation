@@ -30,3 +30,5 @@ Sein Herr: [[Yehonatan|Yəhōnāthān]]. Zwei andere, die die Waffen eines Anfü
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

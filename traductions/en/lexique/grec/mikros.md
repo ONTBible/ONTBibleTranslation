@@ -17,7 +17,7 @@ The adjective measures everything: size, amount, importance. It measures time as
 
 ### The little one of the family
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses this word for *qātān* and its near twin *qāton* 32 times out of 46: (*qātān* / קָטָן | *mikros* / μικρός). In Hebrew that is the small one, and also ==the youngest==. When [[Shemuʾel|Shəmūʾél]] asks [[Yishai|Yishay]] whether all his sons are there, the father answers: “*There is still the* qātān *left, and look, he is grazing the flock*” (*1 Samuel* 16:11). It is [[Dawid|Dāwid]].
+The Septuagint, the Greek translation of the Hebrew Bible, uses this word for *qātān* and its near twin *qāton* 32 times out of 46: (*qātān* / קָטָן | *mikros* / μικρός). In Hebrew that is the small one, and also ==the youngest==. When [[Shemuʾel|ShəmūʾÉl]] asks [[Yishai|Yishay]] whether all his sons are there, the father answers: “*There is still the* qātān *left, and look, he is grazing the flock*” (*1 Samuel* 16:11). It is [[Dawid|Dāwid]].
 
 ### These little ones
 

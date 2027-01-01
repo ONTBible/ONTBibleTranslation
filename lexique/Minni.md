@@ -30,3 +30,5 @@ Les deux autres royaumes : [[ʾArarat|ʾĂřāřāt]] et [[ʾAshkenaz|ʾAshkəna
 ## Source
 
 4508 · מִנִּי
+
+Nature : peuple · lieu

@@ -13,7 +13,7 @@ Made of flesh, the way a table is made of wood. The ending of the word (*sarkino
 
 ### Stone and flesh
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] tells the Corinthians that they are a letter written “*not on tablets of stone, but on tablets that are* sarkinais **lév**” (*2 Corinthians* 3:3). Here flesh is better than stone. [[Yeḥezqeʾl|Yəḥèzqéʾl]] had already set the two materials against each other: the **lév** of stone that is taken away, the **lév** of **bāsāř** that is given (*Ezekiel* 36:26). The Septuagint writes *sarkinos* there; it uses the word very little.
+[[Shaʾul-de-Tarsos|Shāʾūl]] tells the Corinthians that they are a letter written “*not on tablets of stone, but on tablets that are* sarkinais **lév**” (*2 Corinthians* 3:3). Here flesh is better than stone. [[Yeḥezqeʾl|YəḥèzqÉʾl]] had already set the two materials against each other: the **lév** of stone that is taken away, the **lév** of **bāsāř** that is given (*Ezekiel* 36:26). The Septuagint writes *sarkinos* there; it uses the word very little.
 
 Elsewhere, the word is less favorable. “*As for me, I am* sarkinos, *sold under the* **ḥattāʾth**” (*Romans* 7:14). And the Corinthians, spoken to “*as to* sarkinois”, are compared to very small children (*1 Corinthians* 3:1).
 

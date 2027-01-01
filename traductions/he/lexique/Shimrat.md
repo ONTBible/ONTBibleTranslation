@@ -32,3 +32,5 @@
 ## Source
 
 8119 · שִׁמְרָת
+
+Nature : personne

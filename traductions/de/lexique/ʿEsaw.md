@@ -30,13 +30,13 @@ Zwanzig Jahre später kommt er seinem Bruder mit vierhundert Mann entgegen, und 
 
 ==In den hebräischen Handschriften trägt das Verb „er küsste ihn“ einen Punkt über jedem seiner Buchstaben.== Die Schreiber haben so zehn Stellen der *Tōřāh* markiert, ohne zu sagen, warum. Schon die Rabbinen stritten darüber: Für den einen küsste ʿÉsāw ihn ==mit seinem ganzen **lév**==; für den anderen wollte er ==ihn beißen==. Die Punkte stehen in der Handschrift; ==ihr Sinn steht nicht dort==, und die ONT legt ihn nicht fest.
 
-ʿÉsāw lehnt die Geschenke zuerst ab: „*ich habe viel, mein Bruder; was dir gehört, bleibe dein*“ (33:9). Und [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], der aus der Nacht von [[Peniʾel|Pənīʾél]] kommt, antwortet ihm: „*ich habe dein Gesicht gesehen, wie man das Gesicht von **ʾĔlohīm** sieht, und du hast mich aufgenommen*“ (33:10).
+ʿÉsāw lehnt die Geschenke zuerst ab: „*ich habe viel, mein Bruder; was dir gehört, bleibe dein*“ (33:9). Und [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], der aus der Nacht von [[Peniʾel|PənīʾÉl]] kommt, antwortet ihm: „*ich habe dein Gesicht gesehen, wie man das Gesicht von **ʾĔlohīm** sieht, und du hast mich aufgenommen*“ (33:10).
 
 Die beiden Brüder werden ihren Vater gemeinsam begraben (*Genesis* 35:29).
 
 ### Das Haus, das aus ihm hervorgeht
 
-*Genesis* 36 gibt ihm sein eigenes Geschlechtsregister: „*ʿÉsāw, das ist [[ʾĔdōm]]*“ (36:1). Er lässt sich im Bergland von [[Séʿīř]] nieder. Von ihm kommen [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] und, über ihn, [[ʿĂmāléq]]; und Könige herrschen in [[ʾĔdōm]], bevor irgendein König über [[Yisřāʾél]] herrscht (36:31).
+*Genesis* 36 gibt ihm sein eigenes Geschlechtsregister: „*ʿÉsāw, das ist [[ʾĔdōm]]*“ (36:1). Er lässt sich im Bergland von [[Séʿīř]] nieder. Von ihm kommen [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] und, über ihn, [[ʿĂmāléq]]; und Könige herrschen in [[ʾĔdōm]], bevor irgendein König über [[YisřāʾÉl]] herrscht (36:31).
 
 Viel später nimmt [[Malʾākhī]] das Brüderpaar wieder auf: „*ich habe [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] geliebt, und ʿÉsāw habe ich gehasst*“ (*Maleachi* 1:2-3). Es sind die beiden Verben, die *Genesis* 29:30-31 für ==die bevorzugte Ehefrau und die andere== verwendet: Sie benennen eine Wahl in einem Haus, und mehr sagt der Text nicht dazu. *Römer* 9:13 zitiert den Vers, und *Hebräer* 12:16-17 erinnert an das Erstgeburtsrecht, das für ein Gericht verkauft wurde.
 
@@ -65,3 +65,5 @@ Was seine Beschreibung benannt hat: [[ʾĔdōm]], der Rötliche; [[Séʿīř]], 
 
 6215 · עֵשָׂו
 G2269 · Ἠσαῦ
+
+Nature : personne

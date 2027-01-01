@@ -13,7 +13,7 @@ Saber lo que hay que hacer, aquí y ahora: eso es la (*fronēsis* / φρόνησ
 
 La Septuaginta, la traducción griega de la Biblia hebrea, recurre a ella para varias palabras hebreas de la inteligencia, entre ellas *təvūnāh* y **ḥokhmāh**. Los usos comparados son demasiado pocos para quedarse con una.
 
-La palabra solo aparece dos veces en el Nuevo Testamento. Un **malʾākh** le anuncia a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] lo que hará su hijo: hacer volver «*a unos rebeldes a la* fronēsis *de los* **tsaddīqīm**» (*Lucas* 1:17). El otro uso pone la palabra junto a *sofia*, la sabiduría. **ʾĔlohīm** hizo desbordar su favor hacia nosotros «*con toda sabiduría y* fronēsis» (*Efesios* 1:8). ¿Es la sabiduría del que da, o la que reciben los otros? La frase permite las dos.
+La palabra solo aparece dos veces en el Nuevo Testamento. Un **malʾākh** le anuncia a [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] lo que hará su hijo: hacer volver «*a unos rebeldes a la* fronēsis *de los* **tsaddīqīm**» (*Lucas* 1:17). El otro uso pone la palabra junto a *sofia*, la sabiduría. **ʾĔlohīm** hizo desbordar su favor hacia nosotros «*con toda sabiduría y* fronēsis» (*Efesios* 1:8). ¿Es la sabiduría del que da, o la que reciben los otros? La frase permite las dos.
 
 ## Cómo lo sabemos
 

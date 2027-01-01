@@ -14,7 +14,7 @@
 
 ## 第五架竖琴
 
-ʿUnnī（伍恩尼¯）是 [[Lewi|Léwī]]（莱威¯）族的人。**YHWH** 的约柜抬往 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的时候，他被选去奏乐（*历代志上* 15:18）。分给他的是竖琴。八个人里他排第五，在 [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]]（耶希¯埃勒）和 [[ʾEliʾav-joueur-de-harpe-sous-Dawid|ʾĔlīʾāv]]（艾˘利¯阿¯弗）中间（*历代志上* 15:20）。后来，他左右这两位都留下来在约柜前供职，ʿUnnī（伍恩尼¯）却没有（*历代志上* 16:5）。[[ʿUnni-en-face-des-chanteurs|另一个 ʿUnnī（伍恩尼¯）]] 也是 [[Lewi|Léwī]]（莱威¯）族的人，生活在从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后（*尼希米记* 12:9）。
+ʿUnnī（伍恩尼¯）是 [[Lewi|Léwī]]（莱威¯）族的人。**YHWH** 的约柜抬往 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的时候，他被选去奏乐（*历代志上* 15:18）。分给他的是竖琴。八个人里他排第五，在 [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl]]（耶希¯埃勒）和 [[ʾEliʾav-joueur-de-harpe-sous-Dawid|ʾĔlīʾāv]]（艾˘利¯阿¯弗）中间（*历代志上* 15:20）。后来，他左右这两位都留下来在约柜前供职，ʿUnnī（伍恩尼¯）却没有（*历代志上* 16:5）。[[ʿUnni-en-face-des-chanteurs|另一个 ʿUnnī（伍恩尼¯）]] 也是 [[Lewi|Léwī]]（莱威¯）族的人，生活在从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后（*尼希米记* 12:9）。
 
 ## 同名的人
 
@@ -34,3 +34,5 @@
 — · עֻנִּי
 
 叫这个名字的不止一个人；编号 6042 是他们共用的。
+
+Nature : personne

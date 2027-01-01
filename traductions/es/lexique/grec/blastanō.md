@@ -12,7 +12,7 @@ El grano está en la tierra, sale un brote. Eso es (*blastanō* / βλαστάν
 
 En una parábola, un hombre ha echado la semilla. Duerme, se levanta, noche y día, «*y la semilla* blasta *y se alarga, sin que él mismo sepa cómo*» (*Marcos* 4:27).
 
-El verbo tiene también un sentido activo, más tardío: hacer brotar. Después de la oración de [[ʾEliyyahu|ʾÉliyyāhū]], «*el* **shāmayim** *dio lluvia y la* **ʾèřèts** eblastēsen *su fruto*» (*Santiago* 5:18). Esta vez, es la tierra la que produce.
+El verbo tiene también un sentido activo, más tardío: hacer brotar. Después de la oración de [[ʾEliyyahu|ʾÉliYYāhū]], «*el* **shāmayim** *dio lluvia y la* **ʾèřèts** eblastēsen *su fruto*» (*Santiago* 5:18). Esta vez, es la tierra la que produce.
 
 El uso más sorprendente es el de un trozo de madera cortada. La carta a los Hebreos pone en el arca de la **bəřīth** «*la vara de* [[ʾAharon|ʾAhăřon]] *que había brotado*» (*Hebreos* 9:4). *Números* 17:23 (17:8) cuenta el hecho: el brote, la flor, luego las almendras.
 

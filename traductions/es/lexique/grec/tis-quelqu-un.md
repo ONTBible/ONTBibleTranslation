@@ -10,7 +10,7 @@
 
 ### Alguien, sin decir quién
 
-«*Hubo, en los días de* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], *rey de* [[Yehudah|Yəhūdāh]], *cierto* **kohén** *de nombre* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]» (*Lucas* 1:5). Ese «cierto» es (*tis* / τις). La palabra anuncia a una persona que todavía no conocemos. Aquí, el nombre viene enseguida.
+«*Hubo, en los días de* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], *rey de* [[Yehudah|Yəhūdāh]], *cierto* **kohén** *de nombre* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]» (*Lucas* 1:5). Ese «cierto» es (*tis* / τις). La palabra anuncia a una persona que todavía no conocemos. Aquí, el nombre viene enseguida.
 
 Sola, significa «alguien». En neutro, la forma de las cosas, *ti* significa «algo». En plural, *tines*, son «algunos», «unos cuantos».
 
@@ -28,7 +28,7 @@ La palabra es cómoda cuando no se sabe, o cuando se prefiere no decir. [[Shaʾu
 
 Sirve también para abrir una regla a todo el mundo. Los primeros discípulos repartían sus bienes «*según lo que* tis *necesitara*» (*Hechos de los Apóstoles* 2:45): cualquiera, con tal de que le falte algo. Y si tu hermano «*tiene* ti *contra ti*» (*Mateo* 5:23), la frase no dice ni qué, ni si es grave.
 
-Una pregunta puede volverla punzante. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] pregunta: «¿*De* [[Natsrat|Nātsəřath]] *puede venir* ti **tōv**?» (*Juan* 1:46).
+Una pregunta puede volverla punzante. [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] pregunta: «¿*De* [[Natsrat|Nātsəřath]] *puede venir* ti **tōv**?» (*Juan* 1:46).
 
 ## Cómo lo sabemos
 

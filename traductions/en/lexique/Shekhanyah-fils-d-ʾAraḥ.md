@@ -1,4 +1,4 @@
-# Shəkhanyāh, son of ʾĀřaḥ
+# ShəkhanYāh, son of ʾĀřaḥ
 
 ## Pronunciation
 
@@ -12,13 +12,13 @@
 
 ## The **Shém**
 
-(*Shəkhanyāh* / שְׁכַנְיָה) means “**YHWH** has settled his dwelling”. Yāh, at the end, is a short form of **YHWH**.
+(*ShəkhanYāh* / שְׁכַנְיָה) means “**YHWH** has settled his dwelling”. Yāh, at the end, is a short form of **YHWH**.
 
-## The father-in-law of Tōviyyāh
+## The father-in-law of TōviYYāh
 
-Letters go back and forth between the leading men of [[Yehudah|Yəhūdāh]] and [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], who does not want the wall. Why do they write to him? [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] explains it: [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] is “*the son-in-law of Shəkhanyāh, son of [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]*” (*Nehemiah* 6:18).
+Letters go back and forth between the leading men of [[Yehudah|Yəhūdāh]] and [[Toviyyah-l-ʿAmmoni|TōviYYāh]], who does not want the wall. Why do they write to him? [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] explains it: [[Toviyyah-l-ʿAmmoni|TōviYYāh]] is “*the son-in-law of ShəkhanYāh, son of [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]*” (*Nehemiah* 6:18).
 
-So Shəkhanyāh gave his daughter to this man. Many, in [[Yehudah|Yəhūdāh]], are bound to [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] by an oath. They praise his qualities in front of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], then report to [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] what [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] answered (*Nehemiah* 6:19).
+So ShəkhanYāh gave his daughter to this man. Many, in [[Yehudah|Yəhūdāh]], are bound to [[Toviyyah-l-ʿAmmoni|TōviYYāh]] by an oath. They praise his qualities in front of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], then report to [[Toviyyah-l-ʿAmmoni|TōviYYāh]] what [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] answered (*Nehemiah* 6:19).
 
 ## See also
 
@@ -28,10 +28,10 @@ House: [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]], the father.
 
 Four other people bear it.
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh, descendant of Zəřubbāvèl]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh, son of Yaḥăzīʾél]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh, son of Yəḥīʾél]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh, named with Pařʿosh]]
+- [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh, descendant of Zəřubbāvèl]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh, son of YaḥăzīʾÉl]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh, son of YəḥīʾÉl]]
+- [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh, named with Pařʿosh]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Four other people bear it.
 — · שְׁכַנְיָה
 
 Several people bear this name; the number 7935 belongs to all of them.
+
+Nature : personne

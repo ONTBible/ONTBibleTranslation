@@ -51,7 +51,7 @@ The name has not been given an ending and never changes its form. Our “Jericho
 
 ## See also
 
-The [[Yařdén]], which you cross to reach it. [[ʿAi|ʿĀy]], the next city. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], who takes it. [[ʾÉliyyāhū]], who passes through it on the day of his departure.
+The [[Yařdén]], which you cross to reach it. [[ʿAi|ʿĀy]], the next city. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], who takes it. [[ʾÉliYYāhū]], who passes through it on the day of his departure.
 
 ## How we know this
 
@@ -65,3 +65,5 @@ The [[Yařdén]], which you cross to reach it. [[ʿAi|ʿĀy]], the next city. [[
 
 3405 · יְרִיחוֹ
 G2410 · Ἰεριχώ
+
+Nature : lieu

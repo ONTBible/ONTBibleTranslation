@@ -1,4 +1,4 @@
-# Hōdiyyāh, Léwī nombrado con Bənīnū
+# HōdiYYāh, Léwī nombrado con Bənīnū
 
 ## Pronunciación
 
@@ -9,9 +9,9 @@
 
 ## El **Shém**
 
-(*Hōdiyyāh* / הוֹדִיָּה) significa «mi esplendor es Yāh». Yāh es una forma corta de **YHWH**.
+(*HōdiYYāh* / הוֹדִיָּה) significa «mi esplendor es Yāh». Yāh es una forma corta de **YHWH**.
 
-## Tres Hōdiyyāh bajo el mismo sello
+## Tres HōdiYYāh bajo el mismo sello
 
 El compromiso escrito del pueblo lleva tres veces este nombre. [[Hodiyyah-qui-explique-la-torah|El primero]] es un hombre de [[Lewi|Léwī]] que había explicado la *tōřāh* a la multitud (*Nehemías* 10:11 (10:10)). Este es también un hombre de [[Lewi|Léwī]], el decimoquinto de diecisiete (*Nehemías* 10:14 (10:13)). [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|El tercero]] es un jefe del pueblo (*Nehemías* 10:19 (10:18)).
 
@@ -21,9 +21,9 @@ A ninguno se lo presenta por su padre. Hay que mirar en qué parte de la lista s
 
 Otras tres personas lo llevan.
 
-- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|Hōdiyyāh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh, que explica la tōřāh]]
-- [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh, hermana de Naḥam]]
+- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|HōdiYYāh, jefe del pueblo bajo NəḥèmYāh]]
+- [[Hodiyyah-qui-explique-la-torah|HōdiYYāh, que explica la tōřāh]]
+- [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh, hermana de Naḥam]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otras tres personas lo llevan.
 — · הוֹדִיָּה
 
 Varias personas llevan este nombre; el número 1941 es el de todas ellas.
+
+Nature : personne

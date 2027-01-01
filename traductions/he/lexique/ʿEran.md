@@ -33,3 +33,5 @@
 ## Source
 
 6197 · עֵרָן
+
+Nature : personne

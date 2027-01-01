@@ -14,7 +14,7 @@
 
 ## 証しの書類がない一族
 
-[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰って来た人々は、どの家の子孫なのかを言わなければなりません。Nəqōdāʾ（ネ˘ʿコーダーʾ）の子孫には、それができません。[[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]]（デ˘ラ゚ーヤー）や[[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]]（トーヴィッヤー）の子孫も、同じ立場です（*エズラ記* 2:59-60、*ネヘミヤ記* 7:62）。別の[[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]]（ネ˘ʿコーダーʾ）は、神殿のしもべたちの先祖です（*エズラ記* 2:48）。両者につながりがあるのかどうか、書は語っていません。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰って来た人々は、どの家の子孫なのかを言わなければなりません。Nəqōdāʾ（ネ˘ʿコーダーʾ）の子孫には、それができません。[[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh]]（デ˘ラ゚ーヤー）や[[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]]（トーヴィッヤー）の子孫も、同じ立場です（*エズラ記* 2:59-60、*ネヘミヤ記* 7:62）。別の[[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]]（ネ˘ʿコーダーʾ）は、神殿のしもべたちの先祖です（*エズラ記* 2:48）。両者につながりがあるのかどうか、書は語っていません。
 
 ## 同じ名の人
 
@@ -34,3 +34,5 @@
 — · נְקוֹדָא
 
 この名を持つ人は何人もいます。5353番は、その全員に共通の番号です。
+
+Nature : personne

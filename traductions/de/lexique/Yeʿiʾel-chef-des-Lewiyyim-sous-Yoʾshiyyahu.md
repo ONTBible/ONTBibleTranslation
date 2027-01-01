@@ -1,4 +1,4 @@
-# Yəʿīʾél, Oberhaupt der Ləwiyyim unter Yoʾshiyyāhū
+# YəʿīʾÉl, Oberhaupt der Ləwiyyim unter YoʾshiYYāhū
 
 ## Aussprache
 
@@ -10,24 +10,24 @@
 
 ## Der **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל): Man weiß nicht, was dieser Name bedeutet.
+(*YəʿīʾÉl* / יְעִיאֵל): Man weiß nicht, was dieser Name bedeutet.
 
 ## Bis in die Nacht
 
-Yəʿīʾél ist der fünfte der sechs Oberhäupter der [[Lewi|Ləwiyyim]], die Tiere für *pèsaḥ* geben (*2. Chronik* 35:9). Am Tag des Festes haben die **kohănīm** bis in die Nacht am Altar zu tun. Die [[Lewi|Ləwiyyim]] bereiten deshalb auch deren Mahlzeit zu. Sie heben auch etwas für die Sänger und die Torhüter auf, die ihren Posten nicht verlassen können (*2. Chronik* 35:14-15). Das Buch sagt nicht, was Yəʿīʾél selbst an diesem Tag tat.
+YəʿīʾÉl ist der fünfte der sechs Oberhäupter der [[Lewi|Ləwiyyim]], die Tiere für *pèsaḥ* geben (*2. Chronik* 35:9). Am Tag des Festes haben die **kohănīm** bis in die Nacht am Altar zu tun. Die [[Lewi|Ləwiyyim]] bereiten deshalb auch deren Mahlzeit zu. Sie heben auch etwas für die Sänger und die Torhüter auf, die ihren Posten nicht verlassen können (*2. Chronik* 35:14-15). Das Buch sagt nicht, was YəʿīʾÉl selbst an diesem Tag tat.
 
 ## Derselbe Name
 
 Acht weitere Personen tragen ihn.
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél aus der Familie von ʾĂdonīqām]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél aus der Familie von Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, Oberhaupt im Stamm Řəʾūvén]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél, Nachkomme von ʾĔlītsāfān]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, Sohn von Mattanyāh]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, Sohn von Ḥōthām]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél, Torhüter und Leierspieler]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, Schreiber von ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl aus der Familie von ʾĂdonīqām]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl aus der Familie von Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, Oberhaupt im Stamm Řəʾūvén]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl, Nachkomme von ʾĔlītsāfān]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl, Sohn von MattanYāh]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, Sohn von Ḥōthām]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|YəʿīʾÉl, Torhüter und Leierspieler]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, Schreiber von ʿUzziYYāhū]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Acht weitere Personen tragen ihn.
 — · יְעִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3273 gehört ihnen allen.
+
+Nature : personne

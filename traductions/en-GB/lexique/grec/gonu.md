@@ -19,7 +19,7 @@ The same gesture can be a mockery. Soldiers strike [[Yeshuaʿ-de-Natsrat|Yéshū
 
 ### Bending the knee
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*bèřèkh* / בֶּרֶךְ | *gonu* / γόνυ), the knee, nine times out of ten. ==To bend the knee is to say whom you depend on.== In the time of [[ʾEliyyahu|ʾÉliyyāhū]], seven thousand men “*have not bent the* gonu *before* [[Baʿal]]” (*Romans* 11:4). In [[Yeshaʿyahu|Yəshaʿyāhū]], **YHWH** swears that every knee will bend before him (*Isaiah* 45:23). A letter takes up these words for [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*that at the* **shém** *of* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *every* gonu *may bend*” (*Philippians* 2:10).
+The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*bèřèkh* / בֶּרֶךְ | *gonu* / γόνυ), the knee, nine times out of ten. ==To bend the knee is to say whom you depend on.== In the time of [[ʾEliyyahu|ʾÉliYYāhū]], seven thousand men “*have not bent the* gonu *before* [[Baʿal]]” (*Romans* 11:4). In [[Yeshaʿyahu|YəshaʿYāhū]], **YHWH** swears that every knee will bend before him (*Isaiah* 45:23). A letter takes up these words for [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*that at the* **shém** *of* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *every* gonu *may bend*” (*Philippians* 2:10).
 
 ### Straightening up
 

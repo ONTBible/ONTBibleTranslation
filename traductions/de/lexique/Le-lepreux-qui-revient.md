@@ -25,3 +25,5 @@ Der Text sagt weder, wie er hieß, noch, ob er danach zu einem **kohén** gegang
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

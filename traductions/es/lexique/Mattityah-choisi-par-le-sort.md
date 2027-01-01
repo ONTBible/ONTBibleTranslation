@@ -1,4 +1,4 @@
-# Mattithyāh, elegido por la suerte
+# MattithYāh, elegido por la suerte
 
 ## Pronunciación
 
@@ -10,15 +10,15 @@
 
 ## El **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה | *Maththias* / Μαθθίας). El griego acorta un nombre hebreo, «don de Yāh». Yāh es una forma corta de **YHWH**.
+(*MattithYāh* / מַתִּתְיָה | *Maththias* / Μαθθίας). El griego acorta un nombre hebreo, «don de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## El duodécimo
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] había elegido a doce **shəlīḥīm**, doce enviados. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] lo entregó, y luego murió. En [[Yerushalayim|Yəřūshālayim]] están reunidos unos ciento veinte discípulos. [[Kefaʾ|Kéfāʾ]] se levanta: alguien debe ocupar el lugar vacío. Hace falta un hombre que haya estado allí desde el principio, y que pueda decir con ellos que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se ha levantado.
 
-Presentan a dos, [[Yosef-appele-Barsabbas|Yōséf]] y Mattithyāh. No votan. Oran: «*Tú, Señor, que conoces los corazones de todos, muestra a cuál de estos dos has elegido*» (*Hechos de los Apóstoles* 1:24).
+Presentan a dos, [[Yosef-appele-Barsabbas|Yōséf]] y MattithYāh. No votan. Oran: «*Tú, Señor, que conoces los corazones de todos, muestra a cuál de estos dos has elegido*» (*Hechos de los Apóstoles* 1:24).
 
-Luego echan suertes. ==«*La suerte cayó sobre Mattithyāh, y fue contado con los once **shəlīḥīm***»== (*Hechos de los Apóstoles* 1:26). Después de esto, su nombre no vuelve. Es esta la única vez en que los discípulos eligen a alguien de esta manera.
+Luego echan suertes. ==«*La suerte cayó sobre MattithYāh, y fue contado con los once **shəlīḥīm***»== (*Hechos de los Apóstoles* 1:26). Después de esto, su nombre no vuelve. Es esta la única vez en que los discípulos eligen a alguien de esta manera.
 
 ## En griego
 
@@ -26,17 +26,17 @@ Luego echan suertes. ==«*La suerte cayó sobre Mattithyāh, y fue contado con l
 
 Los *Hechos de los Apóstoles* lo llaman (*Maththias* / Μαθθίας); se encuentra también la forma *Matthias* (Ματθίας). El nombre es más corto: después de la *t* doble, el hebreo tiene todavía una *th*, y el griego ya solo tiene dos *th* seguidas. El final *-yāh* se ha vuelto *-ias*, que se declina: el texto escribe *Maththian*.
 
-El mismo nombre hebreo tiene una forma más larga en *Lucas*, *Mattathias*, para [[Mattityah-fils-de-ʿAmos|Mattithyāh, hijo de ʿĀmōs]].
+El mismo nombre hebreo tiene una forma más larga en *Lucas*, *Mattathias*, para [[Mattityah-fils-de-ʿAmos|MattithYāh, hijo de ʿĀmōs]].
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh de la familia de Nəvō]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh, de pie a la derecha de ʿÈzřāʾ]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh, hijo de Shallūm]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh, hijo de Shimʿī]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh, hijo de ʿĀmōs]]
+- [[Mattityah-de-la-famille-de-Nevo|MattithYāh de la familia de Nəvō]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh, de pie a la derecha de ʿÈzřāʾ]]
+- [[Mattityah-fils-de-Shallum|MattithYāh, hijo de Shallūm]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh, hijo de Shimʿī]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh, hijo de ʿĀmōs]]
 
 ## Cómo lo sabemos
 
@@ -50,3 +50,5 @@ Otras cinco personas lo llevan.
 G3159 · Μαθθίας
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

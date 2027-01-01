@@ -14,7 +14,7 @@
 
 ## Seated next to the governor
 
-Drousilla is the **ʾishshāh** of the governor [[Felix|Fēlix]]. He is Roman. She is Yəhūdīth, of the people of [[Yisraʾel|Yisřāʾél]], and of the family of the Hērōdēs. She comes with him to listen to [[Shaʾul-de-Tarsos|Shāʾūl]], the prisoner, speak of **ʾĕmūnāh** in the Anointed, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: how one leans on him (*Acts of the Apostles* 24:24).
+Drousilla is the **ʾishshāh** of the governor [[Felix|Fēlix]]. He is Roman. She is Yəhūdīth, of the people of [[Yisraʾel|YisřāʾÉl]], and of the family of the Hērōdēs. She comes with him to listen to [[Shaʾul-de-Tarsos|Shāʾūl]], the prisoner, speak of **ʾĕmūnāh** in the Anointed, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: how one leans on him (*Acts of the Apostles* 24:24).
 
 [[Felix|Fēlix]] becomes afraid and cuts it short. Of Drousilla, the text says nothing: not a word, not a gesture. It names her only here.
 
@@ -33,3 +33,5 @@ Drousilla is the **ʾishshāh** of the governor [[Felix|Fēlix]]. He is Roman. S
 G1409 · Δρούσιλλα
 
 This name comes to us only from the Greek of the New Testament: Δρούσιλλα.
+
+Nature : personne

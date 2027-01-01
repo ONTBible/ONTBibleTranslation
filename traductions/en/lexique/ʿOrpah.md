@@ -31,3 +31,5 @@ Her husband [[Kilyon|Kilyōn]] is dead. [[Naʿomi|Noʿŏmī]], her mother-in-law
 ## Source
 
 6204 · עׇרְפָּה
+
+Nature : personne

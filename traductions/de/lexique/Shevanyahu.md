@@ -1,4 +1,4 @@
-# Shəvanyāhū
+# ShəvanYāhū
 
 ## Aussprache
 
@@ -13,11 +13,11 @@
 
 ## Der **Shém**
 
-(*Shəvanyāhū* / שְׁבַנְיָהוּ): Man weiß nicht recht, was dieser Name bedeutet. Das Ende, Yāhū, ist eine Kurzform von **YHWH**.
+(*ShəvanYāhū* / שְׁבַנְיָהוּ): Man weiß nicht recht, was dieser Name bedeutet. Das Ende, Yāhū, ist eine Kurzform von **YHWH**.
 
 ## Der erste der sieben
 
-Shəvanyāhū ist **kohén**: Er dient im Heiligtum. Als [[Dawid|Dāwid]] die Lade von **ʾĔlohīm** holen lässt, blasen sieben **kohănīm** vor ihr die Trompete. Shəvanyāhū wird als erster genannt (*1. Chronik* 15:24). Die meisten anderen Namen dieses Tages sind die von [[Lewi|Ləwiyyim]]: Träger, Sänger, Torhüter. Dieser Vers gibt den Anteil der **kohănīm** an. Ihre Trompeten kündigen an, dass die Lade kommt.
+ShəvanYāhū ist **kohén**: Er dient im Heiligtum. Als [[Dawid|Dāwid]] die Lade von **ʾĔlohīm** holen lässt, blasen sieben **kohănīm** vor ihr die Trompete. ShəvanYāhū wird als erster genannt (*1. Chronik* 15:24). Die meisten anderen Namen dieses Tages sind die von [[Lewi|Ləwiyyim]]: Träger, Sänger, Torhüter. Dieser Vers gibt den Anteil der **kohănīm** an. Ihre Trompeten kündigen an, dass die Lade kommt.
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Shəvanyāhū ist **kohén**: Er dient im Heiligtum. Als [[Dawid|Dāwid]] die La
 — · שְׁבַנְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 7645 gehört ihnen allen.
+
+Nature : personne

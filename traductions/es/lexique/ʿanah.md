@@ -17,7 +17,7 @@ Y esa espalda la dobló alguien. ==Cincuenta y ocho usos de ochenta== están en 
 
 ## Una palabra de rey
 
-Un vecino de [[Yisraʾel|Yisřāʾél]] la mandó grabar en piedra. Hacia el año 840 antes de nuestra era, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], rey de [[Moʾav|Mōʾāv]], levanta una estela de basalto. Cuenta en ella que [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], rey de [[Yisraʾel|Yisřāʾél]], había «*doblegado a [[Moʾav|Mōʾāv]] durante largos días*». ==Es nuestro verbo==, en una lengua hermana del hebreo. Esta vez, el que doblega es [[Yisraʾel|Yisřāʾél]].
+Un vecino de [[Yisraʾel|YisřāʾÉl]] la mandó grabar en piedra. Hacia el año 840 antes de nuestra era, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], rey de [[Moʾav|Mōʾāv]], levanta una estela de basalto. Cuenta en ella que [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], rey de [[Yisraʾel|YisřāʾÉl]], había «*doblegado a [[Moʾav|Mōʾāv]] durante largos días*». ==Es nuestro verbo==, en una lengua hermana del hebreo. Esta vez, el que doblega es [[Yisraʾel|YisřāʾÉl]].
 
 ## La casa del que dormía
 

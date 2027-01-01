@@ -14,7 +14,7 @@
 
 ## A Léwī of the time of ʿÈzřāʾ
 
-Qəlītāʾ is the ninth of the thirteen men who make the people understand the *tōřāh* (*Nehemiah* 8:7). He then puts his seal on the written pledge of everyone, with the other [[Lewi|Ləwiyyim]], just after [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Nehemiah* 10:11 (10:10)).
+Qəlītāʾ is the ninth of the thirteen men who make the people understand the *tōřāh* (*Nehemiah* 8:7). He then puts his seal on the written pledge of everyone, with the other [[Lewi|Ləwiyyim]], just after [[Hodiyyah-qui-explique-la-torah|HōdiYYāh]] (*Nehemiah* 10:11 (10:10)).
 
 The book of *Ezra* also speaks of a [[Lewi|Léwī]] called [[Qelayah|Qélāyāh]], “*that is Qəlītāʾ*”. He had married a foreign woman (*Ezra* 10:23). It may be the same man. In that case, he later promises, with the others, to make no more such marriages (*Nehemiah* 10:31 (10:30)).
 
@@ -29,3 +29,5 @@ The book of *Ezra* also speaks of a [[Lewi|Léwī]] called [[Qelayah|Qélāyāh]
 — · קְלִיטָא
 
 The number 7042 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

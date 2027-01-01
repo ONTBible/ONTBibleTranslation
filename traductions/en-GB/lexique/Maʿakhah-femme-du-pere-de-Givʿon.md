@@ -14,13 +14,13 @@
 
 ## A mother named at Givʿōn
 
-“*At [[Givʿon|Givʿōn]] lived the father of [[Givʿon|Givʿōn]], and the name of his* **ʾishshāh** *was Maʿăkhāh*” (*1 Chronicles* 8:29). “Father” of a town here means the one who founded it, or who leads it. The first passage does not give his name. The second calls him [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] (*1 Chronicles* 9:35).
+“*At [[Givʿon|Givʿōn]] lived the father of [[Givʿon|Givʿōn]], and the name of his* **ʾishshāh** *was Maʿăkhāh*” (*1 Chronicles* 8:29). “Father” of a town here means the one who founded it, or who leads it. The first passage does not give his name. The second calls him [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]] (*1 Chronicles* 9:35).
 
 Their eldest is [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]. Among the other sons, there is a Qīsh and a [[Ner-fils-de-ʾAviʾel|Néř]]: these are names from the family of King [[Shaʾul-fils-de-Qish|Shāʾūl]]. So Maʿăkhāh is perhaps one of his ancestors, but the text does not clearly connect the two families.
 
 ## See also
 
-**ʾīsh**: [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]].
+**ʾīsh**: [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]].
 
 Her children: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] and [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 
@@ -32,7 +32,7 @@ Seven other people bear it.
 - [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh, concubine of Kālév]]
 - [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh, child of Nāḥōř]]
 - [[Maʿakhah-fille-de-Talmay|Maʿăkhāh, daughter of Talmay]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, mother of ʾĂviyyāh]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, mother of ʾĂviYYāh]]
 - [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh, relative of Ḥānān]]
 - [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh, ʾishshāh of Mākhīř]]
 
@@ -48,3 +48,5 @@ Seven other people bear it.
 — · מַעֲכָה
 
 Several people bear this name; the number 4601 belongs to all of them.
+
+Nature : personne

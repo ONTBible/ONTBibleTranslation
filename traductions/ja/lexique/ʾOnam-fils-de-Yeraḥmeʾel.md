@@ -1,4 +1,4 @@
-# ʾŌnām（オーナーㇺ）、Yəřaḥməʾél（イェ˘ラʿㇵメ˘エーㇽ゚）の息子
+# ʾŌnām（オーナーㇺ）、YəřaḥməʾÉl（イェ˘ラʿㇵメ˘エーㇽ゚）の息子
 
 ## 発音
 
@@ -13,15 +13,15 @@
 
 ## いちばん長い枝
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）には六人の息子がいます。そのうち四人は、名が書かれているだけです。二番目の妻の息子ʾŌnām（オーナーㇺ）には、続きのほとんどが割かれています。
+[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）には六人の息子がいます。そのうち四人は、名が書かれているだけです。二番目の妻の息子ʾŌnām（オーナーㇺ）には、続きのほとんどが割かれています。
 
 彼には二人の息子、[[Shammay-fils-d-ʾOnam|Shammay]]（シャㇺマィ）と[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（ヤーダーʿァ）がいます（*歴代誌上* 2:28）。[[Shammay-fils-d-ʾOnam|Shammay]]（シャㇺマィ）の系図は、一覧の終わりまで何世代も続きます（*歴代誌上* 2:41）。[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（ヤーダーʿァ）の系図は、もっと早く閉じます。
 
 ## あわせて読む
 
-両親：父[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）、母[[ʿAtarah|ʿĂtāřāh]]（ʿア˘ターラー）。
+両親：父[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）、母[[ʿAtarah|ʿĂtāřāh]]（ʿア˘ターラー）。
 
-兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（ラーㇺ）、[[Bunah|Būnāh]]（ブーナー）、[[ʾOren|ʾOřèn]]（オレン）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（オツェㇺ）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）。
+兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（ラーㇺ）、[[Bunah|Būnāh]]（ブーナー）、[[ʾOren|ʾOřèn]]（オレン）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（オツェㇺ）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]]（ア˘ʿヒッヤー）。
 
 子ども：[[Shammay-fils-d-ʾOnam|Shammay]]（シャㇺマィ）、[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（ヤーダーʿァ）。
 
@@ -42,3 +42,5 @@
 — · אוֹנָם
 
 この名を持つ人は何人もいます。208番は、その全員に共通の番号です。
+
+Nature : personne

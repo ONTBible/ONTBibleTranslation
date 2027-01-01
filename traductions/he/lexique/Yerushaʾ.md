@@ -36,3 +36,5 @@
 ## Source
 
 3388 · יְרוּשָׁא
+
+Nature : personne

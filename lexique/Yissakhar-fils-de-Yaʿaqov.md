@@ -51,3 +51,5 @@ Une autre personne le porte.
 — · יִשָּׂשכָר
 
 Le nom est classé sous 3485, avec la tribu : le texte la nomme bien plus souvent que l'homme dont elle tient son nom.
+
+Nature : personne · peuple

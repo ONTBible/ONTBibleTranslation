@@ -29,3 +29,5 @@ Zéthān（ゼーサ゚ーン）は、[[Binyamin|Binyāmin]]（ビンヤーミ�
 ## Source
 
 2133 · זֵיתָן
+
+Nature : personne

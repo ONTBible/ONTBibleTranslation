@@ -1,4 +1,4 @@
-# Řām, son of Yəřaḥməʾél
+# Řām, son of YəřaḥməʾÉl
 
 ## Pronunciation
 
@@ -13,15 +13,15 @@
 
 ## The eldest of an eldest
 
-His father [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] is the firstborn of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. He himself is the firstborn of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]. The verse repeats the word twice in a row (*1 Chronicles* 2:25).
+His father [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] is the firstborn of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. He himself is the firstborn of [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]. The verse repeats the word twice in a row (*1 Chronicles* 2:25).
 
-He bears the name of his uncle, another [[Ram-fils-de-Ḥetsron|Řām]], the ancestor of [[Dawid|Dāwid]]. The two should not be confused. The sons of Řām, son of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], are [[Maʿats]], [[Yamin-fils-de-Ram|Yāmīn]] and [[ʿEqer|ʿÉqèř]] (*1 Chronicles* 2:27). His branch stops there in the book.
+He bears the name of his uncle, another [[Ram-fils-de-Ḥetsron|Řām]], the ancestor of [[Dawid|Dāwid]]. The two should not be confused. The sons of Řām, son of [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], are [[Maʿats]], [[Yamin-fils-de-Ram|Yāmīn]] and [[ʿEqer|ʿÉqèř]] (*1 Chronicles* 2:27). His branch stops there in the book.
 
 ## See also
 
-House: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], the father.
+House: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], the father.
 
-Brothers: [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]] and [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
+Brothers: [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]] and [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
 Children: [[Maʿats]], [[Yamin-fils-de-Ram|Yāmīn]] and [[ʿEqer|ʿÉqèř]].
 
@@ -44,3 +44,5 @@ Two other people bear it.
 — · רָם
 
 Several people bear this name; the number 7410 belongs to all of them.
+
+Nature : personne

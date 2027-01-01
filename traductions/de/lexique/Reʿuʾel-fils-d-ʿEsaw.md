@@ -1,4 +1,4 @@
-# Řəʿūʾél, Sohn von ʿÉsāw
+# ŘəʿūʾÉl, Sohn von ʿÉsāw
 
 ## Aussprache
 
@@ -12,19 +12,19 @@
 
 ## Der **Shém**
 
-(*Řəʿūʾél* / רְעוּאֵל). „Freund von **ʾÉl**“. **ʾÉl** ist ein Name Gottes.
+(*ŘəʿūʾÉl* / רְעוּאֵל). „Freund von **ʾÉl**“. **ʾÉl** ist ein Name Gottes.
 
 ## Enkel zweier Brüder
 
-Řəʿūʾél ist der Sohn von [[ʿEsaw|ʿÉsāw]] und der Tochter von [[Yishmaʿeʾl|Yishmāʿéʾl]]. Das Buch nennt diese Frau an einer Stelle [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]], an einer anderen [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] (*Genesis* 28:9; 36:4).
+ŘəʿūʾÉl ist der Sohn von [[ʿEsaw|ʿÉsāw]] und der Tochter von [[Yishmaʿeʾl|YishmāʿÉʾl]]. Das Buch nennt diese Frau an einer Stelle [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]], an einer anderen [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] (*Genesis* 28:9; 36:4).
 
-Seine beiden Großväter sind also [[Yitsḥaq|Yitsḥāq]] und [[Yishmaʿeʾl|Yishmāʿéʾl]], die Söhne von [[ʾAvraham|ʾAvřāhām]]. Als Kinder waren sie getrennt worden. In ihm finden ihre Familien wieder zusammen.
+Seine beiden Großväter sind also [[Yitsḥaq|Yitsḥāq]] und [[Yishmaʿeʾl|YishmāʿÉʾl]], die Söhne von [[ʾAvraham|ʾAvřāhām]]. Als Kinder waren sie getrennt worden. In ihm finden ihre Familien wieder zusammen.
 
 ## Vier Söhne, vier Oberhäupter
 
 Er hat vier Jungen: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] und [[Mizzah|Mizzāh]] (*Genesis* 36:13). Keiner bleibt ohne Rang: Alle vier sind Oberhäupter im Land [[ʾEdom|ʾĔdōm]] (*Genesis* 36:17). Von ihm selbst erzählt der Text nichts.
 
-Sein Name erscheint zur Zeit von [[Mosheh|Moshèh]] wieder. In [[Midyan|Midyān]] heißt der Vater der sieben Mädchen, denen [[Mosheh|Moshèh]] am Brunnen hilft, ebenfalls [[Yitro|Řəʿūʾél]] (*Exodus* 2:18). Das ist ein anderer Mann.
+Sein Name erscheint zur Zeit von [[Mosheh|Moshèh]] wieder. In [[Midyan|Midyān]] heißt der Vater der sieben Mädchen, denen [[Mosheh|Moshèh]] am Brunnen hilft, ebenfalls [[Yitro|ŘəʿūʾÉl]] (*Exodus* 2:18). Das ist ein anderer Mann.
 
 ## Siehe auch
 
@@ -38,7 +38,7 @@ Die Kinder: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|
 
 Eine weitere Person trägt ihn.
 
-- [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél, Sohn von Yivniyyāh]]
+- [[Reʿuʾel-fils-de-Yivniyyah|ŘəʿūʾÉl, Sohn von YivniYYāh]]
 
 ## Woher wir das wissen
 
@@ -52,3 +52,5 @@ Eine weitere Person trägt ihn.
 — · רְעוּאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 7467 gehört ihnen allen.
+
+Nature : personne

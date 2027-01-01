@@ -10,7 +10,7 @@
 
 ### Someone, without saying who
 
-“*There was, in the days of* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], *king of* [[Yehudah|Yəhūdāh]], *a certain* **kohén** *by the name of* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]” (*Luke* 1:5). That “a certain” is (*tis* / τις). The word announces a person you do not know yet. Here, the name comes right after.
+“*There was, in the days of* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], *king of* [[Yehudah|Yəhūdāh]], *a certain* **kohén** *by the name of* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]” (*Luke* 1:5). That “a certain” is (*tis* / τις). The word announces a person you do not know yet. Here, the name comes right after.
 
 On its own, it means “someone”. In the neuter, the form for things, *ti* means “something”. In the plural, *tines* are “certain people”, “some”.
 
@@ -28,7 +28,7 @@ The word is handy when you do not know, or when you would rather not say. [[Sha�
 
 It also serves to open a rule to everyone. The first disciples shared their goods “*as* tis *had need*” (*Acts of the Apostles* 2:45): anyone at all, as long as he is lacking something. And if your brother “*has* ti *against you*” (*Matthew* 5:23), the sentence does not say what, or whether it is serious.
 
-A question can give it a sting. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] asks: “*From* [[Natsrat|Nātsəřath]], *can* ti **tōv** *come?*” (*John* 1:46).
+A question can give it a sting. [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] asks: “*From* [[Natsrat|Nātsəřath]], *can* ti **tōv** *come?*” (*John* 1:46).
 
 ## How we know this
 

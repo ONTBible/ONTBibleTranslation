@@ -11,7 +11,7 @@
 
 Man bringt zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] „*einen, der taub war und* mogilalon“, und bittet ihn inständig, ihm die Hand aufzulegen (*Markus* 7:32). In dem Wort (*mogilalos* / μογιλάλος) stecken *mogis*, „mit Mühe“, und das Reden. Der Mann kann sprechen, aber ==die Worte kommen schlecht heraus==. Dazu passt, was folgt: Als er geheilt ist, „*redete er richtig*“ (*Markus* 7:35).
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat dieses Wort nur einmal, dort, wo [[Yeshaʿyahu|Yəshaʿyāhū]] ankündigt, dass die Zunge des Stummen vor Freude rufen wird (*Jesaja* 35:6). Vielleicht denkt Markus daran.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat dieses Wort nur einmal, dort, wo [[Yeshaʿyahu|YəshaʿYāhū]] ankündigt, dass die Zunge des Stummen vor Freude rufen wird (*Jesaja* 35:6). Vielleicht denkt Markus daran.
 
 ## Woher wir das wissen
 

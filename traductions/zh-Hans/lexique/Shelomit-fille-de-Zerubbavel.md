@@ -14,7 +14,7 @@
 
 ## “*他们的姐妹*”
 
-*历代志上*第 3 章列出 [[Dawid|Dāwid]]（达¯威德）家的几十个男人，女儿却很少见。在开头，写完 [[Dawid|Dāwid]]（达¯威德）的儿子以后，有一句：“*还有他们的姐妹 [[Tamar-fille-de-Dawid|Tāmāř]]*（塔¯玛¯尔）”（*历代志上* 3:9）。再过十节，同样的说法又用在 Shəlomīth（舍罗米¯思）身上，“*他们的姐妹*”，写在 [[Meshullam-fils-de-Zerubbavel|Məshullām]]（默舒勒拉¯姆）和 [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）后面（*历代志上* 3:19）。
+*历代志上*第 3 章列出 [[Dawid|Dāwid]]（达¯威德）家的几十个男人，女儿却很少见。在开头，写完 [[Dawid|Dāwid]]（达¯威德）的儿子以后，有一句：“*还有他们的姐妹 [[Tamar-fille-de-Dawid|Tāmāř]]*（塔¯玛¯尔）”（*历代志上* 3:9）。再过十节，同样的说法又用在 Shəlomīth（舍罗米¯思）身上，“*他们的姐妹*”，写在 [[Meshullam-fils-de-Zerubbavel|Məshullām]]（默舒勒拉¯姆）和 [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（海˘纳恩雅¯°）后面（*历代志上* 3:19）。
 
 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）是带领众人从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的人，他的女儿里只有她写出了名字。文本没有说为什么留下了她的名字。
 
@@ -22,7 +22,7 @@
 
 家人：父亲 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）。
 
-兄弟：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（默舒勒拉¯姆）、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）、[[Ḥashuvah|Ḥăshuvāh]]（海˘舒瓦¯°）、[[ʾOhel|ʾOhèl]]（奥禾勒）、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]（别咧赫雅¯°）、[[Ḥasadyah|Ḥăsadyāh]]（海˘萨德雅¯°）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（尤¯沙弗·鹤赛德）和 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（阿˘维¯胡¯德）。
+兄弟：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（默舒勒拉¯姆）、[[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（海˘纳恩雅¯°）、[[Ḥashuvah|Ḥăshuvāh]]（海˘舒瓦¯°）、[[ʾOhel|ʾOhèl]]（奥禾勒）、[[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]]（别咧赫雅¯°）、[[Ḥasadyah|ḤăsadYāh]]（海˘萨德雅¯°）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（尤¯沙弗·鹤赛德）和 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（阿˘维¯胡¯德）。
 
 ## 同名的人
 
@@ -31,7 +31,7 @@
 - [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth（舍罗米¯思），Řəḥavʿām（叻海弗亚¯姆）的孩子]]
 - [[Shelomit-fille-de-Divri|Shəlomīth（舍罗米¯思），Divřī（迪弗哩¯）的女儿]]
 - [[Shelomit-fils-de-Yitshar|Shəlomīth（舍罗米¯思），Yitshāř（易茨哈¯尔）的儿子]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（舍罗¯米¯思），Yōsifyāh（约¯西夫雅¯°）的儿子]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（舍罗¯米¯思），YōsifYāh（约¯西夫雅¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -44,3 +44,5 @@
 — · שְׁלֹמִית
 
 叫这个名字的不止一个人；编号 8019 是他们共用的。
+
+Nature : personne

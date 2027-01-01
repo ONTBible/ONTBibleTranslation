@@ -46,3 +46,5 @@ G4609 · Σιλᾶς
 G4610 · Σιλουανός
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Σίλας.
+
+Nature : personne

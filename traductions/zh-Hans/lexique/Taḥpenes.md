@@ -30,3 +30,5 @@ Taḥpənés（塔合珀内斯）是 [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]�
 ## Source
 
 8472 · תַּחְפְּנֵיס
+
+Nature : personne

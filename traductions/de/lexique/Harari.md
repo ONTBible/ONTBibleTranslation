@@ -32,3 +32,5 @@ Der **mèlèkh**, dem sie dienen: [[Dawid|Dāwid]]. Ein Beiname, der ähnlich kl
 ## Source
 
 2043 · הֲרָרִי
+
+Nature : peuple

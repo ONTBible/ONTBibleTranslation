@@ -1,4 +1,4 @@
-# Yiřməyāh de la tribu de Mənashshèh
+# YiřməYāh de la tribu de Mənashshèh
 
 ## Pronunciación
 
@@ -10,20 +10,20 @@
 
 ## El **Shém**
 
-(*Yiřməyāh* / יִרְמְיָה). El nombre quizá significa «Yāh afloja», como se abre lo que estaba anudado. *Yāh* es una forma corta de **YHWH**.
+(*YiřməYāh* / יִרְמְיָה). El nombre quizá significa «Yāh afloja», como se abre lo que estaba anudado. *Yāh* es una forma corta de **YHWH**.
 
 ## El mismo nombre que el nāvīʾ
 
-Este Yiřməyāh no es el del libro de *Jeremías*. El **nāvīʾ**, que lleva la palabra de **YHWH**, es de [[ʿAnatot|ʿĂnāthōth]], cerca de Yəřūshālayim. Este vive lejos, al septentrión, al oriente del Yařdén, y antes.
+Este YiřməYāh no es el del libro de *Jeremías*. El **nāvīʾ**, que lleva la palabra de **YHWH**, es de [[ʿAnatot|ʿĂnāthōth]], cerca de Yəřūshālayim. Este vive lejos, al septentrión, al oriente del Yařdén, y antes.
 
-Es el quinto de los siete jefes de la media tribu de [[Menashsheh|Mənashshèh]], entre [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]] y [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh]] (*1 Crónicas* 5:24).
+Es el quinto de los siete jefes de la media tribu de [[Menashsheh|Mənashshèh]], entre [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾÉl]] y [[Hodawyah-de-la-tribu-de-Menashsheh|HōdawYāh]] (*1 Crónicas* 5:24).
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh, quinto de los jefes de Gād]]
-- [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh, kohén jefe de familia]]
+- [[Yirmeyah-cinquieme-des-chefs-de-Gad|YiřməYāh, quinto de los jefes de Gād]]
+- [[Yirmeyah-kohen-chef-de-famille|YiřməYāh, kohén jefe de familia]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otras dos personas lo llevan.
 — · יִרְמְיָה
 
 Varias personas llevan este nombre; el número 3414 es el de todas ellas.
+
+Nature : personne

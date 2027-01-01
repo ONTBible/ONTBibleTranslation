@@ -1,4 +1,4 @@
-# Shəmařyāhū
+# ShəmařYāhū
 
 ## Aussprache
 
@@ -12,13 +12,13 @@
 
 ## Der **Shém**
 
-(*Shəmařyāhū* / שְׁמַרְיָהוּ) bedeutet „Yāhū hat behütet“, er hat beschützt. *Yāhū* ist eine Kurzform von **YHWH**.
+(*ShəmařYāhū* / שְׁמַרְיָהוּ) bedeutet „Yāhū hat behütet“, er hat beschützt. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Auch er behütet
 
-Das Verb *shāmař* sagt man von einem Hirten, der über seine Tiere wacht, oder von einem Wächter vor einem Tor. Dieses Verb steckt im Namen von Shəmařyāhū.
+Das Verb *shāmař* sagt man von einem Hirten, der über seine Tiere wacht, oder von einem Wächter vor einem Tor. Dieses Verb steckt im Namen von ShəmařYāhū.
 
-Er ist aus [[Binyamin|Binyāmin]]. Er schließt sich [[Dawid|Dāwid]] in [[Tsiqlag|Tsīqəlag]] an, mit [[Beʿalyah|Bəʿalyāh]] und drei anderen (*1. Chronik* 12:6 (12:5)). Die Stadt wird kurz danach niedergebrannt, an einem Tag, an dem [[Dawid|Dāwid]] und seine Männer fort waren (*1. Samuel* 30:1). Man weiß nicht, ob Shəmařyāhū mit ihnen ausgezogen war.
+Er ist aus [[Binyamin|Binyāmin]]. Er schließt sich [[Dawid|Dāwid]] in [[Tsiqlag|Tsīqəlag]] an, mit [[Beʿalyah|BəʿalYāh]] und drei anderen (*1. Chronik* 12:6 (12:5)). Die Stadt wird kurz danach niedergebrannt, an einem Tag, an dem [[Dawid|Dāwid]] und seine Männer fort waren (*1. Samuel* 30:1). Man weiß nicht, ob ShəmařYāhū mit ihnen ausgezogen war.
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Er ist aus [[Binyamin|Binyāmin]]. Er schließt sich [[Dawid|Dāwid]] in [[Tsiql
 — · שְׁמַרְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8114 gehört ihnen allen.
+
+Nature : personne

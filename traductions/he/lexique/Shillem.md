@@ -37,3 +37,5 @@
 ## Source
 
 8006 · שִׁלֵּם
+
+Nature : personne

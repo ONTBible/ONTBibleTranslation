@@ -12,7 +12,7 @@
 
 ## El sorteo
 
-[[Yisraʾel|Yisřāʾél]] quiere un **mèlèkh**. [[Shemuʾel|Shəmūʾél]] reúne al pueblo en [[Mitspah|Mitspāh]] y echa suertes. Sale designada la tribu de [[Binyamin|Binyāmin]]. En esa tribu, es «*la familia del Matřī*». Luego, en esa familia, [[Shaʾul-fils-de-Qish|Shāʾūl]], hijo de [[Qish|Qīsh]] (*1 Samuel* 10:21). Lo buscan: se ha escondido entre los bagajes.
+[[Yisraʾel|YisřāʾÉl]] quiere un **mèlèkh**. [[Shemuʾel|ShəmūʾÉl]] reúne al pueblo en [[Mitspah|Mitspāh]] y echa suertes. Sale designada la tribu de [[Binyamin|Binyāmin]]. En esa tribu, es «*la familia del Matřī*». Luego, en esa familia, [[Shaʾul-fils-de-Qish|Shāʾūl]], hijo de [[Qish|Qīsh]] (*1 Samuel* 10:21). Lo buscan: se ha escondido entre los bagajes.
 
 Matřī es, pues, el nombre de una familia, probablemente el de un antepasado. No aparece en ningún otro lugar, ni siquiera entre los antepasados de [[Shaʾul-fils-de-Qish|Shāʾūl]] que se dan un poco más arriba (*1 Samuel* 9:1).
 
@@ -25,3 +25,5 @@ Matřī es, pues, el nombre de una familia, probablemente el de un antepasado. N
 ## Source
 
 4309 · מַטְרִי
+
+Nature : peuple

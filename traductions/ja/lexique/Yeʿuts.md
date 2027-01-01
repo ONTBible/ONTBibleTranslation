@@ -32,3 +32,5 @@
 ## Source
 
 3263 · יְעוּץ
+
+Nature : personne

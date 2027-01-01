@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · מָרֵשָׁה
 
 Varias personas llevan este nombre; el número 4762 es el de todas ellas.
+
+Nature : personne · lieu

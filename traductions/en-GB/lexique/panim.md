@@ -36,7 +36,7 @@ Nine verses later, the same man asks to see, and he is told: “*You will not be
 
 So one chapter says both things. ==The text does not reconcile them.== Perhaps to speak face to face is one thing, and to see is another. The question is left with you.
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] had already thought that he had crossed that line. After a night of wrestling, he names the place [[Peniʾel|Pənīʾél]], face of God: “*I have seen **ʾĔlohīm*** pānīm ʾèl pānīm, *and my life is safe*” (*Genesis* 32:31 (32:30)).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] had already thought that he had crossed that line. After a night of wrestling, he names the place [[Peniʾel|PənīʾÉl]], face of God: “*I have seen **ʾĔlohīm*** pānīm ʾèl pānīm, *and my life is safe*” (*Genesis* 32:31 (32:30)).
 
 ## See also
 

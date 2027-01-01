@@ -35,3 +35,5 @@ Sisters: [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]], [[Noʿah|Noʿāh]], [[Milk
 ## Source
 
 2295 · חׇגְלָה
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 Une chose était réservée. On la traite comme n'importe quelle autre, et la limite est effacée. C'est (*bebēloō* / βεβηλόω), « profaner », rendre *bebēlos*, ordinaire.
 
-L'hébreu placé dessous est presque toujours le même dans la Septante, la traduction grecque ancienne : 37 fois sur 42, (*ḥālal* / חָלַל | *bebēloō* / βεβηλόω). [[Yeḥezqeʾl|Yəḥèzqéʾl]] rapporte ce reproche : les **kohănīm** ont profané ce qui est **qodèsh**, et « *entre* **qodèsh** *et* ḥol *ils n'ont pas séparé* » (*Ézéchiel* 22:26).
+L'hébreu placé dessous est presque toujours le même dans la Septante, la traduction grecque ancienne : 37 fois sur 42, (*ḥālal* / חָלַל | *bebēloō* / βεβηλόω). [[Yeḥezqeʾl|YəḥèzqÉʾl]] rapporte ce reproche : les **kohănīm** ont profané ce qui est **qodèsh**, et « *entre* **qodèsh** *et* ḥol *ils n'ont pas séparé* » (*Ézéchiel* 22:26).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] est accusé d'avoir voulu le faire : « *il a même essayé de* bebēlōsai *le Temple* » (*Actes* 24:6). L'accusateur est [[Tertullos]].
 

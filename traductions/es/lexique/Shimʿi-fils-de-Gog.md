@@ -14,9 +14,9 @@
 
 ## En medio de un linaje de jefes
 
-Shimʿī es de la tribu de [[Reʾuven|Řəʾūvén]]. Su bisabuelo [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]] abre una lista de ocho hombres, cada uno hijo del anterior. Él es el cuarto (*1 Crónicas* 5:4).
+Shimʿī es de la tribu de [[Reʾuven|Řəʾūvén]]. Su bisabuelo [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl]] abre una lista de ocho hombres, cada uno hijo del anterior. Él es el cuarto (*1 Crónicas* 5:4).
 
-Su abuelo se llamaba [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh]], «Yāh ha oído». El mismo verbo se encuentra, pues, en los dos nombres, a dos generaciones de distancia. Unos quince Shimʿī más aparecen en la Biblia.
+Su abuelo se llamaba [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh]], «Yāh ha oído». El mismo verbo se encuentra, pues, en los dos nombres, a dos generaciones de distancia. Unos quince Shimʿī más aparecen en la Biblia.
 
 ## Ver también
 
@@ -39,9 +39,9 @@ Otras 17 personas lo llevan.
 - [[Shimʿi-fils-de-Gereshon|Shimʿī, hijo de Géřəshōn]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, hijo de Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, hijo de Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, hijo de Pədāyāh]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, hijo de PədāYāh]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, hijo de Zakkūř]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, hermano de Kōnanyāhū]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, hermano de KōnanYāhū]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, guardián de las viñas de Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, abuelo de Mořdŏkhay]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī, padre de Yāqīm]]
@@ -58,3 +58,5 @@ Otras 17 personas lo llevan.
 — · שִׁמְעִי
 
 Varias personas llevan este nombre; el número 8096 es el de todas ellas.
+
+Nature : personne

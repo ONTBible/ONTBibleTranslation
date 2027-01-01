@@ -30,3 +30,5 @@
 ## Source
 
 3580 · כְּזִיב
+
+Nature : lieu

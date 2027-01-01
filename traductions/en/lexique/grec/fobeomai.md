@@ -14,7 +14,7 @@ You can fear someone. The commander of the guards brings the envoys in without v
 
 ### “Do not be afraid”
 
-The command comes back again and again, in the mouth of a **malʾākh** or of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. A **malʾākh** says to [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], “Mē fobou”, “do not be afraid”, and announces a son to him (*Luke* 1:13). A father learns that his daughter is dead. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to him: “*Do not* fobou, *only trust*” (*Mark* 5:36).
+The command comes back again and again, in the mouth of a **malʾākh** or of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. A **malʾākh** says to [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], “Mē fobou”, “do not be afraid”, and announces a son to him (*Luke* 1:13). A father learns that his daughter is dead. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to him: “*Do not* fobou, *only trust*” (*Mark* 5:36).
 
 ### The Hebrew verb underneath
 

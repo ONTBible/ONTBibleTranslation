@@ -14,7 +14,7 @@
 
 ## Ein Spiel mit einem Namen
 
-Es ist eine Stadt im Tiefland von [[Yehudah|Yəhūdāh]] (*Josua* 15:44). Der **nāvīʾ** [[Mikhah|Mīkhāh]] sieht den Krieg auf diese Gegend zukommen. Er nimmt sich die Städte eine nach der anderen vor und hört aus jedem Namen ein Unglück heraus. Bei dieser: „*Die Häuser von ʾAkhzīv werden ein* ʾakhzāv *sein für die Könige von [[Yisraʾel|Yisřāʾél]]*“ (*Micha* 1:14). Sie werden auf sie zählen, und da wird nichts sein.
+Es ist eine Stadt im Tiefland von [[Yehudah|Yəhūdāh]] (*Josua* 15:44). Der **nāvīʾ** [[Mikhah|Mīkhāh]] sieht den Krieg auf diese Gegend zukommen. Er nimmt sich die Städte eine nach der anderen vor und hört aus jedem Namen ein Unglück heraus. Bei dieser: „*Die Häuser von ʾAkhzīv werden ein* ʾakhzāv *sein für die Könige von [[Yisraʾel|YisřāʾÉl]]*“ (*Micha* 1:14). Sie werden auf sie zählen, und da wird nichts sein.
 
 Vielleicht ist es dieselbe Stadt wie [[Keziv|Kəzīv]], wo [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] war, als sein Sohn [[Shelah|Shélāh]] geboren wurde (*Genesis* 38:5). Die beiden Namen haben dieselbe Wurzel.
 
@@ -36,3 +36,5 @@ Der **nāvīʾ**, der mit ihrem Namen spielt: [[Mikhah|Mīkhāh]]. Eine Nachbars
 ## Source
 
 392 · אַכְזִיב
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Nōʿadyāh, que quiere asustar a Nəḥèmyāh
+# NōʿadYāh, que quiere asustar a NəḥèmYāh
 
 ## Pronunciación
 
@@ -9,19 +9,19 @@
 
 ## El **Shém**
 
-(*Nōʿadyāh* / נוֹעַדְיָה) significa «encuentro con Yāh». Yāh es una forma corta de **YHWH**.
+(*NōʿadYāh* / נוֹעַדְיָה) significa «encuentro con Yāh». Yāh es una forma corta de **YHWH**.
 
 ## Una mujer contra el gobernador
 
-A Nōʿadyāh se la llama *nəvīʾāh*. Es el femenino de **nāvīʾ**: alguien que lleva la palabra de Dios. Su nombre se lee en una oración de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], que reconstruye la muralla de [[Yerushalayim|Yəřūshālayim]]. Él pide a Dios que se acuerde de lo que han hecho [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] y [[Sanvallat]]. Añade a Nōʿadyāh y al «*resto de los **nəvīʾīm** que me daban miedo*» (*Nehemías* 6:14).
+A NōʿadYāh se la llama *nəvīʾāh*. Es el femenino de **nāvīʾ**: alguien que lleva la palabra de Dios. Su nombre se lee en una oración de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], que reconstruye la muralla de [[Yerushalayim|Yəřūshālayim]]. Él pide a Dios que se acuerde de lo que han hecho [[Toviyyah-l-ʿAmmoni|TōviYYāh]] y [[Sanvallat]]. Añade a NōʿadYāh y al «*resto de los **nəvīʾīm** que me daban miedo*» (*Nehemías* 6:14).
 
-No se sabe qué dijo o hizo. De todo ese grupo, es la única a quien [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] nombra.
+No se sabe qué dijo o hizo. De todo ese grupo, es la única a quien [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] nombra.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh, hijo de Binnūy]]
+- [[Noʿadyah-fils-de-Binnuy|NōʿadYāh, hijo de Binnūy]]
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Otra persona lo lleva.
 — · נוֹעַדְיָה
 
 Varias personas llevan este nombre; el número 5129 es el de todas ellas.
+
+Nature : personne

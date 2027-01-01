@@ -46,3 +46,5 @@ El que no se inclina: [[Mordekhai|Mořdŏkhay]]. La que lo nombra: [[ʾÈstéř]
 ## Source
 
 2001 · הָמָן
+
+Nature : personne

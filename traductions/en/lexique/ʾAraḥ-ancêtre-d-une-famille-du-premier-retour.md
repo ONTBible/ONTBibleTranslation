@@ -14,14 +14,14 @@
 
 ## Two numbers for one family
 
-The family of ʾĀřaḥ is the third on the list of the return from [[Bavel|Bāvèl]]. *Ezra* counts 775 men (*Ezra* 2:5). *Nehemiah* copies the same list and finds only 652 (*Nehemiah* 7:10). There are 123 men missing, and neither of the two books explains why. Later, a daughter of [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]], son of [[ʾAraḥ-pere-de-Shekhanyah|an ʾĀřaḥ]], is married to [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], the opponent of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 6:18). Perhaps she was from this family.
+The family of ʾĀřaḥ is the third on the list of the return from [[Bavel|Bāvèl]]. *Ezra* counts 775 men (*Ezra* 2:5). *Nehemiah* copies the same list and finds only 652 (*Nehemiah* 7:10). There are 123 men missing, and neither of the two books explains why. Later, a daughter of [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]], son of [[ʾAraḥ-pere-de-Shekhanyah|an ʾĀřaḥ]], is married to [[Toviyyah-l-ʿAmmoni|TōviYYāh]], the opponent of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemiah* 6:18). Perhaps she was from this family.
 
 ## The same name
 
 Two other people bear it.
 
 - [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, son of ʿUllāʾ]]
-- [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ, father of Shəkhanyāh]]
+- [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ, father of ShəkhanYāh]]
 
 ## How we know this
 
@@ -34,3 +34,5 @@ Two other people bear it.
 — · אָרַח
 
 Several people bear this name; the number 733 belongs to all of them.
+
+Nature : personne

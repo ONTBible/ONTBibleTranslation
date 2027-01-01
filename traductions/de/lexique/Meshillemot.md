@@ -15,11 +15,11 @@
 
 ## Der Vater eines Oberhaupts von ʾÈfřayim
 
-Vier Männer stehen in [[Shomron|Shoməřōn]] auf, um Gefangene zu verteidigen. Einer von ihnen ist [[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]], „*Sohn von Məshillémōth*“ (*2. Chronik* 28:12). Das ist alles, was man über den Vater weiß. Die Tat des Sohnes dagegen hat Folgen: Die Gefangenen finden ihre Brüder in [[Yeriḥo|Yəřīḥō]] wieder, „*der Stadt der Palmen*“ (*2. Chronik* 28:15).
+Vier Männer stehen in [[Shomron|Shoməřōn]] auf, um Gefangene zu verteidigen. Einer von ihnen ist [[Berekhyahu-fils-de-Meshillemot|BèřèkhYāhū]], „*Sohn von Məshillémōth*“ (*2. Chronik* 28:12). Das ist alles, was man über den Vater weiß. Die Tat des Sohnes dagegen hat Folgen: Die Gefangenen finden ihre Brüder in [[Yeriḥo|Yəřīḥō]] wieder, „*der Stadt der Palmen*“ (*2. Chronik* 28:15).
 
 ## Siehe auch
 
-Der Sohn: [[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]].
+Der Sohn: [[Berekhyahu-fils-de-Meshillemot|BèřèkhYāhū]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Der Sohn: [[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]].
 — · מְשִׁלֵּמוֹת
 
 Die Nummer 4919 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

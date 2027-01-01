@@ -13,7 +13,7 @@
 
 A son is coming home, still far off on the road. His father sees him, “*and*, dramōn, *he threw himself on his neck*” (*Luke* 15:20). To run is (*trekhō* / τρέχω). In the past tense, Greek takes a different root, *dram-*, just as English moves from “I go” to “I went”.
 
-In the Septuagint, the Greek translation of the Hebrew Bible, in 26 of the 29 uses compared the verb stands for (*řūts* / רוּץ | *trekhō* / τρέχω), “to run”. In [[Yirmeyahu|Yiřməyāhū]], **YHWH** says it of the **nəvīʾīm** who set out all on their own: “*I did not send the* **nəvīʾīm**, *and yet they ran*” (*Jeremiah* 23:21).
+In the Septuagint, the Greek translation of the Hebrew Bible, in 26 of the 29 uses compared the verb stands for (*řūts* / רוּץ | *trekhō* / τρέχω), “to run”. In [[Yirmeyahu|YiřməYāhū]], **YHWH** says it of the **nəvīʾīm** who set out all on their own: “*I did not send the* **nəvīʾīm**, *and yet they ran*” (*Jeremiah* 23:21).
 
 ### The stadium
 

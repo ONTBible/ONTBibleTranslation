@@ -40,3 +40,5 @@ Elsewhere, the decision has been made: “*Tukhikos, I have sent him to [[Efesos
 G5190 · Τυχικός
 
 This name comes to us only from the Greek of the New Testament: Τυχικός.
+
+Nature : personne

@@ -31,7 +31,7 @@ Three other people bear it.
 
 - [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ, leader in ʾAyyālōn]]
 - [[Shemaʿ-debout-à-droite-de-ʿEzraʾ|Shèmaʿ, standing to the right of ʿÈzřāʾ]]
-- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ, son of Yōʾél]]
+- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ, son of YōʾÉl]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Three other people bear it.
 — · שֶׁמַע
 
 Several people bear this name; the number 8087 belongs to all of them.
+
+Nature : personne

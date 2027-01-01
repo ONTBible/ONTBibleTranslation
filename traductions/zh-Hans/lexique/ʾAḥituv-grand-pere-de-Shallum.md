@@ -15,7 +15,7 @@
 
 ## 同样的三个名字，写了两遍
 
-在 **kohănīm**（科哈˘尼¯姆）的名单里，先读到的是：[[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]]（阿˘玛尔雅¯°）、[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]（阿˘希¯图¯弗）、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻；*历代志上* 5:33-34 (6:7-8)）。这个 [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻）在 [[Dawid|Dāwid]]（达¯威德）手下供职。往下四节，同样的三个名字又来了，次序也一样：[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]]（阿˘玛尔雅¯°）、ʾĂḥītūv（阿˘希¯图¯弗）、[[Tsadoq-pere-de-Shallum|Tsādōq]]（察¯多¯刻；*历代志上* 5:37-38 (6:11-12)）。这里说的是第二个 ʾĂḥītūv（阿˘希¯图¯弗）。
+在 **kohănīm**（科哈˘尼¯姆）的名单里，先读到的是：[[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]]（阿˘玛尔雅¯°）、[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]（阿˘希¯图¯弗）、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻；*历代志上* 5:33-34 (6:7-8)）。这个 [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻）在 [[Dawid|Dāwid]]（达¯威德）手下供职。往下四节，同样的三个名字又来了，次序也一样：[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]]（阿˘玛尔雅¯°）、ʾĂḥītūv（阿˘希¯图¯弗）、[[Tsadoq-pere-de-Shallum|Tsādōq]]（察¯多¯刻；*历代志上* 5:37-38 (6:11-12)）。这里说的是第二个 ʾĂḥītūv（阿˘希¯图¯弗）。
 
 一个家族若是喜欢沿用先人的名字，这是有可能的。也可能是抄写的人把同一串名字写了两遍。凭文本无法选定。
 
@@ -25,7 +25,7 @@
 
 ## 另见
 
-家人：父亲 [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]]（阿˘玛尔雅¯°）。
+家人：父亲 [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]]（阿˘玛尔雅¯°）。
 
 儿子：[[Tsadoq-pere-de-Shallum|Tsādōq]]（察¯多¯刻）。
 
@@ -47,3 +47,5 @@
 — · אֲחִיטוּב
 
 叫这个名字的不止一个人；编号 285 是他们共用的。
+
+Nature : personne

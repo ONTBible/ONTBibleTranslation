@@ -13,7 +13,7 @@
 
 Une pierre pleine d'arêtes, une côte rocheuse, une laine qui gratte, une voix dure : tout cela est (*trakhus* / τραχύς), « rugueux ». C'est ce qui accroche au lieu de glisser.
 
-Dans *Luc*, ce sont des chemins. À propos de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], le récit cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *les* trakheiai *deviendront des chemins lisses* » (*Luc* 3:5). En hébreu, *Ésaïe* 40:4 parle d'un terrain raboteux qui devient une vallée.
+Dans *Luc*, ce sont des chemins. À propos de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], le récit cite [[Yeshaʿyahu|YəshaʿYāhū]] : « *les* trakheiai *deviendront des chemins lisses* » (*Luc* 3:5). En hébreu, *Ésaïe* 40:4 parle d'un terrain raboteux qui devient une vallée.
 
 Dans les *Actes*, ce sont sans doute des rochers. Il fait nuit. Les marins ont jeté la sonde, et le fond remonte. « *Craignant que nous ne tombions sur des lieux* trakheis », ils lancent quatre ancres de l'arrière et attendent le jour (*Actes* 27:29).
 

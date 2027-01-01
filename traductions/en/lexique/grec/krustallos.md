@@ -14,7 +14,7 @@ First of all it is ice, water seized by the cold. The word (*krustallos* / κρ�
 
 *Revelation* uses it twice, each time to compare. In front of the throne there is “*something like a sea of glass, similar to* krustallō” (*Revelation* 4:6). And from the throne flows a river of the water of life, “*bright as* krustallon” (*Revelation* 22:1).
 
-Ice or crystal? An older vision makes you hesitate. [[Yeḥezqeʾl|Yəḥèzqéʾl]] sees, above the living beings, an expanse with the gleam of *qèřaḥ* (קֶרַח), ice (*Ezekiel* 1:22). The Septuagint, the Greek translation of the Hebrew Bible, puts *krustallos* there. In *Revelation* too, four living beings surround the throne.
+Ice or crystal? An older vision makes you hesitate. [[Yeḥezqeʾl|YəḥèzqÉʾl]] sees, above the living beings, an expanse with the gleam of *qèřaḥ* (קֶרַח), ice (*Ezekiel* 1:22). The Septuagint, the Greek translation of the Hebrew Bible, puts *krustallos* there. In *Revelation* too, four living beings surround the throne.
 
 ## How we know this
 

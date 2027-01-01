@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, son of ʿŌvéd
+# ʿĂzařYāhū, son of ʿŌvéd
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
 
 ## Dāwid's spears
 
-Of the five commanders who help [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], two are called ʿĂzařyāhū. They are told apart by their fathers: [[ʿAzaryahu-fils-de-Yeroḥam|the first]] is the son of [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], this one is the son of [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]] (*2 Chronicles* 23:1).
+Of the five commanders who help [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], two are called ʿĂzařYāhū. They are told apart by their fathers: [[ʿAzaryahu-fils-de-Yeroḥam|the first]] is the son of [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], this one is the son of [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]] (*2 Chronicles* 23:1).
 
 When the day comes, the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] hands these commanders weapons kept in the Temple: spears and shields “*of the **mèlèkh** [[Dawid|Dāwid]]*” (*2 Chronicles* 23:9). It is with them that a boy of seven, [[Yoʾash|Yōʾāsh]], is protected while he is being made **mèlèkh**.
 
@@ -27,14 +27,14 @@ House: [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]], the father.
 
 Eight other people bear it.
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū, son of Nāthān]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, son of Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū, son of Yəhōḥānān]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū, son of Yəřoḥām]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, son of ʿŌdéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū, head kohén under ʿUzziyyāhū]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū, head kohén under Ḥizqiyyāhū]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, father of Yōʾél]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū, son of Nāthān]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, son of YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū, son of Yəhōḥānān]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū, son of Yəřoḥām]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū, son of ʿŌdéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū, head kohén under ʿUzziYYāhū]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū, head kohén under ḤizqiYYāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū, father of YōʾÉl]]
 
 ## How we know this
 
@@ -47,3 +47,5 @@ Eight other people bear it.
 — · עֲזַרְיָהוּ
 
 Several people bear this name; the number 5838 belongs to all of them.
+
+Nature : personne

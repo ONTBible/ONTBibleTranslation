@@ -26,7 +26,7 @@ The opposite is “to scatter”. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sets the tw
 
 The Septuagint, the Greek translation of the Hebrew Bible, lets us compare 227 uses. Two verbs lead by far: (*ʾāsaf* / אָסַף | *sunagō* / συνάγω) 96 times, and (*qāvats* / קָבַץ | *sunagō* / συνάγω) 62 times. Both say “to gather”.
 
-The first serves for the harvest brought in from the fields (*Exodus* 23:10). The second is in a promise to [[Yisraʾel|Yisřāʾél]]: **YHWH** ==will gather him== from all the peoples where he has scattered him (*Deuteronomy* 30:3).
+The first serves for the harvest brought in from the fields (*Exodus* 23:10). The second is in a promise to [[Yisraʾel|YisřāʾÉl]]: **YHWH** ==will gather him== from all the peoples where he has scattered him (*Deuteronomy* 30:3).
 
 *John* speaks in the same way. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] was going to die “*not for the nation only, but so that the children of* **ʾĔlohīm** *too, the scattered ones, he might* sunagagē *them into one*” (*John* 11:52).
 

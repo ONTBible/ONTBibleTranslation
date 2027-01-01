@@ -27,3 +27,5 @@ Er ist bei der Beratung dabei, in der man beschließt, dass [[Washti|Washtī]] n
 ## Source
 
 8369 · שֵׁתָר
+
+Nature : personne

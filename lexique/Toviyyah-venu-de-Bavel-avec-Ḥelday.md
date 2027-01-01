@@ -1,4 +1,4 @@
-# Tōviyyāh, venu de Bāvèl avec Ḥèlday
+# TōviYYāh, venu de Bāvèl avec Ḥèlday
 
 ## Prononciation
 
@@ -10,20 +10,20 @@
 
 ## Le **Shém**
 
-(*Tōviyyāh* / טוֹבִיָּה). Le nom veut dire « Yāh est mon bien ». On y entend le mot **tōv**, bon. *Yāh* est une forme courte de **YHWH**.
+(*TōviYYāh* / טוֹבִיָּה). Le nom veut dire « Yāh est mon bien ». On y entend le mot **tōv**, bon. *Yāh* est une forme courte de **YHWH**.
 
 ## De l'or pour une couronne
 
-Tōviyyāh est l'un des trois hommes dont [[Zekharyah-le-naviʾ|Zəkhařyāh]] doit recevoir de l'argent et de l'or, chez [[Yoʾshiyyah|Yoʾshiyyāh]] (*Zacharie* 6:10). Ils arrivent de [[Bavel|Bāvèl]]. Le temple est encore en chantier.
+TōviYYāh est l'un des trois hommes dont [[Zekharyah-le-naviʾ|ZəkhařYāh]] doit recevoir de l'argent et de l'or, chez [[Yoʾshiyyah|YoʾshiYYāh]] (*Zacharie* 6:10). Ils arrivent de [[Bavel|Bāvèl]]. Le temple est encore en chantier.
 
-Quand les couronnes sont posées sur la tête de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], une parole les accompagne : un homme appelé « Germe » va bâtir le temple de **YHWH** (*Zacharie* 6:12). Les couronnes y resteront ensuite, et Tōviyyāh est de ceux dont elles garderont le nom (*Zacharie* 6:14).
+Quand les couronnes sont posées sur la tête de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], une parole les accompagne : un homme appelé « Germe » va bâtir le temple de **YHWH** (*Zacharie* 6:12). Les couronnes y resteront ensuite, et TōviYYāh est de ceux dont elles garderont le nom (*Zacharie* 6:14).
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh, ancêtre d'une famille d'origine incertaine]]
-- [[Toviyyah-l-ʿAmmoni|Tōviyyāh, l'ʿAmmonī]]
+- [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh, ancêtre d'une famille d'origine incertaine]]
+- [[Toviyyah-l-ʿAmmoni|TōviYYāh, l'ʿAmmonī]]
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Deux autres personnes le portent.
 — · טוֹבִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 2900 est le leur à toutes.
+
+Nature : personne

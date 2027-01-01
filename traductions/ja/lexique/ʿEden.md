@@ -54,3 +54,5 @@
 ## Source
 
 5731 b · עֵדֶן
+
+Nature : lieu

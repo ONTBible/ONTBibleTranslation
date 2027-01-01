@@ -39,3 +39,5 @@
 ## Source
 
 7028 · קִישׁוֹן
+
+Nature : lieu

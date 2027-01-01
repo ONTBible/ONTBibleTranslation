@@ -49,3 +49,5 @@ Otras tres personas lo llevan.
 — · בְּרִיעָה
 
 Varias personas llevan este nombre; el número 1283 es el de todas ellas.
+
+Nature : personne

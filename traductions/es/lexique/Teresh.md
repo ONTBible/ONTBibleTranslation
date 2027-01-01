@@ -26,3 +26,5 @@ Un hombre sentado en la puerta los descubre: [[Mordekhai|Mořdŏkhay]]. A Tèř�
 ## Source
 
 8657 · תֶּרֶשׁ
+
+Nature : personne

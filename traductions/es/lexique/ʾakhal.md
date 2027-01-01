@@ -44,7 +44,7 @@ Después de las aguas, el hombre recibe la carne, con un límite: «*Pero la car
 
 [[ʾAvřāhām]] sirve cuajada, leche y un ternero. Se queda de pie bajo el árbol, atento a sus tres visitantes, «*y comieron*» (Génesis 18:8). En el capítulo siguiente, [[Lōt]] cuece pan sin levadura para los dos suyos, «*y comieron*» (19:3). El verbo tiene la misma forma, en dos casas que abren la puerta.
 
-Comer también sella una paz. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] y [[Lavan|Lāvān]] se despiden con una comida (31:54). Y en la montaña, los ancianos de [[Yisraʾel|Yisřāʾél]] vieron a **ʾĔlohīm**, «*y comieron y bebieron*» (Éxodo 24:11).
+Comer también sella una paz. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] y [[Lavan|Lāvān]] se despiden con una comida (31:54). Y en la montaña, los ancianos de [[Yisraʾel|YisřāʾÉl]] vieron a **ʾĔlohīm**, «*y comieron y bebieron*» (Éxodo 24:11).
 
 ## Cómo lo sabemos
 

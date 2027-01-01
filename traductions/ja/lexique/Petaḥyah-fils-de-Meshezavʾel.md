@@ -1,4 +1,4 @@
-# Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）、Məshézavʾél（メ˘シェーザヴエーㇽ゚）の息子
+# PəthaḥYāh（ペ˘サ゚ʿㇵヤー）、MəshézavʾÉl（メ˘シェーザヴエーㇽ゚）の息子
 
 ## 発音
 
@@ -11,7 +11,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Pəthaḥyāh* / פְּתַחְיָה)（ペ˘サ゚ʿㇵヤー）は「Yāhは開いた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*PəthaḥYāh* / פְּתַחְיָה)（ペ˘サ゚ʿㇵヤー）は「Yāhは開いた」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 王のそばにある民の声
 
@@ -21,15 +21,15 @@
 
 ## あわせて読む
 
-家：父[[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél]]（メ˘シェーザヴエーㇽ゚）。
+家：父[[Meshezavʾel-pere-de-Petaḥyah|MəshézavʾÉl]]（メ˘シェーザヴエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）、よその国の女性をめとったLéwī（レ゚ーウィー）]]
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）、たたえるよう呼びかけるLéwī（レ゚ーウィー）]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）、第十九の組のkohén（コヘーン）]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh（ペ˘サ゚ʿㇵヤー）、よその国の女性をめとったLéwī（レ゚ーウィー）]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh（ペ˘サ゚ʿㇵヤー）、たたえるよう呼びかけるLéwī（レ゚ーウィー）]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh（ペ˘サ゚ʿㇵヤー）、第十九の組のkohén（コヘーン）]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@
 — · פְּתַחְיָה
 
 この名を持つ人は何人もいます。6611番は、その全員に共通の番号です。
+
+Nature : personne

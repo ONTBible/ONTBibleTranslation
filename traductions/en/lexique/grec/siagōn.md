@@ -12,7 +12,7 @@
 
 The (*siagōn* / σιαγών) is first of all a bone: the jaw, of a man, an ox, a camel. The word also names the cheek that covers it.
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*ləḥī* / לְחִי | *siagōn* / σιαγών), the jaw, in 7 of the 8 uses compared. Hebrew already knows the blow that lands there. [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] strikes [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] on the cheek, and asks him which way the **Řūaḥ** of **YHWH** went in order to speak to him (*1 Kings* 22:24).
+The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*ləḥī* / לְחִי | *siagōn* / σιαγών), the jaw, in 7 of the 8 uses compared. Hebrew already knows the blow that lands there. [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]] strikes [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] on the cheek, and asks him which way the **Řūaḥ** of **YHWH** went in order to speak to him (*1 Kings* 22:24).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks of a similar blow: “*whoever slaps you on the right* siagona, *turn the other to him as well*” (*Matthew* 5:39). *Luke* 6:29 does not say which one: “*To the one who strikes you on the* siagona, *offer the other as well*”.
 

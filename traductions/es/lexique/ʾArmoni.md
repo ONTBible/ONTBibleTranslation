@@ -31,3 +31,5 @@ Sus hermanos y hermanas: [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Sha�
 ## Source
 
 764 · אַרְמֹנִי
+
+Nature : personne

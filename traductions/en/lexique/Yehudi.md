@@ -14,7 +14,7 @@
 
 ## Go and get the scroll
 
-At the palace, the high officials learn that [[Barukh|Bāřūkh]] has just read a scroll of [[Yirmeyahu|Yiřməyāhū]] to the people. They send Yəhūdī to tell him to come with the scroll (*Jeremiah* 36:14).
+At the palace, the high officials learn that [[Barukh|Bāřūkh]] has just read a scroll of [[Yirmeyahu|YiřməYāhū]] to the people. They send Yəhūdī to tell him to come with the scroll (*Jeremiah* 36:14).
 
 [[Barukh|Bāřūkh]] comes and reads. Then the officials speak to the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. He in turn sends Yəhūdī, this time to the room of the scribe [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ]], where the scroll has been left.
 
@@ -28,7 +28,7 @@ Who is holding the knife? The Hebrew says only “*he tore it*”. It may be the
 
 ## See also
 
-House: [[Netanyahu-pere-de-Yehudi|Nəthanyāhū]], the father.
+House: [[Netanyahu-pere-de-Yehudi|NəthanYāhū]], the father.
 
 ## How we know this
 
@@ -39,3 +39,5 @@ House: [[Netanyahu-pere-de-Yehudi|Nəthanyāhū]], the father.
 ## Source
 
 3065 · יְהוּדִי
+
+Nature : personne

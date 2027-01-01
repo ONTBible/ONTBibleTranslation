@@ -1,4 +1,4 @@
-# Yəhōḥānān（イェ˘ホーʿハーナーン）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の父
+# Yəhōḥānān（イェ˘ホーʿハーナーン）、YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）の父
 
 ## 発音
 
@@ -15,26 +15,26 @@
 
 ## 隊長たちの一覧の中の名
 
-Yəhōḥānān（イェ˘ホーʿハーナーン）は[[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の父です。その息子は、**kohén**（コヘーン）の[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）を助けて、王国を若い[[Yoʾash|Yōʾāsh]]（ヨーアーㇱ）に返す、五人の百人隊の長の一人です（*歴代誌下* 23:1）。
+Yəhōḥānān（イェ˘ホーʿハーナーン）は[[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）の父です。その息子は、**kohén**（コヘーン）の[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）を助けて、王国を若い[[Yoʾash|Yōʾāsh]]（ヨーアーㇱ）に返す、五人の百人隊の長の一人です（*歴代誌下* 23:1）。
 
 それより一世代ほど前、**mèlèkh**（メレ゚ッㇸ）の[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）のもとで、[[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān]]（イェ˘ホーʿハーナーン）という人がすでに大きな隊を率いていました（*歴代誌下* 17:15）。隊長の息子が隊長になる、ありうることです。同じ人のことなのかどうか、本文は語っていません。
 
 ## あわせて読む
 
-息子：[[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）。
+息子：[[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʾĂmařyāh（ア˘マㇽヤー）の一族の人]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʾĂmařYāh（ア˘マㇽヤー）の一族の人]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān（イェ˘ホーʿハーナーン）、Bévay（ベーヴァィ）の一族の人]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān（イェ˘ホーʿハーナーン）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の軍の長]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʾÈlyāshīv（エㇽ゚ヤーシーヴ）の息子]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（イェ˘ホーʿハーナーン）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（イェ˘ホーʿハーナーン）、Tōviyyāh（トーヴィッヤー）の息子]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（イェ˘ホーʿハーナーン）、MəshèlèmYāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（イェ˘ホーʿハーナーン）、TōviYYāh（トーヴィッヤー）の息子]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān（イェ˘ホーʿハーナーン）、城壁の祝いにいた人]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の父]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʿĂzařYāhū（ʿア˘ザㇽヤーフー）の父]]
 
 ## どうして分かるのか
 
@@ -48,3 +48,5 @@ Yəhōḥānān（イェ˘ホーʿハーナーン）は[[Yishmaʿeʾl-fils-de-Ye
 — · יְהוֹחָנָן
 
 この名を持つ人は何人もいます。3076番は、その全員に共通の番号です。
+
+Nature : personne

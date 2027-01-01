@@ -14,7 +14,7 @@
 
 ## On the hill of ʿOfèl
 
-In the sanctuary there are servants called the [[Netinim|nəthīnīm]], “the given ones”: [[Dawid|Dāwid]] and his **sāřīm**, his high officials, had given them to the [[Lewi|Ləwiyyim]] to help them (*Ezra* 8:20). In [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]'s time, they live on [[ʿOfel|ʿOfèl]], a quarter of [[Yerushalayim|Yəřūshālayim]]. Two men are at their head, [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] and Gishpāʾ (*Nehemiah* 11:21).
+In the sanctuary there are servants called the [[Netinim|nəthīnīm]], “the given ones”: [[Dawid|Dāwid]] and his **sāřīm**, his high officials, had given them to the [[Lewi|Ləwiyyim]] to help them (*Ezra* 8:20). In [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]'s time, they live on [[ʿOfel|ʿOfèl]], a quarter of [[Yerushalayim|Yəřūshālayim]]. Two men are at their head, [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] and Gishpāʾ (*Nehemiah* 11:21).
 
 ## How we know this
 
@@ -25,3 +25,5 @@ In the sanctuary there are servants called the [[Netinim|nəthīnīm]], “the g
 ## Source
 
 1658 · גִּשְׁפָּא
+
+Nature : personne

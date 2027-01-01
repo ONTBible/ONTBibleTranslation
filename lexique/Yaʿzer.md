@@ -13,7 +13,7 @@
 
 ## Un pays pour les troupeaux
 
-Yaʿzéř est à l'orient du [[Yarden|Yařdén]]. [[Mosheh|Moshèh]] y envoie des espions. [[Yisraʾel|Yisřāʾél]] prend ensuite les villages qui en dépendent et chasse les [[ʾEmori|ʾĔmořī]] (*Nombres* 21:32).
+Yaʿzéř est à l'orient du [[Yarden|Yařdén]]. [[Mosheh|Moshèh]] y envoie des espions. [[Yisraʾel|YisřāʾÉl]] prend ensuite les villages qui en dépendent et chasse les [[ʾEmori|ʾĔmořī]] (*Nombres* 21:32).
 
 Deux tribus, [[Reʾuven|Řəʾūvén]] et [[Gad-fils-de-Yaʿaqov|Gād]], ont beaucoup de bêtes. Elles regardent les prés de Yaʿzéř et du [[Gilʿad|Gilʿād]] : « *le lieu était un lieu pour les troupeaux* » (*Nombres* 32:1). Elles demandent à rester là, sans passer le fleuve. [[Mosheh|Moshèh]] se fâche, puis accepte, si leurs hommes aident d'abord les autres à conquérir leur terre. [[Gad-fils-de-Yaʿaqov|Gād]] rebâtit la ville (*Nombres* 32:35).
 
@@ -29,7 +29,7 @@ La tribu : [[Gad-fils-de-Yaʿaqov|Gād]]. Ceux qui y vivaient avant : les [[ʾEm
 
 Les [[Lewi|Léwī]] qui la reçoivent : la famille de [[Merari|Məřāřī]] (*Josué* 21:39).
 
-Le chef dont on retrouve les hommes à Yaʿzéř, sous [[Dawid|Dāwid]] : [[Yeriyyah|Yəřiyyāh]] (*1 Chroniques* 26:31).
+Le chef dont on retrouve les hommes à Yaʿzéř, sous [[Dawid|Dāwid]] : [[Yeriyyah|YəřiYYāh]] (*1 Chroniques* 26:31).
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Le chef dont on retrouve les hommes à Yaʿzéř, sous [[Dawid|Dāwid]] : [[Yeri
 ## Source
 
 3270 · יַעְזֵר
+
+Nature : lieu

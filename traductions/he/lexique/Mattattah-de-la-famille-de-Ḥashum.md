@@ -30,3 +30,5 @@
 ## Source
 
 4992 · מַתַּתָּה
+
+Nature : personne

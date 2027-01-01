@@ -35,3 +35,5 @@
 ## Source
 
 751 · אֶרֶךְ
+
+Nature : lieu

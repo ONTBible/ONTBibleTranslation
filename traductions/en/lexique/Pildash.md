@@ -20,7 +20,7 @@ Pildāsh is the sixth of the eight sons of [[Milkah|Milkāh]], between [[Ḥazo|
 
 Parents: [[Naḥor-fils-de-Teraḥ|Nāḥōř]], the father, and [[Milkah|Milkāh]], the mother.
 
-Brothers: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] and [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
+Brothers: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Yidlaf|Yidlāf]], [[Betuʾel|BəthūʾÉl]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] and [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Brothers: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemu
 ## Source
 
 6394 · פִּלְדָּשׁ
+
+Nature : personne

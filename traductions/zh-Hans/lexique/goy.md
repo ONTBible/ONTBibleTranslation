@@ -18,7 +18,7 @@
 
 这个词从哪里来，我们不知道。有人把它和 *géw*（身体）放在一起：一个民族，好比“一个身体”。也有人不信。
 
-## Yisřāʾél（易斯喇¯埃勒）也是一个 gōy（戈¯伊）
+## YisřāʾÉl（易斯喇¯埃勒）也是一个 gōy（戈¯伊）
 
 “外邦人”三个字，先画了一条线：我们在里头，他们在外头。**gōy**（戈¯伊）本身没有这条线。
 
@@ -28,11 +28,11 @@
 
 ## 可是，它多半指别人
 
-那么，这个词到哪里都不偏不倚吗？也不是。==多数时候，**gōyim**（戈¯易姆）说的是周围的那些民族。==[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）说自己，更常用另一个词，*ʿam*，**YHWH** 的百姓。
+那么，这个词到哪里都不偏不倚吗？也不是。==多数时候，**gōyim**（戈¯易姆）说的是周围的那些民族。==[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）说自己，更常用另一个词，*ʿam*，**YHWH** 的百姓。
 
 那些民族有时是敌人，有时是不能去学的人：“*你们不要在这一切事上弄脏自己，因为那些* **gōyim**（戈¯易姆）*就是在这一切事上弄脏了自己*”（利未记 18:24）。这里也划了界线。它看的是你做什么，侍奉谁。
 
-界线还会划到自己头上。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）走偏了，[[Yeshaʿyahu|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）就喊：“*唉，射偏了目标的* **gōy**（戈¯伊）！”（以赛亚书 1:4）。
+界线还会划到自己头上。[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）走偏了，[[Yeshaʿyahu|YəshaʿYāhū]]（耶沙鄂雅¯胡¯）就喊：“*唉，射偏了目标的* **gōy**（戈¯伊）！”（以赛亚书 1:4）。
 
 ## ONT 为什么留着这个词
 
@@ -47,7 +47,7 @@
 ## 我们从哪里知道
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个词在其中出现 561 次。
-- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 גּוֹי 条。书里指出，这个词通常指希伯来人以外的民族，往往是拜偶像的或敌对的，指 Yisřāʾél（易斯喇¯埃勒）的时候相当少。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 גּוֹי 条。书里指出，这个词通常指希伯来人以外的民族，往往是拜偶像的或敌对的，指 YisřāʾÉl（易斯喇¯埃勒）的时候相当少。
 - ==Klein== 的希伯来语词源词典，和 ==Ben-Yehuda== 的 *Thesaurus*，都见同一条。前者承认和 *géw*（身体）有联系；后者表示怀疑。
 - [《密西拿》，*Sota* 7:5](https://www.sefaria.org/Mishnah_Sotah.7.5)，关于七十种语言。==Jastrow== 的拉比希伯来语词典里，**gōy**（戈¯伊）有“不是犹太人的人”这个意思。
 - [CNRTL，法语 *gentil* 的词源](https://www.cnrtl.fr/etymologie/gentils)：西方语言也遇到过同样的难处，用一个来自拉丁语 *gentiles*（“列国的人”）的词，去称呼教会以外的人。
@@ -55,7 +55,7 @@
 
 ## Formes
 
-goy · goyim · goyei · be-goyeihem · goy gadol · ʾiyyei ha-goyim · kol goyei ha-ʾarets · bə-gōyéhèm · kol gōyé hā-ʾāřèts · ʾIyyé ha-gōyim
+goy · goy gadol · ʾiyyei ha-goyim · kol goyei ha-ʾarets · kol gōyé hā-ʾāřèts · ʾIyyé ha-gōyim
 
 ## Source
 

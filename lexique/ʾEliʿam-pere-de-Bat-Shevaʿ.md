@@ -14,13 +14,13 @@
 
 ## « N'est-ce pas la fille d'ʾĔlīʿām ? »
 
-Un soir, [[Dawid|Dāwid]] voit de son toit une femme qui se lave. Il demande qui elle est. On lui répond par deux noms d'hommes : « *N'est-ce pas [[Bat-Shevaʿ|Bath-Shèvaʿ]], fille d'ʾĔlīʿām, **ʾishshāh** d'[[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] le [[Ḥitti|Ḥittī]] ?* » (*2 Samuel* 11:3).
+Un soir, [[Dawid|Dāwid]] voit de son toit une femme qui se lave. Il demande qui elle est. On lui répond par deux noms d'hommes : « *N'est-ce pas [[Bat-Shevaʿ|Bath-Shèvaʿ]], fille d'ʾĔlīʿām, **ʾishshāh** d'[[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] le [[Ḥitti|Ḥittī]] ?* » (*2 Samuel* 11:3).
 
 ʾĔlīʿām n'est connu que par cette réponse. [[Dawid|Dāwid]] sait donc qu'elle est mariée. Il l'envoie chercher quand même.
 
 ## Un nom retourné
 
-*1 Chroniques* 3:5 appelle ce père ʿAmmīʾél. Ce sont les deux mêmes morceaux, dans l'ordre inverse.
+*1 Chroniques* 3:5 appelle ce père ʿAmmīʾÉl. Ce sont les deux mêmes morceaux, dans l'ordre inverse.
 
 Parmi les combattants d'élite de [[Dawid|Dāwid]] se trouve aussi un [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]], fils d'[[ʾAḥitofel|ʾĂḥīthofèl]], le conseiller qui trahira [[Dawid|Dāwid]] (*2 Samuel* 23:34). Si c'était le même homme, [[Bat-Shevaʿ|Bath-Shèvaʿ]] serait la petite-fille de ce conseiller. Le texte ne le dit pas.
 
@@ -45,3 +45,5 @@ Une autre personne le porte.
 — · אֱלִיעָם
 
 Plusieurs personnes portent ce nom ; le numéro 463 est le leur à toutes.
+
+Nature : personne

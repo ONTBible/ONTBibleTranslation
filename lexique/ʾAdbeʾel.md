@@ -1,4 +1,4 @@
-# ʾAdbəʾél
+# ʾAdbəʾÉl
 
 ## Prononciation
 
@@ -9,17 +9,17 @@
 
 ## Le **Shém**
 
-(*ʾAdbəʾél* / אַדְבְּאֵל). On ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, un nom de Dieu, comme celui de son père.
+(*ʾAdbəʾÉl* / אַדְבְּאֵל). On ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, un nom de Dieu, comme celui de son père.
 
 ## Le troisième des douze
 
-**ʾĔlohīm** avait promis à [[ʾAvraham|ʾAvřāhām]], au sujet de [[Yishmaʿeʾl|Yishmāʿéʾl]] : « *Il engendrera douze chefs* » (*Genèse* 17:20). La liste de *Genèse* 25 donne leurs noms, dans l'ordre des naissances. ʾAdbəʾél est le troisième (*Genèse* 25:13).
+**ʾĔlohīm** avait promis à [[ʾAvraham|ʾAvřāhām]], au sujet de [[Yishmaʿeʾl|YishmāʿÉʾl]] : « *Il engendrera douze chefs* » (*Genèse* 17:20). La liste de *Genèse* 25 donne leurs noms, dans l'ordre des naissances. ʾAdbəʾÉl est le troisième (*Genèse* 25:13).
 
 Ses deux aînés, [[Nevayot|Nəvāyōth]] et [[Qedar|Qédāř]], reviennent ailleurs dans la Bible. Lui, seulement dans la copie de la liste, en *1 Chroniques* 1:29.
 
 ## Voir aussi
 
-Sa maison : [[Yishmaʿeʾl|Yishmāʿéʾl]] son père.
+Sa maison : [[Yishmaʿeʾl|YishmāʿÉʾl]] son père.
 
 Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
@@ -32,3 +32,5 @@ Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[Mivsam-fi
 ## Source
 
 110 · אַדְבְּאֵל
+
+Nature : personne

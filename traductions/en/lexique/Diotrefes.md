@@ -27,3 +27,5 @@ He tells the rest. Diotrefēs speaks ill of him. He refuses to give lodging to t
 G1361 · Διοτρέφης
 
 This name comes to us only from the Greek of the New Testament: Διοτρεφής.
+
+Nature : personne

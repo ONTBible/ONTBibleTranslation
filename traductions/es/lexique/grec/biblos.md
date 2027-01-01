@@ -12,7 +12,7 @@
 
 El papiro crece en [[Mitsrayim|Mitsřayim]]. De sus fibras se saca en qué escribir. La planta, *bublos*, le dio su nombre al libro: (*biblos* / βίβλος).
 
-La palabra es mucho más rara que su diminutivo *biblion*: diez usos contra treinta y cuatro. Abbott-Smith le nota un tono de respeto. Es «*el* biblos *de* [[Mosheh|Moshèh]]» (*Marcos* 12:26), el de las palabras de [[Yeshaʿyahu|Yəshaʿyāhū]] (*Lucas* 3:4), el de los Salmos (*Hechos de los Apóstoles* 1:20). Pero en [[Efesos]], unas personas que practicaban la magia traen sus *bibloi* y los queman delante de todos (*Hechos de los Apóstoles* 19:19). Así que la palabra no está reservada a los libros venerados.
+La palabra es mucho más rara que su diminutivo *biblion*: diez usos contra treinta y cuatro. Abbott-Smith le nota un tono de respeto. Es «*el* biblos *de* [[Mosheh|Moshèh]]» (*Marcos* 12:26), el de las palabras de [[Yeshaʿyahu|YəshaʿYāhū]] (*Lucas* 3:4), el de los Salmos (*Hechos de los Apóstoles* 1:20). Pero en [[Efesos]], unas personas que practicaban la magia traen sus *bibloi* y los queman delante de todos (*Hechos de los Apóstoles* 19:19). Así que la palabra no está reservada a los libros venerados.
 
 ### La primera palabra de *Mateo*
 

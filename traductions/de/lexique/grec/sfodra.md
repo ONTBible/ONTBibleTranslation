@@ -21,7 +21,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet 
 
 ### Angst, Freude, Traurigkeit
 
-Bei [[Mattityahu|Mattithyāhū]] stehen sieben der elf Stellen. Als die Magier den Stern sehen, „*freuten sie sich mit einer* sfodra *großen Freude*“ (*Matthäus* 2:10). Die Jünger fallen auf ihr Gesicht und „*fürchteten sich* sfodra“ (*Matthäus* 17:6).
+Bei [[Mattityahu|MattithYāhū]] stehen sieben der elf Stellen. Als die Magier den Stern sehen, „*freuten sie sich mit einer* sfodra *großen Freude*“ (*Matthäus* 2:10). Die Jünger fallen auf ihr Gesicht und „*fürchteten sich* sfodra“ (*Matthäus* 17:6).
 
 Bei [[Loukas|Lūqās]] wird ein Mann ganz traurig, „*denn er war* sfodra *reich*“ (*Lukas* 18:23).
 

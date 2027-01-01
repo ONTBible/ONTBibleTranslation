@@ -12,7 +12,7 @@
 
 ## 荒漠里已经读到过的名字
 
-Pèlèth（派列思）是 [[Yonatan-fils-de-Yadaʿ|Yōnāthān]]（约¯纳¯撒¯恩）两个儿子里的长子，属于 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）家族（*历代志上* 2:33）。
+Pèlèth（派列思）是 [[Yonatan-fils-de-Yadaʿ|Yōnāthān]]（约¯纳¯撒¯恩）两个儿子里的长子，属于 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）家族（*历代志上* 2:33）。
 
 *民数记*里提到另一个 [[Pelet-pere-de-ʾOn|Pèlèth]]（派列思）。他属于 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）支派，他的儿子 [[ʾOn|ʾŌn]]（奥¯恩）和 [[Qoraḥ|Qořaḥ]]（廓喇合）一起起来反对 [[Mosheh|Moshèh]]（摩榭°；*民数记* 16:1）。这两个人除了名字，没有别的共同之处。至于这一位，名单什么也没有讲。
 
@@ -42,3 +42,5 @@ Pèlèth（派列思）是 [[Yonatan-fils-de-Yadaʿ|Yōnāthān]]（约¯纳¯�
 — · פֶּלֶת
 
 叫这个名字的不止一个人；编号 6431 是他们共用的。
+
+Nature : personne

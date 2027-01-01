@@ -21,7 +21,7 @@ Səthūř ist der Gesandte des Stammes [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] 
 
 ## Siehe auch
 
-Das Haus: [[Mikhaʾel-pere-de-Setur|Mīkhāʾél]], der Vater.
+Das Haus: [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl]], der Vater.
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Das Haus: [[Mikhaʾel-pere-de-Setur|Mīkhāʾél]], der Vater.
 ## Source
 
 5639 · סְתוּר
+
+Nature : personne

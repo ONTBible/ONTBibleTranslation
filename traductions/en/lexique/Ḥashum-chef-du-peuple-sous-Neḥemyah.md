@@ -1,4 +1,4 @@
-# Ḥāshum, leader of the people under Nəḥèmyāh
+# Ḥāshum, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -38,3 +38,5 @@ Two other people bear it.
 — · חָשֻׁם
 
 Several people bear this name; the number 2828 belongs to all of them.
+
+Nature : personne

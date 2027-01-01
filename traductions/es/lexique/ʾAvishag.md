@@ -14,13 +14,13 @@
 
 ## Para dar calor a un rey anciano
 
-[[Dawid|Dāwid]] es muy viejo. Lo cubren de ropa, y sigue teniendo frío. Sus servidores hacen buscar en todo [[Yisraʾel|Yisřāʾél]] una joven hermosa que duerma contra él. Encuentran a ʾĂvīshag, una [[Shunem|Shūnammīth]], es decir, una muchacha de [[Shunem|Shūném]] (*1 Reyes* 1:3).
+[[Dawid|Dāwid]] es muy viejo. Lo cubren de ropa, y sigue teniendo frío. Sus servidores hacen buscar en todo [[Yisraʾel|YisřāʾÉl]] una joven hermosa que duerma contra él. Encuentran a ʾĂvīshag, una [[Shunem|Shūnammīth]], es decir, una muchacha de [[Shunem|Shūném]] (*1 Reyes* 1:3).
 
 Ella cuida del rey y lo sirve. El relato añade: «*y el **mèlèkh** no la conoció*» (*1 Reyes* 1:4). No tuvo unión con ella. Ella está en la habitación cuando [[Bat-Shevaʿ|Bath-Shèvaʿ]] viene a pedir el trono para su hijo [[Shelomoh|Shəlomoh]] (*1 Reyes* 1:15).
 
 ## Pedida en matrimonio
 
-[[Dawid|Dāwid]] ha muerto, y [[Shelomoh|Shəlomoh]] es rey. Su hermano mayor [[ʾAdoniyyah|ʾĂdoniyyāhū]], que quería el trono, hace pedir a ʾĂvīshag como **ʾishshāh**, como esposa. [[Bat-Shevaʿ|Bath-Shèvaʿ]] lleva la petición. Habla de una cosa muy pequeña.
+[[Dawid|Dāwid]] ha muerto, y [[Shelomoh|Shəlomoh]] es rey. Su hermano mayor [[ʾAdoniyyah|ʾĂdoniYYāhū]], que quería el trono, hace pedir a ʾĂvīshag como **ʾishshāh**, como esposa. [[Bat-Shevaʿ|Bath-Shèvaʿ]] lleva la petición. Habla de una cosa muy pequeña.
 
 [[Shelomoh|Shəlomoh]] responde: «*¡Pide para él la realeza!*» (*1 Reyes* 2:22). Para él, tomar a la mujer que dormía junto al viejo rey es aspirar a su puesto. ==Hace matar a su hermano ese mismo día.== ʾĂvīshag no ha dicho una palabra en toda la historia. El texto no cuenta qué fue de ella.
 
@@ -32,3 +32,5 @@ Ella cuida del rey y lo sirve. El relato añade: «*y el **mèlèkh** no la cono
 ## Source
 
 49 · אֲבִישַׁג
+
+Nature : personne

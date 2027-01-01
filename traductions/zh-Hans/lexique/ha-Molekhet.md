@@ -34,3 +34,5 @@
 ## Source
 
 4447 · הַמֹּלֶכֶת
+
+Nature : personne

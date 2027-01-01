@@ -1,4 +1,4 @@
-# Nəmūʾél
+# NəmūʾÉl
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Nəmūʾél* / נְמוּאֵל). Man weiß nicht, was dieser Name bedeutet.
+(*NəmūʾÉl* / נְמוּאֵל). Man weiß nicht, was dieser Name bedeutet.
 
 ## Der Bruder, den man nicht sieht
 
 [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], aus dem Stamm [[Reʾuven|Řəʾūvén]], hat drei Söhne. Zwei von ihnen, [[Datan|Dāthān]] und [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], sind berühmt: Sie haben sich gegen [[Mosheh|Moshèh]] aufgelehnt, und die Erde hat sie verschlungen.
 
-Die Erzählung vom Aufruhr spricht nie vom dritten. Man entdeckt Nəmūʾél später, als man das Volk in den Ebenen von [[Moʾav|Mōʾāv]] zählt. Er wird sogar vor seinen Brüdern genannt (*Numeri* 26:9). Nichts sagt, dass er an ihrem Aufruhr teilgenommen hat.
+Die Erzählung vom Aufruhr spricht nie vom dritten. Man entdeckt NəmūʾÉl später, als man das Volk in den Ebenen von [[Moʾav|Mōʾāv]] zählt. Er wird sogar vor seinen Brüdern genannt (*Numeri* 26:9). Nichts sagt, dass er an ihrem Aufruhr teilgenommen hat.
 
 ## Siehe auch
 
@@ -34,3 +34,5 @@ Die Brüder: [[Datan|Dāthān]] und [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]].
 — · נְמוּאֵל
 
 Die Nummer 5241 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

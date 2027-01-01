@@ -25,9 +25,9 @@ Ya en *Génesis* 14:1, un rey de Elam, [[Kedorlaʿomer|Kədořlāʿomèř]], con
 
 Luego viene el oráculo de *Jeremías* 49:34-39. En él, **YHWH** rompe «*el arco de Elam, lo mejor de su **gəvūřāh***». Dispersa al pueblo a los cuatro vientos. Y el último versículo le da la vuelta a todo: «*en la continuación de los días, haré volver a los cautivos de Elam*».
 
-==La misma promesa se hace a [[Moʾav|Mōʾāv]] y a los hijos de [[ʿAmmon|ʿAmmōn]]== (*Jeremías* 48:47 y 49:6). Ser dispersado, y luego traído de vuelta: en este libro, eso no está reservado a [[Yisraʾel|Yisřāʾél]].
+==La misma promesa se hace a [[Moʾav|Mōʾāv]] y a los hijos de [[ʿAmmon|ʿAmmōn]]== (*Jeremías* 48:47 y 49:6). Ser dispersado, y luego traído de vuelta: en este libro, eso no está reservado a [[Yisraʾel|YisřāʾÉl]].
 
-La última imagen es tranquila. [[Daniyyeʾl|Dāniyyéʾl]] se ve en [[Shushan|Shūshan]], «*la ciudadela que está en el país de Elam*», al borde de un río (*Daniel* 8:2). [[Shushan|Shūshan]] es Susa.
+La última imagen es tranquila. [[Daniyyeʾl|DāniyyÉʾl]] se ve en [[Shushan|Shūshan]], «*la ciudadela que está en el país de Elam*», al borde de un río (*Daniel* 8:2). [[Shushan|Shūshan]] es Susa.
 
 ## En griego
 
@@ -48,8 +48,8 @@ Su rey: [[Kedorlaʿomer|Kədořlāʿomèř]].
 Otras cinco personas lo llevan.
 
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, antepasado de una familia del primer regreso]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, jefe del pueblo bajo Nəḥèmyāh]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, hijo de Məshèlèmyāhū]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, jefe del pueblo bajo NəḥèmYāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, hijo de MəshèlèmYāhū]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, hijo de Shāshāq]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, presente en la fiesta de la muralla]]
 
@@ -65,3 +65,5 @@ Otras cinco personas lo llevan.
 
 5867 a · עֵילָם
 G1639 · Ἐλαμίτης
+
+Nature : personne · peuple · lieu

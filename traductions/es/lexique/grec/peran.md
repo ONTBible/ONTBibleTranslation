@@ -21,7 +21,7 @@ El otro lado depende de dónde se está. Cuando la barca vuelve, la misma palabr
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la usa casi siempre para (*ʿévèř* / עֵבֶר | *peran* / πέραν): en 65 de los 69 casos. El hebreo dice el lado, la orilla de enfrente.
 
-*Mateo* cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*tierra de* [[Zevulun|Zəvūlun]] *y tierra de* [[Naftali|Naftālī]], *camino del mar,* peran *del* [[Yarden|Yařdén]], [[Galil|Gālīl]] *de los* **gōyim**» (*Mateo* 4:15). En el hebreo, en *Isaías* 8:23 (9:1), se lee en efecto *ʿévèř* delante del nombre del [[Yarden|Yařdén]].
+*Mateo* cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*tierra de* [[Zevulun|Zəvūlun]] *y tierra de* [[Naftali|Naftālī]], *camino del mar,* peran *del* [[Yarden|Yařdén]], [[Galil|Gālīl]] *de los* **gōyim**» (*Mateo* 4:15). En el hebreo, en *Isaías* 8:23 (9:1), se lee en efecto *ʿévèř* delante del nombre del [[Yarden|Yařdén]].
 
 También vienen multitudes de aquella tierra, junto a las de [[Galil|Gālīl]] y de [[Yerushalayim|Yəřūshālayim]] (*Mateo* 4:25). «El otro lado del [[Yarden|Yařdén]]» sirve ahí de nombre a una región.
 

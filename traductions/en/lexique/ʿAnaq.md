@@ -53,3 +53,5 @@ What the men who were sent connect him with: the **nəfīlīm**, and the **řəf
 6061 · עֲנָק
 
 The ancestor has the number 6061, and the people, the ʿĂnāqīm, 6062. *Joshua* 21:11 writes it once ʿAnoq (עֲנוֹק).
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Maʿăséyāhū, officer of ʿUzziyyāhū
+# MaʿăséYāhū, officer of ʿUzziYYāhū
 
 ## Pronunciation
 
@@ -11,23 +11,23 @@
 
 ## The **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) means “work of **YHWH**”.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) means “work of **YHWH**”.
 
 ## The officer
 
-Three men look after the army of the **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]]: a scribe, an officer, and [[Ḥananyahu-sar-de-ʿUzziyyahu|Ḥănanyāhū]] above them. Maʿăséyāhū is the officer, *shōtéř* in Hebrew (*2 Chronicles* 26:11).
+Three men look after the army of the **mèlèkh** [[ʿUzziyyahu|ʿUzziYYāhū]]: a scribe, an officer, and [[Ḥananyahu-sar-de-ʿUzziyyahu|ḤănanYāhū]] above them. MaʿăséYāhū is the officer, *shōtéř* in Hebrew (*2 Chronicles* 26:11).
 
-The *tōřāh* shows what a *shōtéř* does before a battle. He speaks to the soldiers and sends certain men home, for example the one who has just built a house and has not yet lived in it (*Deuteronomy* 20:5). Maʿăséyāhū perhaps did the same.
+The *tōřāh* shows what a *shōtéř* does before a battle. He speaks to the soldiers and sends certain men home, for example the one who has just built a house and has not yet lived in it (*Deuteronomy* 20:5). MaʿăséYāhū perhaps did the same.
 
 ## The same name
 
 Five other people bear it.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, leader of the city of Yəřūshālayim]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, son of ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, son of Shallum the keeper of the threshold]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, son of ʿĂdāyāhū]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, harp player under Dāwid]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, leader of the city of Yəřūshālayim]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, son of ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, son of Shallum the keeper of the threshold]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, son of ʿĂdāYāhū]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, harp player under Dāwid]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Five other people bear it.
 — · מַעֲשֵׂיָהוּ
 
 Several people bear this name; the number 4641 belongs to all of them.
+
+Nature : personne

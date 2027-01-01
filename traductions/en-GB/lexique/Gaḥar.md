@@ -11,9 +11,9 @@
 
 (*Gaḥař* / גַּחַר): we do not know what this name means.
 
-## Between Giddél and Řəʾāyāh
+## Between Giddél and ŘəʾāYāh
 
-Gaḥař is the ancestor of a family of servants of the temple that came back from [[Bavel|Bāvèl]]. His name follows that of [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] and precedes that of [[Reʾayah-ancêtre-de-serviteurs-du-temple|Řəʾāyāh]] (*Ezra* 2:47; *Nehemiah* 7:49-50). These families will later have their quarter in [[Yerushalayim|Yəřūshālayim]], on the hill of the [[ʿOfel|ʿOfèl]], opposite the Water Gate (*Nehemiah* 3:26). Of Gaḥař, no one has written anything else.
+Gaḥař is the ancestor of a family of servants of the temple that came back from [[Bavel|Bāvèl]]. His name follows that of [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] and precedes that of [[Reʾayah-ancêtre-de-serviteurs-du-temple|ŘəʾāYāh]] (*Ezra* 2:47; *Nehemiah* 7:49-50). These families will later have their quarter in [[Yerushalayim|Yəřūshālayim]], on the hill of the [[ʿOfel|ʿOfèl]], opposite the Water Gate (*Nehemiah* 3:26). Of Gaḥař, no one has written anything else.
 
 ## How we know this
 
@@ -24,3 +24,5 @@ Gaḥař is the ancestor of a family of servants of the temple that came back fr
 ## Source
 
 1515 · גַּחַר
+
+Nature : personne

@@ -35,3 +35,5 @@
 ## Source
 
 G2587 · Καππαδοκία
+
+Nature : lieu

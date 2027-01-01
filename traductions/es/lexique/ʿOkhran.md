@@ -15,17 +15,17 @@
 
 ## Un nombre difícil de llevar
 
-El mismo verbo vuelve en una historia del libro de *Josué*. Un hombre, [[ʿAkhan|ʿĀkhān]], escondió un botín bajo su tienda. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] le reprocha haber enturbiado a todo [[Yisraʾel|Yisřāʾél]], y el lugar donde muere se llama el valle de [[ʿEmeq-ʿAkhor|ʿĀkhōř]], «la turbación» (*Josué* 7:25-26).
+El mismo verbo vuelve en una historia del libro de *Josué*. Un hombre, [[ʿAkhan|ʿĀkhān]], escondió un botín bajo su tienda. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] le reprocha haber enturbiado a todo [[Yisraʾel|YisřāʾÉl]], y el lugar donde muere se llama el valle de [[ʿEmeq-ʿAkhor|ʿĀkhōř]], «la turbación» (*Josué* 7:25-26).
 
 Nada explica por qué habían llamado así a ʿOkhřān. Sus padres pensaban quizá en una desgracia del momento, o en otra cosa muy distinta.
 
 ## Padre del jefe de ʾĀshéř
 
-Es de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Su hijo [[Pagʿiʾel|Pagʿīʾél]] la representa ante [[Mosheh|Moshèh]] (*Números* 1:13). A ʿOkhřān se lo cita siempre con él, cinco veces en total, y nunca por sí mismo.
+Es de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Su hijo [[Pagʿiʾel|PagʿīʾÉl]] la representa ante [[Mosheh|Moshèh]] (*Números* 1:13). A ʿOkhřān se lo cita siempre con él, cinco veces en total, y nunca por sí mismo.
 
 ## Ver también
 
-Su hijo: [[Pagʿiʾel|Pagʿīʾél]].
+Su hijo: [[Pagʿiʾel|PagʿīʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Su hijo: [[Pagʿiʾel|Pagʿīʾél]].
 ## Source
 
 5918 · עׇכְרָן
+
+Nature : personne

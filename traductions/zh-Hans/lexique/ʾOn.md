@@ -29,3 +29,5 @@
 ## Source
 
 203 · אוֹן
+
+Nature : personne

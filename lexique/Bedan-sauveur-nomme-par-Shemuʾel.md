@@ -1,4 +1,4 @@
-# Bədān, sauveur nommé par Shəmūʾél
+# Bədān, sauveur nommé par ShəmūʾÉl
 
 ## Prononciation
 
@@ -13,7 +13,7 @@
 
 ## Un sauveur dont personne ne raconte rien
 
-[[Shemuʾel|Shəmūʾél]] est vieux. Il rappelle au peuple tous ceux que **YHWH** a envoyés pour le tirer des mains de ses ennemis : [[Gidʿon|Yəřubbaʿal]], Bədān, [[Yiftaḥ|Yiftāḥ]], et lui-même (*1 Samuel* 12:11).
+[[Shemuʾel|ShəmūʾÉl]] est vieux. Il rappelle au peuple tous ceux que **YHWH** a envoyés pour le tirer des mains de ses ennemis : [[Gidʿon|Yəřubbaʿal]], Bədān, [[Yiftaḥ|Yiftāḥ]], et lui-même (*1 Samuel* 12:11).
 
 Les trois autres sont connus. Lui, non. Le livre des *Juges*, qui raconte cette époque, ne parle d'aucun Bədān.
 
@@ -40,3 +40,5 @@ Une autre personne le porte.
 — · בְּדָן
 
 Plusieurs personnes portent ce nom ; le numéro 917 est le leur à toutes.
+
+Nature : personne

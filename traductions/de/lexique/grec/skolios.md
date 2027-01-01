@@ -10,7 +10,7 @@
 
 Ein Fluss, der sich schlängelt, ein gewundener Pfad, ein verbogenes Eisen: Das Griechische sagt (*skolios* / σκολιός), krumm, schief. Das Gegenteil ist *euthus*, gerade. Die Griechen sagten es auch von einem ungerechten Urteil.
 
-*Lukas* bleibt beim Bild der Straße. Er zitiert [[Yeshaʿyahu|Yəshaʿyāhū]] über den Weg, der in der Wüste bereitet werden soll: „*Was* skolia *ist, wird zu einem geraden Weg*“ (*Lukas* 3:5).
+*Lukas* bleibt beim Bild der Straße. Er zitiert [[Yeshaʿyahu|YəshaʿYāhū]] über den Weg, der in der Wüste bereitet werden soll: „*Was* skolia *ist, wird zu einem geraden Weg*“ (*Lukas* 3:5).
 
 Anderswo sind es Menschen. [[Kefaʾ|Kéfāʾ]] drängt seine Zuhörer: „*Lasst euch retten aus dieser* skolias *Generation*“ (*Apostelgeschichte* 2:40). [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt fast dasselbe an die Philipper, die „*mitten in einer* skolias *und verkehrten Generation*“ leben (*Philipper* 2:15). Der Ausdruck stammt aus dem Lied von [[Mosheh|Moshèh]], wo das Hebräische *dōř ʿiqqésh* sagt, eine verdrehte Generation (*Deuteronomium* 32:5).
 

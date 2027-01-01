@@ -1,4 +1,4 @@
-# Yōséf de la famille de Shəvanyāh
+# Yōséf de la famille de ShəvanYāh
 
 ## Prononciation
 
@@ -12,7 +12,7 @@
 
 ## Un Yōséf parmi les kohănīm
 
-Le plus connu des Yōséf est le [[Yosef-fils-de-Yaʿaqov|fils de Yaʿăqov]], vendu par ses frères et devenu puissant à [[Mitsrayim|Mitsřayim]]. Celui-ci vit plus de mille ans après. Il sert au sanctuaire de [[Yerushalayim|Yəřūshālayim]], et il est le chef de sa famille, celle de [[Shevanyah-kohen-chef-de-famille|Shəvanyāh]] (*Néhémie* 12:14). La liste des chefs rentrés de [[Bavel|Bāvèl]] écrit plutôt Shəkhanyāh à cet endroit (*Néhémie* 12:3). En hébreu, une seule lettre change, et les deux se ressemblent beaucoup.
+Le plus connu des Yōséf est le [[Yosef-fils-de-Yaʿaqov|fils de Yaʿăqov]], vendu par ses frères et devenu puissant à [[Mitsrayim|Mitsřayim]]. Celui-ci vit plus de mille ans après. Il sert au sanctuaire de [[Yerushalayim|Yəřūshālayim]], et il est le chef de sa famille, celle de [[Shevanyah-kohen-chef-de-famille|ShəvanYāh]] (*Néhémie* 12:14). La liste des chefs rentrés de [[Bavel|Bāvèl]] écrit plutôt ShəkhanYāh à cet endroit (*Néhémie* 12:3). En hébreu, une seule lettre change, et les deux se ressemblent beaucoup.
 
 ## Le même nom
 
@@ -23,7 +23,7 @@ Neuf autres personnes le portent.
 - [[Yosef-appele-Barsabbas|Yōséf, appelé Barsabbas]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf, fils d'ʾĀsāf]]
 - [[Yosef-fils-de-Ionan|Yōséf, fils de Iōnan]]
-- [[Yosef-fils-de-Mattityah|Yōséf, fils de Mattithyāh]]
+- [[Yosef-fils-de-Mattityah|Yōséf, fils de MattithYāh]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf, fils de Yaʿăqov]]
 - [[Yosef-pere-de-Yigʾal|Yōséf, père de Yigʾāl]]
 - [[Yosef-epoux-de-Miryam|Yōséf, époux de Miřyām]]
@@ -39,3 +39,5 @@ Neuf autres personnes le portent.
 — · יוֹסֵף
 
 Plusieurs personnes portent ce nom ; le numéro 3130 est le leur à toutes.
+
+Nature : personne

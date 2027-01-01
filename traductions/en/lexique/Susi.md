@@ -30,3 +30,5 @@ Son: [[Gaddi|Gaddī]].
 ## Source
 
 5485 · סוּסִי
+
+Nature : personne

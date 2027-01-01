@@ -1,4 +1,4 @@
-# Mattithyāh, Sohn von Shallūm
+# MattithYāh, Sohn von Shallūm
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה) bedeutet „Gabe von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
+(*MattithYāh* / מַתִּתְיָה) bedeutet „Gabe von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Mann mit den Fladen
 
-Sein Vater, [[Shallum-fils-de-Qoreʾ|Shallūm]], ist das Oberhaupt der Torhüter von [[Yerushalayim|Yəřūshālayim]]. Mattithyāh ist der Erstgeborene, aber seine Arbeit ist nicht am Tor: Man vertraut ihm „*die Herstellung der auf der Platte gebackenen Fladen*“ an (*1. Chronik* 9:31). Nahe beim Heiligtum gibt es also einen warmen Ort, der nach Mehl und Öl riecht.
+Sein Vater, [[Shallum-fils-de-Qoreʾ|Shallūm]], ist das Oberhaupt der Torhüter von [[Yerushalayim|Yəřūshālayim]]. MattithYāh ist der Erstgeborene, aber seine Arbeit ist nicht am Tor: Man vertraut ihm „*die Herstellung der auf der Platte gebackenen Fladen*“ an (*1. Chronik* 9:31). Nahe beim Heiligtum gibt es also einen warmen Ort, der nach Mehl und Öl riecht.
 
 Der Vers verwendet für ihn das Wort *ʾĕmūnāh*, das, was fest ist, das, worauf man sich stützen kann. Man hat ihm diese Aufgabe gegeben, weil man sich auf ihn verlassen konnte.
 
@@ -26,11 +26,11 @@ Das Haus: [[Shallum-fils-de-Qoreʾ|Shallūm]], der Vater.
 
 Fünf weitere Personen tragen ihn.
 
-- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh aus der Familie von Nəvō]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh, durch das Los gewählt]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh, steht rechts von ʿÈzřāʾ]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh, Sohn von Shimʿī]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh, Sohn von ʿĀmōs]]
+- [[Mattityah-de-la-famille-de-Nevo|MattithYāh aus der Familie von Nəvō]]
+- [[Mattityah-choisi-par-le-sort|MattithYāh, durch das Los gewählt]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh, steht rechts von ʿÈzřāʾ]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh, Sohn von Shimʿī]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh, Sohn von ʿĀmōs]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Fünf weitere Personen tragen ihn.
 — · מַתִּתְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4993 gehört ihnen allen.
+
+Nature : personne

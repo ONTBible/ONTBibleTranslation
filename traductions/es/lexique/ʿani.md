@@ -38,7 +38,7 @@ Uno de esos versículos es muy conocido: «*Más vale un soplo bajo con los **ʿ
 
 ¿Por qué esa vacilación? Las dos letras se confunden con facilidad, y las dos palabras son casi la misma.
 
-Sobre todo, tienen el mismo verbo, y ese verbo va en los dos sentidos. Se doblega a otro, a la viuda o al huérfano (*Éxodo* 22:21 (22:22)). Y uno se doblega a sí mismo: «*doblégate bajo su mano*», le dice el **malʾākh** a [[Hagar|Hāgāř]] (*Génesis* 16:9), y [[Daniyyeʾl|Dāniyyéʾl]] quiso «*doblegarse ante*» su **ʾĔlohīm** (*Daniel* 10:12).
+Sobre todo, tienen el mismo verbo, y ese verbo va en los dos sentidos. Se doblega a otro, a la viuda o al huérfano (*Éxodo* 22:21 (22:22)). Y uno se doblega a sí mismo: «*doblégate bajo su mano*», le dice el **malʾākh** a [[Hagar|Hāgāř]] (*Génesis* 16:9), y [[Daniyyeʾl|DāniyyÉʾl]] quiso «*doblegarse ante*» su **ʾĔlohīm** (*Daniel* 10:12).
 
 Una miseria se sufre; una humildad se elige. ==El hebreo dice las dos con una espalda doblada.==
 
@@ -63,7 +63,7 @@ En los **nəvīʾīm**, el **ʿānī** se convierte en una medida. Se mira lo qu
 
 ## Formes
 
-ʿani · ʿaniyyim · ʿaniyyei · ʿaniyyah · he-ʿani · le-ʿani · la-ʿaniyyekha · me-ʿani · ha-ʿaniyyim · we-ʿani
+ʿani · ʿaniyyah · he-ʿani · le-ʿani · me-ʿani · we-ʿani
 
 ## Source
 

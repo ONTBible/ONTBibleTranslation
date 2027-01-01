@@ -17,7 +17,7 @@
 
 ʾÈlʿāsāh（エㇽ゚ʿアーサー）は[[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]]（ʿヘレ゚ツ）の息子で、[[Sismay]]（スィㇲマィ）の父です（*歴代誌上* 2:39-40）。
 
-ほかに三人がこの名を持っています。[[ʾElʿasah-descendant-de-Shaʾul|一人]]は[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）王の子孫です。[[ʾElʿasah-fils-de-Shafan|もう一人]]は、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）の手紙を[[Bavel|Bāvèl]]（バーヴェㇽ゚）へ運びます（*エレミヤ書* 29:3）。[[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|最後の一人]]は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の時代の**kohén**（コヘーン）です。この項目の人は、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）から来たしもべ[[Yarḥaʿ|Yařḥāʿ]]（ヤㇽʿハーʿァ）の子孫で、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族に属しています。
+ほかに三人がこの名を持っています。[[ʾElʿasah-descendant-de-Shaʾul|一人]]は[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）王の子孫です。[[ʾElʿasah-fils-de-Shafan|もう一人]]は、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）の手紙を[[Bavel|Bāvèl]]（バーヴェㇽ゚）へ運びます（*エレミヤ書* 29:3）。[[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|最後の一人]]は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の時代の**kohén**（コヘーン）です。この項目の人は、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）から来たしもべ[[Yarḥaʿ|Yařḥāʿ]]（ヤㇽʿハーʿァ）の子孫で、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族に属しています。
 
 ## あわせて読む
 
@@ -44,3 +44,5 @@
 — · אֶלְעָשָׂה
 
 この名を持つ人は何人もいます。501番は、その全員に共通の番号です。
+
+Nature : personne

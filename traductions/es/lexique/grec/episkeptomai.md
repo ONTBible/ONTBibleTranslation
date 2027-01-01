@@ -18,7 +18,7 @@ La mirada puede servir también para escoger. Los Doce les piden a los discípul
 
 La Septuaginta, la traducción griega de la Biblia hebrea, le dio a este verbo un gran peso. De los 103 usos comparados, 80 traducen (*pāqad* / פָּקַד | *episkeptomai* / ἐπισκέπτομαι). *Pāqad* es pasar revista: contar hombres, notar que alguien falta, confiar un cargo, intervenir para ayudar o para castigar.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] habla en esa lengua cuando bendice al Señor, «*porque* epeskepsato *e hizo un rescate para su pueblo*» (*Lucas* 1:68). Y la carta a los Hebreos retoma un salmo donde el hebreo tiene, en efecto, *pāqad*: «¿*Qué es un hombre, para que te acuerdes de él, o un hijo de hombre, para que lo* episkeptē?» (*Hebreos* 2:6).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] habla en esa lengua cuando bendice al Señor, «*porque* epeskepsato *e hizo un rescate para su pueblo*» (*Lucas* 1:68). Y la carta a los Hebreos retoma un salmo donde el hebreo tiene, en efecto, *pāqad*: «¿*Qué es un hombre, para que te acuerdes de él, o un hijo de hombre, para que lo* episkeptē?» (*Hebreos* 2:6).
 
 ## Cómo lo sabemos
 

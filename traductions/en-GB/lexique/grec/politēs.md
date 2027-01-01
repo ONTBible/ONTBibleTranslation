@@ -12,7 +12,7 @@ An officer mistakes [[Shaʾul-de-Tarsos|Shāʾūl]] for someone else, an agitato
 
 The (*politēs* / πολίτης) is the man of the *polis*: the citizen. When people speak of someone's *politēs*, they mean ==the fellow citizen==. In the parable of the minas, a man goes away to receive kingship, and “*his* politai *hated him*” (*Luke* 19:14). They send word that they do not want him as king.
 
-The letter to the Hebrews quotes [[Yirmeyahu|Yiřməyāhū]]: “*They will no longer teach, each one his* politēn *and each one his brother*” (*Hebrews* 8:11). At that place the Hebrew says *réaʿ*, the neighbour (*Jeremiah* 31:34). The Greek has turned him into a man of the same city.
+The letter to the Hebrews quotes [[Yirmeyahu|YiřməYāhū]]: “*They will no longer teach, each one his* politēn *and each one his brother*” (*Hebrews* 8:11). At that place the Hebrew says *réaʿ*, the neighbour (*Jeremiah* 31:34). The Greek has turned him into a man of the same city.
 
 ## How we know this
 

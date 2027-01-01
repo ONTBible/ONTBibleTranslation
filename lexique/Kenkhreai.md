@@ -40,3 +40,5 @@ Celle qui sert l'assemblée : [[Foibe|Foibē]]. Ceux qui embarquent : [[Priskill
 G2747 · Κεγχρεαί
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

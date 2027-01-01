@@ -1,4 +1,4 @@
-# Yəkholyāhū
+# YəkholYāhū
 
 ## Pronunciation
 
@@ -11,19 +11,19 @@
 
 ## The **Shém**
 
-(*Yəkholyāhū* / יְכָלְיָהוּ). The name means “Yāhū was able”, he was capable of it. *Yāhū* is a short form of **YHWH**.
+(*YəkholYāhū* / יְכָלְיָהוּ). The name means “Yāhū was able”, he was capable of it. *Yāhū* is a short form of **YHWH**.
 
 ## A woman of Yəřūshālayim
 
-Yəkholyāhū was born in [[Yerushalayim|Yəřūshālayim]]. She married the **mèlèkh** [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]]. Their son, [[ʿUzziyyahu|ʿUzziyyāhū]], is also called [[ʿUzziyyahu|ʿĂzařyāhū]].
+YəkholYāhū was born in [[Yerushalayim|Yəřūshālayim]]. She married the **mèlèkh** [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]]. Their son, [[ʿUzziyyahu|ʿUzziYYāhū]], is also called [[ʿUzziyyahu|ʿĂzařYāhū]].
 
-Men of the city kill [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], and the people takes this son, sixteen years old, to make him **mèlèkh**. He reigns fifty-two years (*2 Kings* 15:2). It is at the beginning of this long reign that his mother is named, here and in *2 Chronicles* 26:3. The text tells nothing about her.
+Men of the city kill [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]], and the people takes this son, sixteen years old, to make him **mèlèkh**. He reigns fifty-two years (*2 Kings* 15:2). It is at the beginning of this long reign that his mother is named, here and in *2 Chronicles* 26:3. The text tells nothing about her.
 
 ## See also
 
-**ʾīsh**: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]].
+**ʾīsh**: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]].
 
-Son: [[ʿUzziyyahu|ʿUzziyyāhū]].
+Son: [[ʿUzziyyahu|ʿUzziYYāhū]].
 
 ## How we know this
 
@@ -33,3 +33,5 @@ Son: [[ʿUzziyyahu|ʿUzziyyāhū]].
 ## Source
 
 3203 · יְכָלְיָהוּ
+
+Nature : personne

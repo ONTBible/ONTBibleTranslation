@@ -14,7 +14,7 @@
 
 ## Ve a buscar el rollo
 
-En el palacio, los altos responsables se enteran de que [[Barukh|Bāřūkh]] acaba de leer al pueblo un rollo de [[Yirmeyahu|Yiřməyāhū]]. Envían a Yəhūdī a decirle que venga con el rollo (*Jeremías* 36:14).
+En el palacio, los altos responsables se enteran de que [[Barukh|Bāřūkh]] acaba de leer al pueblo un rollo de [[Yirmeyahu|YiřməYāhū]]. Envían a Yəhūdī a decirle que venga con el rollo (*Jeremías* 36:14).
 
 [[Barukh|Bāřūkh]] viene y lee. Luego los responsables hablan con el **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Este envía a su vez a Yəhūdī, esta vez a la sala del escriba [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ]], donde han dejado el rollo.
 
@@ -28,7 +28,7 @@ Lee tres o cuatro columnas. ==Entonces las cortan con el cortaplumas del escriba
 
 ## Ver también
 
-Su casa: [[Netanyahu-pere-de-Yehudi|Nəthanyāhū]], su padre.
+Su casa: [[Netanyahu-pere-de-Yehudi|NəthanYāhū]], su padre.
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Su casa: [[Netanyahu-pere-de-Yehudi|Nəthanyāhū]], su padre.
 ## Source
 
 3065 · יְהוּדִי
+
+Nature : personne

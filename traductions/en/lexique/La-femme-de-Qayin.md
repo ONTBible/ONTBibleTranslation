@@ -16,3 +16,5 @@ The story has so far named only four people: ʾĀdām, [[Ḥawwah|Ḥawwāh]] an
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

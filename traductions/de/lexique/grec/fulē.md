@@ -10,7 +10,7 @@
 
 ### Menschen vom selben Stamm
 
-[[Ḥannah-fille-de-Penuʾel|Ḥannāh]] ist sehr alt. *Lukas* stellt sie mit ihrem Vater und ihrem Stamm vor: Tochter von [[Penuʾel|Pənūʾél]], „*aus der* fulēs *von* [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]“ (*Lukas* 2:36). Die (*fulē* / φυλή) ist der Stamm, eine Gruppe, die durch Verwandtschaft oder durch den Ort zusammenhält. Das Wort gehört zu *fuō*, „wachsen“. Bei den Griechen teilte sich eine ganze Stadt in *fulai*, und jede hatte ihre Vertreter und ihre Soldaten.
+[[Ḥannah-fille-de-Penuʾel|Ḥannāh]] ist sehr alt. *Lukas* stellt sie mit ihrem Vater und ihrem Stamm vor: Tochter von [[Penuʾel|PənūʾÉl]], „*aus der* fulēs *von* [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]“ (*Lukas* 2:36). Die (*fulē* / φυλή) ist der Stamm, eine Gruppe, die durch Verwandtschaft oder durch den Ort zusammenhält. Das Wort gehört zu *fuō*, „wachsen“. Bei den Griechen teilte sich eine ganze Stadt in *fulai*, und jede hatte ihre Vertreter und ihre Soldaten.
 
 ### Im Hebräischen ein Stab
 
@@ -20,7 +20,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat *fulē
 
 ### Alle Stämme der Erde
 
-In der *Offenbarung* stehen 21 der 31 Stellen. In Kapitel 7 nennt sie zwölf Stämme von [[Yisraʾel|Yisřāʾél]], einen nach dem anderen. Dann wird das Wort weiter. Ein Lied sagt zum Lamm, es habe Menschen losgekauft „*aus jeder* fulēs *und Sprache und jedem Volk und* **gōy**“ (*Offenbarung* 5:9).
+In der *Offenbarung* stehen 21 der 31 Stellen. In Kapitel 7 nennt sie zwölf Stämme von [[Yisraʾel|YisřāʾÉl]], einen nach dem anderen. Dann wird das Wort weiter. Ein Lied sagt zum Lamm, es habe Menschen losgekauft „*aus jeder* fulēs *und Sprache und jedem Volk und* **gōy**“ (*Offenbarung* 5:9).
 
 ## Woher wir das wissen
 

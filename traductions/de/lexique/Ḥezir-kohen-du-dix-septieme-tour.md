@@ -13,13 +13,13 @@
 
 ## An siebzehnter Stelle
 
-Das Schwein ist ein Tier, das [[Yisraʾel|Yisřāʾél]] nicht isst (*Levitikus* 11:7). Wenn der Name von Ḥézīř daher kommt, überrascht er bei einem **kohén**, einem Mann des Altars. Sicher sein kann man nicht. Sicher ist sein Platz: die siebzehnte Dienstabteilung von vierundzwanzig (*1. Chronik* 24:15). Ein [[Ḥezir-chef-du-peuple-sous-Neḥemyah|anderer Ḥézīř]] unterschreibt zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] eine Verpflichtung, unter den Oberhäuptern des Volkes (*Nehemia* 10:21 (10:20)).
+Das Schwein ist ein Tier, das [[Yisraʾel|YisřāʾÉl]] nicht isst (*Levitikus* 11:7). Wenn der Name von Ḥézīř daher kommt, überrascht er bei einem **kohén**, einem Mann des Altars. Sicher sein kann man nicht. Sicher ist sein Platz: die siebzehnte Dienstabteilung von vierundzwanzig (*1. Chronik* 24:15). Ein [[Ḥezir-chef-du-peuple-sous-Neḥemyah|anderer Ḥézīř]] unterschreibt zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] eine Verpflichtung, unter den Oberhäuptern des Volkes (*Nehemia* 10:21 (10:20)).
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Ḥézīř, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Ḥézīř, Oberhaupt des Volkes unter NəḥèmYāh]]
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Eine weitere Person trägt ihn.
 — · חֵזִיר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2387 gehört ihnen allen.
+
+Nature : personne

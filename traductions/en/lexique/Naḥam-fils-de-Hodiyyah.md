@@ -19,7 +19,7 @@ To identify a woman, the text says that she is “*sister of Naḥam*” (*1 Chr
 
 ## See also
 
-Sister: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+Sister: [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 ## How we know this
 
@@ -29,3 +29,5 @@ Sister: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
 ## Source
 
 5163 · נַחַם
+
+Nature : personne

@@ -27,3 +27,5 @@ Winter is coming, and [[Shaʾul-de-Tarsos|Shāʾūl]] is in prison. He asks [[Ti
 G2591 · Κάρπος
 
 This name comes to us only from the Greek of the New Testament: Κάρπος.
+
+Nature : personne

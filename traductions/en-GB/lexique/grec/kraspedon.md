@@ -18,11 +18,11 @@ A Greek cloak is a piece of cloth that you drape around your body. Its edge, the
 
 The Septuagint, the ancient Greek translation, set *kraspedon* on two Hebrew words. The first is the *tsītsith*, the fringe. **YHWH** says to [[Mosheh|Moshèh]]: “*wə-ʿāsū lāhèm tsītsith ʿal kanfé vigdéhèm*”, “*let them make themselves a* tsītsith *on the corners of their garments*” (*Numbers* 15:38), with a thread of *təkhélèth*, violet-blue, so that when they see it they will remember all the *mitswoth* of **YHWH** (15:39).
 
-The second is the (*kānāf* / כָּנָף), the corner of the garment, which is also ==the wing== of a bird. In [[Zekharyah-le-naviʾ|Zəkhařyāh]], ten men from all the languages of the **gōyim** will take hold “*bi-khnaf ʾīsh Yəhūdī*”, of the *kānāf* of a man of [[Yehudah|Yəhūdāh]], saying: “*we will go with you, for we have heard that* **ʾĔlohīm** *is with you*” (*Zechariah* 8:23).
+The second is the (*kānāf* / כָּנָף), the corner of the garment, which is also ==the wing== of a bird. In [[Zekharyah-le-naviʾ|ZəkhařYāh]], ten men from all the languages of the **gōyim** will take hold “*bi-khnaf ʾīsh Yəhūdī*”, of the *kānāf* of a man of [[Yehudah|Yəhūdāh]], saying: “*we will go with you, for we have heard that* **ʾĔlohīm** *is with you*” (*Zechariah* 8:23).
 
 ### Taking hold of the edge
 
-The gesture is an old one. [[Shemuʾel|Shəmūʾél]] turns away to leave, [[Shaʾul-fils-de-Qish|Shāʾūl]] takes hold “*bi-khnaf məʿīlō*”, of the *kānāf* of his cloak, and it tears (*1 Samuel* 15:27). [[Dawid|Dāwid]], in the cave, secretly cuts off the *kānāf* of the cloak of [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 24:5 (24:4)). The torn edge says more than a rip: [[Shemuʾel|Shəmūʾél]] reads in it the kingship torn away from [[Shaʾul-fils-de-Qish|Shāʾūl]] “*ha-yōm*”, this very day (*1 Samuel* 15:28).
+The gesture is an old one. [[Shemuʾel|ShəmūʾÉl]] turns away to leave, [[Shaʾul-fils-de-Qish|Shāʾūl]] takes hold “*bi-khnaf məʿīlō*”, of the *kānāf* of his cloak, and it tears (*1 Samuel* 15:27). [[Dawid|Dāwid]], in the cave, secretly cuts off the *kānāf* of the cloak of [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 24:5 (24:4)). The torn edge says more than a rip: [[Shemuʾel|ShəmūʾÉl]] reads in it the kingship torn away from [[Shaʾul-fils-de-Qish|Shāʾūl]] “*ha-yōm*”, this very day (*1 Samuel* 15:28).
 
 ==The edge of the garment is bound to the one who wears it==, and the neighbours knew it too. In Mesopotamia, this fringe is called *sissiktu* in Akkadian. In a marriage contract, it is tied; in a divorce, it is cut. At Mari, the king is sent the fringe and a lock of hair of a woman who has spoken in the name of a god, so that the omens may be consulted about her.
 

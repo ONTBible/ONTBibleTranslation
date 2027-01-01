@@ -22,7 +22,7 @@ The country is laid waste, and the people flee toward [[Tsoʿar|Tsoʿař]]. “*
 
 ## The king who takes it back
 
-[[Meshaʿ-roi-de-Moʾav|Méshaʿ]], king of [[Moʾav|Mōʾāv]], had his victories carved on a stone, in the time of the kings of [[Yisraʾel|Yisřāʾél]]. At the end of the text, his god [[Kemosh|Kəmōsh]] tells him to go down and fight against a town with almost the same name. It is probably this one.
+[[Meshaʿ-roi-de-Moʾav|Méshaʿ]], king of [[Moʾav|Mōʾāv]], had his victories carved on a stone, in the time of the kings of [[Yisraʾel|YisřāʾÉl]]. At the end of the text, his god [[Kemosh|Kəmōsh]] tells him to go down and fight against a town with almost the same name. It is probably this one.
 
 We do not know where it was. People look for it in the south of [[Moʾav|Mōʾāv]], around Kerak.
 
@@ -40,3 +40,5 @@ A man who is sometimes said to come from here: [[Sanvallat]], “the [[Ḥoroni|
 ## Source
 
 2773 · חוֹרֹנַיִם
+
+Nature : lieu

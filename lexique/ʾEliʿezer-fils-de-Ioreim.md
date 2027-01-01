@@ -57,3 +57,5 @@ Dix autres personnes le portent.
 G1663 · Ἐλιέζερ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

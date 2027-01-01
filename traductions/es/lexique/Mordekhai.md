@@ -11,11 +11,11 @@
 
 (*Mořdŏkhay* / מָרְדֳּכַי) — el Mardoqueo de las traducciones españolas. El nombre no es hebreo: suele reconocerse en él a ==[[Merodakh|Marduk]], el dios de [[Bāvèl]]==. La forma *Marduka* era un nombre de hombre en aquel tiempo: una tablilla de la época de Darío I o de Jerjes nombra así a un funcionario persa. Algunos quisieron ver en él a este Mořdŏkhay; nada lo prueba.
 
-Un hijo del exilio llevaría, pues, el nombre del dios del imperio que deportó a su pueblo. No es un caso aislado: también [[Dāniyyéʾl]] recibe en [[Bavel|Bāvèl]] un nuevo nombre (*Daniel* 1:7) — «*según el nombre de mi dios*», dirá el rey (*Daniel* 4:5 (4:8)). ==El exilio llega hasta los nombres.==
+Un hijo del exilio llevaría, pues, el nombre del dios del imperio que deportó a su pueblo. No es un caso aislado: también [[DāniyyÉʾl]] recibe en [[Bavel|Bāvèl]] un nuevo nombre (*Daniel* 1:7) — «*según el nombre de mi dios*», dirá el rey (*Daniel* 4:5 (4:8)). ==El exilio llega hasta los nombres.==
 
 ## Lo que el texto hace con él
 
-«*Había en [[Shushan|Shūshan]], la ciudadela, un Yəhūdī; su nombre era Mořdŏkhay, hijo de [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], hijo de [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], hijo de [[Qish-ancêtre-de-Mordokhay|Qīsh]], un [[Binyamin|Yəmīnī]]*» (*Ester* 2:5) — es decir, un hombre de [[Binyamin|Binyāmin]]. El versículo siguiente prosigue: «*que había sido exiliado de* [[Yerushalayim|Yəřūshālayim]] *con [[Yehoyakhin|Yəkhonyāh]]*», en tiempos de [[Nevukhadnettsar|Nəvūkhadnètstsař]] (*Ester* 2:6). La frase hebrea puede vincular ese «que» con Mořdŏkhay o con su antepasado [[Qish-ancêtre-de-Mordokhay|Qīsh]]. La gramática permite las dos cosas. El cálculo se inclina por [[Qish-ancêtre-de-Mordokhay|Qīsh]]: el exilio de [[Yehoyakhin|Yəkhonyāh]] es de 597, y en el rey de *Ester* suele reconocerse a Jerjes, que reina a partir de 486.
+«*Había en [[Shushan|Shūshan]], la ciudadela, un Yəhūdī; su nombre era Mořdŏkhay, hijo de [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], hijo de [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], hijo de [[Qish-ancêtre-de-Mordokhay|Qīsh]], un [[Binyamin|Yəmīnī]]*» (*Ester* 2:5) — es decir, un hombre de [[Binyamin|Binyāmin]]. El versículo siguiente prosigue: «*que había sido exiliado de* [[Yerushalayim|Yəřūshālayim]] *con [[Yehoyakhin|YəkhonYāh]]*», en tiempos de [[Nevukhadnettsar|Nəvūkhadnètstsař]] (*Ester* 2:6). La frase hebrea puede vincular ese «que» con Mořdŏkhay o con su antepasado [[Qish-ancêtre-de-Mordokhay|Qīsh]]. La gramática permite las dos cosas. El cálculo se inclina por [[Qish-ancêtre-de-Mordokhay|Qīsh]]: el exilio de [[Yehoyakhin|YəkhonYāh]] es de 597, y en el rey de *Ester* suele reconocerse a Jerjes, que reina a partir de 486.
 
 Cría a [[ʾÈstéř]], la hija de su tío, que se había quedado sin padre ni madre, y la toma por hija.
 
@@ -69,3 +69,5 @@ Mořdŏkhay
 — · מָרְדֳּכַי
 
 Varias personas llevan este nombre; el número 4782 es el de todas ellas.
+
+Nature : personne

@@ -36,3 +36,5 @@ El que la construyó: [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]. Los do
 ## Source
 
 G494 · Ἀντιπατρίς
+
+Nature : lieu

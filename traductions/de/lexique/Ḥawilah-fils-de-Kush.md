@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · חֲוִילָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2341 gehört ihnen allen.
+
+Nature : personne

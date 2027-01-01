@@ -24,3 +24,5 @@ The sons of Ḥătītāʾ are gatekeepers. They return from [[Bavel|Bāvèl]] wh
 ## Source
 
 2410 · חֲטִיטָא
+
+Nature : personne

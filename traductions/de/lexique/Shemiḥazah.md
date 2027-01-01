@@ -20,7 +20,7 @@ Andere trennen oder verstehen ihn anders, und das Buch erklärt diesen Namen nic
 
 ## Was das Korpus daraus macht
 
-Er ist ==der Anführer der **ʿīřīn**==, die ihren Wachposten verlassen haben. Die Liste der Anführer setzt ihn an die Spitze (1. Henoch 6:7), und der Befehl an [[Mikhaʾel|Mīkhāʾél]] gilt ihm als erstem: Binde Shemiḥazah und seine Gefährten, die sich mit den Frauen verbunden haben (10:11).
+Er ist ==der Anführer der **ʿīřīn**==, die ihren Wachposten verlassen haben. Die Liste der Anführer setzt ihn an die Spitze (1. Henoch 6:7), und der Befehl an [[Mikhaʾel|MīkhāʾÉl]] gilt ihm als erstem: Binde Shemiḥazah und seine Gefährten, die sich mit den Frauen verbunden haben (10:11).
 
 In seinem Namen hört man *ḥāzāh*, und dieses Verb hat Gewicht. Es ist das Verb der Vision des **nāvīʾ**, des *ḥāzōn*, und das des **ḥozèh**.
 
@@ -51,3 +51,5 @@ Wer das Urteil über ihn spricht: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh
 Langue : araméen
 
 Der Name ist aramäisch. Man liest ihn auf den Fragmenten aus Qumran, ohne Vokale (4Q203). Er kommt in keinem Buch des hebräischen Textes vor: Er hat also keine Nummer.
+
+Nature : messager

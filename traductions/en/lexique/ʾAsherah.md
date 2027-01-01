@@ -24,7 +24,7 @@ The meaning of the name is ==debated==. It is often linked to a root *ʾ-sh-r*, 
 
 The scene that shows it best takes place at night. **YHWH** says to [[Gidʿōn]]: overturn the altar of the [[Baʿal]] that belongs to your father, ==cut down the ʾăshéřāh that is on it==, build an altar to **YHWH**, and offer the bull as an **ʿolāh** ==with the wood of the ʾăshéřāh that you will have cut down== (Judges 6:25-26). The object that was served ends up as firewood under the offering. In the morning, the town wants to kill [[Gidʿōn]], and his father answers: if he is an **ʾĕlohīm**, let him plead for himself (6:31).
 
-==But the goddess is there too.== Four hundred **nəvīʾīm** of *hā-ʾĂshéřāh* eat at the table of [[ʾĪzèvèl]] (1 Kings 18:19). [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] places the image of *hā-ʾĂshéřāh* in the house of **YHWH** (2 Kings 21:7). And [[Yoʾshiyyāhū]] takes it out of the Temple, burns it by the stream of the [[Qidron|Qidřōn]], ==grinds it to dust==, and tears down the houses where women wove for her (2 Kings 23:6-7).
+==But the goddess is there too.== Four hundred **nəvīʾīm** of *hā-ʾĂshéřāh* eat at the table of [[ʾĪzèvèl]] (1 Kings 18:19). [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] places the image of *hā-ʾĂshéřāh* in the house of **YHWH** (2 Kings 21:7). And [[YoʾshiYYāhū]] takes it out of the Temple, burns it by the stream of the [[Qidron|Qidřōn]], ==grinds it to dust==, and tears down the houses where women wove for her (2 Kings 23:6-7).
 
 The object had entered the very house of **YHWH**. The text does not hide it.
 
@@ -53,3 +53,5 @@ The one near whom it was set up: [[Baʿal]].
 842 · אֲשֵׁרָה
 
 The text also uses two plurals: *ʾăshéřīm*, the posts, and *ʾăshéřōth* (Judges 3:7).
+
+Nature : dieu

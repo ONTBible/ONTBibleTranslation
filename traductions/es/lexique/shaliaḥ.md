@@ -18,7 +18,7 @@ Los rabinos lo dijeron en una frase: «*el enviado de un hombre es como él mism
 
 ## Una palabra más joven que el gesto
 
-La Biblia hebrea nunca emplea este nombre. Tiene el verbo, 847 veces. Y una vez pasa muy cerca de él. El **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] le dice a la mujer del rey: «*me han enviado a ti, y es duro*» (1 Reyes 14:6). *Shālūaḥ*, «enviado»: casi la palabra.
+La Biblia hebrea nunca emplea este nombre. Tiene el verbo, 847 veces. Y una vez pasa muy cerca de él. El **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiYYāh]] le dice a la mujer del rey: «*me han enviado a ti, y es duro*» (1 Reyes 14:6). *Shālūaḥ*, «enviado»: casi la palabra.
 
 Para nombrar al enviado dice por lo común **malʾākh**. Esa palabra viene de otra raíz, que también quería decir ==enviar==. El hebreo no la conservó como verbo; se la encuentra en Ugarit y en árabe. Dos palabras, un mismo gesto.
 

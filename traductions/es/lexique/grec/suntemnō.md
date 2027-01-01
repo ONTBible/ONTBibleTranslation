@@ -11,7 +11,7 @@
 
 Cortar, y dejar corto: (*suntemnō* / συντέμνω) une *sun* y *temnō*, «cortar». Los griegos acortan así la proa de un barco, un honor, unos gastos. También cortan túnicas.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]] en griego: «*porque, llevando a término y* suntemnōn *una palabra,* **YHWH** *la cumplirá sobre la* **ʾèřèts**» (*Romanos* 9:28). Se duda entre «abreviar» y «zanjar». El hebreo de *Isaías* 10:23 habla de un final decidido, con el verbo *ḥārats*, «decidir». Cuando la Septuaginta, la traducción griega de la Biblia hebrea, emplea *suntemnō*, es sobre todo para traducir ese verbo.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|YəshaʿYāhū]] en griego: «*porque, llevando a término y* suntemnōn *una palabra,* **YHWH** *la cumplirá sobre la* **ʾèřèts**» (*Romanos* 9:28). Se duda entre «abreviar» y «zanjar». El hebreo de *Isaías* 10:23 habla de un final decidido, con el verbo *ḥārats*, «decidir». Cuando la Septuaginta, la traducción griega de la Biblia hebrea, emplea *suntemnō*, es sobre todo para traducir ese verbo.
 
 ## Cómo lo sabemos
 

@@ -17,7 +17,7 @@
 
 Bəkhōřath ist ein Vorfahr von [[Shaʾul-fils-de-Qish|Shāʾūl]]. Er ist der Sohn von [[ʾAfiaḥ|ʾĂfīaḥ]] und der Vater von [[Tseror|Tsəřōř]] (*1. Samuel* 9:1). Mehr steht nicht über ihn geschrieben.
 
-Sein Name spricht vom Erstgeborenen. Doch als man [[Shaʾul-fils-de-Qish|Shāʾūl]] eine große Zukunft ankündigt, wundert er sich: Er ist aus [[Binyamin|Binyāmin]], einem der kleinsten Stämme von [[Yisraʾel|Yisřāʾél]], und seine Familie ist die geringste von allen (*1. Samuel* 9:21).
+Sein Name spricht vom Erstgeborenen. Doch als man [[Shaʾul-fils-de-Qish|Shāʾūl]] eine große Zukunft ankündigt, wundert er sich: Er ist aus [[Binyamin|Binyāmin]], einem der kleinsten Stämme von [[Yisraʾel|YisřāʾÉl]], und seine Familie ist die geringste von allen (*1. Samuel* 9:21).
 
 ## Siehe auch
 
@@ -33,3 +33,5 @@ Der Sohn: [[Tseror|Tsəřōř]].
 ## Source
 
 1064 · בְּכוֹרַת
+
+Nature : personne

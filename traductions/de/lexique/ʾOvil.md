@@ -11,9 +11,9 @@
 
 (*ʾŌvīl* / אוֹבִיל). Der Name bedeutet vielleicht „Kameltreiber“.
 
-## Ein Yishməʿéʾlī und seine Kamele
+## Ein YishməʿÉʾlī und seine Kamele
 
-Für seine Kamele wählt [[Dawid|Dāwid]] einen Mann, der sie kennt. ʾŌvīl ist ein [[Yishmaʿeʾl|Yishməʿéʾlī]], ein Nachkomme von [[Yishmaʿeʾl|Yishmāʿéʾl]] (*1. Chronik* 27:30). Dieses Volk der Wüste treibt seit Langem Handel mit Kamelen. Eine seiner Karawanen sehen die Brüder von [[Yosef-fils-de-Yaʿaqov|Yōséf]], beladen mit duftenden Harzen, auf dem Weg nach [[Mitsrayim|Mitsřayim]] (*Genesis* 37:25). Wenn sein Name wirklich „Kameltreiber“ bedeutet, war es vielleicht auch der Name seines Berufs.
+Für seine Kamele wählt [[Dawid|Dāwid]] einen Mann, der sie kennt. ʾŌvīl ist ein [[Yishmaʿeʾl|YishməʿÉʾlī]], ein Nachkomme von [[Yishmaʿeʾl|YishmāʿÉʾl]] (*1. Chronik* 27:30). Dieses Volk der Wüste treibt seit Langem Handel mit Kamelen. Eine seiner Karawanen sehen die Brüder von [[Yosef-fils-de-Yaʿaqov|Yōséf]], beladen mit duftenden Harzen, auf dem Weg nach [[Mitsrayim|Mitsřayim]] (*Genesis* 37:25). Wenn sein Name wirklich „Kameltreiber“ bedeutet, war es vielleicht auch der Name seines Berufs.
 
 ## Woher wir das wissen
 
@@ -23,3 +23,5 @@ Für seine Kamele wählt [[Dawid|Dāwid]] einen Mann, der sie kennt. ʾŌvīl is
 ## Source
 
 179 · אוֹבִיל
+
+Nature : personne

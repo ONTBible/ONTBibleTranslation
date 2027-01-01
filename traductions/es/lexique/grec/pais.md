@@ -18,11 +18,11 @@ El contexto decide, o no decide. [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdē
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, el servidor gana de lejos. *Pais* traduce (*ʿèvèd* / עֶבֶד | *pais* / παῖς), «servidor, esclavo», en 166 de los 193 usos comparados.
 
-Ese hebreo pasa a los cantos de *Lucas*: **ʾĔlohīm** «*ha socorrido a* [[Yisraʾel|Yisřāʾél]], *su* paidos» (*Lucas* 1:54), y ha levantado un cuerno de liberación «*en la casa de* [[Dawid|Dāwid]], *su* paidos» (*Lucas* 1:69).
+Ese hebreo pasa a los cantos de *Lucas*: **ʾĔlohīm** «*ha socorrido a* [[Yisraʾel|YisřāʾÉl]], *su* paidos» (*Lucas* 1:54), y ha levantado un cuerno de liberación «*en la casa de* [[Dawid|Dāwid]], *su* paidos» (*Lucas* 1:69).
 
 ### «Mi siervo»
 
-*Mateo* aplica a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] una palabra de [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Este es mi* pais, *a quien elegí*» (*Mateo* 12:18). El hebreo de *Isaías* 42:1 dice *ʿavdī* (עַבְדִּי), «mi siervo».
+*Mateo* aplica a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] una palabra de [[Yeshaʿyahu|YəshaʿYāhū]]: «*Este es mi* pais, *a quien elegí*» (*Mateo* 12:18). El hebreo de *Isaías* 42:1 dice *ʿavdī* (עַבְדִּי), «mi siervo».
 
 [[Kefaʾ|Kéfāʾ]] dice del mismo modo que el **ʾĔlohīm** de los padres «*ha dado* **kāvōd** *a su* paida [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]» (*Hechos de los Apóstoles* 3:13). Se ha traducido «su hijo» o «su siervo». El griego permite las dos cosas; el hebreo que está detrás hace oír al siervo.
 

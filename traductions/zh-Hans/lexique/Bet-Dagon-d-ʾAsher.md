@@ -36,3 +36,5 @@
 — · בֵּית דָּגֹן
 
 编号 1016 也用来指 [[Bet-Dagon-de-Yehudah|Yəhūdāh 的城 Béth Dāgōn]]。
+
+Nature : lieu

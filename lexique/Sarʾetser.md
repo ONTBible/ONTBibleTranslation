@@ -36,3 +36,5 @@ Ses frères : [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]] et [[ʾEsar-
 — · שַׂרְאֶצֶר
 
 Plusieurs personnes portent ce nom ; le numéro 8272 est le leur à toutes.
+
+Nature : personne

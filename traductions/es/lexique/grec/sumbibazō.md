@@ -15,7 +15,7 @@ Primero el cuerpo. Crece, «*ajustado y* sumbibazomenon *por toda articulación*
 
 Después el pensamiento. ==Se ponen los hechos uno tras otro, y aparece una conclusión.== [[Shaʾul-de-Tarsos|Shāʾūl]] ha visto de noche a un hombre de [[Makedonia]] que lo llama; él y sus compañeros parten, «sumbibazontes *que* **ʾĔlohīm** *nos había llamado*» (*Hechos de los Apóstoles* 16:10). En [[Dammeseq|Dammèsèq]], confunde a sus adversarios «sumbibazōn», es decir, demostrando que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] es el Ungido (*Hechos de los Apóstoles* 9:22).
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, el verbo significa «instruir». Ese es el sentido que conserva [[Shaʾul-de-Tarsos|Shāʾūl]] cuando cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «¿*Quién ha conocido el pensamiento de* **YHWH**, *para que lo* sumbibasei?» (*1 Corintios* 2:16).
+En la Septuaginta, la traducción griega de la Biblia hebrea, el verbo significa «instruir». Ese es el sentido que conserva [[Shaʾul-de-Tarsos|Shāʾūl]] cuando cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «¿*Quién ha conocido el pensamiento de* **YHWH**, *para que lo* sumbibasei?» (*1 Corintios* 2:16).
 
 ## Cómo lo sabemos
 

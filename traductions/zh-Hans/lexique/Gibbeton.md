@@ -18,7 +18,7 @@
 
 Gibbəthōn（吉卜伯梭¯恩）先分给了 [[Dan|Dān]]（达¯恩）支派（*约书亚记* 19:44），后来给了 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）的子孙（*约书亚记* 21:23）。但是再往后，占着它的是 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆）。
 
-[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫） [[Nadav-fils-de-Yarovʿam|Nādāv]]（纳¯达¯弗）带着全军来围城。[[Baʿshaʾ|Baʿshāʾ]]（巴鄂沙¯′）就在城墙前面杀了他，接替他作王（*列王纪上* 15:27-28）。
+[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫） [[Nadav-fils-de-Yarovʿam|Nādāv]]（纳¯达¯弗）带着全军来围城。[[Baʿshaʾ|Baʿshāʾ]]（巴鄂沙¯′）就在城墙前面杀了他，接替他作王（*列王纪上* 15:27-28）。
 
 二十四年过去了。军队又一次在 Gibbəthōn（吉卜伯梭¯恩）城外扎营。一个消息传到营里：[[Zimri-melekh-pendant-sept-jours|Zimřī]]（济姆哩¯）在 [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（提尔察¯°）杀了 **mèlèkh**（麦列赫）。==就在当天，在帐篷中间，士兵们立自己的统领 [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（俄姆哩¯）作 **mèlèkh**（麦列赫）。== 他撤了围，向 [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（提尔察¯°）进军（*列王纪上* 16:15-17）。
 
@@ -37,3 +37,5 @@ Gibbəthōn（吉卜伯梭¯恩）先分给了 [[Dan|Dān]]（达¯恩）支派�
 ## Source
 
 1405 · גִּבְּתוֹן
+
+Nature : lieu

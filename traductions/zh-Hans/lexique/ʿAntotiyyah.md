@@ -16,13 +16,13 @@
 
 ## Binyāmin（比恩雅¯米恩）一座城的名字？
 
-[[ʿAnatot|ʿĂnāthōth]]（亚˘纳¯梭¯思）就在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）旁边，在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的土地上。**nāvīʾ**（纳¯维¯′） [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）会从那里出来，奉差遣传达上帝的话（*耶利米书* 1:1）。ʿAnthothiyyāh（亚恩梭锡伊雅¯°）属于同一个支派：他是 [[Shashaq|Shāshāq]]（沙¯沙¯刻）的第九个儿子（*历代志上* 8:24）。他的名字里也许留着那座城的名字。文本没有说他的家族在那里住过，它说他们住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。
+[[ʿAnatot|ʿĂnāthōth]]（亚˘纳¯梭¯思）就在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）旁边，在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的土地上。**nāvīʾ**（纳¯维¯′） [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）会从那里出来，奉差遣传达上帝的话（*耶利米书* 1:1）。ʿAnthothiyyāh（亚恩梭锡伊雅¯°）属于同一个支派：他是 [[Shashaq|Shāshāq]]（沙¯沙¯刻）的第九个儿子（*历代志上* 8:24）。他的名字里也许留着那座城的名字。文本没有说他的家族在那里住过，它说他们住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。
 
 ## 另见
 
 家人：父亲 [[Shashaq|Shāshāq]]（沙¯沙¯刻）。
 
-兄弟：[[Yishpan|Yishpān]]（易什帕¯恩）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（蔼苇尔）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（艾˘利¯埃勒）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（亚弗多¯恩）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（济赫哩¯）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（海¯纳¯恩）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（海˘纳恩雅¯°）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（蔼拉¯姆）、[[Yifdeyah|Yifdəyāh]]（易夫得雅¯°）和 [[Penuʾel-fils-de-Shashaq|Pənūʾél]]（珀努¯埃勒）。
+兄弟：[[Yishpan|Yishpān]]（易什帕¯恩）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（蔼苇尔）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（艾˘利¯埃勒）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（亚弗多¯恩）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（济赫哩¯）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（海¯纳¯恩）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（海˘纳恩雅¯°）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（蔼拉¯姆）、[[Yifdeyah|YifdəYāh]]（易夫得雅¯°）和 [[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（珀努¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -33,3 +33,5 @@
 ## Source
 
 6070 · עַנְתֹתִיָּה
+
+Nature : personne

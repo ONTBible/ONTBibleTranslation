@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, Sohn von Yəhōḥānān
+# YishmāʿÉʾl, Sohn von Yəhōḥānān
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) bedeutet „**ʾÉl** hört“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל) bedeutet „**ʾÉl** hört“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Die Verpflichtung vor der Tat
 
-Yishmāʿéʾl, Sohn von [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]], ist Offizier: Er hat hundert Soldaten unter seinem Befehl. Er ist der zweite der fünf, die der **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] „*mit sich in die **bəřīth***“ eintreten lässt, in die Verpflichtung (*2. Chronik* 23:1).
+YishmāʿÉʾl, Sohn von [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]], ist Offizier: Er hat hundert Soldaten unter seinem Befehl. Er ist der zweite der fünf, die der **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] „*mit sich in die **bəřīth***“ eintreten lässt, in die Verpflichtung (*2. Chronik* 23:1).
 
-Die Sache ist gefährlich. [[ʿAtalyah|ʿĂthalyāhū]] herrscht, und sie wollen ein verstecktes Kind an ihre Stelle setzen, [[Yoʾash|Yōʾāsh]]. [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] teilt die Wachen in drei Gruppen: eine an den Türen des Tempels, eine am Haus des **mèlèkh**, eine an einem anderen Tor (*2. Chronik* 23:4-5).
+Die Sache ist gefährlich. [[ʿAtalyah|ʿĂthalYāhū]] herrscht, und sie wollen ein verstecktes Kind an ihre Stelle setzen, [[Yoʾash|Yōʾāsh]]. [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] teilt die Wachen in drei Gruppen: eine an den Türen des Tempels, eine am Haus des **mèlèkh**, eine an einem anderen Tor (*2. Chronik* 23:4-5).
 
 ## Siehe auch
 
@@ -26,11 +26,11 @@ Das Haus: [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]], der Vater.
 
 Fünf weitere Personen tragen ihn.
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl, Sohn von ʾAvřāhām]]
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl, Sohn von ʾĀtsél]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, Sohn von Nəthanyāh]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl, kohén aus der Familie von Pashḥūř]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl, Vater von Zəvadyāhū]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl, Sohn von ʾAvřāhām]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl, Sohn von ʾĀtsél]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, Sohn von NəthanYāh]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl, kohén aus der Familie von Pashḥūř]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl, Vater von ZəvadYāhū]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Fünf weitere Personen tragen ihn.
 — · יִשְׁמָעֵאל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3458 gehört ihnen allen.
+
+Nature : personne

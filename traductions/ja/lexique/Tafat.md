@@ -33,3 +33,5 @@ Tāfath（ターファㇲ゚）は、[[Dor|Doʾř]]（ドʾㇽ）の地方を治
 ## Source
 
 2955 · טָפַת
+
+Nature : personne

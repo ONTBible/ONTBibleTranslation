@@ -17,7 +17,7 @@ Abre el libro de *Řūth*, y sale de él en el tercer versículo.
 
 «*En los días en que los **shofətīm** juzgaban, hubo hambre en el país.*» Un **ʾīsh** sale de [[Beit-Leḥem|Béth Lèḥèm]] — ==la casa del pan== — porque ya no hay pan, y va a residir en los campos de [[Mōʾāv]] con su **ʾishshāh** [[Naʿomi|Noʿŏmī]] y sus dos hijos. Allí muere. El texto no dice ni cómo, ni por qué.
 
-El tiempo en que vive es el que *Jueces* 21:25 resume como última palabra: ==no había **mèlèkh** en [[Yisřāʾél]]==. Un hombre cuyo **shém** dice «mi **ʾÉl** es **mèlèkh**» vive en ese tiempo. El texto no relaciona las dos cosas. Los sabios de Israel, en cambio, se detuvieron en este nombre. En *Ruth Rabbah* (2:5), le cambian una vocal: ya no *ʾélī*, «mi **ʾÉl**», sino *ʾélay*, «a mí». «*Es a mí a quien vendrá la realeza*», decía ese hombre. Y el libro termina, en efecto, con un **mèlèkh**: su última palabra es [[Dāwid]] (*Rut* 4:22).
+El tiempo en que vive es el que *Jueces* 21:25 resume como última palabra: ==no había **mèlèkh** en [[YisřāʾÉl]]==. Un hombre cuyo **shém** dice «mi **ʾÉl** es **mèlèkh**» vive en ese tiempo. El texto no relaciona las dos cosas. Los sabios de Israel, en cambio, se detuvieron en este nombre. En *Ruth Rabbah* (2:5), le cambian una vocal: ya no *ʾélī*, «mi **ʾÉl**», sino *ʾélay*, «a mí». «*Es a mí a quien vendrá la realeza*», decía ese hombre. Y el libro termina, en efecto, con un **mèlèkh**: su última palabra es [[Dāwid]] (*Rut* 4:22).
 
 ### Lo que queda de él
 
@@ -40,3 +40,5 @@ Lo que lleva su **shém**: **ʾÉl**, **mèlèkh**.
 ## Source
 
 458 · אֱלִימֶלֶךְ
+
+Nature : personne

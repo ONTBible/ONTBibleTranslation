@@ -1,4 +1,4 @@
-# Yəḥīʾél, padre de Shəkhanyāh
+# YəḥīʾÉl, padre de ShəkhanYāh
 
 ## Pronunciación
 
@@ -10,32 +10,32 @@
 
 ## El **Shém**
 
-(*Yəḥīʾél* / יְחִיאֵל) significa «que **ʾÉl** viva». **ʾÉl** es un nombre de Dios.
+(*YəḥīʾÉl* / יְחִיאֵל) significa «que **ʾÉl** viva». **ʾÉl** es un nombre de Dios.
 
 ## Su nombre, dos veces en el asunto
 
-Su hijo [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] se levanta ante [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] y propone despedir a las mujeres extranjeras (*Esdras* 10:2). Es de la familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]].
+Su hijo [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh]] se levanta ante [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] y propone despedir a las mujeres extranjeras (*Esdras* 10:2). Es de la familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]].
 
-Un poco más adelante viene la lista de los hombres que se casaron con una extranjera. En esa misma familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] se lee: [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél]] (*Esdras* 10:26). ==Puede que sea su padre.== [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] habría hablado entonces contra un matrimonio de su propia casa. El texto no lo dice.
+Un poco más adelante viene la lista de los hombres que se casaron con una extranjera. En esa misma familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] se lee: [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|YəḥīʾÉl]] (*Esdras* 10:26). ==Puede que sea su padre.== [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh]] habría hablado entonces contra un matrimonio de su propia casa. El texto no lo dice.
 
 ## Ver también
 
-Su hijo: [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]].
+Su hijo: [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh]].
 
 ## El mismo nombre
 
 Otras diez personas lo llevan.
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél, jefe del Templo bajo Yoʾshiyyāhū]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél, descendiente de Hémān]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél, hijo de Yəhōshāfāt]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél, hijo de Ḥakhmōnī]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél, arpista bajo Dāwid]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél, kohén de la familia de Ḥāřim]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél, el guardián del tesoro]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél, marido de una extranjera, entre los de ʿÉlām]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél, padre de ʿOvadyāh]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél, supervisor bajo Ḥizqiyyāhū]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|YəḥīʾÉl, jefe del Templo bajo YoʾshiYYāhū]]
+- [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl, descendiente de Hémān]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl, hijo de Yəhōshāfāt]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl, hijo de Ḥakhmōnī]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl, arpista bajo Dāwid]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl, kohén de la familia de Ḥāřim]]
+- [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl, el guardián del tesoro]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|YəḥīʾÉl, marido de una extranjera, entre los de ʿÉlām]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl, padre de ʿOvadYāh]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -48,3 +48,5 @@ Otras diez personas lo llevan.
 — · יְחִיאֵל
 
 Varias personas llevan este nombre; el número 3171 es el de todas ellas.
+
+Nature : personne

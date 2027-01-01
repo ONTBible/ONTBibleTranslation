@@ -34,9 +34,9 @@ El día previsto para matarlos, los [[Ioudaioi|Yəhūdīm]] pelean, y son ellos 
 
 ## Otros dos hombres
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] está allí al servicio del rey. Allí es donde su hermano [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]] le dice que la muralla de [[Yerushalayim|Yəřūshālayim]] tiene brechas y que sus puertas están quemadas (*Nehemías* 1:1-3).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] está allí al servicio del rey. Allí es donde su hermano [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]] le dice que la muralla de [[Yerushalayim|Yəřūshālayim]] tiene brechas y que sus puertas están quemadas (*Nehemías* 1:1-3).
 
-[[Daniyyeʾl|Dāniyyéʾl]] se ve allí en visión, a orillas del [[ʾUlay|ʾŪlāy]], ante un carnero de dos cuernos (*Daniel* 8:2-3).
+[[Daniyyeʾl|DāniyyÉʾl]] se ve allí en visión, a orillas del [[ʾUlay|ʾŪlāy]], ante un carnero de dos cuernos (*Daniel* 8:2-3).
 
 ## Lo que la tierra ha devuelto
 
@@ -44,7 +44,7 @@ El rey Darío construyó allí un gran palacio. Unos arqueólogos franceses enco
 
 ## Ver también
 
-Los que viven allí: [[ʾEster|ʾÈstéř]], [[Mordekhai|Mořdŏkhay]], [[Haman|Hāmān]], [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. El país: [[ʿElam|ʿÉlām]], [[Paras|Pāřas]].
+Los que viven allí: [[ʾEster|ʾÈstéř]], [[Mordekhai|Mořdŏkhay]], [[Haman|Hāmān]], [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. El país: [[ʿElam|ʿÉlām]], [[Paras|Pāřas]].
 
 ## Cómo lo sabemos
 
@@ -56,3 +56,5 @@ Los que viven allí: [[ʾEster|ʾÈstéř]], [[Mordekhai|Mořdŏkhay]], [[Haman|
 ## Source
 
 7800 · שׁוּשַׁן
+
+Nature : lieu

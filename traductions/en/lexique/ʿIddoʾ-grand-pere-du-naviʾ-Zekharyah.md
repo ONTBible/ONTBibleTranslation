@@ -1,4 +1,4 @@
-# ʿIddōʾ, grandfather of the nāvīʾ Zəkhařyāh
+# ʿIddōʾ, grandfather of the nāvīʾ ZəkhařYāh
 
 ## Pronunciation
 
@@ -14,21 +14,21 @@
 
 ## Father or grandfather
 
-We know ʿIddōʾ only through someone else: [[Zekharyah-le-naviʾ|Zəkhařyāh]], the **nāvīʾ**, the one who carries the word of **YHWH** to the people back from [[Bavel|Bāvèl]].
+We know ʿIddōʾ only through someone else: [[Zekharyah-le-naviʾ|ZəkhařYāh]], the **nāvīʾ**, the one who carries the word of **YHWH** to the people back from [[Bavel|Bāvèl]].
 
-The book of *Zechariah* gives three generations: [[Zekharyah-le-naviʾ|Zəkhařyāh]], son of [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]], son of ʿIddōʾ (*Zechariah* 1:1). So ʿIddōʾ is the grandfather. The book of *Ezra* goes faster and says only “[[Zekharyah-le-naviʾ|Zəkhařyāh]]*, son of ʿIddōʾ*” (*Ezra* 5:1). In the Bible, “son” can mean grandson or descendant.
+The book of *Zechariah* gives three generations: [[Zekharyah-le-naviʾ|ZəkhařYāh]], son of [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh]], son of ʿIddōʾ (*Zechariah* 1:1). So ʿIddōʾ is the grandfather. The book of *Ezra* goes faster and says only “[[Zekharyah-le-naviʾ|ZəkhařYāh]]*, son of ʿIddōʾ*” (*Ezra* 5:1). In the Bible, “son” can mean grandson or descendant.
 
 ## Which of the two is a nāvīʾ?
 
-In Hebrew, the verse ends like this: “*son of ʿIddō, the **nāvīʾ***” (*Zechariah* 1:1). The title comes right after the grandfather's name. It can refer to [[Zekharyah-le-naviʾ|Zəkhařyāh]], or to ʿIddōʾ himself. The sentence allows both.
+In Hebrew, the verse ends like this: “*son of ʿIddō, the **nāvīʾ***” (*Zechariah* 1:1). The title comes right after the grandfather's name. It can refer to [[Zekharyah-le-naviʾ|ZəkhařYāh]], or to ʿIddōʾ himself. The sentence allows both.
 
 ## Perhaps a kohén
 
-Among the leaders of the **kohănīm** who came back from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]], there is an [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] (*Nehemiah* 12:4). And later, the leader of that family is called [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh]] (*Nehemiah* 12:16). They are the same two names, in the years of the return. Are they the same men? The text does not say.
+Among the leaders of the **kohănīm** who came back from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]], there is an [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] (*Nehemiah* 12:4). And later, the leader of that family is called [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh]] (*Nehemiah* 12:16). They are the same two names, in the years of the return. Are they the same men? The text does not say.
 
 ## See also
 
-Son: [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]].
+Son: [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh]].
 
 ## The same name
 
@@ -49,3 +49,5 @@ Two other people bear it.
 — · עִדּוֹא
 
 Several people bear this name; the number 5714 belongs to all of them.
+
+Nature : personne

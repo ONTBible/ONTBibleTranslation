@@ -35,3 +35,5 @@ Adramuttion 是 [[Musia]]（穆西娅）的一个港口，在一个海湾的最�
 ## Source
 
 G98 · Ἀδραμυττηνός
+
+Nature : lieu

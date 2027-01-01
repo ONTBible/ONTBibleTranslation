@@ -31,3 +31,5 @@ Talmōn est donc d'abord le nom d'une famille. Le portier de [[Yerushalayim|Yə�
 ## Source
 
 2929 · טַלְמוֹן
+
+Nature : personne

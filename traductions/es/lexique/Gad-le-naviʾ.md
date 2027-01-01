@@ -30,9 +30,9 @@ Gād vuelve ese mismo día: [[Dawid|Dāwid]] debe subir allí y construir un alt
 
 ## Lo que dejó
 
-*1 Crónicas* 29:29 dice dónde leer la historia de [[Dawid|Dāwid]]. El versículo cita las palabras de [[Shemuʾel|Shəmūʾél]], las de [[Natan-le-naviʾ|Nāthān]] y las de «Gād, el *ḥozèh*». Ya no tenemos ningún libro que lleve su nombre.
+*1 Crónicas* 29:29 dice dónde leer la historia de [[Dawid|Dāwid]]. El versículo cita las palabras de [[Shemuʾel|ShəmūʾÉl]], las de [[Natan-le-naviʾ|Nāthān]] y las de «Gād, el *ḥozèh*». Ya no tenemos ningún libro que lleve su nombre.
 
-Otra huella queda en la música. Cuando el **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]] vuelve a poner en su sitio a los [[Lewi|Ləwiyyim]], con sus címbalos, sus arpas y sus liras, sigue una orden antigua. Esa orden venía de [[Dawid|Dāwid]], de Gād y de [[Natan-le-naviʾ|Nāthān]] (*2 Crónicas* 29:25).
+Otra huella queda en la música. Cuando el **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]] vuelve a poner en su sitio a los [[Lewi|Ləwiyyim]], con sus címbalos, sus arpas y sus liras, sigue una orden antigua. Esa orden venía de [[Dawid|Dāwid]], de Gād y de [[Natan-le-naviʾ|Nāthān]] (*2 Crónicas* 29:25).
 
 ## El mismo nombre
 
@@ -51,3 +51,5 @@ Otra persona lo lleva.
 — · גָּד
 
 Varias personas llevan este nombre; el número 1410 es el de todas ellas.
+
+Nature : personne

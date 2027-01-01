@@ -57,3 +57,5 @@ Deux autres personnes le portent.
 ## Source
 
 8659 · תַּרְשִׁישׁ
+
+Nature : personne · lieu

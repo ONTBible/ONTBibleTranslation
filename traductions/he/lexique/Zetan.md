@@ -29,3 +29,5 @@
 ## Source
 
 2133 · זֵיתָן
+
+Nature : personne

@@ -21,7 +21,7 @@ Another list, a few verses higher up, goes down in the other direction. There Zi
 
 House: [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], the father.
 
-Perhaps his brothers: [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|Ḥăzīʾél]] and [[Haran-fils-de-Shimʿi|Hāřān]].
+Perhaps his brothers: [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|ḤăzīʾÉl]] and [[Haran-fils-de-Shimʿi|Hāřān]].
 
 Son: [[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]].
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · זִמָּה
 
 Several people bear this name; the number 2155 belongs to all of them.
+
+Nature : personne

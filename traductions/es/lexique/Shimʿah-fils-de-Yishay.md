@@ -15,7 +15,7 @@
 
 ## El tercer hijo
 
-[[Shemuʾel|Shəmūʾél]] ha venido a [[Beit-Leḥem|Béth Lèḥèm]] a buscar un futuro **mèlèkh** entre los hijos de [[Yishai|Yishay]]. Pasan ante él uno tras otro. El tercero se adelanta. «*Tampoco a este lo ha elegido **YHWH***» (*1 Samuel* 16:9). La elección caerá sobre el último, [[Dawid|Dāwid]].
+[[Shemuʾel|ShəmūʾÉl]] ha venido a [[Beit-Leḥem|Béth Lèḥèm]] a buscar un futuro **mèlèkh** entre los hijos de [[Yishai|Yishay]]. Pasan ante él uno tras otro. El tercero se adelanta. «*Tampoco a este lo ha elegido **YHWH***» (*1 Samuel* 16:9). La elección caerá sobre el último, [[Dawid|Dāwid]].
 
 Poco después, sus dos hermanos mayores y él van a la guerra con [[Shaʾul-fils-de-Qish|Shāʾūl]], contra los [[Pelishtim|Pəlishtīm]] (*1 Samuel* 17:13). A ellos les lleva [[Dawid|Dāwid]] pan, el día en que se enfrenta a [[Golyat|Golyāth]].
 
@@ -31,7 +31,7 @@ De él mismo ya no se vuelve a hablar, pero a sus hijos se los encuentra junto a
 
 Su casa: [[Yishai|Yishay]], su padre.
 
-Sus hermanos y hermanas: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] y [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
+Sus hermanos y hermanas: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] y [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
 
 Su hijo: [[Yonadav|Yōnādāv]].
 
@@ -44,3 +44,5 @@ Su hijo: [[Yonadav|Yōnādāv]].
 ## Source
 
 8093 · שִׁמְעָה
+
+Nature : personne

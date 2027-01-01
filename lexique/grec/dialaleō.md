@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un muet vient de retrouver la parole : [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] parle de nouveau. Et voilà que toute une région parle à son tour. « *Dans toute la région montagneuse de* [[Yehudah|Yəhūdāh]], dielaleito *toutes ces choses* » (*Luc* 1:65) : on se les racontait, on en discutait partout.
+Un muet vient de retrouver la parole : [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] parle de nouveau. Et voilà que toute une région parle à son tour. « *Dans toute la région montagneuse de* [[Yehudah|Yəhūdāh]], dielaleito *toutes ces choses* » (*Luc* 1:65) : on se les racontait, on en discutait partout.
 
 Le verbe (*dialaleō* / διαλαλέω) est fait de *laleō*, parler, et de *dia*, qui fait ici passer la parole de l'un à l'autre. ==C'est parler d'une chose à plusieurs.==
 

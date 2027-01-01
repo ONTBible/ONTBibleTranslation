@@ -33,3 +33,5 @@ La roca vuelve en *Isaías*. **YHWH** golpeará a [[ʾAssur|ʾAshshūř]] como g
 ## Source
 
 6159 · עֹרֵב
+
+Nature : personne

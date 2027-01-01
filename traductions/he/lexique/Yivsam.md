@@ -30,3 +30,5 @@
 ## Source
 
 3005 · יִבְשָׂם
+
+Nature : personne

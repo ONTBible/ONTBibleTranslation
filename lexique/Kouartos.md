@@ -28,3 +28,5 @@ Frère de qui ? Entre eux, ceux qui s'attachent à [[Yeshuaʿ-de-Natsrat|Yéshū
 G2890 · Κούαρτος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Κούαρτος.
+
+Nature : personne

@@ -21,7 +21,7 @@ Each group makes its own gods again in its new town (*2 Kings* 17:29). Those fro
 
 ## A name shouted in front of the wall
 
-Later, the army of [[ʾAssur|ʾAshshūř]] threatens [[Yerushalayim|Yəřūshālayim]]. Its envoy shouts in front of the wall: did the gods of the other cities save them? “*Where are the **ʾĕlohīm** of [[Sefarwayim|Səfařwayim]], of Hénaʿ and of ʿIwwāh?*” (*2 Kings* 18:34). A letter to [[Ḥizqiyyahu|Ḥizqiyyāhū]] repeats the threat, and this time it asks where their kings are (*2 Kings* 19:13; *Isaiah* 37:13).
+Later, the army of [[ʾAssur|ʾAshshūř]] threatens [[Yerushalayim|Yəřūshālayim]]. Its envoy shouts in front of the wall: did the gods of the other cities save them? “*Where are the **ʾĕlohīm** of [[Sefarwayim|Səfařwayim]], of Hénaʿ and of ʿIwwāh?*” (*2 Kings* 18:34). A letter to [[Ḥizqiyyahu|ḤizqiYYāhū]] repeats the threat, and this time it asks where their kings are (*2 Kings* 19:13; *Isaiah* 37:13).
 
 ==The name of the city is now good only for frightening people.==
 
@@ -42,3 +42,5 @@ Another people with a similar name: the [[ʿAwwim|ʿAwwīm]] of the seacoast. Th
 ## Source
 
 5755 · עַוָּא
+
+Nature : lieu

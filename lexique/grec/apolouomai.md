@@ -10,7 +10,7 @@
 
 Ôter de ses épaules le sel de la mer : les Grecs disent (*apolouomai* / ἀπολούομαι). C'est se laver en faisant ==partir== quelque chose, le sel ou le sang. *Louō* veut dire laver, *apo* dit que la saleté s'en va.
 
-Le Nouveau Testament l'emploie deux fois, et ce qui s'en va n'est pas de la boue. À [[Shaʾul-de-Tarsos|Shāʾūl]], [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] dit : « *lève-toi, fais-toi immerger et* apolousai *tes manquements* » (*Actes* 22:16).
+Le Nouveau Testament l'emploie deux fois, et ce qui s'en va n'est pas de la boue. À [[Shaʾul-de-Tarsos|Shāʾūl]], [[Ḥananyah-de-Dammaseq|ḤănanYāh]] dit : « *lève-toi, fais-toi immerger et* apolousai *tes manquements* » (*Actes* 22:16).
 
 Ailleurs, [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle aux Corinthiens ce que certains d'entre eux ont été : voleurs, ivrognes, rapaces. « *Mais vous vous* apelousasthe, *mais vous avez été mis à part, mais vous avez été déclarés* **tsaddīqīm** » (*1 Corinthiens* 6:11). La forme du verbe dit que l'on agit sur soi. On traduit parfois « vous avez été lavés », comme les deux verbes qui suivent ; le grec permet aussi « vous vous êtes lavés ».
 

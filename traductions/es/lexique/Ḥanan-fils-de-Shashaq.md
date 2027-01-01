@@ -13,13 +13,13 @@
 
 ## Dos nombres que se siguen
 
-Ḥānān es el sexto de los once hijos de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:23). El nombre siguiente es el de su hermano [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]. Es casi el mismo: solo se ha añadido *Yāh*, la forma corta de **YHWH**. El segundo dice quién se inclina; el primero lo deja adivinar. El capítulo termina con [[Ḥanan-fils-d-ʾAtsel|otro Ḥānān]], descendiente del rey [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Crónicas* 8:38).
+Ḥānān es el sexto de los once hijos de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:23). El nombre siguiente es el de su hermano [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]. Es casi el mismo: solo se ha añadido *Yāh*, la forma corta de **YHWH**. El segundo dice quién se inclina; el primero lo deja adivinar. El capítulo termina con [[Ḥanan-fils-d-ʾAtsel|otro Ḥānān]], descendiente del rey [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Crónicas* 8:38).
 
 ## Ver también
 
 Su casa: [[Shashaq|Shāshāq]], su padre.
 
-Sus hermanos: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] y [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Sus hermanos: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|YifdəYāh]] y [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## El mismo nombre
 
@@ -27,10 +27,10 @@ Otras nueve personas lo llevan.
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān, antepasado de servidores del templo]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān, suegro de Qayyāfāʾ]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, jefe nombrado después de Pəlatyāh]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, jefe nombrado después de PəlatYāh]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, hijo o hija de Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, hijo de ʾĀtsél]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, hijo de Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, hijo de YigdalYāhū]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān, hijo de Zakkūř]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān, que explica la tōřāh]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān, que firma antes que ʿĀnān]]
@@ -46,3 +46,5 @@ Otras nueve personas lo llevan.
 — · חָנָן
 
 Varias personas llevan este nombre; el número 2605 es el de todas ellas.
+
+Nature : personne

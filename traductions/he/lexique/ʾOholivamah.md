@@ -46,3 +46,5 @@
 ## Source
 
 173 · אׇהֳלִיבָמָה
+
+Nature : personne

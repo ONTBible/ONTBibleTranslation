@@ -33,3 +33,5 @@
 ## Source
 
 G960 · Βέροια
+
+Nature : lieu

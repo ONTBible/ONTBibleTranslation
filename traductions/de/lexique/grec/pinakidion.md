@@ -10,7 +10,7 @@
 
 Es ist eine Tafel zum Schreiben, und zwar eine kleine: (*pinakidion* / πινακίδιον) ist eine Verkleinerungsform aus der Familie von *pinax*, das Brett.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] kann nicht mehr sprechen. Sein Sohn ist gerade geboren, und die Leute ringsum wollen ihm den Namen des Vaters geben. Die Mutter weigert sich. Da fragt man den Vater mit Zeichen. „*Er verlangte einen* pinakidion *und schrieb darauf: ‚*[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *ist sein Name.‘ Und alle staunten*“ (*Lukas* 1:63).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] kann nicht mehr sprechen. Sein Sohn ist gerade geboren, und die Leute ringsum wollen ihm den Namen des Vaters geben. Die Mutter weigert sich. Da fragt man den Vater mit Zeichen. „*Er verlangte einen* pinakidion *und schrieb darauf: ‚*[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *ist sein Name.‘ Und alle staunten*“ (*Lukas* 1:63).
 
 Der geschriebene Satz steht in der Gegenwart. Seinen **shém** ==hat das Kind schon==.
 

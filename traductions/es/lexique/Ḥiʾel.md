@@ -1,4 +1,4 @@
-# Ḥīʾél
+# ḤīʾÉl
 
 ## Pronunciación
 
@@ -9,13 +9,13 @@
 
 ## El **Shém**
 
-(*Ḥīʾél* / חִיאֵל). El nombre significa «**ʾÉl** vive». **ʾÉl** es un nombre de Dios.
+(*ḤīʾÉl* / חִיאֵל). El nombre significa «**ʾÉl** vive». **ʾÉl** es un nombre de Dios.
 
 ## El que reconstruye Yəřīḥoh
 
-Ḥīʾél es de [[Bet-ʾEl|Béth ʾÉl]]. En tiempos de [[ʾAḥʾav|ʾAḥʾāv]], reconstruye [[Yeriḥo|Yəřīḥoh]]. Siglos antes, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] había tomado y quemado esa ciudad. Entonces había advertido a quien la reconstruyera: «*Al precio de su primogénito pondrá sus cimientos, al precio del más joven levantará sus puertas*» (*Josué* 6:26).
+ḤīʾÉl es de [[Bet-ʾEl|Béth ʾÉl]]. En tiempos de [[ʾAḥʾav|ʾAḥʾāv]], reconstruye [[Yeriḥo|Yəřīḥoh]]. Siglos antes, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] había tomado y quemado esa ciudad. Entonces había advertido a quien la reconstruyera: «*Al precio de su primogénito pondrá sus cimientos, al precio del más joven levantará sus puertas*» (*Josué* 6:26).
 
-Es lo que ocurre. Ḥīʾél pierde a [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]] al principio de las obras, y a [[Seguv-fils-de-Ḥiʾel|Səgūv]] al final (*1 Reyes* 16:34). El texto no dice si conocía la palabra de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
+Es lo que ocurre. ḤīʾÉl pierde a [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]] al principio de las obras, y a [[Seguv-fils-de-Ḥiʾel|Səgūv]] al final (*1 Reyes* 16:34). El texto no dice si conocía la palabra de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
 
 ## Ver también
 
@@ -29,3 +29,5 @@ Sus hijos: [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]] y [[Seguv-fils-de-Ḥiʾel
 ## Source
 
 2419 · חִיאֵל
+
+Nature : personne

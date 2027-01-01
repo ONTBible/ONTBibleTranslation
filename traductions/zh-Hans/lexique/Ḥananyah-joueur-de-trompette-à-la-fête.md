@@ -1,4 +1,4 @@
-# Ḥănanyāh（海˘纳恩雅¯°），庆典上的吹号人
+# ḤănanYāh（海˘纳恩雅¯°），庆典上的吹号人
 
 ## 读音
 
@@ -10,33 +10,33 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Ḥănanyāh* / חֲנַנְיָה）（海˘纳恩雅¯°）的意思是“**YHWH** 施了恩惠”。
+（*ḤănanYāh* / חֲנַנְיָה）（海˘纳恩雅¯°）的意思是“**YHWH** 施了恩惠”。
 
 ## 第七支号
 
-在上帝的家里，有七个 **kohănīm**（科哈˘尼¯姆）拿着号，Ḥănanyāh（海˘纳恩雅¯°）是最后一个（*尼希米记* 12:41）。人们歌唱，献上大祭，人人欢喜。女人和孩子也一起过节，“[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）*的欢乐，远处都听得见*”（*尼希米记* 12:43）。
+在上帝的家里，有七个 **kohănīm**（科哈˘尼¯姆）拿着号，ḤănanYāh（海˘纳恩雅¯°）是最后一个（*尼希米记* 12:41）。人们歌唱，献上大祭，人人欢喜。女人和孩子也一起过节，“[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）*的欢乐，远处都听得见*”（*尼希米记* 12:43）。
 
-在大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）的时代，有一个 [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh]]（海˘纳恩雅¯°）带领一个 **kohănīm**（科哈˘尼¯姆）的家族（*尼希米记* 12:12）。那可能是一位年长些的亲戚，也可能就是同一个人。
+在大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）的时代，有一个 [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh]]（海˘纳恩雅¯°）带领一个 **kohănīm**（科哈˘尼¯姆）的家族（*尼希米记* 12:12）。那可能是一位年长些的亲戚，也可能就是同一个人。
 
 ## 同名的人
 
 另有十五个人也叫这个名字。
 
-- [[Ḥananyah-de-Dammaseq|Dammèsèq（达姆麦赛刻）的 Ḥănanyāh（海˘纳恩雅¯°）]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Bévay（贝瓦伊）家族的 Ḥănanyāh（海˘纳恩雅¯°）]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Yiřməyāh（易尔默雅¯°）家族的 Ḥănanyāh（海˘纳恩雅¯°）]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh（海˘纳恩雅¯°），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh（海˘纳恩雅¯°），Dāniyyéʾl（达¯尼伊叶′勒）的同伴]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh（海˘纳恩雅¯°），Hémān（亥玛¯恩）的儿子]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh（海˘纳恩雅¯°），Shèlèmyāh（榭列姆雅¯°）的儿子]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh（海˘纳恩雅¯°），Shāshāq（沙¯沙¯刻）的儿子]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh（海˘纳恩雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的儿子]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh（海˘纳恩雅¯°），ʿAzzūř（亚兹祖¯尔）的儿子]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh（海˘纳恩雅¯°），Yiřʾiyyāyh（易尔以伊雅¯伊°）的祖父]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh（海˘纳恩雅¯°），kohén gādōl（科亥恩·加¯多¯勒）]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh（海˘纳恩雅¯°），做香料的人]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh（海˘纳恩雅¯°），堡垒的 sař（萨尔）]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh（海˘纳恩雅¯°），Shappīřāʾ（沙普皮¯喇¯′）的 ʾīsh（以¯什）]]
+- [[Ḥananyah-de-Dammaseq|Dammèsèq（达姆麦赛刻）的 ḤănanYāh（海˘纳恩雅¯°）]]
+- [[Ḥananyah-de-la-famille-de-Bevay|Bévay（贝瓦伊）家族的 ḤănanYāh（海˘纳恩雅¯°）]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|YiřməYāh（易尔默雅¯°）家族的 ḤănanYāh（海˘纳恩雅¯°）]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh（海˘纳恩雅¯°），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh（海˘纳恩雅¯°），DāniyyÉʾl（达¯尼伊叶′勒）的同伴]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh（海˘纳恩雅¯°），Hémān（亥玛¯恩）的儿子]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh（海˘纳恩雅¯°），ShèlèmYāh（榭列姆雅¯°）的儿子]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh（海˘纳恩雅¯°），Shāshāq（沙¯沙¯刻）的儿子]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh（海˘纳恩雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的儿子]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh（海˘纳恩雅¯°），ʿAzzūř（亚兹祖¯尔）的儿子]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh（海˘纳恩雅¯°），Yiřʾiyyāyh（易尔以伊雅¯伊°）的祖父]]
+- [[Ḥananyah-le-kohen-gadol|ḤănanYāh（海˘纳恩雅¯°），kohén gādōl（科亥恩·加¯多¯勒）]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh（海˘纳恩雅¯°），做香料的人]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh（海˘纳恩雅¯°），堡垒的 sař（萨尔）]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh（海˘纳恩雅¯°），Shappīřāʾ（沙普皮¯喇¯′）的 ʾīsh（以¯什）]]
 
 ## 我们从哪里知道
 
@@ -49,3 +49,5 @@
 — · חֲנַנְיָה
 
 叫这个名字的不止一个人；编号 2608 是他们共用的。
+
+Nature : personne

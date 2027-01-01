@@ -36,7 +36,7 @@ Der Sohn: [[Genuvat|Gənuvath]].
 Zwei weitere Personen tragen ihn.
 
 - [[Hadad-fils-de-Bedad|Hădad, Sohn von Bədad]]
-- [[Hadad-mari-de-Mehetavʾel|Hădad, Mann von Məhétavʾél]]
+- [[Hadad-mari-de-Mehetavʾel|Hădad, Mann von MəhétavʾÉl]]
 
 ## Woher wir das wissen
 
@@ -50,3 +50,5 @@ Zwei weitere Personen tragen ihn.
 — · הֲדַד
 
 Mehrere Personen tragen diesen Namen; die Nummer 1908 gehört ihnen allen.
+
+Nature : personne

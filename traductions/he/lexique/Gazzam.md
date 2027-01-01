@@ -24,3 +24,5 @@
 ## Source
 
 1502 · גַּזָּם
+
+Nature : personne

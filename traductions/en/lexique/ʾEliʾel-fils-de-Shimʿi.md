@@ -1,4 +1,4 @@
-# ʾĔlīʾél, son of Shimʿī
+# ʾĔlīʾÉl, son of Shimʿī
 
 ## Pronunciation
 
@@ -8,31 +8,31 @@
 
 ## The **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל). The name means “my God is **ʾÉl**”. **ʾÉl** is a name of God.
+(*ʾĔlīʾÉl* / אֱלִיאֵל). The name means “my God is **ʾÉl**”. **ʾÉl** is a name of God.
 
 ## The sixth son
 
-ʾĔlīʾél ends a verse of three names, after [[ʾEliʿenay|ʾĔlīʿénay]] and [[Tsilletay-fils-de-Shimʿi|Tsilləthay]] (*1 Chronicles* 8:20). His father, [[Shimʿi-pere-de-Yaqim|Shimʿī]], is named only in the next verse.
+ʾĔlīʾÉl ends a verse of three names, after [[ʾEliʿenay|ʾĔlīʿénay]] and [[Tsilletay-fils-de-Shimʿi|Tsilləthay]] (*1 Chronicles* 8:20). His father, [[Shimʿi-pere-de-Yaqim|Shimʿī]], is named only in the next verse.
 
-Two verses further on, [[ʾEliʾel-fils-de-Shashaq|another ʾĔlīʾél]] comes among the sons of [[Shashaq|Shāshāq]]. The book of Chronicles likes this name: eight men bear it, and all of them are in this book. Three of them are fighters who came to join [[Dawid|Dāwid]].
+Two verses further on, [[ʾEliʾel-fils-de-Shashaq|another ʾĔlīʾÉl]] comes among the sons of [[Shashaq|Shāshāq]]. The book of Chronicles likes this name: eight men bear it, and all of them are in this book. Three of them are fighters who came to join [[Dawid|Dāwid]].
 
 ## See also
 
 House: [[Shimʿi-pere-de-Yaqim|Shimʿī]], the father.
 
-Brothers: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]], [[Beraʾyah|Bəřāʾyāh]] and [[Shimrat|Shimřāth]].
+Brothers: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]], [[Beraʾyah|BəřāʾYāh]] and [[Shimrat|Shimřāth]].
 
 ## The same name
 
 Seven other people bear it.
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél of the tribe of Mənashshèh]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél, leader of the sons of Ḥèvřōn]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, son of Shāshāq]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél, gibbōř named with ʿŌvéd]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél, the Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél, seventh of the leaders of Gād]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél, overseer under Ḥizqiyyāhū]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾÉl of the tribe of Mənashshèh]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl, leader of the sons of Ḥèvřōn]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, son of Shāshāq]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl, gibbōř named with ʿŌvéd]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl, the Maḥăwīm]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl, seventh of the leaders of Gād]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -46,3 +46,5 @@ Seven other people bear it.
 — · אֱלִיאֵל
 
 Several people bear this name; the number 447 belongs to all of them.
+
+Nature : personne

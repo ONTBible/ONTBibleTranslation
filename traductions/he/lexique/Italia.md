@@ -39,3 +39,5 @@
 ## Source
 
 G2482 · Ἰταλία
+
+Nature : lieu

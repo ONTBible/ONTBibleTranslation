@@ -38,3 +38,5 @@ The island from which they drift: [[Kauda]]. The sea where they are carried alon
 ## Source
 
 G4950 · Σύρτις
+
+Nature : lieu

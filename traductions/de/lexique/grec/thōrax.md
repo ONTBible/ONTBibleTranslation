@@ -11,7 +11,7 @@
 
 Ein Panzer aus Bronze, ein Wams aus Leinen, ein Schuppenpanzer: Was den Oberkörper des Kämpfers schützt, ist der (*thōrax* / θώραξ). Danach ging der Name auf das über, was er bedeckt, die Brust. „Thorax“, wie Ärzte heute den Brustkorb nennen, hat nur diese zweite Bedeutung behalten.
 
-Der Brief an die Epheser sagt, wie man sich ausrüstet, um standzuhalten: „*nachdem ihr den* thōraka *der* **tsədāqāh** *angezogen habt*“ (*Epheser* 6:14). Das Bild kommt von [[Yeshaʿyahu|Yəshaʿyāhū]], und dort ist es **YHWH**, der sich ausrüstet: „*Er zog die* **tsədāqāh** *an wie einen Panzer*“ (*Jesaja* 59:17). Im Hebräischen steht dort (*shiřyān* / שִׁרְיָן | *thōrax* / θώραξ).
+Der Brief an die Epheser sagt, wie man sich ausrüstet, um standzuhalten: „*nachdem ihr den* thōraka *der* **tsədāqāh** *angezogen habt*“ (*Epheser* 6:14). Das Bild kommt von [[Yeshaʿyahu|YəshaʿYāhū]], und dort ist es **YHWH**, der sich ausrüstet: „*Er zog die* **tsədāqāh** *an wie einen Panzer*“ (*Jesaja* 59:17). Im Hebräischen steht dort (*shiřyān* / שִׁרְיָן | *thōrax* / θώραξ).
 
 Für die Thessalonicher schneidert [[Shaʾul-de-Tarsos|Shāʾūl]] das Stück anders: „*einen* thōraka *aus Vertrauen und Liebe*“ (*1. Thessalonicher* 5:8).
 

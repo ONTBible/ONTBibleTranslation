@@ -28,3 +28,5 @@ Der König fragt sie, was das Gesetz sagt (*Ester* 1:15). Man würde die Antwort
 ## Source
 
 3771 · כַּרְשְׁנָא
+
+Nature : personne

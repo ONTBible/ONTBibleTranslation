@@ -15,17 +15,17 @@
 
 ## Ein Name, der schwer zu tragen ist
 
-Dasselbe Verb kehrt in einer Geschichte des Buches *Josua* wieder. Ein Mann, [[ʿAkhan|ʿĀkhān]], hat Beute unter seinem Zelt versteckt. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] wirft ihm vor, ganz [[Yisraʾel|Yisřāʾél]] getrübt zu haben, und der Ort, an dem er stirbt, heißt das Tal von [[ʿEmeq-ʿAkhor|ʿĀkhōř]], „die Trübung“ (*Josua* 7:25-26).
+Dasselbe Verb kehrt in einer Geschichte des Buches *Josua* wieder. Ein Mann, [[ʿAkhan|ʿĀkhān]], hat Beute unter seinem Zelt versteckt. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] wirft ihm vor, ganz [[Yisraʾel|YisřāʾÉl]] getrübt zu haben, und der Ort, an dem er stirbt, heißt das Tal von [[ʿEmeq-ʿAkhor|ʿĀkhōř]], „die Trübung“ (*Josua* 7:25-26).
 
 Nichts erklärt, warum man ʿOkhřān so genannt hatte. Seine Eltern dachten vielleicht an ein Unglück jener Zeit oder an etwas ganz anderes.
 
 ## Vater des Oberhaupts von ʾĀshéř
 
-Er gehört zum Stamm [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Sein Sohn [[Pagʿiʾel|Pagʿīʾél]] vertritt ihn bei [[Mosheh|Moshèh]] (*Numeri* 1:13). Immer zusammen mit diesem Sohn wird ʿOkhřān genannt, fünfmal im Ganzen, und nie um seiner selbst willen.
+Er gehört zum Stamm [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Sein Sohn [[Pagʿiʾel|PagʿīʾÉl]] vertritt ihn bei [[Mosheh|Moshèh]] (*Numeri* 1:13). Immer zusammen mit diesem Sohn wird ʿOkhřān genannt, fünfmal im Ganzen, und nie um seiner selbst willen.
 
 ## Siehe auch
 
-Der Sohn: [[Pagʿiʾel|Pagʿīʾél]].
+Der Sohn: [[Pagʿiʾel|PagʿīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Der Sohn: [[Pagʿiʾel|Pagʿīʾél]].
 ## Source
 
 5918 · עׇכְרָן
+
+Nature : personne

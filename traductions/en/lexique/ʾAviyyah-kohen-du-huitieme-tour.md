@@ -1,4 +1,4 @@
-# ʾĂviyyāh, kohén of the eighth division
+# ʾĂviYYāh, kohén of the eighth division
 
 ## Pronunciation
 
@@ -11,32 +11,32 @@
 
 ## The **Shém**
 
-(*ʾĂviyyāh* / אֲבִיָּה) means “Yāh is my father”. Yāh is a short form of **YHWH**.
+(*ʾĂviYYāh* / אֲבִיָּה) means “Yāh is my father”. Yāh is a short form of **YHWH**.
 
 ## A thousand years later
 
-In the time of [[Dawid|Dāwid]], the lot gives ʾĂviyyāh the eighth division of the **kohănīm**, which serve in turn (*1 Chronicles* 24:10). He looks like no more than one name among twenty-four.
+In the time of [[Dawid|Dāwid]], the lot gives ʾĂviYYāh the eighth division of the **kohănīm**, which serve in turn (*1 Chronicles* 24:10). He looks like no more than one name among twenty-four.
 
-About a thousand years later, in the time of Herod, the divisions still exist. *Luke* 1:5 introduces a **kohén** named [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] in this way: he is “*of the division of ʾĂviyyāh*”. He will be the father of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who plunges people into the [[Yarden|Yařdén]]. It is during the service of his group that he enters the house of **YHWH** to burn the incense (*Luke* 1:8-9).
+About a thousand years later, in the time of Herod, the divisions still exist. *Luke* 1:5 introduces a **kohén** named [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] in this way: he is “*of the division of ʾĂviYYāh*”. He will be the father of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who plunges people into the [[Yarden|Yařdén]]. It is during the service of his group that he enters the house of **YHWH** to burn the incense (*Luke* 1:8-9).
 
 ## In Greek
 
 *ah-bee-AH* — the stress is on *AH*.
 
-*Luke* 1:5 writes (*Abia* / Ἀβιά) for (*ʾĂviyyāh* / אֲבִיָּה). The *v* becomes a *b*, and the silent *h* at the end disappears.
+*Luke* 1:5 writes (*Abia* / Ἀβιά) for (*ʾĂviYYāh* / אֲבִיָּה). The *v* becomes a *b*, and the silent *h* at the end disappears.
 
-The same verse names [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]. The two names end in *-yāh* in Hebrew, but not in the same way in Greek: *Zakharias* was given an *s*, *Abia* was given nothing.
+The same verse names [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]. The two names end in *-yāh* in Hebrew, but not in the same way in Greek: *Zakharias* was given an *s*, *Abia* was given nothing.
 
 ## The same name
 
 Six other people bear it.
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh, wife of Ḥètsřōn]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh, son of Bèkhèř]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh, son of Shəmūʾél]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh, son of Yāřovʿām]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh, son of Řəḥavʿām]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh, kohén returned from Bāvèl]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh, wife of Ḥètsřōn]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh, son of Bèkhèř]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh, son of ShəmūʾÉl]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh, son of Yāřovʿām]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh, son of Řəḥavʿām]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh, kohén returned from Bāvèl]]
 
 ## How we know this
 
@@ -52,3 +52,5 @@ Six other people bear it.
 G7 · Ἀβιά
 
 Several people bear this name; the number 29 belongs to all of them.
+
+Nature : personne

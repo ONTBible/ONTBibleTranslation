@@ -11,7 +11,7 @@
 
 Man faltet ein Gewand zusammen, bevor man es weglegt, man schlingt die Arme um jemanden: (*ptussō* / πτύσσω), falten. Bei einem Buch heißt es zumachen. Und weil das Buch hier eine Rolle ist, rollt man es zusammen.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist in [[Natsrat|Nātsəřath]], an einem *shabbāth*. Im Stehen hat er einige Zeilen von [[Yeshaʿyahu|Yəshaʿyāhū]] vorgelesen. „*Und* ptuxas *das Buch, gab er es dem Diener zurück und setzte sich*“ (*Lukas* 4:20). Alle Augen sind auf ihn gerichtet.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist in [[Natsrat|Nātsəřath]], an einem *shabbāth*. Im Stehen hat er einige Zeilen von [[Yeshaʿyahu|YəshaʿYāhū]] vorgelesen. „*Und* ptuxas *das Buch, gab er es dem Diener zurück und setzte sich*“ (*Lukas* 4:20). Alle Augen sind auf ihn gerichtet.
 
 ## Woher wir das wissen
 

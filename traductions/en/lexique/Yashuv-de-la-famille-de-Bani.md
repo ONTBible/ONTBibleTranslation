@@ -14,7 +14,7 @@
 
 ## An old name
 
-In [[Mosheh|Moshèh]]'s time, a clan of [[Yisraʾel|Yisřāʾél]] already bore the name of its ancestor [[Yashuv-fils-de-Yissakhar|Yāshūv]] (*Numbers* 26:24). This one lives much later, after the return from [[Bavel|Bāvèl]]. He is of the family of [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]], which counted 642 men at the first return (*Ezra* 2:10). He is the fourth of the six men of this family who married foreign women (*Ezra* 10:29).
+In [[Mosheh|Moshèh]]'s time, a clan of [[Yisraʾel|YisřāʾÉl]] already bore the name of its ancestor [[Yashuv-fils-de-Yissakhar|Yāshūv]] (*Numbers* 26:24). This one lives much later, after the return from [[Bavel|Bāvèl]]. He is of the family of [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]], which counted 642 men at the first return (*Ezra* 2:10). He is the fourth of the six men of this family who married foreign women (*Ezra* 10:29).
 
 ## The same name
 
@@ -34,3 +34,5 @@ One other person bears it.
 — · יָשׁוּב
 
 Several people bear this name; the number 3437 belongs to all of them.
+
+Nature : personne

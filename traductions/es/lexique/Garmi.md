@@ -12,7 +12,7 @@
 
 ## «El padre de Qəʿīlāh»
 
-La lista de la tribu de [[Yehudah|Yəhūdāh]] nombra a los hijos de la **ʾishshāh** de [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]], hermana de [[Naḥam-fils-de-Hodiyyah|Naḥam]]: «*el padre de [[Qeʿilah|Qəʿīlāh]], el Gařmī, y [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]], el [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]*» (*1 Crónicas* 4:19).
+La lista de la tribu de [[Yehudah|Yəhūdāh]] nombra a los hijos de la **ʾishshāh** de [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]], hermana de [[Naḥam-fils-de-Hodiyyah|Naḥam]]: «*el padre de [[Qeʿilah|Qəʿīlāh]], el Gařmī, y [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]], el [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]*» (*1 Crónicas* 4:19).
 
 [[Qeʿilah|Qəʿīlāh]] es una ciudad. En estas listas, «padre» de una ciudad significa el que la fundó, o aquel de quien descienden sus habitantes.
 
@@ -20,7 +20,7 @@ La frase también se puede cortar de otra manera: «*hermana de [[Naḥam-fils-d
 
 ## Ver también
 
-Su madre: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]], o la **ʾishshāh** de [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+Su madre: [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]], o la **ʾishshāh** de [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 El hermano de su madre: [[Naḥam-fils-de-Hodiyyah|Naḥam]].
 
@@ -34,3 +34,5 @@ El hermano de su madre: [[Naḥam-fils-de-Hodiyyah|Naḥam]].
 ## Source
 
 1636 · גַּרְמִי
+
+Nature : peuple

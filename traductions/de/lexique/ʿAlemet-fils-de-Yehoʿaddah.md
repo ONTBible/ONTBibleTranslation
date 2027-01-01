@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · עָלֶמֶת
 
 Mehrere Personen tragen diesen Namen; die Nummer 5964 gehört ihnen allen.
+
+Nature : personne

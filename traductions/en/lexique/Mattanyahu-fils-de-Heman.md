@@ -1,4 +1,4 @@
-# Mattanyāhū, son of Hémān
+# MattanYāhū, son of Hémān
 
 ## Pronunciation
 
@@ -11,23 +11,23 @@
 
 ## The **Shém**
 
-(*Mattanyāhū* / מַתַּנְיָהוּ) means “gift of Yāhū”. *Yāhū* is a short form of **YHWH**.
+(*MattanYāhū* / מַתַּנְיָהוּ) means “gift of Yāhū”. *Yāhū* is a short form of **YHWH**.
 
 ## Second son, ninth turn
 
-[[Heman-le-chanteur|Hémān]] has fourteen sons, and the text says that it is God who gave them to him (*1 Chronicles* 25:5). One of them is called, precisely, “gift”. He is the second, Mattanyāhū. His group of twelve singers has the ninth turn (*1 Chronicles* 25:16). Much later, another [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]], of the family of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], helps to put the house of **YHWH** back in order (*2 Chronicles* 29:13).
+[[Heman-le-chanteur|Hémān]] has fourteen sons, and the text says that it is God who gave them to him (*1 Chronicles* 25:5). One of them is called, precisely, “gift”. He is the second, MattanYāhū. His group of twelve singers has the ninth turn (*1 Chronicles* 25:16). Much later, another [[Mattanyahu-descendant-d-ʾAsaf|MattanYāhū]], of the family of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], helps to put the house of **YHWH** back in order (*2 Chronicles* 29:13).
 
 ## See also
 
 House: [[Heman-le-chanteur|Hémān]], the father.
 
-Brothers: [[Buqqiyyahu|Buqqiyyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] and [[Hotir|Hōthīř]], and others.
+Brothers: [[Buqqiyyahu|BuqqiYYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Shevuʾel-fils-de-Heman|ShəvūʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] and [[Hotir|Hōthīř]], and others.
 
 ## The same name
 
 One other person bears it.
 
-- [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū, descendant of ʾĀsāf]]
+- [[Mattanyahu-descendant-d-ʾAsaf|MattanYāhū, descendant of ʾĀsāf]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · מַתַּנְיָהוּ
 
 Several people bear this name; the number 4983 belongs to all of them.
+
+Nature : personne

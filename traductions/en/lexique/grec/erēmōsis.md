@@ -11,7 +11,7 @@
 
 Making a place deserted, laying it waste: the name of that act is (*erēmōsis* / ἐρήμωσις). “*When you see* [[Yerushalayim|Yəřūshālayim]] *surrounded by armies, then know that its* erēmōsis *is near*” (*Luke* 21:20).
 
-At the same point in the speech, *Matthew* 24:15 and *Mark* 13:14 have a darker expression, “*the abomination of the* erēmōseōs”. *Matthew* names [[Daniyyeʾl|Dāniyyéʾl]], and both accounts slip in: “*let the one who reads understand*”. They do not explain what it is.
+At the same point in the speech, *Matthew* 24:15 and *Mark* 13:14 have a darker expression, “*the abomination of the* erēmōseōs”. *Matthew* names [[Daniyyeʾl|DāniyyÉʾl]], and both accounts slip in: “*let the one who reads understand*”. They do not explain what it is.
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the six uses compared stand for (*shāmém* / שָׁמֵם | *erēmōsis* / ἐρήμωσις). This verb says two things: to be laid waste, and to be stunned. ==Hebrew has the same word for the ruin and for the one who looks at it.== In *Daniel* 11:31, the abomination is *məshōmém*, a form of this verb.
 

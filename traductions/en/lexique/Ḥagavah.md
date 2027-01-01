@@ -25,3 +25,5 @@ The sons of Ḥăgāvāh come back from [[Bavel|Bāvèl]] with the other temple 
 ## Source
 
 2286 · חֲגָבָה
+
+Nature : personne

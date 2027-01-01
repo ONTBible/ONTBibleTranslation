@@ -18,7 +18,7 @@ Die Hälfte der Stellen gehört zum Brief an die Hebräer. Er spricht vom Zelt i
 
 ### Zelte von Menschen
 
-[[ʾAvraham|ʾAvřāhām]] wohnt im versprochenen Land in *skēnais* (*Hebräer* 11:9). Auf dem Berg schlägt [[Kefaʾ|Kéfāʾ]] [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vor, „*drei* skēnas“ zu machen, „*eine für dich, eine für* [[Mosheh|Moshèh]], *eine für* [[ʾEliyyahu|ʾÉliyyāhū]]“ (*Markus* 9:5).
+[[ʾAvraham|ʾAvřāhām]] wohnt im versprochenen Land in *skēnais* (*Hebräer* 11:9). Auf dem Berg schlägt [[Kefaʾ|Kéfāʾ]] [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vor, „*drei* skēnas“ zu machen, „*eine für dich, eine für* [[Mosheh|Moshèh]], *eine für* [[ʾEliyyahu|ʾÉliYYāhū]]“ (*Markus* 9:5).
 
 ### Die letzte
 

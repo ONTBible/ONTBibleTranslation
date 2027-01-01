@@ -33,3 +33,5 @@
 ## Source
 
 6534 · פַּרְמַשְׁתָּא
+
+Nature : personne

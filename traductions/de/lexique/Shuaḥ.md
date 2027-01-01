@@ -23,7 +23,7 @@ Im Buch *Hiob* kommen drei Freunde und setzen sich zu [[ʾIyyov|ʾIyyōv]], der 
 
 Die Eltern: [[ʾAvraham|ʾAvřāhām]], der Vater, und [[Qeturah|Qətūřāh]], die Mutter.
 
-Die Brüder: [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Midyan|Midyān]] und [[Yishbaq|Yishbāq]].
+Die Brüder: [[Yishmaʿeʾl|YishmāʿÉʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Midyan|Midyān]] und [[Yishbaq|Yishbāq]].
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Die Brüder: [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran
 ## Source
 
 7744 · שׁוּחַ
+
+Nature : personne

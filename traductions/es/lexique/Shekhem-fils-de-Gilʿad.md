@@ -22,7 +22,7 @@ La frontera de esta tribu pasa justamente cerca de la ciudad de [[Shekhem|Shəkh
 
 Su casa: [[Gilʿad-fils-de-Makhir|Gilʿād]], su padre.
 
-Sus hermanos: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]], [[Shemidaʿ|Shəmīdāʿ]] y [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
+Sus hermanos: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]], [[Shemidaʿ|Shəmīdāʿ]] y [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
 
 ## El mismo nombre
 
@@ -43,3 +43,5 @@ Otras dos personas lo llevan.
 — · שֶׁכֶם
 
 Varias personas llevan este nombre; el número 7928 es el de todas ellas.
+
+Nature : personne

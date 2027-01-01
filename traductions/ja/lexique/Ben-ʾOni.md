@@ -48,3 +48,5 @@
 ## Source
 
 1126 · בֶּן־אוֹנִי
+
+Nature : personne

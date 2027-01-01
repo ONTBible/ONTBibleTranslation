@@ -27,3 +27,5 @@ Später streiten sich die Jünger in [[Korinthos]]: Jeder beruft sich auf einen 
 G2921 · Κρίσπος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κρίσπος.
+
+Nature : personne

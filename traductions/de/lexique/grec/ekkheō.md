@@ -20,7 +20,7 @@ Bei seinem letzten Mahl sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] über den Becher
 
 ### Die ausgegossene Řūaḥ
 
-Dasselbe Verb steht auch für ein Geschenk. [[Kefaʾ|Kéfāʾ]] zitiert [[Yoʾel|Yōʾél]]: „ekkheō *von meiner* **Řūaḥ** *auf allen* **bāsāř**“ (*Apostelgeschichte* 2:17). Im Hebräischen steht auch hier *shāfakh* (*Joel* 3:1 (2:28)).
+Dasselbe Verb steht auch für ein Geschenk. [[Kefaʾ|Kéfāʾ]] zitiert [[Yoʾel|YōʾÉl]]: „ekkheō *von meiner* **Řūaḥ** *auf allen* **bāsāř**“ (*Apostelgeschichte* 2:17). Im Hebräischen steht auch hier *shāfakh* (*Joel* 3:1 (2:28)).
 
 In der *Offenbarung* sind es sieben Schalen des Zorns, die man auf die Erde gießt (*Offenbarung* 16:1).
 

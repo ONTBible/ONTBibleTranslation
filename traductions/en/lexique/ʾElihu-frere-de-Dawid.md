@@ -24,7 +24,7 @@ Brother: [[Dawid|Dāwid]].
 
 One other person bears it.
 
-- [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū, son of Shəmaʿyāh]]
+- [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū, son of ShəmaʿYāh]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · אֱלִיהוּ
 
 Several people bear this name; the number 453 belongs to all of them.
+
+Nature : personne

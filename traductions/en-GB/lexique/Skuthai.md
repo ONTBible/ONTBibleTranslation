@@ -24,7 +24,7 @@ The Skuthai are horsemen who came from Central Asia. They lived in the plains no
 
 Herodotus, a Greek author, tells terrible things about them. This is how a foreigner saw them. Their tombs show another side: weapons, horse harnesses, and gold jewellery covered with animals.
 
-When the letter is written, their power is long gone. In the land of [[Yisraʾel|Yisřāʾél]], [[Bet-Sheʾan|Béth Shəʾān]] was called in Greek *Skuthopolis*, “the city of the Skuthai”. It has been suggested that one of their bands had settled there.
+When the letter is written, their power is long gone. In the land of [[Yisraʾel|YisřāʾÉl]], [[Bet-Sheʾan|Béth Shəʾān]] was called in Greek *Skuthopolis*, “the city of the Skuthai”. It has been suggested that one of their bands had settled there.
 
 ## See also
 
@@ -39,3 +39,5 @@ Those named with them: [[Hellenes|Hellēnes]] and [[Ioudaioi|Yəhūdīm]]. The H
 ## Source
 
 G4658 · Σκύθης
+
+Nature : peuple

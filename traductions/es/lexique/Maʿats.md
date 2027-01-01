@@ -13,7 +13,7 @@
 
 ## Tres generaciones de primogénitos
 
-Su abuelo [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] es un primogénito. Su padre [[Ram-fils-de-Yeraḥmeʾel|Řām]] también. A Maʿats se lo nombra a la cabeza de los hijos de [[Ram-fils-de-Yeraḥmeʾel|Řām]]: es probablemente, a su vez, el primogénito (*1 Crónicas* 2:27).
+Su abuelo [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] es un primogénito. Su padre [[Ram-fils-de-Yeraḥmeʾel|Řām]] también. A Maʿats se lo nombra a la cabeza de los hijos de [[Ram-fils-de-Yeraḥmeʾel|Řām]]: es probablemente, a su vez, el primogénito (*1 Crónicas* 2:27).
 
 De ordinario, el primogénito recibe la mayor parte de la herencia. Sin embargo, la lista no le conoce ningún hijo, y sigue con los hijos de un tío más joven, [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
@@ -32,3 +32,5 @@ Sus hermanos: [[Yamin-fils-de-Ram|Yāmīn]] y [[ʿEqer|ʿÉqèř]].
 ## Source
 
 4619 · מַעַץ
+
+Nature : personne

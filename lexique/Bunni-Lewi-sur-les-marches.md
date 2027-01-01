@@ -13,7 +13,7 @@
 
 ## Un jour de deuil
 
-C'est le vingt-quatrième jour du septième mois. Les gens arrivent à jeun, en toile de sac, avec de la terre sur eux : ce sont les signes du deuil (*Néhémie* 9:1). Bunnī est l'un des huit [[Lewi|Ləwiyyim]] qui montent sur les marches et crient vers **YHWH** devant tous. Il est le cinquième, entre [[Shevanyah-Lewi-sur-les-marches|Shəvanyāh]] et [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] (*Néhémie* 9:4).
+C'est le vingt-quatrième jour du septième mois. Les gens arrivent à jeun, en toile de sac, avec de la terre sur eux : ce sont les signes du deuil (*Néhémie* 9:1). Bunnī est l'un des huit [[Lewi|Ləwiyyim]] qui montent sur les marches et crient vers **YHWH** devant tous. Il est le cinquième, entre [[Shevanyah-Lewi-sur-les-marches|ShəvanYāh]] et [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]] (*Néhémie* 9:4).
 
 Avec les deux [[Bani-qui-explique-la-torah|Bānī]] du même verset, cela fait trois noms presque pareils sur huit.
 
@@ -21,8 +21,8 @@ Avec les deux [[Bani-qui-explique-la-torah|Bānī]] du même verset, cela fait t
 
 Deux autres personnes le portent.
 
-- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī, chef du peuple sous Nəḥèmyāh]]
-- [[Bunni-pere-de-Ḥashavyah|Būnnī, père de Ḥăshavyāh]]
+- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī, chef du peuple sous NəḥèmYāh]]
+- [[Bunni-pere-de-Ḥashavyah|Būnnī, père de ḤăshavYāh]]
 
 ## D'où nous le savons
 
@@ -36,3 +36,5 @@ Deux autres personnes le portent.
 — · בֻּנִּי
 
 Plusieurs personnes portent ce nom ; le numéro 1138 est le leur à toutes.
+
+Nature : personne

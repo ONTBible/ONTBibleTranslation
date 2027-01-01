@@ -14,7 +14,7 @@
 
 ## Vier Namen in einem Vers
 
-Der Vers besteht aus vier Namen: [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]] und Ḥèvèř (*1. Chronik* 8:17). Es sind Söhne von [[ʾElpaʿal|ʾÈlpaʿal]], aus dem Stamm [[Binyamin|Binyāmin]], eine Familie, die in [[Yerushalayim|Yəřūshālayim]] ansässig ist (*1. Chronik* 8:28).
+Der Vers besteht aus vier Namen: [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]] und Ḥèvèř (*1. Chronik* 8:17). Es sind Söhne von [[ʾElpaʿal|ʾÈlpaʿal]], aus dem Stamm [[Binyamin|Binyāmin]], eine Familie, die in [[Yerushalayim|Yəřūshālayim]] ansässig ist (*1. Chronik* 8:28).
 
 [[Ḥever-le-Qeni|Einen anderen Ḥèvèř]] kennt man besser. Im Zelt seiner **ʾishshāh**, [[Yaʿel|Yāʿél]], versteckte sich der feindliche Befehlshaber [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] (*Richter* 4:17).
 
@@ -22,7 +22,7 @@ Der Vers besteht aus vier Namen: [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Me
 
 Das Haus: [[ʾElpaʿal|ʾÈlpaʿal]], der Vater.
 
-Die Brüder: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] und [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Die Brüder: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] und [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## Derselbe Name
 
@@ -44,3 +44,5 @@ Drei weitere Personen tragen ihn.
 — · חֶבֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2268 gehört ihnen allen.
+
+Nature : personne

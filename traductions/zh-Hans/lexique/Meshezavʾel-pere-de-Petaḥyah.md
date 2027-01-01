@@ -1,4 +1,4 @@
-# Məshézavʾél（默谢扎弗埃勒），Pəthaḥyāh（珀撒合雅¯°）的父亲
+# MəshézavʾÉl（默谢扎弗埃勒），PəthaḥYāh（珀撒合雅¯°）的父亲
 
 ## 读音
 
@@ -11,22 +11,22 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Məshézavʾél* / מְשֵׁיזַבְאֵל）（默谢扎弗埃勒）的意思是“被 **ʾÉl**（埃勒）解救的”。**ʾÉl**（埃勒）是上帝的一个名称。
+（*MəshézavʾÉl* / מְשֵׁיזַבְאֵל）（默谢扎弗埃勒）的意思是“被 **ʾÉl**（埃勒）解救的”。**ʾÉl**（埃勒）是上帝的一个名称。
 
 ## 王身边那个人的父亲
 
-他的儿子 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（珀撒合雅¯°）在 [[Paras|Pāřas]]（帕¯喇斯）王身边，处理一切和民众有关的事（*尼希米记* 11:24）。这一家属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派，[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（择喇合）那一支。同一时期还有两个人叫这个名字。一个是[[Meshezavʾel-grand-pere-de-Meshullam|一个修城墙的人]]的祖父（*尼希米记* 3:4）。另一个[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|签了民众的誓约]]（*尼希米记* 10:22 (10:21)）。其中也许有的就是同一个人。
+他的儿子 [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]]（珀撒合雅¯°）在 [[Paras|Pāřas]]（帕¯喇斯）王身边，处理一切和民众有关的事（*尼希米记* 11:24）。这一家属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派，[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（择喇合）那一支。同一时期还有两个人叫这个名字。一个是[[Meshezavʾel-grand-pere-de-Meshullam|一个修城墙的人]]的祖父（*尼希米记* 3:4）。另一个[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|签了民众的誓约]]（*尼希米记* 10:22 (10:21)）。其中也许有的就是同一个人。
 
 ## 另见
 
-儿子：[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（珀撒合雅¯°）。
+儿子：[[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]]（珀撒合雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél（默谢扎弗埃勒），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
-- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél（默谢扎弗埃勒），Məshullām（默舒勒拉¯姆）的祖父]]
+- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl（默谢扎弗埃勒），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl（默谢扎弗埃勒），Məshullām（默舒勒拉¯姆）的祖父]]
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@
 — · מְשֵׁיזַבְאֵל
 
 叫这个名字的不止一个人；编号 4898 是他们共用的。
+
+Nature : personne

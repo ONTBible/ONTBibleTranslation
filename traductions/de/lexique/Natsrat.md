@@ -22,17 +22,17 @@
 
 Ein ==Dorf ohne Vergangenheit==. Kein Buch der hebräischen Bibel nennt es. Auch Josephus nicht, der doch in [[Gālīl]] den Befehl führte und dort zweihundertvierzig Städte und Dörfer zählt.
 
-Das Dorf liegt auf einer Höhe im unteren [[Gālīl]], über der Ebene von [[Yizreʿeʾl|Yizřəʿèʾl]], die sich südlich davon ausbreitet.
+Das Dorf liegt auf einer Höhe im unteren [[Gālīl]], über der Ebene von [[Yizreʿeʾl|YizřəʿÈʾl]], die sich südlich davon ausbreitet.
 
-Dorthin wird [[Gavřīʾél]] gesandt, „in eine Stadt in [[Gālīl]] namens Nātsəřath“ (*Lukas* 1:26). Von dort steigt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zum [[Yařdén]] hinab (*Markus* 1:9), und ihr Name bleibt mit seinem verbunden: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *von Nātsəřath*.
+Dorthin wird [[GavřīʾÉl]] gesandt, „in eine Stadt in [[Gālīl]] namens Nātsəřath“ (*Lukas* 1:26). Von dort steigt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zum [[Yařdén]] hinab (*Markus* 1:9), und ihr Name bleibt mit seinem verbunden: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *von Nātsəřath*.
 
 ### Das Dorf, das ihn zu gut kennt
 
-An einem Shabbat reicht man ihm im Versammlungshaus seines Dorfes die Rolle von [[Yeshaʿyahu|Yəshaʿyāhū]], und er liest *Jesaja* 61. Dann sagt er, dass sich das Geschriebene ==heute== erfüllt, vor ihnen.
+An einem Shabbat reicht man ihm im Versammlungshaus seines Dorfes die Rolle von [[Yeshaʿyahu|YəshaʿYāhū]], und er liest *Jesaja* 61. Dann sagt er, dass sich das Geschriebene ==heute== erfüllt, vor ihnen.
 
 Die Versammelten bewundern ihn, dann fällt ihnen ein, woher er kommt: ==„Ist das nicht der Sohn von [[Yosef-epoux-de-Miryam|Yōséf]]?“== Er antwortet, dass kein **nāvīʾ** in seiner Heimat angenommen wird. Da treiben sie ihn aus der Stadt hinaus, ==bis an den Rand der Höhe, auf der sie gebaut ist==, um ihn hinabzustürzen. Er geht mitten durch sie hindurch und zieht fort (*Lukas* 4:16-30).
 
-Die Verachtung kommt auch aus der Nachbarschaft. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]], aus [[Qanah-de-Galil|Qānāh]], in derselben Gegend (*Johannes* 21:2), sagt: „Aus Nātsəřath, kann von dort etwas Gutes kommen?“ (*Johannes* 1:46).
+Die Verachtung kommt auch aus der Nachbarschaft. [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]], aus [[Qanah-de-Galil|Qānāh]], in derselben Gegend (*Johannes* 21:2), sagt: „Aus Nātsəřath, kann von dort etwas Gutes kommen?“ (*Johannes* 1:46).
 
 ## Ein Name, der zum Titel wird
 
@@ -62,3 +62,5 @@ G3478 · Ναζαρέτ
 G3478 · Ναζαρά
 
 Der Name ist uns nur aus dem Griechisch der Bəsōřōth bekannt, das ihn je nach Stelle Ναζαρέτ, Ναζαρέθ oder Ναζαρά schreibt. Kein Buch der hebräischen Bibel enthält ihn. Seine hebräischen Konsonanten, נצרת, sind erst später belegt, auf einer Inschrift aus Cäsarea (3. bis 4. Jahrhundert), die die Dienstabteilungen der **kohănīm** aufzählt — ==ohne Vokale==. Eine Form mit Vokalzeichen lässt sich also nicht angeben, ohne sie zu erfinden.
+
+Nature : lieu

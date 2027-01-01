@@ -13,7 +13,7 @@
 
 ## A memory of war
 
-[[Hosheaʿ|Hōshéaʿ]] announces ruin to [[Yisraʾel|Yisřāʾél]]. To make himself understood, he recalls a horror his listeners know: all the fortresses will fall, “*as Shalman destroyed [[Bet-ʾArveʾl|Béth ʾAřvéʾl]], on the day of war, when the mother was crushed on top of her children*” (*Hosea* 10:14).
+[[Hosheaʿ|Hōshéaʿ]] announces ruin to [[Yisraʾel|YisřāʾÉl]]. To make himself understood, he recalls a horror his listeners know: all the fortresses will fall, “*as Shalman destroyed [[Bet-ʾArveʾl|Béth ʾAřvéʾl]], on the day of war, when the mother was crushed on top of her children*” (*Hosea* 10:14).
 
 ## Who was he?
 
@@ -29,3 +29,5 @@ At the time, it was enough to say his name. Today, no one knows anymore. People 
 ## Source
 
 8020 · שַׁלְמָן
+
+Nature : personne

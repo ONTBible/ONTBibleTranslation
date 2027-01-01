@@ -1,4 +1,4 @@
-# Ḥănanyāh, the kohén gādōl
+# ḤănanYāh, the kohén gādōl
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). The Greek text writes this Hebrew name the Greek way. It means “Yāh has shown his favour”. *Yāh* is a short form of **YHWH**.
+(*ḤănanYāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). The Greek text writes this Hebrew name the Greek way. It means “Yāh has shown his favour”. *Yāh* is a short form of **YHWH**.
 
 ## “Strike him on the mouth”
 
-Ḥănanyāh is **kohén gādōl**, the first among those who serve in the Temple. [[Shaʾul-de-Tarsos|Shāʾūl]] begins to speak before the council. Ḥănanyāh orders him to be struck on the mouth. [[Shaʾul-de-Tarsos|Shāʾūl]] answers that **ʾĔlohīm** will strike him in turn, and calls him a “*whitewashed wall*” (*Acts of the Apostles* 23:3). People reproach him for insulting the **kohén gādōl**. He says he did not know that it was he.
+ḤănanYāh is **kohén gādōl**, the first among those who serve in the Temple. [[Shaʾul-de-Tarsos|Shāʾūl]] begins to speak before the council. ḤănanYāh orders him to be struck on the mouth. [[Shaʾul-de-Tarsos|Shāʾūl]] answers that **ʾĔlohīm** will strike him in turn, and calls him a “*whitewashed wall*” (*Acts of the Apostles* 23:3). People reproach him for insulting the **kohén gādōl**. He says he did not know that it was he.
 
-Five days later, Ḥănanyāh goes down to [[Kaisareia-au-bord-de-la-mer|Kaisareia]] with some elders and a lawyer, [[Tertullos]]. He comes to accuse [[Shaʾul-de-Tarsos|Shāʾūl]] before the governor (*Acts of the Apostles* 24:1).
+Five days later, ḤănanYāh goes down to [[Kaisareia-au-bord-de-la-mer|Kaisareia]] with some elders and a lawyer, [[Tertullos]]. He comes to accuse [[Shaʾul-de-Tarsos|Shāʾūl]] before the governor (*Acts of the Apostles* 24:1).
 
 ## In Greek
 
@@ -28,21 +28,21 @@ Five days later, Ḥănanyāh goes down to [[Kaisareia-au-bord-de-la-mer|Kaisare
 
 Fifteen other people bear it.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh of Dammèsèq]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh of the family of Bévay]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh of the family of Yiřməyāh]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, leader of the people under Nəḥèmyāh]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, companion of Dāniyyéʾl]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, son of Hémān]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, son of Shèlèmyāh]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, son of Shāshāq]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, son of Zəřubbāvèl]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, son of ʿAzzūř]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, grandfather of Yiřʾiyyāyh]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, trumpet player at the celebration]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh, the perfumer]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař of the fortress]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh of Shappīřāʾ]]
+- [[Ḥananyah-de-Dammaseq|ḤănanYāh of Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh of the family of Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh of the family of YiřməYāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh, leader of the people under NəḥèmYāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh, companion of DāniyyÉʾl]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh, son of Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh, son of ShèlèmYāh]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh, son of Shāshāq]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh, son of Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, son of ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh, grandfather of Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh, trumpet player at the celebration]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh, the perfumer]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh, sař of the fortress]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh of Shappīřāʾ]]
 
 ## How we know this
 
@@ -56,3 +56,5 @@ Fifteen other people bear it.
 G367 · Ἁνανίας
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

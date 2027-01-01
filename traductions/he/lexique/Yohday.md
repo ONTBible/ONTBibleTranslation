@@ -31,3 +31,5 @@
 ## Source
 
 3056 · יָהְדָּי
+
+Nature : personne

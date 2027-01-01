@@ -13,7 +13,7 @@ Eine Gabe, die man gern annimmt, ist (*euprosdektos* / εὐπρόσδεκτος
 
 Das Neue Testament auch. Der erste Brief von [[Kefaʾ|Kéfāʾ]] spricht von „*Opfern der* **řūaḥ**, euprosdektous *für* **ʾĔlohīm**“ (*1. Petrus* 2:5). [[Shaʾul-de-Tarsos|Shāʾūl]] hofft, dass „*die Gabe der* **gōyim** euprosdektos *ist*“ (*Römer* 15:16). Er bittet auch darum zu beten, dass sein Dienst in [[Yerushalayim|Yəřūshālayim]] so aufgenommen wird (*Römer* 15:31).
 
-Schließlich kann man das Wort auch von einem Augenblick sagen. [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Zur günstigen Zeit habe ich dich erhört*“. Das Griechische hat dort ein einfaches Wort, *dektos*. Er fährt mit dem zusammengesetzten Wort fort: „*Jetzt ist die* euprosdektos *Zeit, jetzt ist der Tag der Befreiung*“ (*2. Korinther* 6:2).
+Schließlich kann man das Wort auch von einem Augenblick sagen. [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: „*Zur günstigen Zeit habe ich dich erhört*“. Das Griechische hat dort ein einfaches Wort, *dektos*. Er fährt mit dem zusammengesetzten Wort fort: „*Jetzt ist die* euprosdektos *Zeit, jetzt ist der Tag der Befreiung*“ (*2. Korinther* 6:2).
 
 ## Woher wir das wissen
 

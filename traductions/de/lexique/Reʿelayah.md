@@ -1,4 +1,4 @@
-# Řəʿélāyāh
+# ŘəʿélāYāh
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Řəʿélāyāh* / רְעֵלָיָה) bedeutet vielleicht „Yāh hat erbeben lassen“. Yāh ist eine Kurzform von **YHWH**.
+(*ŘəʿélāYāh* / רְעֵלָיָה) bedeutet vielleicht „Yāh hat erbeben lassen“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Ein Buchstabe Unterschied
 
-Bei *Esra* heißt der fünfte Mann der Gruppe, die das Volk aus [[Bavel|Bāvèl]] zurückführt, Řəʿélāyāh (*Esra* 2:2). *Nehemia* schreibt dieselbe Liste ab, und an derselben Stelle liest man Řaʿamyāh (*Nehemia* 7:7). Ein einziger Buchstabe hat sich geändert, aus einem ל wurde ein מ. Es ist wohl derselbe Mann, und eine der beiden Abschriften hat sich geirrt. Der Text erlaubt nicht zu wissen, welche.
+Bei *Esra* heißt der fünfte Mann der Gruppe, die das Volk aus [[Bavel|Bāvèl]] zurückführt, ŘəʿélāYāh (*Esra* 2:2). *Nehemia* schreibt dieselbe Liste ab, und an derselben Stelle liest man ŘaʿamYāh (*Nehemia* 7:7). Ein einziger Buchstabe hat sich geändert, aus einem ל wurde ein מ. Es ist wohl derselbe Mann, und eine der beiden Abschriften hat sich geirrt. Der Text erlaubt nicht zu wissen, welche.
 
 ## Woher wir das wissen
 
@@ -26,3 +26,5 @@ Bei *Esra* heißt der fünfte Mann der Gruppe, die das Volk aus [[Bavel|Bāvèl]
 ## Source
 
 7480 · רְעֵלָיָה
+
+Nature : personne

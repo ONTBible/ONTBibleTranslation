@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 G4504 · Ῥοῦφος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Ῥοῦφος.
+
+Nature : personne

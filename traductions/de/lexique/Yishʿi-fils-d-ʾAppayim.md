@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · יִשְׁעִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 3469 gehört ihnen allen.
+
+Nature : personne

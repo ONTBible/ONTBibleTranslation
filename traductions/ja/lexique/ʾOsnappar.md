@@ -27,3 +27,5 @@
 ## Source
 
 620 · אָסְנַפַּר
+
+Nature : personne

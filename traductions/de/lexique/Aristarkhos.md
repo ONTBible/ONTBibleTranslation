@@ -34,3 +34,5 @@ Aus dem Gefängnis schreibt [[Shaʾul-de-Tarsos|Shāʾūl]] an die Stadt [[Kolos
 G708 · Ἀρίσταρχος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀρίσταρχος.
+
+Nature : personne

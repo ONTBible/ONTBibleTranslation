@@ -40,3 +40,5 @@
 ## Source
 
 2773 · חוֹרֹנַיִם
+
+Nature : lieu

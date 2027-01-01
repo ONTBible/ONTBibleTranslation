@@ -1,4 +1,4 @@
-# Ḥannīʾél, son of ʿUllāʾ
+# ḤannīʾÉl, son of ʿUllāʾ
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*Ḥannīʾél* / חַנִּיאֵל). The name means “favour of **ʾÉl**”, favour of God.
+(*ḤannīʾÉl* / חַנִּיאֵל). The name means “favour of **ʾÉl**”, favour of God.
 
 ## A leader of ʾĀshéř
 
-Ḥannīʾél is named between [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] and [[Ritsyaʾ|Řitsyāʾ]]. The verse makes them sons of [[ʿUllaʾ|ʿUllāʾ]], who is perhaps [[Shuʿal|Shūʿāl]] (*1 Chronicles* 7:39).
+ḤannīʾÉl is named between [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] and [[Ritsyaʾ|Řitsyāʾ]]. The verse makes them sons of [[ʿUllaʾ|ʿUllāʾ]], who is perhaps [[Shuʿal|Shūʿāl]] (*1 Chronicles* 7:39).
 
-At the time when the land was divided up, [[Ḥanniʾel-fils-d-ʾEfod|another Ḥannīʾél]] represents the tribe of [[Menashsheh|Mənashshèh]]. He helps to give each family its share of land (*Numbers* 34:23).
+At the time when the land was divided up, [[Ḥanniʾel-fils-d-ʾEfod|another ḤannīʾÉl]] represents the tribe of [[Menashsheh|Mənashshèh]]. He helps to give each family its share of land (*Numbers* 34:23).
 
 ## See also
 
@@ -28,7 +28,7 @@ Brothers: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] and [[Ritsyaʾ|Řitsyāʾ]].
 
 One other person bears it.
 
-- [[Ḥanniʾel-fils-d-ʾEfod|Ḥannīʾél, son of ʾÉfod]]
+- [[Ḥanniʾel-fils-d-ʾEfod|ḤannīʾÉl, son of ʾÉfod]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · חַנִּיאֵל
 
 Several people bear this name; the number 2592 belongs to all of them.
+
+Nature : personne

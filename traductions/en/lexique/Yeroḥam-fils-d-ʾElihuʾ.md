@@ -13,9 +13,9 @@
 
 (*Yəřoḥām* / יְרֹחָם). The name is a wish: “may someone have pity on him”, may he find tenderness.
 
-## The grandfather of Shəmūʾél
+## The grandfather of ShəmūʾÉl
 
-Yəřoḥām is the father of [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]]. The first verse of the book names him to place this family from the mountains of [[ʾEfrayim|ʾÈfřayim]] (*1 Samuel* 1:1). So his grandson is [[Shemuʾel|Shəmūʾél]], the man who will pour the oil on the heads of the first two kings of [[Yisraʾel|Yisřāʾél]]. The story does not say whether he lived long enough to know him.
+Yəřoḥām is the father of [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]]. The first verse of the book names him to place this family from the mountains of [[ʾEfrayim|ʾÈfřayim]] (*1 Samuel* 1:1). So his grandson is [[Shemuʾel|ShəmūʾÉl]], the man who will pour the oil on the heads of the first two kings of [[Yisraʾel|YisřāʾÉl]]. The story does not say whether he lived long enough to know him.
 
 ## The only name that does not move
 
@@ -35,10 +35,10 @@ Six other people bear it.
 
 - [[Yeroḥam-de-Gedor|Yəřoḥām of Gədōř]]
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām of the tribe of Dān]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, son of Pəlalyāh]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, son of PəlalYāh]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, father of Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, father of Yivnəyāh]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, father of ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, father of YivnəYāh]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -51,3 +51,5 @@ Six other people bear it.
 — · יְרֹחָם
 
 Several people bear this name; the number 3395 belongs to all of them.
+
+Nature : personne

@@ -26,7 +26,7 @@ Y una tercera vez: «*lo que viene detrás de la **ʿănāwāh**, de la **yiřʾ
 
 ## Búsquenla
 
-El cuarto y último uso es una llamada. Antes del día de la cólera, [[Tsefanyah|Tsəfanyāh]] les habla a los que ya están doblegados: «*busquen a **YHWH**, todos ustedes, los **ʿănāwīm** de la tierra… busquen el **tsèdèq**, busquen la **ʿănāwāh**; quizá queden escondidos*» (*Sofonías* 2:3).
+El cuarto y último uso es una llamada. Antes del día de la cólera, [[Tsefanyah|TsəfanYāh]] les habla a los que ya están doblegados: «*busquen a **YHWH**, todos ustedes, los **ʿănāwīm** de la tierra… busquen el **tsèdèq**, busquen la **ʿănāwāh**; quizá queden escondidos*» (*Sofonías* 2:3).
 
 ==Hasta los doblegados tienen que buscarla.== La **ʿănāwāh** no es, pues, la suerte que a uno le toca. Es un lugar donde uno elige estar.
 

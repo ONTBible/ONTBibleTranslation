@@ -1,4 +1,4 @@
-# ʿAmmīnādāv, Oberhaupt der Söhne von ʿUzzīʾél
+# ʿAmmīnādāv, Oberhaupt der Söhne von ʿUzzīʾÉl
 
 ## Aussprache
 
@@ -14,7 +14,7 @@
 
 ## Der letzte der sechs Oberhäupter
 
-ʿAmmīnādāv bringt hundertzwölf Männer mit, die Söhne von [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] (*1. Chronik* 15:10). Mit ihm ist die Zahl der Träger vollständig: sechs Oberhäupter und achthundertzweiundsechzig Männer. [[Dawid|Dāwid]] ruft sie zusammen mit den beiden **kohănīm**, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] und [[ʾEvyatar|ʾÈvyāthāř]] (*1. Chronik* 15:11). Ein älterer Mann trägt denselben Namen: der [[ʿAmminadav-fils-de-Ram|Schwiegervater]] von [[ʾAharon|ʾAhăřon]], zur Zeit des Auszugs aus [[Mitsrayim|Mitsřayim]] (*Exodus* 6:23).
+ʿAmmīnādāv bringt hundertzwölf Männer mit, die Söhne von [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]] (*1. Chronik* 15:10). Mit ihm ist die Zahl der Träger vollständig: sechs Oberhäupter und achthundertzweiundsechzig Männer. [[Dawid|Dāwid]] ruft sie zusammen mit den beiden **kohănīm**, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] und [[ʾEvyatar|ʾÈvyāthāř]] (*1. Chronik* 15:11). Ein älterer Mann trägt denselben Namen: der [[ʿAmminadav-fils-de-Ram|Schwiegervater]] von [[ʾAharon|ʾAhăřon]], zur Zeit des Auszugs aus [[Mitsrayim|Mitsřayim]] (*Exodus* 6:23).
 
 ## Derselbe Name
 
@@ -34,3 +34,5 @@ Zwei weitere Personen tragen ihn.
 — · עַמִּינָדָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 5992 gehört ihnen allen.
+
+Nature : personne

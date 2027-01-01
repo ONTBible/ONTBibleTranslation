@@ -13,13 +13,13 @@
 
 ## 孙子里的第一个
 
-[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）是 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）的长子，父亲是 **YHWH** 殿的守门人。他自己也有儿子，第一个写到的是 ʿOthnī（俄思尼¯；*历代志上* 26:7）。介绍他们的那句话说了两件事：他们带领父亲的家族，而且他们是有本事的 **gibbōřīm**（吉卜博¯哩¯姆），强壮的人（*历代志上* 26:6）。可见守门既要靠得住，也要有力气。ʿOthnī（俄思尼¯）这个名字，别处再也读不到。
+[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（舍玛鄂雅¯°）是 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）的长子，父亲是 **YHWH** 殿的守门人。他自己也有儿子，第一个写到的是 ʿOthnī（俄思尼¯；*历代志上* 26:7）。介绍他们的那句话说了两件事：他们带领父亲的家族，而且他们是有本事的 **gibbōřīm**（吉卜博¯哩¯姆），强壮的人（*历代志上* 26:6）。可见守门既要靠得住，也要有力气。ʿOthnī（俄思尼¯）这个名字，别处再也读不到。
 
 ## 另见
 
-家人：父亲 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）。
+家人：父亲 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（舍玛鄂雅¯°）。
 
-兄弟：[[Refaʾel|Řəfāʾél]]（叻法¯埃勒）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（俄¯韦德）、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]（艾勒扎¯瓦¯德）、[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（艾˘利¯胡¯）和 [[Semakhyahu|Səmakhyāhū]]（瑟玛赫雅¯胡¯）。
+兄弟：[[Refaʾel|ŘəfāʾÉl]]（叻法¯埃勒）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（俄¯韦德）、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]（艾勒扎¯瓦¯德）、[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（艾˘利¯胡¯）和 [[Semakhyahu|SəmakhYāhū]]（瑟玛赫雅¯胡¯）。
 
 ## 我们从哪里知道
 
@@ -30,3 +30,5 @@
 ## Source
 
 6273 · עׇתְנִי
+
+Nature : personne

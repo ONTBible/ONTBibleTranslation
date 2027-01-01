@@ -13,7 +13,7 @@
 
 ## Drei Generationen von Erstgeborenen
 
-Sein Großvater [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] ist ein Erstgeborener. Sein Vater [[Ram-fils-de-Yeraḥmeʾel|Řām]] auch. Maʿats wird an der Spitze der Söhne von [[Ram-fils-de-Yeraḥmeʾel|Řām]] genannt: Er ist wohl seinerseits der Erstgeborene (*1. Chronik* 2:27).
+Sein Großvater [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] ist ein Erstgeborener. Sein Vater [[Ram-fils-de-Yeraḥmeʾel|Řām]] auch. Maʿats wird an der Spitze der Söhne von [[Ram-fils-de-Yeraḥmeʾel|Řām]] genannt: Er ist wohl seinerseits der Erstgeborene (*1. Chronik* 2:27).
 
 Gewöhnlich bekommt der Erstgeborene den größten Teil des Erbes. Trotzdem kennt die Liste kein Kind von ihm, und sie geht mit den Söhnen eines jüngeren Onkels weiter, [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
@@ -32,3 +32,5 @@ Die Brüder: [[Yamin-fils-de-Ram|Yāmīn]] und [[ʿEqer|ʿÉqèř]].
 ## Source
 
 4619 · מַעַץ
+
+Nature : personne

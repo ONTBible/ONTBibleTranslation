@@ -13,15 +13,15 @@
 
 ## A mèlèkh of Massāʾ?
 
-Massāʾ is the seventh son of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:14). He gives his name to a people and to its country.
+Massāʾ is the seventh son of [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:14). He gives his name to a people and to its country.
 
-A page of *Proverbs* may come from there. It opens with [[Lemuʾel|Ləmūʾél]], a **mèlèkh** whose mother is teaching him a lesson (*Proverbs* 31:1). The word *massāʾ* follows at once. One can read “[[Lemuʾel|Ləmūʾél]], **mèlèkh** of Massāʾ”, or else “[[Lemuʾel|Ləmūʾél]], **mèlèkh**: a grave word”. The Hebrew allows both.
+A page of *Proverbs* may come from there. It opens with [[Lemuʾel|LəmūʾÉl]], a **mèlèkh** whose mother is teaching him a lesson (*Proverbs* 31:1). The word *massāʾ* follows at once. One can read “[[Lemuʾel|LəmūʾÉl]], **mèlèkh** of Massāʾ”, or else “[[Lemuʾel|LəmūʾÉl]], **mèlèkh**: a grave word”. The Hebrew allows both.
 
 ## See also
 
-House: [[Yishmaʿeʾl|Yishmāʿéʾl]], the father.
+House: [[Yishmaʿeʾl|YishmāʿÉʾl]], the father.
 
-Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|
 ## Source
 
 4854 · מַשָּׂא
+
+Nature : personne · peuple · lieu

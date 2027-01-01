@@ -1,4 +1,4 @@
-# Maʿăséyāhū, Beamter von ʿUzziyyāhū
+# MaʿăséYāhū, Beamter von ʿUzziYYāhū
 
 ## Aussprache
 
@@ -11,23 +11,23 @@
 
 ## Der **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) bedeutet „Werk von **YHWH**“.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) bedeutet „Werk von **YHWH**“.
 
 ## Der Offizier
 
-Drei Männer kümmern sich um das Heer des **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]]: ein Schreiber, ein Offizier und über ihnen [[Ḥananyahu-sar-de-ʿUzziyyahu|Ḥănanyāhū]]. Maʿăséyāhū ist der Offizier, auf Hebräisch *shōtéř* (*2. Chronik* 26:11).
+Drei Männer kümmern sich um das Heer des **mèlèkh** [[ʿUzziyyahu|ʿUzziYYāhū]]: ein Schreiber, ein Offizier und über ihnen [[Ḥananyahu-sar-de-ʿUzziyyahu|ḤănanYāhū]]. MaʿăséYāhū ist der Offizier, auf Hebräisch *shōtéř* (*2. Chronik* 26:11).
 
-Die *tōřāh* zeigt, was ein *shōtéř* vor einer Schlacht tut. Er spricht zu den Soldaten und schickt manche Männer nach Hause, zum Beispiel den, der gerade ein Haus gebaut und noch nicht darin gewohnt hat (*Deuteronomium* 20:5). Maʿăséyāhū tat vielleicht dasselbe.
+Die *tōřāh* zeigt, was ein *shōtéř* vor einer Schlacht tut. Er spricht zu den Soldaten und schickt manche Männer nach Hause, zum Beispiel den, der gerade ein Haus gebaut und noch nicht darin gewohnt hat (*Deuteronomium* 20:5). MaʿăséYāhū tat vielleicht dasselbe.
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, Oberhaupt der Stadt Yəřūshālayim]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, Sohn von ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, Sohn von Shallum, dem Hüter der Schwelle]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, Sohn von ʿĂdāyāhū]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, Harfenspieler unter Dāwid]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, Oberhaupt der Stadt Yəřūshālayim]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, Sohn von ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, Sohn von Shallum, dem Hüter der Schwelle]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, Sohn von ʿĂdāYāhū]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, Harfenspieler unter Dāwid]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Fünf weitere Personen tragen ihn.
 — · מַעֲשֵׂיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 4641 gehört ihnen allen.
+
+Nature : personne

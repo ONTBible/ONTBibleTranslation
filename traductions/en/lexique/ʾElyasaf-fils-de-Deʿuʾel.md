@@ -1,4 +1,4 @@
-# ʾÈlyāsāf, son of Dəʿūʾél
+# ʾÈlyāsāf, son of DəʿūʾÉl
 
 ## Pronunciation
 
@@ -21,17 +21,17 @@
 
 When they leave the [[Sinai|Sīnay]], he leads his tribe. It marches between two precious loads. Ahead of his group go the wagons that carry the tent, taken down. Behind him come the people of [[Qehat|Qəhāth]], with the objects of the sanctuary on their shoulders (*Numbers* 10:17-21).
 
-Another [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]], son of [[Laʾel|Lāʾél]], is in fact one of the leaders of those who take care of the tent.
+Another [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]], son of [[Laʾel|LāʾÉl]], is in fact one of the leaders of those who take care of the tent.
 
 ## See also
 
-House: [[Deʿuʾel|Dəʿūʾél]], the father.
+House: [[Deʿuʾel|DəʿūʾÉl]], the father.
 
 ## The same name
 
 One other person bears it.
 
-- [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf, son of Lāʾél]]
+- [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf, son of LāʾÉl]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ One other person bears it.
 — · אֶלְיָסָף
 
 Several people bear this name; the number 460 belongs to all of them.
+
+Nature : personne

@@ -38,3 +38,5 @@ Four other people bear it.
 — · אֶלְנָתָן
 
 Several people bear this name; the number 494 belongs to all of them.
+
+Nature : personne

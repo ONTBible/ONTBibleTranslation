@@ -32,3 +32,5 @@ The border is described twice, once from the side of each tribe (*Joshua* 15:6 a
 ## Source
 
 1031 · בֵּית חָגְלָה
+
+Nature : lieu

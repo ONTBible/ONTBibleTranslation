@@ -1,4 +1,4 @@
-# Səgūv, Sohn von Ḥīʾél
+# Səgūv, Sohn von ḤīʾÉl
 
 ## Aussprache
 
@@ -14,13 +14,13 @@
 
 ## Der Tag der Tore
 
-Səgūv ist der jüngste Sohn von [[Ḥiʾel|Ḥīʾél]], dem Mann, der [[Yeriḥo|Yəřīḥoh]] wieder aufbaut. Sein ältester Bruder starb, als man die Fundamente legte. Er selbst stirbt am Ende, als der Vater die Tore der Stadt aufstellt (*1. Könige* 16:34).
+Səgūv ist der jüngste Sohn von [[Ḥiʾel|ḤīʾÉl]], dem Mann, der [[Yeriḥo|Yəřīḥoh]] wieder aufbaut. Sein ältester Bruder starb, als man die Fundamente legte. Er selbst stirbt am Ende, als der Vater die Tore der Stadt aufstellt (*1. Könige* 16:34).
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] hatte es sehr lange vorher angekündigt (*Josua* 6:26). Zwischen den beiden Todesfällen ist die Baustelle weitergegangen. Die Erzählung gibt keine Erklärung.
 
 ## Siehe auch
 
-Das Haus: [[Ḥiʾel|Ḥīʾél]], der Vater.
+Das Haus: [[Ḥiʾel|ḤīʾÉl]], der Vater.
 
 Der Bruder: [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]].
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · שְׂגוּב
 
 Mehrere Personen tragen diesen Namen; die Nummer 7687 gehört ihnen allen.
+
+Nature : personne

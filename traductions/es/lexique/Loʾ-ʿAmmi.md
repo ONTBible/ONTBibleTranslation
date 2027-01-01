@@ -14,13 +14,13 @@
 
 ## Dos palabras que rompen
 
-El tercer hijo de [[Hosheaʿ|Hōshéaʿ]] nace cuando su hermana es destetada. **YHWH** lo hace llamar así: «*Porque ustedes no son mi pueblo, y yo no seré de ustedes*» (*Oseas* 1:9). Ya no habla del bebé: dice «ustedes» a todo [[Yisraʾel|Yisřāʾél]].
+El tercer hijo de [[Hosheaʿ|Hōshéaʿ]] nace cuando su hermana es destetada. **YHWH** lo hace llamar así: «*Porque ustedes no son mi pueblo, y yo no seré de ustedes*» (*Oseas* 1:9). Ya no habla del bebé: dice «ustedes» a todo [[Yisraʾel|YisřāʾÉl]].
 
 La página se da la vuelta enseguida. Donde les decían «no mi pueblo», los llamarán «*hijos del **ʾÉl** vivo*» (*Oseas* 2:1, es decir, 1:10 en muchas Biblias en español). Y **YHWH** dirá a Loʾ ʿAmmī: «*Tú eres mi pueblo*» (*Oseas* 2:25, es decir, 2:23).
 
 ## Ver también
 
-Sus hermanos y hermanas: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] y [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]].
+Sus hermanos y hermanas: [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]] y [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]].
 
 ## Cómo lo sabemos
 
@@ -30,3 +30,5 @@ Sus hermanos y hermanas: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] y [[Lo�
 ## Source
 
 3818 · לֹא עַמִּי
+
+Nature : personne

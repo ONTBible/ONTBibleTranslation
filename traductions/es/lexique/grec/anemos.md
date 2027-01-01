@@ -20,7 +20,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, *anemos* tiene cas
 
 ### Los cuatro vientos
 
-Los vientos sirven también para decir los lados del mundo. Los escogidos serán reunidos «*desde los cuatro* anemoi*, de un extremo de los* **shāmayim** *al otro*» (*Mateo* 24:31). El hebreo cuenta igual: [[Zekharyah-le-naviʾ|Zəkhařyāh]] habla de los cuatro *řūḥōth* de los **shāmayim** (*Zacarías* 2:10 (2:6)).
+Los vientos sirven también para decir los lados del mundo. Los escogidos serán reunidos «*desde los cuatro* anemoi*, de un extremo de los* **shāmayim** *al otro*» (*Mateo* 24:31). El hebreo cuenta igual: [[Zekharyah-le-naviʾ|ZəkhařYāh]] habla de los cuatro *řūḥōth* de los **shāmayim** (*Zacarías* 2:10 (2:6)).
 
 ## Cómo lo sabemos
 

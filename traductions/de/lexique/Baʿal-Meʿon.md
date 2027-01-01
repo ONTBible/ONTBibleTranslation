@@ -20,7 +20,7 @@ Tatsächlich wechselt der Name von Buch zu Buch: Bəʿon (*Numeri* 32:3), Béth 
 
 ## Der Stein von Méshaʿ
 
-Im 9. Jahrhundert vor unserer Zeitrechnung erobert [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèlèkh** von [[Moʾav|Mōʾāv]], die Hochebene zurück. Er lässt seine Arbeiten in einen Stein hauen, und ==die Stadt wird dort unter denen genannt, die er gebaut hat==. Viel später, als [[Yeḥezqeʾl|Yəḥèzqéʾl]] und [[Yirmeyahu|Yiřməyāhū]] von ihr sprechen, gehört sie immer noch zu [[Moʾav|Mōʾāv]]. [[Yeḥezqeʾl|Yəḥèzqéʾl]] zählt sie zur „*Pracht des Landes*“ (*Ezechiel* 25:9).
+Im 9. Jahrhundert vor unserer Zeitrechnung erobert [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèlèkh** von [[Moʾav|Mōʾāv]], die Hochebene zurück. Er lässt seine Arbeiten in einen Stein hauen, und ==die Stadt wird dort unter denen genannt, die er gebaut hat==. Viel später, als [[Yeḥezqeʾl|YəḥèzqÉʾl]] und [[Yirmeyahu|YiřməYāhū]] von ihr sprechen, gehört sie immer noch zu [[Moʾav|Mōʾāv]]. [[Yeḥezqeʾl|YəḥèzqÉʾl]] zählt sie zur „*Pracht des Landes*“ (*Ezechiel* 25:9).
 
 ## Wo sie zu finden ist
 
@@ -36,3 +36,5 @@ Man erkennt sie in den Ruinen von Maʿin wieder, etwa sechs Kilometer südwestli
 ## Source
 
 1186 · בַּעַל מְעוֹן
+
+Nature : lieu

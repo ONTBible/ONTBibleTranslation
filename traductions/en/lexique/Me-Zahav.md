@@ -13,7 +13,7 @@
 
 ## At the end of a family
 
-The list of the kings of [[ʾEdom|ʾĔdōm]] ends with a woman, [[Mehetavʾel-fille-de-Matred|Məhétavʾél]]. She is the daughter of [[Matred|Matřéd]], and [[Matred|Matřéd]] is “*daughter of Mé Zāhāv*” (*Genesis* 36:39; *1 Chronicles* 1:50).
+The list of the kings of [[ʾEdom|ʾĔdōm]] ends with a woman, [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]]. She is the daughter of [[Matred|Matřéd]], and [[Matred|Matřéd]] is “*daughter of Mé Zāhāv*” (*Genesis* 36:39; *1 Chronicles* 1:50).
 
 People usually understand that Mé Zāhāv is the father of [[Matred|Matřéd]]. But “waters of gold” also looks like a place name, and in Hebrew one can be the “daughter” of a city. The text gives nothing to decide it.
 
@@ -30,3 +30,5 @@ Daughter: [[Matred|Matřéd]].
 ## Source
 
 4314 · מֵי זָהָב
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 Le cou raide ne plie pas et ne se tourne pas. (*sklērotrakhēlos* / σκληροτράχηλος) assemble *sklēros*, dur, et *trakhēlos*, le cou. C'est ==la copie d'une expression hébraïque==, *qəshéh ʿořèf*, « dur de nuque ».
 
-**YHWH** le dit d'[[Yisraʾel|Yisřāʾél]] à [[Mosheh|Moshèh]], après le veau de métal fondu : c'est « *un peuple dur de nuque* » (*Exode* 32:9).
+**YHWH** le dit d'[[Yisraʾel|YisřāʾÉl]] à [[Mosheh|Moshèh]], après le veau de métal fondu : c'est « *un peuple dur de nuque* » (*Exode* 32:9).
 
 [[Stefanos]] retourne la formule contre ceux qui le jugent. « Sklērotrakhēloi *et incirconcis de* **lév** *et d'oreilles, vous résistez toujours à la* **Řūaḥ ha-Qodèsh**, *vous comme vos pères* » (*Actes* 7:51).
 

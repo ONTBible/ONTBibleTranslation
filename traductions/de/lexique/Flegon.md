@@ -27,3 +27,5 @@ Flegōn kommt an zweiter Stelle in einer Gruppe von fünf, nach [[Asunkritos]] u
 G5393 · Φλέγων
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Φλέγων.
+
+Nature : personne

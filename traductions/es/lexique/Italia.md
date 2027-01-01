@@ -39,3 +39,5 @@ Su gran ciudad: [[Rome|Rōmē]]. Los que vienen de allí: [[Akulas]] y [[Priskil
 ## Source
 
 G2482 · Ἰταλία
+
+Nature : lieu

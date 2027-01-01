@@ -45,3 +45,5 @@ One other person bears it.
 — · שֻׁפִּם
 
 Several people bear this name; the number 8206 belongs to all of them.
+
+Nature : personne

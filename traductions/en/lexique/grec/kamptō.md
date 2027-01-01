@@ -10,7 +10,7 @@ The wheelwright bends the wood to make the rim of a chariot. The driver turns hi
 
 The *Bəřīth Ḥădāshāh* bends nothing but knees, and always in homage. **ʾĔlohīm** has kept for himself seven thousand men “*who have not* bent *the knee before* [[Baʿal]]” (*Romans* 11:4). [[Shaʾul-de-Tarsos|Shāʾūl]] writes: “*I* bend *my knees before the Father*” (*Ephesians* 3:14).
 
-Twice, he takes up a saying of [[Yeshaʿyahu|Yəshaʿyāhū]], “*before me every knee* will bend” (*Romans* 14:11). The Hebrew there has the verb *kāřaʿ*, “to bow down” (*Isaiah* 45:23), the same as for the seven thousand (*1 Kings* 19:18). In the letter to the Philippians, every knee bends at the **shém** of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Philippians* 2:10).
+Twice, he takes up a saying of [[Yeshaʿyahu|YəshaʿYāhū]], “*before me every knee* will bend” (*Romans* 14:11). The Hebrew there has the verb *kāřaʿ*, “to bow down” (*Isaiah* 45:23), the same as for the seven thousand (*1 Kings* 19:18). In the letter to the Philippians, every knee bends at the **shém** of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Philippians* 2:10).
 
 ## How we know this
 

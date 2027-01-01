@@ -9,13 +9,13 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Bənāyāh* / בְּנָיָה)（ベ˘ナーヤー）。この名は「*Yāh*は建てた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*BənāYāh* / בְּנָיָה)（ベ˘ナーヤー）。この名は「*Yāh*は建てた」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## ʾÈfřayim（エㇷライィㇺ）の町
 
-Bənāyāh（ベ˘ナーヤー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）のえりぬきの部隊、三十人の一人です（*サムエル記下* 23:30）。[[ʾEfrayim|ʾÈfřayim]]（エㇷライィㇺ）の部族の町、[[Pirʿaton|Piřʿāthōn]]（ピㇽʿアーソ゚ーン）の出です。昔の長[[ʿAvdon-fils-de-Hillel|ʿAvdōn]]（ʿアヴドーン）が、そこに葬られていました（*士師記* 12:15）。
+BənāYāh（ベ˘ナーヤー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）のえりぬきの部隊、三十人の一人です（*サムエル記下* 23:30）。[[ʾEfrayim|ʾÈfřayim]]（エㇷライィㇺ）の部族の町、[[Pirʿaton|Piřʿāthōn]]（ピㇽʿアーソ゚ーン）の出です。昔の長[[ʿAvdon-fils-de-Hillel|ʿAvdōn]]（ʿアヴドーン）が、そこに葬られていました（*士師記* 12:15）。
 
-もう一人の、ずっと有名な[[Benayahu-fils-de-Yehoyadaʿ|Bənāyāh]]（ベ˘ナーヤー）が、同じころに生きています。王の護衛の長、[[Benayahu-fils-de-Yehoyadaʿ|Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]です。町の名のおかげで、二人を取り違えずにすみます。
+もう一人の、ずっと有名な[[Benayahu-fils-de-Yehoyadaʿ|BənāYāh]]（ベ˘ナーヤー）が、同じころに生きています。王の護衛の長、[[Benayahu-fils-de-Yehoyadaʿ|Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]です。町の名のおかげで、二人を取り違えずにすみます。
 
 ## 第十一の月
 
@@ -25,12 +25,12 @@ Bənāyāh（ベ˘ナーヤー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）�
 
 ほかに6人がこの名を持っています。
 
-- [[Benayah-de-la-famille-de-Nevo|Bənāyāh（ベ˘ナーヤー）、Nəvō（ネ˘ヴォー）の一族の人]]
-- [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh（ベ˘ナーヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
-- [[Benayah-de-la-famille-de-Paḥat-Moʾav|Bənāyāh（ベ˘ナーヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
-- [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh（ベ˘ナーヤー）、Bānī（バーニー）の第二の一族の人]]
-- [[Benayah-de-la-tribu-de-Shimʿon|Bənāyāh（ベ˘ナーヤー）、Shimʿōn（シㇺʿオーン）の部族の人]]
-- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh（ベ˘ナーヤー）、Yəʿīʾél（イェ˘ʿイーエーㇽ゚）の息子]]
+- [[Benayah-de-la-famille-de-Nevo|BənāYāh（ベ˘ナーヤー）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Benayah-de-la-famille-de-Parʿosh|BənāYāh（ベ˘ナーヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
+- [[Benayah-de-la-famille-de-Paḥat-Moʾav|BənāYāh（ベ˘ナーヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Benayah-de-la-seconde-famille-de-Bani|BənāYāh（ベ˘ナーヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Benayah-de-la-tribu-de-Shimʿon|BənāYāh（ベ˘ナーヤー）、Shimʿōn（シㇺʿオーン）の部族の人]]
+- [[Benayah-fils-de-Yeʿiʾel|BənāYāh（ベ˘ナーヤー）、YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@ Bənāyāh（ベ˘ナーヤー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）�
 — · בְּנָיָה
 
 この名を持つ人は何人もいます。1141番は、その全員に共通の番号です。
+
+Nature : personne

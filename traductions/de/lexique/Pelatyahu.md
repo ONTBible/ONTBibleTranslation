@@ -1,4 +1,4 @@
-# Pəlatyāhū
+# PəlatYāhū
 
 ## Aussprache
 
@@ -10,17 +10,17 @@
 
 ## Der **Shém**
 
-(*Pəlatyāhū* / פְּלַטְיָהוּ). Der Name kommt von *pālat*, entkommen. Er bedeutet „Yāh hat entkommen lassen“. *Yāhū* und *Yāh* sind Kurzformen von **YHWH**.
+(*PəlatYāhū* / פְּלַטְיָהוּ). Der Name kommt von *pālat*, entkommen. Er bedeutet „Yāh hat entkommen lassen“. *Yāhū* und *Yāh* sind Kurzformen von **YHWH**.
 
 ## Er stirbt, während gesprochen wird
 
-Pəlatyāhū gehört zu den fünfundzwanzig Männern, die [[Yeḥezqeʾl|Yəḥèzqéʾl]] am Osttor des Tempels sieht, zusammen mit [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]] (*Ezechiel* 11:1). Es sind Oberhäupter des Volkes, die sicher sind, dass die Stadt sie schützt. [[Yeḥezqeʾl|Yəḥèzqéʾl]] bekommt den Befehl, gegen sie zu sprechen.
+PəlatYāhū gehört zu den fünfundzwanzig Männern, die [[Yeḥezqeʾl|YəḥèzqÉʾl]] am Osttor des Tempels sieht, zusammen mit [[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh]] (*Ezechiel* 11:1). Es sind Oberhäupter des Volkes, die sicher sind, dass die Stadt sie schützt. [[Yeḥezqeʾl|YəḥèzqÉʾl]] bekommt den Befehl, gegen sie zu sprechen.
 
-==Er spricht noch, als Pəlatyāhū stirbt.== [[Yeḥezqeʾl|Yəḥèzqéʾl]] fällt mit dem Gesicht zur Erde und schreit sehr laut: „*Ach! ʾĂdonāy YHWH, du machst dem Rest von [[Yisraʾel|Yisřāʾél]] ein Ende!*“ (*Ezechiel* 11:13). Der Mann, der gerade gestorben ist, trug den Namen eines Geretteten.
+==Er spricht noch, als PəlatYāhū stirbt.== [[Yeḥezqeʾl|YəḥèzqÉʾl]] fällt mit dem Gesicht zur Erde und schreit sehr laut: „*Ach! ʾĂdonāy YHWH, du machst dem Rest von [[Yisraʾel|YisřāʾÉl]] ein Ende!*“ (*Ezechiel* 11:13). Der Mann, der gerade gestorben ist, trug den Namen eines Geretteten.
 
 ## Siehe auch
 
-Das Haus: [[Benayahu-pere-de-Pelatyahu|Bənāyāhū]], der Vater.
+Das Haus: [[Benayahu-pere-de-Pelatyahu|BənāYāhū]], der Vater.
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Das Haus: [[Benayahu-pere-de-Pelatyahu|Bənāyāhū]], der Vater.
 — · פְּלַטְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 6410 gehört ihnen allen.
+
+Nature : personne

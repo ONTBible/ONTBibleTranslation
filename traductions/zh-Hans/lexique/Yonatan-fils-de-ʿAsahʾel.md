@@ -1,4 +1,4 @@
-# Yōnāthān（约¯纳¯撒¯恩），ʿĂsāhʾél（亚˘萨¯贺埃勒）的儿子
+# Yōnāthān（约¯纳¯撒¯恩），ʿĂsāhʾÉl（亚˘萨¯贺埃勒）的儿子
 
 ## 读音
 
@@ -13,13 +13,13 @@
 
 ## 说到他的只有一句话
 
-[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）和 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的男人都聚在上帝的殿前。他们大声答应，要和外族的妻子分开。这时，故事提到了 [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél]]（亚˘萨¯贺埃勒）的儿子 Yōnāthān（约¯纳¯撒¯恩），还有 [[Yaḥzeyah|Yaḥzəyāh]]（雅合泽雅¯°；*以斯拉记* 10:15）。
+[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）和 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的男人都聚在上帝的殿前。他们大声答应，要和外族的妻子分开。这时，故事提到了 [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾÉl]]（亚˘萨¯贺埃勒）的儿子 Yōnāthān（约¯纳¯撒¯恩），还有 [[Yaḥzeyah|YaḥzəYāh]]（雅合泽雅¯°；*以斯拉记* 10:15）。
 
 他们是反对送走这些女人，还是主持这次清查？希伯来文的字句，两种都讲得通。他们要是说了“不”，那就几乎只有他们两个。他们的理由，没有记下来。
 
 ## 另见
 
-家人：父亲 [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél]]（亚˘萨¯贺埃勒）。
+家人：父亲 [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾÉl]]（亚˘萨¯贺埃勒）。
 
 ## 同名的人
 
@@ -27,7 +27,7 @@
 
 - [[Yonatan-de-la-famille-de-Mallukh|Mallūkh（玛勒鲁¯赫）家族的 Yōnāthān（约¯纳¯撒¯恩）]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān（约¯纳¯撒¯恩），Qāřéaḥ（喀¯嘞娅合）的儿子]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（约¯纳¯撒¯恩），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（约¯纳¯撒¯恩），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān（约¯纳¯撒¯恩），Yādāʿ（雅¯达¯鄂）的儿子]]
 - [[Yonatan-le-Harari|Yōnāthān（约¯纳¯撒¯恩），Hăřāřī（哈˘喇¯哩¯）]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān（约¯纳¯撒¯恩），ʿÈvèd（爱苇德）的父亲]]
@@ -43,3 +43,5 @@
 — · יוֹנָתָן
 
 叫这个名字的不止一个人；编号 3129 是他们共用的。
+
+Nature : personne

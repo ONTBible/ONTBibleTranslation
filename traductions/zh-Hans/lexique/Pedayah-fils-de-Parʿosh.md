@@ -1,4 +1,4 @@
-# Pədāyāh（珀达¯雅¯°），Pařʿosh（帕尔俄什）的儿子
+# PədāYāh（珀达¯雅¯°），Pařʿosh（帕尔俄什）的儿子
 
 ## 读音
 
@@ -9,11 +9,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Pədāyāh* / פְּדָיָה）（珀达¯雅¯°）的意思是“Yāh 赎回了”，就是付了代价使人自由。Yāh 是 **YHWH** 的简短形式。
+（*PədāYāh* / פְּדָיָה）（珀达¯雅¯°）的意思是“Yāh 赎回了”，就是付了代价使人自由。Yāh 是 **YHWH** 的简短形式。
 
 ## 没有动词的一句话
 
-文本只说：“*在他以后，[[Parʿosh-pere-de-Pedayah|Pařʿosh]]（帕尔俄什）的儿子 Pədāyāh*（珀达¯雅¯°）”（*尼希米记* 3:25）。它没有说明他修的是哪一段。下一节说到 [[ʿOfel|ʿOfèl]]（俄斐勒），那是圣殿仆役居住的山坡，一直到水门。他的那一段也许就到那里。他接着 [[Palal-fils-de-ʾUzay|Pālāl]]（帕¯拉¯勒）往下修，靠近从前的王宫。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）诵读 Tōřāh（托¯喇¯°）的那天，有一个 [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh]]（珀达¯雅¯°）站在他左边（*尼希米记* 8:4）。是不是他，我们不知道。
+文本只说：“*在他以后，[[Parʿosh-pere-de-Pedayah|Pařʿosh]]（帕尔俄什）的儿子 PədāYāh*（珀达¯雅¯°）”（*尼希米记* 3:25）。它没有说明他修的是哪一段。下一节说到 [[ʿOfel|ʿOfèl]]（俄斐勒），那是圣殿仆役居住的山坡，一直到水门。他的那一段也许就到那里。他接着 [[Palal-fils-de-ʾUzay|Pālāl]]（帕¯拉¯勒）往下修，靠近从前的王宫。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）诵读 Tōřāh（托¯喇¯°）的那天，有一个 [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh]]（珀达¯雅¯°）站在他左边（*尼希米记* 8:4）。是不是他，我们不知道。
 
 ## 另见
 
@@ -23,11 +23,11 @@
 
 另有五个人也叫这个名字。
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh（珀达¯雅¯°），看守库房的 Léwī（莱威¯）]]
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh（珀达¯雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
-- [[Pedayah-fils-de-Qolayah|Pədāyāh（珀达¯雅¯°），Qōlāyāh（廓¯拉¯雅¯°）的儿子]]
-- [[Pedayah-pere-de-Zevudah|Pədāyāh（珀达¯雅¯°），Zəvūdāh（泽武¯达¯°）的父亲]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh（珀达¯雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的父亲]]
+- [[Pedayah-Lewi-gardien-des-reserves|PədāYāh（珀达¯雅¯°），看守库房的 Léwī（莱威¯）]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh（珀达¯雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
+- [[Pedayah-fils-de-Qolayah|PədāYāh（珀达¯雅¯°），QōlāYāh（廓¯拉¯雅¯°）的儿子]]
+- [[Pedayah-pere-de-Zevudah|PədāYāh（珀达¯雅¯°），Zəvūdāh（泽武¯达¯°）的父亲]]
+- [[Pedayah-pere-de-Zerubbavel|PədāYāh（珀达¯雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@
 — · פְּדָיָה
 
 叫这个名字的不止一个人；编号 6305 是他们共用的。
+
+Nature : personne

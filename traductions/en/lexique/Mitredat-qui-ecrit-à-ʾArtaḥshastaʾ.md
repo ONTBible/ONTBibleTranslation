@@ -14,7 +14,7 @@
 
 ## The second signer
 
-Mithřədāth writes to the **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] with [[Bishlam|Bishlām]], [[Taveʾel|Tāvəʾél]] and other companions (*Ezra* 4:7). We know neither what office he held, nor where he lived.
+Mithřədāth writes to the **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] with [[Bishlam|Bishlām]], [[Taveʾel|TāvəʾÉl]] and other companions (*Ezra* 4:7). We know neither what office he held, nor where he lived.
 
 The same book speaks of another [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]], an earlier one. That one was treasurer of the **mèlèkh** [[Koresh|Kōřèsh]]. He counted the objects of the house of **YHWH** that were being sent back to [[Yerushalayim|Yəřūshālayim]] (*Ezra* 1:8).
 
@@ -36,3 +36,5 @@ One other person bears it.
 — · מִתְרְדָת
 
 Several people bear this name; the number 4990 belongs to all of them.
+
+Nature : personne

@@ -14,13 +14,13 @@
 
 ## Vater des Oberhaupts von Yissākhāř
 
-ʿAzzān gehört zum Stamm [[Yissakhar|Yissākhāř]]. Als man die Männer bestimmt, die [[Kenaʿan|Kənaʿan]] verteilen sollen, ist sein Sohn [[Paltiʾel|Paltīʾél]] darunter (*Numeri* 34:26).
+ʿAzzān gehört zum Stamm [[Yissakhar|Yissākhāř]]. Als man die Männer bestimmt, die [[Kenaʿan|Kənaʿan]] verteilen sollen, ist sein Sohn [[Paltiʾel|PaltīʾÉl]] darunter (*Numeri* 34:26).
 
 Der Stamm ist einer der größten: vierundsechzigtausenddreihundert Mann bei der letzten Zählung (*Numeri* 26:25). Das Oberhaupt, das ihn vertritt, muss also aus einer angesehenen Familie kommen. Über ʿAzzān selbst sagt der Text nichts.
 
 ## Siehe auch
 
-Der Sohn: [[Paltiʾel|Paltīʾél]].
+Der Sohn: [[Paltiʾel|PaltīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Der Sohn: [[Paltiʾel|Paltīʾél]].
 ## Source
 
 5821 · עַזָּן
+
+Nature : personne

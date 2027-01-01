@@ -1,4 +1,4 @@
-# Yədīʿăʾél, hijo de Məshèlèmyāhū
+# YədīʿăʾÉl, hijo de MəshèlèmYāhū
 
 ## Pronunciación
 
@@ -10,25 +10,25 @@
 
 ## El **Shém**
 
-(*Yədīʿăʾél* / יְדִיעֲאֵל) reúne el verbo *yādaʿ*, conocer, y **ʾÉl**, Dios. Se puede entender «el que conoce a Dios» o «aquel a quien Dios conoce».
+(*YədīʿăʾÉl* / יְדִיעֲאֵל) reúne el verbo *yādaʿ*, conocer, y **ʾÉl**, Dios. Se puede entender «el que conoce a Dios» o «aquel a quien Dios conoce».
 
 ## El hermano del consejero
 
-Yədīʿăʾél es el segundo hijo de [[Meshelemyahu|Məshèlèmyāhū]], un portero de la familia de [[Qoraḥ|Qořaḥ]] (*1 Crónicas* 26:2). El primogénito, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], es conocido por sus buenos consejos, y recibe su propia puerta, al septentrión (*1 Crónicas* 26:14). Del segundo, solo se dice el rango. Es uno de los dieciocho hijos y hermanos de esta casa, «*hombres de valor*» (*1 Crónicas* 26:9).
+YədīʿăʾÉl es el segundo hijo de [[Meshelemyahu|MəshèlèmYāhū]], un portero de la familia de [[Qoraḥ|Qořaḥ]] (*1 Crónicas* 26:2). El primogénito, [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], es conocido por sus buenos consejos, y recibe su propia puerta, al septentrión (*1 Crónicas* 26:14). Del segundo, solo se dice el rango. Es uno de los dieciocho hijos y hermanos de esta casa, «*hombres de valor*» (*1 Crónicas* 26:9).
 
 ## Ver también
 
-Su casa: [[Meshelemyahu|Məshèlèmyāhū]], su padre.
+Su casa: [[Meshelemyahu|MəshèlèmYāhū]], su padre.
 
-Sus hermanos: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] y [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Sus hermanos: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] y [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél, jefe de mil de Mənashshèh]]
-- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél, hijo de Binyāmin]]
-- [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél, hijo de Shimřī]]
+- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|YədīʿăʾÉl, jefe de mil de Mənashshèh]]
+- [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl, hijo de Binyāmin]]
+- [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl, hijo de Shimřī]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras tres personas lo llevan.
 — · יְדִיעֲאֵל
 
 Varias personas llevan este nombre; el número 3043 es el de todas ellas.
+
+Nature : personne

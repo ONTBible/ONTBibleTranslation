@@ -13,7 +13,7 @@ Se enrolla una tela, un carro da la vuelta al poste: (*helissō* / ἑλίσσω
 
 En la *Bəřīth Ḥădāshāh*, lo que se enrolla es el cielo. La carta a los hebreos habla de los **shāmayim**, que envejecerán como un vestido: «*y como un manto los* helixeis» (*Hebreos* 1:12). Cita un salmo, donde el hebreo dice otra cosa: los cambiarás, y pasarán (*Salmos* 102:27 (102:26)). La Septuaginta, la traducción griega de la Biblia hebrea, tenía ya ahí *helixeis*.
 
-El *Apocalipsis* cambia de objeto: «*el* **shāmayim** *se retiró como un rollo* helissomenon» (*Apocalipsis* 6:14). La imagen está en [[Yeshaʿyahu|Yəshaʿyāhū]]: los **shāmayim** «*serán enrollados como un rollo*» (*Isaías* 34:4). También ahí la Septuaginta emplea *helissō*.
+El *Apocalipsis* cambia de objeto: «*el* **shāmayim** *se retiró como un rollo* helissomenon» (*Apocalipsis* 6:14). La imagen está en [[Yeshaʿyahu|YəshaʿYāhū]]: los **shāmayim** «*serán enrollados como un rollo*» (*Isaías* 34:4). También ahí la Septuaginta emplea *helissō*.
 
 ## Cómo lo sabemos
 

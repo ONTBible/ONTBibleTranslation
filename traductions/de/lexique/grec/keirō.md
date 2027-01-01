@@ -10,7 +10,7 @@
 
 Unter der Klinge fällt die Wolle, und das Haar fällt genauso: (*keirō* / κείρω) heißt scheren, kurz schneiden. Bei den Griechen schnitt man sich zum Zeichen der Trauer die Haare ab.
 
-Ein Mann liest auf seinem Wagen eine Stelle aus [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Wie ein Lamm, stumm vor dem, der es* keirantos, *so öffnet er seinen Mund nicht*“ (*Apostelgeschichte* 8:32). Im Hebräischen steht hier *gāzaz*, „scheren“, und das Tier ist ein Mutterschaf (*Jesaja* 53:7).
+Ein Mann liest auf seinem Wagen eine Stelle aus [[Yeshaʿyahu|YəshaʿYāhū]]: „*Wie ein Lamm, stumm vor dem, der es* keirantos, *so öffnet er seinen Mund nicht*“ (*Apostelgeschichte* 8:32). Im Hebräischen steht hier *gāzaz*, „scheren“, und das Tier ist ein Mutterschaf (*Jesaja* 53:7).
 
 In [[Kenkhreai]] hat sich jemand die Haare schneiden lassen, „*denn er hatte ein Gelübde*“ (*Apostelgeschichte* 18:18). [[Shaʾul-de-Tarsos|Shāʾūl]] ist das Subjekt des Satzes, aber [[Akulas]] wird unmittelbar davor genannt. Man kann es auf den einen oder auf den anderen beziehen.
 

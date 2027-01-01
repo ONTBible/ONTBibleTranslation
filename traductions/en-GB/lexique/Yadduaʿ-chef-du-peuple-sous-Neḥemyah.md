@@ -1,4 +1,4 @@
-# Yaddūaʿ, leader of the people under Nəḥèmyāh
+# Yaddūaʿ, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -39,3 +39,5 @@ One other person bears it.
 — · יַדּוּעַ
 
 Several people bear this name; the number 3037 belongs to all of them.
+
+Nature : personne

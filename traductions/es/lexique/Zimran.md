@@ -16,13 +16,13 @@
 
 [[ʾAvraham|ʾAvřāhām]] es ya muy viejo cuando toma a [[Qeturah|Qətūřāh]] como **ʾishshāh**. Zimřān es el primer hijo que ella le da (*Génesis* 25:2).
 
-No por eso es el primogénito de su padre: [[Yishmaʿeʾl|Yishmāʿéʾl]] y [[Yitsḥaq|Yitsḥāq]] nacieron mucho antes que él. *1 Crónicas* 1:32 copia su nombre, siempre a la cabeza de los seis. La Biblia no añade nada, ni siquiera el nombre de un hijo.
+No por eso es el primogénito de su padre: [[Yishmaʿeʾl|YishmāʿÉʾl]] y [[Yitsḥaq|Yitsḥāq]] nacieron mucho antes que él. *1 Crónicas* 1:32 copia su nombre, siempre a la cabeza de los seis. La Biblia no añade nada, ni siquiera el nombre de un hijo.
 
 ## Ver también
 
 Sus padres: [[ʾAvraham|ʾAvřāhām]], su padre, y [[Qeturah|Qətūřāh]], su madre.
 
-Sus hermanos: [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Midyan|Midyān]], [[Yishbaq|Yishbāq]] y [[Shuaḥ|Shūaḥ]].
+Sus hermanos: [[Yishmaʿeʾl|YishmāʿÉʾl]], [[Yitsḥaq|Yitsḥāq]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Midyan|Midyān]], [[Yishbaq|Yishbāq]] y [[Shuaḥ|Shūaḥ]].
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ Sus hermanos: [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Yoqsh
 ## Source
 
 2175 · זִמְרָן
+
+Nature : personne

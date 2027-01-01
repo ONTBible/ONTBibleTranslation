@@ -14,7 +14,7 @@
 
 ## Un antepasado del cantor ʾĀsāf
 
-[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] está a la derecha de [[Heman-le-chanteur|Hémān]] cuando se canta (*1 Crónicas* 6:24 (6:39)). El libro remonta la línea de sus padres hasta [[Lewi-fils-de-Yaʿaqov|Léwī]]. En ella, ʾÉthān es «*hijo de [[Zimmah-fils-de-Shimʿi|Zimmāh]]*» y padre de [[ʿIddo-fils-de-Yoʾaḥ|ʿĂdāyāh]] (*1 Crónicas* 6:26-27 (6:41-42)).
+[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] está a la derecha de [[Heman-le-chanteur|Hémān]] cuando se canta (*1 Crónicas* 6:24 (6:39)). El libro remonta la línea de sus padres hasta [[Lewi-fils-de-Yaʿaqov|Léwī]]. En ella, ʾÉthān es «*hijo de [[Zimmah-fils-de-Shimʿi|Zimmāh]]*» y padre de [[ʿIddo-fils-de-Yoʾaḥ|ʿĂdāYāh]] (*1 Crónicas* 6:26-27 (6:41-42)).
 
 La otra lista del capítulo pone en ese lugar a [[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]], también hijo de [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Crónicas* 6:6 (6:21)). Es quizá el mismo hombre, o su hermano. Nada lo dice.
 
@@ -24,7 +24,7 @@ Dos versículos más adelante aparece [[ʾEtan-fils-de-Qishi|otro ʾÉthān]]. E
 
 Su casa: [[Zimmah-fils-de-Shimʿi|Zimmāh]], su padre.
 
-Su hijo: [[ʿIddo-fils-de-Yoʾaḥ|ʿĂdāyāh]], a quien la otra lista llama [[ʿIddo-fils-de-Yoʾaḥ|ʿIddō]].
+Su hijo: [[ʿIddo-fils-de-Yoʾaḥ|ʿĂdāYāh]], a quien la otra lista llama [[ʿIddo-fils-de-Yoʾaḥ|ʿIddō]].
 
 ## El mismo nombre
 
@@ -46,3 +46,5 @@ Otras tres personas lo llevan.
 — · אֵיתָן
 
 Varias personas llevan este nombre; el número 387 es el de todas ellas.
+
+Nature : personne

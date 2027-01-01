@@ -33,3 +33,5 @@ Children: [[Bet-Rafaʾ|Béth Řāfāʾ]], [[Paseaḥ-fils-de-ʾEshton|Pāséaḥ
 ## Source
 
 850 · אֶשְׁתּוֹן
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Ḥăshavyāh, Sohn von ʾĂmatsyāh
+# ḤăshavYāh, Sohn von ʾĂmatsYāh
 
 ## Aussprache
 
@@ -11,15 +11,15 @@
 
 ## Der **Shém**
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה). Der Name bedeutet „Yāh hat beachtet“. Yāh ist eine Kurzform von **YHWH**.
+(*ḤăshavYāh* / חֲשַׁבְיָה). Der Name bedeutet „Yāh hat beachtet“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Drei Namen mit Yāh
 
-Ein Vers in der Liste der Sänger enthält nur drei Namen: Ḥăshavyāh, [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]], seinen Vater, und [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]], seinen Großvater (*1. Chronik* 6:30 (6:45)). Alle drei enden auf Yāh. Drei Generationen lang hat diese Familie aus [[Lewi|Léwī]] also den Namen von **YHWH** in den Namen eines ihrer Söhne gelegt.
+Ein Vers in der Liste der Sänger enthält nur drei Namen: ḤăshavYāh, [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh]], seinen Vater, und [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh]], seinen Großvater (*1. Chronik* 6:30 (6:45)). Alle drei enden auf Yāh. Drei Generationen lang hat diese Familie aus [[Lewi|Léwī]] also den Namen von **YHWH** in den Namen eines ihrer Söhne gelegt.
 
 ## Siehe auch
 
-Das Haus: [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]], der Vater.
+Das Haus: [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh]], der Vater.
 
 Der Sohn: [[Mallukh-fils-de-Ḥashavyah|Mallūkh]].
 
@@ -27,12 +27,12 @@ Der Sohn: [[Mallukh-fils-de-Ḥashavyah|Mallūkh]].
 
 Sechs weitere Personen tragen ihn.
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh aus der Familie von Ḥilqiyyāh]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh, Oberhaupt in Qəʿīlāh]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh, Sohn von Būnnī]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh, Sohn von Mattanyāh]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh, Sohn von Qəmūʾél]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh, aus Kāsifyāʾ gekommen]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh aus der Familie von ḤilqiYYāh]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh, Oberhaupt in Qəʿīlāh]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh, Sohn von Būnnī]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh, Sohn von MattanYāh]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh, Sohn von QəmūʾÉl]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh, aus Kāsifyāʾ gekommen]]
 
 ## Woher wir das wissen
 
@@ -46,3 +46,5 @@ Sechs weitere Personen tragen ihn.
 — · חֲשַׁבְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2811 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʾÈlyāqīm, hijo de Ḥilqiyyāhū
+# ʾÈlyāqīm, hijo de ḤilqiYYāhū
 
 ## Pronunciación
 
@@ -14,8 +14,8 @@
 
 ## Varios hombres bajo este nombre
 
-- ==el hijo de [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū]]==, que está *sobre la casa* en tiempos de [[Ḥizqiyyāhū]] (Isaías 22:20-25; 2 Reyes 18-19) — es de él de quien más habla el texto;
-- ==un hijo de [[Yoʾshiyyāhū]]==, a quien [[Pařʿoh]] [[Nekho|Nəkhoh]] hace rey cambiando su nombre por [[Yehoyaqim|Yəhōyāqīm]] (2 Reyes 23:34): el verbo se queda, y **ʾÉl** se convierte en *Yāh*;
+- ==el hijo de [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū]]==, que está *sobre la casa* en tiempos de [[ḤizqiYYāhū]] (Isaías 22:20-25; 2 Reyes 18-19) — es de él de quien más habla el texto;
+- ==un hijo de [[YoʾshiYYāhū]]==, a quien [[Pařʿoh]] [[Nekho|Nəkhoh]] hace rey cambiando su nombre por [[Yehoyaqim|Yəhōyāqīm]] (2 Reyes 23:34): el verbo se queda, y **ʾÉl** se convierte en *Yāh*;
 - un **kohén** que toca la trompeta en la dedicación de la muralla de [[Yerushalayim|Yəřūshālayim]] (Nehemías 12:41).
 
 Las dos genealogías griegas de las Bəsōřōth llevan también este nombre, Ἐλιακίμ, entre los antepasados de [[Yosef-epoux-de-Miryam|Yōséf]] (Mateo 1:13; Lucas 3:30).
@@ -24,7 +24,7 @@ Las dos genealogías griegas de las Bəsōřōth llevan también este nombre, �
 
 El cargo es primero de otro, [[Shèvnāʾ]], que se hace tallar una tumba en la roca. Se ha encontrado una tumba de ese tipo frente a la ciudad, en Silwān. La inscripción del dintel, dañada, nombra a un hombre cuyo nombre termina en *-yāhū*, «*que está sobre la casa*». Muchos reconocen en él a [[Shevnaʾ|Shèvnāʾ]], sin poder probarlo.
 
-**YHWH** lo expulsa, y luego llama: «*en aquel día llamaré a mi servidor ʾÈlyāqīm, hijo de [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū]]*» (Isaías 22:20).
+**YHWH** lo expulsa, y luego llama: «*en aquel día llamaré a mi servidor ʾÈlyāqīm, hijo de [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū]]*» (Isaías 22:20).
 
 La escena es una investidura, hecha de gestos: «*lo vestiré con tu túnica, lo ceñiré con tu cinturón, pondré tu poder en su mano*». ==Y será un padre== para el habitante de [[Yerushalayim|Yəřūshālayim]] y para la casa de [[Yehudah|Yəhūdāh]] (22:21). Luego la llave: «*pondré sobre su hombro la llave de la casa de* [[Dāwid]]; *abrirá, y nadie cerrará; cerrará, y nadie abrirá*» (22:22).
 
@@ -36,7 +36,7 @@ Entonces, el último versículo: «*en aquel día, la estaca clavada en un lugar
 
 ## Sobre la muralla
 
-Cuando el ejército de [[ʾAssur|ʾAshshūř]] está al pie de [[Yerushalayim|Yəřūshālayim]], es ʾÈlyāqīm, ==que está sobre la casa==, quien sale al frente de los tres hombres del rey, con [[Shevnaʾ|Shèvnāʾ]] el escriba y [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] hijo de [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf]] (2 Reyes 18:18). Con los otros dos, pide al oficial: «*habla a tus servidores en arameo, lo comprendemos; no nos hables en la lengua de [[Yehudah|Yəhūdāh]] a oídos del pueblo que está sobre la muralla*» (18:26). El oficial se niega. Vuelven al rey ==con las ropas rasgadas== (18:37), y el rey los envía a [[Yeshaʿyahu|Yəshaʿyāhū]] (19:2).
+Cuando el ejército de [[ʾAssur|ʾAshshūř]] está al pie de [[Yerushalayim|Yəřūshālayim]], es ʾÈlyāqīm, ==que está sobre la casa==, quien sale al frente de los tres hombres del rey, con [[Shevnaʾ|Shèvnāʾ]] el escriba y [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] hijo de [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf]] (2 Reyes 18:18). Con los otros dos, pide al oficial: «*habla a tus servidores en arameo, lo comprendemos; no nos hables en la lengua de [[Yehudah|Yəhūdāh]] a oídos del pueblo que está sobre la muralla*» (18:26). El oficial se niega. Vuelven al rey ==con las ropas rasgadas== (18:37), y el rey los envía a [[Yeshaʿyahu|YəshaʿYāhū]] (19:2).
 
 ## En qué se convierte la llave
 
@@ -44,7 +44,7 @@ La llave de Isaías 22:22 vuelve casi palabra por palabra en la visión de [[Yo�
 
 ## Ver también
 
-Aquel a quien sustituye: [[Shèvnāʾ]]. Su rey: [[Ḥizqiyyāhū]]. El rey que llevaba este nombre antes de recibir otro: [[Yehoyaqim|Yəhōyāqīm]].
+Aquel a quien sustituye: [[Shèvnāʾ]]. Su rey: [[ḤizqiYYāhū]]. El rey que llevaba este nombre antes de recibir otro: [[Yehoyaqim|Yəhōyāqīm]].
 
 Lo que dicen el nombre y la estaca: **qūm**, **māqōm**, **kāvōd**.
 
@@ -68,3 +68,5 @@ Otras tres personas lo llevan.
 — · אֶלְיָקִים
 
 Varias personas llevan este nombre; el número 471 es el de todas ellas.
+
+Nature : personne

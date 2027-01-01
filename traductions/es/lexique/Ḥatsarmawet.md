@@ -36,3 +36,5 @@ Su casa: [[Yoqtān]] su padre, [[ʿÉvèř]] su abuelo. El hermano más conocido
 ## Source
 
 2700 · חֲצַרְמָוֶת
+
+Nature : personne · lieu

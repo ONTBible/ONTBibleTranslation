@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] está en el Templo, «*mientras* hierateuein, *en el turno de su grupo, delante de* **ʾĔlohīm**» (*Lucas* 1:8). El verbo (*hierateuō* / ἱερατεύω) dice ejercer de **kohén**. Las inscripciones griegas lo emplean para los sacerdotes y las sacerdotisas de sus dioses.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] está en el Templo, «*mientras* hierateuein, *en el turno de su grupo, delante de* **ʾĔlohīm**» (*Lucas* 1:8). El verbo (*hierateuō* / ἱερατεύω) dice ejercer de **kohén**. Las inscripciones griegas lo emplean para los sacerdotes y las sacerdotisas de sus dioses.
 
 El hebreo tiene un verbo muy cercano, *kāhan*, de la misma raíz que **kohén**. Diez de los trece usos comparados de la Septuaginta, la traducción griega, lo traducen. Así ocurre con [[ʾAharon|ʾAhăřon]] y sus hijos, a quienes [[Mosheh|Moshèh]] debe hacer que se acerquen para cumplir ese oficio (*Éxodo* 28:1).
 

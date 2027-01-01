@@ -41,7 +41,7 @@ Yet the same book says that **YHWH** spoke to him “*face to face, as a man spe
 
 He dies in the land of [[Mōʾāv]], at a hundred and twenty, his eyes still clear. He has seen the land from afar. He is buried in a valley, and “*no one has known his grave, to this day*” (*Deuteronomy* 34:6-7).
 
-“*No **nāvīʾ** like Moshèh has risen again in [[Yisraʾel|Yisřāʾél]], one whom **YHWH** knew face to face*” (34:10).
+“*No **nāvīʾ** like Moshèh has risen again in [[Yisraʾel|YisřāʾÉl]], one whom **YHWH** knew face to face*” (34:10).
 
 ## In Greek
 
@@ -66,3 +66,5 @@ The name takes an ending in *-ēs*, which changes with the sentence: *Mōuseōs*
 
 4872 · מֹשֶׁה
 G3475 · Μωϋσῆς
+
+Nature : personne

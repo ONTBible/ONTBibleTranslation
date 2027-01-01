@@ -25,7 +25,7 @@ Su casa: [[Yosef-pere-de-Yigʾal|Yōséf]], su padre.
 Otras dos personas lo llevan.
 
 - [[Yigʾal-fils-de-Natan|Yigʾāl, hijo de Nāthān]]
-- [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl, hijo de Shəmaʿyāh]]
+- [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl, hijo de ShəmaʿYāh]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras dos personas lo llevan.
 — · יִגְאָל
 
 Varias personas llevan este nombre; el número 3008 es el de todas ellas.
+
+Nature : personne

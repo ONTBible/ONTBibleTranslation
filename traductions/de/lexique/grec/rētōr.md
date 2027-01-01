@@ -10,7 +10,7 @@
 
 In [[Athenai|Athēnai]] sind die *rētores* die Männer, die vor der Volksversammlung das Wort ergreifen. Der (*rētōr* / ῥήτωρ) ist der Mann, dessen Beruf das Reden ist: Redner, Anwalt, später Lehrer der Redekunst. Unsere „Rhetorik“ gehört zu dieser Familie.
 
-Einer von ihnen spricht gegen [[Shaʾul-de-Tarsos|Shāʾūl]]. Der **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] kommt herab „*mit einigen Ältesten und einem gewissen* rētōr, [[Tertullos]]“, und sie erheben Klage vor dem Statthalter (*Apostelgeschichte* 24:1). [[Tertullos]] beginnt mit einem Kompliment. [[Felix|Fēlix]], sagt er, verdanke man einen großen **shālōm** (24:2-3).
+Einer von ihnen spricht gegen [[Shaʾul-de-Tarsos|Shāʾūl]]. Der **kohén gādōl** [[Ḥananyah-le-kohen-gadol|ḤănanYāh]] kommt herab „*mit einigen Ältesten und einem gewissen* rētōr, [[Tertullos]]“, und sie erheben Klage vor dem Statthalter (*Apostelgeschichte* 24:1). [[Tertullos]] beginnt mit einem Kompliment. [[Felix|Fēlix]], sagt er, verdanke man einen großen **shālōm** (24:2-3).
 
 ## Woher wir das wissen
 

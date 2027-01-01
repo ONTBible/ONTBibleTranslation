@@ -27,3 +27,5 @@ Mařsənāʾ es el sexto de los siete grandes de [[Paras|Pāřas]] y de [[Madai|
 ## Source
 
 4826 · מַרְסְנָא
+
+Nature : personne

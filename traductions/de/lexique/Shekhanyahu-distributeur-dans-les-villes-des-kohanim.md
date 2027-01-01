@@ -1,4 +1,4 @@
-# Shəkhanyāhū, Verteiler in den Städten der kohănīm
+# ShəkhanYāhū, Verteiler in den Städten der kohănīm
 
 ## Aussprache
 
@@ -13,17 +13,17 @@
 
 ## Der **Shém**
 
-(*Shəkhanyāhū* / שְׁכַנְיָהוּ) bedeutet „**YHWH** hat Wohnung genommen“, von *shākhan*, wohnen.
+(*ShəkhanYāhū* / שְׁכַנְיָהוּ) bedeutet „**YHWH** hat Wohnung genommen“, von *shākhan*, wohnen.
 
 ## Der letzte der sechs
 
-Shəkhanyāhū beschließt die Liste der Männer, die in die Städte der **kohănīm** geschickt werden (*2. Chronik* 31:15). Sie verteilen nicht auf gut Glück. Verzeichnisse sagen, wer ein Recht auf einen Anteil hat: die **kohănīm** nach Familien, die [[Lewi|Ləwiyyim]] ab zwanzig Jahren, und auch ihre Frauen, ihre Söhne und ihre Töchter (*2. Chronik* 31:17-18). Selbst die, die auf den Feldern rings um die Städte leben, bekommen ihren (*2. Chronik* 31:19).
+ShəkhanYāhū beschließt die Liste der Männer, die in die Städte der **kohănīm** geschickt werden (*2. Chronik* 31:15). Sie verteilen nicht auf gut Glück. Verzeichnisse sagen, wer ein Recht auf einen Anteil hat: die **kohănīm** nach Familien, die [[Lewi|Ləwiyyim]] ab zwanzig Jahren, und auch ihre Frauen, ihre Söhne und ihre Töchter (*2. Chronik* 31:17-18). Selbst die, die auf den Feldern rings um die Städte leben, bekommen ihren (*2. Chronik* 31:19).
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Shekhanyahu-kohen-du-dixieme-tour|Shəkhanyāhū, kohén der zehnten Dienstabteilung]]
+- [[Shekhanyahu-kohen-du-dixieme-tour|ShəkhanYāhū, kohén der zehnten Dienstabteilung]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · שְׁכַנְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 7935 gehört ihnen allen.
+
+Nature : personne

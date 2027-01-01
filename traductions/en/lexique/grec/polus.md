@@ -27,7 +27,7 @@ To compare, Greek says *pleiōn*, “more”. In the Temple, [[Yeshuaʿ-de-Natsr
 
 In English, “many” often means “not all”. The Greek *polloi*, “many people”, does not necessarily say that. [[Shaʾul-de-Tarsos|Shāʾūl]] sets *hoi polloi*, “the many”, against one man: through the obedience of one, “*the* polloi *will be made* **tsaddīqīm**” (*Romans* 5:19). One sentence earlier, he had written “*all human beings*” (*Romans* 5:18).
 
-Behind this you may hear a sentence of [[Yeshaʿyahu|Yəshaʿyāhū]] about the servant, who will make “*lā-řabbīm*”, the many, **tsaddīq** (*Isaiah* 53:11). *Řabbīm* is the plural of *řav*. The same expression without the article appears in [[Markos|Mařqūs]]: the son of man came “*to give his* **nèfèsh** *as a ransom for* pollōn” (*Mark* 10:45). How far this number reaches, the sentence does not say.
+Behind this you may hear a sentence of [[Yeshaʿyahu|YəshaʿYāhū]] about the servant, who will make “*lā-řabbīm*”, the many, **tsaddīq** (*Isaiah* 53:11). *Řabbīm* is the plural of *řav*. The same expression without the article appears in [[Markos|Mařqūs]]: the son of man came “*to give his* **nèfèsh** *as a ransom for* pollōn” (*Mark* 10:45). How far this number reaches, the sentence does not say.
 
 ## How we know this
 

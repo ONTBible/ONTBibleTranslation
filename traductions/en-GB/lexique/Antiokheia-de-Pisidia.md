@@ -16,7 +16,7 @@ It is far from the sea, on a high plateau, in the heart of what is now Turkey. [
 
 ## Two Sabbaths
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] and [[Barnabas]] come up from [[Perge|Pergē]]. On the Sabbath, they sit down in the synagogue. They are invited to speak. [[Shaʾul-de-Tarsos|Shāʾūl]] stands up and tells the story of [[Yisraʾel|Yisřāʾél]], down to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Acts of the Apostles* 13:14-41). They are asked to speak of it again on the next Sabbath (*Acts of the Apostles* 13:42).
+[[Shaʾul-de-Tarsos|Shāʾūl]] and [[Barnabas]] come up from [[Perge|Pergē]]. On the Sabbath, they sit down in the synagogue. They are invited to speak. [[Shaʾul-de-Tarsos|Shāʾūl]] stands up and tells the story of [[Yisraʾel|YisřāʾÉl]], down to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Acts of the Apostles* 13:14-41). They are asked to speak of it again on the next Sabbath (*Acts of the Apostles* 13:42).
 
 ==On that day, almost the whole city comes to listen== (*Acts of the Apostles* 13:44). This crowd makes some of the [[Ioudaioi|Yəhūdīm]] jealous. They contradict [[Shaʾul-de-Tarsos|Shāʾūl]]. He answers that he is turning to the **gōyim**, the other peoples. His opponents stir up against him important women and men of the city, and he is driven out with [[Barnabas]]. The two men shake the dust from their feet and leave (*Acts of the Apostles* 13:50-51).
 
@@ -34,3 +34,5 @@ The neighbouring country: [[Pisidia]]. The other city of the same name: [[Antiok
 ## Source
 
 G490 · Ἀντιόχεια
+
+Nature : lieu

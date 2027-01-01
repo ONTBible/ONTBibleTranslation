@@ -12,7 +12,7 @@
 
 Un rey contesta a una petición, un juez da su decisión, un dios le responde a quien le pregunta: las tres respuestas se llaman (*khrēmatismos* / χρηματισμός). Es una palabra oficial, esperada, que resuelve un asunto.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] recuerda la queja de [[ʾEliyyahu|ʾÉliyyāhū]]: mataron a los **nəvīʾīm**, y él se quedó solo. «*Pero ¿qué le dice el* khrēmatismos? *Me he reservado siete mil hombres, que no han doblado la rodilla ante* [[Baʿal]]» (*Romanos* 11:4). [[Shaʾul-de-Tarsos|Shāʾūl]] no nombra al que habla. En *1 Reyes* 19:18, es **YHWH**.
+[[Shaʾul-de-Tarsos|Shāʾūl]] recuerda la queja de [[ʾEliyyahu|ʾÉliYYāhū]]: mataron a los **nəvīʾīm**, y él se quedó solo. «*Pero ¿qué le dice el* khrēmatismos? *Me he reservado siete mil hombres, que no han doblado la rodilla ante* [[Baʿal]]» (*Romanos* 11:4). [[Shaʾul-de-Tarsos|Shāʾūl]] no nombra al que habla. En *1 Reyes* 19:18, es **YHWH**.
 
 ## Cómo lo sabemos
 

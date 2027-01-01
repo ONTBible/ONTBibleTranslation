@@ -30,3 +30,5 @@
 ## Source
 
 6265 · עֲתָיָה
+
+Nature : personne

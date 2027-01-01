@@ -35,3 +35,5 @@ Die Überschrift von *Psalm* 52 erinnert an diesen Verrat. Das Lied wendet sich 
 — · דֹּאֵג
 
 Die Nummer 1673 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

@@ -32,3 +32,5 @@ Su hijo: [[ʾElihud|ʾĔlīhūd]].
 G885 · Ἀχίμ
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀχείμ.
+
+Nature : personne

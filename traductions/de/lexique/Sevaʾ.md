@@ -18,7 +18,7 @@ Verwechsle ihn nicht mit [[Shevaʾ|Shəvāʾ]]. Im Hebräischen ist der erste Bu
 
 Dieser Vers ist *Psalmen* 72:10. Er spricht von einem gerechten König, der den Armen rettet: „*Die Könige von* [[Shevaʾ|Shəvāʾ]] *und von Səvāʾ werden eine Gabe überreichen*“. Sie kommen mit vollen Händen.
 
-*Jesaja* nennt sie zweimal. In 43:3 sagt **YHWH** zu [[Yisraʾel|Yisřāʾél]]: „*Ich habe [[Mitsrayim|Mitsřayim]] als Lösegeld für dich gegeben, [[Koush|Kūsh]] und Səvāʾ an deiner Stelle*“. In 45:14 sieht man sie endlich: „*die Səvāʾīm, hochgewachsene Männer*“.
+*Jesaja* nennt sie zweimal. In 43:3 sagt **YHWH** zu [[Yisraʾel|YisřāʾÉl]]: „*Ich habe [[Mitsrayim|Mitsřayim]] als Lösegeld für dich gegeben, [[Koush|Kūsh]] und Səvāʾ an deiner Stelle*“. In 45:14 sieht man sie endlich: „*die Səvāʾīm, hochgewachsene Männer*“.
 
 ==Bei *Jesaja* werden beide Male [[Mitsrayim|Mitsřayim]] und [[Koush|Kūsh]] mit ihm zusammen genannt.== Das ist ein guter Grund, dieses Volk in Afrika zu suchen.
 
@@ -37,3 +37,5 @@ Der Name, der ihm ähnelt: [[Shevaʾ|Shəvāʾ]].
 ## Source
 
 5434 · סְבָא
+
+Nature : personne · peuple

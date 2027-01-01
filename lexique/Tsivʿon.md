@@ -37,3 +37,5 @@ Ses enfants : [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]] et [[ʾAyyah-fils-de-Tsivʿon
 — · צִבְעוֹן
 
 Le numéro 6649 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

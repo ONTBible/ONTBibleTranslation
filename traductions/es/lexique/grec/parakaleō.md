@@ -26,7 +26,7 @@ Un leproso viene hacia [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], «parakalōn *y cayen
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, 30 de los 43 usos comparados corresponden a (*nāḥam* / נָחַם | *parakaleō* / παρακαλέω). Ese verbo hebreo dice el consuelo; dice también el pesar del que se vuelve atrás de lo que había decidido.
 
-*Mateo* deja oír ese fondo cuando cita a [[Yirmeyahu|Yiřməyāhū]]: [[Raḥel|Řāḥél]] llora a sus hijos «*y no quería* paraklēthēnai*, porque ya no están*» (*Mateo* 2:18). El hebreo tiene ahí *nāḥam* (*Jeremías* 31:15).
+*Mateo* deja oír ese fondo cuando cita a [[Yirmeyahu|YiřməYāhū]]: [[Raḥel|Řāḥél]] llora a sus hijos «*y no quería* paraklēthēnai*, porque ya no están*» (*Mateo* 2:18). El hebreo tiene ahí *nāḥam* (*Jeremías* 31:15).
 
 Los que han sido consolados pueden entonces consolar a su vez. **ʾĔlohīm** es «*el que nos* parakalōn *en toda nuestra angustia, para que podamos* parakalein *a los que están en cualquier angustia*» (*2 Corintios* 1:4).
 

@@ -30,7 +30,7 @@ Livnī（利弗尼¯）是 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）的孙�
 
 儿子：[[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]]（雅海思）。
 
-如果 Laʿdān（拉鄂达¯恩）真的就是他，那么还有：[[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]]（耶希¯埃勒）、[[Zetam|Zéthām]]（载撒¯姆）和 [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]]（约¯埃勒）。
+如果 Laʿdān（拉鄂达¯恩）真的就是他，那么还有：[[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl]]（耶希¯埃勒）、[[Zetam|Zéthām]]（载撒¯姆）和 [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl]]（约¯埃勒）。
 
 ## 同名的人
 
@@ -50,3 +50,5 @@ Livnī（利弗尼¯）是 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）的孙�
 — · לִבְנִי
 
 叫这个名字的不止一个人；编号 3845 是他们共用的。
+
+Nature : personne

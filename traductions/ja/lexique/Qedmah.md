@@ -13,9 +13,9 @@
 
 ## 十二人のいちばん下
 
-Qédmāh（ʿケーㇳ゙マー）は、[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の息子たちの一覧を締めくくります（*創世記* 25:15）。彼の後で、本文は数をまとめます。「*それぞれの民による十二人の長*」（*創世記* 25:16）。[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）への約束は果たされました（*創世記* 17:20）。
+Qédmāh（ʿケーㇳ゙マー）は、[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）の息子たちの一覧を締めくくります（*創世記* 25:15）。彼の後で、本文は数をまとめます。「*それぞれの民による十二人の長*」（*創世記* 25:16）。[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）への約束は果たされました（*創世記* 17:20）。
 
-*歴代誌上* 1:31も、彼の名を最後に挙げてから、こう結びます。「*これが[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の息子たちである*」。
+*歴代誌上* 1:31も、彼の名を最後に挙げてから、こう結びます。「*これが[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）の息子たちである*」。
 
 ## 戦いにいない者
 
@@ -25,9 +25,9 @@ Qédmāh（ʿケーㇳ゙マー）は、[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィ
 
 ## あわせて読む
 
-家：父[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）。
+家：父[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）。
 
-兄弟姉妹：[[Nevayot|Nəvāyōth]]（ネ˘ヴァーヨーㇲ゚）、[[Qedar|Qédāř]]（ʿケーダーㇽ）、[[ʾAdbeʾel|ʾAdbəʾél]]（アㇳ゙ベ˘エーㇽ゚）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（ミヴサーㇺ）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（ミㇱマーʿァ）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（ドゥーマー）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（マッサーʾ）、[[Ḥadad|Ḥădad]]（ʿハ˘ダㇳ゙）、[[Temaʾ|Témāʾ]]（テーマーʾ）、[[Yetur|Yətūř]]（イェ˘トゥーㇽ）、[[Nafish|Nāfīsh]]（ナーフィーㇱ）、[[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
+兄弟姉妹：[[Nevayot|Nəvāyōth]]（ネ˘ヴァーヨーㇲ゚）、[[Qedar|Qédāř]]（ʿケーダーㇽ）、[[ʾAdbeʾel|ʾAdbəʾÉl]]（アㇳ゙ベ˘エーㇽ゚）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（ミヴサーㇺ）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（ミㇱマーʿァ）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（ドゥーマー）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（マッサーʾ）、[[Ḥadad|Ḥădad]]（ʿハ˘ダㇳ゙）、[[Temaʾ|Témāʾ]]（テーマーʾ）、[[Yetur|Yətūř]]（イェ˘トゥーㇽ）、[[Nafish|Nāfīsh]]（ナーフィーㇱ）、[[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
 
 ## どうして分かるのか
 
@@ -38,3 +38,5 @@ Qédmāh（ʿケーㇳ゙マー）は、[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィ
 ## Source
 
 6929 · קֵדְמָה
+
+Nature : personne · peuple

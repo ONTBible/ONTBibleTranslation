@@ -35,3 +35,5 @@ Su región: [[Musia]]. Su provincia: [[Asia]]. El puerto donde se deja el barco:
 ## Source
 
 G98 · Ἀδραμυττηνός
+
+Nature : lieu

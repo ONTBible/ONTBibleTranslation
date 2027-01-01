@@ -11,11 +11,11 @@
 
 (*Mořdŏkhay* / מָרְדֳּכַי) — der Mordechai der deutschen Übersetzungen. Der Name ist nicht hebräisch: Man erkennt darin gewöhnlich ==[[Merodakh|Marduk]], den Gott von [[Bāvèl]]==. Die Form *Marduka* war in jener Zeit ein Männername: Eine Tafel aus der Zeit von Darius I. oder Xerxes nennt so einen persischen Beamten. Manche wollten darin diesen Mořdŏkhay sehen; nichts beweist es.
 
-Ein Sohn des Exils trüge also den Namen des Gottes des Reiches, das sein Volk verschleppt hat. Das ist kein Einzelfall: Auch [[Dāniyyéʾl]] bekommt in [[Bavel|Bāvèl]] einen neuen Namen (*Daniel* 1:7) — „*nach dem Namen meines Gottes*“, wird der König sagen (*Daniel* 4:5 (4:8)). ==Das Exil dringt bis in die Namen vor.==
+Ein Sohn des Exils trüge also den Namen des Gottes des Reiches, das sein Volk verschleppt hat. Das ist kein Einzelfall: Auch [[DāniyyÉʾl]] bekommt in [[Bavel|Bāvèl]] einen neuen Namen (*Daniel* 1:7) — „*nach dem Namen meines Gottes*“, wird der König sagen (*Daniel* 4:5 (4:8)). ==Das Exil dringt bis in die Namen vor.==
 
 ## Was der Text daraus macht
 
-„*Es war in [[Shushan|Shūshan]], der Festung, ein Yəhūdī; sein Name war Mořdŏkhay, Sohn von [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], Sohn von [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], Sohn von [[Qish-ancêtre-de-Mordokhay|Qīsh]], ein [[Binyamin|Yəmīnī]]*“ (*Ester* 2:5) — das heißt ein Mann aus [[Binyamin|Binyāmin]]. Der nächste Vers fährt fort: „*der verbannt worden war aus* [[Yerushalayim|Yəřūshālayim]] *mit [[Yehoyakhin|Yəkhonyāh]]*“, zur Zeit von [[Nevukhadnettsar|Nəvūkhadnètstsař]] (*Ester* 2:6). Im hebräischen Satz kann dieses „der“ sich auf Mořdŏkhay beziehen oder auf seinen Vorfahren [[Qish-ancêtre-de-Mordokhay|Qīsh]]. Die Grammatik erlaubt beides. Die Rechnung spricht für [[Qish-ancêtre-de-Mordokhay|Qīsh]]: Die Verbannung von [[Yehoyakhin|Yəkhonyāh]] ist von 597, und den König von *Ester* erkennt man gewöhnlich in Xerxes, der ab 486 herrscht.
+„*Es war in [[Shushan|Shūshan]], der Festung, ein Yəhūdī; sein Name war Mořdŏkhay, Sohn von [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], Sohn von [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], Sohn von [[Qish-ancêtre-de-Mordokhay|Qīsh]], ein [[Binyamin|Yəmīnī]]*“ (*Ester* 2:5) — das heißt ein Mann aus [[Binyamin|Binyāmin]]. Der nächste Vers fährt fort: „*der verbannt worden war aus* [[Yerushalayim|Yəřūshālayim]] *mit [[Yehoyakhin|YəkhonYāh]]*“, zur Zeit von [[Nevukhadnettsar|Nəvūkhadnètstsař]] (*Ester* 2:6). Im hebräischen Satz kann dieses „der“ sich auf Mořdŏkhay beziehen oder auf seinen Vorfahren [[Qish-ancêtre-de-Mordokhay|Qīsh]]. Die Grammatik erlaubt beides. Die Rechnung spricht für [[Qish-ancêtre-de-Mordokhay|Qīsh]]: Die Verbannung von [[Yehoyakhin|YəkhonYāh]] ist von 597, und den König von *Ester* erkennt man gewöhnlich in Xerxes, der ab 486 herrscht.
 
 Er zieht [[ʾÈstéř]] auf, die Tochter seines Onkels, die weder Vater noch Mutter mehr hat, und nimmt sie als Tochter an.
 
@@ -69,3 +69,5 @@ Mořdŏkhay
 — · מָרְדֳּכַי
 
 Mehrere Personen tragen diesen Namen; die Nummer 4782 gehört ihnen allen.
+
+Nature : personne

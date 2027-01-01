@@ -28,3 +28,5 @@ Sař-Səkhīm steht in der Liste, gefolgt von dem Titel *řav-sāřīs*, „Anf�
 ## Source
 
 8310 · שַׂרְ־סְכִים
+
+Nature : personne

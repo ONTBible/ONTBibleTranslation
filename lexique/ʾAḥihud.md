@@ -32,3 +32,5 @@ Sa maison : [[Shelomi|Shəlomī]] son père.
 ## Source
 
 282 · אֲחִיהוּד
+
+Nature : personne

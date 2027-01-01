@@ -24,3 +24,5 @@ Sulfur and fire fall on [[Sedom|Sədom]]. She is walking behind him. “*His **�
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

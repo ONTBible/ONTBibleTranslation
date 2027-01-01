@@ -1,4 +1,4 @@
-# Mahălalʾél, hijo de Qénān
+# MahălalʾÉl, hijo de Qénān
 
 ## Pronunciación
 
@@ -9,29 +9,29 @@
 
 ## El **Shém**
 
-*Mahălalʾél* (*Mahălalʾél* / מַהֲלַלְאֵל) reúne dos palabras: *mahălāl*, la alabanza, y **ʾÉl**. ==«La alabanza de **ʾÉl**»==. También se puede entender, con la Septuaginta: «el que alaba a **ʾÉl**».
+*MahălalʾÉl* (*MahălalʾÉl* / מַהֲלַלְאֵל) reúne dos palabras: *mahălāl*, la alabanza, y **ʾÉl**. ==«La alabanza de **ʾÉl**»==. También se puede entender, con la Septuaginta: «el que alaba a **ʾÉl**».
 
 Ya conoces la raíz, *hālal*. Es la de *haləlū-Yāh*, «alaben a *Yāh*», el grito que abre varios salmos (*Salmos* 113:1). La palabra *mahălāl* misma es rara: solo se lee una vez, en un proverbio donde el hombre es puesto a prueba «*por la alabanza que recibe*» (*Proverbios* 27:21).
 
 ## Dos generaciones después de la llamada
 
-En tiempos de [[ʾĔnōsh]], «*se empezó a llamar el **Shém** de* **YHWH**» (*Génesis* 4:26). [[ʾĔnōsh]] engendró a [[Qénān]], y [[Qénān]] engendró a Mahălalʾél. ==Dos generaciones después de la llamada nace un hombre cuyo nombre es una alabanza.==
+En tiempos de [[ʾĔnōsh]], «*se empezó a llamar el **Shém** de* **YHWH**» (*Génesis* 4:26). [[ʾĔnōsh]] engendró a [[Qénān]], y [[Qénān]] engendró a MahălalʾÉl. ==Dos generaciones después de la llamada nace un hombre cuyo nombre es una alabanza.==
 
 El texto no relaciona las dos cosas. Es la ONT la que las pone una al lado de la otra, porque el mismo linaje las lleva.
 
-El otro linaje conoce también nombres con **ʾÉl**: [[Meḥouyaʾel|Məḥūyāʾél]] y [[Metoushaʾel|Məthūshāʾél]]. Un nombre no basta, pues, para decir de qué lado está uno.
+El otro linaje conoce también nombres con **ʾÉl**: [[Meḥouyaʾel|MəḥūyāʾÉl]] y [[Metoushaʾel|MəthūshāʾÉl]]. Un nombre no basta, pues, para decir de qué lado está uno.
 
 ## Lo que se sabe de él
 
 Engendró a [[Yèřèd]] a los sesenta y cinco años, y murió a los ochocientos noventa y cinco (*Génesis* 5:15-17). El texto no añade nada.
 
-Su nombre siguió vivo. Mucho más tarde, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], un hombre de [[Yehudah|Yəhūdāh]] tiene un antepasado que se llama también [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]] (*Nehemías* 11:4).
+Su nombre siguió vivo. Mucho más tarde, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], un hombre de [[Yehudah|Yəhūdāh]] tiene un antepasado que se llama también [[Mahalalʾel-pere-de-Shefatyah|MahălalʾÉl]] (*Nehemías* 11:4).
 
 ## En griego
 
 *ma-le-le-EL* — el acento va en *EL*.
 
-*Lucas* 3:37 lo llama (*Maleleēl* / Μαλελεήλ). El griego no escribe *h* en medio de una palabra: la de (*Mahălalʾél* / מַהֲלַלְאֵל) ha caído. El *ʾ* también, y en su lugar quedan dos vocales seguidas. Las tres *l* se han quedado. Pero ya no se oyen ni la alabanza ni **ʾÉl**.
+*Lucas* 3:37 lo llama (*Maleleēl* / Μαλελεήλ). El griego no escribe *h* en medio de una palabra: la de (*MahălalʾÉl* / מַהֲלַלְאֵל) ha caído. El *ʾ* también, y en su lugar quedan dos vocales seguidas. Las tres *l* se han quedado. Pero ya no se oyen ni la alabanza ni **ʾÉl**.
 
 ## Ver también
 
@@ -43,7 +43,7 @@ Aquel en cuyo tiempo se empezó a llamar: [[ʾĔnōsh]].
 
 Otra persona lo lleva.
 
-- [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél, padre de Shəfatyāh]]
+- [[Mahalalʾel-pere-de-Shefatyah|MahălalʾÉl, padre de ShəfatYāh]]
 
 ## Cómo lo sabemos
 
@@ -58,3 +58,5 @@ Otra persona lo lleva.
 G3121 · Μαλελεήλ
 
 Varias personas llevan este nombre; el número 4111 es el de todas ellas.
+
+Nature : personne

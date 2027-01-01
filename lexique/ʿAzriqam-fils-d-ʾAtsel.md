@@ -17,21 +17,21 @@
 
 ʿAzřīqām est le premier nommé des six fils d'[[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:38 et 9:44). Avec eux s'arrête la liste des descendants du roi [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-Un autre homme de ce nom, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|chef de la maison du roi]], est tué pendant une guerre entre [[Yisraʾel|Yisřāʾél]] et [[Yehudah|Yəhūdāh]] (*2 Chroniques* 28:7). On ne connaît aucun lien entre les deux.
+Un autre homme de ce nom, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|chef de la maison du roi]], est tué pendant une guerre entre [[Yisraʾel|YisřāʾÉl]] et [[Yehudah|Yəhūdāh]] (*2 Chroniques* 28:7). On ne connaît aucun lien entre les deux.
 
 ## Voir aussi
 
 Sa maison : [[ʾAtsel|ʾĀtsél]] son père.
 
-Ses frères : [[Bokhru|Bokhřū]], [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]], [[Sheʿaryah|Shəʿařyāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]] et [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
+Ses frères : [[Bokhru|Bokhřū]], [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]], [[Sheʿaryah|ShəʿařYāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]] et [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
 - [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām, chef de la maison d'ʾĀḥāz]]
-- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām, fils de Nəʿařyāh]]
-- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām, fils de Ḥăshavyāh]]
+- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām, fils de NəʿařYāh]]
+- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām, fils de ḤăshavYāh]]
 
 ## D'où nous le savons
 
@@ -45,3 +45,5 @@ Trois autres personnes le portent.
 — · עַזְרִיקָם
 
 Plusieurs personnes portent ce nom ; le numéro 5840 est le leur à toutes.
+
+Nature : personne

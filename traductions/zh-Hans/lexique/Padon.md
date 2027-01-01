@@ -22,3 +22,5 @@ Pādōn（帕¯多¯恩）家族在圣殿服事。他们属于 [[Netinim|nəthī
 ## Source
 
 6303 · פָּדוֹן
+
+Nature : personne

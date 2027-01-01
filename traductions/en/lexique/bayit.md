@@ -42,7 +42,7 @@ And further on: “***YHWH** announces to you that it is **YHWH** who will make 
 
 Between the two sentences, the word has turned over. [[Dawid|Dāwid]] was thinking of cedar and stone. **YHWH** is speaking ==of sons, and of the sons of those sons==. One of them will then build the house of stone (7:13).
 
-“House of [[Dawid|Dāwid]]” has remained the name of this family. You can read it outside the Bible too. In the 9th century BCE an Aramean king had a stone engraved, and it was found again at [[Dan|Dān]]. On it a victor boasts that he has defeated a king of [[Yisraʾel|Yisřāʾél]] and a king of *byt dwd*. ==For his enemies too, it was a house.==
+“House of [[Dawid|Dāwid]]” has remained the name of this family. You can read it outside the Bible too. In the 9th century BCE an Aramean king had a stone engraved, and it was found again at [[Dan|Dān]]. On it a victor boasts that he has defeated a king of [[Yisraʾel|YisřāʾÉl]] and a king of *byt dwd*. ==For his enemies too, it was a house.==
 
 ## Someone's house
 
@@ -64,7 +64,8 @@ And a psalm saw someone else settle under the roof of the great house, near the 
 
 ## Formes
 
-bayit · bayith · beit · beiti · beitekha · battim · ben-bayit · ben-meshiq beiti · kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
+bayit · bayith · beit · beiti · beitekha · battim · ben-meshiq beiti ·
+kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
 
 ## Source
 

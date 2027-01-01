@@ -1,4 +1,4 @@
-# ʾŪřiyyāh, standing to the right of ʿÈzřāʾ
+# ʾŪřiYYāh, standing to the right of ʿÈzřāʾ
 
 ## Pronunciation
 
@@ -12,21 +12,21 @@
 
 ## The **Shém**
 
-(*ʾŪřiyyāh* / אוּרִיָּה) means “flame of Yāh”, or else “my light is Yāh”. Yāh is a short form of **YHWH**.
+(*ʾŪřiYYāh* / אוּרִיָּה) means “flame of Yāh”, or else “my light is Yāh”. Yāh is a short form of **YHWH**.
 
 ## Since the light of morning
 
-ʾŪřiyyāh is on the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], fourth of six (*Nehemiah* 8:4). The reading began at daybreak.
+ʾŪřiYYāh is on the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], fourth of six (*Nehemiah* 8:4). The reading began at daybreak.
 
-At that time, another [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]] is the father of [[Meremot-fils-d-ʾUriyyah|Məřémōth]], a **kohén**. This [[Meremot-fils-d-ʾUriyyah|Məřémōth]] receives and weighs the silver and the gold brought back from [[Bavel|Bāvèl]] (*Ezra* 8:33), then repairs two sections of the wall (*Nehemiah* 3:4 and 3:21). Is he the man on the platform? The text gives the name alone, with no father and no trade.
+At that time, another [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]] is the father of [[Meremot-fils-d-ʾUriyyah|Məřémōth]], a **kohén**. This [[Meremot-fils-d-ʾUriyyah|Məřémōth]] receives and weighs the silver and the gold brought back from [[Bavel|Bāvèl]] (*Ezra* 8:33), then repairs two sections of the wall (*Nehemiah* 3:4 and 3:21). Is he the man on the platform? The text gives the name alone, with no father and no trade.
 
 ## The same name
 
 Three other people bear it.
 
-- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh, son of ha-Qōts]]
-- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh, kohén in the time of ʾĀḥāz]]
-- [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh, the Ḥittī]]
+- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh, son of ha-Qōts]]
+- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiYYāh, kohén in the time of ʾĀḥāz]]
+- [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh, the Ḥittī]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Three other people bear it.
 — · אוּרִיָּה
 
 Several people bear this name; the number 223 belongs to all of them.
+
+Nature : personne

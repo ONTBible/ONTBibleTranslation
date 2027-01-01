@@ -20,7 +20,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, offers only nine uses
 
 ### The olive tree
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] speaks of an olive tree, in which you recognize [[Yisraʾel|Yisřāʾél]]. Some branches have been broken off, and the wild olive, the **gōyim**, has been grafted in among them. The verb “to break” that he uses is of the same family as *klados*.
+[[Shaʾul-de-Tarsos|Shāʾūl]] speaks of an olive tree, in which you recognize [[Yisraʾel|YisřāʾÉl]]. Some branches have been broken off, and the wild olive, the **gōyim**, has been grafted in among them. The verb “to break” that he uses is of the same family as *klados*.
 
 “*If the root is* **qādōsh**, *the* kladoi *are too*” (*Romans* 11:16). And he warns the grafted branch: “*Do not boast at the expense of the* kladōn; […] *it is not you who carry the root, it is the root that carries you*” (*Romans* 11:18).
 

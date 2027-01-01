@@ -46,3 +46,5 @@
 ## Source
 
 4266 · מַחֲנַיִם
+
+Nature : lieu

@@ -26,3 +26,5 @@ In der Liste der ersten Rückkehr aus [[Bavel|Bāvèl]] zählt man 156 „*Söhn
 ## Source
 
 4047 · מַגְפִּיעָשׁ
+
+Nature : personne

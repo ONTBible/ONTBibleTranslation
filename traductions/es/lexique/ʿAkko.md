@@ -43,3 +43,5 @@ La tribu de esta costa: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Los otros puer
 
 5910 · עַכּוֹ
 G4424 · Πτολεμαΐς
+
+Nature : lieu

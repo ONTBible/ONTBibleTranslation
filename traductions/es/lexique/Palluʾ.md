@@ -18,7 +18,7 @@ Pallūʾ es el segundo de los cuatro hijos de [[Reʾuven-fils-de-Yaʿaqov|Řəʾ
 
 ## La tierra que se abre
 
-«*Los hijos de Pallūʾ: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]*» (*Números* 26:8). [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]] tiene tres hijos: [[Nemuʾel|Nəmūʾél]], [[Datan|Dāthān]] y [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]. En el desierto, los dos últimos se levantan contra [[Mosheh|Moshèh]] y [[ʾAharon|ʾAhăřon]], con el grupo de [[Qoraḥ|Qořaḥ]].
+«*Los hijos de Pallūʾ: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]*» (*Números* 26:8). [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]] tiene tres hijos: [[Nemuʾel|NəmūʾÉl]], [[Datan|Dāthān]] y [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]. En el desierto, los dos últimos se levantan contra [[Mosheh|Moshèh]] y [[ʾAharon|ʾAhăřon]], con el grupo de [[Qoraḥ|Qořaḥ]].
 
 ==«*La tierra abrió su boca y los tragó*»== (*Números* 26:10). El libro ya había contado la escena más arriba, en el capítulo 16. Allí solo decía que esos hombres eran hijos de [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], de la tribu de [[Reʾuven|Řəʾūvén]]. Es la lista de los clanes la que permite remontarse hasta Pallūʾ.
 
@@ -39,3 +39,5 @@ Su hijo: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]].
 ## Source
 
 6396 · פַּלּוּא
+
+Nature : personne

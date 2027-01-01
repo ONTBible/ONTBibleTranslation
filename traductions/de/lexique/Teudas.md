@@ -13,7 +13,7 @@
 
 ## Vierhundert Mann
 
-Man kennt Theudas nur durch eine Rede von [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], einem Lehrer der *tōřāh*. Der große Rat von [[Yerushalayim|Yəřūshālayim]] will die Gesandten von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] töten. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] rät abzuwarten, und er nennt dieses Beispiel.
+Man kennt Theudas nur durch eine Rede von [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], einem Lehrer der *tōřāh*. Der große Rat von [[Yerushalayim|Yəřūshālayim]] will die Gesandten von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] töten. [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] rät abzuwarten, und er nennt dieses Beispiel.
 
 Theudas trat auf und sagte, „*dass er jemand sei*“ (*Apostelgeschichte* 5:36). Etwa vierhundert Mann folgten ihm. Er wurde getötet, seine Anhänger zerstreuten sich, und nichts blieb davon übrig. Der Text sagt weder, woher er kam, noch, was er wollte, noch, wer ihn getötet hat.
 
@@ -27,3 +27,5 @@ Theudas trat auf und sagte, „*dass er jemand sei*“ (*Apostelgeschichte* 5:36
 G2333 · Θευδᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Θευδᾶς.
+
+Nature : personne

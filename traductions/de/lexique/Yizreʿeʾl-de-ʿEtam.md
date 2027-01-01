@@ -1,4 +1,4 @@
-# Yizřəʿèʾl von ʿÉtām
+# YizřəʿÈʾl von ʿÉtām
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Yizřəʿèʾl* / יִזְרְעֶאל). Der Name bedeutet „**ʾÉl** sät“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*YizřəʿÈʾl* / יִזְרְעֶאל). Der Name bedeutet „**ʾÉl** sät“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Der Name einer Stadt und zweier Männer
 
-Auch zwei Städte heißen [[Yizreʿeʾl|Yizřəʿèʾl]]. Die eine liegt im Norden. Die andere liegt im Bergland von [[Yehudah|Yəhūdāh]] (*Josua* 15:56), dem Stamm dieses Mannes.
+Auch zwei Städte heißen [[Yizreʿeʾl|YizřəʿÈʾl]]. Die eine liegt im Norden. Die andere liegt im Bergland von [[Yehudah|Yəhūdāh]] (*Josua* 15:56), dem Stamm dieses Mannes.
 
 Er ist der erste der drei Brüder, die mit der Stadt [[ʿEtam|ʿÉtām]] verbunden sind (*1. Chronik* 4:3). Der andere Mann mit diesem Namen ist [[Yizreʿeʾl-fils-de-Hosheaʿ|ein Sohn]] des **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]]. **YHWH** selbst wählt diesen Namen für das Kind (*Hosea* 1:4). Hier erklärt niemand die Wahl.
 
@@ -23,13 +23,13 @@ Er ist der erste der drei Brüder, die mit der Stadt [[ʿEtam|ʿÉtām]] verbund
 
 Das Haus: [[Ḥur-de-Yehudah|Ḥūř]], der Vater.
 
-Die Geschwister: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] und [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Die Geschwister: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] und [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl, Sohn von Hōshéaʿ]]
+- [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl, Sohn von Hōshéaʿ]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · יִזְרְעֶאל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3157 gehört ihnen allen.
+
+Nature : personne

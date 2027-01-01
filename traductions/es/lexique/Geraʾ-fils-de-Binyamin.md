@@ -20,7 +20,7 @@ Géřāʾ es el cuarto de los diez hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmi
 
 ## «Hijo de Géřāʾ»
 
-En tiempos de los **shofətīm**, [[Yisraʾel|Yisřāʾél]] paga un tributo a [[ʿEglon|ʿÈglōn]], **mèlèkh** de [[Moʾav|Mōʾāv]]. El que lo lleva es «[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]*, hijo de Géřāʾ*», un zurdo de la tribu de [[Binyamin|Binyāmin]]. Esconde una espada bajo la ropa y mata al rey (*Jueces* 3:15-21).
+En tiempos de los **shofətīm**, [[Yisraʾel|YisřāʾÉl]] paga un tributo a [[ʿEglon|ʿÈglōn]], **mèlèkh** de [[Moʾav|Mōʾāv]]. El que lo lleva es «[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]*, hijo de Géřāʾ*», un zurdo de la tribu de [[Binyamin|Binyāmin]]. Esconde una espada bajo la ropa y mata al rey (*Jueces* 3:15-21).
 
 Siglos separan a los dos hombres. «Hijo de Géřāʾ» quizá significa aquí «de la familia de Géřāʾ», a menos que el padre de [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] llevara el mismo nombre que el antepasado. En tiempos de [[Dawid|Dāwid]], hay todavía un Géřāʾ en la tribu: su hijo [[Shimʿi-fils-de-Geraʾ|Shimʿī]] insulta al **mèlèkh** que huye (*2 Samuel* 16:5).
 
@@ -28,7 +28,7 @@ Siglos separan a los dos hombres. «Hijo de Géřāʾ» quizá significa aquí �
 
 Su casa: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], su padre.
 
-Sus hermanos: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] y [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Sus hermanos: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] y [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
 Quizá su descendiente: [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]].
 
@@ -52,3 +52,5 @@ Otras tres personas lo llevan.
 — · גֵּרָא
 
 Varias personas llevan este nombre; el número 1617 es el de todas ellas.
+
+Nature : personne

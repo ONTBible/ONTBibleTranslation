@@ -49,3 +49,5 @@ Su línea: [[Shèlaḥ]] su hijo, luego [[ʿÉvèř]], [[Pèlèg]], y hasta [[ʾ
 
 775 · אַרְפַּכְשַׁד
 G742 · Ἀρφαξάδ
+
+Nature : personne

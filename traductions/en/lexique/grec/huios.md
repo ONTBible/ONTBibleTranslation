@@ -24,7 +24,7 @@ Hebrew calls “son of” whatever belongs to a group, a condition or a fate. Th
 
 ### The son of man
 
-In Hebrew, *ben ʾādām* means a human being. This is what [[Yeḥezqeʾl|Yəḥèzqéʾl]] hears himself called (*Ezekiel* 2:1). In Aramaic, [[Daniyyeʾl|Dāniyyéʾl]] sees someone coming with the clouds “*like a son of man*” (*Daniel* 7:13).
+In Hebrew, *ben ʾādām* means a human being. This is what [[Yeḥezqeʾl|YəḥèzqÉʾl]] hears himself called (*Ezekiel* 2:1). In Aramaic, [[Daniyyeʾl|DāniyyÉʾl]] sees someone coming with the clouds “*like a son of man*” (*Daniel* 7:13).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks of himself as “*the* huios *of man*” (*Mark* 2:10). Hardly anyone else calls him that; [[Stefanos]] does, at the moment of his death (*Acts of the Apostles* 7:56). The expression can let you hear both: the human being, and the one in the vision.
 

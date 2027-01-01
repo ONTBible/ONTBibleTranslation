@@ -30,3 +30,5 @@ Gīnath（ギーナㇲ゚）は、息子の[[Tivni|Tivnī]]（ティヴニー）
 ## Source
 
 1527 · גִּינַת
+
+Nature : personne

@@ -42,7 +42,7 @@ Und weiter: „***YHWH** kündigt dir an, dass **YHWH** dir ein Haus machen wird
 
 Zwischen den beiden Sätzen hat das Wort seine Bedeutung gewechselt. [[Dawid|Dāwid]] dachte an Zedern und Steine. **YHWH** spricht ==von Söhnen und von deren Söhnen==. Das Haus aus Stein baut dann der Sohn (7:13).
 
-„Haus von [[Dawid|Dāwid]]“ hieß diese Familie von da an, und nicht nur in der Bibel. Im 9. Jahrhundert vor unserer Zeitrechnung ließ ein aramäischer König einen Stein beschriften, den man in [[Dan|Dān]] wiedergefunden hat. Darauf rühmt sich ein Sieger, er habe einen König von [[Yisraʾel|Yisřāʾél]] geschlagen und einen König von *byt dwd*. ==Auch für seine Feinde war es ein Haus.==
+„Haus von [[Dawid|Dāwid]]“ hieß diese Familie von da an, und nicht nur in der Bibel. Im 9. Jahrhundert vor unserer Zeitrechnung ließ ein aramäischer König einen Stein beschriften, den man in [[Dan|Dān]] wiedergefunden hat. Darauf rühmt sich ein Sieger, er habe einen König von [[Yisraʾel|YisřāʾÉl]] geschlagen und einen König von *byt dwd*. ==Auch für seine Feinde war es ein Haus.==
 
 ## Ein Haus für YHWH
 
@@ -65,7 +65,8 @@ Und in einem Psalm zieht noch jemand ein, unter das Dach des großen Hauses, gle
 
 ## Formes
 
-bayit · bayith · beit · beiti · beitekha · battim · ben-bayit · ben-meshiq beiti · kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
+bayit · bayith · beit · beiti · beitekha · battim · ben-meshiq beiti ·
+kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
 
 ## Source
 

@@ -28,3 +28,5 @@ Alrededor de [[Shaʾul-de-Tarsos|Shāʾūl]], en el momento en que termina su ca
 G2890 · Κούαρτος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κούαρτος.
+
+Nature : personne

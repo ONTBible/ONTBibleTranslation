@@ -47,3 +47,5 @@ Woraus er kommt: der **mabbūl**.
 ## Source
 
 780 · אֲרָרָט
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# ʾĔlīshāmāʿ, Sohn von Yəqamyāh
+# ʾĔlīshāmāʿ, Sohn von YəqamYāh
 
 ## Aussprache
 
@@ -14,13 +14,13 @@
 
 ## Das Ende der Liste
 
-Die lange Abstammungslinie, die mit dem Knecht [[Yarḥaʿ|Yařḥāʿ]] begann, endet hier. ʾĔlīshāmāʿ, Sohn von [[Yeqamyah-fils-de-Shallum|Yəqamyāh]], ist der dreizehnte und letzte Name (*1. Chronik* 2:41).
+Die lange Abstammungslinie, die mit dem Knecht [[Yarḥaʿ|Yařḥāʿ]] begann, endet hier. ʾĔlīshāmāʿ, Sohn von [[Yeqamyah-fils-de-Shallum|YəqamYāh]], ist der dreizehnte und letzte Name (*1. Chronik* 2:41).
 
 Eine Liste endet oft in der Zeit, in der sie aufgestellt wurde. ʾĔlīshāmāʿ oder seine Kinder mussten vielleicht zeigen, woher sie kamen: aus [[Yehudah|Yəhūdāh]], durch die Tochter von [[Sheshan|Shéshān]]. Das ist eine Vermutung. Das Buch geht gleich danach zu den Söhnen von [[Kalev-fils-de-Ḥetsron|Kālév]] über.
 
 ## Siehe auch
 
-Das Haus: [[Yeqamyah-fils-de-Shallum|Yəqamyāh]], der Vater.
+Das Haus: [[Yeqamyah-fils-de-Shallum|YəqamYāh]], der Vater.
 
 ## Derselbe Name
 
@@ -30,7 +30,7 @@ Fünf weitere Personen tragen ihn.
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ, Sohn von ʿAmmīhūd]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ, kohén unter Yəhōshāfāt]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ, der Schreiber von Yəhōyāqīm]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, Vater von Nəthanyāh]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, Vater von NəthanYāh]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Fünf weitere Personen tragen ihn.
 — · אֱלִישָׁמָע
 
 Mehrere Personen tragen diesen Namen; die Nummer 476 gehört ihnen allen.
+
+Nature : personne

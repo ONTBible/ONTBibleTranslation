@@ -22,7 +22,7 @@ Gèvaʿ est dans le pays de [[Binyamin|Binyāmin]], à une dizaine de kilomètre
 
 ## La frontière
 
-Quand le royaume se coupe en deux, Gèvaʿ est sur la limite. [[Baʿshaʾ|Baʿshāʾ]], roi de [[Yisraʾel|Yisřāʾél]], fortifie [[Ramah|Řāmāh]] pour fermer la route. [[ʾAsaʾ|ʾĀsāʾ]], roi de [[Yehudah|Yəhūdāh]], paie le roi d'[[ʾAram|ʾĂřām]] pour qu'il attaque [[Baʿshaʾ|Baʿshāʾ]], qui doit partir. [[ʾAsaʾ|ʾĀsāʾ]] prend les pierres et le bois laissés là, et bâtit avec Gèvaʿ et [[Mitspah|Mitspāh]] (*1 Rois* 15:22).
+Quand le royaume se coupe en deux, Gèvaʿ est sur la limite. [[Baʿshaʾ|Baʿshāʾ]], roi de [[Yisraʾel|YisřāʾÉl]], fortifie [[Ramah|Řāmāh]] pour fermer la route. [[ʾAsaʾ|ʾĀsāʾ]], roi de [[Yehudah|Yəhūdāh]], paie le roi d'[[ʾAram|ʾĂřām]] pour qu'il attaque [[Baʿshaʾ|Baʿshāʾ]], qui doit partir. [[ʾAsaʾ|ʾĀsāʾ]] prend les pierres et le bois laissés là, et bâtit avec Gèvaʿ et [[Mitspah|Mitspāh]] (*1 Rois* 15:22).
 
 Pour dire « tout le royaume de [[Yehudah|Yəhūdāh]] », on dit alors « *de Gèvaʿ à [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]* » (*2 Rois* 23:8).
 
@@ -43,3 +43,5 @@ En face : [[Mikhmas|Mikhmās]]. Ceux qui y campent : [[Shaʾul-fils-de-Qish|Shā
 ## Source
 
 1387 · גֶּבַע
+
+Nature : lieu

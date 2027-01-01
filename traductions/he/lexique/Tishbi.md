@@ -37,3 +37,5 @@
 ## Source
 
 8664 · תִּשְׁבִּי
+
+Nature : peuple

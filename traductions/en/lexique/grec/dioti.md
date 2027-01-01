@@ -10,7 +10,7 @@
 
 “*She laid him in a manger,* dioti *there was no room for them in the lodging*” (*Luke* 2:7). First the fact, then the reason. The word (*dioti* / διότι) packs a short phrase into one word, *dia touto hoti*: “because of this, that…”. It runs the opposite way from *dio*, “that is why”, which starts from the reason.
 
-It is generally more emphatic than plain *hoti*, “because”. Sometimes it grows lighter, and “for” is enough: “*Do not be afraid,* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], dioti *your request has been heard*” (*Luke* 1:13).
+It is generally more emphatic than plain *hoti*, “because”. Sometimes it grows lighter, and “for” is enough: “*Do not be afraid,* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], dioti *your request has been heard*” (*Luke* 1:13).
 
 ### The kī of Hebrew
 

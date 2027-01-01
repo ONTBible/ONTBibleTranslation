@@ -24,3 +24,5 @@ La familia de Qéřos es la cuarta de los [[Netinim|nəthīnīm]], los servidore
 ## Source
 
 7026 · קֵרֹס
+
+Nature : personne

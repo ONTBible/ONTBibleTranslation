@@ -13,7 +13,7 @@
 
 ## 留在家族里的名字
 
-[[Kalev|Kālév]]（卡¯莱弗）被称为“*那个 Qənizzī*”，就是 Qənaz（客纳兹）宗族的人（*约书亚记* 14:6）。他的亲属 [[Qenaz-pere-de-ʿOtniʾel|Qənaz]]（客纳兹）是 [[ʿOtniʾel|ʿOthnīʾél]]（俄思尼¯埃勒）的父亲。而这里是 [[Kalev|Kālév]]（卡¯莱弗）的一个孙子，由 [[ʾElah-fils-de-Kalev|ʾÉlāh]]（埃拉¯°）所生，仍然叫这个名字。
+[[Kalev|Kālév]]（卡¯莱弗）被称为“*那个 Qənizzī*”，就是 Qənaz（客纳兹）宗族的人（*约书亚记* 14:6）。他的亲属 [[Qenaz-pere-de-ʿOtniʾel|Qənaz]]（客纳兹）是 [[ʿOtniʾel|ʿOthnīʾÉl]]（俄思尼¯埃勒）的父亲。而这里是 [[Kalev|Kālév]]（卡¯莱弗）的一个孙子，由 [[ʾElah-fils-de-Kalev|ʾÉlāh]]（埃拉¯°）所生，仍然叫这个名字。
 
 这句话有点怪。它说：“[[ʾElah-fils-de-Kalev|ʾÉlāh]]（埃拉¯°）*的儿子们，和 Qənaz*（客纳兹）”（*历代志上* 4:15）。“*和*”字前面，也许掉了一个名字。
 
@@ -21,14 +21,14 @@
 
 家人：父亲 [[ʾElah-fils-de-Kalev|ʾÉlāh]]（埃拉¯°）。
 
-也许是他的兄弟：[[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]]（耶哈勒列勒埃勒）。
+也许是他的兄弟：[[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]]（耶哈勒列勒埃勒）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
 - [[Qenaz-fils-d-ʾElifaz|Qənaz（客纳兹），ʾĔlīfaz（艾˘利¯法兹）的儿子]]
-- [[Qenaz-pere-de-ʿOtniʾel|Qənaz（客纳兹），ʿOthnīʾél（俄思尼¯埃勒）的父亲]]
+- [[Qenaz-pere-de-ʿOtniʾel|Qənaz（客纳兹），ʿOthnīʾÉl（俄思尼¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@
 — · קְנַז
 
 叫这个名字的不止一个人；编号 7073 是他们共用的。
+
+Nature : personne

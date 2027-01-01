@@ -31,3 +31,5 @@ Entonces todos agarran a [[Sostenes|Sōsthenēs]], el jefe de la sinagoga, y lo 
 G1058 · Γαλλίων
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Γαλλίων.
+
+Nature : personne

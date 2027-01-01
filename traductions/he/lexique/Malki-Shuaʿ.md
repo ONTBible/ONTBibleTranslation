@@ -39,3 +39,5 @@
 ## Source
 
 4444 · מַלְכִּי־שׁוּעַ
+
+Nature : personne

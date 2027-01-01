@@ -15,13 +15,13 @@
 
 ## Le dernier mot d'une liste
 
-C'est le surnom de [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél]], le tout dernier des combattants de [[Dawid|Dāwid]] dans la liste de *1 Chroniques* 11:47. Le mot termine la liste, et il ne revient nulle part.
+C'est le surnom de [[Yaʿasiʾel-le-Metsovayah|YaʿăsīʾÉl]], le tout dernier des combattants de [[Dawid|Dāwid]] dans la liste de *1 Chroniques* 11:47. Le mot termine la liste, et il ne revient nulle part.
 
 Il ressemble un peu à [[Tsovah|Tsōvāh]], un royaume d'[[ʾAram|ʾĂřām]] que [[Dawid|Dāwid]] a combattu. Ce n'est qu'une ressemblance. Un copiste a pu aussi abîmer le mot.
 
 ## Voir aussi
 
-L'homme qui porte ce surnom : [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél]].
+L'homme qui porte ce surnom : [[Yaʿasiʾel-le-Metsovayah|YaʿăsīʾÉl]].
 
 ## D'où nous le savons
 
@@ -31,3 +31,5 @@ L'homme qui porte ce surnom : [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél]].
 ## Source
 
 4677 · מְצֹבָיָה
+
+Nature : personne

@@ -19,7 +19,7 @@ En primavera, todo está verde: él está vivo. En verano, el sol quema la hierb
 
 ## Unas mujeres sentadas a la puerta
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] está en el exilio, lejos de [[Yerushalayim|Yəřūshālayim]]. Una visión lo lleva hasta allí y le muestra lo que pasa en la casa de **YHWH**.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] está en el exilio, lejos de [[Yerushalayim|Yəřūshālayim]]. Una visión lo lleva hasta allí y le muestra lo que pasa en la casa de **YHWH**.
 
 En la puerta del septentrión, «*las mujeres estaban sentadas, llorando al Tammūz*» (*Ezequiel* 8:14). El versículo no recoge ninguna palabra de ellas.
 
@@ -31,7 +31,7 @@ El nombre ha quedado. En el calendario judío, el mes de *Tammūz* cae todavía 
 
 ## Ver también
 
-El que ve la escena: [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Otros cultos instalados en la misma casa: [[ʾAsherah|ʾĂshéřāh]].
+El que ve la escena: [[Yeḥezqeʾl|YəḥèzqÉʾl]]. Otros cultos instalados en la misma casa: [[ʾAsherah|ʾĂshéřāh]].
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ El que ve la escena: [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Otros cultos instalados e
 ## Source
 
 8542 · תַּמּוּז
+
+Nature : dieu

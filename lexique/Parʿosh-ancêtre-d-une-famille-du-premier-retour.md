@@ -18,15 +18,15 @@ Après les noms des chefs, la liste du retour de [[Bavel|Bāvèl]] compte le peu
 
 ## Ce que devient la famille
 
-Tous n'étaient pas partis. Plus tard, 150 autres hommes de Pařʿosh prennent la route avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], conduits par [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]] (*Esdras* 8:3). À [[Yerushalayim|Yəřūshālayim]], l'enquête sur les mariages avec des étrangères trouve sept hommes de cette famille. [[Ramyah|Řamyāh]] est le premier nommé (*Esdras* 10:25). Un fils de Pařʿosh, [[Pedayah-fils-de-Parʿosh|Pədāyāh]], travaille aussi à relever la muraille de la ville (*Néhémie* 3:25). Il est peut-être de la même famille.
+Tous n'étaient pas partis. Plus tard, 150 autres hommes de Pařʿosh prennent la route avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], conduits par [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh]] (*Esdras* 8:3). À [[Yerushalayim|Yəřūshālayim]], l'enquête sur les mariages avec des étrangères trouve sept hommes de cette famille. [[Ramyah|ŘamYāh]] est le premier nommé (*Esdras* 10:25). Un fils de Pařʿosh, [[Pedayah-fils-de-Parʿosh|PədāYāh]], travaille aussi à relever la muraille de la ville (*Néhémie* 3:25). Il est peut-être de la même famille.
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, ancêtre de Zəkhařyāh]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, chef du peuple sous Nəḥèmyāh]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh, père de Pədāyāh]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, ancêtre de ZəkhařYāh]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, chef du peuple sous NəḥèmYāh]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh, père de PədāYāh]]
 
 ## D'où nous le savons
 
@@ -40,3 +40,5 @@ Trois autres personnes le portent.
 — · פַּרְעֹשׁ
 
 Plusieurs personnes portent ce nom ; le numéro 6551 est le leur à toutes.
+
+Nature : personne · peuple

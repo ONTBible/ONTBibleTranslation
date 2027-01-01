@@ -17,7 +17,7 @@ Said twice, it points to the two sides. They crucify [[Yeshuaʿ-de-Natsrat|Yésh
 
 ### Hebrew does the same
 
-In the Septuagint, the Greek translation of the Hebrew Bible, the adverb mostly stands for two small Hebrew words: (*zèh* / זֶה | *enteuthen* / ἐντεῦθεν), “this”, in 44 of the 82 uses, and *poh*, “here”, in 33. To say “leave from here”, Hebrew says “from this”. ==Hebrew too says it twice== to mean both sides. At the gate of the Temple that [[Yeḥezqeʾl|Yəḥèzqéʾl]] describes, there are three rooms on one side and three on the other: *mi-poh* and *mi-poh*, “from here and from here” (*Ezekiel* 40:10).
+In the Septuagint, the Greek translation of the Hebrew Bible, the adverb mostly stands for two small Hebrew words: (*zèh* / זֶה | *enteuthen* / ἐντεῦθεν), “this”, in 44 of the 82 uses, and *poh*, “here”, in 33. To say “leave from here”, Hebrew says “from this”. ==Hebrew too says it twice== to mean both sides. At the gate of the Temple that [[Yeḥezqeʾl|YəḥèzqÉʾl]] describes, there are three rooms on one side and three on the other: *mi-poh* and *mi-poh*, “from here and from here” (*Ezekiel* 40:10).
 
 ### Where a thing comes from
 

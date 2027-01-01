@@ -12,7 +12,7 @@
 
 Ein steifer Hals beugt sich nicht und dreht sich nicht. (*sklērotrakhēlos* / σκληροτράχηλος) setzt *sklēros*, hart, und *trakhēlos*, der Hals, zusammen. Das ist ==einem hebräischen Ausdruck nachgebildet==, *qəshéh ʿořèf*, „hart im Nacken“. Im Deutschen steckt ein ähnliches Bild in „halsstarrig“.
 
-**YHWH** sagt es zu [[Mosheh|Moshèh]] über [[Yisraʾel|Yisřāʾél]], nach dem gegossenen Kalb: Es ist „*ein Volk, hart im Nacken*“ (*Exodus* 32:9).
+**YHWH** sagt es zu [[Mosheh|Moshèh]] über [[Yisraʾel|YisřāʾÉl]], nach dem gegossenen Kalb: Es ist „*ein Volk, hart im Nacken*“ (*Exodus* 32:9).
 
 [[Stefanos]] richtet die Formel gegen die, die über ihn urteilen. „Sklērotrakhēloi *und unbeschnitten an* **lév** *und Ohren, immer widersetzt ihr euch der* **Řūaḥ ha-Qodèsh**, *wie eure Väter, so auch ihr*“ (*Apostelgeschichte* 7:51).
 

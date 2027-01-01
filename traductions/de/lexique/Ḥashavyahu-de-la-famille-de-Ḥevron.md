@@ -1,4 +1,4 @@
-# Ḥăshavyāhū aus der Familie von Ḥèvřōn
+# ḤăshavYāhū aus der Familie von Ḥèvřōn
 
 ## Aussprache
 
@@ -12,18 +12,18 @@
 
 ## Der **Shém**
 
-(*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) bedeutet „Yāhū hat beachtet“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*ḤăshavYāhū* / חֲשַׁבְיָהוּ) bedeutet „Yāhū hat beachtet“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Tausendsiebenhundert Männer
 
-Nicht alle Leute aus [[Lewi|Léwī]] arbeiten im Heiligtum. Ḥăshavyāhū, aus der Familie von [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], steht an der Spitze von 1.700 tüchtigen Männern. Mit ihnen beaufsichtigt er das Land [[Yisraʾel|Yisřāʾél]] westlich des Flusses [[Yarden|Yařdén]]. Sie kümmern sich dort um zwei Dinge zugleich: „*alle Arbeit von **YHWH** und den Dienst des **mèlèkh***“ (*1. Chronik* 26:30). Auf der anderen Seite des Flusses fällt dieselbe Aufgabe [[Yeriyyah|Yəřiyyāh]] zu.
+Nicht alle Leute aus [[Lewi|Léwī]] arbeiten im Heiligtum. ḤăshavYāhū, aus der Familie von [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], steht an der Spitze von 1.700 tüchtigen Männern. Mit ihnen beaufsichtigt er das Land [[Yisraʾel|YisřāʾÉl]] westlich des Flusses [[Yarden|Yařdén]]. Sie kümmern sich dort um zwei Dinge zugleich: „*alle Arbeit von **YHWH** und den Dienst des **mèlèkh***“ (*1. Chronik* 26:30). Auf der anderen Seite des Flusses fällt dieselbe Aufgabe [[Yeriyyah|YəřiYYāh]] zu.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Ḥashavyahu-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Ḥăshavyāhū, Oberhaupt der Ləwiyyim unter Yoʾshiyyāhū]]
-- [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū, Sohn von Yədūthūn]]
+- [[Ḥashavyahu-chef-des-Lewiyyim-sous-Yoʾshiyyahu|ḤăshavYāhū, Oberhaupt der Ləwiyyim unter YoʾshiYYāhū]]
+- [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū, Sohn von Yədūthūn]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · חֲשַׁבְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2811 gehört ihnen allen.
+
+Nature : personne

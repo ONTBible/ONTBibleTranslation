@@ -1,4 +1,4 @@
-# ʾŪřiyyāh, fils de ha-Qōts
+# ʾŪřiYYāh, fils de ha-Qōts
 
 ## Prononciation
 
@@ -12,17 +12,17 @@
 
 ## Le **Shém**
 
-(*ʾŪřiyyāh* / אוּרִיָּה) veut dire « flamme de Yāh », ou bien « ma lumière est Yāh ». Yāh est une forme courte de **YHWH**.
+(*ʾŪřiYYāh* / אוּרִיָּה) veut dire « flamme de Yāh », ou bien « ma lumière est Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Le père de celui qui reçoit l'or
 
-ʾŪřiyyāh est toujours nommé à cause de son fils, [[Meremot-fils-d-ʾUriyyah|Məřémōth]]. La première fois, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] vient d'arriver de [[Bavel|Bāvèl]]. On pèse l'argent et l'or dans la maison de Dieu, et on les remet à « [[Meremot-fils-d-ʾUriyyah|Məřémōth]]*, fils d'ʾŪřiyyāh* », avec le titre de **kohén** (*Esdras* 8:33). Ce titre peut aller au père ou au fils. Dans une famille de **kohănīm**, il convient aux deux.
+ʾŪřiYYāh est toujours nommé à cause de son fils, [[Meremot-fils-d-ʾUriyyah|Məřémōth]]. La première fois, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] vient d'arriver de [[Bavel|Bāvèl]]. On pèse l'argent et l'or dans la maison de Dieu, et on les remet à « [[Meremot-fils-d-ʾUriyyah|Məřémōth]]*, fils d'ʾŪřiYYāh* », avec le titre de **kohén** (*Esdras* 8:33). Ce titre peut aller au père ou au fils. Dans une famille de **kohănīm**, il convient aux deux.
 
 ## Dans les comptes du chantier
 
-On retrouve son nom sur la liste de ceux qui relèvent la muraille de [[Yerushalayim|Yəřūshālayim]]. Son fils y répare un tronçon, puis un second (*Néhémie* 3:4 ; 3:21). Les deux fois, la liste remonte plus haut : [[Meremot-fils-d-ʾUriyyah|Məřémōth]], fils d'ʾŪřiyyāh, fils de [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]].
+On retrouve son nom sur la liste de ceux qui relèvent la muraille de [[Yerushalayim|Yəřūshālayim]]. Son fils y répare un tronçon, puis un second (*Néhémie* 3:4 ; 3:21). Les deux fois, la liste remonte plus haut : [[Meremot-fils-d-ʾUriyyah|Məřémōth]], fils d'ʾŪřiYYāh, fils de [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]].
 
-Ce [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]] est soit le père d'ʾŪřiyyāh, soit l'ancêtre dont la famille porte le nom. Le texte ne dit pas si ʾŪřiyyāh vivait encore pendant les travaux.
+Ce [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]] est soit le père d'ʾŪřiYYāh, soit l'ancêtre dont la famille porte le nom. Le texte ne dit pas si ʾŪřiYYāh vivait encore pendant les travaux.
 
 ## Voir aussi
 
@@ -34,9 +34,9 @@ Son fils : [[Meremot-fils-d-ʾUriyyah|Məřémōth]].
 
 Trois autres personnes le portent.
 
-- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiyyāh, debout à droite de ʿÈzřāʾ]]
-- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh, kohén au temps d'ʾĀḥāz]]
-- [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh, le Ḥittī]]
+- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiYYāh, debout à droite de ʿÈzřāʾ]]
+- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiYYāh, kohén au temps d'ʾĀḥāz]]
+- [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh, le Ḥittī]]
 
 ## D'où nous le savons
 
@@ -49,3 +49,5 @@ Trois autres personnes le portent.
 — · אוּרִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 223 est le leur à toutes.
+
+Nature : personne

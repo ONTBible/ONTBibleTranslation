@@ -10,7 +10,7 @@
 
 Unos ojos cerrados se abren, y vuelve la luz: (*anablepsis* / ἀνάβλεψις), el regreso de la vista. Es el sustantivo que corresponde al verbo *anablepō*.
 
-En [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lee en el rollo de [[Yeshaʿyahu|Yəshaʿyāhū]]. El que habla en ese pasaje es enviado a «*anunciar a los cautivos la liberación y a los ciegos la* anablepsis» (*Lucas* 4:18).
+En [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lee en el rollo de [[Yeshaʿyahu|YəshaʿYāhū]]. El que habla en ese pasaje es enviado a «*anunciar a los cautivos la liberación y a los ciegos la* anablepsis» (*Lucas* 4:18).
 
 El hebreo dice otra cosa en ese lugar. No habla de ciegos, sino de prisioneros atados, a quienes se anuncia *pəqaḥ-qōaḥ* (פְּקַח קוֹחַ), una «apertura» (*Isaías* 61:1). La Septuaginta, la traducción griega antigua, había entendido ahí unos ojos que se abren, y *Lucas* tiene la misma palabra que ella.
 

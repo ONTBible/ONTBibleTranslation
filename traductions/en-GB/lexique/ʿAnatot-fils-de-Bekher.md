@@ -13,7 +13,7 @@
 
 ## The name of a famous village
 
-ʿĂnāthōth is the eighth of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chronicles* 7:8). The town of the same name is in the land of his tribe, [[Binyamin|Binyāmin]]. It is there that, centuries later, the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] will be born, who will carry the word of **YHWH** (*Jeremiah* 1:1).
+ʿĂnāthōth is the eighth of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chronicles* 7:8). The town of the same name is in the land of his tribe, [[Binyamin|Binyāmin]]. It is there that, centuries later, the **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] will be born, who will carry the word of **YHWH** (*Jeremiah* 1:1).
 
 Did the town take this man's name, or his family the name of the town? The text does not explain it.
 
@@ -21,13 +21,13 @@ Did the town take this man's name, or his family the name of the town? The text 
 
 House: [[Bekher-fils-de-Binyamin|Bèkhèř]], the father.
 
-Brothers: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]] and [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
+Brothers: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]] and [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
 
 ## The same name
 
 One other person bears it.
 
-- [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth, leader of the people under Nəḥèmyāh]]
+- [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · עֲנָתוֹת
 
 Several people bear this name; the number 6068 belongs to all of them.
+
+Nature : personne

@@ -33,3 +33,5 @@ Una tradición más tardía dijo que era [[Miryam-de-Migdal|Miřyām]] de [[Migd
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

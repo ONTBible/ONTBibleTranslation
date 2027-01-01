@@ -12,7 +12,7 @@
 
 ## 九百二十八
 
-Sallāy（萨勒拉¯伊）后面紧跟着一个数字：928。这是 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）时代住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的 [[Binyamin|Binyāmin]]（比恩雅¯米恩）人的总数（*尼希米记* 11:8）。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派里 [[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨）的后代有 468 人（*尼希米记* 11:6），他们差不多是这个数的两倍。
+Sallāy（萨勒拉¯伊）后面紧跟着一个数字：928。这是 [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）时代住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的 [[Binyamin|Binyāmin]]（比恩雅¯米恩）人的总数（*尼希米记* 11:8）。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派里 [[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨）的后代有 468 人（*尼希米记* 11:6），他们差不多是这个数的两倍。
 
 Sallāy（萨勒拉¯伊）这个名字，和上一节的 [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（萨勒鲁¯′）很像。它又和 [[Gabbay]]（加卜巴伊）的名字紧挨着，中间没有“和”字。从文本看不出这是两个人，还是一个人。
 
@@ -28,3 +28,5 @@ Sallāy（萨勒拉¯伊）这个名字，和上一节的 [[Salluʾ-descendant-d
 — · סַלָּי
 
 叫这个名字的不止一个人；编号 5543 是他们共用的。
+
+Nature : personne

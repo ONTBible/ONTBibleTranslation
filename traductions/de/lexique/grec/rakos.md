@@ -13,7 +13,7 @@ Ein Kleidungsstück, bis auf den Faden abgetragen, ein Lumpen, ein Stoffstreifen
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht von einer misslungenen Näharbeit. „*Niemand setzt ein Stück ungewalkten* rakous *auf einen alten Mantel*“ (*Matthäus* 9:16). Beim Walken wird der neue Stoff geschmeidig und dicht. Das Stück zerrt am Mantel, und der Riss wird schlimmer. In diesem Vers ist der *rakos* also kein Lumpen: ==Er ist das neue Stück, das dem alten schadet==. *Markus* 2:21 erzählt dasselbe.
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bleibt bei der Bedeutung „Lumpen“. [[ʿEved-Melekh|ʿÈvèd-Mèlèkh]] nimmt alte Lumpen und lässt sie zu [[Yirmeyahu|Yiřməyāhū]] hinunter, auf den Grund der Zisterne (*Jeremia* 38:11).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bleibt bei der Bedeutung „Lumpen“. [[ʿEved-Melekh|ʿÈvèd-Mèlèkh]] nimmt alte Lumpen und lässt sie zu [[Yirmeyahu|YiřməYāhū]] hinunter, auf den Grund der Zisterne (*Jeremia* 38:11).
 
 ## Woher wir das wissen
 

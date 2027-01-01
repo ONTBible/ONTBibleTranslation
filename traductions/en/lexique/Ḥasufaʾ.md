@@ -26,3 +26,5 @@ After the gatekeepers, the list of the return from [[Bavel|Bāvèl]] counts the 
 ## Source
 
 2817 · חֲשׂוּפָא
+
+Nature : personne

@@ -16,7 +16,7 @@
 
 The two processions have gone around [[Yerushalayim|Yəřūshālayim]] along the top of the wall, each on its own side. They meet again in the house of God. Seven **kohănīm** are there with trumpets, and ʾÈlyāqīm is the first one named (*Nehemiah* 12:41).
 
-His name suits this day well: people are celebrating a wall that was on the ground and has been set upright again. [[ʾElyaqim|Another ʾÈlyāqīm]] was master of the palace in the time of king [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Kings* 18:18).
+His name suits this day well: people are celebrating a wall that was on the ground and has been set upright again. [[ʾElyaqim|Another ʾÈlyāqīm]] was master of the palace in the time of king [[Ḥizqiyyahu|ḤizqiYYāhū]] (*2 Kings* 18:18).
 
 ## The same name
 
@@ -24,7 +24,7 @@ Three other people bear it.
 
 - [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm, son of ʾĂvīhūd]]
 - [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm, son of Meleas]]
-- [[ʾElyaqim|ʾÈlyāqīm, son of Ḥilqiyyāhū]]
+- [[ʾElyaqim|ʾÈlyāqīm, son of ḤilqiYYāhū]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Three other people bear it.
 — · אֶלְיָקִים
 
 Several people bear this name; the number 471 belongs to all of them.
+
+Nature : personne

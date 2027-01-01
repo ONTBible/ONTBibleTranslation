@@ -11,7 +11,7 @@
 
 El (*toikhos* / τοῖχος) es la pared de una casa, de un patio o de un templo. Una palabra vecina, *teikhos*, sirve para la muralla de una ciudad. También se decía *toikhos* de los costados de un barco.
 
-El único uso de aquí es un insulto. [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]], el **kohén gādōl**, acaba de mandar que golpeen a [[Shaʾul-de-Tarsos|Shāʾūl]] en la boca. Él responde: «**ʾĔlohīm** *te va a golpear a ti, ¡*toikhe *blanqueada!*» (*Hechos de los Apóstoles* 23:3). Le reprocha que se siente a juzgar según la *Tōřāh*, y que ordene un golpe contra la *Tōřāh*. Cuando le dicen que es el **kohén gādōl**, [[Shaʾul-de-Tarsos|Shāʾūl]] responde que no lo sabía.
+El único uso de aquí es un insulto. [[Ḥananyah-le-kohen-gadol|ḤănanYāh]], el **kohén gādōl**, acaba de mandar que golpeen a [[Shaʾul-de-Tarsos|Shāʾūl]] en la boca. Él responde: «**ʾĔlohīm** *te va a golpear a ti, ¡*toikhe *blanqueada!*» (*Hechos de los Apóstoles* 23:3). Le reprocha que se siente a juzgar según la *Tōřāh*, y que ordene un golpe contra la *Tōřāh*. Cuando le dicen que es el **kohén gādōl**, [[Shaʾul-de-Tarsos|Shāʾūl]] responde que no lo sabía.
 
 ## Cómo lo sabemos
 

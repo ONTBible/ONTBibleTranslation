@@ -36,12 +36,12 @@ El griego escribe (*Iōsēf* / Ἰωσήφ) y no añade nada al final. El nombre
 
 Otras nueve personas lo llevan.
 
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la familia de Shəvanyāh]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la familia de ShəvanYāh]]
 - [[Yosef-de-la-seconde-famille-de-Bani|Yōséf de la segunda familia de Bānī]]
 - [[Yosef-appele-Barsabbas|Yōséf, llamado Barsabbas]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf, hijo de ʾĀsāf]]
 - [[Yosef-fils-de-Ionan|Yōséf, hijo de Iōnan]]
-- [[Yosef-fils-de-Mattityah|Yōséf, hijo de Mattithyāh]]
+- [[Yosef-fils-de-Mattityah|Yōséf, hijo de MattithYāh]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf, hijo de Yaʿăqov]]
 - [[Yosef-pere-de-Yigʾal|Yōséf, padre de Yigʾāl]]
 - [[Yosef-epoux-de-Miryam|Yōséf, esposo de Miřyām]]
@@ -58,3 +58,5 @@ Otras nueve personas lo llevan.
 G2501 · Ἰωσήφ
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

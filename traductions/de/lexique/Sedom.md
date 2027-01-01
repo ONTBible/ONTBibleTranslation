@@ -59,3 +59,5 @@ Der sich dort niederlässt: [[Lot|Lōt]]. Der für sie eintritt: [[ʾAvraham|ʾA
 
 5467 · סְדֹם
 G4670 · Σόδομα
+
+Nature : lieu

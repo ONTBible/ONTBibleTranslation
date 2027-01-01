@@ -1,4 +1,4 @@
-# ʾĂmařyāh（ア˘マㇽヤー）、Ḥèvřōn（ʿヘヴローン）の息子
+# ʾĂmařYāh（ア˘マㇽヤー）、Ḥèvřōn（ʿヘヴローン）の息子
 
 ## 発音
 
@@ -10,28 +10,28 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʾĂmařyāh* / אֲמַרְיָה)（ア˘マㇽヤー）は「Yāhは約束した」という意味です。動詞は*ʾāmař*（アーマㇽ）、言う、です。Yāhは**YHWH**の短い形です。
+(*ʾĂmařYāh* / אֲמַרְיָה)（ア˘マㇽヤー）は「Yāhは約束した」という意味です。動詞は*ʾāmař*（アーマㇽ）、言う、です。Yāhは**YHWH**の短い形です。
 
 ## 家の二番目
 
-ʾĂmařyāh（ア˘マㇽヤー）は[[Lewi|Léwī]]（レ゚ーウィー）の人で、[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（ʿヘヴローン）の家の者です。四人の二番目で、[[Yeriyyahu|Yəřiyyāhū]]（イェ˘リッヤーフー）の後に来ます（*歴代誌上* 23:19）。一覧は次の章でまた出てきて、彼は同じ場所にいます（*歴代誌上* 24:23）。こんどは、務めの順番をくじで決めます。[[Dawid|Dāwid]]（ダーウィㇳ゙）と家族の長たちの前でのことです。いちばん大きい者も、いちばん小さい者も、同じように扱われます（*歴代誌上* 24:31）。
+ʾĂmařYāh（ア˘マㇽヤー）は[[Lewi|Léwī]]（レ゚ーウィー）の人で、[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（ʿヘヴローン）の家の者です。四人の二番目で、[[Yeriyyahu|YəřiYYāhū]]（イェ˘リッヤーフー）の後に来ます（*歴代誌上* 23:19）。一覧は次の章でまた出てきて、彼は同じ場所にいます（*歴代誌上* 24:23）。こんどは、務めの順番をくじで決めます。[[Dawid|Dāwid]]（ダーウィㇳ゙）と家族の長たちの前でのことです。いちばん大きい者も、いちばん小さい者も、同じように扱われます（*歴代誌上* 24:31）。
 
 ## あわせて読む
 
 家：父[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（ʿヘヴローン）。
 
-兄弟：[[Yeriyyahu|Yəřiyyāhū]]（イェ˘リッヤーフー）、[[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]]（ヤʿハ˘ズィーエーㇽ゚）、[[Yeqamʿam|Yəqamʿām]]（イェ˘ʿカㇺʿアーㇺ）。
+兄弟：[[Yeriyyahu|YəřiYYāhū]]（イェ˘リッヤーフー）、[[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl]]（ヤʿハ˘ズィーエーㇽ゚）、[[Yeqamʿam|Yəqamʿām]]（イェ˘ʿカㇺʿアーㇺ）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh（ア˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh（ア˘マㇽヤー）、Məřāyōth（メ˘ラーヨーㇲ゚）の息子]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh（ア˘マㇽヤー）、Shəfatyāh（シェ˘ファㇳヤー）の息子]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh（ア˘マㇽヤー）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh（ア˘マㇽヤー）、Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）の息子]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh（ア˘マㇽヤー）、一族の長であるkohén（コヘーン）]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařYāh（ア˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh（ア˘マㇽヤー）、Məřāyōth（メ˘ラーヨーㇲ゚）の息子]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh（ア˘マㇽヤー）、ShəfatYāh（シェ˘ファㇳヤー）の息子]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh（ア˘マㇽヤー）、ʿĂzařYāh（ʿア˘ザㇽヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh（ア˘マㇽヤー）、ḤizqiYYāh（ʿヒㇲ゙ʿキッヤー）の息子]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh（ア˘マㇽヤー）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@
 — · אֲמַרְיָה
 
 この名を持つ人は何人もいます。568番は、その全員に共通の番号です。
+
+Nature : personne

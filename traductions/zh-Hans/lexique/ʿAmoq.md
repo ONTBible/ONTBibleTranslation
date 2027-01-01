@@ -13,7 +13,7 @@
 
 ## 排在名单末尾的人之一
 
-*尼希米记*保存了和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）、[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（叶舒¯娅鄂）一起从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的 **kohănīm**（科哈˘尼¯姆）首领的名字。ʿĀmōq（亚¯摩¯刻）在最后一组，在 [[Sallu|Sallū]]（萨勒鲁¯）和 [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]]（希勒季伊雅¯°）中间（*尼希米记* 12:7）。圣经里再没有别人叫这个名字。
+*尼希米记*保存了和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）、[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（叶舒¯娅鄂）一起从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的 **kohănīm**（科哈˘尼¯姆）首领的名字。ʿĀmōq（亚¯摩¯刻）在最后一组，在 [[Sallu|Sallū]]（萨勒鲁¯）和 [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh]]（希勒季伊雅¯°）中间（*尼希米记* 12:7）。圣经里再没有别人叫这个名字。
 
 他的家族在下一代还出现过一次。那时的首领叫 [[ʿEver-de-la-famille-d-ʿAmoq|ʿÉvèř]]（蔼苇尔；*尼希米记* 12:20）。以后就再没有消息了。
 
@@ -26,3 +26,5 @@
 ## Source
 
 5987 · עָמוֹק
+
+Nature : personne

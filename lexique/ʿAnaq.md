@@ -53,3 +53,5 @@ Ce à quoi les envoyés le rattachent : les **nəfīlīm**, et les **řəfāʾī
 6061 · עֲנָק
 
 L'ancêtre porte le numéro 6061, et le peuple, les ʿĂnāqīm, le 6062. *Josué* 21:11 l'écrit une fois ʿAnoq (עֲנוֹק).
+
+Nature : personne

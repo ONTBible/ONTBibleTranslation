@@ -12,13 +12,13 @@
 
 ## 夹在两代不为人知的人中间
 
-从 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）的丈夫 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）往上数，Maath（玛娅思）是第十三个名字。他的儿子是 [[Nangai]]（纳恩加怡），父亲是 [[Mattityah-fils-de-Shimʿi|Mattithyāh]]（玛特提思雅¯°；*路加福音* 3:25-26）。
+从 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）的丈夫 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）往上数，Maath（玛娅思）是第十三个名字。他的儿子是 [[Nangai]]（纳恩加怡），父亲是 [[Mattityah-fils-de-Shimʿi|MattithYāh]]（玛特提思雅¯°；*路加福音* 3:25-26）。
 
 他应该活在从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）出生以前。这段时期，*马太福音* 给出的是一份完全不同的名单，里面没有 Maath（玛娅思）。
 
 ## 另见
 
-家人：父亲 [[Mattityah-fils-de-Shimʿi|Mattithyāh]]（玛特提思雅¯°）。
+家人：父亲 [[Mattityah-fils-de-Shimʿi|MattithYāh]]（玛特提思雅¯°）。
 
 儿子：[[Nangai]]（纳恩加怡）。
 
@@ -32,3 +32,5 @@
 G3092 · Μάαθ
 
 这个名字只从新约的希腊文传到我们手里：Μαάθ。
+
+Nature : personne

@@ -24,3 +24,5 @@ La misma lista se lee en el libro de *Esdras* (*Esdras* 2:2). Allí solo hay onc
 ## Source
 
 5167 · נַחֲמָנִי
+
+Nature : personne

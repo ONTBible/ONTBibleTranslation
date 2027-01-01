@@ -1,4 +1,4 @@
-# ʾŪřīʾél of Givʿāh
+# ʾŪřīʾÉl of Givʿāh
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*ʾŪřīʾél* / אוּרִיאֵל) means “flame of **ʾÉl**”, or else “my light is **ʾÉl**”. **ʾÉl** is the name of God in the singular.
+(*ʾŪřīʾÉl* / אוּרִיאֵל) means “flame of **ʾÉl**”, or else “my light is **ʾÉl**”. **ʾÉl** is the name of God in the singular.
 
 ## Grandfather of a king
 
-The mother of the **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] is called here “[[Maʿakhah-mere-d-ʾAviyyah|Mīkhāyāhū]]*, daughter of ʾŪřīʾél, of [[Givʿah-de-Binyamin|Givʿāh]]*” (*2 Chronicles* 13:2). Elsewhere, she is called [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], daughter of [[ʾAvshalom|ʾAvshālōm]] (*2 Chronicles* 11:20). The difference is often explained in this way: ʾŪřīʾél married a daughter of [[ʾAvshalom|ʾAvshālōm]], and the king's mother would be the granddaughter of [[ʾAvshalom|ʾAvshālōm]]. In Hebrew, “daughter” can have this meaning. But no verse says so.
+The mother of the **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]] is called here “[[Maʿakhah-mere-d-ʾAviyyah|MīkhāYāhū]]*, daughter of ʾŪřīʾÉl, of [[Givʿah-de-Binyamin|Givʿāh]]*” (*2 Chronicles* 13:2). Elsewhere, she is called [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], daughter of [[ʾAvshalom|ʾAvshālōm]] (*2 Chronicles* 11:20). The difference is often explained in this way: ʾŪřīʾÉl married a daughter of [[ʾAvshalom|ʾAvshālōm]], and the king's mother would be the granddaughter of [[ʾAvshalom|ʾAvshālōm]]. In Hebrew, “daughter” can have this meaning. But no verse says so.
 
 ## See also
 
@@ -24,8 +24,8 @@ Daughter: [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]].
 
 Two other people bear it.
 
-- [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾél, leader of the sons of Qəhāth]]
-- [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél, son of Taḥath]]
+- [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾÉl, leader of the sons of Qəhāth]]
+- [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl, son of Taḥath]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Two other people bear it.
 — · אוּרִיאֵל
 
 Several people bear this name; the number 222 belongs to all of them.
+
+Nature : personne

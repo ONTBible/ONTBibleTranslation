@@ -1,4 +1,4 @@
-# Pəthūʾél
+# PəthūʾÉl
 
 ## Pronunciación
 
@@ -11,17 +11,17 @@
 
 ## El **Shém**
 
-(*Pəthūʾél* / פְּתוּאֵל). El final del nombre es **ʾÉl**, Dios. No se sabe qué significa el principio.
+(*PəthūʾÉl* / פְּתוּאֵל). El final del nombre es **ʾÉl**, Dios. No se sabe qué significa el principio.
 
 ## La única referencia del libro
 
-Pəthūʾél es el padre de [[Yoʾel|Yōʾél]]. El libro se abre con estas palabras: «*Palabra de YHWH que fue para [[Yoʾel|Yōʾél]], hijo de Pəthūʾél*» (*Joel* 1:1).
+PəthūʾÉl es el padre de [[Yoʾel|YōʾÉl]]. El libro se abre con estas palabras: «*Palabra de YHWH que fue para [[Yoʾel|YōʾÉl]], hijo de PəthūʾÉl*» (*Joel* 1:1).
 
-Otros libros de este tipo añaden una ciudad, o los reyes del momento. Este solo da el nombre del padre, y pasa enseguida a las langostas que han devorado el país. No se sabe, pues, cuándo vivió Pəthūʾél.
+Otros libros de este tipo añaden una ciudad, o los reyes del momento. Este solo da el nombre del padre, y pasa enseguida a las langostas que han devorado el país. No se sabe, pues, cuándo vivió PəthūʾÉl.
 
 ## Ver también
 
-Su hijo: [[Yoʾel|Yōʾél]].
+Su hijo: [[Yoʾel|YōʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Su hijo: [[Yoʾel|Yōʾél]].
 ## Source
 
 6602 · פְּתוּאֵל
+
+Nature : personne

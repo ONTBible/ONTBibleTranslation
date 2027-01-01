@@ -10,7 +10,7 @@
 
 Une foule qui acclame, le vent et les vagues qui hurlent, un homme qui appelle à l'aide : le grec dit pour tous (*boaō* / βοάω), crier fort. Un autre verbe, *krazō*, tire vers le cri rauque ou sans paroles. *Boaō* porte une émotion, crainte ou joie, et souvent des mots.
 
-« *Voix de quelqu'un qui crie dans le désert : Préparez le chemin de* **YHWH** » (*Matthieu* 3:3). Quatre des douze emplois sont cette même phrase d'[[Yeshaʿyahu|Yəshaʿyāhū]]. En *Jean* 1:23, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] se l'applique à lui-même : il est la voix.
+« *Voix de quelqu'un qui crie dans le désert : Préparez le chemin de* **YHWH** » (*Matthieu* 3:3). Quatre des douze emplois sont cette même phrase d'[[Yeshaʿyahu|YəshaʿYāhū]]. En *Jean* 1:23, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] se l'applique à lui-même : il est la voix.
 
 ### Ce que l'hébreu criait
 

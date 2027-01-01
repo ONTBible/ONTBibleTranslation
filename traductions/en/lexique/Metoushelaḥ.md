@@ -22,7 +22,7 @@ Another proposal: ==when he dies, it will come==, hearing in it *mūth*, to die,
 
 Nine hundred and sixty-nine years (*Genesis* 5:27). None of the ages the Hebrew Bible gives is greater.
 
-And this length of life is not a curiosity: it is ==a place in a count==. He is born of [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], of whom the text does not say “*and he died*”: “*he was no more, for **ʾĔlohīm** had taken him*” (*Genesis* 5:24). Only [[ʾEliyyahu|ʾÉliyyāhū]], much later, will leave as he did, carried off alive (*2 Kings* 2:11). The father is taken without dying; the son is the one who lives the longest before dying.
+And this length of life is not a curiosity: it is ==a place in a count==. He is born of [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], of whom the text does not say “*and he died*”: “*he was no more, for **ʾĔlohīm** had taken him*” (*Genesis* 5:24). Only [[ʾEliyyahu|ʾÉliYYāhū]], much later, will leave as he did, carried off alive (*2 Kings* 2:11). The father is taken without dying; the son is the one who lives the longest before dying.
 
 He fathers [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], who fathers [[Noaḥ]]. Count the years: 187 years until [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], 182 more until [[Noaḥ]], 600 more until the waters (*Genesis* 5:25, 5:28 and 7:6). That makes 969. He dies ==in the very year of the **mabbūl**==. The text does not point it out; it gives the numbers and lets you count.
 
@@ -40,7 +40,7 @@ No ending is added. French “Mathusalem” kept the beginning of this form; Eng
 
 His house: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] his father, [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] his son, [[Noaḥ]] his grandson.
 
-The neighboring **shém** not to be confused with his: [[Metoushaʾel|Məthūshāʾél]], from the line of [[Qayin]] — a similar name, another line.
+The neighboring **shém** not to be confused with his: [[Metoushaʾel|MəthūshāʾÉl]], from the line of [[Qayin]] — a similar name, another line.
 
 What his **shém** touches: the **mabbūl**, whose date the chapter lets you work out, and the death that his father escaped.
 
@@ -59,3 +59,5 @@ Məthūshèlaḥ
 
 4968 · מְתוּשֶׁלַח
 G3103 · Μαθουσαλά
+
+Nature : personne

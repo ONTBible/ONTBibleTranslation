@@ -19,7 +19,7 @@ In the text, [[Ḥamat|Ḥămāth]] serves above all as a landmark. [[Levoʾ-Ḥ
 
 ## The comings and goings of the exiles
 
-Later, Assyria moves peoples around. People from [[Ḥamat|Ḥămāth]] are settled in [[Shomron|Shoməřōn]], in place of the children of [[Yisraʾel|Yisřāʾél]] (*2 Kings* 17:24). And *Isaiah* 11:11 speaks of those whom **YHWH** will go and bring back, from [[Ḥamat|Ḥămāth]] itself.
+Later, Assyria moves peoples around. People from [[Ḥamat|Ḥămāth]] are settled in [[Shomron|Shoməřōn]], in place of the children of [[Yisraʾel|YisřāʾÉl]] (*2 Kings* 17:24). And *Isaiah* 11:11 speaks of those whom **YHWH** will go and bring back, from [[Ḥamat|Ḥămāth]] itself.
 
 ==The boundary mark of the land has become a place of exile.== And a place from which people come back.
 
@@ -37,3 +37,5 @@ House: [[Kenaʿan|Kənaʿan]], the father; [[Ḥam|Ḥām]], the grandfather; th
 ## Source
 
 2577 · הַחֲמָתִי
+
+Nature : peuple

@@ -1,4 +1,4 @@
-# Qəmūʾél, son of Shiftān
+# QəmūʾÉl, son of Shiftān
 
 ## Pronunciation
 
@@ -11,13 +11,13 @@
 
 ## The **Shém**
 
-(*Qəmūʾél* / קְמוּאֵל). The name probably joins the verb *qūm*, to stand up, and **ʾÉl**, God.
+(*QəmūʾÉl* / קְמוּאֵל). The name probably joins the verb *qūm*, to stand up, and **ʾÉl**, God.
 
 ## The leader of ʾÈfřayim
 
-Qəmūʾél is appointed for [[ʾEfrayim|ʾÈfřayim]], sixth in rank of the ten men who will share out [[Kenaʿan|Kənaʿan]] (*Numbers* 34:24). In his tribe, there is already someone better known: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], who will lead all the people. They will have to work together, for [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] and the **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] preside over the sharing (*Numbers* 34:17).
+QəmūʾÉl is appointed for [[ʾEfrayim|ʾÈfřayim]], sixth in rank of the ten men who will share out [[Kenaʿan|Kənaʿan]] (*Numbers* 34:24). In his tribe, there is already someone better known: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], who will lead all the people. They will have to work together, for [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] and the **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] preside over the sharing (*Numbers* 34:17).
 
-An older [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]] was a nephew of [[ʾAvraham|ʾAvřāhām]].
+An older [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]] was a nephew of [[ʾAvraham|ʾAvřāhām]].
 
 ## See also
 
@@ -27,8 +27,8 @@ House: [[Shiftan|Shiftān]], the father.
 
 Two other people bear it.
 
-- [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél of the tribe of Léwī]]
-- [[Qemuʾel-fils-de-Naḥor|Qəmūʾél, son of Nāḥōř]]
+- [[Qemuʾel-de-la-tribu-de-Lewi|QəmūʾÉl of the tribe of Léwī]]
+- [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl, son of Nāḥōř]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Two other people bear it.
 — · קְמוּאֵל
 
 Several people bear this name; the number 7055 belongs to all of them.
+
+Nature : personne

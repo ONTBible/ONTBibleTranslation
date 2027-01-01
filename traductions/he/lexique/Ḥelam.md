@@ -30,3 +30,5 @@
 ## Source
 
 2431 · חֵילָם
+
+Nature : lieu

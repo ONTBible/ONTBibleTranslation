@@ -26,3 +26,5 @@
 ## Source
 
 8657 · תֶּרֶשׁ
+
+Nature : personne

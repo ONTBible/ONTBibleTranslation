@@ -37,3 +37,5 @@ Otro nombre donde se mezclaron las dos mismas letras: [[Rifat|Řīfath]].
 1721 · דֹּדָנִים
 
 Este nombre se lee en *Génesis* 10:4.
+
+Nature : personne · peuple

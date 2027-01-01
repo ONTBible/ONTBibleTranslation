@@ -44,7 +44,7 @@ Una sola letra cambia. La *yōd* final se va, una *hé* ocupa su lugar. ==La mis
 
 Lo que llega a ser: [[Sarah|Sāřāh]].
 
-Su casa: [[ʾAvřām]], su **ʾīsh**; [[Hāgāř]], su **shifḥāh**; [[Yishmaʿeʾl|Yishmāʿéʾl]], a quien ella no llevó en su vientre.
+Su casa: [[ʾAvřām]], su **ʾīsh**; [[Hāgāř]], su **shifḥāh**; [[Yishmaʿeʾl|YishmāʿÉʾl]], a quien ella no llevó en su vientre.
 
 ## Cómo lo sabemos
 
@@ -61,3 +61,5 @@ Sāřay
 ## Source
 
 8297 · שָׂרַי
+
+Nature : personne

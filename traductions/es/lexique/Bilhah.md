@@ -26,7 +26,7 @@ Bilhāh da a luz a un niño. [[Raḥel|Řāḥél]] le pone por nombre [[Dan-fil
 
 [[Raḥel|Řāḥél]] muere en el camino, al dar a luz a [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. La familia planta sus tiendas un poco más lejos. Es allí donde [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], el hijo mayor de [[Leʾah|Léʾāh]], va a acostarse con Bilhāh, la concubina de su padre (*Génesis* 35:22).
 
-El texto se detiene casi enseguida: «*y [[Yisraʾel|Yisřāʾél]] lo supo*» (*Génesis* 35:22). Nada sobre su ira, nada sobre lo que vivió Bilhāh.
+El texto se detiene casi enseguida: «*y [[Yisraʾel|YisřāʾÉl]] lo supo*» (*Génesis* 35:22). Nada sobre su ira, nada sobre lo que vivió Bilhāh.
 
 Él no lo ha olvidado. Años después, en su lecho de muerte, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dice a [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] que no tendrá el primer lugar, «*porque subiste al lecho de tu padre*» (*Génesis* 49:4). Su primogenitura pasa a los hijos de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*1 Crónicas* 5:1).
 
@@ -38,7 +38,7 @@ Sus hijos, en cambio, cuentan entre los doce. [[Yosef-fils-de-Yaʿaqov|Yōséf]]
 
 ## Ver también
 
-Su **ʾīsh**: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]].
+Su **ʾīsh**: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]].
 
 Sus hijos: [[Dan-fils-de-Yaʿaqov|Dān]] y [[Naftali|Naftālī]].
 
@@ -52,3 +52,5 @@ Sus hijos: [[Dan-fils-de-Yaʿaqov|Dān]] y [[Naftali|Naftālī]].
 — · בִּלְהָה
 
 El número 1090 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

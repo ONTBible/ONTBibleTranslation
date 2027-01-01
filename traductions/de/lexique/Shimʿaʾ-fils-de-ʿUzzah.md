@@ -23,13 +23,13 @@ Ein anderer [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] gehört zum selben Stamm.
 
 Das Haus: [[ʿUzzah|ʿUzzāh]], der Vater.
 
-Der Sohn: [[Ḥaggiyyah|Ḥaggiyyāh]].
+Der Sohn: [[Ḥaggiyyah|ḤaggiYYāh]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ, Sohn von Mīkhāʾél]]
+- [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ, Sohn von MīkhāʾÉl]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Eine weitere Person trägt ihn.
 — · שִׁמְעָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 8092 gehört ihnen allen.
+
+Nature : personne

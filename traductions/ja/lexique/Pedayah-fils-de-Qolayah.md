@@ -1,4 +1,4 @@
-# Pədāyāh（ペ˘ダーヤー）、Qōlāyāh（ʿコーラ゚ーヤー）の息子
+# PədāYāh（ペ˘ダーヤー）、QōlāYāh（ʿコーラ゚ーヤー）の息子
 
 ## 発音
 
@@ -9,15 +9,15 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Pədāyāh* / פְּדָיָה)（ペ˘ダーヤー）は「**YHWH**は買い戻した」という意味です。人を自由にするために代価を払うような意味です。
+(*PədāYāh* / פְּדָיָה)（ペ˘ダーヤー）は「**YHWH**は買い戻した」という意味です。人を自由にするために代価を払うような意味です。
 
 ## Binyāmin（ビンヤーミン）の一族
 
-Pədāyāh（ペ˘ダーヤー）は、[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（サッル゚ーʾ）の三代前の先祖です（*ネヘミヤ記* 11:7）。彼の部族[[Binyamin|Binyāmin]]（ビンヤーミン）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）のすぐ近く、北の側に住んでいます。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、その一部は村々に残ります。[[Gevaʿ|Gèvaʿ]]（ゲヴァʿァ）、[[Bet-ʾEl|Béth ʾÉl]]（ベーㇲ゚・エーㇽ゚）、[[ʿAnatot|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）です（*ネヘミヤ記* 11:31-32）。[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（サッル゚ーʾ）のように、町に来て住む人々もいます。Pədāyāh（ペ˘ダーヤー）がどこに住んでいたのか、本文は語っていません。
+PədāYāh（ペ˘ダーヤー）は、[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（サッル゚ーʾ）の三代前の先祖です（*ネヘミヤ記* 11:7）。彼の部族[[Binyamin|Binyāmin]]（ビンヤーミン）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）のすぐ近く、北の側に住んでいます。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、その一部は村々に残ります。[[Gevaʿ|Gèvaʿ]]（ゲヴァʿァ）、[[Bet-ʾEl|Béth ʾÉl]]（ベーㇲ゚・エーㇽ゚）、[[ʿAnatot|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）です（*ネヘミヤ記* 11:31-32）。[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（サッル゚ーʾ）のように、町に来て住む人々もいます。PədāYāh（ペ˘ダーヤー）がどこに住んでいたのか、本文は語っていません。
 
 ## あわせて読む
 
-家：父[[Qolayah-fils-de-Maʿaseyah|Qōlāyāh]]（ʿコーラ゚ーヤー）。
+家：父[[Qolayah-fils-de-Maʿaseyah|QōlāYāh]]（ʿコーラ゚ーヤー）。
 
 息子：[[Yoʿed|Yōʿéd]]（ヨーʿエーㇳ゙）。
 
@@ -25,11 +25,11 @@ Pədāyāh（ペ˘ダーヤー）は、[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]
 
 ほかに5人がこの名を持っています。
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh（ペ˘ダーヤー）、倉の番人であるLéwī（レ゚ーウィー）]]
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh（ペ˘ダーヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
-- [[Pedayah-fils-de-Parʿosh|Pədāyāh（ペ˘ダーヤー）、Pařʿosh（パㇽʿオㇱ）の息子]]
-- [[Pedayah-pere-de-Zevudah|Pədāyāh（ペ˘ダーヤー）、Zəvūdāh（ゼ˘ヴゥーダー）の父]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh（ペ˘ダーヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の父]]
+- [[Pedayah-Lewi-gardien-des-reserves|PədāYāh（ペ˘ダーヤー）、倉の番人であるLéwī（レ゚ーウィー）]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh（ペ˘ダーヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Pedayah-fils-de-Parʿosh|PədāYāh（ペ˘ダーヤー）、Pařʿosh（パㇽʿオㇱ）の息子]]
+- [[Pedayah-pere-de-Zevudah|PədāYāh（ペ˘ダーヤー）、Zəvūdāh（ゼ˘ヴゥーダー）の父]]
+- [[Pedayah-pere-de-Zerubbavel|PədāYāh（ペ˘ダーヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@ Pədāyāh（ペ˘ダーヤー）は、[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]
 — · פְּדָיָה
 
 この名を持つ人は何人もいます。6305番は、その全員に共通の番号です。
+
+Nature : personne

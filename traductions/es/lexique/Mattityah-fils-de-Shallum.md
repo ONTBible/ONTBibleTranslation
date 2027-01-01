@@ -1,4 +1,4 @@
-# Mattithyāh, hijo de Shallūm
+# MattithYāh, hijo de Shallūm
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה) significa «don de Yāh». *Yāh* es una forma corta de **YHWH**.
+(*MattithYāh* / מַתִּתְיָה) significa «don de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## El hombre de las tortas
 
-Su padre, [[Shallum-fils-de-Qoreʾ|Shallūm]], es el jefe de los porteros de [[Yerushalayim|Yəřūshālayim]]. Mattithyāh es el primogénito, pero su trabajo no está en la puerta: le confían «*la labor de las tortas cocidas en la plancha*» (*1 Crónicas* 9:31). Hay, pues, cerca del santuario un lugar caliente, que huele a harina y a aceite.
+Su padre, [[Shallum-fils-de-Qoreʾ|Shallūm]], es el jefe de los porteros de [[Yerushalayim|Yəřūshālayim]]. MattithYāh es el primogénito, pero su trabajo no está en la puerta: le confían «*la labor de las tortas cocidas en la plancha*» (*1 Crónicas* 9:31). Hay, pues, cerca del santuario un lugar caliente, que huele a harina y a aceite.
 
 El versículo emplea para él la palabra *ʾĕmūnāh*, lo que es firme, aquello en lo que uno puede apoyarse. Le dieron este cargo porque se podía contar con él.
 
@@ -26,11 +26,11 @@ Su casa: [[Shallum-fils-de-Qoreʾ|Shallūm]], su padre.
 
 Otras cinco personas lo llevan.
 
-- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh de la familia de Nəvō]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh, elegido por la suerte]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh, de pie a la derecha de ʿÈzřāʾ]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh, hijo de Shimʿī]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh, hijo de ʿĀmōs]]
+- [[Mattityah-de-la-famille-de-Nevo|MattithYāh de la familia de Nəvō]]
+- [[Mattityah-choisi-par-le-sort|MattithYāh, elegido por la suerte]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh, de pie a la derecha de ʿÈzřāʾ]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh, hijo de Shimʿī]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh, hijo de ʿĀmōs]]
 
 ## Cómo lo sabemos
 
@@ -44,3 +44,5 @@ Otras cinco personas lo llevan.
 — · מַתִּתְיָה
 
 Varias personas llevan este nombre; el número 4993 es el de todas ellas.
+
+Nature : personne

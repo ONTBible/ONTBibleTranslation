@@ -40,7 +40,7 @@ Now the rule makes sense. ==You may eat an animal's flesh. You do not eat its li
 
 Only with care. The first meaning in an English dictionary is a part of us that has no matter, that does not die, and that can leave the body. Many people think of themselves that way: I have a body, and inside it I have a soul. But a **nèfèsh** gets thirsty, hungry and sleepy. The text even speaks of a “*dead nèfèsh*”, for a corpse that must not be approached (*Numbers* 6:6).
 
-Do not swing to the other side, and make it one more word for the body. When [[Raḥel|Řāḥél]] dies in childbirth, “*her **nèfèsh** was going out*” (*Genesis* 35:18). And [[ʾEliyyahu|ʾÉliyyāhū]], lying over a dead child, cries out: “*let the **nèfèsh** of this child come back within him*” (*1 Kings* 17:21). Many scholars understand “life” there. Others think that the ancient Hebrews, like their neighbors, pictured ==a **nèfèsh** that could go away==. The question is still open.
+Do not swing to the other side, and make it one more word for the body. When [[Raḥel|Řāḥél]] dies in childbirth, “*her **nèfèsh** was going out*” (*Genesis* 35:18). And [[ʾEliyyahu|ʾÉliYYāhū]], lying over a dead child, cries out: “*let the **nèfèsh** of this child come back within him*” (*1 Kings* 17:21). Many scholars understand “life” there. Others think that the ancient Hebrews, like their neighbors, pictured ==a **nèfèsh** that could go away==. The question is still open.
 
 ## With all your **nèfèsh**
 

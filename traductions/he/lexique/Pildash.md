@@ -31,3 +31,5 @@
 ## Source
 
 6394 · פִּלְדָּשׁ
+
+Nature : personne

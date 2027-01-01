@@ -65,7 +65,7 @@
 
 ## Formes
 
-naviʾ · neviʾim · Neviʾim · nəvīʾīm
+naviʾ
 
 ## Source
 

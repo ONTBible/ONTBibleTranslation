@@ -16,15 +16,15 @@
 
 ## Die Mutter eines mèlèkh
 
-Yəhōʿaddān ist aus [[Yerushalayim|Yəřūshālayim]]. Ihr Sohn [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] wird mit fünfundzwanzig Jahren **mèlèkh** von [[Yehudah|Yəhūdāh]] (*2. Chronik* 25:1). Das Buch nennt die Mutter neben dem Sohn, wie bei den meisten **məlākhīm** von [[Yehudah|Yəhūdāh]].
+Yəhōʿaddān ist aus [[Yerushalayim|Yəřūshālayim]]. Ihr Sohn [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]] wird mit fünfundzwanzig Jahren **mèlèkh** von [[Yehudah|Yəhūdāh]] (*2. Chronik* 25:1). Das Buch nennt die Mutter neben dem Sohn, wie bei den meisten **məlākhīm** von [[Yehudah|Yəhūdāh]].
 
-Die Herrschaft beginnt nach einem Mord. Der Vater, [[Yoʾash|Yōʾāsh]], ist in seinem Bett von seinen Knechten getötet worden. [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] lässt die Schuldigen töten, aber ihre Kinder lässt er leben (*2. Chronik* 25:3-4). *2. Könige* 14:2 nennt Yəhōʿaddān auch, in einer etwas anderen Schreibweise.
+Die Herrschaft beginnt nach einem Mord. Der Vater, [[Yoʾash|Yōʾāsh]], ist in seinem Bett von seinen Knechten getötet worden. [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]] lässt die Schuldigen töten, aber ihre Kinder lässt er leben (*2. Chronik* 25:3-4). *2. Könige* 14:2 nennt Yəhōʿaddān auch, in einer etwas anderen Schreibweise.
 
 ## Siehe auch
 
 Der **ʾīsh**: [[Yoʾash|Yōʾāsh]].
 
-Der Sohn: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]].
+Der Sohn: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]].
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Der Sohn: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]].
 ## Source
 
 3086 · יְהוֹעַדָּן
+
+Nature : personne

@@ -20,7 +20,7 @@ Man kennt einen sehr ähnlichen Namen, *Arriwuk*, der in den Städten Mari und N
 
 Warum ihn dann nennen? Schau dir das ganze Kapitel an: ==neun Könige, davon acht mit ihrem Namen==, sechs Völker, die unterwegs geschlagen werden, eine Stadt nach der anderen. Die Erzählung ähnelt plötzlich einer Chronik. Man meint, die Tafel eines Schreibers zu lesen, der notiert, wer da war.
 
-Derselbe Name kehrt viel später wieder, von einem anderen Mann getragen: dem Befehlshaber der Wache des Königs von [[Bāvèl]], in *Daniel* 2:14. Er soll die Weisen töten, und [[Daniyyeʾl|Dāniyyéʾl]] hält ihn mit einer Frage auf.
+Derselbe Name kehrt viel später wieder, von einem anderen Mann getragen: dem Befehlshaber der Wache des Königs von [[Bāvèl]], in *Daniel* 2:14. Er soll die Weisen töten, und [[Daniyyeʾl|DāniyyÉʾl]] hält ihn mit einer Frage auf.
 
 ## Siehe auch
 
@@ -46,3 +46,5 @@ Eine weitere Person trägt ihn.
 — · אַרְיוֹךְ
 
 Mehrere Personen tragen diesen Namen; die Nummer 746 gehört ihnen allen.
+
+Nature : personne

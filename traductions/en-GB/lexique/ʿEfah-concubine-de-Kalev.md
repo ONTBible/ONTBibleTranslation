@@ -42,3 +42,5 @@ Two other people bear it.
 — · עֵיפָה
 
 Several people bear this name; the number 5891 belongs to all of them.
+
+Nature : personne

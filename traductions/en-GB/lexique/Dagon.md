@@ -28,7 +28,7 @@ The [[Pelishtim|Pəlishtīm]] have captured the ark of **YHWH** in war. They set
 
 The next morning, Dāgōn is on the ground, on his face, before the ark. They stand him up again. The morning after, he has fallen once more. His head and both his hands are cut off, on the threshold (*1 Samuel* 5:2-4). The sentence that follows is strange: “*only Dāgōn was left on him*”. It is usually understood this way: only his trunk was left.
 
-Since then, says the text, those who enter the house of Dāgōn do not step on that threshold (5:5). And the people of the city say of the god of [[Yisraʾel|Yisřāʾél]]: “*his hand is hard on us and on Dāgōn, our god*” (5:7).
+Since then, says the text, those who enter the house of Dāgōn do not step on that threshold (5:5). And the people of the city say of the god of [[Yisraʾel|YisřāʾÉl]]: “*his hand is hard on us and on Dāgōn, our god*” (5:7).
 
 ## The head of a king
 
@@ -48,3 +48,5 @@ His people: [[Pelishtim|Pəlishtīm]]. His city: [[ʾAshdod|ʾAshdōd]]. The one
 ## Source
 
 1712 · דָּגוֹן
+
+Nature : dieu

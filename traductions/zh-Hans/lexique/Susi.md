@@ -30,3 +30,5 @@ Sūsī（苏¯西¯）属于 [[Menashsheh|Mənashshèh]]（默纳什榭°）支�
 ## Source
 
 5485 · סוּסִי
+
+Nature : personne

@@ -58,3 +58,5 @@ Three other people bear it.
 — · חֲנוֹךְ
 
 The dictionaries give a single number to this name, 2585, and four men bear this name in *Genesis*. The number belongs to all of them.
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 ## Er folgt dem Ruf
 
-Yōvāv herrscht in [[Madon|Mādōn]], einer Stadt im Norden von [[Kenaʿan|Kənaʿan]]. [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], der **mèlèkh** von [[Ḥatsor|Ḥātsōř]], schickt ihm eine Botschaft, um sich gegen [[Yisraʾel|Yisřāʾél]] zu verbünden (*Josua* 11:1). Er ist der einzige der eingeladenen Könige, dessen Namen man angibt.
+Yōvāv herrscht in [[Madon|Mādōn]], einer Stadt im Norden von [[Kenaʿan|Kənaʿan]]. [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], der **mèlèkh** von [[Ḥatsor|Ḥātsōř]], schickt ihm eine Botschaft, um sich gegen [[Yisraʾel|YisřāʾÉl]] zu verbünden (*Josua* 11:1). Er ist der einzige der eingeladenen Könige, dessen Namen man angibt.
 
 Sie lagern gemeinsam an den Wassern von [[Merom|Méřōm]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] kommt plötzlich und schlägt sie in die Flucht. Er lässt den Pferden die Sehnen durchschneiden und die Wagen verbrennen (*Josua* 11:9). Der **mèlèkh** von [[Madon|Mādōn]] wird zu den besiegten Königen gezählt, ohne seinen Namen (*Josua* 12:19).
 
@@ -37,3 +37,5 @@ Vier weitere Personen tragen ihn.
 — · יוֹבָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 3103 gehört ihnen allen.
+
+Nature : personne

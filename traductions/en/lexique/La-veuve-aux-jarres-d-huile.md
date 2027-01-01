@@ -21,3 +21,5 @@ No one has seen anything from outside. She goes and tells [[ʾElishaʿ|ʾĔlīsh
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

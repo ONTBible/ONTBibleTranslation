@@ -30,7 +30,7 @@ The Hebrew that stands underneath is first of all (*sīm* / שִׂים | *tithē
 
 ==To put someone in a place is to give him his rank.== [[Shaʾul-de-Tarsos|Shāʾūl]] quotes the promise made to [[ʾAvraham|ʾAvřāhām]]: “*Father of many* **gōyim** *I have* tetheika *you*” (*Romans* 4:17). In Hebrew, *Genesis* 17:5 has *nāthān* there: “I have given you” as a father.
 
-Even times have their assigned place. The disciples ask when the reign will be given back to [[Yisraʾel|Yisřāʾél]]. The answer speaks of the moments “*that the Father has* etheto *under his own authority*” (*Acts of the Apostles* 1:7).
+Even times have their assigned place. The disciples ask when the reign will be given back to [[Yisraʾel|YisřāʾÉl]]. The answer speaks of the moments “*that the Father has* etheto *under his own authority*” (*Acts of the Apostles* 1:7).
 
 ## How we know this
 

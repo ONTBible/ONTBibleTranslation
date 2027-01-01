@@ -31,7 +31,7 @@ Shèmaʿ（シェマʿァ）は、[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]（ʿ
 
 - [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ（シェマʿァ）、ʾAyyālōn（アッヤーロ゚ーン）の長]]
 - [[Shemaʿ-debout-à-droite-de-ʿEzraʾ|Shèmaʿ（シェマʿァ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人]]
-- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ（シェマʿァ）、Yōʾél（ヨーエーㇽ゚）の息子]]
+- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ（シェマʿァ）、YōʾÉl（ヨーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@ Shèmaʿ（シェマʿァ）は、[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]（ʿ
 — · שֶׁמַע
 
 この名を持つ人は何人もいます。8087番は、その全員に共通の番号です。
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## Vor dem Gericht geschlagen
 
-In [[Korinthos]] schleppen [[Ioudaioi|Yəhūdīm]], Männer aus dem Volk [[Yisraʾel|Yisřāʾél]], [[Shaʾul-de-Tarsos|Shāʾūl]] vor den Statthalter, [[Gallion|Galliōn]]. Dieser weigert sich zu richten und jagt sie fort. Da packen „*alle*“ Sōsthenēs, den Vorsteher der Synagoge, und schlagen ihn an Ort und Stelle (*Apostelgeschichte* 18:17). Der Text sagt nicht, wer diese „alle“ sind, und auch nicht, warum sie ihn schlagen. [[Gallion|Galliōn]] lässt es geschehen.
+In [[Korinthos]] schleppen [[Ioudaioi|Yəhūdīm]], Männer aus dem Volk [[Yisraʾel|YisřāʾÉl]], [[Shaʾul-de-Tarsos|Shāʾūl]] vor den Statthalter, [[Gallion|Galliōn]]. Dieser weigert sich zu richten und jagt sie fort. Da packen „*alle*“ Sōsthenēs, den Vorsteher der Synagoge, und schlagen ihn an Ort und Stelle (*Apostelgeschichte* 18:17). Der Text sagt nicht, wer diese „alle“ sind, und auch nicht, warum sie ihn schlagen. [[Gallion|Galliōn]] lässt es geschehen.
 
 Später schreibt [[Shaʾul-de-Tarsos|Shāʾūl]] nach [[Korinthos]], zusammen mit einem „*Sōsthenēs, dem Bruder*“ (*1. Korinther* 1:1). Es ist vielleicht derselbe Mann, der auf die Seite von [[Shaʾul-de-Tarsos|Shāʾūl]] übergegangen ist. Nichts beweist es.
 
@@ -27,3 +27,5 @@ Später schreibt [[Shaʾul-de-Tarsos|Shāʾūl]] nach [[Korinthos]], zusammen mi
 G4988 · Σωσθένης
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Σωσθένης.
+
+Nature : personne

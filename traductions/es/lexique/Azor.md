@@ -32,3 +32,5 @@ Su hijo: [[Tsadoq-fils-d-Azor|Tsādōq]].
 G107 · Ἀζώρ
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀζώρ.
+
+Nature : personne

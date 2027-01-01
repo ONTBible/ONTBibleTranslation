@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, der Pəlonī
+# ʾĂḥiYYāh, der Pəlonī
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה) bedeutet „Bruder von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה) bedeutet „Bruder von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Pəlonī
 
-ʾĂḥiyyāh kämpft für [[Dawid|Dāwid]]. Er steht in der Liste der starken Männer, die ihm geholfen haben, König zu werden. Ein einziges Wort begleitet ihn: „*der [[Peloni|Pəlonī]]*“ (*1. Chronik* 11:36). Es ist der Name eines Ortes oder einer Familie, und man weiß nicht mehr, welcher.
+ʾĂḥiYYāh kämpft für [[Dawid|Dāwid]]. Er steht in der Liste der starken Männer, die ihm geholfen haben, König zu werden. Ein einziges Wort begleitet ihn: „*der [[Peloni|Pəlonī]]*“ (*1. Chronik* 11:36). Es ist der Name eines Ortes oder einer Familie, und man weiß nicht mehr, welcher.
 
 Ein anderer Mann der Liste, [[Ḥelets-le-Peloni|Ḥèlèts]], trägt denselben Beinamen (*1. Chronik* 11:27). Die beiden kamen vielleicht aus demselben Ort. Im Hebräischen bedeutet ein ganz ähnliches Wort „der Soundso“, einer, dessen Namen man nicht sagt.
 
@@ -23,14 +23,14 @@ Ein anderer Mann der Liste, [[Ḥelets-le-Peloni|Ḥèlèts]], trägt denselben 
 
 Acht weitere Personen tragen ihn.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh von Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, Sohn von ʾÉhūd]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, Sohn von ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, Sohn von Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, Hüter der Schätze]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, Vater von Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, Schreiber von Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh von Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, Sohn von ʾÉhūd]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, Sohn von ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, Sohn von YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, Hüter der Schätze]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, Vater von Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, Schreiber von Shəlomoh]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Acht weitere Personen tragen ihn.
 — · אֲחִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 281 gehört ihnen allen.
+
+Nature : personne

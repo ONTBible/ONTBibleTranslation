@@ -26,8 +26,8 @@ Six other people bear it.
 - [[Yerimot-fils-de-Dawid|Yəřīmōth, son of Dāwid]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth, son of Hémān]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth, son of Mūshī]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, son of ʿAzřīʾél]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, overseer under Ḥizqiyyāhū]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, son of ʿAzřīʾÉl]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Six other people bear it.
 — · יְרִימוֹת
 
 Several people bear this name; the number 3406 belongs to all of them.
+
+Nature : personne

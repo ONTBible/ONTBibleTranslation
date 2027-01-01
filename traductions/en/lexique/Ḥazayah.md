@@ -1,4 +1,4 @@
-# Ḥăzāyāh
+# ḤăzāYāh
 
 ## Pronunciation
 
@@ -9,15 +9,15 @@
 
 ## The **Shém**
 
-(*Ḥăzāyāh* / חֲזָיָה) means “Yāh has seen”. *Yāh* is a short form of **YHWH**.
+(*ḤăzāYāh* / חֲזָיָה) means “Yāh has seen”. *Yāh* is a short form of **YHWH**.
 
 ## A name used only once
 
-No one else is called Ḥăzāyāh in the Bible. He is found in the list of the people of [[Yehudah|Yəhūdāh]] settled in [[Yerushalayim|Yəřūshālayim]], in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 11:5). The inhabitant on record is his great-grandson, [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]. To say where a man comes from, the list names his father, then his father's father, and goes back in this way. Ḥăzāyāh is the third.
+No one else is called ḤăzāYāh in the Bible. He is found in the list of the people of [[Yehudah|Yəhūdāh]] settled in [[Yerushalayim|Yəřūshālayim]], in the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemiah* 11:5). The inhabitant on record is his great-grandson, [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]]. To say where a man comes from, the list names his father, then his father's father, and goes back in this way. ḤăzāYāh is the third.
 
 ## See also
 
-House: [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh]], the father.
+House: [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh]], the father.
 
 Son: [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]].
 
@@ -29,3 +29,5 @@ Son: [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]].
 ## Source
 
 2382 · חֲזָיָה
+
+Nature : personne

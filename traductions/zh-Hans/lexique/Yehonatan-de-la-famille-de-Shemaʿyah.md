@@ -1,4 +1,4 @@
-# Shəmaʿyāh（舍玛鄂雅¯°）家族的 Yəhōnāthān（耶荷¯纳¯撒¯恩）
+# ShəmaʿYāh（舍玛鄂雅¯°）家族的 Yəhōnāthān（耶荷¯纳¯撒¯恩）
 
 ## 读音
 
@@ -15,7 +15,7 @@
 
 ## 长名字和短名字
 
-往上四节，同一份名单里有一个 [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]]（约¯纳¯撒¯恩；*尼希米记* 12:14）。名字是同一个，只是缩短了一点。看到这个长形式，就知道说的是另一个人。Yəhōnāthān（耶荷¯纳¯撒¯恩）是 [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]]（舍玛鄂雅¯°）家族的首领，这个家族从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后在圣所供职（*尼希米记* 12:18）。他的名字写在 [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]]（沙姆穆¯娅鄂）和 [[Mattenay-de-la-famille-de-Yoyariv|Mattənay]]（玛特忒纳伊）之间。
+往上四节，同一份名单里有一个 [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]]（约¯纳¯撒¯恩；*尼希米记* 12:14）。名字是同一个，只是缩短了一点。看到这个长形式，就知道说的是另一个人。Yəhōnāthān（耶荷¯纳¯撒¯恩）是 [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]]（舍玛鄂雅¯°）家族的首领，这个家族从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后在圣所供职（*尼希米记* 12:18）。他的名字写在 [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]]（沙姆穆¯娅鄂）和 [[Mattenay-de-la-famille-de-Yoyariv|Mattənay]]（玛特忒纳伊）之间。
 
 ## 同名的人
 
@@ -25,7 +25,7 @@
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān（耶荷¯纳¯撒¯恩），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的人]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān（耶荷¯纳¯撒¯恩），Géřəshom（盖叻硕姆）的儿子]]
 - [[Yehonatan|Yəhōnāthān（耶荷¯纳¯撒¯恩），Shāʾūl（沙¯乌¯勒）的儿子]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（耶荷¯纳¯撒¯恩），ʿUzziyyāhū（伍兹济伊雅¯胡¯）的儿子]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（耶荷¯纳¯撒¯恩），ʿUzziYYāhū（伍兹济伊雅¯胡¯）的儿子]]
 - [[Yehonatan-le-scribe|Yəhōnāthān（耶荷¯纳¯撒¯恩），文士]]
 
 ## 我们从哪里知道
@@ -39,3 +39,5 @@
 — · יְהוֹנָתָן
 
 叫这个名字的不止一个人；编号 3083 是他们共用的。
+
+Nature : personne

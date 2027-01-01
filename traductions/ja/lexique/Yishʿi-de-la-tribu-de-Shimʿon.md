@@ -13,13 +13,13 @@
 
 ## 五百人の先頭に立つ四人の息子
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族の五百人が、[[Seʿir|Séʿīř]]（セーʿイーㇽ）の山地へ戦いに出ます。四人の兄弟が先頭を進みます。「*Yishʿī（イィㇱʿイー）の息子、[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]（ペ˘ラ゚ㇳヤー）、[[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]]（ネ˘ʿアㇽヤー）、[[Refayah-fils-de-Yishʿi|Řəfāyāh]]（レ˘ファーヤー）、[[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]]*（ʿウッズィーエーㇽ゚）」（*歴代誌上* 4:42）。
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族の五百人が、[[Seʿir|Séʿīř]]（セーʿイーㇽ）の山地へ戦いに出ます。四人の兄弟が先頭を進みます。「*Yishʿī（イィㇱʿイー）の息子、[[Pelatyah-fils-de-Yishʿi|PəlatYāh]]（ペ˘ラ゚ㇳヤー）、[[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]]（ネ˘ʿアㇽヤー）、[[Refayah-fils-de-Yishʿi|ŘəfāYāh]]（レ˘ファーヤー）、[[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]]*（ʿウッズィーエーㇽ゚）」（*歴代誌上* 4:42）。
 
 Yishʿī（イィㇱʿイー）自身がそこにいたとは書かれていません。本文が彼の名を挙げるのは、四人の息子が一緒に指揮をとっているからです。彼らは、[[ʿAmaleq|ʿĂmāléq]]（ʿア˘マーレ゚ーʿㇰ）の民の生き残りを打ち破り、その山地に住み着きます。
 
 ## あわせて読む
 
-子ども：[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]（ペ˘ラ゚ㇳヤー）、[[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]]（ネ˘ʿアㇽヤー）、[[Refayah-fils-de-Yishʿi|Řəfāyāh]]（レ˘ファーヤー）、[[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）。
+子ども：[[Pelatyah-fils-de-Yishʿi|PəlatYāh]]（ペ˘ラ゚ㇳヤー）、[[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]]（ネ˘ʿアㇽヤー）、[[Refayah-fils-de-Yishʿi|ŘəfāYāh]]（レ˘ファーヤー）、[[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -40,3 +40,5 @@ Yishʿī（イィㇱʿイー）自身がそこにいたとは書かれていま�
 — · יִשְׁעִי
 
 この名を持つ人は何人もいます。3469番は、その全員に共通の番号です。
+
+Nature : personne

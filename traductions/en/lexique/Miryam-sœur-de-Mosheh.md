@@ -46,9 +46,9 @@ The corpus remembers her twice more: “*remember what* **YHWH** *your* **ʾĔlo
 
 The same **shém**, borne by others: [[Miryam-mère-de-Yeshuaʿ|Miřyām, mother of Yéshūaʿ]], [[Miryam-de-Beit-Anyah|Miřyām of Béth-ʿAnyāh]], [[Miryam-de-Migdal|Miřyām of Migdāl]]. The *Bəsōřōth* name still others — the mother of Yaʿăqov and of Yose (*Mark* 15:40), a Miřyām at the foot of the execution (*John* 19:25), the mother of [[Markos|Yōḥānān]] who is called [[Markos|Mařqūs]] (*Acts of the Apostles* 12:12) —, a Miřyām is greeted by [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romans* 16:6), and another appears in a genealogy of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 4:17), in a verse too obscure to say whether it is a man or a woman.
 
-Her house: [[Moshèh]] and [[ʾAhăřon]], her brothers. [[Ḥur-de-Yehudah|Ḥūř]], whom *Yōséf bén Mattithyāhū* (Josephus) makes her husband. The place of her death: [[Qādésh]]. The bitter spring: [[Māřāh]].
+Her house: [[Moshèh]] and [[ʾAhăřon]], her brothers. [[Ḥur-de-Yehudah|Ḥūř]], whom *Yōséf bén MattithYāhū* (Josephus) makes her husband. The place of her death: [[Qādésh]]. The bitter spring: [[Māřāh]].
 
-The other women the Hebrew text calls *nəvīʾāh*: [[Devorah|Dəvōřāh]] (*Judges* 4:4), [[Ḥuldāh]] (*2 Kings* 22:14), the wife of [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaiah* 8:3) and [[Noʿadyah-qui-veut-effrayer-Neḥemyah|Nōʿadyāh]] (*Nehemiah* 6:14). **nāvīʾ**, for what she is called.
+The other women the Hebrew text calls *nəvīʾāh*: [[Devorah|Dəvōřāh]] (*Judges* 4:4), [[Ḥuldāh]] (*2 Kings* 22:14), the wife of [[Yeshaʿyahu|YəshaʿYāhū]] (*Isaiah* 8:3) and [[Noʿadyah-qui-veut-effrayer-Neḥemyah|NōʿadYāh]] (*Nehemiah* 6:14). **nāvīʾ**, for what she is called.
 
 ## The same name
 
@@ -77,3 +77,5 @@ Seven other people bear it.
 Several people bear this name; the number 4813 belongs to all of them.
 
 Twelve of the thirteen verses where the Hebrew text writes this name are hers; the thirteenth is the Miřyām of the genealogy of Yəhūdāh (*1 Chronicles* 4:17). All the Miřyāms share this number.
+
+Nature : personne

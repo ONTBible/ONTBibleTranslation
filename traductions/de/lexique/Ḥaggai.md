@@ -33,17 +33,17 @@ Das Wort lässt es zu, weil es zuerst ==einen Auftrag== nennt. Aber die ONT unte
 
 Wer das erste Haus gesehen hat, sieht im zweiten nichts (Haggai 2:3). Er antwortet ihnen: „*Groß wird die* **kāvōd** *dieses Hauses sein, des letzten, größer als die des ersten… und an diesem* **māqōm** *werde ich den* **shālōm** *geben*“ (Haggai 2:9).
 
-Und zu [[Zerubbavel|Zəřubbāvèl]], dem Enkel des verschleppten Königs, sagt er: „*Ich werde dich nehmen und dich hinstellen wie ein Siegel*“ (Haggai 2:23). Das Siegel ist das Bild, mit dem [[Yirmeyahu|Yiřməyāhū]] den Großvater verworfen hatte, König [[Yehoyakhin|Konyāhū]]: „*Selbst wenn er ein Siegel an meiner rechten Hand wäre, risse ich es ab*“ (Jeremia 22:24). Der Text zitiert den Spruch von [[Yirmeyahu|Yiřməyāhū]] nicht. ==Das Wort ist dasselbe.==
+Und zu [[Zerubbavel|Zəřubbāvèl]], dem Enkel des verschleppten Königs, sagt er: „*Ich werde dich nehmen und dich hinstellen wie ein Siegel*“ (Haggai 2:23). Das Siegel ist das Bild, mit dem [[Yirmeyahu|YiřməYāhū]] den Großvater verworfen hatte, König [[Yehoyakhin|KonYāhū]]: „*Selbst wenn er ein Siegel an meiner rechten Hand wäre, risse ich es ab*“ (Jeremia 22:24). Der Text zitiert den Spruch von [[Yirmeyahu|YiřməYāhū]] nicht. ==Das Wort ist dasselbe.==
 
 ## Das Buch, das seinen Namen trägt
 
-*Ḥaggay*, das die ONT zu den **Nəvīʾīm** stellt, unter die Zwölf, ==vor [[Zekharyah-le-naviʾ|Zəkhařyāh]]==, der im selben Jahr spricht. Beide werden zusammen genannt, als das Werk gelingt: ==Die Ältesten bauten und kamen gut voran durch das Wort von Ḥaggay und [[Zekharyah-le-naviʾ|Zəkhařyāh]]== (Esra 6:14).
+*Ḥaggay*, das die ONT zu den **Nəvīʾīm** stellt, unter die Zwölf, ==vor [[Zekharyah-le-naviʾ|ZəkhařYāh]]==, der im selben Jahr spricht. Beide werden zusammen genannt, als das Werk gelingt: ==Die Ältesten bauten und kamen gut voran durch das Wort von Ḥaggay und [[Zekharyah-le-naviʾ|ZəkhařYāh]]== (Esra 6:14).
 
 Der *ʾIggèřèth hā-ʿIvřīm* nimmt sein „*Noch einmal werde ich die* **shāmayim** *erschüttern und* die **ʾèřèts**“ auf (Hebräer 12:26; Haggai 2:6).
 
 ## Siehe auch
 
-Sein Gefährte: [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Die, zu denen er spricht: [[Zerubbavel|Zəřubbāvèl]] und der **kohén gādōl**.
+Sein Gefährte: [[Zekharyah-le-naviʾ|ZəkhařYāh]]. Die, zu denen er spricht: [[Zerubbavel|Zəřubbāvèl]] und der **kohén gādōl**.
 
 Der König seines Datums: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
 
@@ -64,3 +64,5 @@ Der, dessen Name das Wort für den Gesandten ist: [[Malʾākhī]].
 2292 a · חַגַּי
 
 Der Name steht auch in zwei aramäischen Versen von Esra (5:1 und 6:14).
+
+Nature : personne

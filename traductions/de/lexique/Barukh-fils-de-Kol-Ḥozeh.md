@@ -14,7 +14,7 @@
 
 ## Vater eines neuen Bewohners
 
-Ein Los bestimmt, wer sein Dorf verlässt, um in [[Yerushalayim|Yəřūshālayim]] zu leben. Die Oberhäupter dagegen lassen sich von selbst dort nieder (*Nehemia* 11:1). [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], der Sohn von Bāřūkh, ist einer von ihnen (*Nehemia* 11:5).
+Ein Los bestimmt, wer sein Dorf verlässt, um in [[Yerushalayim|Yəřūshālayim]] zu leben. Die Oberhäupter dagegen lassen sich von selbst dort nieder (*Nehemia* 11:1). [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]], der Sohn von Bāřūkh, ist einer von ihnen (*Nehemia* 11:5).
 
 Der Vater von Bāřūkh trägt einen seltenen Namen, [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]. Der Vater von [[Shallun|Shallūn]], der das Quelltor ausgebessert hat, heißt genauso (*Nehemia* 3:15). Wenn es derselbe Mann ist, sind Bāřūkh und [[Shallun|Shallūn]] Brüder. Der Text sagt es nicht.
 
@@ -22,13 +22,13 @@ Der Vater von Bāřūkh trägt einen seltenen Namen, [[Kol-Ḥozeh-fils-de-Ḥaz
 
 Das Haus: [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]], der Vater.
 
-Der Sohn: [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]].
+Der Sohn: [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]].
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Barukh|Bāřūkh, Sohn von Néřiyyāhū]]
+- [[Barukh|Bāřūkh, Sohn von NéřiYYāhū]]
 - [[Barukh-fils-de-Zabbay|Bāřūkh, Sohn von Zabbay]]
 - [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh, kohén, der die Verpflichtung besiegelt]]
 
@@ -43,3 +43,5 @@ Drei weitere Personen tragen ihn.
 — · בָּרוּךְ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1263 gehört ihnen allen.
+
+Nature : personne

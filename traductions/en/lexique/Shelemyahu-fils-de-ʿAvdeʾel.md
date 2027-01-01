@@ -1,4 +1,4 @@
-# Shèlèmyāhū, son of ʿAvdəʾél
+# ShèlèmYāhū, son of ʿAvdəʾÉl
 
 ## Pronunciation
 
@@ -11,24 +11,24 @@
 
 ## The **Shém**
 
-(*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) brings together *Yāhū*, a short form of **YHWH**, and probably *shèlèm*, the meal of thanks offered to **YHWH**. Its exact meaning remains uncertain.
+(*ShèlèmYāhū* / שֶׁלֶמְיָהוּ) brings together *Yāhū*, a short form of **YHWH**, and probably *shèlèm*, the meal of thanks offered to **YHWH**. Its exact meaning remains uncertain.
 
 ## The third man
 
-Three men set out on the order of the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]: the son of the **mèlèkh**, the son of [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]], and Shèlèmyāhū, son of [[ʿAvdeʾel|ʿAvdəʾél]]. They are to bring back the scribe [[Barukh|Bāřūkh]] and the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 36:26).
+Three men set out on the order of the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]: the son of the **mèlèkh**, the son of [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl]], and ShèlèmYāhū, son of [[ʿAvdeʾel|ʿAvdəʾÉl]]. They are to bring back the scribe [[Barukh|Bāřūkh]] and the **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] (*Jeremiah* 36:26).
 
-They come back with no one. In hiding, [[Yirmeyahu|Yiřməyāhū]] dictates the whole scroll again, and [[Barukh|Bāřūkh]] writes it a second time (*Jeremiah* 36:32).
+They come back with no one. In hiding, [[Yirmeyahu|YiřməYāhū]] dictates the whole scroll again, and [[Barukh|Bāřūkh]] writes it a second time (*Jeremiah* 36:32).
 
 ## See also
 
-House: [[ʿAvdeʾel|ʿAvdəʾél]], the father.
+House: [[ʿAvdeʾel|ʿAvdəʾÉl]], the father.
 
 ## The same name
 
 Two other people bear it.
 
-- [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū of the second family of Bānī]]
-- [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū, son of Kūshī]]
+- [[Shelemyahu-de-la-seconde-famille-de-Bani|ShèlèmYāhū of the second family of Bānī]]
+- [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū, son of Kūshī]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Two other people bear it.
 — · שֶׁלֶמְיָהוּ
 
 Several people bear this name; the number 8018 belongs to all of them.
+
+Nature : personne

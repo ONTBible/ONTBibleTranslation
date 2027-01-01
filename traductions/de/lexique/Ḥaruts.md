@@ -32,3 +32,5 @@ Die Tochter: [[Meshullemet|Məshullèmèth]].
 ## Source
 
 2743 · חָרוּץ
+
+Nature : personne

@@ -45,3 +45,5 @@ Aquel cuyo nombre llevan: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. La ciudad: [[Antio
 ## Source
 
 G5546 · Χριστιανός
+
+Nature : peuple

@@ -29,3 +29,5 @@ El **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] ha reunido hombres de guerra en [[
 — · עַדְנָה
 
 Varias personas llevan este nombre; el número 5734 es el de todas ellas.
+
+Nature : personne

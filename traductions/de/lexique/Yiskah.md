@@ -32,3 +32,5 @@ Das Haus: [[Hāřān]], der Vater, [[Lōt]] und [[Milkāh]], der Bruder und die 
 ## Source
 
 3252 · יִסְכָּה
+
+Nature : personne

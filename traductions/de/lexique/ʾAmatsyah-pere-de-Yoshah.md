@@ -1,4 +1,4 @@
-# ʾĂmatsyāh, Vater von Yōshāh
+# ʾĂmatsYāh, Vater von Yōshāh
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*ʾĂmatsyāh* / אֲמַצְיָה). Der Name bedeutet „**YHWH** war stark“. Er endet auf *Yāh*, eine Kurzform von **YHWH**.
+(*ʾĂmatsYāh* / אֲמַצְיָה). Der Name bedeutet „**YHWH** war stark“. Er endet auf *Yāh*, eine Kurzform von **YHWH**.
 
 ## Der Vater eines Anführers
 
-ʾĂmatsyāh gehört zum Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Man spricht von ihm nur, um seinen Sohn vorzustellen: „[[Yoshah|Yōshāh]]*, Sohn von ʾĂmatsyāh*“ (*1. Chronik* 4:34). Dieser Sohn ist eines der Familienoberhäupter, die ausgezogen sind, um neue Weiden zu suchen. Von den dreizehn genannten Oberhäuptern haben nur einige ihren Vater neben sich. ʾĂmatsyāh ist der erste Vater, der genannt wird.
+ʾĂmatsYāh gehört zum Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Man spricht von ihm nur, um seinen Sohn vorzustellen: „[[Yoshah|Yōshāh]]*, Sohn von ʾĂmatsYāh*“ (*1. Chronik* 4:34). Dieser Sohn ist eines der Familienoberhäupter, die ausgezogen sind, um neue Weiden zu suchen. Von den dreizehn genannten Oberhäuptern haben nur einige ihren Vater neben sich. ʾĂmatsYāh ist der erste Vater, der genannt wird.
 
 ## Siehe auch
 
@@ -24,8 +24,8 @@ Der Sohn: [[Yoshah|Yōshāh]].
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh, Sohn von Ḥilqiyyāh]]
-- [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh, kohén von Béth-ʾÉl]]
+- [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh, Sohn von ḤilqiYYāh]]
+- [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsYāh, kohén von Béth-ʾÉl]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · אֲמַצְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 558 gehört ihnen allen.
+
+Nature : personne

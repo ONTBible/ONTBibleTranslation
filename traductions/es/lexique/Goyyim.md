@@ -37,3 +37,5 @@ Los cinco que se rebelaron: [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]], [[Shin�
 ## Source
 
 1471 b · גּוֹיִם
+
+Nature : peuple · lieu

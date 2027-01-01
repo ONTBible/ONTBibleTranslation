@@ -78,3 +78,5 @@ El pueblo que lleva el mismo nombre: los [[Qeni|quenitas]].
 
 7014 b · קַיִן
 G2535 · Κάϊν
+
+Nature : personne · peuple

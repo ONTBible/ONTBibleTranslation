@@ -50,3 +50,5 @@
 ## Source
 
 G2181 · Ἔφεσος
+
+Nature : lieu

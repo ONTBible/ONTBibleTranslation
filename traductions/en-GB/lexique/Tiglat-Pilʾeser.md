@@ -15,7 +15,7 @@
 
 ## Paying him to leave
 
-[[ʾAssur|ʾAshshūř]] is a great kingdom, far to the north and east. One of its kings, whom the text calls Pūl, enters [[Yisraʾel|Yisřāʾél]]. [[Menaḥem-fils-de-Gadi|Mənaḥém]], the **mèlèkh**, gives him a thousand talents of silver, and each rich man pays fifty pieces. Pūl goes away (*2 Kings* 15:19-20).
+[[ʾAssur|ʾAshshūř]] is a great kingdom, far to the north and east. One of its kings, whom the text calls Pūl, enters [[Yisraʾel|YisřāʾÉl]]. [[Menaḥem-fils-de-Gadi|Mənaḥém]], the **mèlèkh**, gives him a thousand talents of silver, and each rich man pays fifty pieces. Pūl goes away (*2 Kings* 15:19-20).
 
 It is usually thought that Pūl is another name for Tiglath Pilʾèsèř. *1 Chronicles* 5:26 names both in the same sentence. One can read two kings there, or only one.
 
@@ -40,3 +40,5 @@ Tiglath Pilʾèsèř accepts. He takes [[Dammeseq|Dammèsèq]] and kills its **m
 ## Source
 
 8407 · תִּגְלַת פִּלְאֶסֶר
+
+Nature : personne

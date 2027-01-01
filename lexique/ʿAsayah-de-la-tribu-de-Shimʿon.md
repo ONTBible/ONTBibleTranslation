@@ -1,4 +1,4 @@
-# ʿĂsāyāh de la tribu de Shimʿōn
+# ʿĂsāYāh de la tribu de Shimʿōn
 
 ## Prononciation
 
@@ -10,22 +10,22 @@
 
 ## Le **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה). Le nom veut dire « Yāh a fait ». *Yāh* est une forme courte de **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה). Le nom veut dire « Yāh a fait ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un pays bien ouvert
 
-ʿĂsāyāh est un chef de famille de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chroniques* 4:36). Avec douze autres, il conduit les siens hors de leurs terres, devenues trop étroites.
+ʿĂsāYāh est un chef de famille de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chroniques* 4:36). Avec douze autres, il conduit les siens hors de leurs terres, devenues trop étroites.
 
-Ils trouvent « *un pâturage gras et **tōv*** », une herbe riche et bonne. Le pays est large, calme, tranquille (*1 Chroniques* 4:40). Mais des gens y vivent déjà. Au temps du **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], les hommes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] abattent leurs tentes et prennent leur place (*1 Chroniques* 4:41).
+Ils trouvent « *un pâturage gras et **tōv*** », une herbe riche et bonne. Le pays est large, calme, tranquille (*1 Chroniques* 4:40). Mais des gens y vivent déjà. Au temps du **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]], les hommes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] abattent leurs tentes et prennent leur place (*1 Chroniques* 4:41).
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh, aîné des Shīlōnī]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh, chef des fils de Məřāřī]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh, fils de Ḥaggiyyāh]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh, serviteur de Yoʾshiyyāhū]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh, aîné des Shīlōnī]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh, chef des fils de Məřāřī]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh, fils de ḤaggiYYāh]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāYāh, serviteur de YoʾshiYYāhū]]
 
 ## D'où nous le savons
 
@@ -39,3 +39,5 @@ Quatre autres personnes le portent.
 — · עֲשָׂיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6222 est le leur à toutes.
+
+Nature : personne

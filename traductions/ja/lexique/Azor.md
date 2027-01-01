@@ -32,3 +32,5 @@ Azōr（アゾーㇽ′）は、[[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]]（エ
 G107 · Ἀζώρ
 
 この名は、新約聖書のギリシア語からしか伝わっていません：Ἀζώρ。
+
+Nature : personne

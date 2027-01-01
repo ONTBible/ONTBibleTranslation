@@ -31,3 +31,5 @@ There is a village of Kāvūl on the border of the tribe of [[ʾAsher-fils-de-Yi
 ## Source
 
 3521 · כָּבוּל
+
+Nature : lieu

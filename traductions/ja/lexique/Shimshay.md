@@ -32,3 +32,5 @@ Shimshay（シㇺシャィ）は*sāfəřāʾ*、書記です。文字に書き�
 ## Source
 
 8124 · שִׁמְשַׁי
+
+Nature : personne

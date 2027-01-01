@@ -1,4 +1,4 @@
-# ʾĂviyyāh, hijo de Řəḥavʿām
+# ʾĂviYYāh, hijo de Řəḥavʿām
 
 ## Pronunciación
 
@@ -11,21 +11,21 @@
 
 ## El **Shém**
 
-(*ʾĂviyyāh* / אֲבִיָּה). El nombre significa «Yāh es mi padre». *Yāh* es una forma corta de **YHWH**. El libro de los *Reyes* lo llama *ʾĂviyyām*.
+(*ʾĂviYYāh* / אֲבִיָּה). El nombre significa «Yāh es mi padre». *Yāh* es una forma corta de **YHWH**. El libro de los *Reyes* lo llama *ʾĂviyyām*.
 
 ## Elegido entre sus hermanos
 
-Su padre [[Reḥavʿam|Řəḥavʿām]] es el rey bajo el cual el reino de [[Dawid|Dāwid]] se partió en dos. Tiene muchas mujeres, pero prefiere a [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]. ʾĂviyyāh es el primer hijo que ella le da.
+Su padre [[Reḥavʿam|Řəḥavʿām]] es el rey bajo el cual el reino de [[Dawid|Dāwid]] se partió en dos. Tiene muchas mujeres, pero prefiere a [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]. ʾĂviYYāh es el primer hijo que ella le da.
 
 No es el mayor de la familia. [[Reḥavʿam|Řəḥavʿām]] lo pone de todos modos a la cabeza de sus hermanos, porque quiere hacer de él el **mèlèkh**, el rey (*2 Crónicas* 11:22). Envía a los demás a ciudades fortificadas, con víveres en cantidad.
 
-El nombre de la madre plantea una dificultad. Es [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], hija de [[ʾAvshalom|ʾAvshālōm]], en un pasaje. Dos capítulos más adelante, se llama [[Maʿakhah-mere-d-ʾAviyyah|Mīkhāyāhū]], hija de [[ʾUriʾel-de-Givʿah|ʾŪřīʾél]] (*2 Crónicas* 13:2).
+El nombre de la madre plantea una dificultad. Es [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], hija de [[ʾAvshalom|ʾAvshālōm]], en un pasaje. Dos capítulos más adelante, se llama [[Maʿakhah-mere-d-ʾAviyyah|MīkhāYāhū]], hija de [[ʾUriʾel-de-Givʿah|ʾŪřīʾÉl]] (*2 Crónicas* 13:2).
 
 ## El discurso en la montaña
 
-ʾĂviyyāh reina tres años en [[Yerushalayim|Yəřūshālayim]]. Enfrente, [[Yarovʿam|Yāřovʿām]] gobierna las tribus del septentrión. Estalla la guerra. El libro cuenta cuatrocientos mil hombres de un lado, ochocientos mil del otro.
+ʾĂviYYāh reina tres años en [[Yerushalayim|Yəřūshālayim]]. Enfrente, [[Yarovʿam|Yāřovʿām]] gobierna las tribus del septentrión. Estalla la guerra. El libro cuenta cuatrocientos mil hombres de un lado, ochocientos mil del otro.
 
-Antes del combate, ʾĂviyyāh sube a una altura y grita al ejército de enfrente. **YHWH**, dice, dio el reinado a [[Dawid|Dāwid]], «*a él y a sus hijos, una **bəřīth** de sal*» (*2 Crónicas* 13:5). Una **bəřīth** es un compromiso que une. La sal conserva: este debe durar.
+Antes del combate, ʾĂviYYāh sube a una altura y grita al ejército de enfrente. **YHWH**, dice, dio el reinado a [[Dawid|Dāwid]], «*a él y a sus hijos, una **bəřīth** de sal*» (*2 Crónicas* 13:5). Una **bəřīth** es un compromiso que une. La sal conserva: este debe durar.
 
 Luego los acusa. Ustedes tienen becerros de oro. Han expulsado a los **kohănīm**, los que sirven a **YHWH** en su casa. Termina con una advertencia: «*No combatan contra **YHWH**, porque no tendrán éxito*» (*2 Crónicas* 13:12).
 
@@ -33,7 +33,7 @@ Luego los acusa. Ustedes tienen becerros de oro. Han expulsado a los **kohănīm
 
 Mientras habla, [[Yarovʿam|Yāřovʿām]] envía hombres por detrás de él. La gente de [[Yehudah|Yəhūdāh]] se vuelve: el enemigo está delante y detrás. Gritan a **YHWH**, suenan las trompetas, todo el ejército lanza un gran grito.
 
-==Entonces **ʾĔlohīm** golpea a [[Yarovʿam|Yāřovʿām]], y el ejército dos veces más numeroso huye== (*2 Crónicas* 13:13-16). ʾĂviyyāh lo persigue. Toma varias ciudades, entre ellas [[Bet-ʾEl|Béth ʾÉl]], allí mismo donde se alzaba uno de los becerros de oro.
+==Entonces **ʾĔlohīm** golpea a [[Yarovʿam|Yāřovʿām]], y el ejército dos veces más numeroso huye== (*2 Crónicas* 13:13-16). ʾĂviYYāh lo persigue. Toma varias ciudades, entre ellas [[Bet-ʾEl|Béth ʾÉl]], allí mismo donde se alzaba uno de los becerros de oro.
 
 ## Dos libros, dos retratos
 
@@ -47,7 +47,7 @@ Lo entierran en la ciudad de [[Dawid|Dāwid]]. Su hijo [[ʾAsaʾ|ʾĀsāʾ]] le 
 
 *a-bi-A* — el acento va en *A*.
 
-*Mateo* 1:7 lo llama (*Abia* / Ἀβιά). El hebreo es (*ʾĂviyyāh* / אֲבִיָּה). La *v* se vuelve *b*, y la *h* del final, que no se oye, desaparece. El griego no añade nada.
+*Mateo* 1:7 lo llama (*Abia* / Ἀβιά). El hebreo es (*ʾĂviYYāh* / אֲבִיָּה). La *v* se vuelve *b*, y la *h* del final, que no se oye, desaparece. El griego no añade nada.
 
 En hebreo, el nombre dice «Yāh es mi padre». El griego ya no deja oírlo.
 
@@ -55,7 +55,7 @@ En hebreo, el nombre dice «Yāh es mi padre». El griego ya no deja oírlo.
 
 Sus padres: [[Reḥavʿam|Řəḥavʿām]], su padre, y [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], su madre.
 
-Sus hermanos y hermanas: [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] y [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Sus hermanos y hermanas: [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] y [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 Su hijo: [[ʾAsaʾ|ʾĀsāʾ]].
 
@@ -63,12 +63,12 @@ Su hijo: [[ʾAsaʾ|ʾĀsāʾ]].
 
 Otras seis personas lo llevan.
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh, mujer de Ḥètsřōn]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh, hijo de Bèkhèř]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh, hijo de Shəmūʾél]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh, hijo de Yāřovʿām]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh, kohén del octavo turno]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh, kohén que volvió de Bāvèl]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh, mujer de Ḥètsřōn]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh, hijo de Bèkhèř]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh, hijo de ShəmūʾÉl]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh, hijo de Yāřovʿām]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh, kohén del octavo turno]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh, kohén que volvió de Bāvèl]]
 
 ## Cómo lo sabemos
 
@@ -84,3 +84,5 @@ Otras seis personas lo llevan.
 G7 · Ἀβιά
 
 Varias personas llevan este nombre; el número 29 es el de todas ellas.
+
+Nature : personne

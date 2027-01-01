@@ -20,7 +20,7 @@
 
 ## もう一人のʿAkhbōř（ʿアッㇵボーㇽ）
 
-*歴代誌上* 1:49が、最後にもう一度彼の名を挙げます。何百年も後に、ある[[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]]（ʿアッㇵボーㇽ）が、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で**mèlèkh**（メレ゚ッㇸ）の[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）に仕えます（*列王記下* 22:12）。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の人で、[[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]]（バʿアㇽ゚・ʿハーナーン）の父とは何の関わりもありません。
+*歴代誌上* 1:49が、最後にもう一度彼の名を挙げます。何百年も後に、ある[[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]]（ʿアッㇵボーㇽ）が、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で**mèlèkh**（メレ゚ッㇸ）の[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）に仕えます（*列王記下* 22:12）。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の人で、[[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]]（バʿアㇽ゚・ʿハーナーン）の父とは何の関わりもありません。
 
 ## あわせて読む
 
@@ -30,7 +30,7 @@
 
 ほかに1人がこの名を持っています。
 
-- [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř（ʿアッㇵボーㇽ）、Mīkhāyāh（ミーッハーヤー）の息子]]
+- [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř（ʿアッㇵボーㇽ）、MīkhāYāh（ミーッハーヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@
 — · עַכְבּוֹר
 
 この名を持つ人は何人もいます。5907番は、その全員に共通の番号です。
+
+Nature : personne

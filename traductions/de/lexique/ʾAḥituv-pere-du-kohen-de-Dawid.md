@@ -17,17 +17,17 @@
 
 ʾĂḥītūv hat einen berühmten Sohn, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], **kohén** zur Zeit von [[Dawid|Dāwid]]. Um diesen Sohn vorzustellen, steht sein Name in der Liste der Männer des Hofes (*2. Samuel* 8:17).
 
-Von ihm selbst kennt man nur seinen Platz in der Familie. Sie geht auf [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] zurück, den Sohn von [[ʾAharon|ʾAhăřon]], dem ersten **kohén**. ʾĂḥītūv ist der Sohn von [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]] und der Enkel von [[Merayot|Məřāyōth]] (*1. Chronik* 5:33 (6:7)). Eine zweite Liste gibt dieselben Namen in derselben Reihenfolge an (*1. Chronik* 6:37 (6:52)).
+Von ihm selbst kennt man nur seinen Platz in der Familie. Sie geht auf [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] zurück, den Sohn von [[ʾAharon|ʾAhăřon]], dem ersten **kohén**. ʾĂḥītūv ist der Sohn von [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]] und der Enkel von [[Merayot|Məřāyōth]] (*1. Chronik* 5:33 (6:7)). Eine zweite Liste gibt dieselben Namen in derselben Reihenfolge an (*1. Chronik* 6:37 (6:52)).
 
 ## Namen, die sich wiederholen
 
 Man darf ihn nicht mit einem anderen [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥītūv]] verwechseln, einem Enkel von [[ʿEli-kohen-à-Shiloh|ʿÉlī]], der zur Familie der **kohănīm** von [[Shiloh]] gehört (*1. Samuel* 14:3).
 
-Weiter hinten in der Liste der *1. Chronik* kehrt dieselbe Folge wieder: Ein [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]], Sohn eines [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], ist Vater eines [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1. Chronik* 5:37-38 (6:11-12)). In dieser Familie gab man einem Kind oft den Namen eines Vorfahren.
+Weiter hinten in der Liste der *1. Chronik* kehrt dieselbe Folge wieder: Ein [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]], Sohn eines [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]], ist Vater eines [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1. Chronik* 5:37-38 (6:11-12)). In dieser Familie gab man einem Kind oft den Namen eines Vorfahren.
 
 ## Siehe auch
 
-Das Haus: [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]], der Vater.
+Das Haus: [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]], der Vater.
 
 Der Sohn: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]].
 
@@ -49,3 +49,5 @@ Zwei weitere Personen tragen ihn.
 — · אֲחִיטוּב
 
 Mehrere Personen tragen diesen Namen; die Nummer 285 gehört ihnen allen.
+
+Nature : personne

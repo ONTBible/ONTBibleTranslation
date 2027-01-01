@@ -46,3 +46,5 @@ One other person bears it.
 — · חִירָם
 
 Several people bear this name; the number 2438 belongs to all of them.
+
+Nature : personne

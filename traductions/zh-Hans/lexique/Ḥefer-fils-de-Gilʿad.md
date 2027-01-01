@@ -27,7 +27,7 @@
 
 家人：父亲 [[Gilʿad-fils-de-Makhir|Gilʿād]]（吉勒亚¯德）。
 
-兄弟：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（阿˘维¯爱择尔）、[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（黑列刻）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]]（阿斯哩¯埃勒）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（榭淮姆）和 [[Shemidaʿ|Shəmīdāʿ]]（舍米¯达¯鄂）。
+兄弟：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（阿˘维¯爱择尔）、[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（黑列刻）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]]（阿斯哩¯埃勒）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（榭淮姆）和 [[Shemidaʿ|Shəmīdāʿ]]（舍米¯达¯鄂）。
 
 儿子：[[Tselofḥad|Tsəlofḥād]]（策罗夫海¯德）。
 
@@ -50,3 +50,5 @@
 — · חֵפֶר
 
 叫这个名字的不止一个人；编号 2660 是他们共用的。
+
+Nature : personne

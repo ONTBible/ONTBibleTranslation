@@ -34,3 +34,5 @@ One other person bears it.
 — · צִיחָא
 
 Several people bear this name; the number 6727 belongs to all of them.
+
+Nature : personne

@@ -22,7 +22,7 @@ You can see it with [[ʾAvraham|ʾAvřāhām]], to whom **YHWH** promises descen
 
 ### Believing someone, believing toward someone
 
-Greek builds sentences with this verb in several ways. You believe a person: you hold what they say to be true. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] loses his speech “*because you did* not episteusas *my words*”, the **malʾākh** tells him (*Luke* 1:20).
+Greek builds sentences with this verb in several ways. You believe a person: you hold what they say to be true. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] loses his speech “*because you did* not episteusas *my words*”, the **malʾākh** tells him (*Luke* 1:20).
 
 You can also believe “toward” someone, with the little word *eis*. This turn of phrase is found, among other places, in [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], who has 98 of the verb's 241 uses: “*many* episteusan *in him*” (*John* 8:30).
 

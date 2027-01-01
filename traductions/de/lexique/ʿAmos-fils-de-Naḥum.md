@@ -26,7 +26,7 @@ Nur *Lukas* 3:25 nennt ihn: (*Amōs* / Ἀμώς). Nur eines fehlt, das *ʿ* am 
 
 Das Haus: [[Naḥum-fils-d-Esli|Naḥūm]], der Vater.
 
-Der Sohn: [[Mattityah-fils-de-ʿAmos|Mattithyāh]].
+Der Sohn: [[Mattityah-fils-de-ʿAmos|MattithYāh]].
 
 ## Derselbe Name
 
@@ -46,3 +46,5 @@ Eine weitere Person trägt ihn.
 G301 · Ἀμώς
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

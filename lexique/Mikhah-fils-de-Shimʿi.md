@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Mīkhāh* / מִיכָה). C'est une forme courte de Mīkhāyāh, qui est une question : « qui est comme Yāh ? » *Yāh* est une forme courte de **YHWH**.
+(*Mīkhāh* / מִיכָה). C'est une forme courte de MīkhāYāh, qui est une question : « qui est comme Yāh ? » *Yāh* est une forme courte de **YHWH**.
 
 ## De l'autre côté du Yařdén
 
@@ -21,7 +21,7 @@ Son petit-fils porte le nom de [[Baʿal-fils-de-Reʾayah|Baʿal]], celui d'un di
 
 Sa maison : [[Shimʿi-fils-de-Gog|Shimʿī]] son père.
 
-Son fils : [[Reʾayah-fils-de-Mikhah|Řəʾāyāh]].
+Son fils : [[Reʾayah-fils-de-Mikhah|ŘəʾāYāh]].
 
 ## Le même nom
 
@@ -30,7 +30,7 @@ Quatre autres personnes le portent.
 - [[Mikhah|Mīkhāh de Mōřèshèth]]
 - [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh de la montagne d'ʾÈfřayim]]
 - [[Mikhah-fils-de-Mefivoshet|Mīkhāh, fils de Məfīvoshèth]]
-- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh, fils de ʿUzzīʾél]]
+- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh, fils de ʿUzzīʾÉl]]
 
 ## D'où nous le savons
 
@@ -43,3 +43,5 @@ Quatre autres personnes le portent.
 — · מִיכָה
 
 Plusieurs personnes portent ce nom ; le numéro 4318 est le leur à toutes.
+
+Nature : personne

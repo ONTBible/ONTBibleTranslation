@@ -22,7 +22,7 @@ Se lo oye en una manera de contar. Al hebreo le gusta decir «ve y haz». El gri
 
 ### Caminar es vivir
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] y [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] son **tsaddīqīm**, «poreuomenoi *en todos los mandamientos y las reglas del Señor*» (*Lucas* 1:6). No están de viaje. La conducta de una vida se dice aquí como un caminar. La *Tōřāh* ya habla así: guardar los mandamientos es «*caminar por sus caminos*» (*Deuteronomio* 8:6).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] y [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] son **tsaddīqīm**, «poreuomenoi *en todos los mandamientos y las reglas del Señor*» (*Lucas* 1:6). No están de viaje. La conducta de una vida se dice aquí como un caminar. La *Tōřāh* ya habla así: guardar los mandamientos es «*caminar por sus caminos*» (*Deuteronomio* 8:6).
 
 La marcha puede tomar otro camino. En otro tiempo, **ʾĔlohīm** dejó a todos los **gōyim** «poreuesthai *en sus propios caminos*» (*Hechos de los Apóstoles* 14:16).
 

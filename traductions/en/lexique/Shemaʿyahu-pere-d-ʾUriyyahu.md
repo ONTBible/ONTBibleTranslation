@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, father of ʾŪřiyyāhū
+# ShəmaʿYāhū, father of ʾŪřiYYāhū
 
 ## Pronunciation
 
@@ -12,26 +12,26 @@
 
 ## The **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”. *Yāhū* is a short form of **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”. *Yāhū* is a short form of **YHWH**.
 
 ## The father of a man who was killed
 
-Shəmaʿyāhū is the father of [[ʾUriyyahu|ʾŪřiyyāhū]], who spoke in the name of **YHWH** against [[Yerushalayim|Yəřūshālayim]]. The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] had him put to death by the sword.
+ShəmaʿYāhū is the father of [[ʾUriyyahu|ʾŪřiYYāhū]], who spoke in the name of **YHWH** against [[Yerushalayim|Yəřūshālayim]]. The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] had him put to death by the sword.
 
 The family came from [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]], “the city of the forests” (*Jeremiah* 26:20). That is where the ark of **YHWH** had stayed for a long time, before [[Dawid|Dāwid]] had it brought up to [[Yerushalayim|Yəřūshālayim]]. The text says nothing more about the father.
 
 ## See also
 
-Son: [[ʾUriyyahu|ʾŪřiyyāhū]].
+Son: [[ʾUriyyahu|ʾŪřiYYāhū]].
 
 ## The same name
 
 Four other people bear it.
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū, Léwī sent by Yəhōshāfāt]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū, distributor in the towns of the kohănīm]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū, brother of Kōnanyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, father of Dəlāyāhū]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū, Léwī sent by Yəhōshāfāt]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū, distributor in the towns of the kohănīm]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū, brother of KōnanYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, father of DəlāYāhū]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Four other people bear it.
 — · שְׁמַעְיָהוּ
 
 Several people bear this name; the number 8098 belongs to all of them.
+
+Nature : personne

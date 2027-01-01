@@ -13,7 +13,7 @@
 
 ## Zikhřī（ズィッㇶリー）、Zavdī（ザヴディー）、それともZakkūř（ザックーㇽ）
 
-Zikhřī（ズィッㇶリー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後に賛美を歌い出す[[Lewi|Léwī]]（レ゚ーウィー）の人、[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（マッタンヤー）の祖父です。*歴代誌上* 9:15は、彼を「[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]（アーサーㇷ）*の息子Zikhřī*（ズィッㇶリー）」と呼びます。同じ場所に、*ネヘミヤ記* 11:17はZavdī（ザヴディー）と書いています。ヘブライ語では、この二つの名はとてもよく似ています。זכריとזבדיです。書き写す人が取り違えたのかもしれません。
+Zikhřī（ズィッㇶリー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後に賛美を歌い出す[[Lewi|Léwī]]（レ゚ーウィー）の人、[[Mattanyah-qui-entonne-la-louange|MattanYāh]]（マッタンヤー）の祖父です。*歴代誌上* 9:15は、彼を「[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]（アーサーㇷ）*の息子Zikhřī*（ズィッㇶリー）」と呼びます。同じ場所に、*ネヘミヤ記* 11:17はZavdī（ザヴディー）と書いています。ヘブライ語では、この二つの名はとてもよく似ています。זכריとזבדיです。書き写す人が取り違えたのかもしれません。
 
 *ネヘミヤ記* 12:35にある、とても近い系譜では、[[Zakkur-fils-d-ʾAsaf|Zakkūř]]（ザックーㇽ）となっています。この名も、「思い出す」という動詞から来ています。
 
@@ -27,7 +27,7 @@ Zikhřī（ズィッㇶリー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）�
 
 ほかに11人がこの名を持っています。
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī（ズィッㇶリー）、ʾĂviyyāh（ア˘ヴィッヤー）の一族の人]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī（ズィッㇶリー）、ʾĂviYYāh（ア˘ヴィッヤー）の一族の人]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī（ズィッㇶリー）、Řəʾūvén（レ˘ウーヴェーン）の部族の人]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī（ズィッㇶリー）、Shimʿī（シㇺʿイー）の息子]]
 - [[Zikhri-fils-de-Shashaq|Zikhřī（ズィッㇶリー）、Shāshāq（シャーシャーʿㇰ）の息子]]
@@ -36,8 +36,8 @@ Zikhřī（ズィッㇶリー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）�
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī（ズィッㇶリー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（ズィッㇶリー）、ʾÈfřayim（エㇷライィㇺ）のgibbōř（ギッボーㇽ）]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī（ズィッㇶリー）、ʾĔlīshāfāt（エ˘リ゚ーシャーファーㇳ）の父]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī（ズィッㇶリー）、Yōʾél（ヨーエーㇽ゚）の父]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（ズィッㇶリー）、ʿĂmasyāh（ʿア˘マㇲヤー）の父]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī（ズィッㇶリー）、YōʾÉl（ヨーエーㇽ゚）の父]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（ズィッㇶリー）、ʿĂmasYāh（ʿア˘マㇲヤー）の父]]
 
 ## どうして分かるのか
 
@@ -51,3 +51,5 @@ Zikhřī（ズィッㇶリー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）�
 — · זִכְרִי
 
 この名を持つ人は何人もいます。2147番は、その全員に共通の番号です。
+
+Nature : personne

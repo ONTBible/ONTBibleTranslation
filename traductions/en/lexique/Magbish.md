@@ -31,3 +31,5 @@ A name that resembles it: [[Magpiʿash|Magpīʿāsh]], a leader of the people. S
 ## Source
 
 4019 · מַגְבִּישׁ
+
+Nature : personne · lieu

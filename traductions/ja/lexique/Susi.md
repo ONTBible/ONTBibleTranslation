@@ -30,3 +30,5 @@ Sūsī（スースィー）は、[[Menashsheh|Mənashshèh]]（メ˘ナッシェ
 ## Source
 
 5485 · סוּסִי
+
+Nature : personne

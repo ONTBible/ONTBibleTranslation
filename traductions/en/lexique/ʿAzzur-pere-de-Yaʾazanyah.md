@@ -1,4 +1,4 @@
-# ʿAzzuř, father of Yaʾăzanyāh
+# ʿAzzuř, father of YaʾăzanYāh
 
 ## Pronunciation
 
@@ -15,20 +15,20 @@
 
 ## At the east gate
 
-We know ʿAzzuř only through his son. [[Yeḥezqeʾl|Yəḥèzqéʾl]], carried in a vision to [[Yerushalayim|Yəřūshālayim]], sees twenty-five men gathered at the east gate of the temple. He recognizes two of them and names them with their fathers: [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]] son of ʿAzzuř, and [[Pelatyahu|Pəlatyāhū]] son of [[Benayahu-pere-de-Pelatyahu|Bənāyāhū]] (*Ezekiel* 11:1).
+We know ʿAzzuř only through his son. [[Yeḥezqeʾl|YəḥèzqÉʾl]], carried in a vision to [[Yerushalayim|Yəřūshālayim]], sees twenty-five men gathered at the east gate of the temple. He recognizes two of them and names them with their fathers: [[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh]] son of ʿAzzuř, and [[Pelatyahu|PəlatYāhū]] son of [[Benayahu-pere-de-Pelatyahu|BənāYāhū]] (*Ezekiel* 11:1).
 
 These men lead the people, and they counsel it badly. The text does not say what ʿAzzuř himself did.
 
 ## See also
 
-Son: [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]].
+Son: [[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, leader of the people under Nəḥèmyāh]]
-- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř, father of Ḥănanyāh]]
+- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, leader of the people under NəḥèmYāh]]
+- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř, father of ḤănanYāh]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Two other people bear it.
 — · עַזֻּר
 
 Several people bear this name; the number 5809 belongs to all of them.
+
+Nature : personne

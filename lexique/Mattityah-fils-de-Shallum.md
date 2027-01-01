@@ -1,4 +1,4 @@
-# Mattithyāh, fils de Shallūm
+# MattithYāh, fils de Shallūm
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה) veut dire « don de Yāh ». *Yāh* est une forme courte de **YHWH**.
+(*MattithYāh* / מַתִּתְיָה) veut dire « don de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## L'homme des galettes
 
-Son père, [[Shallum-fils-de-Qoreʾ|Shallūm]], est le chef des portiers de [[Yerushalayim|Yəřūshālayim]]. Mattithyāh est l'aîné, mais son travail n'est pas à la porte : on lui confie « *l'ouvrage des galettes cuites à la plaque* » (*1 Chroniques* 9:31). Il y a donc près du sanctuaire un endroit chaud, qui sent la farine et l'huile.
+Son père, [[Shallum-fils-de-Qoreʾ|Shallūm]], est le chef des portiers de [[Yerushalayim|Yəřūshālayim]]. MattithYāh est l'aîné, mais son travail n'est pas à la porte : on lui confie « *l'ouvrage des galettes cuites à la plaque* » (*1 Chroniques* 9:31). Il y a donc près du sanctuaire un endroit chaud, qui sent la farine et l'huile.
 
 Le verset emploie pour lui le mot *ʾĕmūnāh*, ce qui est ferme, ce sur quoi on peut s'appuyer. On lui a donné cette charge parce qu'on pouvait compter sur lui.
 
@@ -26,11 +26,11 @@ Sa maison : [[Shallum-fils-de-Qoreʾ|Shallūm]] son père.
 
 Cinq autres personnes le portent.
 
-- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh de la famille de Nəvō]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh, choisi par le sort]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh, debout à droite de ʿÈzřāʾ]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh, fils de Shimʿī]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh, fils de ʿĀmōs]]
+- [[Mattityah-de-la-famille-de-Nevo|MattithYāh de la famille de Nəvō]]
+- [[Mattityah-choisi-par-le-sort|MattithYāh, choisi par le sort]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh, debout à droite de ʿÈzřāʾ]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh, fils de Shimʿī]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh, fils de ʿĀmōs]]
 
 ## D'où nous le savons
 
@@ -44,3 +44,5 @@ Cinq autres personnes le portent.
 — · מַתִּתְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 4993 est le leur à toutes.
+
+Nature : personne

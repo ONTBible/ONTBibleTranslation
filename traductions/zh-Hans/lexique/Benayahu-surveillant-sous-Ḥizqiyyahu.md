@@ -1,4 +1,4 @@
-# Bənāyāhū（伯纳¯雅¯胡¯），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督
+# BənāYāhū（伯纳¯雅¯胡¯），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督
 
 ## 读音
 
@@ -10,20 +10,20 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Bənāyāhū* / בְּנָיָהוּ）（伯纳¯雅¯胡¯）的意思是“Yāhū 建造了”。Yāhū 是 **YHWH** 的简短形式。
+（*BənāYāhū* / בְּנָיָהוּ）（伯纳¯雅¯胡¯）的意思是“Yāhū 建造了”。Yāhū 是 **YHWH** 的简短形式。
 
 ## 十个人里的最后一个
 
-圣殿监督的名单上，Bənāyāhū（伯纳¯雅¯胡¯）排在最后。紧接着他的名字，这一节说明了他们的职责：按 **mèlèkh**（麦列赫）的命令，他们归 [[Konanyahu|Kōnanyāhū]]（科¯纳恩雅¯胡¯）和 [[Shimʿi-frere-de-Konanyahu|Shimʿī]]（席姆依¯）管（*历代志下* 31:13）。最出名的那个 [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]（伯纳¯雅¯胡¯）统领 [[Dawid|Dāwid]]（达¯威德）的护卫。这一个看守的是粮食物资。
+圣殿监督的名单上，BənāYāhū（伯纳¯雅¯胡¯）排在最后。紧接着他的名字，这一节说明了他们的职责：按 **mèlèkh**（麦列赫）的命令，他们归 [[Konanyahu|KōnanYāhū]]（科¯纳恩雅¯胡¯）和 [[Shimʿi-frere-de-Konanyahu|Shimʿī]]（席姆依¯）管（*历代志下* 31:13）。最出名的那个 [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]]（伯纳¯雅¯胡¯）统领 [[Dawid|Dāwid]]（达¯威德）的护卫。这一个看守的是粮食物资。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū（伯纳¯雅¯胡¯），Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的儿子]]
-- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū（伯纳¯雅¯胡¯），在约柜前奏乐的人]]
-- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū（伯纳¯雅¯胡¯），Pəlatyāhū（珀拉特雅¯胡¯）的父亲]]
-- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū（伯纳¯雅¯胡¯），谋士 Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的父亲]]
+- [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū（伯纳¯雅¯胡¯），Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的儿子]]
+- [[Benayahu-musicien-devant-le-coffre|BənāYāhū（伯纳¯雅¯胡¯），在约柜前奏乐的人]]
+- [[Benayahu-pere-de-Pelatyahu|BənāYāhū（伯纳¯雅¯胡¯），PəlatYāhū（珀拉特雅¯胡¯）的父亲]]
+- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū（伯纳¯雅¯胡¯），谋士 Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的父亲]]
 
 ## 我们从哪里知道
 
@@ -36,3 +36,5 @@
 — · בְּנָיָהוּ
 
 叫这个名字的不止一个人；编号 1141 是他们共用的。
+
+Nature : personne

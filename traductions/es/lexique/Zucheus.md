@@ -58,3 +58,5 @@ Por eso el nombre conserva aquí la forma que dan las traducciones del eslavo. D
 — · *(ningún testigo hebreo)*
 
 El nombre solo nos viene del eslavo eclesiástico, una vieja lengua de Rusia y de los Balcanes, que lo toma de un texto griego perdido. Ningún texto hebreo lo lleva: no tiene, pues, número, y escribirlo en hebreo sería inventarlo.
+
+Nature : dieu

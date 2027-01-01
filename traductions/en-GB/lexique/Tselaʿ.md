@@ -13,7 +13,7 @@
 
 ## A family tomb
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh**, the first king of [[Yisraʾel|Yisřāʾél]], died in battle with his son [[Yehonatan|Yəhōnāthān]]. Their bones were buried far from home, on the other side of the [[Yarden|Yařdén]], at [[Yavesh-Gilʿad|Yāvésh Gilʿād]].
+[[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh**, the first king of [[Yisraʾel|YisřāʾÉl]], died in battle with his son [[Yehonatan|Yəhōnāthān]]. Their bones were buried far from home, on the other side of the [[Yarden|Yařdén]], at [[Yavesh-Gilʿad|Yāvésh Gilʿād]].
 
 [[Dawid|Dāwid]] goes to get them. They are buried “*in the land of [[Binyamin|Binyāmin]], at Tsélāʿ, in the tomb of [[Qish|Qīsh]], his father*” (*2 Samuel* 21:14). In this way the king comes home to his own people.
 
@@ -33,3 +33,5 @@ Where their bones were: [[Yavesh-Gilʿad|Yāvésh Gilʿād]].
 ## Source
 
 6762 · צֵלַע
+
+Nature : lieu

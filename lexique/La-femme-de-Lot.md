@@ -24,3 +24,5 @@ Le soufre et le feu tombent sur [[Sedom|Sədom]]. Elle marche derrière lui. «�
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

@@ -28,3 +28,5 @@ The name comes back in a second letter, with [[Filetos|Filētos]]. Both of them 
 G5211 · Ὑμέναιος
 
 This name comes to us only from the Greek of the New Testament: Ὑμεναῖος.
+
+Nature : personne

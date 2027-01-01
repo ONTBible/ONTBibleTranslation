@@ -15,7 +15,7 @@
 
 ### 不，而是
 
-单独用，这个词一下子把话截住。第八天，邻居和亲戚想照父亲的名字，叫孩子 [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（泽桦尔雅¯°）。孩子的母亲 [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂）回答：“Oukhi（梧辉）！*他要叫* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）”（*路加福音* 1:60）。
+单独用，这个词一下子把话截住。第八天，邻居和亲戚想照父亲的名字，叫孩子 [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]（泽桦尔雅¯°）。孩子的母亲 [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂）回答：“Oukhi（梧辉）！*他要叫* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）”（*路加福音* 1:60）。
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）用它推翻人们以为的事：“*你们以为我来，是把* **shālōm**（沙¯罗¯姆）*带到* **ʾèřèts**（艾咧茨）*上吗*？Oukhi（梧辉），*我告诉你们，倒是带来分裂*”（*路加福音* 12:51）。
 

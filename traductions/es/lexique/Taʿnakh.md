@@ -13,7 +13,7 @@
 
 ## La vecina de Məgiddō
 
-Taʿnakh está sobre un montículo, al borde de la gran llanura de [[Yizreʿeʾl|Yizřəʿèʾl]]. [[Megiddo|Məgiddō]] está a ocho kilómetros. El texto nombra casi siempre las dos ciudades juntas. El camino de los mercaderes y de los ejércitos pasaba entre ellas.
+Taʿnakh está sobre un montículo, al borde de la gran llanura de [[Yizreʿeʾl|YizřəʿÈʾl]]. [[Megiddo|Məgiddō]] está a ocho kilómetros. El texto nombra casi siempre las dos ciudades juntas. El camino de los mercaderes y de los ejércitos pasaba entre ellas.
 
 ## Un rey vencido, una ciudad que queda
 
@@ -45,3 +45,5 @@ Su vecina: [[Megiddo|Məgiddō]]. La que la canta: [[Devorah|Dəvōřāh]]. El q
 ## Source
 
 8590 · תַּעְנַךְ
+
+Nature : lieu

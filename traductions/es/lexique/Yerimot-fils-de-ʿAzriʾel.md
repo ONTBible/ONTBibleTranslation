@@ -1,4 +1,4 @@
-# Yəřīmōth, hijo de ʿAzřīʾél
+# Yəřīmōth, hijo de ʿAzřīʾÉl
 
 ## Pronunciación
 
@@ -14,11 +14,11 @@
 
 ## Jefe de Naftālī
 
-Cuando [[Dawid|Dāwid]] reina sobre todo [[Yisraʾel|Yisřāʾél]], cada tribu conserva un jefe propio. Para [[Naftali|Naftālī]], es Yəřīmōth, hijo de [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]] (*1 Crónicas* 27:19). El mismo libro nombra a otros cuatro Yəřīmōth, entre ellos [[Yerimot-fils-de-Heman|un hijo de Hémān]] que canta en el santuario en la misma época (*1 Crónicas* 25:4). Uno es cantor, el otro dirige una tribu del septentrión.
+Cuando [[Dawid|Dāwid]] reina sobre todo [[Yisraʾel|YisřāʾÉl]], cada tribu conserva un jefe propio. Para [[Naftali|Naftālī]], es Yəřīmōth, hijo de [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾÉl]] (*1 Crónicas* 27:19). El mismo libro nombra a otros cuatro Yəřīmōth, entre ellos [[Yerimot-fils-de-Heman|un hijo de Hémān]] que canta en el santuario en la misma época (*1 Crónicas* 25:4). Uno es cantor, el otro dirige una tribu del septentrión.
 
 ## Ver también
 
-Su casa: [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]], su padre.
+Su casa: [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾÉl]], su padre.
 
 ## El mismo nombre
 
@@ -29,7 +29,7 @@ Otras seis personas lo llevan.
 - [[Yerimot-fils-de-Dawid|Yəřīmōth, hijo de Dāwid]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth, hijo de Hémān]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth, hijo de Mūshī]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, supervisor bajo Ḥizqiyyāhū]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras seis personas lo llevan.
 — · יְרִימוֹת
 
 Varias personas llevan este nombre; el número 3406 es el de todas ellas.
+
+Nature : personne

@@ -15,7 +15,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly for (*
 
 In the New Testament, days come to an end this way. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spends forty days in the wilderness without eating: “*when they were* suntelestheisōn, *he was hungry*” (*Luke* 4:2). Four disciples ask for the sign “*when all this is about to* sunteleisthai” (*Mark* 13:4).
 
-The letter to the Hebrews quotes [[Yirmeyahu|Yiřməyāhū]]: “*I* suntelesō […] *a new* **bəřīth**” (*Hebrews* 8:8). In *Jeremiah* 31:31, the Hebrew says *kārath*, “to cut”, which is also the verb for making a **bəřīth**. In that place, the Septuagint has yet another verb.
+The letter to the Hebrews quotes [[Yirmeyahu|YiřməYāhū]]: “*I* suntelesō […] *a new* **bəřīth**” (*Hebrews* 8:8). In *Jeremiah* 31:31, the Hebrew says *kārath*, “to cut”, which is also the verb for making a **bəřīth**. In that place, the Septuagint has yet another verb.
 
 ## How we know this
 

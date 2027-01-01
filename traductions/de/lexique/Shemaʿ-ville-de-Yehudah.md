@@ -30,3 +30,5 @@ Derselbe Name: [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], Sohn von [[Ḥevron-fils-d
 ## Source
 
 8090 · שְׁמַע
+
+Nature : lieu

@@ -26,3 +26,5 @@ Nākhōn may be the owner of this threshing floor. It may also be the name of th
 ## Source
 
 5225 · נָכוֹן
+
+Nature : personne · lieu

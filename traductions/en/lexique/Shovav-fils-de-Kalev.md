@@ -41,3 +41,5 @@ One other person bears it.
 — · שׁוֹבָב
 
 Several people bear this name; the number 7727 belongs to all of them.
+
+Nature : personne

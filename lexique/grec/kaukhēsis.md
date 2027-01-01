@@ -19,7 +19,7 @@ Un refus d'abord. [[Shaʾul-de-Tarsos|Shāʾūl]] vient de dire que ceux qui fon
 
 « *De ce genre* » laisse la place à une autre. Sur les 11 emplois, 6 sont dans la seconde lettre aux Corinthiens. [[Shaʾul-de-Tarsos|Shāʾūl]] y parle de la sienne : « *Car notre* kaukhēsis, *la voici : le témoignage de notre conscience* » (*2 Corinthiens* 1:12).
 
-Elle lui vient aussi des gens. Il demande aux Thessaloniciens : « *Qui est en effet notre espérance, ou notre joie, ou notre couronne de* kaukhēseōs ? *N'est-ce pas vous aussi* […] ? » (*1 Thessaloniciens* 2:19). [[Yeḥezqeʾl|Yəḥèzqéʾl]] parlait déjà d'une couronne de splendeur posée sur une tête (*Ézéchiel* 16:12), et la Septante, la traduction grecque de la Bible hébraïque, y met ce même mot.
+Elle lui vient aussi des gens. Il demande aux Thessaloniciens : « *Qui est en effet notre espérance, ou notre joie, ou notre couronne de* kaukhēseōs ? *N'est-ce pas vous aussi* […] ? » (*1 Thessaloniciens* 2:19). [[Yeḥezqeʾl|YəḥèzqÉʾl]] parlait déjà d'une couronne de splendeur posée sur une tête (*Ézéchiel* 16:12), et la Septante, la traduction grecque de la Bible hébraïque, y met ce même mot.
 
 ## D'où nous le savons
 

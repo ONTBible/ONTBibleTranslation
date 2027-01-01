@@ -14,11 +14,11 @@
 
 ## 父か、母か
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族の長は、「*Maʿăkhāh（マʿア˘ッハー）の子*」[[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]]（シェ˘ファㇳヤーフー）といいます（*歴代誌上* 27:16）。この一覧では、どの長も父の名とともに挙げられています。そこで、Maʿăkhāh（マʿア˘ッハー）は男だと考えられています。けれども、この名の女性も何人かいて、その一人は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の妻で[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）の母です（*サムエル記下* 3:3）。この節は、ほかに何の手がかりも与えていません。
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族の長は、「*Maʿăkhāh（マʿア˘ッハー）の子*」[[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū]]（シェ˘ファㇳヤーフー）といいます（*歴代誌上* 27:16）。この一覧では、どの長も父の名とともに挙げられています。そこで、Maʿăkhāh（マʿア˘ッハー）は男だと考えられています。けれども、この名の女性も何人かいて、その一人は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の妻で[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）の母です（*サムエル記下* 3:3）。この節は、ほかに何の手がかりも与えていません。
 
 ## あわせて読む
 
-息子：[[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]]（シェ˘ファㇳヤーフー）。
+息子：[[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū]]（シェ˘ファㇳヤーフー）。
 
 ## 同じ名の人
 
@@ -28,7 +28,7 @@
 - [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh（マʿア˘ッハー）、Nāḥōř（ナーʿホーㇽ）の子]]
 - [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh（マʿア˘ッハー）、Givʿōn（ギヴʿオーン）の父の妻]]
 - [[Maʿakhah-fille-de-Talmay|Maʿăkhāh（マʿア˘ッハー）、Talmay（タㇽ゚マィ）の娘]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（マʿア˘ッハー）、ʾĂviyyāh（ア˘ヴィッヤー）の母]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（マʿア˘ッハー）、ʾĂviYYāh（ア˘ヴィッヤー）の母]]
 - [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh（マʿア˘ッハー）、Ḥānān（ʿハーナーン）の親]]
 - [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh（マʿア˘ッハー）、Mākhīř（マーッヒーㇽ）のʾishshāh（イッシャー）]]
 
@@ -44,3 +44,5 @@
 — · מַעֲכָה
 
 この名を持つ人は何人もいます。4601番は、その全員に共通の番号です。
+
+Nature : personne

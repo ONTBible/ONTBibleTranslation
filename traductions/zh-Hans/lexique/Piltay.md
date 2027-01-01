@@ -10,7 +10,7 @@
 
 ## 紧跟在文本的一个空缺后面
 
-**kohănīm**（科哈˘尼¯姆）首领的名单节奏很简单：某家，某人。忽然，少了一个名字：“[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]]（阿˘维伊雅¯°）*家，是 [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]（济赫哩¯）；[[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]]（米恩雅¯米¯恩）家；[[Maʿazyah|Mōʿadyāh]]（摩¯亚德雅¯°）家，是 Piltāy*（皮勒塔¯伊）”（*尼希米记* 12:17）。[[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]]（米恩雅¯米¯恩）家的首领不见了，大概是抄写的人漏掉了。Piltāy（皮勒塔¯伊）马上接在后面。他带领 [[Maʿazyah|Mōʿadyāh]]（摩¯亚德雅¯°）家，这一家在别处叫 [[Maʿazyah|Maʿadyāh]]（玛亚德雅¯°；*尼希米记* 12:5）。
+**kohănīm**（科哈˘尼¯姆）首领的名单节奏很简单：某家，某人。忽然，少了一个名字：“[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]]（阿˘维伊雅¯°）*家，是 [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]（济赫哩¯）；[[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]]（米恩雅¯米¯恩）家；[[Maʿazyah|MōʿadYāh]]（摩¯亚德雅¯°）家，是 Piltāy*（皮勒塔¯伊）”（*尼希米记* 12:17）。[[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]]（米恩雅¯米¯恩）家的首领不见了，大概是抄写的人漏掉了。Piltāy（皮勒塔¯伊）马上接在后面。他带领 [[Maʿazyah|MōʿadYāh]]（摩¯亚德雅¯°）家，这一家在别处叫 [[Maʿazyah|MaʿadYāh]]（玛亚德雅¯°；*尼希米记* 12:5）。
 
 ## 我们从哪里知道
 
@@ -21,3 +21,5 @@
 ## Source
 
 6408 · פִּלְטָי
+
+Nature : personne

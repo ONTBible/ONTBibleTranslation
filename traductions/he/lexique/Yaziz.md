@@ -21,3 +21,5 @@
 ## Source
 
 3151 · יָזִיז
+
+Nature : personne

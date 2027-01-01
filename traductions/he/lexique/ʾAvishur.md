@@ -38,3 +38,5 @@
 ## Source
 
 51 · אֲבִישׁוּר
+
+Nature : personne

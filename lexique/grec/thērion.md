@@ -22,7 +22,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'a posé sur un mot
 
 ### Celle qui monte de la mer
 
-Trente-neuf emplois sur 46 sont dans l'*Apocalypse*. Le mot y désigne surtout des êtres vus en vision. « *Je vis monter de la mer un* thērion *qui avait dix cornes et sept têtes* » (*Apocalypse* 13:1). Il tient du léopard, de l'ours et du lion (13:2). Dans le livre de [[Daniyyeʾl|Dāniyyéʾl]], quatre grandes bêtes montaient déjà de la mer (*Daniel* 7:3), et ces trois animaux s'y trouvent. Celle-ci reçoit un trône et un pouvoir. Son nombre, dit le texte, « *est un nombre d'homme* » (*Apocalypse* 13:18). Un autre *thērion* monte ensuite de la terre (13:11).
+Trente-neuf emplois sur 46 sont dans l'*Apocalypse*. Le mot y désigne surtout des êtres vus en vision. « *Je vis monter de la mer un* thērion *qui avait dix cornes et sept têtes* » (*Apocalypse* 13:1). Il tient du léopard, de l'ours et du lion (13:2). Dans le livre de [[Daniyyeʾl|DāniyyÉʾl]], quatre grandes bêtes montaient déjà de la mer (*Daniel* 7:3), et ces trois animaux s'y trouvent. Celle-ci reçoit un trône et un pouvoir. Son nombre, dit le texte, « *est un nombre d'homme* » (*Apocalypse* 13:18). Un autre *thērion* monte ensuite de la terre (13:11).
 
 ## D'où nous le savons
 

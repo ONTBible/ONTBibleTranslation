@@ -15,17 +15,17 @@
 
 ## Deux morceaux de bois
 
-Il ne pleut plus depuis longtemps. **YHWH** envoie [[ʾEliyyahu|ʾÉliyyāhū]] hors de [[Yisraʾel|Yisřāʾél]], sur la côte, dans une petite ville qui dépend de [[Tsidon|Tsīdon]]. À la porte, une veuve ramasse du bois. Il lui demande de l'eau, puis un morceau de pain.
+Il ne pleut plus depuis longtemps. **YHWH** envoie [[ʾEliyyahu|ʾÉliYYāhū]] hors de [[Yisraʾel|YisřāʾÉl]], sur la côte, dans une petite ville qui dépend de [[Tsidon|Tsīdon]]. À la porte, une veuve ramasse du bois. Il lui demande de l'eau, puis un morceau de pain.
 
 Elle n'a pas de pain. Elle n'a plus que ceci : « *une poignée de farine dans la jarre et un peu d'huile dans la cruche* ». Elle ramasse deux morceaux de bois pour cuire un dernier repas : « *nous le mangerons, et nous mourrons* » (*1 Rois* 17:12).
 
 Il lui dit de ne pas avoir peur et de lui faire d'abord un petit pain. Elle le fait. Les jours passent : « *La jarre de farine ne s'épuisa pas, la cruche d'huile ne manqua pas* » (*1 Rois* 17:16).
 
-Ensuite son fils tombe malade et ne respire plus. [[ʾEliyyahu|ʾÉliyyāhū]] le porte dans la chambre haute et crie vers **YHWH**. L'enfant revit (*1 Rois* 17:17-24).
+Ensuite son fils tombe malade et ne respire plus. [[ʾEliyyahu|ʾÉliYYāhū]] le porte dans la chambre haute et crie vers **YHWH**. L'enfant revit (*1 Rois* 17:17-24).
 
 ## Après elle
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rappelle cette histoire : beaucoup de veuves avaient faim en [[Yisraʾel|Yisřāʾél]], et [[ʾEliyyahu|ʾÉliyyāhū]] a été envoyé chez une étrangère (*Luc* 4:25-26). [[ʿOvadyah|ʿOvadyāh]] nomme la ville une fois : des exilés de [[Yisraʾel|Yisřāʾél]] posséderont le pays jusque-là (*Abdias* 1:20).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rappelle cette histoire : beaucoup de veuves avaient faim en [[Yisraʾel|YisřāʾÉl]], et [[ʾEliyyahu|ʾÉliYYāhū]] a été envoyé chez une étrangère (*Luc* 4:25-26). [[ʿOvadyah|ʿOvadYāh]] nomme la ville une fois : des exilés de [[Yisraʾel|YisřāʾÉl]] posséderont le pays jusque-là (*Abdias* 1:20).
 
 ## Où c'est
 
@@ -43,7 +43,7 @@ Entre [[Tsidon|Tsīdon]] et [[Tsor|Tsoř]], au bord de la mer, près du village 
 
 La femme : [[La-veuve-de-Tsarefat|la veuve de Tsāřəfath]].
 
-Celui qu'elle nourrit : [[ʾEliyyahu|ʾÉliyyāhū]].
+Celui qu'elle nourrit : [[ʾEliyyahu|ʾÉliYYāhū]].
 
 Les villes voisines : [[Tsidon|Tsīdon]] et [[Tsor|Tsoř]].
 
@@ -59,3 +59,5 @@ Les villes voisines : [[Tsidon|Tsīdon]] et [[Tsor|Tsoř]].
 
 6886 · צָרְפַת
 G4558 · Σάρεπτα
+
+Nature : lieu

@@ -12,7 +12,7 @@ The moon. Its Greek name, (*selēnē* / σελήνη), is related to *selas*, br
 
 The Septuagint uses it for the two Hebrew names of the moon: in the passages compared, ten times *yāřéaḥ* (יָרֵחַ) and twice *ləvānāh*.
 
-In the New Testament, the *selēnē* is a light that can fail. “*The* selēnē *will not give its light*” (*Matthew* 24:29). [[Kefaʾ|Kéfāʾ]] quotes [[Yoʾel|Yōʾél]]: it will be changed into blood before the day of **YHWH** comes (*Acts of the Apostles* 2:20). The city of Revelation no longer needs it: the **Kāvōd** of **ʾĔlohīm** gives it light (*Revelation* 21:23).
+In the New Testament, the *selēnē* is a light that can fail. “*The* selēnē *will not give its light*” (*Matthew* 24:29). [[Kefaʾ|Kéfāʾ]] quotes [[Yoʾel|YōʾÉl]]: it will be changed into blood before the day of **YHWH** comes (*Acts of the Apostles* 2:20). The city of Revelation no longer needs it: the **Kāvōd** of **ʾĔlohīm** gives it light (*Revelation* 21:23).
 
 Yet [[Shaʾul-de-Tarsos|Shāʾūl]] leaves the moon its share: “*the* **kāvōd** *of the sun is one thing, the* **kāvōd** *of the* selēnēs *is another*” (*1 Corinthians* 15:41).
 

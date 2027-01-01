@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Das Haus wechseln, anderswohin ziehen: Das Wort (*metoikesia* / μετοικεσία) ist von *oikos*, dem Haus, abgeleitet. Es kann einen einfachen Umzug meinen. Bei [[Mattityahu|Mattithyāhū]] meint es nur eines, das Exil in [[Bavel|Bāvèl]].
+Das Haus wechseln, anderswohin ziehen: Das Wort (*metoikesia* / μετοικεσία) ist von *oikos*, dem Haus, abgeleitet. Es kann einen einfachen Umzug meinen. Bei [[Mattityahu|MattithYāhū]] meint es nur eines, das Exil in [[Bavel|Bāvèl]].
 
 Die Liste der Vorfahren von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] benutzt es wie einen Grenzstein: „*von* [[Dawid|Dāwid]] *bis zur* metoikesia *nach* [[Bavel|Bāvèl]] *vierzehn Generationen*“ (*Matthäus* 1:17). Insgesamt vier Stellen, alle in diesem ersten Kapitel.
 

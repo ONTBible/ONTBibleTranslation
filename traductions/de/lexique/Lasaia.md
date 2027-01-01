@@ -35,3 +35,5 @@ Der Hafen nebenan: [[Kaloi-Limenes|Kaloi Limenes]]. Die Insel: [[Krete|Krētē]]
 ## Source
 
 G2996 · Λασαία
+
+Nature : lieu

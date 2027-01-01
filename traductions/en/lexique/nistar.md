@@ -46,7 +46,7 @@ The Greek translators heard it that way. In forty-four places that we compared, 
 
 The **Nistāřōth** are one of the four modes of the Kənèsèth, the one that crosses over into the hidden structure of the world: the divine council, the ranks of heaven, the powers behind the empires. You might think that this mode ==lifts== the veil, and that its name means “what is no longer veiled”. ==It is the opposite.==
 
-The verse does not say that the veiled things will stay veiled. It says ==whose they are==, and that ==is still true after someone has seen them==. The one who sees goes across and comes back, and what he saw has not been ==handed over== to him. He carries it, and he does not own it. [[Daniyyeʾl|Dāniyyéʾl]] says so after a vision: “*I was sick for whole days* […] *and no one understood*” (Daniel 8:27).
+The verse does not say that the veiled things will stay veiled. It says ==whose they are==, and that ==is still true after someone has seen them==. The one who sees goes across and comes back, and what he saw has not been ==handed over== to him. He carries it, and he does not own it. [[Daniyyeʾl|DāniyyÉʾl]] says so after a vision: “*I was sick for whole days* […] *and no one understood*” (Daniel 8:27).
 
 This is also why the mode is not called “apocalypse”. In English that word now makes people think of the end of the world. In Greek it means ==unveiling==: something was covered, and now it is not. **Nistāřōth** names what ==does not change when someone looks at it==.
 
@@ -72,7 +72,7 @@ So one song has it twice: what a man cannot see in himself, and what the light d
 
 ## Formes
 
-nistar · nistarot · Nistarot · ha-nistarot · ha-nistarim · mi-nistarot · nistāřōth
+nistar
 
 ## Source
 

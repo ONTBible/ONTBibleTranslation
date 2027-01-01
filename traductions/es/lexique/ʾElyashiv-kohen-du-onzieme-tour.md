@@ -14,7 +14,7 @@
 
 ## El undécimo turno
 
-Un **kohén** sirve en el altar. Pero son demasiados para estar allí todos a la vez. La suerte fija, pues, el orden de veinticuatro grupos, y el de ʾÈlyāshīv es el undécimo (*1 Crónicas* 24:12). Otro [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] es mucho más conocido. Es gran **kohén** en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], y reconstruye con sus hermanos la Puerta de las Ovejas, en [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 3:1). Los separan siglos, y nada dice que sean parientes.
+Un **kohén** sirve en el altar. Pero son demasiados para estar allí todos a la vez. La suerte fija, pues, el orden de veinticuatro grupos, y el de ʾÈlyāshīv es el undécimo (*1 Crónicas* 24:12). Otro [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] es mucho más conocido. Es gran **kohén** en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], y reconstruye con sus hermanos la Puerta de las Ovejas, en [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 3:1). Los separan siglos, y nada dice que sean parientes.
 
 ## El mismo nombre
 
@@ -24,7 +24,7 @@ Otras ocho personas lo llevan.
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv de la segunda familia de Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, cantor casado con una extranjera]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, hijo de Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, hijo de ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, hijo de ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén encargado de los almacenes]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, padre de Yəhōḥānān]]
 - [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv, que construye la puerta de las Ovejas]]
@@ -40,3 +40,5 @@ Otras ocho personas lo llevan.
 — · אֶלְיָשִׁיב
 
 Varias personas llevan este nombre; el número 475 es el de todas ellas.
+
+Nature : personne

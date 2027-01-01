@@ -26,3 +26,5 @@ Zéthař（ゼーサ゚ㇽ）は、[[Shushan|Shūshan]]（シューシャン）�
 ## Source
 
 2242 · זֵתַר
+
+Nature : personne

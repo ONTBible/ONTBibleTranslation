@@ -31,3 +31,5 @@ Mādōn（玛¯多¯恩）是 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）的一座�
 ## Source
 
 4068 · מָדוֹן
+
+Nature : lieu

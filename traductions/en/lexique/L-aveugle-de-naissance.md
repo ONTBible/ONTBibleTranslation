@@ -35,3 +35,5 @@ Then the beggar teaches them a lesson. This is astonishing, he says: you do not 
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

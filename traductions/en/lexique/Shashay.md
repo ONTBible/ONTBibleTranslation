@@ -23,3 +23,5 @@ Between [[Makhnadvay]] and [[Sharay|Shāřāy]], we read the name of Shāshay (*
 ## Source
 
 8343 · שָׁשַׁי
+
+Nature : personne

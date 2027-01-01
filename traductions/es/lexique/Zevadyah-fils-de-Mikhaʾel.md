@@ -1,4 +1,4 @@
-# Zəvadyāh, hijo de Mīkhāʾél
+# ZəvadYāh, hijo de MīkhāʾÉl
 
 ## Pronunciación
 
@@ -10,27 +10,27 @@
 
 ## El **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה) significa «Yāh ha hecho un regalo». Yāh es una forma corta de **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה) significa «Yāh ha hecho un regalo». Yāh es una forma corta de **YHWH**.
 
 ## Ochenta hombres en el camino
 
-Zəvadyāh, hijo de [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], conduce a ochenta hombres de la familia de [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], de [[Bavel|Bāvèl]] a [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:8). La lista solo cuenta a los hombres. Pero también hacen el viaje niños, con todos los bienes de las familias (*Esdras* 8:21).
+ZəvadYāh, hijo de [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl]], conduce a ochenta hombres de la familia de [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh]], de [[Bavel|Bāvèl]] a [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:8). La lista solo cuenta a los hombres. Pero también hacen el viaje niños, con todos los bienes de las familias (*Esdras* 8:21).
 
 Antes de partir, acamparon tres días a orillas de un río. Luego ayunaron para pedir un camino seguro.
 
 ## Ver también
 
-Su casa: [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], su padre.
+Su casa: [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl]], su padre.
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, hijo de ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, hijo de Bəřiʿāh]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, hijo de Yəřoḥām]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, hijo de ʿĂsāhʾél]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén de la familia de ʾImméř]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, hijo de ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, hijo de Bəřiʿāh]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, hijo de Yəřoḥām]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, hijo de ʿĂsāhʾÉl]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén de la familia de ʾImméř]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras cinco personas lo llevan.
 — · זְבַדְיָה
 
 Varias personas llevan este nombre; el número 2069 es el de todas ellas.
+
+Nature : personne

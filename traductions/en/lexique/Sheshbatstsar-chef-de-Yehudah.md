@@ -35,3 +35,5 @@ Another man is also governor, and it is also said that his hands founded the hou
 ## Source
 
 8339 · שֵׁשְׁבַּצַּר
+
+Nature : personne

@@ -26,3 +26,5 @@ El nombre se parece al de [[Kleopas]], el caminante de [[Emmaous]]. Uno se escri
 G2832 · Κλωπᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κλωπᾶς.
+
+Nature : personne

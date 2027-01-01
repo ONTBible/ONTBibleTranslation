@@ -37,10 +37,10 @@ Der Sohn: [[Nun|Nūn]].
 Fünf weitere Personen tragen ihn.
 
 - [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ, Sohn von Dāwid]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, Sohn von Yəqamyāh]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, Sohn von YəqamYāh]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ, kohén unter Yəhōshāfāt]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ, der Schreiber von Yəhōyāqīm]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, Vater von Nəthanyāh]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, Vater von NəthanYāh]]
 
 ## Woher wir das wissen
 
@@ -53,3 +53,5 @@ Fünf weitere Personen tragen ihn.
 — · אֱלִישָׁמָע
 
 Mehrere Personen tragen diesen Namen; die Nummer 476 gehört ihnen allen.
+
+Nature : personne

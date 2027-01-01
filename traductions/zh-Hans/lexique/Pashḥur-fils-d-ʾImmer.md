@@ -15,13 +15,13 @@
 
 ## 上着木枷的一夜
 
-Pashḥūř（帕什户¯尔）是 **kohén**（科亥恩）。他担任要职：他是 **YHWH** 殿里的总管。他在那里听见 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）宣告这座城的灾祸。
+Pashḥūř（帕什户¯尔）是 **kohén**（科亥恩）。他担任要职：他是 **YHWH** 殿里的总管。他在那里听见 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）宣告这座城的灾祸。
 
-他打了这位 **nāvīʾ**（纳¯维¯′）。然后他给他上了枷，就在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的上门那里，在 **YHWH** 的殿里（*耶利米书* 20:2）。这种枷是木头做的，把身体卡住，动弹不得。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）在那里一直待到第二天。
+他打了这位 **nāvīʾ**（纳¯维¯′）。然后他给他上了枷，就在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的上门那里，在 **YHWH** 的殿里（*耶利米书* 20:2）。这种枷是木头做的，把身体卡住，动弹不得。[[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）在那里一直待到第二天。
 
 ## 四面都是恐怖
 
-早晨，Pashḥūř（帕什户¯尔）把他放开。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）对他说：“**YHWH** *给你起的名字不是 Pashḥūř（帕什户¯尔），而是 Māgōř mi-Sāvīv*”（*耶利米书* 20:3）。这几个字的意思是“四面都是恐怖”。
+早晨，Pashḥūř（帕什户¯尔）把他放开。[[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）对他说：“**YHWH** *给你起的名字不是 Pashḥūř（帕什户¯尔），而是 Māgōř mi-Sāvīv*”（*耶利米书* 20:3）。这几个字的意思是“四面都是恐怖”。
 
 他解释了这个名字。Pashḥūř（帕什户¯尔）会成为自己和朋友们的恐怖。他要看着他们倒在刀剑下。整个 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）都要交给 [[Bavel|Bāvèl]]（巴¯苇勒）的 **mèlèkh**（麦列赫）。
 
@@ -32,9 +32,9 @@ Pashḥūř（帕什户¯尔）是 **kohén**（科亥恩）。他担任要职�
 另有四个人也叫这个名字。
 
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř（帕什户¯尔），一个 kohănīm（科哈˘尼¯姆）家族的祖先]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř（帕什户¯尔），Malkiyyāh（玛勒基伊雅¯°）的儿子，Tsidqiyyāhū（齐德季伊雅¯胡¯）所差的人]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř（帕什户¯尔），MalkiYYāh（玛勒基伊雅¯°）的儿子，TsidqiYYāhū（齐德季伊雅¯胡¯）所差的人]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř（帕什户¯尔），在誓约上盖印的 kohén（科亥恩）]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř（帕什户¯尔），Gədalyāhū（葛达勒雅¯胡¯）的父亲]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř（帕什户¯尔），GədalYāhū（葛达勒雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -48,3 +48,5 @@ Pashḥūř（帕什户¯尔）是 **kohén**（科亥恩）。他担任要职�
 — · פַּשְׁחוּר
 
 叫这个名字的不止一个人；编号 6583 是他们共用的。
+
+Nature : personne

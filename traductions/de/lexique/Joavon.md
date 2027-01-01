@@ -47,3 +47,5 @@ Dann hat man ihn mit der Axt gefällt. „*Er ist aus der Höhe zu Boden gefalle
 Der Name ist uns nur auf Kirchenslawisch überliefert, über einen verlorenen griechischen Text. ==Keine Strong-Nummer kann ihm zugewiesen werden==, und keine hebräische Grundform lässt sich angeben, ohne sie zu erfinden.
 
 Und der Weg über das Griechische hat ausgelöscht, was man gern wüsste: Diese Sprache ==hat keinen einzigen Rachenlaut==, also fallen das Ḥet und das Khaf dort in einem einzigen Zeichen zusammen, wenn sie nicht ganz verschwinden. Unter [[Zucheus]] ist diese Kette vollständig erklärt.
+
+Nature : dieu

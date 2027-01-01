@@ -1,4 +1,4 @@
-# Gədalyāh, kohén aus der Familie von Yéshūaʿ
+# GədalYāh, kohén aus der Familie von Yéshūaʿ
 
 ## Aussprache
 
@@ -10,19 +10,19 @@
 
 ## Der **Shém**
 
-(*Gədalyāh* / גְּדַלְיָה) bedeutet „Yāh ist groß“. Yāh ist eine Kurzform von **YHWH**.
+(*GədalYāh* / גְּדַלְיָה) bedeutet „Yāh ist groß“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Der vierte des Hauses
 
-Gədalyāh ist ein **kohén** aus der Zeit von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], in der Familie von [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. Er hat eine fremde Frau geheiratet. Die Untersuchung findet vier Männer in diesem Haus, und er wird als Letzter genannt, nach [[Yariv-kohen-de-la-famille-de-Yeshuaʿ|Yāřīv]] (*Esra* 10:18).
+GədalYāh ist ein **kohén** aus der Zeit von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], in der Familie von [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. Er hat eine fremde Frau geheiratet. Die Untersuchung findet vier Männer in diesem Haus, und er wird als Letzter genannt, nach [[Yariv-kohen-de-la-famille-de-Yeshuaʿ|Yāřīv]] (*Esra* 10:18).
 
-Sie versprechen, ihre Frauen wegzuschicken, und geben einen Widder aus ihrer Herde. Ein anderer [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāh]], viel bekannter, hatte das Land gleich nach dem Fall von [[Yerushalayim|Yəřūshālayim]] regiert und wurde ermordet (*2. Könige* 25:22-25).
+Sie versprechen, ihre Frauen wegzuschicken, und geben einen Widder aus ihrer Herde. Ein anderer [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāh]], viel bekannter, hatte das Land gleich nach dem Fall von [[Yerushalayim|Yəřūshālayim]] regiert und wurde ermordet (*2. Könige* 25:22-25).
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh, Sohn von ʾĂmařyāh]]
+- [[Gedalyah-fils-d-ʾAmaryah|GədalYāh, Sohn von ʾĂmařYāh]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · גְּדַלְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1436 gehört ihnen allen.
+
+Nature : personne

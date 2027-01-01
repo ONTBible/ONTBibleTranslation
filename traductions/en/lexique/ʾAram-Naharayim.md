@@ -24,9 +24,9 @@ It is the high plain around the great bend of the [[Prat|Pəřāth]], the Euphra
 
 ## Enemies who came from there
 
-[[Bilʿam|Bilʿām]] is from this country. [[Moʾav|Mōʾāv]] paid him to curse [[Yisraʾel|Yisřāʾél]] (*Deuteronomy* 23:5 (23:4)).
+[[Bilʿam|Bilʿām]] is from this country. [[Moʾav|Mōʾāv]] paid him to curse [[Yisraʾel|YisřāʾÉl]] (*Deuteronomy* 23:5 (23:4)).
 
-One of its kings, [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], holds [[Yisraʾel|Yisřāʾél]] for eight years, until [[ʿOtniʾel|ʿOthnīʾél]] defeats him (*Judges* 3:8-10).
+One of its kings, [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], holds [[Yisraʾel|YisřāʾÉl]] for eight years, until [[ʿOtniʾel|ʿOthnīʾÉl]] defeats him (*Judges* 3:8-10).
 
 And when [[Ḥanun-fils-de-Naḥash|Ḥānūn]], king of [[ʿAmmon|ʿAmmōn]], falls out with [[Dawid|Dāwid]], he sends a thousand talents of silver there, and to [[Maʿakhah-royaume-arameen|Maʿăkhāh]] and [[Tsovah|Tsōvāh]], to hire chariots and horsemen (*1 Chronicles* 19:6).
 
@@ -51,3 +51,5 @@ The people: [[ʾAram|ʾĂřām]]. The woman who leaves it forever: [[Rivqah|Řiv
 
 763 · אֲרַם נַהֲרַיִם
 G3318 · Μεσοποταμία
+
+Nature : lieu

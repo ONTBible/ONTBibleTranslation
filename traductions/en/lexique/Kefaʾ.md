@@ -20,7 +20,7 @@ His name was Shimʿōn. The texts give him a father, and do not agree on his nam
 
 Three *Bəsōřōth* tell of the new name, and do not place it at the same moment. In *John*, it is given ==at the first meeting==: his brother [[Andreas]] brings him, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] looks at him, and speaks (*John* 1:42). In *Mark*, when the Twelve are appointed (*Mark* 3:16). In *Matthew*, later, in the region of [[Kaisareia-de-Filippos|Kaisareia]] of [[Filippos-tetrarque-de-l-Itouraia|Filippos]], with the play on the stone (*Matthew* 16:18).
 
-The corpus knows **shémōth** that change: [[ʾAvřām]] becomes [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] becomes [[Yisřāʾél]]. Here, nothing is erased. In the last chapter of *John*, at the edge of the lake, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] still calls him three times “*Shimʿōn, son of [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]*” (*John* 21:15-17). ==The new name is added to the old one, it does not replace it.==
+The corpus knows **shémōth** that change: [[ʾAvřām]] becomes [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] becomes [[YisřāʾÉl]]. Here, nothing is erased. In the last chapter of *John*, at the edge of the lake, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] still calls him three times “*Shimʿōn, son of [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]*” (*John* 21:15-17). ==The new name is added to the old one, it does not replace it.==
 
 ## The fisherman
 
@@ -83,3 +83,5 @@ Langue : araméen
 The name comes to us only from the Greek of the *Bəsōřōth* and the *ʾIggəřōth*, Κηφᾶς, which transcribes the Aramaic. ==No Hebrew number can be assigned to it==: the Hebrew text does not have this Aramaic word.
 
 It does have its Hebrew relative, *kéf* (3710), in the plural and only twice: *Jeremiah* 4:29 and *Job* 30:6.
+
+Nature : personne

@@ -18,7 +18,7 @@ Do not confuse it with [[Shevaʾ|Shəvāʾ]]. In Hebrew, the first letter change
 
 This verse is *Psalms* 72:10. It speaks of a just king, who saves the poor: “*the kings of* [[Shevaʾ|Shəvāʾ]] *and of Səvāʾ will present a gift*”. They come with their hands full.
 
-*Isaiah* names them twice. In 43:3, **YHWH** says to [[Yisraʾel|Yisřāʾél]]: “*I gave [[Mitsrayim|Mitsřayim]] for your ransom, [[Koush|Kūsh]] and Səvāʾ in your place*”. In 45:14, we see them at last: “*the Səvāʾīm, men of tall stature*”.
+*Isaiah* names them twice. In 43:3, **YHWH** says to [[Yisraʾel|YisřāʾÉl]]: “*I gave [[Mitsrayim|Mitsřayim]] for your ransom, [[Koush|Kūsh]] and Səvāʾ in your place*”. In 45:14, we see them at last: “*the Səvāʾīm, men of tall stature*”.
 
 ==In *Isaiah*, both times, [[Mitsrayim|Mitsřayim]] and [[Koush|Kūsh]] are named with it.== That is a good reason to look for this people in Africa.
 
@@ -37,3 +37,5 @@ The name that resembles it: [[Shevaʾ|Shəvāʾ]].
 ## Source
 
 5434 · סְבָא
+
+Nature : personne · peuple

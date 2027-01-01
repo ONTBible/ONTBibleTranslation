@@ -10,7 +10,7 @@
 
 Die (*odunē* / ὀδύνη) ist der Schmerz, der des Körpers oder der des Kummers. Ein griechischer Schriftsteller warnt, dass aus einer kleinen *odunē* ein großes Leiden werden kann.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] verwendet es von sich selbst: „*Ich habe eine große Traurigkeit und eine unaufhörliche* odunē *in meinem* **lév**“ (*Römer* 9:2). Er denkt an seine Brüder von Geburt her, das Volk [[Yisraʾel|Yisřāʾél]].
+[[Shaʾul-de-Tarsos|Shāʾūl]] verwendet es von sich selbst: „*Ich habe eine große Traurigkeit und eine unaufhörliche* odunē *in meinem* **lév**“ (*Römer* 9:2). Er denkt an seine Brüder von Geburt her, das Volk [[Yisraʾel|YisřāʾÉl]].
 
 Die andere Stelle verbindet es mit dem Bild einer Spitze. Manche, von der Liebe zum Geld gepackt, sind in die Irre gegangen „*und haben sich selbst mit vielen* odunai *durchbohrt*“ (*1. Timotheus* 6:10). ==Die Wunde fügt man sich hier selbst zu.==
 

@@ -30,3 +30,5 @@ Die Brüder: [[ʾAḥyan|ʾAḥyān]], [[Shekhem-fils-de-Shemidaʿ|Shèkhèm]] u
 ## Source
 
 3949 · לִקְחִי
+
+Nature : personne

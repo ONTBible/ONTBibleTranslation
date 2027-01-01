@@ -11,7 +11,7 @@
 
 ### Two verses, two altars
 
-[[Mosheh|Moshèh]] stands at the edge of the land he will not enter (*Deuteronomy* 32:52). He speaks a song “*in the ears of all the **qāhāl** of [[Yisraʾel|Yisřāʾél]]*”, *Deuteronomy* 31:30. The song tells of a people so well fed that it grows heavy and starts to kick: “*he abandoned* ʾĔlōah *who had made him*”, *Deuteronomy* 32:15.
+[[Mosheh|Moshèh]] stands at the edge of the land he will not enter (*Deuteronomy* 32:52). He speaks a song “*in the ears of all the **qāhāl** of [[Yisraʾel|YisřāʾÉl]]*”, *Deuteronomy* 31:30. The song tells of a people so well fed that it grows heavy and starts to kick: “*he abandoned* ʾĔlōah *who had made him*”, *Deuteronomy* 32:15.
 
 Then comes the verse with the word: “*they sacrifice to the **shédīm**, to what is not* ʾĕlōah; *to **ʾĕlohīm** they did not know, new ones, come from near*” (*yizbəḥū la-shédīm loʾ ʾĕlōah, ʾĕlohīm loʾ yədāʿūm* / יִזְבְּחוּ לַשֵּׁדִים לֹא אֱלֹהַ אֱלֹהִים לֹא יְדָעוּם), *Deuteronomy* 32:17.
 
@@ -47,7 +47,7 @@ Many English Bibles say “demons”, and the King James Version says “devils�
 
 The Hebrew word says neither “evil” nor “spirit”. It says ==to whom people sacrifice outside **YHWH**==, and nothing more. What demons are, and whether there are any, is a question this word does not answer.
 
-One more caution. “Demon” has sometimes been turned against other people's dead: in a Setswana New Testament of 1840, the word for “demons” was made from the word for the ancestors. ==These two verses speak of what [[Yisraʾel|Yisřāʾél]] did. They say nothing about any other people's ancestors.==
+One more caution. “Demon” has sometimes been turned against other people's dead: in a Setswana New Testament of 1840, the word for “demons” was made from the word for the ancestors. ==These two verses speak of what [[Yisraʾel|YisřāʾÉl]] did. They say nothing about any other people's ancestors.==
 
 ### A word that came from Babylon
 
@@ -69,7 +69,7 @@ There, the *šēdu* is a power attached to someone or to a place. People ask it 
 
 ## Formes
 
-shed · shedim · la-shedim · Shed
+shed · Shed
 
 ## Source
 

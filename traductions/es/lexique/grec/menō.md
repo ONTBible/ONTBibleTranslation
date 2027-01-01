@@ -18,7 +18,7 @@ Una cosa *menei* cuando dura. La obra que uno construyó resiste, o no, a la pru
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, 14 de los 33 usos comparados traducen (*ʿāmad* / עָמַד | *menō* / μένω), «estar de pie». Otros ocho traducen *qūm*, «levantarse, alzarse». ==Donde el griego se queda, el hebreo está muchas veces de pie.==
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] escribe que la hierba se seca, y que el **dāvāř** de nuestro **ʾĔlohīm** *yāqūm*, se alza, para siempre (*Isaías* 40:8). La primera carta de [[Kefaʾ|Kéfāʾ]] retoma ese versículo en griego: «*la palabra del Señor* menei» (*1 Pedro* 1:25).
+[[Yeshaʿyahu|YəshaʿYāhū]] escribe que la hierba se seca, y que el **dāvāř** de nuestro **ʾĔlohīm** *yāqūm*, se alza, para siempre (*Isaías* 40:8). La primera carta de [[Kefaʾ|Kéfāʾ]] retoma ese versículo en griego: «*la palabra del Señor* menei» (*1 Pedro* 1:25).
 
 ### Quedarse en alguien
 

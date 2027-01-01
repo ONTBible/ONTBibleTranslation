@@ -18,7 +18,7 @@
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dieses Verb an 34 von 39 verglichenen Stellen für (*pālal* / פָּלַל | *proseukhomai* / προσεύχομαι), „beten“. Es ist das Verb von [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], die kein Kind hat: „*Bitter in der* **nèfèsh**, *betete sie zu* **YHWH**, *und weinen, ja weinen musste sie*“ (*1. Samuel* 1:10).
 
-Das Hebräische bildet aus demselben Verb das Wort für das Gebet, *təfillāh*. Das Griechische macht es mit *proseukhē* genauso. Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] stellt beide zusammen, wenn er von [[ʾEliyyahu|ʾÉliyyāhū]] spricht: „proseukhē prosēuxato“, Wort für Wort „*mit einem Gebet betete er*“ (*Jakobus* 5:17). Ein Verb so durch sein Nomen zu verdoppeln ist ==eine hebräische Art, etwas zu betonen==.
+Das Hebräische bildet aus demselben Verb das Wort für das Gebet, *təfillāh*. Das Griechische macht es mit *proseukhē* genauso. Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] stellt beide zusammen, wenn er von [[ʾEliyyahu|ʾÉliYYāhū]] spricht: „proseukhē prosēuxato“, Wort für Wort „*mit einem Gebet betete er*“ (*Jakobus* 5:17). Ein Verb so durch sein Nomen zu verdoppeln ist ==eine hebräische Art, etwas zu betonen==.
 
 ### Stehend, auf den Knien, das Gesicht am Boden
 

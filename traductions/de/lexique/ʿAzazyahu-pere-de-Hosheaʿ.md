@@ -1,4 +1,4 @@
-# ʿĂzazyāhū, Vater von Hōshéaʿ
+# ʿĂzazYāhū, Vater von Hōshéaʿ
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*ʿĂzazyāhū* / עֲזַזְיָהוּ) bedeutet „**YHWH** ist stark“.
+(*ʿĂzazYāhū* / עֲזַזְיָהוּ) bedeutet „**YHWH** ist stark“.
 
 ## Aus dem Stamm ʾÈfřayim
 
-[[ʾEfrayim|ʾÈfřayim]] ist einer der großen Stämme des Landes. Sein Oberhaupt unter [[Dawid|Dāwid]] ist [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]], „*Sohn von ʿĂzazyāhū*“ (*1. Chronik* 27:20). Der Vater kommt nur dort vor. Zur selben Zeit spielt ein anderer [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] die Leier vor der heiligen Lade von **YHWH**, an dem Tag, an dem [[Dawid|Dāwid]] sie nach [[Yerushalayim|Yəřūshālayim]] hinaufbringen lässt (*1. Chronik* 15:21).
+[[ʾEfrayim|ʾÈfřayim]] ist einer der großen Stämme des Landes. Sein Oberhaupt unter [[Dawid|Dāwid]] ist [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]], „*Sohn von ʿĂzazYāhū*“ (*1. Chronik* 27:20). Der Vater kommt nur dort vor. Zur selben Zeit spielt ein anderer [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū]] die Leier vor der heiligen Lade von **YHWH**, an dem Tag, an dem [[Dawid|Dāwid]] sie nach [[Yerushalayim|Yəřūshālayim]] hinaufbringen lässt (*1. Chronik* 15:21).
 
 ## Siehe auch
 
@@ -24,8 +24,8 @@ Der Sohn: [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]].
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū, Leierspieler unter Dāwid]]
-- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū, Aufseher unter Ḥizqiyyāhū]]
+- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū, Leierspieler unter Dāwid]]
+- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazYāhū, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · עֲזַזְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5812 gehört ihnen allen.
+
+Nature : personne

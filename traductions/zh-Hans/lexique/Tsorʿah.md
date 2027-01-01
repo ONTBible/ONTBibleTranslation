@@ -49,3 +49,5 @@ Tsořʿāh（措尔亚¯°）的居民叫 Tsořʿī，也叫 Tsāřəʿāthī（
 ## Source
 
 6881 · צָרְעָה
+
+Nature : lieu

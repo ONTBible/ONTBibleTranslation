@@ -13,7 +13,7 @@
 
 ## Eine Erinnerung an den Krieg
 
-[[Hosheaʿ|Hōshéaʿ]] kündigt [[Yisraʾel|Yisřāʾél]] den Untergang an. Damit man es versteht, erinnert er an etwas Grauenhaftes, das seine Zuhörer kennen: Alle Festungen werden fallen, „*wie Shalman [[Bet-ʾArveʾl|Béth ʾAřvéʾl]] zerstörte, am Tag des Krieges, als die Mutter über ihren Kindern zerschmettert wurde*“ (*Hosea* 10:14).
+[[Hosheaʿ|Hōshéaʿ]] kündigt [[Yisraʾel|YisřāʾÉl]] den Untergang an. Damit man es versteht, erinnert er an etwas Grauenhaftes, das seine Zuhörer kennen: Alle Festungen werden fallen, „*wie Shalman [[Bet-ʾArveʾl|Béth ʾAřvéʾl]] zerstörte, am Tag des Krieges, als die Mutter über ihren Kindern zerschmettert wurde*“ (*Hosea* 10:14).
 
 ## Wer war das?
 
@@ -29,3 +29,5 @@ Damals genügte es, seinen Namen zu sagen. Heute weiß es niemand mehr. Man hat 
 ## Source
 
 8020 · שַׁלְמָן
+
+Nature : personne

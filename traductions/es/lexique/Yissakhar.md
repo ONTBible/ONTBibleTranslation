@@ -24,9 +24,9 @@ Es primero el nombre de un hijo de [[Léʾāh]], nacido de un trato entre dos he
 
 ==Los que vienen.== En el canto de [[Devorah|Dəvōřāh]], «*los jefes de Yissākhāř estaban con [[Devorah|Dəvōřāh]]*» (*Jueces* 5:15) — mientras [[Reʾuven|Řəʾūvén]], en el mismo versículo, delibera y se queda entre los cercados.
 
-==Los nombres de los primeros hijos.== Después de [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], se levanta para liberar a [[Yisřāʾél]] [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]] hijo de [[Puʾah-fils-de-Dodo|Pūʾāh]], ==un hombre de Yissākhāř==, que será **shofét** durante veintitrés años (*Jueces* 10:1-2). Tōlāʿ y [[Puwwah|Puwwāh]] — escrito aquí [[Puʾah-fils-de-Dodo|Pūʾāh]] — son los nombres que *Génesis* 46:13 da a los hijos de Yissākhāř: siglos más tarde, la tribu todavía llama a sus hijos como a sus primeros padres.
+==Los nombres de los primeros hijos.== Después de [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], se levanta para liberar a [[YisřāʾÉl]] [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]] hijo de [[Puʾah-fils-de-Dodo|Pūʾāh]], ==un hombre de Yissākhāř==, que será **shofét** durante veintitrés años (*Jueces* 10:1-2). Tōlāʿ y [[Puwwah|Puwwāh]] — escrito aquí [[Puʾah-fils-de-Dodo|Pūʾāh]] — son los nombres que *Génesis* 46:13 da a los hijos de Yissākhāř: siglos más tarde, la tribu todavía llama a sus hijos como a sus primeros padres.
 
-==Los que conocen los tiempos.== Cuando las tribus vienen a hacer rey a [[Dāwid]], *1 Crónicas* nombra a «*los hijos de Yissākhāř, que sabían discernir los tiempos, para saber lo que debía hacer [[Yisřāʾél]]*» (*yodəʿé vīnāh la-ʿittīm*, *1 Crónicas* 12:33 (12:32)). La palabra es **bīnāh**: ==separar entre==, aquí entre las horas.
+==Los que conocen los tiempos.== Cuando las tribus vienen a hacer rey a [[Dāwid]], *1 Crónicas* nombra a «*los hijos de Yissākhāř, que sabían discernir los tiempos, para saber lo que debía hacer [[YisřāʾÉl]]*» (*yodəʿé vīnāh la-ʿittīm*, *1 Crónicas* 12:33 (12:32)). La palabra es **bīnāh**: ==separar entre==, aquí entre las horas.
 
 Y da un rey al septentrión: [[Baʿshaʾ|Baʿshāʾ]], ==de la casa de Yissākhāř==, que conspira y toma el trono (*1 Reyes* 15:27).
 
@@ -59,3 +59,5 @@ La palabra de su versículo más citado: **bīnāh**.
 G2466 · Ἰσσαχάρ
 
 Este número vale también para el hombre, siete veces, y para un portero de la casa de ʿOved-ʾEdom (*1 Crónicas* 26:5); el texto hebreo nombra con él a la tribu mucho más a menudo, treinta y cinco veces.
+
+Nature : personne · peuple

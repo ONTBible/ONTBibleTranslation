@@ -14,13 +14,13 @@
 
 ## El nombre de una tribu, llevado por un portero
 
-El primer Yissākhāř dio su nombre a una de las tribus de [[Yisraʾel|Yisřāʾél]]. Este no es de esa tribu. Se lo cuenta entre la gente de [[Lewi|Léwī]], que sirve en el santuario. Séptimo hijo de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], guarda las puertas con su padre y sus siete hermanos (*1 Crónicas* 26:5).
+El primer Yissākhāř dio su nombre a una de las tribus de [[Yisraʾel|YisřāʾÉl]]. Este no es de esa tribu. Se lo cuenta entre la gente de [[Lewi|Léwī]], que sirve en el santuario. Séptimo hijo de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], guarda las puertas con su padre y sus siete hermanos (*1 Crónicas* 26:5).
 
 ## Ver también
 
 Su casa: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], su padre.
 
-Sus hermanos: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]] y [[Peʿulletay|Pəʿulləthay]].
+Sus hermanos: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]] y [[Peʿulletay|Pəʿulləthay]].
 
 ## El mismo nombre
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · יִשָּׂשכָר
 
 Varias personas llevan este nombre; el número 3485 es el de todas ellas.
+
+Nature : personne

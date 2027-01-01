@@ -14,7 +14,7 @@
 
 ## At the head of Binyāmin
 
-[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] is the youngest son of [[Yisraʾel|Yisřāʾél]]. His tribe is one of the smallest in the camp: 35,400 men. ʾĂvīdān is its leader (*Numbers* 1:11).
+[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] is the youngest son of [[Yisraʾel|YisřāʾÉl]]. His tribe is one of the smallest in the camp: 35,400 men. ʾĂvīdān is its leader (*Numbers* 1:11).
 
 He settles it in the west, with [[ʾEfrayim|ʾÈfřayim]] and [[Menashsheh|Mənashshèh]] (*Numbers* 2:22). These three tribes are from the same branch: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] and [[Yosef-fils-de-Yaʿaqov|Yōséf]], the father of the other two, are the two sons of [[Raḥel|Řāḥél]].
 
@@ -38,3 +38,5 @@ House: [[Gidʿoni|Gidʿonī]], the father.
 ## Source
 
 27 · אֲבִידָן
+
+Nature : personne

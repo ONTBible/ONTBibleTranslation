@@ -47,10 +47,6 @@ In the plural, the word changes its face: *ʾănāshīm*. It is taken from anoth
 - ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project. Out of 1,899 aligned uses, it says *anēr*, the man, 1,086 times, *anthrōpos*, the human being, 452 times, and *hekastos*, each one, 215 times. The alignment is automatic: it can be trusted for an overall count.
 - [*The American Heritage Dictionary of the English Language*](https://www.ahdictionary.com/word/search.html?q=woman), fifth edition, under “woman”: from *wīf*, woman, and *man*, person.
 
-## Formes
-
-ʾanshé
-
 ## Source
 
 376 · אִישׁ

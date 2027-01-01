@@ -13,13 +13,13 @@
 
 ## A man, a woman or a village?
 
-One short phrase, and nothing else: [[Malkiʾel|Malkīʾél]], of the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], is “*the father of Biřzāyith*” (*1 Chronicles* 7:31).
+One short phrase, and nothing else: [[Malkiʾel|MalkīʾÉl]], of the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], is “*the father of Biřzāyith*” (*1 Chronicles* 7:31).
 
 In these lists, “father” can also mean founder: someone is said to be the father of a town. So Biřzāyith is perhaps a place. The copyists hesitated too. The written letters give another word, Biřzōth or nearly so, and the tradition asks the reader to read Biřzāyith.
 
 ## See also
 
-House: [[Malkiʾel|Malkīʾél]], the father.
+House: [[Malkiʾel|MalkīʾÉl]], the father.
 
 ## How we know this
 
@@ -30,3 +30,5 @@ House: [[Malkiʾel|Malkīʾél]], the father.
 ## Source
 
 1269 · בִּרְזָיִת
+
+Nature : personne · lieu

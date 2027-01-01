@@ -25,7 +25,7 @@ Bei [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] kreuzen sich beide Ordnungen: �
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht *prōtos* gewöhnlich (*řiʾshōn* / רִאשׁוֹן | *prōtos* / πρῶτος), an 95 von 127 verglichenen Stellen. Auch *řiʾshōn* bedeutet „erster“, „früherer“, „Oberhaupt“. Zehnmal steht im Hebräischen **ʾèḥād**, „eins“.
 
-Im Hebräischen sagt **YHWH** bei [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Ich bin* řiʾshōn, *und ich bin der Letzte*“ (*Jesaja* 44:6). Die Septuaginta schreibt dort *prōtos* für *řiʾshōn*. In der *Offenbarung* legt der, der tot war und lebt, dem Seher, der ihm zu Füßen gefallen ist, die Hand auf: „*Hab keine Angst. Ich bin der* prōtos *und der Letzte*“ (*Offenbarung* 1:17).
+Im Hebräischen sagt **YHWH** bei [[Yeshaʿyahu|YəshaʿYāhū]]: „*Ich bin* řiʾshōn, *und ich bin der Letzte*“ (*Jesaja* 44:6). Die Septuaginta schreibt dort *prōtos* für *řiʾshōn*. In der *Offenbarung* legt der, der tot war und lebt, dem Seher, der ihm zu Füßen gefallen ist, die Hand auf: „*Hab keine Angst. Ich bin der* prōtos *und der Letzte*“ (*Offenbarung* 1:17).
 
 ### Die umgekehrte Rangfolge
 

@@ -1,4 +1,4 @@
-# Ḥannāh, mother of Shəmūʾél
+# Ḥannāh, mother of ShəmūʾÉl
 
 ## Pronunciation
 
@@ -22,19 +22,19 @@ She prays ==upon her **lév**== (*mədabbèřèth ʿal-libbāh* / מְדַבֶּ
 
 ## The child asked for
 
-The child comes. She names him [[Shemuʾel|Shəmūʾél]], “*for it is from* **YHWH** *that I asked for him*” (*1 Samuel* 1:20). And as soon as he is weaned she brings him back and leaves him: “*he is* shāʾūl *to* **YHWH**” — lent, asked for, it is the same word (*1 Samuel* 1:28).
+The child comes. She names him [[Shemuʾel|ShəmūʾÉl]], “*for it is from* **YHWH** *that I asked for him*” (*1 Samuel* 1:20). And as soon as he is weaned she brings him back and leaves him: “*he is* shāʾūl *to* **YHWH**” — lent, asked for, it is the same word (*1 Samuel* 1:28).
 
 Every year, when she goes up with her **ʾīsh**, she brings him ==a little robe== that she has made for him (*1 Samuel* 2:19). And the text says that **YHWH** visited her: she gave birth to three more sons and two daughters (2:21).
 
 ## The song
 
-On the day she leaves the child, she sings (*1 Samuel* 2:1-10). Her song overturns what people thought was settled: “*the barren woman has given birth seven times*”; “**YHWH** *makes die and makes live, he brings down to* **Shəʾōl** *and he brings up from it*” (2:5-6). It closes on a **mèlèkh** and on *məshīḥō*, his anointed one (2:10). When she sings it, ==there is not yet any **mèlèkh** in [[Yisřāʾél]]==.
+On the day she leaves the child, she sings (*1 Samuel* 2:1-10). Her song overturns what people thought was settled: “*the barren woman has given birth seven times*”; “**YHWH** *makes die and makes live, he brings down to* **Shəʾōl** *and he brings up from it*” (2:5-6). It closes on a **mèlèkh** and on *məshīḥō*, his anointed one (2:10). When she sings it, ==there is not yet any **mèlèkh** in [[YisřāʾÉl]]==.
 
 A thousand years later, the song of [[Miryam-mère-de-Yeshuaʿ|Miřyām]] takes up hers (*Luke* 1:46-55). In it the powerful come down, the lowly go up, the hungry are filled, as in Ḥannāh's. And [[Miryam-mère-de-Yeshuaʿ|Miřyām]] says that God “*has looked upon the humiliation of his servant*” (*Luke* 1:48). In Greek, these are ==the very words of Ḥannāh's vow== in the Septuagint: *tapeinōsin tēs doulēs*. In the next chapter another woman of the same **shém** appears, in the Temple: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]]. The text does not link the two women. But both of them pray in the house of **YHWH**.
 
 ## See also
 
-Her son: [[Shemuʾel|Shəmūʾél]]. The place of her prayer: [[Shiloh]]. The one who received the same word **ʿŏnī**: [[Hāgāř]].
+Her son: [[Shemuʾel|ShəmūʾÉl]]. The place of her prayer: [[Shiloh]]. The one who received the same word **ʿŏnī**: [[Hāgāř]].
 
 The word for the child who is lent, *shāʾūl*, is also a **shém**: that of the first king, [[Shaʾul-fils-de-Qish|Shāʾūl]], whom her son will anoint.
 
@@ -46,7 +46,7 @@ The same **shém**, borne by another woman: [[Ḥannah-fille-de-Penuʾel|Ḥann�
 
 One other person bears it.
 
-- [[Ḥannah-fille-de-Penuʾel|Ḥannāh, daughter of Pənūʾél]]
+- [[Ḥannah-fille-de-Penuʾel|Ḥannāh, daughter of PənūʾÉl]]
 
 ## How we know this
 
@@ -61,3 +61,5 @@ One other person bears it.
 Several people bear this name; the number 2584 belongs to all of them.
 
 The Hebrew text gives this name only to her, thirteen times, all of them in *1 Samuel* 1-2.
+
+Nature : personne

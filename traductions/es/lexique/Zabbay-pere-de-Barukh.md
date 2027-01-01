@@ -36,3 +36,5 @@ Otra persona lo lleva.
 — · זַבַּי
 
 Varias personas llevan este nombre; el número 2079 es el de todas ellas.
+
+Nature : personne

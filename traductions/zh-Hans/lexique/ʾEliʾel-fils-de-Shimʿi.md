@@ -1,4 +1,4 @@
-# ʾĔlīʾél（艾˘利¯埃勒），Shimʿī（席姆依¯）的儿子
+# ʾĔlīʾÉl（艾˘利¯埃勒），Shimʿī（席姆依¯）的儿子
 
 ## 读音
 
@@ -8,31 +8,31 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾĔlīʾél* / אֱלִיאֵל）（艾˘利¯埃勒）。这个名字的意思是“我的上帝是 **ʾÉl**（埃勒）”。**ʾÉl**（埃勒）是上帝的一个名字。
+（*ʾĔlīʾÉl* / אֱלִיאֵל）（艾˘利¯埃勒）。这个名字的意思是“我的上帝是 **ʾÉl**（埃勒）”。**ʾÉl**（埃勒）是上帝的一个名字。
 
 ## 第六个儿子
 
-一节里有三个名字，ʾĔlīʾél（艾˘利¯埃勒）排在最后，前面是 [[ʾEliʿenay|ʾĔlīʿénay]]（艾˘利¯蔼纳伊）和 [[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（齐勒乐撒伊；*历代志上* 8:20）。他的父亲 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）要到下一节才写出名字。
+一节里有三个名字，ʾĔlīʾÉl（艾˘利¯埃勒）排在最后，前面是 [[ʾEliʿenay|ʾĔlīʿénay]]（艾˘利¯蔼纳伊）和 [[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（齐勒乐撒伊；*历代志上* 8:20）。他的父亲 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）要到下一节才写出名字。
 
-再过两节，[[Shashaq|Shāshāq]]（沙¯沙¯刻）的儿子当中又来了[[ʾEliʾel-fils-de-Shashaq|另一个 ʾĔlīʾél（艾˘利¯埃勒）]]。历代志很喜欢这个名字：叫这个名字的有八个人，全都在这部书里。其中三个是来投奔 [[Dawid|Dāwid]]（达¯威德）的战士。
+再过两节，[[Shashaq|Shāshāq]]（沙¯沙¯刻）的儿子当中又来了[[ʾEliʾel-fils-de-Shashaq|另一个 ʾĔlīʾÉl（艾˘利¯埃勒）]]。历代志很喜欢这个名字：叫这个名字的有八个人，全都在这部书里。其中三个是来投奔 [[Dawid|Dāwid]]（达¯威德）的战士。
 
 ## 另见
 
 家人：父亲 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（雅¯季¯姆）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（济赫哩¯）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（扎弗迪¯）、[[ʾEliʿenay|ʾĔlīʿénay]]（艾˘利¯蔼纳伊）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（齐勒乐撒伊）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（亚˘达¯雅¯°）、[[Beraʾyah|Bəřāʾyāh]]（伯喇¯′雅¯°）和 [[Shimrat|Shimřāth]]（席姆喇¯思）。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（雅¯季¯姆）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（济赫哩¯）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（扎弗迪¯）、[[ʾEliʿenay|ʾĔlīʿénay]]（艾˘利¯蔼纳伊）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（齐勒乐撒伊）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]]（亚˘达¯雅¯°）、[[Beraʾyah|BəřāʾYāh]]（伯喇¯′雅¯°）和 [[Shimrat|Shimřāth]]（席姆喇¯思）。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|Mənashshèh（默纳什榭°）支派的 ʾĔlīʾél（艾˘利¯埃勒）]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél（艾˘利¯埃勒），Ḥèvřōn（鹤弗啰¯恩）子孙的首领]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél（艾˘利¯埃勒），Shāshāq（沙¯沙¯刻）的儿子]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél（艾˘利¯埃勒），和 ʿŌvéd（俄¯韦德）一起点名的 gibbōř（吉卜博¯尔）]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél（艾˘利¯埃勒），Maḥăwīm（玛海˘威¯姆）]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél（艾˘利¯埃勒），Gād（加¯德）的第七位首领]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél（艾˘利¯埃勒），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|Mənashshèh（默纳什榭°）支派的 ʾĔlīʾÉl（艾˘利¯埃勒）]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl（艾˘利¯埃勒），Ḥèvřōn（鹤弗啰¯恩）子孙的首领]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl（艾˘利¯埃勒），Shāshāq（沙¯沙¯刻）的儿子]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl（艾˘利¯埃勒），和 ʿŌvéd（俄¯韦德）一起点名的 gibbōř（吉卜博¯尔）]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl（艾˘利¯埃勒），Maḥăwīm（玛海˘威¯姆）]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl（艾˘利¯埃勒），Gād（加¯德）的第七位首领]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl（艾˘利¯埃勒），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 
@@ -46,3 +46,5 @@
 — · אֱלִיאֵל
 
 叫这个名字的不止一个人；编号 447 是他们共用的。
+
+Nature : personne

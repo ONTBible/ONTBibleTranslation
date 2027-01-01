@@ -35,3 +35,5 @@ La forma vecina en el otro linaje: [[Mèshèkh]].
 4851 · מַשׁ
 
 Este nombre se lee en *Génesis* 10:23.
+
+Nature : peuple · lieu

@@ -32,3 +32,5 @@ Su hijo: [[Esli]].
 G3477 · Ναγγαί
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ναγγαί.
+
+Nature : personne

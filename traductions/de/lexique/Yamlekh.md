@@ -15,7 +15,7 @@
 
 Yamlékh ist ein Familienoberhaupt aus [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], genannt nach [[Meshovav|Məshōvāv]] (*1. Chronik* 4:34). Die Familien waren groß geworden, und man musste die Tiere ernähren. Die Oberhäupter gingen bis zum Eingang von [[Gedor-ville-de-Yehudah|Gədoř]]. Dort „*fanden sie eine fette und gute Weide*“, in einem weiten und ruhigen Land (*1. Chronik* 4:40).
 
-Dort lebten schon andere. Die Leute von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] griffen sie an und nahmen ihren Platz ein, zur Zeit des Königs [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*1. Chronik* 4:41).
+Dort lebten schon andere. Die Leute von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] griffen sie an und nahmen ihren Platz ein, zur Zeit des Königs [[Ḥizqiyyahu|ḤizqiYYāhū]] (*1. Chronik* 4:41).
 
 ## Woher wir das wissen
 
@@ -26,3 +26,5 @@ Dort lebten schon andere. Die Leute von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] 
 ## Source
 
 3230 · יַמְלֵךְ
+
+Nature : personne

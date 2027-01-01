@@ -32,3 +32,5 @@ G4986 · Σώπατρος
 G4989 · Σωσίπατρος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Σώπατρος.
+
+Nature : personne

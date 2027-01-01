@@ -29,3 +29,5 @@ Los cinco reyes aliados son derrotados y ejecutados cerca de la cueva de [[Maqqe
 — · דְּבִיר
 
 El número 1688 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

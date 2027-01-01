@@ -32,3 +32,5 @@ One other person bears it.
 — · יוֹעָשׁ
 
 Several people bear this name; the number 3135 belongs to all of them.
+
+Nature : personne

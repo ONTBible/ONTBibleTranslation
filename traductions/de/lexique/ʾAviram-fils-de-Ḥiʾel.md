@@ -1,4 +1,4 @@
-# ʾĂvīřām, Sohn von Ḥīʾél
+# ʾĂvīřām, Sohn von ḤīʾÉl
 
 ## Aussprache
 
@@ -15,13 +15,13 @@
 
 ## Der Erstgeborene von Yəřīḥoh
 
-[[Ḥiʾel|Ḥīʾél]] baut die Stadt [[Yeriḥo|Yəřīḥoh]] wieder auf. ʾĂvīřām ist sein ältester Sohn. „*Um den Preis von ʾĂvīřām, seinem Erstgeborenen, legte er ihre Fundamente*“ (*1. Könige* 16:34).
+[[Ḥiʾel|ḤīʾÉl]] baut die Stadt [[Yeriḥo|Yəřīḥoh]] wieder auf. ʾĂvīřām ist sein ältester Sohn. „*Um den Preis von ʾĂvīřām, seinem Erstgeborenen, legte er ihre Fundamente*“ (*1. Könige* 16:34).
 
 Der Junge stirbt also zu Beginn der Arbeiten. Ist es ein Unfall, eine Krankheit? Hat man ihn für den Bau getötet? Der Text sagt es nicht. Er erinnert nur an ein altes Wort von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], der es angekündigt hatte.
 
 ## Siehe auch
 
-Das Haus: [[Ḥiʾel|Ḥīʾél]], der Vater.
+Das Haus: [[Ḥiʾel|ḤīʾÉl]], der Vater.
 
 Der Bruder: [[Seguv-fils-de-Ḥiʾel|Səgūv]].
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · אֲבִירָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 48 gehört ihnen allen.
+
+Nature : personne

@@ -21,15 +21,15 @@ It has been proposed to identify it with Umm Tuba, between [[Beit-Leḥem|Béth 
 
 For such a small place, it gives many soldiers to [[Dawid|Dāwid]], who grew up close by. [[Mahray|Mahřay]] and [[Ḥelev|Ḥélèv]] belong to his elite troop (*2 Samuel* 23:28-29). [[Mahray|Mahřay]] and [[Ḥelday|Ḥèlday]] each command a troop of twenty-four thousand men, one month a year (*1 Chronicles* 27:13-15).
 
-Centuries later, when [[Yerushalayim|Yəřūshālayim]] has fallen, a man from Nətofāh is still among the commanders of soldiers. [[Serayah-fils-de-Tanḥumet|Səřāyāh]] comes to see [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], the governor appointed by [[Bavel|Bāvèl]] (*2 Kings* 25:23).
+Centuries later, when [[Yerushalayim|Yəřūshālayim]] has fallen, a man from Nətofāh is still among the commanders of soldiers. [[Serayah-fils-de-Tanḥumet|SəřāYāh]] comes to see [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], the governor appointed by [[Bavel|Bāvèl]] (*2 Kings* 25:23).
 
 ## And singers
 
-After the return, [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]], of the tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]], lives “*in the villages of Nətofāthī*” (*1 Chronicles* 9:16). When the rebuilt wall of [[Yerushalayim|Yəřūshālayim]] is celebrated, it is from there, among other places, that the singers are brought (*Nehemiah* 12:28).
+After the return, [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]], of the tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]], lives “*in the villages of Nətofāthī*” (*1 Chronicles* 9:16). When the rebuilt wall of [[Yerushalayim|Yəřūshālayim]] is celebrated, it is from there, among other places, that the singers are brought (*Nehemiah* 12:28).
 
 ## See also
 
-The neighbouring village: [[Beit-Leḥem|Béth Lèḥèm]]. Its men: [[Mahray|Mahřay]], [[Ḥelev|Ḥélèv]], [[Ḥelday|Ḥèlday]], [[Serayah-fils-de-Tanḥumet|Səřāyāh]]. The one who lives in its villages: [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]].
+The neighbouring village: [[Beit-Leḥem|Béth Lèḥèm]]. Its men: [[Mahray|Mahřay]], [[Ḥelev|Ḥélèv]], [[Ḥelday|Ḥèlday]], [[Serayah-fils-de-Tanḥumet|SəřāYāh]]. The one who lives in its villages: [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]].
 
 ## How we know this
 
@@ -43,3 +43,5 @@ The neighbouring village: [[Beit-Leḥem|Béth Lèḥèm]]. Its men: [[Mahray|Ma
 5199 · נְטֹפָה
 
 The name of the inhabitant, *Nətofāthī*, has its own number: 5200.
+
+Nature : lieu

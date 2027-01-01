@@ -29,7 +29,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, el hebreo que hay 
 
 ### Dejarse ver
 
-En pasiva, *ōfthē* se dice del que se aparece: «fue visto», o «se hizo ver». Un **malʾākh** del Señor *ōfthē* a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], de pie junto al altar (*Lucas* 1:11). «*El* **ʾĔlohīm** *de la* **kāvōd** ōfthē *a nuestro padre* [[ʾAvraham|ʾAvřāhām]]», dice [[Stefanos]] (*Hechos de los Apóstoles* 7:2).
+En pasiva, *ōfthē* se dice del que se aparece: «fue visto», o «se hizo ver». Un **malʾākh** del Señor *ōfthē* a [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], de pie junto al altar (*Lucas* 1:11). «*El* **ʾĔlohīm** *de la* **kāvōd** ōfthē *a nuestro padre* [[ʾAvraham|ʾAvřāhām]]», dice [[Stefanos]] (*Hechos de los Apóstoles* 7:2).
 
 El hebreo hace lo mismo: en *Génesis* 12:7, **YHWH** *wa-yéřāʾ* a [[ʾAvraham|ʾAvřām]], del mismo verbo *řāʾāh*, vuelto hacia el que se muestra.
 

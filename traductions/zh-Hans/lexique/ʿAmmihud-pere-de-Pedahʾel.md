@@ -1,4 +1,4 @@
-# ʿAmmīhūd（亚姆米¯胡¯德），Pədahʾél（珀达贺埃勒）的父亲
+# ʿAmmīhūd（亚姆米¯胡¯德），PədahʾÉl（珀达贺埃勒）的父亲
 
 ## 读音
 
@@ -16,13 +16,13 @@
 
 ## 名单上最后一位父亲
 
-要去分 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）地的人有一份名单，最后一个是 [[Naftali|Naftālī]]（纳夫塔¯利¯）支派：“*一个首领：ʿAmmīhūd（亚姆米¯胡¯德）的儿子 [[Pedahʾel|Pədahʾél]]*（珀达贺埃勒）”（*民数记* 34:28）。
+要去分 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）地的人有一份名单，最后一个是 [[Naftali|Naftālī]]（纳夫塔¯利¯）支派：“*一个首领：ʿAmmīhūd（亚姆米¯胡¯德）的儿子 [[Pedahʾel|PədahʾÉl]]*（珀达贺埃勒）”（*民数记* 34:28）。
 
-同样的名字在前面已经出现过，是在 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派：那个 [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]]（亚姆米¯胡¯德）是 [[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]（舍穆¯埃勒）的父亲。第三个在 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）支派，是 [[Nun|Nūn]]（努¯恩）的祖父，而 [[Nun|Nūn]]（努¯恩）是 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）的父亲。可见这个名字在那个时代很常见。
+同样的名字在前面已经出现过，是在 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派：那个 [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]]（亚姆米¯胡¯德）是 [[Shemuʾel-fils-de-ʿAmmihud|ShəmūʾÉl]]（舍穆¯埃勒）的父亲。第三个在 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）支派，是 [[Nun|Nūn]]（努¯恩）的祖父，而 [[Nun|Nūn]]（努¯恩）是 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）的父亲。可见这个名字在那个时代很常见。
 
 ## 另见
 
-儿子：[[Pedahʾel|Pədahʾél]]（珀达贺埃勒）。
+儿子：[[Pedahʾel|PədahʾÉl]]（珀达贺埃勒）。
 
 ## 同名的人
 
@@ -30,7 +30,7 @@
 
 - [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd（亚姆米¯胡¯德），Laʿdān（拉鄂达¯恩）的儿子]]
 - [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd（亚姆米¯胡¯德），ʿOmřī（俄姆哩¯）的儿子]]
-- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd（亚姆米¯胡¯德），Shəmūʾél（舍穆¯埃勒）的父亲]]
+- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd（亚姆米¯胡¯德），ShəmūʾÉl（舍穆¯埃勒）的父亲]]
 - [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd（亚姆米¯胡¯德），Talmay（塔勒玛伊）的父亲]]
 
 ## 我们从哪里知道
@@ -44,3 +44,5 @@
 — · עַמִּיהוּד
 
 叫这个名字的不止一个人；编号 5989 是他们共用的。
+
+Nature : personne

@@ -13,19 +13,19 @@
 
 ## Mil codos de muralla
 
-La muralla de [[Yerushalayim|Yəřūshālayim]] lleva más de un siglo en ruinas. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] llega de oriente, donde servía al rey de [[Paras|Pāřas]], y reparte el trabajo: a cada uno su tramo. [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]] y los habitantes de Zānōaḥ toman la Puerta del Valle. La construyen, colocan las hojas, los cerrojos y las barras. Después reparan mil codos de muralla, cerca de quinientos metros (*Nehemías* 3:13).
+La muralla de [[Yerushalayim|Yəřūshālayim]] lleva más de un siglo en ruinas. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] llega de oriente, donde servía al rey de [[Paras|Pāřas]], y reparte el trabajo: a cada uno su tramo. [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]] y los habitantes de Zānōaḥ toman la Puerta del Valle. La construyen, colocan las hojas, los cerrojos y las barras. Después reparan mil codos de muralla, cerca de quinientos metros (*Nehemías* 3:13).
 
 Esa gente no vive en [[Yerushalayim|Yəřūshālayim]]. Su pueblo está más abajo, en las colinas bajas, a occidente (*Josué* 15:34; *Nehemías* 11:30). Se lo sitúa en Khirbet Zanu', cerca de [[Bet-Shemesh|Béth Shèmèsh]], donde el nombre se ha conservado.
 
 ## Una segunda Zānōaḥ
 
-*Josué* 15:56 nombra otra, en las montañas de [[Yehudah|Yəhūdāh]], al mediodía de [[Ḥevron|Ḥèvřōn]]. *1 Crónicas* 4:18 llama a [[Yequtiʾel|Yəqūthīʾél]] «*padre de Zānōaḥ*», es decir, su fundador. El versículo no dice de cuál de las dos.
+*Josué* 15:56 nombra otra, en las montañas de [[Yehudah|Yəhūdāh]], al mediodía de [[Ḥevron|Ḥèvřōn]]. *1 Crónicas* 4:18 llama a [[Yequtiʾel|YəqūthīʾÉl]] «*padre de Zānōaḥ*», es decir, su fundador. El versículo no dice de cuál de las dos.
 
 ## Ver también
 
 El que lleva a sus habitantes a la muralla: [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]].
 
-Su fundador, o el de la otra: [[Yequtiʾel|Yəqūthīʾél]].
+Su fundador, o el de la otra: [[Yequtiʾel|YəqūthīʾÉl]].
 
 Pueblos vecinos: [[Tsorʿah|Tsořʿāh]] y [[Yarmut|Yařmūth]].
 
@@ -39,3 +39,5 @@ Pueblos vecinos: [[Tsorʿah|Tsořʿāh]] y [[Yarmut|Yařmūth]].
 ## Source
 
 2182 · זָנוֹחַ
+
+Nature : lieu

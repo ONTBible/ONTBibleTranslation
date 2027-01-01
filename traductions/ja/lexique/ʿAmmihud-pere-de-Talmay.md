@@ -30,8 +30,8 @@
 
 - [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Laʿdān（ラ゚ʿァダーン）の息子]]
 - [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、ʿOmřī（ʿオㇺリー）の息子]]
-- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Pədahʾél（ペ˘ダㇵエーㇽ゚）の父]]
-- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Shəmūʾél（シェ˘ムーエーㇽ゚）の父]]
+- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、PədahʾÉl（ペ˘ダㇵエーㇽ゚）の父]]
+- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、ShəmūʾÉl（シェ˘ムーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@
 — · עַמִּיהוּד
 
 この名を持つ人は何人もいます。5989番は、その全員に共通の番号です。
+
+Nature : personne

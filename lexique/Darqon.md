@@ -25,3 +25,5 @@ Un homme du nom de Dařqōn, ou son père, a servi le roi [[Shelomoh|Shəlomoh]]
 ## Source
 
 1874 · דַּרְקוֹן
+
+Nature : personne

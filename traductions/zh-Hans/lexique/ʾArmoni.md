@@ -31,3 +31,5 @@
 ## Source
 
 764 · אַרְמֹנִי
+
+Nature : personne

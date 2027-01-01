@@ -32,3 +32,5 @@ The man who bears this byname: [[Ḥefer-le-Mekherati|Ḥéfèř]]. The one in t
 ## Source
 
 4382 · מְכֵרָתִי
+
+Nature : peuple

@@ -14,13 +14,13 @@
 
 ## ある母の町
 
-この名は一度しか現れません。[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）は二十五歳で[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王になります。そこで本文は母の名を伝えます。[[Zevudah|Zəvūdāh]]（ゼ˘ヴゥーダー）、「*Řūmāh（ルーマー）の[[Pedayah-pere-de-Zevudah|Pədāyāh]]（ペ˘ダーヤー）の娘*」です（*列王記下* 23:36）。
+この名は一度しか現れません。[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）は二十五歳で[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王になります。そこで本文は母の名を伝えます。[[Zevudah|Zəvūdāh]]（ゼ˘ヴゥーダー）、「*Řūmāh（ルーマー）の[[Pedayah-pere-de-Zevudah|PədāYāh]]（ペ˘ダーヤー）の娘*」です（*列王記下* 23:36）。
 
 どこにあったのかは分かっていません。[[Shekhem|Shəkhèm]]（シェ˘ッヘㇺ）の近くの場所、[[Galil|Gālīl]]（ガーリ゚ーㇽ゚）の場所、そして[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（ドゥーマー）という、ほとんど同じ名の[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の町が挙げられています。本文は決めていません。
 
 ## あわせて読む
 
-この町の人：[[Pedayah-pere-de-Zevudah|Pədāyāh]]（ペ˘ダーヤー）、[[Zevudah|Zəvūdāh]]（ゼ˘ヴゥーダー）。その息子：[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）。
+この町の人：[[Pedayah-pere-de-Zevudah|PədāYāh]]（ペ˘ダーヤー）、[[Zevudah|Zəvūdāh]]（ゼ˘ヴゥーダー）。その息子：[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）。
 
 ## どうして分かるのか
 
@@ -30,3 +30,5 @@
 ## Source
 
 7316 · רוּמָה
+
+Nature : lieu

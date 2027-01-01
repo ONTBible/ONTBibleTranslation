@@ -50,3 +50,5 @@ Ses enfants : [[Dishon|Dīshōn]] et [[ʾOholivamah|ʾOhŏlīvāmāh]].
 ## Source
 
 6034 · עֲנָה
+
+Nature : personne

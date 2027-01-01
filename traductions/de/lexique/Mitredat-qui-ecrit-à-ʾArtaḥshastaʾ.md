@@ -14,7 +14,7 @@
 
 ## Der zweite Unterzeichner
 
-Mithřədāth schreibt an den **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]], zusammen mit [[Bishlam|Bishlām]], [[Taveʾel|Tāvəʾél]] und anderen Gefährten (*Esra* 4:7). Man weiß weder, welches Amt er hatte, noch, wo er lebte.
+Mithřədāth schreibt an den **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]], zusammen mit [[Bishlam|Bishlām]], [[Taveʾel|TāvəʾÉl]] und anderen Gefährten (*Esra* 4:7). Man weiß weder, welches Amt er hatte, noch, wo er lebte.
 
 Dasselbe Buch spricht von einem anderen, älteren [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]]. Jener war Schatzmeister des **mèlèkh** [[Koresh|Kōřèsh]]. Er hat die Geräte des Hauses von **YHWH** gezählt, die man nach [[Yerushalayim|Yəřūshālayim]] zurückschickte (*Esra* 1:8).
 
@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · מִתְרְדָת
 
 Mehrere Personen tragen diesen Namen; die Nummer 4990 gehört ihnen allen.
+
+Nature : personne

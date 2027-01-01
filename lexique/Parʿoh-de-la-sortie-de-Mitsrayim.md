@@ -36,7 +36,7 @@ Pařʿoh cède par petits morceaux. Offrez des bêtes à votre **ʾĔlohīm**, m
 
 ## La nuit des premiers-nés
 
-Au milieu de la nuit, tous les premiers-nés de [[Mitsrayim|Mitsřayim]] meurent, « *depuis le premier-né de Pařʿoh, assis sur son trône, jusqu'au premier-né du captif* » (*Exode* 12:29). Pas une maison où il n'y ait un mort.
+Au milieu de la nuit, tous les premiers-nés de [[Mitsrayim|Mitsřayim]] meurent, « *depuis* [[Le-premier-ne-de-Parʿoh|le premier-né de Pařʿoh]], *assis sur son trône, jusqu'au premier-né du captif* » (*Exode* 12:29). Pas une maison où il n'y ait un mort.
 
 Pařʿoh se lève et fait appeler [[Mosheh|Moshèh]] et [[ʾAharon|ʾAhăřon]] dans le noir. Allez-vous-en, tous, avec les bêtes. ==Et l'homme qui ne connaissait pas **YHWH** ajoute : « *Bénissez-moi, moi aussi* »== (*Exode* 12:32).
 
@@ -44,7 +44,7 @@ Pařʿoh se lève et fait appeler [[Mosheh|Moshèh]] et [[ʾAharon|ʾAhăřon]] 
 
 Le peuple est en route, et Pařʿoh regrette : « *Qu'avons-nous fait ?* » (*Exode* 14:5). Ses esclaves sont partis. Il attelle son char, rassemble six cents chars d'élite, et rattrape le peuple campé au bord de la mer.
 
-La mer s'ouvre, [[Yisraʾel|Yisřāʾél]] passe à pied sec. Les chars s'y engagent derrière lui. Au matin, l'eau revient. De l'armée de Pařʿoh, « *il n'en resta pas un seul* » (*Exode* 14:28).
+La mer s'ouvre, [[Yisraʾel|YisřāʾÉl]] passe à pied sec. Les chars s'y engagent derrière lui. Au matin, l'eau revient. De l'armée de Pařʿoh, « *il n'en resta pas un seul* » (*Exode* 14:28).
 
 Et lui ? Le récit parle de ses chevaux, de ses chars, de ses cavaliers. Il ne dit pas clairement que le **mèlèkh** est mort avec eux. Un psaume chante que **YHWH** « *secoua Pařʿoh et son armée dans la mer* » (*Psaumes* 136:15).
 
@@ -63,11 +63,11 @@ Huit autres personnes le portent.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, au temps d'ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, au temps de Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, au temps de Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, au temps de Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, au temps de ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, celui de la coupe de vin]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, père de Bithyāh]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, père de BithYāh]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, qui jette les garçons au fleuve]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ au temps de Tsidqiyyāhū]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ au temps de TsidqiYYāhū]]
 
 ## D'où nous le savons
 
@@ -83,3 +83,5 @@ Huit autres personnes le portent.
 G5328 · Φαραώ
 
 Plusieurs personnes portent ce nom ; le numéro 6547 est le leur à toutes.
+
+Nature : personne

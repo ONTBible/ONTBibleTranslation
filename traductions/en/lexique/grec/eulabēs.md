@@ -10,7 +10,7 @@
 
 If you have a good hold on what you have taken, you do not drop it. The word (*eulabēs* / εὐλαβής) is made of *eu*, “well”, and *labein*, “to take”. It was used for the cautious man, who handles things with care, then for ==the man who takes care over what he owes to heaven==. “Devout” keeps only the end of the road.
 
-The New Testament uses it four times, all of them in *Luke* and in *Acts of the Apostles*. In [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] is “**tsaddīq** *and* eulabēs, *waiting for the consolation of* [[Yisraʾel|Yisřāʾél]]” (*Luke* 2:25). In [[Dammeseq|Dammèsèq]], [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] is “*a man* eulabēs *according to the* Tōřāh” (*Acts of the Apostles* 22:12).
+The New Testament uses it four times, all of them in *Luke* and in *Acts of the Apostles*. In [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] is “**tsaddīq** *and* eulabēs, *waiting for the consolation of* [[Yisraʾel|YisřāʾÉl]]” (*Luke* 2:25). In [[Dammeseq|Dammèsèq]], [[Ḥananyah-de-Dammaseq|ḤănanYāh]] is “*a man* eulabēs *according to the* Tōřāh” (*Acts of the Apostles* 22:12).
 
 Elsewhere, they are men without names. When [[Stefanos]] is dead, “eulabeis *men buried him and made a great lament over him*” (*Acts of the Apostles* 8:2).
 

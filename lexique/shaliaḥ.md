@@ -18,7 +18,7 @@ Les rabbins en ont fait une maxime : « *l'envoyé d'un homme est comme lui-mê
 
 ## Un mot plus jeune que le geste
 
-La Bible hébraïque n'emploie jamais ce nom. Elle a le verbe, 847 fois. Et une fois, elle passe tout près. Le **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] dit à la femme du roi : « *je suis envoyé vers toi, et c'est dur* » (1 Rois 14:6). *Shālūaḥ*, « envoyé » : presque le mot.
+La Bible hébraïque n'emploie jamais ce nom. Elle a le verbe, 847 fois. Et une fois, elle passe tout près. Le **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiYYāh]] dit à la femme du roi : « *je suis envoyé vers toi, et c'est dur* » (1 Rois 14:6). *Shālūaḥ*, « envoyé » : presque le mot.
 
 Pour nommer l'envoyé, elle dit d'ordinaire **malʾākh**. Ce mot-là vient d'une autre racine, qui voulait dire ==envoyer== elle aussi. L'hébreu ne l'a pas gardée comme verbe ; on la retrouve à Ougarit et en arabe. Deux mots, un même geste.
 
@@ -34,6 +34,10 @@ Le **shālīaḥ** fait le chemin inverse. Le mot ne dit rien du rang de l'homme
 
 Les **nəvīʾīm** parlent sans cesse en envoyés : « *ainsi parle* **YHWH** ». L'ONT ne sépare donc pas les deux. Tout **nāvīʾ** est envoyé, et celui qu'on envoie parle pour un autre. C'est aussi pourquoi elle nomme le livre des Actes *Gəvūřōth ha-Nəvīʾīm* : les **gəvūřōth** y sont celles de **YHWH**, accomplies ==à travers== ceux qu'il envoie.
 
+## Le pluriel
+
+Au pluriel : **shəlīḥīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe *shālaḥ* y est compté 847 fois, et le nom n'y paraît pas.
@@ -41,9 +45,6 @@ Les **nəvīʾīm** parlent sans cesse en envoyés : « *ainsi parle* **YHWH**�
 - ==Klein==, dictionnaire étymologique de l'hébreu, à l'entrée מַלְאָךְ, pour la racine « envoyer » en ougaritique, en arabe et en éthiopien.
 - [J. V. Bartlet, *Apostle*, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Apostle), 1911, volume 2, pages 196 et suivantes. Pour l'histoire du mot grec, et pour le doute sur l'usage juif au premier siècle.
 
-## Formes
-
-shəlīḥīm
 
 ## Source
 

@@ -19,7 +19,7 @@ Ce Ḥéfèř est le deuxième fils de [[ʾAshḥur|ʾAshḥūř]] et de [[Naʿa
 
 Ses parents : [[ʾAshḥur|ʾAshḥūř]] son père et [[Naʿarah|Naʿăřāh]] sa mère.
 
-Ses frères : [[ʾAḥuzzam|ʾĂḥuzzām]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] et [[Qots|Qōts]].
+Ses frères : [[ʾAḥuzzam|ʾĂḥuzzām]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] et [[ʾEtnan|ʾÈthnan]] ; peut-être aussi [[Qots|Qōts]].
 
 ## Le même nom
 
@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · חֵפֶר
 
 Plusieurs personnes portent ce nom ; le numéro 2660 est le leur à toutes.
+
+Nature : personne

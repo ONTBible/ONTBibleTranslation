@@ -26,7 +26,7 @@ Es aquí donde empieza la guerra de los reyes, al oriente del lago del [[Galil|G
 
 El lugar volverá. En *Deuteronomio* 1:4, una ciudad llamada [[ʿAshtarot|ʿAshtāřōth]] es aquella donde habita [[ʿOg|ʿŌg]], rey del [[Bashan|Bāshān]]. Y [[ʿOg|ʿŌg]] es, dice *Deuteronomio* 3:11, «*el único que quedaba del resto de los **řəfāʾīm***». ==El mismo pueblo, y casi el mismo nombre de lugar, de un libro a otro.==
 
-Aquí el texto escribe el nombre de la diosa sin una palabra de reproche: es una dirección, y la da. En otros lugares habla de otra manera. «*Quiten las [[ʿAshtarot|ʿAshtāřōth]] de en medio de ustedes*», dice [[Shemuʾel|Shəmūʾél]] al pueblo (*1 Samuel* 7:3).
+Aquí el texto escribe el nombre de la diosa sin una palabra de reproche: es una dirección, y la da. En otros lugares habla de otra manera. «*Quiten las [[ʿAshtarot|ʿAshtāřōth]] de en medio de ustedes*», dice [[Shemuʾel|ShəmūʾÉl]] al pueblo (*1 Samuel* 7:3).
 
 ## Ver también
 
@@ -45,3 +45,5 @@ Las etapas siguientes: [[Hām]], [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], [
 ## Source
 
 6255 · עַשְׁתְּרֹת קַרְנַיִם
+
+Nature : lieu

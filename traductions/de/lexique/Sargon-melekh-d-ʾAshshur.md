@@ -15,7 +15,7 @@
 
 Er regiert über [[ʾAssur|ʾAshshūř]], das Reich im Norden. Das Buch *Jesaja* nennt ihn nur einmal, um ein Datum zu geben: „*In dem Jahr, als der tařtān nach [[ʾAshdod|ʾAshdōd]] kam, als Sařgōn, **mèlèkh** von [[ʾAssur|ʾAshshūř]], ihn sandte*“ (*Jesaja* 20:1). Der *tařtān* ist der Befehlshaber seines Heeres. [[ʾAshdod|ʾAshdōd]], eine Stadt am Meer, wird angegriffen und eingenommen.
 
-Zu dieser Zeit geht [[Yeshaʿyahu|Yəshaʿyāhū]] nackt und barfuß, drei Jahre lang. So zeigt er, wie andere Völker ihrerseits weggeführt werden (*Jesaja* 20:2-4).
+Zu dieser Zeit geht [[Yeshaʿyahu|YəshaʿYāhū]] nackt und barfuß, drei Jahre lang. So zeigt er, wie andere Völker ihrerseits weggeführt werden (*Jesaja* 20:2-4).
 
 ## Was seine eigenen Texte sagen
 
@@ -33,3 +33,5 @@ Auch das Buch der *Könige* erzählt vom Ende von [[Shomron|Shoməřōn]], aber 
 ## Source
 
 5623 · סַרְגוֹן
+
+Nature : personne

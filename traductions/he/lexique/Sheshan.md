@@ -38,3 +38,5 @@
 ## Source
 
 8348 · שֵׁשָׁן
+
+Nature : personne

@@ -19,7 +19,7 @@ El nombre viene de *khairō*, «alegrarse», que servía también para saludar. 
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la usa poco: se han podido comparar 19 usos. Seis veces, el hebreo tiene (*simḥāh* / שִׂמְחָה | *khara* / χαρά), la alegría. Cuatro veces tiene *sāsōn*, el júbilo. Por lo demás, la *simḥāh* recibe mucho más a menudo otro nombre en griego.
 
-[[Yirmeyahu|Yiřməyāhū]] junta las dos palabras hebreas cuando le habla a **YHWH**: «*Tus* **dəvāřīm** *fueron hallados, y yo los comí; se volvieron para mí el* sāsōn *y la* simḥāh *de mi* **lév**» (*Jeremías* 15:16).
+[[Yirmeyahu|YiřməYāhū]] junta las dos palabras hebreas cuando le habla a **YHWH**: «*Tus* **dəvāřīm** *fueron hallados, y yo los comí; se volvieron para mí el* sāsōn *y la* simḥāh *de mi* **lév**» (*Jeremías* 15:16).
 
 ### Junto con la pena
 

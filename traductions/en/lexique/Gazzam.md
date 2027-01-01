@@ -24,3 +24,5 @@ The sons of Gazzām serve at the temple. They come back from [[Bavel|Bāvèl]] w
 ## Source
 
 1502 · גַּזָּם
+
+Nature : personne

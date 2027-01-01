@@ -29,3 +29,5 @@ Das Haus: [[Wofsi|Wofsī]], der Vater.
 ## Source
 
 5147 · נַחְבִּי
+
+Nature : personne

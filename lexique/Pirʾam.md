@@ -27,3 +27,5 @@ Après la défaite, on le tire de la grotte de [[Maqqedah|Maqqédāh]] avec les 
 ## Source
 
 6502 · פִּרְאָם
+
+Nature : personne

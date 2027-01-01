@@ -15,13 +15,13 @@
 
 Nəkhō deja su país con un ejército. Sube hacia el [[Prat|Pəřāth]], el gran río del septentrión, hasta la ciudad de [[Karkemish|Kařkəmīsh]] (*2 Crónicas* 35:20). *2 Reyes* 23:29 dice que va «*contra*» el rey de [[ʾAssur|ʾAshshūř]], o bien «*hacia*» él: la pequeña palabra hebrea *ʿal* permite las dos cosas. Los documentos de [[Bavel|Bāvèl]] muestran que [[Mitsrayim|Mitsřayim]] apoyaba entonces a [[ʾAssur|ʾAshshūř]].
 
-Para llegar allí, debe atravesar el país. [[Yoʾshiyyahu|Yoʾshiyyāhū]], el **mèlèkh** de [[Yehudah|Yəhūdāh]], sale a cerrarle el paso.
+Para llegar allí, debe atravesar el país. [[Yoʾshiyyahu|YoʾshiYYāhū]], el **mèlèkh** de [[Yehudah|Yəhūdāh]], sale a cerrarle el paso.
 
 ## Un mensaje antes de la batalla
 
-Nəkhō no quiere ese combate. Envía mensajeros: «*¿Qué hay entre tú y yo, **mèlèkh** de [[Yehudah|Yəhūdāh]]? No es contra ti contra quien vengo hoy*» (*2 Crónicas* 35:21). Añade que **ʾĔlohīm** le ha dicho que se apresure, y que [[Yoʾshiyyahu|Yoʾshiyyāhū]] no debe oponerse a ello.
+Nəkhō no quiere ese combate. Envía mensajeros: «*¿Qué hay entre tú y yo, **mèlèkh** de [[Yehudah|Yəhūdāh]]? No es contra ti contra quien vengo hoy*» (*2 Crónicas* 35:21). Añade que **ʾĔlohīm** le ha dicho que se apresure, y que [[Yoʾshiyyahu|YoʾshiYYāhū]] no debe oponerse a ello.
 
-==El libro le da la razón==: esas palabras venían «*de la boca de **ʾĔlohīm***» (*2 Crónicas* 35:22). Un rey extranjero dice, pues, la verdad, y el rey de [[Yehudah|Yəhūdāh]] no lo escucha. [[Yoʾshiyyahu|Yoʾshiyyāhū]] se disfraza y viene a combatir en la llanura de [[Megiddo|Məgiddō]]. Unos arqueros lo alcanzan. *2 Reyes* 23:29 es más breve: Nəkhō «*lo hizo morir en [[Megiddo|Məgiddō]] en cuanto lo vio*».
+==El libro le da la razón==: esas palabras venían «*de la boca de **ʾĔlohīm***» (*2 Crónicas* 35:22). Un rey extranjero dice, pues, la verdad, y el rey de [[Yehudah|Yəhūdāh]] no lo escucha. [[Yoʾshiyyahu|YoʾshiYYāhū]] se disfraza y viene a combatir en la llanura de [[Megiddo|Məgiddō]]. Unos arqueros lo alcanzan. *2 Reyes* 23:29 es más breve: Nəkhō «*lo hizo morir en [[Megiddo|Məgiddō]] en cuanto lo vio*».
 
 ## Él elige al rey de Yəhūdāh
 
@@ -33,7 +33,7 @@ En su lugar instala a otro hijo, ʾÈlyāqīm, y le cambia el nombre: se llamar�
 
 El dominio de Nəkhō dura poco. El cuarto año de [[Yehoyaqim|Yəhōyāqīm]], [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** de [[Bavel|Bāvèl]], vence a su ejército a la orilla del [[Prat|Pəřāth]], en [[Karkemish|Kařkəmīsh]] (*Jeremías* 46:2).
 
-El **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] hace con ello un canto de burla. En él se grita: «*Pařʿoh, **mèlèkh** de [[Mitsrayim|Mitsřayim]]: ¡ruido! Ha dejado pasar el momento*» (*Jeremías* 46:17). Esta parte del canto no dice el nombre del rey. Se refiere quizá a Nəkhō, quizá a uno de los que lo siguieron.
+El **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] hace con ello un canto de burla. En él se grita: «*Pařʿoh, **mèlèkh** de [[Mitsrayim|Mitsřayim]]: ¡ruido! Ha dejado pasar el momento*» (*Jeremías* 46:17). Esta parte del canto no dice el nombre del rey. Se refiere quizá a Nəkhō, quizá a uno de los que lo siguieron.
 
 *2 Reyes* 24:7 da el final de la historia. El rey de [[Mitsrayim|Mitsřayim]] ya no sale de su país, porque [[Bavel|Bāvèl]] le ha quitado todo lo que tenía hasta el [[Prat|Pəřāth]].
 
@@ -48,3 +48,5 @@ El **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] hace con ello un canto de burla. En 
 ## Source
 
 5224 · נְכוֹ
+
+Nature : personne

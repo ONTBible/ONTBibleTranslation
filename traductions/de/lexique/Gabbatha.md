@@ -42,3 +42,5 @@ G1042 · Γαββαθα
 Langue : araméen
 
 Die aramäische Form ist ohne ihre Vokale angegeben.
+
+Nature : lieu

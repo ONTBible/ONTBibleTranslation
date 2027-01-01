@@ -25,3 +25,5 @@ Todo le sale bien a ese joven esclavo, y su amo lo ve. Le confía su casa entera
 ## Source
 
 6318 · פּוֹטִיפַר
+
+Nature : personne

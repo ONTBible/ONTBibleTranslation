@@ -26,3 +26,5 @@ These people are perhaps her servants, or her family. Khloē was known well enou
 G5514 · Χλόη
 
 This name comes to us only from the Greek of the New Testament: Χλόη.
+
+Nature : personne

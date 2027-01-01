@@ -16,7 +16,7 @@
 
 [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et ʾĂḥīmèlèkh sont les **kohănīm** de [[Dawid|Dāwid]], ceux qui servent au sanctuaire (*2 Samuel* 8:17). Tous deux descendent d'[[ʾAharon|ʾAhăřon]], mais par deux fils différents : [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] par [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], ʾĂḥīmèlèkh par [[ʾItamar|ʾĪthāmāř]] (*1 Chroniques* 24:3).
 
-Ensemble, ils aident [[Dawid|Dāwid]] à répartir le service entre les familles. Le sort décide, pour les uns comme pour les autres. Un secrétaire, [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]], écrit les noms devant eux (*1 Chroniques* 24:6).
+Ensemble, ils aident [[Dawid|Dāwid]] à répartir le service entre les familles. Le sort décide, pour les uns comme pour les autres. Un secrétaire, [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh]], écrit les noms devant eux (*1 Chroniques* 24:6).
 
 ## Le père et le fils
 
@@ -48,3 +48,5 @@ Deux autres personnes le portent.
 — · אֲחִימֶלֶךְ
 
 Plusieurs personnes portent ce nom ; le numéro 288 est le leur à toutes.
+
+Nature : personne

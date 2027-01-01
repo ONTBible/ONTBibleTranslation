@@ -39,3 +39,5 @@ Die große Stadt des Landes: [[Rome|Rōmē]]. Die von dort kommen: [[Akulas]] un
 ## Source
 
 G2482 · Ἰταλία
+
+Nature : lieu

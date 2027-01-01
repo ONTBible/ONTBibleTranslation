@@ -18,11 +18,11 @@ Un manto griego, una pieza de tela con la que uno se envuelve el cuerpo. Su bord
 
 La Septuaginta, la antigua traducción griega, puso *kraspedon* sobre dos palabras hebreas. La primera es la *tsītsith*, el fleco. **YHWH** le dice a [[Mosheh|Moshèh]]: «*wə-ʿāsū lāhèm tsītsith ʿal kanfé vigdéhèm*», «*que se hagan una* tsītsith *en las esquinas de su ropa*» (*Números* 15:38), con un hilo de *təkhélèth*, el azul violeta, para que al verla se acuerden de todas las *mitswoth* de **YHWH** (15:39).
 
-La segunda es la (*kānāf* / כָּנָף), la esquina de la ropa, que es también ==el ala== del pájaro. En [[Zekharyah-le-naviʾ|Zəkhařyāh]], diez hombres de todas las lenguas de los **gōyim** agarrarán «*bi-khnaf ʾīsh Yəhūdī*», la *kānāf* de un hombre de [[Yehudah|Yəhūdāh]], diciendo: «*iremos con ustedes, porque hemos oído que* **ʾĔlohīm** *está con ustedes*» (*Zacarías* 8:23).
+La segunda es la (*kānāf* / כָּנָף), la esquina de la ropa, que es también ==el ala== del pájaro. En [[Zekharyah-le-naviʾ|ZəkhařYāh]], diez hombres de todas las lenguas de los **gōyim** agarrarán «*bi-khnaf ʾīsh Yəhūdī*», la *kānāf* de un hombre de [[Yehudah|Yəhūdāh]], diciendo: «*iremos con ustedes, porque hemos oído que* **ʾĔlohīm** *está con ustedes*» (*Zacarías* 8:23).
 
 ### Agarrar el borde
 
-El gesto es antiguo. [[Shemuʾel|Shəmūʾél]] se da la vuelta para irse, [[Shaʾul-fils-de-Qish|Shāʾūl]] agarra «*bi-khnaf məʿīlō*», la *kānāf* de su manto, y se desgarra (*1 Samuel* 15:27). [[Dawid|Dāwid]], en la cueva, corta en secreto la *kānāf* del manto de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 24:5 (24:4)). El borde desgarrado dice más que un simple roto: [[Shemuʾel|Shəmūʾél]] lee en él la realeza que se le arranca a [[Shaʾul-fils-de-Qish|Shāʾūl]] «*ha-yōm*», ese mismo día (*1 Samuel* 15:28).
+El gesto es antiguo. [[Shemuʾel|ShəmūʾÉl]] se da la vuelta para irse, [[Shaʾul-fils-de-Qish|Shāʾūl]] agarra «*bi-khnaf məʿīlō*», la *kānāf* de su manto, y se desgarra (*1 Samuel* 15:27). [[Dawid|Dāwid]], en la cueva, corta en secreto la *kānāf* del manto de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 24:5 (24:4)). El borde desgarrado dice más que un simple roto: [[Shemuʾel|ShəmūʾÉl]] lee en él la realeza que se le arranca a [[Shaʾul-fils-de-Qish|Shāʾūl]] «*ha-yōm*», ese mismo día (*1 Samuel* 15:28).
 
 ==El borde de la ropa está unido a quien la lleva==, y los pueblos vecinos también lo sabían. En Mesopotamia, el acadio *sissiktu* nombra ese fleco. En un contrato de matrimonio, se anuda; en un divorcio, se corta. En Mari, le mandan al rey el fleco y un mechón de pelo de una mujer que ha hablado en nombre de un dios, para que se consulten los presagios sobre ella.
 

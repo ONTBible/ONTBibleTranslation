@@ -1,4 +1,4 @@
-# Pəthaḥyāh（珀撒合雅¯°），呼吁众人称颂的 Léwī（莱威¯）
+# PəthaḥYāh（珀撒合雅¯°），呼吁众人称颂的 Léwī（莱威¯）
 
 ## 读音
 
@@ -11,21 +11,21 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Pəthaḥyāh* / פְּתַחְיָה）（珀撒合雅¯°）的意思是“Yāh 打开了”，来自 *pāthaḥ*，打开。Yāh 是 **YHWH** 的简短形式。
+（*PəthaḥYāh* / פְּתַחְיָה）（珀撒合雅¯°）的意思是“Yāh 打开了”，来自 *pāthaḥ*，打开。Yāh 是 **YHWH** 的简短形式。
 
 ## 八个人里的最后一个
 
-百姓正在禁食，刚刚承认了自己的过错。八个 [[Lewi|Ləwiyyim]]（乐威伊易姆）请他们站起来，称颂上帝的 **shém**（谢姆），就是他那满有 **kāvōd**（卡¯沃¯德）的名字。Pəthaḥyāh（珀撒合雅¯°）是第八个（*尼希米记* 9:5）。
+百姓正在禁食，刚刚承认了自己的过错。八个 [[Lewi|Ləwiyyim]]（乐威伊易姆）请他们站起来，称颂上帝的 **shém**（谢姆），就是他那满有 **kāvōd**（卡¯沃¯德）的名字。PəthaḥYāh（珀撒合雅¯°）是第八个（*尼希米记* 9:5）。
 
-不久以前，在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）的时代，有一个名叫 [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]]（珀撒合雅¯°）的 [[Lewi|Léwī]]（莱威¯）族的人娶了外族女人（*以斯拉记* 10:23）。禁食那天，在场的人恰好已经和外族人分开了（*尼希米记* 9:2）。也许是同一个人。文本没有说。
+不久以前，在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）的时代，有一个名叫 [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh]]（珀撒合雅¯°）的 [[Lewi|Léwī]]（莱威¯）族的人娶了外族女人（*以斯拉记* 10:23）。禁食那天，在场的人恰好已经和外族人分开了（*尼希米记* 9:2）。也许是同一个人。文本没有说。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh（珀撒合雅¯°），娶了外族女人的 Léwī（莱威¯）]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh（珀撒合雅¯°），Məshézavʾél（默谢扎弗埃勒）的儿子]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh（珀撒合雅¯°），第十九班的 kohén（科亥恩）]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh（珀撒合雅¯°），娶了外族女人的 Léwī（莱威¯）]]
+- [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh（珀撒合雅¯°），MəshézavʾÉl（默谢扎弗埃勒）的儿子]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh（珀撒合雅¯°），第十九班的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 
@@ -39,3 +39,5 @@
 — · פְּתַחְיָה
 
 叫这个名字的不止一个人；编号 6611 是他们共用的。
+
+Nature : personne

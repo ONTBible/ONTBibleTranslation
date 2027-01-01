@@ -25,3 +25,5 @@ A [[Qelitaʾ|Qəlītāʾ]] later explains [[Mosheh|Moshèh]]'s instructions to t
 ## Source
 
 7041 · קֵלָיָה
+
+Nature : personne

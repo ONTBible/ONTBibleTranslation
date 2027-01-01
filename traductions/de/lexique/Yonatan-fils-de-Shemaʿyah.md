@@ -1,4 +1,4 @@
-# Yōnāthān, Sohn von Shəmaʿyāh
+# Yōnāthān, Sohn von ShəmaʿYāh
 
 ## Aussprache
 
@@ -13,15 +13,15 @@
 
 ## Der Vater des Trompeters
 
-An dem Tag, an dem man die Mauer von [[Yerushalayim|Yəřūshālayim]] feiert, bläst [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], Sohn von Yōnāthān, eine Trompete. Um ihn vorzustellen, geht der Text sechs Vorfahren zurück, bis zu [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], dem großen Sänger aus der Zeit von [[Dawid|Dāwid]] (*Nehemia* 12:35). Yōnāthān ist der erste.
+An dem Tag, an dem man die Mauer von [[Yerushalayim|Yəřūshālayim]] feiert, bläst [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], Sohn von Yōnāthān, eine Trompete. Um ihn vorzustellen, geht der Text sechs Vorfahren zurück, bis zu [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], dem großen Sänger aus der Zeit von [[Dawid|Dāwid]] (*Nehemia* 12:35). Yōnāthān ist der erste.
 
 Der nächste Vers nennt acht Musiker, „*seine Brüder*“ (*Nehemia* 12:36). Nimmt man das Wort im strengen Sinn, sind auch sie Söhne von Yōnāthān. Aber „Brüder“ kann hier auch Gefährten im Dienst bedeuten.
 
 ## Siehe auch
 
-Das Haus: [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]], der Vater.
+Das Haus: [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh]], der Vater.
 
-Die Kinder: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] und [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+Die Kinder: [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] und [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
 
 ## Derselbe Name
 
@@ -30,7 +30,7 @@ Sechs weitere Personen tragen ihn.
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān aus der Familie von Mallūkh]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān, Sohn von Qāřéaḥ]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān, Sohn von Yādāʿ]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, Sohn von ʿĂsāhʾél]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, Sohn von ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, der Hăřāřī]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān, Vater von ʿÈvèd]]
 
@@ -45,3 +45,5 @@ Sechs weitere Personen tragen ihn.
 — · יוֹנָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3129 gehört ihnen allen.
+
+Nature : personne

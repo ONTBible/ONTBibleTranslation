@@ -38,3 +38,5 @@ Tsalmunnāʿ（ツァㇽ゚ムンナーʿァ）と[[Zevaḥ|Zèvaḥ]]（ゼヴ�
 ## Source
 
 6759 · צַלְמֻנָּע
+
+Nature : personne

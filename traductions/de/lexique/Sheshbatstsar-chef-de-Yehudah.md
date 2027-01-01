@@ -35,3 +35,5 @@ Auch ein anderer Mann ist Statthalter, und auch von ihm sagt man, dass seine Hä
 ## Source
 
 8339 · שֵׁשְׁבַּצַּר
+
+Nature : personne

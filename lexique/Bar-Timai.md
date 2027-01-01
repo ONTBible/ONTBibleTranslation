@@ -12,7 +12,7 @@ Ce n'est pas un prénom : c'est ==une filiation==. *Bař*, en araméen, veut dir
 
 *Marc* le dit lui-même, en doublant le nom : « *le fils de [[Timaios]], Bartimaios* » (*Marc* 10:46). Il traduit l'araméen pour ses lecteurs grecs, et ce faisant il donne au père la forme d'un nom grec, [[Timaios|Timaios]]. Le sens de ce nom est discuté, et l'ONT n'en choisit aucun.
 
-Ce même *bař* se lit dans les chapitres araméens d'*Esdras* et de *Daniel*. Au retour d'exil, ceux qui rebâtissent la maison d'**ʾĔlohīm** sont nommés ainsi : « [[Zerubbavel|Zəřubbāvèl]], *fils de [[Sheʾaltiʾel|Shəʾaltīʾél]], et* [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], *fils de [[Yehotsadaq|Yōtsādāq]]* » — *bař [[Sheʾaltiʾel|Shəʾaltīʾél]]*, *bař [[Yehotsadaq|Yōtsādāq]]* (*Esdras* 5:2). ==On nomme un homme par son père, dans la langue qu'on parle à la maison.==
+Ce même *bař* se lit dans les chapitres araméens d'*Esdras* et de *Daniel*. Au retour d'exil, ceux qui rebâtissent la maison d'**ʾĔlohīm** sont nommés ainsi : « [[Zerubbavel|Zəřubbāvèl]], *fils de [[Sheʾaltiʾel|ShəʾaltīʾÉl]], et* [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], *fils de [[Yehotsadaq|Yōtsādāq]]* » — *bař [[Sheʾaltiʾel|ShəʾaltīʾÉl]]*, *bař [[Yehotsadaq|Yōtsādāq]]* (*Esdras* 5:2). ==On nomme un homme par son père, dans la langue qu'on parle à la maison.==
 
 On ne connaît donc de lui que ceci : de qui il est le fils. Son prénom, s'il en avait un autre, n'a pas été gardé.
 
@@ -46,3 +46,5 @@ Langue : araméen
 Le nom ne nous vient que du grec de *Marc*, Βαρτιμαῖος, que *Marc* déplie lui-même en « fils de Timaios ». ==Aucun numéro hébreu ne peut lui être attribué==, et aucune forme araméenne pointée ne peut être donnée sans l'inventer.
 
 Le premier élément, *bař*, est dans la Bible hébraïque : 1247, dans les chapitres araméens d'*Esdras* et de *Daniel*.
+
+Nature : personne

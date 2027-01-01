@@ -31,7 +31,7 @@ Il arrive que *nun* oppose ==ce qui est à ce qui aurait pu être==. [[Yeshuaʿ-
 
 ### Un jour présent
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite une parole de [[Yeshaʿyahu|Yəshaʿyāhū]] sur un temps favorable et un jour de délivrance, puis l'applique à ceux qui le lisent : « *Voici* nun *le temps bien accueilli, voici* nun *le jour de la délivrance* » (*2 Corinthiens* 6:2).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite une parole de [[Yeshaʿyahu|YəshaʿYāhū]] sur un temps favorable et un jour de délivrance, puis l'applique à ceux qui le lisent : « *Voici* nun *le temps bien accueilli, voici* nun *le jour de la délivrance* » (*2 Corinthiens* 6:2).
 
 ## D'où nous le savons
 

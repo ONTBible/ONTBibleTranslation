@@ -29,7 +29,7 @@ A psalm speaks of a stone that the builders pushed aside and that became the hea
 
 The first letter of [[Kefaʾ|Kéfāʾ]] goes further. It calls the Anointed One “*a living* lithon” (*1 Peter* 2:4), then it says to those it is written to: “*you yourselves, like living* lithoi, *are being built into a house of* **řūaḥ**” (*1 Peter* 2:5). ==A stone is not alive, and still the letter puts the two words together.==
 
-In the same letter, this stone also makes people stumble (*1 Peter* 2:8). [[Shaʾul-de-Tarsos|Shāʾūl]] says it of [[Yisraʾel|Yisřāʾél]]: “*they struck against the* lithō *of stumbling*” (*Romans* 9:32).
+In the same letter, this stone also makes people stumble (*1 Peter* 2:8). [[Shaʾul-de-Tarsos|Shāʾūl]] says it of [[Yisraʾel|YisřāʾÉl]]: “*they struck against the* lithō *of stumbling*” (*Romans* 9:32).
 
 ### Engraved, precious
 

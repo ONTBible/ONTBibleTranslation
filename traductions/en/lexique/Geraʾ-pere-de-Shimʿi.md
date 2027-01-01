@@ -20,7 +20,7 @@ The family is from [[Baḥurim|Baḥūřīm]], near [[Yerushalayim|Yəřūshāla
 
 ## A family name?
 
-Géřāʾ is a common name in the tribe of [[Binyamin|Binyāmin]]. The ancestor of the tribe already has [[Geraʾ-fils-de-Binyamin|a son with this name]] (*Genesis* 46:21). Long before [[Dawid|Dāwid]], [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], who freed [[Yisraʾel|Yisřāʾél]] from [[Moʾav|Mōʾāv]], is also “*son of Géřāʾ*” (*Judges* 3:15).
+Géřāʾ is a common name in the tribe of [[Binyamin|Binyāmin]]. The ancestor of the tribe already has [[Geraʾ-fils-de-Binyamin|a son with this name]] (*Genesis* 46:21). Long before [[Dawid|Dāwid]], [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], who freed [[Yisraʾel|YisřāʾÉl]] from [[Moʾav|Mōʾāv]], is also “*son of Géřāʾ*” (*Judges* 3:15).
 
 In Hebrew, “son of” can mean “descendant of”. So Géřāʾ is perhaps [[Shimʿi-fils-de-Geraʾ|Shimʿī]]'s father, perhaps only the ancestor of his clan. The text does not say.
 
@@ -48,3 +48,5 @@ Three other people bear it.
 — · גֵּרָא
 
 Several people bear this name; the number 1617 belongs to all of them.
+
+Nature : personne

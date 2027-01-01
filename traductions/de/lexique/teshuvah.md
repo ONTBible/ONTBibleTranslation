@@ -16,7 +16,7 @@ Du bist auf einem Wanderweg und merkst: Hier stimmt etwas nicht, der Weg führt 
 
 In der hebräischen Bibel klingt das Nomen noch ganz nüchtern. Es hat nur acht Stellen.
 
-- [[Shemuʾel|Shəmūʾél]] macht seine Runde als Richter, dann kommt „*seine Rückkehr nach [[Ramah|Řāmāh]], denn dort war sein Haus*“ (*1. Samuel* 7:17).
+- [[Shemuʾel|ShəmūʾÉl]] macht seine Runde als Richter, dann kommt „*seine Rückkehr nach [[Ramah|Řāmāh]], denn dort war sein Haus*“ (*1. Samuel* 7:17).
 - Fünfmal ist es „*die Wiederkehr des Jahres*“, die Jahreszeit, in der die Könige wieder in den Krieg ziehen (*2. Samuel* 11:1; *1. Könige* 20:22).
 - Zweimal, in *Ijob*, ist es ==eine Antwort==: das Wort, das zurückkommt (*Ijob* 21:34 und 34:36).
 
@@ -24,7 +24,7 @@ In der hebräischen Bibel klingt das Nomen noch ganz nüchtern. Es hat nur acht 
 
 Von der Umkehr zu **YHWH** sprechen diese Bücher durchaus. Aber dann nehmen sie ==das Verb==, und oft als Aufforderung.
 
-- „*Kehr um, [[Yisraʾel|Yisřāʾél]], bis zu **YHWH**, deinem **ʾĔlohīm***“ (*Hosea* 14:2 (14:1)).
+- „*Kehr um, [[Yisraʾel|YisřāʾÉl]], bis zu **YHWH**, deinem **ʾĔlohīm***“ (*Hosea* 14:2 (14:1)).
 - „*Kehrt um zu mir, und ich werde umkehren zu euch*“ (*Sacharja* 1:3; *Maleachi* 3:7).
 
 Lies den zweiten Satz noch einmal. ==Dasselbe Verb geht in beide Richtungen.== Der eine kehrt um, und der andere auch. Hier rechtfertigt sich kein Angeklagter. Hier gehen zwei aufeinander zu.

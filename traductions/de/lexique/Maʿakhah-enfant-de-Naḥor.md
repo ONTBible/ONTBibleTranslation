@@ -22,7 +22,7 @@ Auch ein Volk trägt diesen Namen, die [[Maʿakhah-royaume-arameen|Maʿăkhāth�
 
 Die Eltern: [[Naḥor-fils-de-Teraḥ|Nāḥōř]], der Vater, und [[Reʾumah|Řəʾūmāh]], die Mutter.
 
-Die Brüder: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]] und [[Taḥash-fils-de-Naḥor|Taḥash]].
+Die Brüder: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|BəthūʾÉl]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]] und [[Taḥash-fils-de-Naḥor|Taḥash]].
 
 ## Derselbe Name
 
@@ -32,7 +32,7 @@ Sieben weitere Personen tragen ihn.
 - [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh, Nebenfrau von Kālév]]
 - [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh, Frau des Vaters von Givʿōn]]
 - [[Maʿakhah-fille-de-Talmay|Maʿăkhāh, Tochter von Talmay]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, Mutter von ʾĂviyyāh]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, Mutter von ʾĂviYYāh]]
 - [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh, Elternteil von Ḥānān]]
 - [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh, ʾishshāh von Mākhīř]]
 
@@ -48,3 +48,5 @@ Sieben weitere Personen tragen ihn.
 — · מַעֲכָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4601 gehört ihnen allen.
+
+Nature : personne

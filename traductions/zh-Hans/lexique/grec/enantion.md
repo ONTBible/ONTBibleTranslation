@@ -12,7 +12,7 @@
 
 七十士译本，就是希伯来圣经的希腊文译本，用它来译脸，（*pānīm* / פָּנִים | *enantion* / ἐναντίον）（帕¯尼¯姆）：比较了 249 处用例，有 123 处。还有将近四分之一，译的是眼睛，*ʿayin*。==在一个人面前，就是被他看见。==
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（泽桦尔雅¯°）和 [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂）“*两个人在* **ʾĔlohīm**（艾˘罗熙¯姆） enantion（皑˘纳恩提欧恩）*都是* **tsaddīqīm**（察德迪¯季¯姆）”（*路加福音* 1:6）。[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）“*在* [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]（帕尔俄°） enantion（皑˘纳恩提欧恩）”得了恩惠和 **ḥokhmāh**（豁赫玛¯°；*使徒行传* 7:10）。
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]（泽桦尔雅¯°）和 [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂）“*两个人在* **ʾĔlohīm**（艾˘罗熙¯姆） enantion（皑˘纳恩提欧恩）*都是* **tsaddīqīm**（察德迪¯季¯姆）”（*路加福音* 1:6）。[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）“*在* [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]（帕尔俄°） enantion（皑˘纳恩提欧恩）”得了恩惠和 **ḥokhmāh**（豁赫玛¯°；*使徒行传* 7:10）。
 
 面前的那个人，也可能正抓着你不放：“*像羊羔在剪它毛的人* enantion（皑˘纳恩提欧恩）*不出声*”（*使徒行传* 8:32，引自 *以赛亚书* 53:7）。那里的希伯来文说的是一只母羊，在剪毛人的“脸前”。
 

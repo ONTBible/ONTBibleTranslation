@@ -1,4 +1,4 @@
-# Yōsifyāh
+# YōsifYāh
 
 ## Pronunciación
 
@@ -9,11 +9,11 @@
 
 ## El **Shém**
 
-(*Yōsifyāh* / יוֹסִפְיָה) significa «Yāh añade». Yāh es una forma corta de **YHWH**. Es el mismo verbo que en [[Yosef-fils-de-Yaʿaqov|Yōséf]], el hijo de [[Raḥel|Řāḥél]]: «*Que **YHWH** me añada otro hijo*», dice su madre al ponerle el nombre (*Génesis* 30:24).
+(*YōsifYāh* / יוֹסִפְיָה) significa «Yāh añade». Yāh es una forma corta de **YHWH**. Es el mismo verbo que en [[Yosef-fils-de-Yaʿaqov|Yōséf]], el hijo de [[Raḥel|Řāḥél]]: «*Que **YHWH** me añada otro hijo*», dice su madre al ponerle el nombre (*Génesis* 30:24).
 
 ## Un nombre único
 
-Ningún otro hombre de la Biblia se llama Yōsifyāh. Se lo cita como padre, en la familia de [[Shelomit-fils-de-Yosifyah|Shəlōmīth]]. Ciento sesenta hombres de esta familia vuelven de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:10).
+Ningún otro hombre de la Biblia se llama YōsifYāh. Se lo cita como padre, en la familia de [[Shelomit-fils-de-Yosifyah|Shəlōmīth]]. Ciento sesenta hombres de esta familia vuelven de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:10).
 
 ¿Es el padre de [[Shelomit-fils-de-Yosifyah|Shəlōmīth]], o el del jefe del grupo, cuyo nombre faltaría? La frase deja las dos cosas posibles.
 
@@ -29,3 +29,5 @@ Su hija: [[Shelomit-fils-de-Yosifyah|Shəlōmīth]].
 ## Source
 
 3131 · יוֹסִפְיָה
+
+Nature : personne

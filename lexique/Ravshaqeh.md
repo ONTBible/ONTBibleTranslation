@@ -18,7 +18,7 @@
 
 [[Sanḥeriv|Sanḥéřīv]], **mèlèkh** d'[[ʾAssur|ʾAshshūř]], veut que [[Yerushalayim|Yəřūshālayim]] se rende. Il envoie une armée et trois hommes. Řavshāqéh est celui qui parle.
 
-Trois responsables sortent de la ville pour l'écouter : [[ʾElyaqim|ʾÈlyāqīm]], [[Shevnaʾ|Shèvnāʾ]] et [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]]. Il leur demande : « *Qu'est-ce que cette confiance que tu as ?* » (*2 Rois* 18:19). La question est pour leur **mèlèkh**, [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Trois responsables sortent de la ville pour l'écouter : [[ʾElyaqim|ʾÈlyāqīm]], [[Shevnaʾ|Shèvnāʾ]] et [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]]. Il leur demande : « *Qu'est-ce que cette confiance que tu as ?* » (*2 Rois* 18:19). La question est pour leur **mèlèkh**, [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 Il démonte chaque appui. [[Mitsrayim|Mitsřayim]] ? « *Un roseau cassé* » qui perce la main de qui s'y appuie. L'armée ? Il offre deux mille chevaux, si la ville trouve assez de cavaliers pour les monter. **YHWH** ? C'est lui, dit-il, qui m'a envoyé détruire ce pays (*2 Rois* 18:25).
 
@@ -32,9 +32,9 @@ Il leur fait aussi une offre. Qu'ils sortent, et chacun mangera de sa vigne et d
 
 ## Personne ne lui répond
 
-Le peuple se tait. [[Ḥizqiyyahu|Ḥizqiyyāhū]] l'a ordonné : « *Vous ne lui répondrez pas* » (*2 Rois* 18:36). Les trois envoyés rentrent, les vêtements déchirés, et rapportent ses paroles au **mèlèkh**.
+Le peuple se tait. [[Ḥizqiyyahu|ḤizqiYYāhū]] l'a ordonné : « *Vous ne lui répondrez pas* » (*2 Rois* 18:36). Les trois envoyés rentrent, les vêtements déchirés, et rapportent ses paroles au **mèlèkh**.
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]] fait prévenir [[Yeshaʿyahu|Yəshaʿyāhū]]. Peut-être, dit-il, **YHWH** entendra-t-il « *toutes les paroles de Řavshāqéh* », envoyé pour insulter l'**ʾĔlohīm** vivant (*2 Rois* 19:4). Le **nāvīʾ** répond de ne pas avoir peur.
+[[Ḥizqiyyahu|ḤizqiYYāhū]] fait prévenir [[Yeshaʿyahu|YəshaʿYāhū]]. Peut-être, dit-il, **YHWH** entendra-t-il « *toutes les paroles de Řavshāqéh* », envoyé pour insulter l'**ʾĔlohīm** vivant (*2 Rois* 19:4). Le **nāvīʾ** répond de ne pas avoir peur.
 
 Řavshāqéh repart. Son maître a déjà quitté [[Lakhish|Lākhīsh]]. Il le retrouve en train d'attaquer une autre ville, [[Livnah|Livnāh]] (*2 Rois* 19:8). Ensuite, le texte ne parle plus de lui.
 
@@ -47,3 +47,5 @@ Le peuple se tait. [[Ḥizqiyyahu|Ḥizqiyyāhū]] l'a ordonné : « *Vous ne l
 ## Source
 
 7262 · רַבְשָׁקֵה
+
+Nature : personne

@@ -17,7 +17,7 @@ Auf einer Hochzeit kostet der Leiter des Festmahls das Wasser, das Wein geworden
 
 Im Griechischen kann das Wort auch den Schwiegersohn meinen. Das hebräische *ḥāthān* hat dieselben zwei Seiten, und die Septuaginta, die griechische Übersetzung der hebräischen Bibel, zeigt es: (*ḥāthān* / חָתָן | *numfios* / νυμφίος), an allen zehn verglichenen Stellen.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] macht daraus ein Bild. Wie sich der *ḥāthān* über die Braut freut, so wird sich **ʾĔlohīm** über [[Yerushalayim|Yəřūshālayim]] freuen (*Jesaja* 62:5).
+[[Yeshaʿyahu|YəshaʿYāhū]] macht daraus ein Bild. Wie sich der *ḥāthān* über die Braut freut, so wird sich **ʾĔlohīm** über [[Yerushalayim|Yəřūshālayim]] freuen (*Jesaja* 62:5).
 
 ### Der, auf den man wartet
 

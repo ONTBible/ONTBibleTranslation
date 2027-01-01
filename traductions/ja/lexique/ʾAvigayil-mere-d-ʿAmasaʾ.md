@@ -19,7 +19,7 @@
 
 ## 向かい合う二人の従兄弟
 
-息子[[ʿAmasaʾ|ʿĂmāsāʾ]]（ʿア˘マーサーʾ）の父は[[Yeter-pere-d-ʿAmasaʾ|Yèthèř]]（イェセ゚ㇽ）です。一つの書は彼を[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の子孫と言い、もう一つの書は[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の人と呼んでいます。
+息子[[ʿAmasaʾ|ʿĂmāsāʾ]]（ʿア˘マーサーʾ）の父は[[Yeter-pere-d-ʿAmasaʾ|Yèthèř]]（イェセ゚ㇽ）です。一つの書は彼を[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）の子孫と言い、もう一つの書は[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の人と呼んでいます。
 
 [[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）が父[[Dawid|Dāwid]]（ダーウィㇳ゙）に背いた時、自分の軍の頭に[[ʿAmasaʾ|ʿĂmāsāʾ]]（ʿア˘マーサーʾ）を立てます。向かい側では、[[Dawid|Dāwid]]（ダーウィㇳ゙）の軍が、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）の息子[[Yoʾav|Yōʾāv]]（ヨーアーヴ）に従っています。==つまり、二人の姉妹の息子たちが、二つの陣営を率いているのです。==後に[[Yoʾav|Yōʾāv]]（ヨーアーヴ）は、口づけをするかのように[[ʿAmasaʾ|ʿĂmāsāʾ]]（ʿア˘マーサーʾ）のひげをつかみ、彼を殺します（*サムエル記下* 20:9-10）。
 
@@ -27,7 +27,7 @@
 
 両親：父[[Yishai|Yishay]]（イィシャィ）、母[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（ナーʿハーㇱ）。
 
-兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（シㇺʿアー）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Radday|Řadday]]（ラッダィ）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（オツェㇺ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）。
+兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（シㇺʿアー）、[[Netanʾel-fils-de-Yishay|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）、[[Radday|Řadday]]（ラッダィ）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（オツェㇺ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）。
 
 この人の**ʾīsh**（イーㇱ）：[[Yeter-pere-d-ʿAmasaʾ|Yèthèř]]（イェセ゚ㇽ）。
 
@@ -50,3 +50,5 @@
 — · אֲבִיגַיִל
 
 この名を持つ人は何人もいます。26番は、その全員に共通の番号です。
+
+Nature : personne

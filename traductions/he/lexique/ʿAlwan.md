@@ -33,3 +33,5 @@
 ## Source
 
 5935 · עַלְוָן
+
+Nature : personne

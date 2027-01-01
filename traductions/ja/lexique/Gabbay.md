@@ -23,3 +23,5 @@
 ## Source
 
 1373 · גַּבַּי
+
+Nature : personne

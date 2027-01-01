@@ -1,4 +1,4 @@
-# Magdīʾél
+# MagdīʾÉl
 
 ## Pronunciation
 
@@ -8,13 +8,13 @@
 
 ## The **Shém**
 
-(*Magdīʾél* / מַגְדִּיאֵל). The name may mean “precious thing of **ʾÉl**”.
+(*MagdīʾÉl* / מַגְדִּיאֵל). The name may mean “precious thing of **ʾÉl**”.
 
 ## A name with ʾÉl in ʾĔdōm
 
-Magdīʾél is an *ʾallūf*, a clan chief. He comes tenth in the list that closes *Genesis* 36, just before [[ʿIram|ʿĪřām]] (*Genesis* 36:43). *1 Chronicles* 1:54 names him in the same place.
+MagdīʾÉl is an *ʾallūf*, a clan chief. He comes tenth in the list that closes *Genesis* 36, just before [[ʿIram|ʿĪřām]] (*Genesis* 36:43). *1 Chronicles* 1:54 names him in the same place.
 
-Among the eleven chiefs in this list, he is the only one whose name contains **ʾÉl**. In the family of [[ʿEsaw|ʿÉsāw]], one of the sons, [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], also has a name that ends this way. The Bible does not say from which son of [[ʿEsaw|ʿÉsāw]] Magdīʾél was descended.
+Among the eleven chiefs in this list, he is the only one whose name contains **ʾÉl**. In the family of [[ʿEsaw|ʿÉsāw]], one of the sons, [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], also has a name that ends this way. The Bible does not say from which son of [[ʿEsaw|ʿÉsāw]] MagdīʾÉl was descended.
 
 ## How we know this
 
@@ -25,3 +25,5 @@ Among the eleven chiefs in this list, he is the only one whose name contains **�
 ## Source
 
 4025 · מַגְדִּיאֵל
+
+Nature : personne

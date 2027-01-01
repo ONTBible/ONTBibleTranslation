@@ -31,3 +31,5 @@ Das Haus: [[Ḥesed-pere-de-Ben-Ḥesed|Ḥèsèd]], der Vater.
 ## Source
 
 1136 · בֶּן־חֶסֶד
+
+Nature : personne

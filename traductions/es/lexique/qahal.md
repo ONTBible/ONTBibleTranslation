@@ -33,7 +33,7 @@ A veces no ha llamado nadie. Al pie mismo del [[Sinai|Sīnay]], el pueblo se jun
 
 ## No dice si se juntan para bien
 
-La palabra no es solo del culto. También es una multitud que avanza: «*ahora este ==qāhāl== va a pacer todo lo que nos rodea, como el buey pace la hierba del campo*», dice [[Moʾav|Mōʾāv]] al ver llegar a [[Yisraʾel|Yisřāʾél]] (Números 22:4). Es el «*==qāhāl== de los malhechores*» (Salmos 26:5), y hasta el de los **řəfāʾīm**, los muertos (Proverbios 21:16).
+La palabra no es solo del culto. También es una multitud que avanza: «*ahora este ==qāhāl== va a pacer todo lo que nos rodea, como el buey pace la hierba del campo*», dice [[Moʾav|Mōʾāv]] al ver llegar a [[Yisraʾel|YisřāʾÉl]] (Números 22:4). Es el «*==qāhāl== de los malhechores*» (Salmos 26:5), y hasta el de los **řəfāʾīm**, los muertos (Proverbios 21:16).
 
 ==Lo que da su valor a la reunión es de quién es.== De ahí la expresión *qəhal YHWH*, el ==qāhāl== de **YHWH** (Números 16:3).
 

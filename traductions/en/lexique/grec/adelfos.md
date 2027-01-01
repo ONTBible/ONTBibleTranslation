@@ -18,13 +18,13 @@ The plural *adelfoi* can cover a brother and a sister. So when a letter speaks t
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it almost only for (*ʾāḥ* / אָח | *adelfos* / ἀδελφός): in 565 of the 587 uses compared. And the Hebrew word reaches far. It means the son of the same mother, then the relative, then any man of the same people.
 
-*Deuteronomy* 15:3 shows it: you may claim your debt from the foreigner, but you release it for your *ʾāḥ*. [[Shaʾul-de-Tarsos|Shāʾūl]] speaks the same way when he thinks of [[Yisraʾel|Yisřāʾél]]: “*my* adelfoi, *my relatives according to the* **bāsāř**” (*Romans* 9:3).
+*Deuteronomy* 15:3 shows it: you may claim your debt from the foreigner, but you release it for your *ʾāḥ*. [[Shaʾul-de-Tarsos|Shāʾūl]] speaks the same way when he thinks of [[Yisraʾel|YisřāʾÉl]]: “*my* adelfoi, *my relatives according to the* **bāsāř**” (*Romans* 9:3).
 
 ### Those who do not have the same mother
 
 The disciples call each other by this name. They are not the only ones: some Greeks also said it among members of the same cult or the same association.
 
-The word can cost a great deal to say. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] walks into the house where the man who came to arrest his people is staying, lays his hands on him, and begins: “[[Shaʾul-de-Tarsos|Shāʾūl]], *brother*” (*Acts of the Apostles* 9:17). Later, [[Shaʾul-de-Tarsos|Shāʾūl]] sends [[Onesimos|Onēsimos]] back to his master, “*no longer as a slave, but better than a slave, a beloved* adelfos” (*Philemon* 1:16).
+The word can cost a great deal to say. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] walks into the house where the man who came to arrest his people is staying, lays his hands on him, and begins: “[[Shaʾul-de-Tarsos|Shāʾūl]], *brother*” (*Acts of the Apostles* 9:17). Later, [[Shaʾul-de-Tarsos|Shāʾūl]] sends [[Onesimos|Onēsimos]] back to his master, “*no longer as a slave, but better than a slave, a beloved* adelfos” (*Philemon* 1:16).
 
 ### Brothers or cousins?
 

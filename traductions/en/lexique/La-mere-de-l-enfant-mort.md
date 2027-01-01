@@ -23,3 +23,5 @@ The text does not explain her. It does not say whether it is jealousy or pain th
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

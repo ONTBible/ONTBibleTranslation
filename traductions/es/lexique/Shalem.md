@@ -52,3 +52,5 @@ Donde tiene lugar el encuentro: el valle de [[Shāwéh]].
 
 8004 · שָׁלֵם
 G4532 · Σαλήμ
+
+Nature : lieu

@@ -36,3 +36,5 @@ Two other people bear it.
 — · אֲחִימֶלֶךְ
 
 Several people bear this name; the number 288 belongs to all of them.
+
+Nature : personne

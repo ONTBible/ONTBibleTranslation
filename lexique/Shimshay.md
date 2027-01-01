@@ -32,3 +32,5 @@ Le **mèlèkh** fait chercher, et on trouve. Sa réponse est lue devant [[Reḥu
 ## Source
 
 8124 · שִׁמְשַׁי
+
+Nature : personne

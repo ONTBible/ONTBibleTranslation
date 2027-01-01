@@ -1,4 +1,4 @@
-# Yōḥānān（约¯海¯纳¯恩），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子
+# Yōḥānān（约¯海¯纳¯恩），ʾÈlYōʿénay（艾勒约¯蔼纳伊）的儿子
 
 ## 读音
 
@@ -13,13 +13,13 @@
 
 ## 前面已经读到过的名字
 
-[[Dawid|Dāwid]]（达¯威德）后代的名单里有两个 Yōḥānān（约¯海¯纳¯恩）。一个是 [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）王的长子，始终没有见他作王（*历代志上* 3:15）。另一个就是这一位，写在九节以后，已经是流放 [[Bavel|Bāvèl]]（巴¯苇勒）之后好几代的人了。他是 [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）七个儿子中的第五个，在 [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（亚刻窟¯弗）和 [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]]（得拉¯雅¯°）之间（*历代志上* 3:24）。
+[[Dawid|Dāwid]]（达¯威德）后代的名单里有两个 Yōḥānān（约¯海¯纳¯恩）。一个是 [[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）王的长子，始终没有见他作王（*历代志上* 3:15）。另一个就是这一位，写在九节以后，已经是流放 [[Bavel|Bāvèl]]（巴¯苇勒）之后好几代的人了。他是 [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（艾勒约¯蔼纳伊）七个儿子中的第五个，在 [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（亚刻窟¯弗）和 [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]]（得拉¯雅¯°）之间（*历代志上* 3:24）。
 
 ## 另见
 
-家人：父亲 [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）。
+家人：父亲 [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（艾勒约¯蔼纳伊）。
 
-兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]（荷¯达邬雅¯°）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（艾勒雅¯席¯弗）、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]（珀拉¯雅¯°）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（亚刻窟¯弗）、[[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]]（得拉¯雅¯°）和 [[ʿAnani|ʿĂnānī]]（亚˘纳¯尼¯）。
+兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]]（荷¯达邬雅¯°）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（艾勒雅¯席¯弗）、[[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]]（珀拉¯雅¯°）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（亚刻窟¯弗）、[[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]]（得拉¯雅¯°）和 [[ʿAnani|ʿĂnānī]]（亚˘纳¯尼¯）。
 
 ## 同名的人
 
@@ -30,11 +30,11 @@
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān（约¯海¯纳¯恩），Qāřéaḥ（喀¯嘞娅合）的儿子]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān（约¯海¯纳¯恩），Rēsa（唻¯萨）的儿子]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān（约¯海¯纳¯恩），Yōyādāʿ（约¯雅¯达¯鄂）的儿子]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（约¯海¯纳¯恩），Yoʾshiyyāhū（约′席伊雅¯胡¯）的儿子]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（约¯海¯纳¯恩），YoʾshiYYāhū（约′席伊雅¯胡¯）的儿子]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān（约¯海¯纳¯恩），Zavday（扎弗达伊）的儿子]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（约¯海¯纳¯恩），Zəkhařyāh（泽桦尔雅¯°）的儿子]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（约¯海¯纳¯恩），ZəkhařYāh（泽桦尔雅¯°）的儿子]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān（约¯海¯纳¯恩），ha-Qātān（哈-喀¯塔¯恩）的儿子]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（约¯海¯纳¯恩），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（约¯海¯纳¯恩），ʿĂzařYāh（亚˘扎尔雅¯°）的儿子]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān（约¯海¯纳¯恩），Gād（加¯德）的第八位首领]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān（约¯海¯纳¯恩），Kéfāʾ（凯法¯′）的父亲]]
 
@@ -50,3 +50,5 @@
 — · יוֹחָנָן
 
 叫这个名字的不止一个人；编号 3110 是他们共用的。
+
+Nature : personne

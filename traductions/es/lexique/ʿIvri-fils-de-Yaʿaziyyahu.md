@@ -14,11 +14,11 @@
 
 ## Un hebreo llamado Hebreo
 
-A toda la gente de [[Yisraʾel|Yisřāʾél]] se la puede llamar hebreos, y son sobre todo los extranjeros quienes lo hacen. Un solo hombre lleva esta palabra como nombre. ʿIvřī es un hombre de [[Lewi|Léwī]], de la familia de [[Merari|Məřāřī]]. Es el último nombrado en la casa de [[Yaʿaziyyahu|Yaʿăziyyāhū]], después de [[Shoham]] y [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] (*1 Crónicas* 24:27). Figura en la lista de las familias que echan a suertes su servicio. No se sabe por qué sus padres eligieron este nombre.
+A toda la gente de [[Yisraʾel|YisřāʾÉl]] se la puede llamar hebreos, y son sobre todo los extranjeros quienes lo hacen. Un solo hombre lleva esta palabra como nombre. ʿIvřī es un hombre de [[Lewi|Léwī]], de la familia de [[Merari|Məřāřī]]. Es el último nombrado en la casa de [[Yaʿaziyyahu|YaʿăziYYāhū]], después de [[Shoham]] y [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] (*1 Crónicas* 24:27). Figura en la lista de las familias que echan a suertes su servicio. No se sabe por qué sus padres eligieron este nombre.
 
 ## Ver también
 
-Su casa: [[Yaʿaziyyahu|Yaʿăziyyāhū]], su padre.
+Su casa: [[Yaʿaziyyahu|YaʿăziYYāhū]], su padre.
 
 Sus hermanos: [[Beno|Bənō]], [[Shoham]] y [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]].
 
@@ -31,3 +31,5 @@ Sus hermanos: [[Beno|Bənō]], [[Shoham]] y [[Zakkur-fils-de-Yaʿaziyyahu|Zakkū
 ## Source
 
 5681 · עִבְרִי
+
+Nature : personne

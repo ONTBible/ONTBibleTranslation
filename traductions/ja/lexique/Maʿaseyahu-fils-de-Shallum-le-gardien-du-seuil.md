@@ -1,4 +1,4 @@
-# Maʿăséyāhū（マʿア˘セーヤーフー）、敷居の番人Shallum（シャッル゚ㇺ）の息子
+# MaʿăséYāhū（マʿア˘セーヤーフー）、敷居の番人Shallum（シャッル゚ㇺ）の息子
 
 ## 発音
 
@@ -11,11 +11,11 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ)（マʿア˘セーヤーフー）は「Yāhūのわざ」という意味です。*Yāhū*は**YHWH**の短い形です。
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ)（マʿア˘セーヤーフー）は「Yāhūのわざ」という意味です。*Yāhū*は**YHWH**の短い形です。
 
 ## 下の階にある部屋
 
-[[Rekhav-pere-de-Yehonadav|Řékhāvīm]]（レーッハーヴィーㇺ）を連れて行く部屋がどこにあるのかを言うために、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）は隣り合う部屋を挙げます。横には、高い位の役人である**sāřīm**（サーリーㇺ）の部屋。下には、「[[Shallum-pere-de-Maʿaseyahu|Shallum]]（シャッル゚ㇺ）*の子、敷居を守る者*」Maʿăséyāhū（マʿア˘セーヤーフー）の部屋です（*エレミヤ書* 35:4）。
+[[Rekhav-pere-de-Yehonadav|Řékhāvīm]]（レーッハーヴィーㇺ）を連れて行く部屋がどこにあるのかを言うために、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）は隣り合う部屋を挙げます。横には、高い位の役人である**sāřīm**（サーリーㇺ）の部屋。下には、「[[Shallum-pere-de-Maʿaseyahu|Shallum]]（シャッル゚ㇺ）*の子、敷居を守る者*」MaʿăséYāhū（マʿア˘セーヤーフー）の部屋です（*エレミヤ書* 35:4）。
 
 敷居を守ることは、大切な務めでした。三人の男がそれにつき、民が**YHWH**の家に持って来る銀を受け取っていました（*列王記下* 22:4、25:18）。守る者がMaʿăséyāhū（マʿア˘セーヤーフー）なのか、父の[[Shallum-pere-de-Maʿaseyahu|Shallum]]（シャッル゚ㇺ）なのか、この文ははっきりとは言っていません。
 
@@ -27,11 +27,11 @@
 
 ほかに5人がこの名を持っています。
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū（マʿア˘セーヤーフー）、Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）の町の長]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū（マʿア˘セーヤーフー）、ʾĀḥāz（アーʿハーㇲ゙）の息子]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū（マʿア˘セーヤーフー）、ʿĂdāyāhū（ʿア˘ダーヤーフー）の息子]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū（マʿア˘セーヤーフー）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū（マʿア˘セーヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の役人]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū（マʿア˘セーヤーフー）、Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）の町の長]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū（マʿア˘セーヤーフー）、ʾĀḥāz（アーʿハーㇲ゙）の息子]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū（マʿア˘セーヤーフー）、ʿĂdāYāhū（ʿア˘ダーヤーフー）の息子]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū（マʿア˘セーヤーフー）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū（マʿア˘セーヤーフー）、ʿUzziYYāhū（ʿウッズィッヤーフー）の役人]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@
 — · מַעֲשֵׂיָהוּ
 
 この名を持つ人は何人もいます。4641番は、その全員に共通の番号です。
+
+Nature : personne

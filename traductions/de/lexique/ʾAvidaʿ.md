@@ -32,3 +32,5 @@ Die Brüder: [[ʿEfah-fils-de-Midyan|ʿÉfāh]], [[ʿEfer-fils-de-Midyan|ʿÉfè
 ## Source
 
 28 · אֲבִידָע
+
+Nature : personne

@@ -14,15 +14,15 @@
 
 ## The man who is sent to Mitsřayim
 
-ʾÈlnāthān is one of the **sāřīm**, the high officials of the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. His father [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] already served the court in the time of [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+ʾÈlnāthān is one of the **sāřīm**, the high officials of the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. His father [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] already served the court in the time of [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
-[[ʾUriyyahu|ʾŪřiyyāhū]] spoke against [[Yerushalayim|Yəřūshālayim]], then he fled. ʾÈlnāthān leaves with some men to look for him in [[Mitsrayim|Mitsřayim]]. He brings him back, and the **mèlèkh** kills him (*Jeremiah* 26:22-23).
+[[ʾUriyyahu|ʾŪřiYYāhū]] spoke against [[Yerushalayim|Yəřūshālayim]], then he fled. ʾÈlnāthān leaves with some men to look for him in [[Mitsrayim|Mitsřayim]]. He brings him back, and the **mèlèkh** kills him (*Jeremiah* 26:22-23).
 
 ## In front of the fire
 
-We meet him again in the palace, in winter, with the other officials. There is a scroll there: the words of [[Yirmeyahu|Yiřməyāhū]]. The **mèlèkh** has its columns cut off and throws them into a brazier.
+We meet him again in the palace, in winter, with the other officials. There is a scroll there: the words of [[Yirmeyahu|YiřməYāhū]]. The **mèlèkh** has its columns cut off and throws them into a brazier.
 
-ʾÈlnāthān and two others beg him not to burn the scroll. “*He did not listen to them*” (*Jeremiah* 36:25). The man who had brought [[ʾUriyyahu|ʾŪřiyyāhū]] back to his death tries, this time, to save a book. The text does not explain why.
+ʾÈlnāthān and two others beg him not to burn the scroll. “*He did not listen to them*” (*Jeremiah* 36:25). The man who had brought [[ʾUriyyahu|ʾŪřiYYāhū]] back to his death tries, this time, to save a book. The text does not explain why.
 
 An [[ʾElnatan-pere-de-Neḥushtaʾ|ʾÈlnāthān]] of [[Yerushalayim|Yəřūshālayim]] is also the grandfather of the **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]] (*2 Kings* 24:8). It may be he.
 
@@ -50,3 +50,5 @@ Four other people bear it.
 — · אֶלְנָתָן
 
 Several people bear this name; the number 494 belongs to all of them.
+
+Nature : personne

@@ -19,3 +19,5 @@ Das Buch sagt nicht, wie sie heißt. Es nennt sie nach ihrem Vater, „*die Toch
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

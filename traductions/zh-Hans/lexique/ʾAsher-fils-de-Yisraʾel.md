@@ -34,7 +34,7 @@
 
 ## 还是有几个人来了
 
-很久以后，**mèlèkh**（麦列赫） [[Ḥizqiyyahu|Yəḥizqiyyāhū]]（耶希兹季伊雅¯胡¯）请全 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）来过 Pèsaḥ。送信的人一座城一座城地跑，差不多处处有人笑话他们。可是有几个 ʾĀshéř（阿¯谢尔）人肯放低自己，上了路（*历代志下* 30:10-11）。
+很久以后，**mèlèkh**（麦列赫） [[Ḥizqiyyahu|YəḥizqiYYāhū]]（耶希兹季伊雅¯胡¯）请全 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）来过 Pèsaḥ。送信的人一座城一座城地跑，差不多处处有人笑话他们。可是有几个 ʾĀshéř（阿¯谢尔）人肯放低自己，上了路（*历代志下* 30:10-11）。
 
 *路加福音*里还有这支派的一个女人：[[Ḥannah-fille-de-Penuʾel|Ḥannāh]]（海恩纳¯°），一位年纪很老的寡妇，她不离开圣殿（*路加福音* 2:36-37）。
 
@@ -48,7 +48,7 @@
 
 ## 另见
 
-父母：父亲 [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（易斯喇¯埃勒），母亲 [[Zilpah|Zilpāh]]（济勒帕¯°）。
+父母：父亲 [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]（易斯喇¯埃勒），母亲 [[Zilpah|Zilpāh]]（济勒帕¯°）。
 
 兄弟姐妹：[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（叻乌¯韦恩）、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）、[[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）、[[Dan-fils-de-Yaʿaqov|Dān]]（达¯恩）、[[Naftali|Naftālī]]（纳夫塔¯利¯）、[[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）、[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易斯萨¯桦¯尔）、[[Zevulun|Zəvūlun]]（泽武¯鲁恩）、[[Dinah|Dīnāh]]（迪¯纳¯°）、[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）和 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）。
 
@@ -64,3 +64,5 @@
 
 836 · אָשֵׁר
 G768 · Ἀσήρ
+
+Nature : personne · peuple

@@ -18,7 +18,7 @@
 
 Gibbəthōn（ギッベ˘ソ゚ーン）は[[Dan|Dān]]（ダーン）の部族に与えられ（*ヨシュア記* 19:44）、それから[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）の子らに与えられます（*ヨシュア記* 21:23）。けれども、のちには[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）がこの町を握っています。
 
-[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、[[Nadav-fils-de-Yarovʿam|Nādāv]]（ナーダーヴ）が、全軍を率いて町を囲みに来ます。その城壁の前で[[Baʿshaʾ|Baʿshāʾ]]（バʿァシャーʾ）が[[Nadav-fils-de-Yarovʿam|Nādāv]]（ナーダーヴ）を殺し、代わって治めます（*列王記上* 15:27-28）。
+[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、[[Nadav-fils-de-Yarovʿam|Nādāv]]（ナーダーヴ）が、全軍を率いて町を囲みに来ます。その城壁の前で[[Baʿshaʾ|Baʿshāʾ]]（バʿァシャーʾ）が[[Nadav-fils-de-Yarovʿam|Nādāv]]（ナーダーヴ）を殺し、代わって治めます（*列王記上* 15:27-28）。
 
 二十四年が過ぎます。軍はまたGibbəthōn（ギッベ˘ソ゚ーン）の前に陣を張っています。そこへ知らせが届きます。[[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（ティㇽツァー）で[[Zimri-melekh-pendant-sept-jours|Zimřī]]（ズィㇺリー）が**mèlèkh**（メレ゚ッㇸ）を殺した、と。==その日のうちに、天幕の並ぶ中で、兵たちは指揮官の[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（ʿオㇺリー）を**mèlèkh**（メレ゚ッㇸ）にします。==[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（ʿオㇺリー）は囲みを解き、[[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（ティㇽツァー）へ進みます（*列王記上* 16:15-17）。
 
@@ -37,3 +37,5 @@ Gibbəthōn（ギッベ˘ソ゚ーン）は[[Dan|Dān]]（ダーン）の部族�
 ## Source
 
 1405 · גִּבְּתוֹן
+
+Nature : lieu

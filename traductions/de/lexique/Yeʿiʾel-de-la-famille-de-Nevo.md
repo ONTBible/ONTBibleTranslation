@@ -1,4 +1,4 @@
-# Yəʿīʾél aus der Familie von Nəvō
+# YəʿīʾÉl aus der Familie von Nəvō
 
 ## Aussprache
 
@@ -10,24 +10,24 @@
 
 ## Der **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל) endet auf **ʾÉl**, Gott. Man weiß nicht, was der Anfang bedeutet.
+(*YəʿīʾÉl* / יְעִיאֵל) endet auf **ʾÉl**, Gott. Man weiß nicht, was der Anfang bedeutet.
 
 ## Die Männer von Nəvō
 
-[[Nevo|Nəvō]] ist wohl eine Stadt. Die Liste der ersten Rückkehr aus [[Bavel|Bāvèl]] nennt sie gleich nach [[Bet-ʾEl|Béth-ʾÉl]] und [[ʿAi|ʿAy]], zwei anderen Städten, und gibt ihr nur 52 Männer (*Esra* 2:28-29). Sieben ihrer Männer haben später fremde Frauen geheiratet. Yəʿīʾél ist der erste der sieben, vor [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] (*Esra* 10:43). Ein [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Mann]] mit demselben Namen kam mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] zurück, aber in einer anderen Familie (*Esra* 8:13).
+[[Nevo|Nəvō]] ist wohl eine Stadt. Die Liste der ersten Rückkehr aus [[Bavel|Bāvèl]] nennt sie gleich nach [[Bet-ʾEl|Béth-ʾÉl]] und [[ʿAi|ʿAy]], zwei anderen Städten, und gibt ihr nur 52 Männer (*Esra* 2:28-29). Sieben ihrer Männer haben später fremde Frauen geheiratet. YəʿīʾÉl ist der erste der sieben, vor [[Mattityah-de-la-famille-de-Nevo|MattithYāh]] (*Esra* 10:43). Ein [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Mann]] mit demselben Namen kam mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] zurück, aber in einer anderen Familie (*Esra* 8:13).
 
 ## Derselbe Name
 
 Acht weitere Personen tragen ihn.
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél aus der Familie von ʾĂdonīqām]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, Oberhaupt im Stamm Řəʾūvén]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél, Oberhaupt der Ləwiyyim unter Yoʾshiyyāhū]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél, Nachkomme von ʾĔlītsāfān]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, Sohn von Mattanyāh]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, Sohn von Ḥōthām]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél, Torhüter und Leierspieler]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, Schreiber von ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl aus der Familie von ʾĂdonīqām]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, Oberhaupt im Stamm Řəʾūvén]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|YəʿīʾÉl, Oberhaupt der Ləwiyyim unter YoʾshiYYāhū]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl, Nachkomme von ʾĔlītsāfān]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl, Sohn von MattanYāh]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, Sohn von Ḥōthām]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|YəʿīʾÉl, Torhüter und Leierspieler]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, Schreiber von ʿUzziYYāhū]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Acht weitere Personen tragen ihn.
 — · יְעִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3273 gehört ihnen allen.
+
+Nature : personne

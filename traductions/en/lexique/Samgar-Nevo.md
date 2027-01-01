@@ -28,3 +28,5 @@ This may not be a person. The names in this list follow one another without a cl
 ## Source
 
 5562 · סַמְגַּר נְבוֹ
+
+Nature : personne

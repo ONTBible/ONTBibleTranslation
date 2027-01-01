@@ -20,7 +20,7 @@ Un roi d'[[ʾAssur|ʾAshshūř]] l'a prise, et il s'en vante : « [[Kalneh|Kaln
 
 ## Un roi meurt pour une guerre qui n'est pas la sienne
 
-[[Nekho|Nəkhō]], roi de [[Mitsrayim|Mitsřayim]], monte se battre à Kařkəmīsh. [[Yoʾshiyyahu|Yoʾshiyyāhū]], roi de [[Yehudah|Yəhūdāh]], lui barre la route. [[Nekho|Nəkhō]] lui fait dire qu'il ne vient pas contre lui. [[Yoʾshiyyahu|Yoʾshiyyāhū]] n'écoute pas. À [[Megiddo|Məgiddō]], les archers le touchent. On le ramène à [[Yerushalayim|Yəřūshālayim]], et il meurt (*2 Chroniques* 35:20-24).
+[[Nekho|Nəkhō]], roi de [[Mitsrayim|Mitsřayim]], monte se battre à Kařkəmīsh. [[Yoʾshiyyahu|YoʾshiYYāhū]], roi de [[Yehudah|Yəhūdāh]], lui barre la route. [[Nekho|Nəkhō]] lui fait dire qu'il ne vient pas contre lui. [[Yoʾshiyyahu|YoʾshiYYāhū]] n'écoute pas. À [[Megiddo|Məgiddō]], les archers le touchent. On le ramène à [[Yerushalayim|Yəřūshālayim]], et il meurt (*2 Chroniques* 35:20-24).
 
 Quelques années après, l'armée de [[Nekho|Nəkhō]] est toujours au bord du fleuve. [[Nevukhadnettsar|Nəvūkhadřèʾtstsař]] l'écrase « *à Kařkəmīsh* », l'an quatre de [[Yehoyaqim|Yəhōyāqīm]] (*Jérémie* 46:2). ==Ce jour-là, le pays change de maître.== L'armée de [[Bavel|Bāvèl]] sera bientôt devant [[Yerushalayim|Yəřūshālayim]].
 
@@ -38,3 +38,5 @@ Ses ruines sont sur la rive occidentale du [[Prat|Pəřāth]], à la frontière 
 ## Source
 
 3751 · כַּרְכְּמִישׁ
+
+Nature : lieu

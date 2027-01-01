@@ -13,13 +13,13 @@
 
 ## El nombre de un mèlèkh
 
-Un [[ʾAsaʾ|ʾĀsāʾ]] célebre fue **mèlèkh**, rey, de [[Yehudah|Yəhūdāh]]. Este es un hombre de [[Lewi|Léwī]], y solo se lo conoce por su hijo, [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]] (*1 Crónicas* 9:16). La familia está ligada a los pueblos de la gente de [[Netofah|Nətofāh]]. Su nombre figura en la lista de los que habitan el país después de la vuelta de [[Bavel|Bāvèl]]. *Nehemías* 11, que da una lista semejante, no habla ni de él ni de su hijo.
+Un [[ʾAsaʾ|ʾĀsāʾ]] célebre fue **mèlèkh**, rey, de [[Yehudah|Yəhūdāh]]. Este es un hombre de [[Lewi|Léwī]], y solo se lo conoce por su hijo, [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]] (*1 Crónicas* 9:16). La familia está ligada a los pueblos de la gente de [[Netofah|Nətofāh]]. Su nombre figura en la lista de los que habitan el país después de la vuelta de [[Bavel|Bāvèl]]. *Nehemías* 11, que da una lista semejante, no habla ni de él ni de su hijo.
 
 ## Ver también
 
 Su casa: [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]], su padre.
 
-Su hijo: [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]].
+Su hijo: [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]].
 
 ## El mismo nombre
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · אָסָא
 
 Varias personas llevan este nombre; el número 609 es el de todas ellas.
+
+Nature : personne

@@ -21,9 +21,9 @@ The setting free is given an author. And the text, one more time, will call him 
 
 ## Those who bore it after him
 
-==The last king of [[Yisřāʾél]]== has this name: [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] son of ʾĔlāh, who takes the throne by a murder and under whom [[Shomron|Shoməřōn]] falls to [[ʾAssur|ʾAshshūř]] (*2 Kings* 15:30; 17:1-6). The kingdom of the north ends under a king named “setting free”. The text does not point it out.
+==The last king of [[YisřāʾÉl]]== has this name: [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] son of ʾĔlāh, who takes the throne by a murder and under whom [[Shomron|Shoməřōn]] falls to [[ʾAssur|ʾAshshūř]] (*2 Kings* 15:30; 17:1-6). The kingdom of the north ends under a king named “setting free”. The text does not point it out.
 
-And ==the **nāvīʾ**==, son of [[Beʾeri-pere-de-Hosheaʿ|Bəʾéřī]], who speaks to that same kingdom in its last decades, in the time of [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] son of [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], king of [[Yisřāʾél]] (*Hosea* 1:1). He is the one we follow here.
+And ==the **nāvīʾ**==, son of [[Beʾeri-pere-de-Hosheaʿ|Bəʾéřī]], who speaks to that same kingdom in its last decades, in the time of [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] son of [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], king of [[YisřāʾÉl]] (*Hosea* 1:1). He is the one we follow here.
 
 Two other men bear this name without anything being told of them: a chief of [[ʾÈfřayim]] in the time of [[Dāwid]] (*1 Chronicles* 27:20), and a signer of the pledge in the time of Nehemiah (*Nehemiah* 10:24 (10:23)).
 
@@ -31,7 +31,7 @@ Two other men bear this name without anything being told of them: a chief of [[�
 
 The first word he receives does not ask him to speak. It asks him ==to take an **ʾishshāh**== — a woman of prostitutions, [[Gomer-fille-de-Divlayim|Gomèř]] daughter of [[Divlayim]] (*Hosea* 1:2-3). This is not [[Gomèř]] son of [[Yafet|Yèfèth]]: another **shém**, another person.
 
-Three children are born, and **YHWH** names them. [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] — ==**ʾÉl** sows==, the name of a valley where blood was shed. [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] — ==she for whom no one is moved in their inmost parts==. [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] — ==not my people== (*Hosea* 1:4-9).
+Three children are born, and **YHWH** names them. [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]] — ==**ʾÉl** sows==, the name of a valley where blood was shed. [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] — ==she for whom no one is moved in their inmost parts==. [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] — ==not my people== (*Hosea* 1:4-9).
 
 Then the names turn around. “*I will say to [[Loʾ-ʿAmmi|Loʾ ʿAmmī]]: you are my people. And he will say: my* **ʾĔlohīm**” (*Hosea* 2:25 (2:23)). The child does not change. ==What changes is the word spoken over him.==
 
@@ -55,19 +55,19 @@ People will draw from it for a long time. “*Out of* [[Mitsřayim]] *I called m
 
 ## See also
 
-The same root: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], who first bore it; [[Yeshaʿyahu|Yəshaʿyāhū]]; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+The same root: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], who first bore it; [[Yeshaʿyahu|YəshaʿYāhū]]; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 The towns he names to say what **YHWH** will not do: [[ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]].
 
-The kingdom he watches come to its end: [[Yisřāʾél]], [[ʾÈfřayim]], [[Shomron|Shoməřōn]].
+The kingdom he watches come to its end: [[YisřāʾÉl]], [[ʾÈfřayim]], [[Shomron|Shoməřōn]].
 
 ## The same name
 
 Three other people bear it.
 
-- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, leader of the people under Nəḥèmyāh]]
+- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, leader of the people under NəḥèmYāh]]
 - [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ, son of ʾÉlāh]]
-- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, son of ʿĂzazyāhū]]
+- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, son of ʿĂzazYāhū]]
 
 ## How we know this
 
@@ -81,3 +81,5 @@ Three other people bear it.
 G5617 · Ὡσηέ
 
 Several people bear this name; the number 1954 belongs to all of them.
+
+Nature : personne

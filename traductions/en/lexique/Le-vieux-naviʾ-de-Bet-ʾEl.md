@@ -33,3 +33,5 @@ Centuries later, a king opens the tombs of [[Bet-ʾEl|Béth-ʾÉl]] to burn the 
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

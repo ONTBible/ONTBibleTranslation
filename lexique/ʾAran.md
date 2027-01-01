@@ -32,3 +32,5 @@ Son frère : [[ʿUts-fils-de-Dishan|ʿŪts]].
 ## Source
 
 765 · אֲרָן
+
+Nature : personne

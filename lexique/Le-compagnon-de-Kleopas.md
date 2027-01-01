@@ -10,7 +10,7 @@ En marchant, ils reparlent de tout ce qui vient d'arriver. Un inconnu les rattra
 
 L'inconnu demande de quoi ils parlent. Ils s'arrêtent, l'air sombre. [[Kleopas]] répond d'abord. Ensuite, *Luc* fait parler les deux ensemble. Ils racontent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de [[Natsrat|Nātsəřath]], « *un **nāvīʾ** puissant en actes et en paroles* », livré par les chefs et mis en croix (*Luc* 24:19-20).
 
-« *Et nous, nous espérions que c'était lui qui allait libérer [[Yisraʾel|Yisřāʾél]]* » (*Luc* 24:21). Ils emploient le passé. Ils savent pourtant que des femmes ont trouvé la tombe vide, le matin même, et qu'on leur a dit qu'il était vivant. D'autres sont allés vérifier. « *Mais lui, ils ne l'ont pas vu* » (*Luc* 24:24).
+« *Et nous, nous espérions que c'était lui qui allait libérer [[Yisraʾel|YisřāʾÉl]]* » (*Luc* 24:21). Ils emploient le passé. Ils savent pourtant que des femmes ont trouvé la tombe vide, le matin même, et qu'on leur a dit qu'il était vivant. D'autres sont allés vérifier. « *Mais lui, ils ne l'ont pas vu* » (*Luc* 24:24).
 
 L'inconnu les trouve bien lents à s'appuyer sur ce que les **nəvīʾīm** ont dit. Il commence par [[Mosheh|Moshèh]] et leur explique, livre après livre, ce qui le concerne.
 
@@ -35,3 +35,5 @@ Ils racontent à leur tour la route, et comment ils l'ont reconnu quand il a rom
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

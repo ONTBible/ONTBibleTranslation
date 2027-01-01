@@ -22,7 +22,7 @@ Quince de los veintiún usos están en las cartas a [[Timoteos|Timotheos]] y a [
 
 La palabra solo aparece cuatro veces en plural. Cada vez son las enseñanzas de los hombres, o las de los *daimonia*.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita así a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*En vano me veneran, enseñando como* didaskalias *mandamientos de hombres*» (*Mateo* 15:9). El hebreo habla de su **yiřʾāh**, convertida en un mandamiento de **ʾănāshīm**, una cosa aprendida (*Isaías* 29:13).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita así a [[Yeshaʿyahu|YəshaʿYāhū]]: «*En vano me veneran, enseñando como* didaskalias *mandamientos de hombres*» (*Mateo* 15:9). El hebreo habla de su **yiřʾāh**, convertida en un mandamiento de **ʾănāshīm**, una cosa aprendida (*Isaías* 29:13).
 
 ## Cómo lo sabemos
 

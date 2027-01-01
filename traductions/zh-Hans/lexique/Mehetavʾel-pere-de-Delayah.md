@@ -1,4 +1,4 @@
-# Məhétavʾél（默亥塔弗埃勒），Dəlāyāh（得拉¯雅¯°）的父亲
+# MəhétavʾÉl（默亥塔弗埃勒），DəlāYāh（得拉¯雅¯°）的父亲
 
 ## 读音
 
@@ -11,21 +11,21 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Məhétavʾél* / מְהֵיטַבְאֵל）（默亥塔弗埃勒）的意思是“**ʾÉl**（埃勒）使人得好处”。**ʾÉl**（埃勒）就是上帝。
+（*MəhétavʾÉl* / מְהֵיטַבְאֵל）（默亥塔弗埃勒）的意思是“**ʾÉl**（埃勒）使人得好处”。**ʾÉl**（埃勒）就是上帝。
 
 ## 祖父
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）讲到 [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]]（舍玛鄂雅¯°），那个收了钱来吓唬他的人，同时说出他的父亲 [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]]（得拉¯雅¯°）和他的祖父 Məhétavʾél（默亥塔弗埃勒；*尼希米记* 6:10）。这样就指得很清楚，因为那个时代叫 Shəmaʿyāh（舍玛鄂雅¯°）的人很多。Məhétavʾél（默亥塔弗埃勒）这个名字却非常少见。另外只有一个人叫这个名字，是[[Mehetavʾel-fille-de-Matred|一个女人]]，[[ʾEdom|ʾĔdōm]]（艾˘多¯姆）一个王的妻子（*创世记* 36:39）。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）讲到 [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]]（舍玛鄂雅¯°），那个收了钱来吓唬他的人，同时说出他的父亲 [[Delayah-pere-de-Shemaʿyah|DəlāYāh]]（得拉¯雅¯°）和他的祖父 MəhétavʾÉl（默亥塔弗埃勒；*尼希米记* 6:10）。这样就指得很清楚，因为那个时代叫 ShəmaʿYāh（舍玛鄂雅¯°）的人很多。MəhétavʾÉl（默亥塔弗埃勒）这个名字却非常少见。另外只有一个人叫这个名字，是[[Mehetavʾel-fille-de-Matred|一个女人]]，[[ʾEdom|ʾĔdōm]]（艾˘多¯姆）一个王的妻子（*创世记* 36:39）。
 
 ## 另见
 
-儿子：[[Delayah-pere-de-Shemaʿyah|Dəlāyāh]]（得拉¯雅¯°）。
+儿子：[[Delayah-pere-de-Shemaʿyah|DəlāYāh]]（得拉¯雅¯°）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Mehetavʾel-fille-de-Matred|Məhétavʾél（默亥塔弗埃勒），Matřéd（玛特嘞德）的女儿]]
+- [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl（默亥塔弗埃勒），Matřéd（玛特嘞德）的女儿]]
 
 ## 我们从哪里知道
 
@@ -38,3 +38,5 @@
 — · מְהֵיטַבְאֵל
 
 叫这个名字的不止一个人；编号 4105 是他们共用的。
+
+Nature : personne

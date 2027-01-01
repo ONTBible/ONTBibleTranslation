@@ -31,3 +31,5 @@
 ## Source
 
 2929 · טַלְמוֹן
+
+Nature : personne

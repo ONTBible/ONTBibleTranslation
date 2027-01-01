@@ -11,7 +11,7 @@
 
 The (*pardalis* / πάρδαλις) is a big cat: the panther, or the leopard. In the Septuagint, the Greek translation of the Hebrew Bible, the word stands for *nāméř*, the leopard. In this way [[Hosheaʿ|Hōshéaʿ]] hears **YHWH** compare himself to the lion, then to the leopard that lies in wait by the road (*Hosea* 13:7).
 
-Here, a beast comes up out of the sea: it “*was like a* pardalei, *and its feet like those of a bear, and its mouth like the mouth of a lion*” (*Revelation* 13:2). ==Three wild animals in a single body.== [[Daniyyeʾl|Dāniyyéʾl]] had seen four beasts come out of the sea, each different from the others; one of them was “*like a leopard*” (*Daniel* 7:6).
+Here, a beast comes up out of the sea: it “*was like a* pardalei, *and its feet like those of a bear, and its mouth like the mouth of a lion*” (*Revelation* 13:2). ==Three wild animals in a single body.== [[Daniyyeʾl|DāniyyÉʾl]] had seen four beasts come out of the sea, each different from the others; one of them was “*like a leopard*” (*Daniel* 7:6).
 
 ## How we know this
 

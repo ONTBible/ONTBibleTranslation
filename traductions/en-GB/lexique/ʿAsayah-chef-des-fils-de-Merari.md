@@ -1,4 +1,4 @@
-# ʿĂsāyāh, leader of the sons of Məřāřī
+# ʿĂsāYāh, leader of the sons of Məřāřī
 
 ## Pronunciation
 
@@ -10,20 +10,20 @@
 
 ## The **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה) means “Yāh has made”. Yāh is a short form of **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה) means “Yāh has made”. Yāh is a short form of **YHWH**.
 
 ## The largest group
 
-Six leaders of the [[Lewi|Ləwiyyim]] come with their men to carry the ark of **YHWH** to [[Yerushalayim|Yəřūshālayim]]. ʿĂsāyāh brings two hundred and twenty men, more than all the others (*1 Chronicles* 15:6). They are the sons of [[Merari|Məřāřī]]. In the desert, their ancestors had the heaviest load: the boards, the columns and the bases of the tent of **YHWH** (*Numbers* 4:31-32). [[Dawid|Dāwid]] calls ʿĂsāyāh by his name, with the five other leaders (*1 Chronicles* 15:11).
+Six leaders of the [[Lewi|Ləwiyyim]] come with their men to carry the ark of **YHWH** to [[Yerushalayim|Yəřūshālayim]]. ʿĂsāYāh brings two hundred and twenty men, more than all the others (*1 Chronicles* 15:6). They are the sons of [[Merari|Məřāřī]]. In the desert, their ancestors had the heaviest load: the boards, the columns and the bases of the tent of **YHWH** (*Numbers* 4:31-32). [[Dawid|Dāwid]] calls ʿĂsāYāh by his name, with the five other leaders (*1 Chronicles* 15:11).
 
 ## The same name
 
 Four other people bear it.
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh of the tribe of Shimʿōn]]
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh, eldest of the Shīlōnī]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh, son of Ḥaggiyyāh]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh, servant of Yoʾshiyyāhū]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh of the tribe of Shimʿōn]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh, eldest of the Shīlōnī]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh, son of ḤaggiYYāh]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāYāh, servant of YoʾshiYYāhū]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Four other people bear it.
 — · עֲשָׂיָה
 
 Several people bear this name; the number 6222 belongs to all of them.
+
+Nature : personne

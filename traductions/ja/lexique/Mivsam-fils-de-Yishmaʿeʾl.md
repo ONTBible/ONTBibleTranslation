@@ -1,4 +1,4 @@
-# Mivsām（ミヴサーㇺ）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の息子
+# Mivsām（ミヴサーㇺ）、YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）の息子
 
 ## 発音
 
@@ -13,15 +13,15 @@
 
 ## またそろって出てくる二つの名
 
-Mivsām（ミヴサーㇺ）は、[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の四番目の息子です（*創世記* 25:13）。次の節に出てくる五番目は、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（ミㇱマーʿァ）です。
+Mivsām（ミヴサーㇺ）は、[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）の四番目の息子です（*創世記* 25:13）。次の節に出てくる五番目は、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（ミㇱマーʿァ）です。
 
 ずっと後に、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族にも[[Mivsam-fils-de-Shallum|Mivsām]]（ミヴサーㇺ）という人がいて、その息子は[[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（ミㇱマーʿァ）といいます（*歴代誌上* 4:25）。同じ二つの名が、二つの違う民の中に、並んでいるのです。二つの家族につながりがあるのかどうか、本文は語っていません。
 
 ## あわせて読む
 
-家：父[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）。
+家：父[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）。
 
-兄弟姉妹：[[Nevayot|Nəvāyōth]]（ネ˘ヴァーヨーㇲ゚）、[[Qedar|Qédāř]]（ʿケーダーㇽ）、[[ʾAdbeʾel|ʾAdbəʾél]]（アㇳ゙ベ˘エーㇽ゚）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（ミㇱマーʿァ）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（ドゥーマー）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（マッサーʾ）、[[Ḥadad|Ḥădad]]（ʿハ˘ダㇳ゙）、[[Temaʾ|Témāʾ]]（テーマーʾ）、[[Yetur|Yətūř]]（イェ˘トゥーㇽ）、[[Nafish|Nāfīsh]]（ナーフィーㇱ）、[[Qedmah|Qédmāh]]（ʿケーㇳ゙マー）、[[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
+兄弟姉妹：[[Nevayot|Nəvāyōth]]（ネ˘ヴァーヨーㇲ゚）、[[Qedar|Qédāř]]（ʿケーダーㇽ）、[[ʾAdbeʾel|ʾAdbəʾÉl]]（アㇳ゙ベ˘エーㇽ゚）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（ミㇱマーʿァ）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（ドゥーマー）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（マッサーʾ）、[[Ḥadad|Ḥădad]]（ʿハ˘ダㇳ゙）、[[Temaʾ|Témāʾ]]（テーマーʾ）、[[Yetur|Yətūř]]（イェ˘トゥーㇽ）、[[Nafish|Nāfīsh]]（ナーフィーㇱ）、[[Qedmah|Qédmāh]]（ʿケーㇳ゙マー）、[[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
 
 ## 同じ名の人
 
@@ -41,3 +41,5 @@ Mivsām（ミヴサーㇺ）は、[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマ
 — · מִבְשָׂם
 
 この名を持つ人は何人もいます。4017番は、その全員に共通の番号です。
+
+Nature : personne

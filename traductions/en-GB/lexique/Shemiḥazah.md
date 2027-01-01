@@ -20,7 +20,7 @@ Others divide it or understand it differently, and the book does not explain thi
 
 ## What the corpus does with it
 
-He is ==the leader of the **ʿīřīn**== who left their watch. The list of the leaders puts him first (1 Enoch 6:7), and the order given to [[Mikhaʾel|Mīkhāʾél]] is aimed at him first: bind Shemiḥazah and his companions, who have joined themselves to women (10:11).
+He is ==the leader of the **ʿīřīn**== who left their watch. The list of the leaders puts him first (1 Enoch 6:7), and the order given to [[Mikhaʾel|MīkhāʾÉl]] is aimed at him first: bind Shemiḥazah and his companions, who have joined themselves to women (10:11).
 
 His name lets us hear *ḥāzāh*, and this verb carries weight. It is that of the vision of the **nāvīʾ**, the *ḥāzōn*, and that of the **ḥozèh**.
 
@@ -51,3 +51,5 @@ Who pronounces over him: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], throu
 Langue : araméen
 
 The name is Aramaic. It is read on the fragments of Qumrân, without vowels (4Q203). It appears in no book of the Hebrew text: so it has no number.
+
+Nature : messager

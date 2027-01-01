@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, guardián de los tesoros
+# ʾĂḥiYYāh, guardián de los tesoros
 
 ## Pronunciación
 
@@ -11,24 +11,24 @@
 
 ## El **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה) significa «hermano de Yāh». *Yāh* es una forma corta de **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה) significa «hermano de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## Dos clases de tesoros
 
-Después de los porteros, el libro pasa a los guardianes de las riquezas. El primero nombrado es ʾĂḥiyyāh, un hombre de [[Lewi|Léwī]]. Tiene a su cargo los tesoros de la casa de Dios, y los de las cosas dadas a **YHWH** (*1 Crónicas* 26:20). Estas últimas vienen en parte de las guerras, como el botín ofrecido por [[Dawid|Dāwid]] (*1 Crónicas* 26:26-27). El versículo no da ni su padre ni su ciudad.
+Después de los porteros, el libro pasa a los guardianes de las riquezas. El primero nombrado es ʾĂḥiYYāh, un hombre de [[Lewi|Léwī]]. Tiene a su cargo los tesoros de la casa de Dios, y los de las cosas dadas a **YHWH** (*1 Crónicas* 26:20). Estas últimas vienen en parte de las guerras, como el botín ofrecido por [[Dawid|Dāwid]] (*1 Crónicas* 26:26-27). El versículo no da ni su padre ni su ciudad.
 
 ## El mismo nombre
 
 Otras ocho personas lo llevan.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh de Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, hijo de ʾÉhūd]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, hijo de ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, hijo de Yəřaḥməʾél]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, el Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, padre de Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, escriba de Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh de Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, jefe del pueblo bajo NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, hijo de ʾÉhūd]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, hijo de ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, hijo de YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, el Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, padre de Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, escriba de Shəlomoh]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras ocho personas lo llevan.
 — · אֲחִיָּה
 
 Varias personas llevan este nombre; el número 281 es el de todas ellas.
+
+Nature : personne

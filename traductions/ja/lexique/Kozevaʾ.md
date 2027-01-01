@@ -28,3 +28,5 @@
 ## Source
 
 3578 · כֹזֵבָא
+
+Nature : lieu

@@ -14,7 +14,7 @@
 
 ## Fuera del corpus
 
-Este hombre ==no está en ningún libro del corpus==. Solo se le conoce por un historiador judío de finales del siglo I, *Yōséf bén Mattithyāhū* (Josefo), que escribe en griego y lo cuenta como ==una cosa que vio== (*Ioudaikē arkhaiologia*, VIII, 46-48).
+Este hombre ==no está en ningún libro del corpus==. Solo se le conoce por un historiador judío de finales del siglo I, *Yōséf bén MattithYāhū* (Josefo), que escribe en griego y lo cuenta como ==una cosa que vio== (*Ioudaikē arkhaiologia*, VIII, 46-48).
 
 ## La escena
 
@@ -22,7 +22,7 @@ Ocurre ante *Vespasianus* (Vespasiano), sus hijos, sus oficiales y la multitud d
 
 El gesto es preciso. Acerca a las narices del poseído ==un anillo que tiene bajo su engaste una raíz== — una de las que [[Shelomoh|Shəlomoh]] había indicado, dice el historiador —, y saca la cosa afuera por las narices. El hombre cae. ʾÈlʿāzāř conjura a la cosa a no volver más a él, mencionando a [[Shelomoh|Shəlomoh]] y diciendo los encantamientos que [[Shelomoh|Shəlomoh]], según el historiador, había compuesto.
 
-Luego quiere que los testigos lo vean. Pone no lejos ==una copa o una jofaina llena de agua==, y ordena a la cosa que, al salir, la vuelque. *Yōséf bén Mattithyāhū* escribe que eso ocurrió.
+Luego quiere que los testigos lo vean. Pone no lejos ==una copa o una jofaina llena de agua==, y ordena a la cosa que, al salir, la vuelque. *Yōséf bén MattithYāhū* escribe que eso ocurrió.
 
 ## Lo que el historiador quiere mostrar
 
@@ -44,4 +44,6 @@ Aquel cuyo nombre invoca: [[Shelomoh|Shəlomoh]].
 
 — · אֶלְעָזָר
 
-Su nombre solo nos llega del griego de *Yōséf bén Mattithyāhū*, Ἐλεάζαρος. Los diccionarios numeran el nombre hebreo 499.
+Su nombre solo nos llega del griego de *Yōséf bén MattithYāhū*, Ἐλεάζαρος. Los diccionarios numeran el nombre hebreo 499.
+
+Nature : personne

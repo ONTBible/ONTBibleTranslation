@@ -1,4 +1,4 @@
-# Shəkhanyāh（舍桦恩雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的后代
+# ShəkhanYāh（舍桦恩雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的后代
 
 ## 读音
 
@@ -12,30 +12,30 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shəkhanyāh* / שְׁכַנְיָה）（舍桦恩雅¯°）。这个名字的意思是“**YHWH** 住下了”，他来安家了。它的结尾是 *Yāh*，**YHWH** 的简短形式。
+（*ShəkhanYāh* / שְׁכַנְיָה）（舍桦恩雅¯°）。这个名字的意思是“**YHWH** 住下了”，他来安家了。它的结尾是 *Yāh*，**YHWH** 的简短形式。
 
 ## 名单由他接下去
 
-这一章在一节里提到四个家族。三个到那里就停了，只有 Shəkhanyāh（舍桦恩雅¯°）家继续写下去：他的儿子 [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（舍玛鄂雅¯°），然后是这个儿子的儿子们（*历代志上* 3:21-22）。
+这一章在一节里提到四个家族。三个到那里就停了，只有 ShəkhanYāh（舍桦恩雅¯°）家继续写下去：他的儿子 [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]]（舍玛鄂雅¯°），然后是这个儿子的儿子们（*历代志上* 3:21-22）。
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）从 [[Bavel|Bāvèl]]（巴¯苇勒）上来的时候，同行的有 [[Dawid|Dāwid]]（达¯威德）家的一个 [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]（海特图¯什）。他的名字后面紧跟着“*属于 Shəkhanyāh（舍桦恩雅¯°）的子孙*”几个字（*以斯拉记* 8:2-3）。而我们这个 Shəkhanyāh（舍桦恩雅¯°）正好有一个孙子叫 [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（海特图¯什）。说的也许是同一家。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）从 [[Bavel|Bāvèl]]（巴¯苇勒）上来的时候，同行的有 [[Dawid|Dāwid]]（达¯威德）家的一个 [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]（海特图¯什）。他的名字后面紧跟着“*属于 ShəkhanYāh（舍桦恩雅¯°）的子孙*”几个字（*以斯拉记* 8:2-3）。而我们这个 ShəkhanYāh（舍桦恩雅¯°）正好有一个孙子叫 [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（海特图¯什）。说的也许是同一家。
 
 ## 另见
 
-家人：父亲 [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）。
+家人：父亲 [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（海˘纳恩雅¯°）。
 
-兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]（珀拉特雅¯°）、[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]（耶沙鄂雅¯°）、[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]（叻法¯雅¯°）、[[ʾArnan|ʾAřnān]]（阿尔纳¯恩）和 [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]（俄瓦德雅¯°）。
+兄弟：[[Pelatyah-fils-de-Ḥananyah|PəlatYāh]]（珀拉特雅¯°）、[[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]]（耶沙鄂雅¯°）、[[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]]（叻法¯雅¯°）、[[ʾArnan|ʾAřnān]]（阿尔纳¯恩）和 [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]]（俄瓦德雅¯°）。
 
-儿子：[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（舍玛鄂雅¯°）。
+儿子：[[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]]（舍玛鄂雅¯°）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh（舍桦恩雅¯°），ʾĀřaḥ（阿¯喇合）的儿子]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh（舍桦恩雅¯°），Yaḥăzīʾél（雅海˘济¯埃勒）的儿子]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh（舍桦恩雅¯°），Yəḥīʾél（耶希¯埃勒）的儿子]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh（舍桦恩雅¯°），和 Pařʿosh（帕尔俄什）一起点名的人]]
+- [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh（舍桦恩雅¯°），ʾĀřaḥ（阿¯喇合）的儿子]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh（舍桦恩雅¯°），YaḥăzīʾÉl（雅海˘济¯埃勒）的儿子]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh（舍桦恩雅¯°），YəḥīʾÉl（耶希¯埃勒）的儿子]]
+- [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh（舍桦恩雅¯°），和 Pařʿosh（帕尔俄什）一起点名的人]]
 
 ## 我们从哪里知道
 
@@ -48,3 +48,5 @@
 — · שְׁכַנְיָה
 
 叫这个名字的不止一个人；编号 7935 是他们共用的。
+
+Nature : personne

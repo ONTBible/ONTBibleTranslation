@@ -1,4 +1,4 @@
-# Shimřī（シㇺリー）、Shəmaʿyāh（シェ˘マʿァヤー）の息子
+# Shimřī（シㇺリー）、ShəmaʿYāh（シェ˘マʿァヤー）の息子
 
 ## 発音
 
@@ -20,9 +20,9 @@ Shimřī（シㇺリー）は[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿ�
 
 ## あわせて読む
 
-家：父[[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh]]（シェ˘マʿァヤー）。
+家：父[[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh]]（シェ˘マʿァヤー）。
 
-息子：[[Yedayah-fils-de-Shimri|Yədāyāh]]（イェ˘ダーヤー）。
+息子：[[Yedayah-fils-de-Shimri|YədāYāh]]（イェ˘ダーヤー）。
 
 ## 同じ名の人
 
@@ -30,7 +30,7 @@ Shimřī（シㇺリー）は[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿ�
 
 - [[Shimri-descendant-d-ʾElitsafan|Shimřī（シㇺリー）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子孫]]
 - [[Shimri-fils-de-Ḥosah|Shimřī（シㇺリー）、Ḥosāh（ʿホサー）の息子]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī（シㇺリー）、Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）の父]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī（シㇺリー）、YədīʿăʾÉl（イェ˘ディーʿア˘エーㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@ Shimřī（シㇺリー）は[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿ�
 — · שִׁמְרִי
 
 この名を持つ人は何人もいます。8113番は、その全員に共通の番号です。
+
+Nature : personne

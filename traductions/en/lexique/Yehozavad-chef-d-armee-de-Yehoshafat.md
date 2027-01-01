@@ -38,3 +38,5 @@ Two other people bear it.
 — · יְהוֹזָבָד
 
 Several people bear this name; the number 3075 belongs to all of them.
+
+Nature : personne

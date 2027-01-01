@@ -42,3 +42,5 @@ Otras tres personas lo llevan.
 — · חֲנֹךְ
 
 Varias personas llevan este nombre; el número 2585 es el de todas ellas.
+
+Nature : personne

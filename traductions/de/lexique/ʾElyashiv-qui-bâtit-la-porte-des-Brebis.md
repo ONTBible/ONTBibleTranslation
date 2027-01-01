@@ -14,9 +14,9 @@
 
 ## Der Erste bei der Arbeit
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] hat die Bewohner von [[Yerushalayim|Yəřūshālayim]] dazu gebracht, die Stadtmauer wieder aufzurichten. Das Buch geht dann um die ganze Baustelle, Tor für Tor, und nennt die, die bauen. Der erste ist ʾÈlyāshīv, der **kohén gādōl**, das Oberhaupt aller **kohănīm**.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] hat die Bewohner von [[Yerushalayim|Yəřūshālayim]] dazu gebracht, die Stadtmauer wieder aufzurichten. Das Buch geht dann um die ganze Baustelle, Tor für Tor, und nennt die, die bauen. Der erste ist ʾÈlyāshīv, der **kohén gādōl**, das Oberhaupt aller **kohănīm**.
 
-Er steht mit den Seinen auf, und sie bauen das Schaftor. Sie weihen es, dann setzen sie seine Torflügel ein (*Nehemia* 3:1). Sie bauen weiter bis zu zwei Türmen, dem von Méʾāh und dem von [[Ḥananʾel|Ḥănanʾél]].
+Er steht mit den Seinen auf, und sie bauen das Schaftor. Sie weihen es, dann setzen sie seine Torflügel ein (*Nehemia* 3:1). Sie bauen weiter bis zu zwei Türmen, dem von Méʾāh und dem von [[Ḥananʾel|ḤănanʾÉl]].
 
 ## Ein langes Haus
 
@@ -32,7 +32,7 @@ Acht weitere Personen tragen ihn.
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv aus der zweiten Familie von Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, Sänger, verheiratet mit einer Fremden]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, Sohn von Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, Sohn von ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, Sohn von ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén, zuständig für die Vorratskammern]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv, kohén der elften Dienstabteilung]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, Vater von Yəhōḥānān]]
@@ -48,3 +48,5 @@ Acht weitere Personen tragen ihn.
 — · אֶלְיָשִׁיב
 
 Mehrere Personen tragen diesen Namen; die Nummer 475 gehört ihnen allen.
+
+Nature : personne

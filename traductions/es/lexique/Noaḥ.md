@@ -79,3 +79,5 @@ Dónde se posa la *tévāh*: [[ʾĂřāřāt]].
 
 5146 · נֹחַ
 G3575 · Νῶε
+
+Nature : personne

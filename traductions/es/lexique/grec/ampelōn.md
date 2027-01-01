@@ -18,7 +18,7 @@ Hay que cercar, cavar, construir. Quien se tomó ese trabajo cuenta con la cosec
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra corresponde a una sola palabra hebrea: (*kèřèm* / כֶּרֶם | *ampelōn* / ἀμπελών), 66 de los 66 usos comparados.
 
-Un *kèřèm* puede ser un bien de familia. El rey [[ʾAḥʾav|ʾAḥʾāv]] quiere el de [[Navot|Nāvōth]] para hacer un huerto (*1 Reyes* 21:2). [[Navot|Nāvōth]] se niega: le viene de sus padres. Es también una imagen conocida. [[Yeshaʿyahu|Yəshaʿyāhū]] canta a un amigo que cuida su *kèřèm*, construye en él una torre, cava un lagar, y solo saca uvas malas (*Isaías* 5:2). Luego da la clave: «*el* kèřèm *de* **YHWH** *de los ejércitos es la casa* de [[Yisraʾel|Yisřāʾél]]» (*Isaías* 5:7).
+Un *kèřèm* puede ser un bien de familia. El rey [[ʾAḥʾav|ʾAḥʾāv]] quiere el de [[Navot|Nāvōth]] para hacer un huerto (*1 Reyes* 21:2). [[Navot|Nāvōth]] se niega: le viene de sus padres. Es también una imagen conocida. [[Yeshaʿyahu|YəshaʿYāhū]] canta a un amigo que cuida su *kèřèm*, construye en él una torre, cava un lagar, y solo saca uvas malas (*Isaías* 5:2). Luego da la clave: «*el* kèřèm *de* **YHWH** *de los ejércitos es la casa* de [[Yisraʾel|YisřāʾÉl]]» (*Isaías* 5:7).
 
 ### Los que trabajan en él
 

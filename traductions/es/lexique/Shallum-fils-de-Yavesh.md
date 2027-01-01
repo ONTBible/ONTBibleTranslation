@@ -15,13 +15,13 @@
 
 ## Un asesinato delante de todos
 
-En [[Shomron|Shoməřōn]] reina desde hace seis meses [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]], último heredero de una familia que está en el poder desde hace cuatro generaciones. Shallūm conspira contra él. No lo mata en secreto: lo hiere delante del pueblo, y luego reina en su lugar (*2 Reyes* 15:10). El libro no explica qué quería.
+En [[Shomron|Shoməřōn]] reina desde hace seis meses [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh]], último heredero de una familia que está en el poder desde hace cuatro generaciones. Shallūm conspira contra él. No lo mata en secreto: lo hiere delante del pueblo, y luego reina en su lugar (*2 Reyes* 15:10). El libro no explica qué quería.
 
 ## Un mes de reinado
 
 ==Aguanta un mes.== [[Menaḥem-fils-de-Gadi|Mənaḥém]], hijo de [[Gadi|Gādī]], sube de [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], la antigua capital. Entra en [[Shomron|Shoməřōn]], mata a Shallūm y llega a ser **mèlèkh** (*2 Reyes* 15:13-14).
 
-El libro de los *Reyes* juzga a cada **mèlèkh** de [[Yisraʾel|Yisřāʾél]], casi siempre mal. Sobre Shallūm no da ninguna opinión. Solo remite a otro libro, hoy perdido, para «*la conspiración que urdió*» (*2 Reyes* 15:15).
+El libro de los *Reyes* juzga a cada **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], casi siempre mal. Sobre Shallūm no da ninguna opinión. Solo remite a otro libro, hoy perdido, para «*la conspiración que urdió*» (*2 Reyes* 15:15).
 
 ## Ver también
 
@@ -33,16 +33,16 @@ Otras doce personas lo llevan.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, hijo de Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, hijo de Tiqwāh]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, tío de Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, tío de YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, portero casado con una extranjera]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, padre de Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, padre de Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, padre de MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, padre de YəḥizqiYYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm de la segunda familia de Bānī]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, hijo de Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, hijo de Qōřéʾ]]
 - [[Shallum-fils-de-Sismay|Shallūm, hijo de Sismay]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, hijo de Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, hijo de Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, hijo de YoʾshiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -55,3 +55,5 @@ Otras doce personas lo llevan.
 — · שַׁלּוּם
 
 Varias personas llevan este nombre; el número 7967 es el de todas ellas.
+
+Nature : personne

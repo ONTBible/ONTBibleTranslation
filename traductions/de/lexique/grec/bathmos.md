@@ -13,7 +13,7 @@ Du steigst eine Stufe hinauf und stehst ein wenig höher. Der (*bathmos* / βα�
 
 Ein Brief sagt es von denen, die gut gedient haben: „*Sie erwerben sich einen schönen* bathmon *und viel Freimut*“ (*1. Timotheus* 3:13). Ein höherer Rang oder ein fester Stand? Der Vers sagt es nicht genauer.
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht er an fünf von sechs Stellen (*maʿălāh* / מַעֲלָה | *bathmos* / βαθμός), der Stufe. Das sind zum Beispiel die Stufen, auf denen der Schatten zur Zeit von [[Ḥizqiyyahu|Ḥizqiyyāhū]] um zehn Stufen zurückgeht (*2. Könige* 20:11).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht er an fünf von sechs Stellen (*maʿălāh* / מַעֲלָה | *bathmos* / βαθμός), der Stufe. Das sind zum Beispiel die Stufen, auf denen der Schatten zur Zeit von [[Ḥizqiyyahu|ḤizqiYYāhū]] um zehn Stufen zurückgeht (*2. Könige* 20:11).
 
 ## Woher wir das wissen
 

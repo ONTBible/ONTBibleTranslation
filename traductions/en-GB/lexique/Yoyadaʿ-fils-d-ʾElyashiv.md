@@ -16,7 +16,7 @@
 
 ## The son sent away
 
-Another of his sons marries into the family of [[Sanvallat]] the [[Ḥoroni|Ḥořonī]]. This man had done everything to stop the work on the wall. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the governor, drives the young husband out (*Nehemiah* 13:28).
+Another of his sons marries into the family of [[Sanvallat]] the [[Ḥoroni|Ḥořonī]]. This man had done everything to stop the work on the wall. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], the governor, drives the young husband out (*Nehemiah* 13:28).
 
 For him, it is serious, because the family of the high **kohén** is not a family like the others. The *tōřāh* asks him to choose a wife from among his people (*Leviticus* 21:14). The text keeps no word of Yōyādāʿ's.
 
@@ -43,3 +43,5 @@ One other person bears it.
 — · יוֹיָדָע
 
 Several people bear this name; the number 3111 belongs to all of them.
+
+Nature : personne

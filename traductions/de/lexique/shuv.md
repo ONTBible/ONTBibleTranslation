@@ -32,7 +32,7 @@ Am Ende heißt es von [[Rut|Řūth]], sie sei aus [[Moʾav|Mōʾāv]] „*zurüc
 
 ## Zu jemandem zurückkommen
 
-Die **nəvīʾīm** haben dieses Verb von der Straße geholt, um mit einem ganzen Volk zu reden. „*Kehr um, [[Yisraʾel|Yisřāʾél]], bis zu **YHWH**, deinem* **ʾĔlohīm**“ (*Hosea* 14:2 (14:1)). In *Amos* 4 kommt derselbe Vorwurf fünfmal, wie ein Refrain: „*Und ihr seid nicht umgekehrt bis zu mir.*“
+Die **nəvīʾīm** haben dieses Verb von der Straße geholt, um mit einem ganzen Volk zu reden. „*Kehr um, [[Yisraʾel|YisřāʾÉl]], bis zu **YHWH**, deinem* **ʾĔlohīm**“ (*Hosea* 14:2 (14:1)). In *Amos* 4 kommt derselbe Vorwurf fünfmal, wie ein Refrain: „*Und ihr seid nicht umgekehrt bis zu mir.*“
 
 Und es geht in beide Richtungen: „*Kehrt um zu mir, und ich werde umkehren zu euch*“ (*Maleachi* 3:7).
 
@@ -54,7 +54,7 @@ Ein Besucher kündigt [[ʾAvraham|ʾAvřāhām]] einen Sohn an: *shōv ʾāshūv
 
 ## Formes
 
-shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · yatsoʾ wa-shuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
+shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
 
 ## Source
 

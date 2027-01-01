@@ -28,3 +28,5 @@ Die Kinder: [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], [[Rinnah|Řinnāh]], [[Ben-Ḥa
 ## Source
 
 7889 · שִׁימוֹן
+
+Nature : personne

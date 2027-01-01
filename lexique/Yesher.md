@@ -29,3 +29,5 @@ Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Shovav-fils-de-Kalev|Sh�
 ## Source
 
 3475 · יֵשֶׁר
+
+Nature : personne

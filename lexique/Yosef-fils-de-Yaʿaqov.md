@@ -54,7 +54,7 @@ Le grec l'appelle (*Iōsēf* / Ἰωσήφ). Il suit l'hébreu (*Yōséf* / יו
 
 ## Voir aussi
 
-Ses parents : [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] son père et [[Raḥel|Řāḥél]] sa mère.
+Ses parents : [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]] son père et [[Raḥel|Řāḥél]] sa mère.
 
 Ses frères et sœurs : [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Dinah|Dīnāh]] et [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
@@ -67,12 +67,12 @@ Ses enfants : [[Menashsheh-fils-de-Yosef|Mənashshèh]] et [[ʾEfrayim-fils-de-Y
 Neuf autres personnes le portent.
 
 - [[Yosef-de-Harimataia|Yōséf de Harimathaia]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la famille de Shəvanyāh]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la famille de ShəvanYāh]]
 - [[Yosef-de-la-seconde-famille-de-Bani|Yōséf de la seconde famille de Bānī]]
 - [[Yosef-appele-Barsabbas|Yōséf, appelé Barsabbas]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf, fils d'ʾĀsāf]]
 - [[Yosef-fils-de-Ionan|Yōséf, fils de Iōnan]]
-- [[Yosef-fils-de-Mattityah|Yōséf, fils de Mattithyāh]]
+- [[Yosef-fils-de-Mattityah|Yōséf, fils de MattithYāh]]
 - [[Yosef-pere-de-Yigʾal|Yōséf, père de Yigʾāl]]
 - [[Yosef-epoux-de-Miryam|Yōséf, époux de Miřyām]]
 
@@ -89,3 +89,5 @@ Neuf autres personnes le portent.
 G2501 · Ἰωσήφ
 
 Plusieurs personnes portent ce nom ; le numéro 3130 est le leur à toutes.
+
+Nature : personne

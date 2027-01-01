@@ -14,7 +14,7 @@
 
 ## La tercera suerte
 
-Ḥāřim es **kohén**: sirve en el altar. En tiempos de [[Dawid|Dāwid]], a las familias como la suya se las reparte en veinticuatro turnos. La suerte le da el tercero, después de [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]] (*1 Crónicas* 24:8).
+Ḥāřim es **kohén**: sirve en el altar. En tiempos de [[Dawid|Dāwid]], a las familias como la suya se las reparte en veinticuatro turnos. La suerte le da el tercero, después de [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh]] (*1 Crónicas* 24:8).
 
 ## Mil diecisiete
 
@@ -22,9 +22,9 @@ La familia atraviesa el exilio. En la vuelta de [[Bavel|Bāvèl]] se cuentan mil
 
 ## Una lista de hombres casados
 
-Más tarde, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] hace elaborar la lista de los hombres que se han casado con mujeres de otros pueblos. Cinco de ellos son hijos de Ḥāřim: [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]], [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]], [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]], [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] y [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]] (*Esdras* 10:21).
+Más tarde, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] hace elaborar la lista de los hombres que se han casado con mujeres de otros pueblos. Cinco de ellos son hijos de Ḥāřim: [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh]], [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliYYāh]], [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh]], [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl]] y [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziYYāh]] (*Esdras* 10:21).
 
-Diez versículos más adelante, el nombre de Ḥāřim vuelve con otros hombres (*Esdras* 10:31). Pero la lista va entonces por la gente común de [[Yisraʾel|Yisřāʾél]], y ya no por los **kohănīm**. Se trata probablemente de otra familia. La vuelta de [[Bavel|Bāvèl]] conoce, en efecto, dos que llevan este nombre.
+Diez versículos más adelante, el nombre de Ḥāřim vuelve con otros hombres (*Esdras* 10:31). Pero la lista va entonces por la gente común de [[Yisraʾel|YisřāʾÉl]], y ya no por los **kohănīm**. Se trata probablemente de otra familia. La vuelta de [[Bavel|Bāvèl]] conoce, en efecto, dos que llevan este nombre.
 
 ## El mismo nombre
 
@@ -32,7 +32,7 @@ Otras tres personas lo llevan.
 
 - [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim, antepasado de 320 hombres que volvieron]]
 - [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim, jefe del pueblo que firma el compromiso]]
-- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim, padre de Malkiyyāh]]
+- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim, padre de MalkiYYāh]]
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Otras tres personas lo llevan.
 — · חָרִם
 
 Varias personas llevan este nombre; el número 2766 es el de todas ellas.
+
+Nature : personne

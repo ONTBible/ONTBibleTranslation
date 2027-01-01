@@ -1,4 +1,4 @@
-# Shəkhanyāhū, kohén der zehnten Dienstabteilung
+# ShəkhanYāhū, kohén der zehnten Dienstabteilung
 
 ## Aussprache
 
@@ -13,17 +13,17 @@
 
 ## Der **Shém**
 
-(*Shəkhanyāhū* / שְׁכַנְיָהוּ) bedeutet „**YHWH** hat seine Wohnung errichtet“. Der Name endet mit Yāhū, einer Kurzform von **YHWH**.
+(*ShəkhanYāhū* / שְׁכַנְיָהוּ) bedeutet „**YHWH** hat seine Wohnung errichtet“. Der Name endet mit Yāhū, einer Kurzform von **YHWH**.
 
 ## Die zehnte Dienstabteilung
 
-Die vierundzwanzig Familien von **kohănīm** werden ausgelost. [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]] hat die neunte Dienstabteilung und Shəkhanyāhū die zehnte (*1. Chronik* 24:11). Sein Name passt zu diesem Augenblick. [[Dawid|Dāwid]] bereitet das Haus vor, in dem **YHWH** wohnen wird, und diese Familien werden dort der Reihe nach dienen. Ein Shəkhanyāh wird später unter den Oberhäuptern der **kohănīm** genannt, die aus [[Bavel|Bāvèl]] zurückgekommen sind (*Nehemia* 12:3). Vielleicht kommt er aus derselben Familie.
+Die vierundzwanzig Familien von **kohănīm** werden ausgelost. [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]] hat die neunte Dienstabteilung und ShəkhanYāhū die zehnte (*1. Chronik* 24:11). Sein Name passt zu diesem Augenblick. [[Dawid|Dāwid]] bereitet das Haus vor, in dem **YHWH** wohnen wird, und diese Familien werden dort der Reihe nach dienen. Ein ShəkhanYāh wird später unter den Oberhäuptern der **kohănīm** genannt, die aus [[Bavel|Bāvèl]] zurückgekommen sind (*Nehemia* 12:3). Vielleicht kommt er aus derselben Familie.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Shekhanyahu-distributeur-dans-les-villes-des-kohanim|Shəkhanyāhū, Verteiler in den Städten der kohănīm]]
+- [[Shekhanyahu-distributeur-dans-les-villes-des-kohanim|ShəkhanYāhū, Verteiler in den Städten der kohănīm]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · שְׁכַנְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 7935 gehört ihnen allen.
+
+Nature : personne

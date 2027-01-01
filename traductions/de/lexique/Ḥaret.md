@@ -33,3 +33,5 @@ Der, der ihn dorthin schickt: [[Gad-le-naviʾ|Gād]]. Der, der sich dort verstec
 ## Source
 
 2802 · חֶרֶת
+
+Nature : lieu

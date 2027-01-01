@@ -38,3 +38,5 @@
 ## Source
 
 G882 · Ἀχαΐα
+
+Nature : lieu

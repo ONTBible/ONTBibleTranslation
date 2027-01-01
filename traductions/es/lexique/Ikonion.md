@@ -47,3 +47,5 @@ De dónde vienen: [[Antiokheia-de-Pisidia|Antiokheia]]. Adónde huyen: [[Lustra]
 G2430 · Ἰκόνιον
 
 Este nombre solo nos llega por el griego.
+
+Nature : lieu

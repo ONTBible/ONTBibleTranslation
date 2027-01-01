@@ -25,7 +25,7 @@ Yigʾāl（イィㇰ゙アーㇽ゚）は、[[Kenaʿan|Kənaʿan]]（ケ˘ナʿ�
 ほかに2人がこの名を持っています。
 
 - [[Yigʾal-fils-de-Natan|Yigʾāl（イィㇰ゙アーㇽ゚）、Nāthān（ナーサ゚ーン）の息子]]
-- [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl（イィㇰ゙アーㇽ゚）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
+- [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl（イィㇰ゙アーㇽ゚）、ShəmaʿYāh（シェ˘マʿァヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -38,3 +38,5 @@ Yigʾāl（イィㇰ゙アーㇽ゚）は、[[Kenaʿan|Kənaʿan]]（ケ˘ナʿ�
 — · יִגְאָל
 
 この名を持つ人は何人もいます。3008番は、その全員に共通の番号です。
+
+Nature : personne

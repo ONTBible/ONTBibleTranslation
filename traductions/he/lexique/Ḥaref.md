@@ -32,3 +32,5 @@
 ## Source
 
 2780 · חָרֵף
+
+Nature : personne

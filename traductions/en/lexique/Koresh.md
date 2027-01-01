@@ -46,3 +46,5 @@ His kingdom: [[Pāřas]], and [[Madai|Māday]] at its side. The one whose work h
 ## Source
 
 3566 + 3567 · כּוֹרֶשׁ
+
+Nature : personne

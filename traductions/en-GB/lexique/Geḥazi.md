@@ -42,3 +42,5 @@ His master: [[ʾĔlīshāʿ]]. The man he runs after: [[Naʿămān]]. The place 
 ## Source
 
 1522 · גֵּיחֲזִי
+
+Nature : personne

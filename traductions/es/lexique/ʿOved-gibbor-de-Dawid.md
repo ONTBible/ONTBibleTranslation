@@ -24,8 +24,8 @@ Otras cuatro personas lo llevan.
 
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd, hijo de ʾÈflāl]]
 - [[ʿOved|ʿŌvéd, hijo de Boʿaz]]
-- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, hijo de Shəmaʿyāh]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, padre de ʿĂzařyāhū]]
+- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, hijo de ShəmaʿYāh]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, padre de ʿĂzařYāhū]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras cuatro personas lo llevan.
 — · עוֹבֵד
 
 Varias personas llevan este nombre; el número 5744 es el de todas ellas.
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 So heißt ein See, (*Akherousa* / Ἀχέρουσα). [[ʾadam|ʾĀdām]] ist gerade gestorben. Die **malʾākhīm** rufen, dass **ʾĔlohīm** Mitleid mit ihm hatte. Da „*trug*“ einer der *Serafim* mit den sechs Flügeln „[[ʾadam|ʾĀdām]] *fort zum See* Akherousa *und wusch ihn vor* **ʾĔlohīm**“ (*Apokalypse des Mose*, Kapitel 37).
 
-[[ʾadam|ʾĀdām]] bleibt drei Stunden liegen. Dann streckt der Herr aller Dinge die Hände aus, richtet ihn auf und übergibt ihn [[Mikhaʾel|Mīkhāʾél]], der ihn in den Garten bringen soll.
+[[ʾadam|ʾĀdām]] bleibt drei Stunden liegen. Dann streckt der Herr aller Dinge die Hände aus, richtet ihn auf und übergibt ihn [[Mikhaʾel|MīkhāʾÉl]], der ihn in den Garten bringen soll.
 
 Die Erzählung sagt weder, wo dieser See liegt, noch woher sein Name kommt.
 

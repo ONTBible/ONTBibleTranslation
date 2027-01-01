@@ -1,4 +1,4 @@
-# Dāniyyéʾl of the family of ʾĪthāmāř
+# DāniyyÉʾl of the family of ʾĪthāmāř
 
 ## Pronunciation
 
@@ -9,19 +9,19 @@
 
 ## The **Shém**
 
-(*Dāniyyéʾl* / דָּנִיֵּאל) means “**ʾÉl** is my judge”. **ʾÉl** is a name of God. The [[Daniyyeʾl|Dāniyyéʾl]] of the lions' pit bears the same name.
+(*DāniyyÉʾl* / דָּנִיֵּאל) means “**ʾÉl** is my judge”. **ʾÉl** is a name of God. The [[Daniyyeʾl|DāniyyÉʾl]] of the lions' pit bears the same name.
 
 ## A kohén on the road home
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] leaves [[Bavel|Bāvèl]] for [[Yerushalayim|Yəřūshālayim]] and writes down the heads of families who are leaving with him. Dāniyyéʾl is the second. He descends from [[ʾItamar|ʾĪthāmāř]], a son of [[ʾAharon|ʾAhăřon]]: so it is a family of **kohănīm**, those who serve at the sanctuary (*Ezra* 8:2).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] leaves [[Bavel|Bāvèl]] for [[Yerushalayim|Yəřūshālayim]] and writes down the heads of families who are leaving with him. DāniyyÉʾl is the second. He descends from [[ʾItamar|ʾĪthāmāř]], a son of [[ʾAharon|ʾAhăřon]]: so it is a family of **kohănīm**, those who serve at the sanctuary (*Ezra* 8:2).
 
-Later, the people pledge in writing to follow the *tōřāh*, the instructions of [[Mosheh|Moshèh]]. A Dāniyyéʾl sets his seal on it among the **kohănīm** (*Nehemiah* 10:7 (10:6)). He is perhaps the same man. The text does not say.
+Later, the people pledge in writing to follow the *tōřāh*, the instructions of [[Mosheh|Moshèh]]. A DāniyyÉʾl sets his seal on it among the **kohănīm** (*Nehemiah* 10:7 (10:6)). He is perhaps the same man. The text does not say.
 
 ## The same name
 
 One other person bears it.
 
-- [[Daniyyeʾl|Dāniyyéʾl, exiled to Bāvèl]]
+- [[Daniyyeʾl|DāniyyÉʾl, exiled to Bāvèl]]
 
 ## How we know this
 
@@ -34,3 +34,5 @@ One other person bears it.
 — · דָּנִיֵּאל
 
 The number 1841 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

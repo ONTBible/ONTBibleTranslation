@@ -14,9 +14,9 @@
 
 ## Una familia que no se ve
 
-ʿUzzī es de la familia de los **kohănīm**, los que sirven en el santuario. Es hijo de [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] y padre de [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] (*1 Crónicas* 5:31-32 (6:5-6)). Ocupa el sexto lugar, si se cuenta a [[ʾAharon|ʾAhăřon]] como el primero.
+ʿUzzī es de la familia de los **kohănīm**, los que sirven en el santuario. Es hijo de [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] y padre de [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]] (*1 Crónicas* 5:31-32 (6:5-6)). Ocupa el sexto lugar, si se cuenta a [[ʾAharon|ʾAhăřon]] como el primero.
 
-En tiempos de la infancia de [[Shemuʾel|Shəmūʾél]], el santuario está en [[Shiloh]]. El **kohén** se llama [[ʿEli-kohen-à-Shiloh|ʿÉlī]] (*1 Samuel* 1:9). ==Ahora bien, [[ʿEli-kohen-à-Shiloh|ʿÉlī]] no está en la lista de ʿUzzī.== Otra rama servía, pues, en [[Shiloh]]. ¿Qué hacía la familia de ʿUzzī durante ese tiempo? El texto no lo dice.
+En tiempos de la infancia de [[Shemuʾel|ShəmūʾÉl]], el santuario está en [[Shiloh]]. El **kohén** se llama [[ʿEli-kohen-à-Shiloh|ʿÉlī]] (*1 Samuel* 1:9). ==Ahora bien, [[ʿEli-kohen-à-Shiloh|ʿÉlī]] no está en la lista de ʿUzzī.== Otra rama servía, pues, en [[Shiloh]]. ¿Qué hacía la familia de ʿUzzī durante ese tiempo? El texto no lo dice.
 
 ## Guardado en los registros
 
@@ -26,13 +26,13 @@ Sin embargo, su nombre no se perdió. Está escrito una segunda vez en las *Cró
 
 Su casa: [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]], su padre.
 
-Su hijo: [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]].
+Su hijo: [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]].
 
 ## El mismo nombre
 
 Otras seis personas lo llevan.
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī de la familia de Yədaʿyāh]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī de la familia de YədaʿYāh]]
 - [[ʿUzzi-fils-de-Belaʿ|ʿUzzī, hijo de Bèlaʿ]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī, hijo de Bānī]]
 - [[ʿUzzi-fils-de-Mikhri|ʿUzzī, hijo de Mikhřī]]
@@ -51,3 +51,5 @@ Otras seis personas lo llevan.
 — · עֻזִּי
 
 Varias personas llevan este nombre; el número 5813 es el de todas ellas.
+
+Nature : personne

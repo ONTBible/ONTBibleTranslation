@@ -29,3 +29,5 @@ The man is there too. ==“*Seeing the healed man standing with them, they had n
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

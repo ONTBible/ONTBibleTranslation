@@ -14,7 +14,7 @@
 
 En el centro, un trono. Un arcoíris está «kuklothen *del trono*» (*Apocalipsis* 4:3). Otros veinticuatro tronos están dispuestos de la misma manera (*Apocalipsis* 4:4). ==Todo se coloca en relación con el centro.== Después la palabra se aplica a los cuatro vivientes: «kuklothen *y por dentro están llenos de ojos*» (*Apocalipsis* 4:8).
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, traduce casi siempre (*sāvīv* / סָבִיב | *kuklothen* / κυκλόθεν), «alrededor»: 60 de las 65 veces. [[Yeḥezqeʾl|Yəḥèzqéʾl]] emplea esa palabra hebrea en su propia visión, para unas ruedas «*llenas de ojos* sāvīv» (*Ezequiel* 1:18).
+En la Septuaginta, la traducción griega de la Biblia hebrea, traduce casi siempre (*sāvīv* / סָבִיב | *kuklothen* / κυκλόθεν), «alrededor»: 60 de las 65 veces. [[Yeḥezqeʾl|YəḥèzqÉʾl]] emplea esa palabra hebrea en su propia visión, para unas ruedas «*llenas de ojos* sāvīv» (*Ezequiel* 1:18).
 
 ## Cómo lo sabemos
 

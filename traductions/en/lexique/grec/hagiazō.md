@@ -19,7 +19,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly for (*
 
 ### “May your **Shém** be set apart”
 
-“*Our Father, you who are in the* **shāmayim**, hagiasthētō *your* **Shém**” (*Matthew* 6:9). “Hallowed be thy name” has become so familiar that people no longer hear it. No one here is making the **Shém** better: the prayer asks that it be treated as what is set apart. In [[Yeḥezqeʾl|Yəḥèzqéʾl]], **YHWH** says that he will do it himself, with the verb *qādash*, for his **Shém** profaned among the **gōyim** (*Ezekiel* 36:23).
+“*Our Father, you who are in the* **shāmayim**, hagiasthētō *your* **Shém**” (*Matthew* 6:9). “Hallowed be thy name” has become so familiar that people no longer hear it. No one here is making the **Shém** better: the prayer asks that it be treated as what is set apart. In [[Yeḥezqeʾl|YəḥèzqÉʾl]], **YHWH** says that he will do it himself, with the verb *qādash*, for his **Shém** profaned among the **gōyim** (*Ezekiel* 36:23).
 
 ### Set apart in order to be sent
 

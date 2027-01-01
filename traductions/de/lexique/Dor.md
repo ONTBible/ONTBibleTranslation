@@ -39,3 +39,5 @@ Der, dem sie anvertraut ist: [[Ben-ʾAvinadav|Ben-ʾĂvīnādāv]]. Die Städte,
 ## Source
 
 1756 · דּוֹר
+
+Nature : lieu

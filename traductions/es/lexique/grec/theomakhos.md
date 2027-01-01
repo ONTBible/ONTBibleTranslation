@@ -10,7 +10,7 @@
 
 ## Lo que dice la palabra
 
-El consejo quiere dar muerte a los **shəlīḥīm**. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], que enseña la *Tōřāh*, se levanta y aconseja dejarlos en paz. Si el asunto viene de los hombres, se deshará. Si viene de **ʾĔlohīm**, no se podrá deshacer. Y añade este temor: «*no sea que resulten ser* theomakhoi» (*Hechos de los Apóstoles* 5:39).
+El consejo quiere dar muerte a los **shəlīḥīm**. [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], que enseña la *Tōřāh*, se levanta y aconseja dejarlos en paz. Si el asunto viene de los hombres, se deshará. Si viene de **ʾĔlohīm**, no se podrá deshacer. Y añade este temor: «*no sea que resulten ser* theomakhoi» (*Hechos de los Apóstoles* 5:39).
 
 (*theomakhos* / θεομάχος) une *theos* y *makhomai*, «pelear»: el que pelea contra **ʾĔlohīm**. Los griegos tenían esta palabra para los Gigantes.
 

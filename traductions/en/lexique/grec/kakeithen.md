@@ -23,7 +23,7 @@ Elsewhere too, the word turns the page. “Kakeithen *having gone out, they were
 
 ### From place to time
 
-Once, there is no road. [[Shaʾul-de-Tarsos|Shāʾūl]] is summing up the history of [[Yisraʾel|Yisřāʾél]]: there were judges, until [[Shemuʾel|Shəmūʾél]]. “Kakeithen *they asked for a king*” (*Acts of the Apostles* 13:21). “From there” here means “from that moment on”.
+Once, there is no road. [[Shaʾul-de-Tarsos|Shāʾūl]] is summing up the history of [[Yisraʾel|YisřāʾÉl]]: there were judges, until [[Shemuʾel|ShəmūʾÉl]]. “Kakeithen *they asked for a king*” (*Acts of the Apostles* 13:21). “From there” here means “from that moment on”.
 
 ## How we know this
 

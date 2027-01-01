@@ -22,7 +22,7 @@ Ihr Reichtum läuft auf vier Beinen. König [[Yehoshafat|Yəhōshāfāt]] bringe
 
 Unter [[Yoram-fils-de-Yehoshafat|Yəhōřām]], dem Sohn von [[Yehoshafat|Yəhōshāfāt]], wird alles anders. Sie ziehen mit den [[Pelishtim|Pəlishtīm]] gegen [[Yehudah|Yəhūdāh]] herauf und räumen das Haus des Königs leer. Sie führen seine Frauen und seine Söhne weg, bis auf den jüngsten (*2. Chronik* 21:16-17).
 
-Als [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] die Mauern von [[Yerushalayim|Yəřūshālayim]] wieder aufrichtet, verspottet ihn einer von ihnen, [[Geshem|Gèshèm]], zusammen mit [[Sanvallat|Sanvallat]] und [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] (*Nehemia* 2:19). Die Mauern wachsen, und der Zorn wächst mit (*Nehemia* 4:1 (4:7)).
+Als [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] die Mauern von [[Yerushalayim|Yəřūshālayim]] wieder aufrichtet, verspottet ihn einer von ihnen, [[Geshem|Gèshèm]], zusammen mit [[Sanvallat|Sanvallat]] und [[Toviyyah-l-ʿAmmoni|TōviYYāh]] (*Nehemia* 2:19). Die Mauern wachsen, und der Zorn wächst mit (*Nehemia* 4:1 (4:7)).
 
 ## Auf Griechisch
 
@@ -47,3 +47,5 @@ Der mit Namen genannte Mann: [[Geshem|Gèshèm]]. Der König mit den Widdern: [[
 
 6163 · עַרְבִי
 G688 · Ἀραβία
+
+Nature : peuple

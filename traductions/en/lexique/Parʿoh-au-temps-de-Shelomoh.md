@@ -20,11 +20,11 @@ Later, he builds her a separate house (*1 Kings* 7:8). The book of *Chronicles* 
 
 ## A city as a gift
 
-Pařʿoh goes up with his army against [[Gezer|Gèzèř]], a city that [[Yisraʾel|Yisřāʾél]] had never emptied of its former inhabitants. ==He takes it, burns it, kills those who live there, then gives it to his daughter for her wedding== (*1 Kings* 9:16). [[Shelomoh|Shəlomoh]] will only have to rebuild it.
+Pařʿoh goes up with his army against [[Gezer|Gèzèř]], a city that [[Yisraʾel|YisřāʾÉl]] had never emptied of its former inhabitants. ==He takes it, burns it, kills those who live there, then gives it to his daughter for her wedding== (*1 Kings* 9:16). [[Shelomoh|Shəlomoh]] will only have to rebuild it.
 
 ## The refugee child
 
-The same book tells another story, which began in the time of [[Dawid|Dāwid]]. The army of [[Yisraʾel|Yisřāʾél]] has killed the men of [[ʾEdom|ʾĔdōm]]. A little boy of the royal family, [[Hadad-adversaire-de-Shelomoh|Hădad]], escapes with servants of his father and arrives in [[Mitsrayim|Mitsřayim]].
+The same book tells another story, which began in the time of [[Dawid|Dāwid]]. The army of [[Yisraʾel|YisřāʾÉl]] has killed the men of [[ʾEdom|ʾĔdōm]]. A little boy of the royal family, [[Hadad-adversaire-de-Shelomoh|Hădad]], escapes with servants of his father and arrives in [[Mitsrayim|Mitsřayim]].
 
 Pařʿoh gives him a house, bread and land (*1 Kings* 11:18). He grows fond of him and has him marry the sister of [[Taḥpenes|Taḥpənés]], his queen. The child who is born, [[Genuvat|Gənuvath]], grows up in the palace with the sons of Pařʿoh.
 
@@ -47,11 +47,11 @@ Eight other people bear it.
 - [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh of the departure from Mitsřayim]]
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, in the time of ʾAvřām]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, in the time of Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, in the time of Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, in the time of ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, the one of the cup of wine]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, father of Bithyāh]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, father of BithYāh]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, who throws the boys into the river]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ in the time of Tsidqiyyāhū]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ in the time of TsidqiYYāhū]]
 
 ## How we know this
 
@@ -65,3 +65,5 @@ Eight other people bear it.
 — · פַּרְעֹה
 
 Several people bear this name; the number 6547 belongs to all of them.
+
+Nature : personne

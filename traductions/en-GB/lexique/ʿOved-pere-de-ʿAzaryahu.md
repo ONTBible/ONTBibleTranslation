@@ -1,4 +1,4 @@
-# ʿŌvéd, father of ʿĂzařyāhū
+# ʿŌvéd, father of ʿĂzařYāhū
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## Father of an officer
 
-The son of ʿŌvéd is called [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū]]. He commands a hundred men, and he is the third of the officers who bind themselves with [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] to put an end to the reign of [[ʿAtalyah|ʿĂthalyāhū]] (*2 Chronicles* 23:1).
+The son of ʿŌvéd is called [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū]]. He commands a hundred men, and he is the third of the officers who bind themselves with [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] to put an end to the reign of [[ʿAtalyah|ʿĂthalYāhū]] (*2 Chronicles* 23:1).
 
 We know nothing else about this ʿŌvéd. His name is known above all from [[ʿOved|an ancestor of Dāwid]], the son to whom [[Rut|Řūth]] gives birth at [[Beit-Leḥem|Béth Lèḥèm]] (*Ruth* 4:17). This one lives much later, when a descendant of [[Dawid|Dāwid]] is in danger.
 
 ## See also
 
-Son: [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū]].
+Son: [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū]].
 
 ## The same name
 
@@ -28,7 +28,7 @@ Four other people bear it.
 
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd, son of ʾÈflāl]]
 - [[ʿOved|ʿŌvéd, son of Boʿaz]]
-- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, son of Shəmaʿyāh]]
+- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, son of ShəmaʿYāh]]
 - [[ʿOved-gibbor-de-Dawid|ʿŌvéd, gibbōř of Dāwid]]
 
 ## How we know this
@@ -42,3 +42,5 @@ Four other people bear it.
 — · עוֹבֵד
 
 Several people bear this name; the number 5744 belongs to all of them.
+
+Nature : personne

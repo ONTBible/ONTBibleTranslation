@@ -72,3 +72,5 @@ Nine other people bear it.
 G2976 · Λάζαρος
 
 His name comes to us only from the Greek of *John*, Λάζαρος, from the short form *Laʿzāř* (לעזר), which the Hebrew text of the Bible does not have. Dictionaries number this name 499.
+
+Nature : personne

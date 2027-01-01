@@ -25,3 +25,5 @@ El asunto queda escrito en el libro del reino, y luego se olvida. Una noche en q
 ## Source
 
 904 · בִּגְתָן
+
+Nature : personne

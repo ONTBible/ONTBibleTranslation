@@ -1,4 +1,4 @@
-# Zikhřī（ズィッㇶリー）、Yōʾél（ヨーエーㇽ゚）の父
+# Zikhřī（ズィッㇶリー）、YōʾÉl（ヨーエーㇽ゚）の父
 
 ## 発音
 
@@ -13,17 +13,17 @@
 
 ## 息子のために挙がる名
 
-Zikhřī（ズィッㇶリー）の息子[[Yoʾel-fils-de-Zikhri|Yōʾél]]（ヨーエーㇽ゚）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む[[Binyamin|Binyāmin]]（ビンヤーミン）の男たちの責任者です（*ネヘミヤ記* 11:9）。[[Yoʾel-fils-de-Zikhri|Yōʾél]]（ヨーエーㇽ゚）は広く使われていた名で、父の名を聞けば、どの[[Yoʾel-fils-de-Zikhri|Yōʾél]]（ヨーエーㇽ゚）のことかが分かります。*歴代誌*は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族にZikhřī（ズィッㇶリー）を三人挙げています（*歴代誌上* 8:19、23、27）。つまりそこでは、よくある名でした。その三人のうち、[[Yoʾel-fils-de-Zikhri|Yōʾél]]（ヨーエーㇽ゚）という人の父だとされている人はいません。
+Zikhřī（ズィッㇶリー）の息子[[Yoʾel-fils-de-Zikhri|YōʾÉl]]（ヨーエーㇽ゚）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む[[Binyamin|Binyāmin]]（ビンヤーミン）の男たちの責任者です（*ネヘミヤ記* 11:9）。[[Yoʾel-fils-de-Zikhri|YōʾÉl]]（ヨーエーㇽ゚）は広く使われていた名で、父の名を聞けば、どの[[Yoʾel-fils-de-Zikhri|YōʾÉl]]（ヨーエーㇽ゚）のことかが分かります。*歴代誌*は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族にZikhřī（ズィッㇶリー）を三人挙げています（*歴代誌上* 8:19、23、27）。つまりそこでは、よくある名でした。その三人のうち、[[Yoʾel-fils-de-Zikhri|YōʾÉl]]（ヨーエーㇽ゚）という人の父だとされている人はいません。
 
 ## あわせて読む
 
-息子：[[Yoʾel-fils-de-Zikhri|Yōʾél]]（ヨーエーㇽ゚）。
+息子：[[Yoʾel-fils-de-Zikhri|YōʾÉl]]（ヨーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに11人がこの名を持っています。
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī（ズィッㇶリー）、ʾĂviyyāh（ア˘ヴィッヤー）の一族の人]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī（ズィッㇶリー）、ʾĂviYYāh（ア˘ヴィッヤー）の一族の人]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī（ズィッㇶリー）、Řəʾūvén（レ˘ウーヴェーン）の部族の人]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī（ズィッㇶリー）、ʾĀsāf（アーサーㇷ）の息子]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī（ズィッㇶリー）、Shimʿī（シㇺʿイー）の息子]]
@@ -33,7 +33,7 @@ Zikhřī（ズィッㇶリー）の息子[[Yoʾel-fils-de-Zikhri|Yōʾél]]（�
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī（ズィッㇶリー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（ズィッㇶリー）、ʾÈfřayim（エㇷライィㇺ）のgibbōř（ギッボーㇽ）]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī（ズィッㇶリー）、ʾĔlīshāfāt（エ˘リ゚ーシャーファーㇳ）の父]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（ズィッㇶリー）、ʿĂmasyāh（ʿア˘マㇲヤー）の父]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（ズィッㇶリー）、ʿĂmasYāh（ʿア˘マㇲヤー）の父]]
 
 ## どうして分かるのか
 
@@ -47,3 +47,5 @@ Zikhřī（ズィッㇶリー）の息子[[Yoʾel-fils-de-Zikhri|Yōʾél]]（�
 — · זִכְרִי
 
 この名を持つ人は何人もいます。2147番は、その全員に共通の番号です。
+
+Nature : personne

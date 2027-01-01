@@ -24,3 +24,5 @@ Les fils de Gazzām servent au temple. Ils reviennent de [[Bavel|Bāvèl]] avec 
 ## Source
 
 1502 · גַּזָּם
+
+Nature : personne

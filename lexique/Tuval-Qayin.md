@@ -25,7 +25,7 @@ Le texte ne dit pas ce qu'il fabriquait. Des sages juifs ont pensé aux armes : 
 
 ## Juste avant le chant
 
-Le verset d'après, son père [[Lamekh-fils-de-Metoushael|Lèmèkh]] prend la parole : « *j'ai tué un **ʾīsh** pour ma blessure* » (*Genèse* 4:23). Le texte pose la forge et le chant côte à côte. Il ne dit pas que l'une explique l'autre.
+Le verset d'après, son père [[Lamekh-fils-de-Metoushael|Lèmèkh]] prend la parole : « *j'ai tué* [[L-homme-tue-par-Lamekh|un]] **ʾīsh** *pour ma blessure* » (*Genèse* 4:23). Le texte pose la forge et le chant côte à côte. Il ne dit pas que l'une explique l'autre.
 
 ==La tente, la musique, le métal== : ces trois commencements viennent de la maison de [[Qayin]]. Le texte ne les condamne pas. Il les raconte, et il raconte aussi le sang.
 
@@ -46,3 +46,5 @@ L'ancêtre dont il porte le nom : [[Qayin]]. Le peuple au nom voisin : [[Tūval]
 ## Source
 
 8423 · תּוּבַל קַיִן
+
+Nature : personne

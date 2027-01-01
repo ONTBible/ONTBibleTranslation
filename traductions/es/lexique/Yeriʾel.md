@@ -1,4 +1,4 @@
-# Yəřīʾél
+# YəřīʾÉl
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Yəřīʾél* / יְרִיאֵל). El nombre termina en **ʾÉl**, Dios. El comienzo viene quizá del verbo *yāřāh*, lanzar. El sentido no es seguro.
+(*YəřīʾÉl* / יְרִיאֵל). El nombre termina en **ʾÉl**, Dios. El comienzo viene quizá del verbo *yāřāh*, lanzar. El sentido no es seguro.
 
 ## El tercer hijo de Tōlāʿ
 
-Yəřīʾél es un nieto de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] por su padre [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. El libro lo coloca entre los seis jefes de esa familia (*1 Crónicas* 7:2).
+YəřīʾÉl es un nieto de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] por su padre [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. El libro lo coloca entre los seis jefes de esa familia (*1 Crónicas* 7:2).
 
 El texto dice «hijos», pero cuenta a su gente en tiempos de [[Dawid|Dāwid]], muchísimo después de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Así que cada uno de esos seis nombres designa probablemente también a la rama que desciende de él.
 
@@ -22,7 +22,7 @@ El texto dice «hijos», pero cuenta a su gente en tiempos de [[Dawid|Dāwid]], 
 
 Su casa: [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], su padre.
 
-Sus hermanos: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|Řəfāyāh]], [[Yaḥmay]], [[Yivsam|Yivsām]] y [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]].
+Sus hermanos: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|ŘəfāYāh]], [[Yaḥmay]], [[Yivsam|Yivsām]] y [[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ Sus hermanos: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|Řəf�
 ## Source
 
 3400 · יְרִיאֵל
+
+Nature : personne

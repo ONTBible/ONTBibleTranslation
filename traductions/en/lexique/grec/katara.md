@@ -8,7 +8,7 @@
 
 ## What the word says
 
-Words call misfortune down on someone: that is (*katara* / κατάρα), the curse. In the Septuagint, the Greek translation of the Hebrew Bible, it stands for (*qəlālāh* / קְלָלָה | *katara* / κατάρα) twenty-three times out of twenty-eight. *Deuteronomy* 11:26 sets it before [[Yisraʾel|Yisřāʾél]], opposite the blessing.
+Words call misfortune down on someone: that is (*katara* / κατάρα), the curse. In the Septuagint, the Greek translation of the Hebrew Bible, it stands for (*qəlālāh* / קְלָלָה | *katara* / κατάρα) twenty-three times out of twenty-eight. *Deuteronomy* 11:26 sets it before [[Yisraʾel|YisřāʾÉl]], opposite the blessing.
 
 The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] keeps the two face to face: “*From the same mouth come blessing and* katara” (*James* 3:10). The letter to the Hebrews shows this in a field. The land that drinks the rain and gives food receives the blessing; the land that bears thorns is “*close to the* kataras” (*Hebrews* 6:8).
 

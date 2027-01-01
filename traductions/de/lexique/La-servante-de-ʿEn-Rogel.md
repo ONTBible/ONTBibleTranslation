@@ -17,3 +17,5 @@ Der Text gibt ihren Namen nicht an und sagt nicht, in welchem Haus sie diente. E
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

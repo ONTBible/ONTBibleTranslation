@@ -1,4 +1,4 @@
-# Shəfatyāh, son of Mattān
+# ShəfatYāh, son of Mattān
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*Shəfatyāh* / שְׁפַטְיָה) means “**YHWH** has judged”.
+(*ShəfatYāh* / שְׁפַטְיָה) means “**YHWH** has judged”.
 
 ## Four men before the mèlèkh
 
-Shəfatyāh is the first of the four high officials who hear [[Yirmeyahu|Yiřməyāhū]] speaking to the people (*Jeremiah* 38:1). According to them, he discourages the soldiers and seeks only the harm of the city. They ask for his death.
+ShəfatYāh is the first of the four high officials who hear [[Yirmeyahu|YiřməYāhū]] speaking to the people (*Jeremiah* 38:1). According to them, he discourages the soldiers and seeks only the harm of the city. They ask for his death.
 
-The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] answers them: “*Here he is, he is in your hand*” (*Jeremiah* 38:5). They do not kill him with their own hands: they leave him in a cistern without water, where he sinks into the mud.
+The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] answers them: “*Here he is, he is in your hand*” (*Jeremiah* 38:5). They do not kill him with their own hands: they leave him in a cistern without water, where he sinks into the mud.
 
 ## See also
 
@@ -26,11 +26,11 @@ House: [[Mattan-pere-de-Shefatyah|Mattān]], the father.
 
 Five other people bear it.
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh, ancestor of 372 men who returned]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh, ancestor of servants of Shəlomoh]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh, son of Dāwid]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh, son of Mahălalʾél]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh, son of Řəʿūʾél]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh, ancestor of 372 men who returned]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh, ancestor of servants of Shəlomoh]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh, son of Dāwid]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh, son of MahălalʾÉl]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh, son of ŘəʿūʾÉl]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Five other people bear it.
 — · שְׁפַטְיָה
 
 Several people bear this name; the number 8203 belongs to all of them.
+
+Nature : personne

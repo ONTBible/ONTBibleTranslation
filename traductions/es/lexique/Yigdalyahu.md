@@ -1,4 +1,4 @@
-# Yigdalyāhū
+# YigdalYāhū
 
 ## Pronunciación
 
@@ -9,13 +9,13 @@
 
 ## El **Shém**
 
-(*Yigdalyāhū* / יִגְדַּלְיָהוּ) significa «Yāhū es grande». *Yāhū* es una forma corta de **YHWH**.
+(*YigdalYāhū* / יִגְדַּלְיָהוּ) significa «Yāhū es grande». *Yāhū* es una forma corta de **YHWH**.
 
 ## ¿Él, o su hijo?
 
-Una sala de la casa de **YHWH** lleva el nombre de los «*hijos de [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]], hijo de Yigdalyāhū, hombre de **ʾĔlohīm***» (*Jeremías* 35:4). Se llamaba así a alguien que llevaba la palabra de **ʾĔlohīm**, como [[Mosheh|Moshèh]] o [[ʾEliyyahu|ʾÉliyyāhū]].
+Una sala de la casa de **YHWH** lleva el nombre de los «*hijos de [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]], hijo de YigdalYāhū, hombre de **ʾĔlohīm***» (*Jeremías* 35:4). Se llamaba así a alguien que llevaba la palabra de **ʾĔlohīm**, como [[Mosheh|Moshèh]] o [[ʾEliyyahu|ʾÉliYYāhū]].
 
-Pero ¿a quién se aplica ese título? En hebreo viene después del nombre de Yigdalyāhū, y también puede remontarse a [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]]. La frase no permite elegir.
+Pero ¿a quién se aplica ese título? En hebreo viene después del nombre de YigdalYāhū, y también puede remontarse a [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]]. La frase no permite elegir.
 
 ## Ver también
 
@@ -30,3 +30,5 @@ Su hijo: [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]].
 ## Source
 
 3012 · יִגְדַּלְיָהוּ
+
+Nature : personne

@@ -16,7 +16,7 @@ Sirve para una simple separación. El **malʾākh** que ha sacado a [[Kefaʾ|Ké
 
 ### Arrastrar a otros tras de sí
 
-En otra forma, el verbo quiere decir hacer moverse a los demás, sublevarlos. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] recuerda así a [[Yehudah-de-Galil|Yəhūdāh de Gālīl]], que «*sublevó gente tras de sí*» (*Hechos de los Apóstoles* 5:37). La historia acaba mal para él.
+En otra forma, el verbo quiere decir hacer moverse a los demás, sublevarlos. [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] recuerda así a [[Yehudah-de-Galil|Yəhūdāh de Gālīl]], que «*sublevó gente tras de sí*» (*Hechos de los Apóstoles* 5:37). La historia acaba mal para él.
 
 ### Apartarse de alguien
 

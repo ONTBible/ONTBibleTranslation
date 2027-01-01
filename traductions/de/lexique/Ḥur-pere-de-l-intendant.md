@@ -14,7 +14,7 @@
 
 ## Bekannt durch seinen Sohn
 
-[[Shelomoh|Shəlomoh]] teilt [[Yisraʾel|Yisřāʾél]] unter zwölf Verwaltern auf. Jeder muss das Haus des **mèlèkh** einen Monat im Jahr lang ernähren (*1. Könige* 4:7).
+[[Shelomoh|Shəlomoh]] teilt [[Yisraʾel|YisřāʾÉl]] unter zwölf Verwaltern auf. Jeder muss das Haus des **mèlèkh** einen Monat im Jahr lang ernähren (*1. Könige* 4:7).
 
 Der erste auf der Liste kümmert sich um das Bergland von [[ʾEfrayim|ʾÈfřayim]]. Der Vers nennt ihn nur [[Ben-Ḥur-intendant-de-la-montagne-d-ʾEfrayim|Bèn-Ḥūř]], „*Sohn von Ḥūř*“, ohne einen anderen Namen anzugeben (*1. Könige* 4:8). So ist der Name des Vaters erhalten geblieben. Mehr weiß man über diesen Mann nicht.
 
@@ -28,7 +28,7 @@ Drei weitere Personen tragen ihn.
 
 - [[Ḥur-de-Yehudah|Ḥūř von Yəhūdāh]]
 - [[Ḥur-melekh-de-Midyan|Ḥūř, mèlèkh von Midyān]]
-- [[Ḥur-pere-de-Refayah|Ḥūř, Vater von Řəfāyāh]]
+- [[Ḥur-pere-de-Refayah|Ḥūř, Vater von ŘəfāYāh]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Drei weitere Personen tragen ihn.
 — · חוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 1133 gehört ihnen allen.
+
+Nature : personne

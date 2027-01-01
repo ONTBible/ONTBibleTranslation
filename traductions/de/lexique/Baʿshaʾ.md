@@ -14,7 +14,7 @@
 
 ## Ein Thron, genommen während einer Belagerung
 
-Baʿshāʾ ist ein Sohn von [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]], aus dem Stamm [[Yissakhar|Yissākhāř]]. Das Heer von [[Yisraʾel|Yisřāʾél]] belagert [[Gibbeton|Gibbəthōn]], eine Stadt der [[Pelishtim|Pəlishtīm]]. Der **mèlèkh** von [[Yisraʾel|Yisřāʾél]], [[Nadav-fils-de-Yarovʿam|Nādāv]], ist dabei. Baʿshāʾ verschwört sich gegen ihn, tötet ihn an Ort und Stelle und herrscht an seiner Stelle (*1. Könige* 15:27-28).
+Baʿshāʾ ist ein Sohn von [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh]], aus dem Stamm [[Yissakhar|Yissākhāř]]. Das Heer von [[Yisraʾel|YisřāʾÉl]] belagert [[Gibbeton|Gibbəthōn]], eine Stadt der [[Pelishtim|Pəlishtīm]]. Der **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], [[Nadav-fils-de-Yarovʿam|Nādāv]], ist dabei. Baʿshāʾ verschwört sich gegen ihn, tötet ihn an Ort und Stelle und herrscht an seiner Stelle (*1. Könige* 15:27-28).
 
 Dann lässt er die ganze Familie von [[Yarovʿam|Yāřovʿām]] töten, dem Vater von [[Nadav-fils-de-Yarovʿam|Nādāv]]. Ein **nāvīʾ** hatte das Ende dieses Hauses angekündigt. Baʿshāʾ lässt sich in [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] nieder und herrscht vierundzwanzig Jahre.
 
@@ -44,7 +44,7 @@ Es bleibt auch ein Loch in der Erde. Aus Angst vor ihm hatte [[ʾAsaʾ|ʾĀsāʾ
 
 ## Siehe auch
 
-Das Haus: [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]], der Vater.
+Das Haus: [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh]], der Vater.
 
 Der Sohn: [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]].
 
@@ -57,3 +57,5 @@ Der Sohn: [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]].
 ## Source
 
 1201 · בַּעְשָׁא
+
+Nature : personne

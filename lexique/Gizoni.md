@@ -29,3 +29,5 @@ L'homme de l'autre liste : [[Yashen|Yāshén]]. Celui qui le suit : [[Yonatan-le
 ## Source
 
 1493 · גִּזוֹנִי
+
+Nature : peuple

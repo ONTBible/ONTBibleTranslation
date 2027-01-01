@@ -36,12 +36,12 @@ Greek writes (*Iōsēf* / Ἰωσήφ) and adds nothing at the end. So the name 
 
 Nine other people bear it.
 
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf of the family of Shəvanyāh]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf of the family of ShəvanYāh]]
 - [[Yosef-de-la-seconde-famille-de-Bani|Yōséf of the second family of Bānī]]
 - [[Yosef-appele-Barsabbas|Yōséf, called Barsabbas]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf, son of ʾĀsāf]]
 - [[Yosef-fils-de-Ionan|Yōséf, son of Iōnan]]
-- [[Yosef-fils-de-Mattityah|Yōséf, son of Mattithyāh]]
+- [[Yosef-fils-de-Mattityah|Yōséf, son of MattithYāh]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf, son of Yaʿăqov]]
 - [[Yosef-pere-de-Yigʾal|Yōséf, father of Yigʾāl]]
 - [[Yosef-epoux-de-Miryam|Yōséf, husband of Miřyām]]
@@ -58,3 +58,5 @@ Nine other people bear it.
 G2501 · Ἰωσήφ
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

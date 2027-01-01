@@ -27,3 +27,5 @@ De las dos del medio dice «*que se esfuerzan*», en presente. De Persis dice «
 G4069 · Περσίς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Περσίς.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Hōdawyāh, hijo de ʾÈlyōʿénay
+# HōdawYāh, hijo de ʾÈlYōʿénay
 
 ## Pronunciación
 
@@ -9,25 +9,25 @@
 
 ## El **Shém**
 
-(*Hōdawyāh* / הוֹדַוְיָה). El nombre significa quizá «esplendor de Yāh», de *hōd*, el brillo de un rey. *Yāh* es una forma corta de **YHWH**.
+(*HōdawYāh* / הוֹדַוְיָה). El nombre significa quizá «esplendor de Yāh», de *hōd*, el brillo de un rey. *Yāh* es una forma corta de **YHWH**.
 
 ## Letras en desorden
 
-Hōdawyāh es el primero de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], al final de la lista de la casa de [[Dawid|Dāwid]] (*1 Crónicas* 3:24). En ese versículo, las letras de su nombre no están en el orden esperado: se lee הדיוהו. La tradición de lectura vuelve a poner las letras en su lugar y dice *Hōdawyāhū*. El copista conservó lo que veía. Del hombre mismo solo tenemos el nombre y el lugar de hijo mayor, o de primero nombrado.
+HōdawYāh es el primero de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], al final de la lista de la casa de [[Dawid|Dāwid]] (*1 Crónicas* 3:24). En ese versículo, las letras de su nombre no están en el orden esperado: se lee הדיוהו. La tradición de lectura vuelve a poner las letras en su lugar y dice *HōdawYāhū*. El copista conservó lo que veía. Del hombre mismo solo tenemos el nombre y el lugar de hijo mayor, o de primero nombrado.
 
 ## Ver también
 
-Su casa: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], su padre.
+Su casa: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], su padre.
 
-Sus hermanos: [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] y [[ʿAnani|ʿĂnānī]].
+Sus hermanos: [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] y [[ʿAnani|ʿĂnānī]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh de la tribu de Mənashshèh]]
-- [[Hodawyah-le-Lewi|Hōdawyāh, el Léwī]]
-- [[Hodawyah-pere-de-Meshullam|Hōdawyāh, padre de Məshullām]]
+- [[Hodawyah-de-la-tribu-de-Menashsheh|HōdawYāh de la tribu de Mənashshèh]]
+- [[Hodawyah-le-Lewi|HōdawYāh, el Léwī]]
+- [[Hodawyah-pere-de-Meshullam|HōdawYāh, padre de Məshullām]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras tres personas lo llevan.
 — · הוֹדַוְיָה
 
 Varias personas llevan este nombre; el número 1938 es el de todas ellas.
+
+Nature : personne

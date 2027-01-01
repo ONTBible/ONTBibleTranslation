@@ -1,4 +1,4 @@
-# Bédəyāh
+# BédəYāh
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Bédəyāh* / בֵּדְיָה) endet auf Yāh, eine Kurzform von **YHWH**. Man weiß nicht, was der Anfang bedeutet.
+(*BédəYāh* / בֵּדְיָה) endet auf Yāh, eine Kurzform von **YHWH**. Man weiß nicht, was der Anfang bedeutet.
 
 ## Zwischen zwei Namen
 
-Ein Vers aus drei Wörtern, und es sind drei Namen: [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh]], Bédəyāh, [[Keluhu|Kəlūhū]] (*Esra* 10:35). Bédəyāh ist der fünfte der siebenundzwanzig Männer von [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], die fremde Frauen geheiratet haben. Niemand sonst trägt diesen Namen in der Bibel. Er ähnelt sehr dem seines Nachbarn [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh]]: Auf Hebräisch trennt sie nur ein Buchstabe.
+Ein Vers aus drei Wörtern, und es sind drei Namen: [[Benayah-de-la-seconde-famille-de-Bani|BənāYāh]], BédəYāh, [[Keluhu|Kəlūhū]] (*Esra* 10:35). BédəYāh ist der fünfte der siebenundzwanzig Männer von [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], die fremde Frauen geheiratet haben. Niemand sonst trägt diesen Namen in der Bibel. Er ähnelt sehr dem seines Nachbarn [[Benayah-de-la-seconde-famille-de-Bani|BənāYāh]]: Auf Hebräisch trennt sie nur ein Buchstabe.
 
 ## Woher wir das wissen
 
@@ -24,3 +24,5 @@ Ein Vers aus drei Wörtern, und es sind drei Namen: [[Benayah-de-la-seconde-fami
 ## Source
 
 912 · בֵּדְיָה
+
+Nature : personne

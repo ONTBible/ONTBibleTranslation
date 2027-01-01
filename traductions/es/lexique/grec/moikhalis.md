@@ -13,7 +13,7 @@
 
 ### Toda una generación
 
-Unos escribas y unos [[Farisaioi|Pəřūshīm]] piden una señal. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde: «*Una generación mala y* moikhalis *reclama una señal*» (*Mateo* 12:39). No habla de sus matrimonios. En los **nəvīʾīm**, el pueblo está unido a **YHWH** ==como una mujer a su marido==, y correr tras otros **ʾĕlohīm** es engañarlo. [[Hosheaʿ|Hōshéaʿ]] recibe la orden de amar a una mujer adúltera, «*como* **YHWH** *ama a los hijos de* [[Yisraʾel|Yisřāʾél]], *mientras ellos se vuelven hacia otros* **ʾĕlohīm**» (*Oseas* 3:1).
+Unos escribas y unos [[Farisaioi|Pəřūshīm]] piden una señal. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde: «*Una generación mala y* moikhalis *reclama una señal*» (*Mateo* 12:39). No habla de sus matrimonios. En los **nəvīʾīm**, el pueblo está unido a **YHWH** ==como una mujer a su marido==, y correr tras otros **ʾĕlohīm** es engañarlo. [[Hosheaʿ|Hōshéaʿ]] recibe la orden de amar a una mujer adúltera, «*como* **YHWH** *ama a los hijos de* [[Yisraʾel|YisřāʾÉl]], *mientras ellos se vuelven hacia otros* **ʾĕlohīm**» (*Oseas* 3:1).
 
 La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] habla la misma lengua. «Moikhalides, ¿*no saben que la amistad del mundo es hostilidad hacia* **ʾĔlohīm**?» (*Santiago* 4:4). El femenino sorprende, porque la carta le habla a toda la comunidad; la imagen de la esposa infiel lo explica.
 

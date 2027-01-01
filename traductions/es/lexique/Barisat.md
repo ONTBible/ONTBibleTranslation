@@ -29,7 +29,7 @@ Un dios al que se reemplaza en el mismo día, y cuyo cargo es calentar una comid
 
 ## La misma madera
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] había contado la misma escena, sin dar nombre al dios. Un hombre corta un árbol: «*toma de él y se calienta, enciende y cuece pan; hace también de él un **ʾÉl** y se postra*» (*Isaías* 44:15). El mismo árbol, la misma tarde. ==Una mitad calienta la sopa, la otra mitad recibe la oración.==
+[[Yeshaʿyahu|YəshaʿYāhū]] había contado la misma escena, sin dar nombre al dios. Un hombre corta un árbol: «*toma de él y se calienta, enciende y cuece pan; hace también de él un **ʾÉl** y se postra*» (*Isaías* 44:15). El mismo árbol, la misma tarde. ==Una mitad calienta la sopa, la otra mitad recibe la oración.==
 
 ## Ver también
 
@@ -48,3 +48,5 @@ Un dios al que se reemplaza en el mismo día, y cuyo cargo es calentar una comid
 El nombre solo nos llega por el eslavo eclesiástico, a través de un griego perdido. ==No se le puede atribuir ningún número de Strong==, y no se puede dar ninguna forma hebrea absoluta sin inventarla.
 
 Y el paso por el griego borró lo que querríamos saber: esa lengua ==no tiene ninguna faríngea==, así que la het y la khaf caen en un solo signo, cuando no desaparecen. [[Zucheus]] explica completa esta cadena.
+
+Nature : dieu

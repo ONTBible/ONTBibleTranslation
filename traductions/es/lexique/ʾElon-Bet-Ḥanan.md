@@ -34,3 +34,5 @@ El administrador: [[Ben-Deqer|Bèn-Dèqèř]]. Las otras ciudades: [[Maqats|Māq
 ## Source
 
 358 · אֵילוֹן בֵּית חָנָן
+
+Nature : lieu

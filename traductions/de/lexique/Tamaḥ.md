@@ -23,3 +23,5 @@ Die Liste der Diener des Tempels, die aus [[Bavel|Bāvèl]] zurückgekommen sind
 ## Source
 
 8547 · תָּמַח
+
+Nature : personne

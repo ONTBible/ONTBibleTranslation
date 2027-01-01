@@ -49,3 +49,5 @@ Timnāh（提姆纳¯°）在 [[Soreq|Sořéq]]（索嘞刻）谷里，在 [[Yeh
 ## Source
 
 8553 · תִּמְנָה
+
+Nature : lieu

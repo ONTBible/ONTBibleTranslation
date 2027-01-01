@@ -14,7 +14,7 @@ En el siglo I, Flavio Josefo veía en él a los escitas, unos jinetes de las est
 
 En la tabla de los pueblos, Māgōg es ==un nombre en una lista==. Es el segundo hijo de [[Yafet|Yèfèth]] (*Génesis* 10:2), y no se dice nada más de él, ni bueno ni malo.
 
-El nombre vuelve en *Yəḥèzqéʾl*, y todo cambia: «*vuelve tu rostro hacia [[Gog-du-pays-de-Magog|Gōg]], la tierra del Māgōg*» (*Ezequiel* 38:2). [[Gog-du-pays-de-Magog|Gōg]] es un jefe. Sube desde el fondo del septentrión contra un país que vive tranquilo, con [[Gomer|Gomèř]] y [[Togarmah|Togařmāh]] entre sus tropas. Luego el fuego cae sobre el propio Māgōg (*Ezequiel* 39:6).
+El nombre vuelve en *YəḥèzqÉʾl*, y todo cambia: «*vuelve tu rostro hacia [[Gog-du-pays-de-Magog|Gōg]], la tierra del Māgōg*» (*Ezequiel* 38:2). [[Gog-du-pays-de-Magog|Gōg]] es un jefe. Sube desde el fondo del septentrión contra un país que vive tranquilo, con [[Gomer|Gomèř]] y [[Togarmah|Togařmāh]] entre sus tropas. Luego el fuego cae sobre el propio Māgōg (*Ezequiel* 39:6).
 
 ==No leas la lista a través de la visión.== Cuando la tabla de los pueblos nombra a Māgōg, todavía no habla de guerra. Presenta a una familia.
 
@@ -24,13 +24,13 @@ El nombre vuelve en *Yəḥèzqéʾl*, y todo cambia: «*vuelve tu rostro hacia 
 
 *Apocalipsis* 20:8 escribe (*Magōg* / Μαγώγ). El griego tiene una letra para cada sonido de (*Māgōg* / מָגוֹג): el nombre pasa sin perder nada, y sin terminación añadida.
 
-El versículo lo une a [[Gog-du-pays-de-Magog|Gōg]] con un simple «y». En *Yəḥèzqéʾl*, era la tierra de donde venía Gōg.
+El versículo lo une a [[Gog-du-pays-de-Magog|Gōg]] con un simple «y». En *YəḥèzqÉʾl*, era la tierra de donde venía Gōg.
 
 ## Ver también
 
 Su casa: [[Yafet|Yèfèth]], su padre; sus hermanos [[Gomer|Gomèř]], [[Madai|Māday]], [[Yawan|Yāwān]], [[Tuval|Tūvāl]], [[Meshekh|Mèshèkh]] y [[Tiras|Tīřās]].
 
-Con él en *Yəḥèzqéʾl*: [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Gomer|Gomèř]] y [[Togarmah|Togařmāh]].
+Con él en *YəḥèzqÉʾl*: [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Gomer|Gomèř]] y [[Togarmah|Togařmāh]].
 
 ## Cómo lo sabemos
 
@@ -46,3 +46,5 @@ Con él en *Yəḥèzqéʾl*: [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Gomer|
 G3098 · Μαγώγ
 
 Este nombre se lee en *Génesis* 10:2.
+
+Nature : personne · peuple · lieu

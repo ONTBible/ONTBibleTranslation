@@ -18,7 +18,7 @@ En la montaña, tres discípulos entran a su vez: «*una* nefelē *vino y los cu
 
 ### La que lleva
 
-[[Daniyyeʾl|Dāniyyéʾl]] veía venir, con las nubes de los **shāmayim**, a alguien «*como un hijo de hombre*» (*Daniel* 7:13). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] retoma esas palabras: «*Verán al hijo del hombre venir en* nefelais» (*Marcos* 13:26). Y cuando es elevado, «*una* nefelē *lo ocultó a sus ojos*» (*Hechos de los Apóstoles* 1:9).
+[[Daniyyeʾl|DāniyyÉʾl]] veía venir, con las nubes de los **shāmayim**, a alguien «*como un hijo de hombre*» (*Daniel* 7:13). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] retoma esas palabras: «*Verán al hijo del hombre venir en* nefelais» (*Marcos* 13:26). Y cuando es elevado, «*una* nefelē *lo ocultó a sus ojos*» (*Hechos de los Apóstoles* 1:9).
 
 ## Cómo lo sabemos
 

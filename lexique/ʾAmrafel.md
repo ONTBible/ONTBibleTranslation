@@ -34,7 +34,7 @@ Le récit ne fait pas le lien. Mais qui a lu les chapitres dans l'ordre l'entend
 
 ## Voir aussi
 
-Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]]. Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
+Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]]. Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et [[Le-roi-de-Belaʿ|le roi]] de [[Bèlaʿ]].
 
 ## D'où nous le savons
 
@@ -46,3 +46,5 @@ Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿo
 ## Source
 
 569 · אַמְרָפֶל
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Wanyāh* / וַנְיָה) : on ne sait pas ce que ce nom veut dire.
+(*Wanyāh* / וַנְיָה) : on ne sait pas ce que ce nom veut dire. Les manuscrits grecs l'écrivent chacun à leur manière, et le texte n'est peut-être pas sûr.
 
 ## Une première lettre rare
 
@@ -27,3 +27,5 @@ L'homme est le septième de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿa
 ## Source
 
 2057 · וַנְיָה
+
+Nature : personne

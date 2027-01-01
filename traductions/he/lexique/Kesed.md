@@ -32,3 +32,5 @@
 ## Source
 
 3777 · כֶּשֶׂד
+
+Nature : personne

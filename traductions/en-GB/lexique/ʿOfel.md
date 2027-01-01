@@ -18,7 +18,7 @@ The kings build there. [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] does a great deal 
 
 ## The servants' quarter
 
-After the exile, when [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] rebuilds the city, it is the servants of the temple who live there, facing the Water Gate (*Nehemiah* 3:26). [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] and [[Gishpaʾ|Gishpāʾ]] are in charge of them (*Nehemiah* 11:21). They live a few steps from their work.
+After the exile, when [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] rebuilds the city, it is the servants of the temple who live there, facing the Water Gate (*Nehemiah* 3:26). [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] and [[Gishpaʾ|Gishpāʾ]] are in charge of them (*Nehemiah* 11:21). They live a few steps from their work.
 
 ## Other ʿOfèls
 
@@ -37,3 +37,5 @@ The city: [[Yerushalayim|Yəřūshālayim]]. Those in charge there: [[Tsiḥaʾ-
 ## Source
 
 6077 · עֹפֶל
+
+Nature : lieu

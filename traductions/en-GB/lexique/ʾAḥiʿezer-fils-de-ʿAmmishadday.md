@@ -46,3 +46,5 @@ One other person bears it.
 — · אֲחִיעֶזֶר
 
 Several people bear this name; the number 295 belongs to all of them.
+
+Nature : personne

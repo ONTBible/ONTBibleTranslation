@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*ʿĀdīn* / עָדִין) ähnelt einem hebräischen Wort, das „verwöhnt, der es gern bequem hat“ bedeutet. [[Yeshaʿyahu|Yəshaʿyāhū]] verwendet es in der weiblichen Form für die Stadt [[Bavel|Bāvèl]] (*Jesaja* 47:8).
+(*ʿĀdīn* / עָדִין) ähnelt einem hebräischen Wort, das „verwöhnt, der es gern bequem hat“ bedeutet. [[Yeshaʿyahu|YəshaʿYāhū]] verwendet es in der weiblichen Form für die Stadt [[Bavel|Bāvèl]] (*Jesaja* 47:8).
 
 ## Zweihundert Männer Unterschied
 
@@ -17,13 +17,13 @@ Wie viele Männer von ʿĀdīn sind mit dem ersten Zug heimgekehrt? 454, sagt *E
 
 ## Die Gruppe von ʿÈvèd
 
-Nicht alle waren beim ersten Mal aufgebrochen. Als [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] seinerseits [[Bavel|Bāvèl]] verlässt, begleiten ihn fünfzig Männer aus der Familie von ʿĀdīn. Ihr Oberhaupt ist [[ʿEved-fils-de-Yonatan|ʿÈvèd]], Sohn von [[Yonatan-pere-de-ʿEved|Yōnāthān]] (*Esra* 8:6). Später setzt ein [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] sein Siegel auf die schriftliche Verpflichtung des Volkes, zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemia* 10:17 (10:16)). Vielleicht ist es das Oberhaupt derselben Familie, das mit dem Namen des Vorfahren unterschreibt.
+Nicht alle waren beim ersten Mal aufgebrochen. Als [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] seinerseits [[Bavel|Bāvèl]] verlässt, begleiten ihn fünfzig Männer aus der Familie von ʿĀdīn. Ihr Oberhaupt ist [[ʿEved-fils-de-Yonatan|ʿÈvèd]], Sohn von [[Yonatan-pere-de-ʿEved|Yōnāthān]] (*Esra* 8:6). Später setzt ein [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] sein Siegel auf die schriftliche Verpflichtung des Volkes, zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemia* 10:17 (10:16)). Vielleicht ist es das Oberhaupt derselben Familie, das mit dem Namen des Vorfahren unterschreibt.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn, Oberhaupt des Volkes unter NəḥèmYāh]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Eine weitere Person trägt ihn.
 — · עָדִין
 
 Mehrere Personen tragen diesen Namen; die Nummer 5720 gehört ihnen allen.
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 You braid, then you undo the braid. An assembly breaks up, and everyone goes home. An old ship is taken apart. The verb (*dialuō* / διαλύω) is used for all of this: ==undoing what held together==.
 
-Before the council, [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] recalls a certain [[Teudas|Theudas]], who claimed to be somebody. About four hundred men had joined him. “*He was killed, and all those who obeyed him* dieluthēsan *and came to nothing*” (*Acts of the Apostles* 5:36).
+Before the council, [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] recalls a certain [[Teudas|Theudas]], who claimed to be somebody. About four hundred men had joined him. “*He was killed, and all those who obeyed him* dieluthēsan *and came to nothing*” (*Acts of the Apostles* 5:36).
 
 ## How we know this
 

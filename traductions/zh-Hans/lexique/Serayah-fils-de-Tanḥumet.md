@@ -1,4 +1,4 @@
-# Səřāyāh（瑟喇¯雅¯°），Tanḥumèth（塔恩户麦思）的儿子
+# SəřāYāh（瑟喇¯雅¯°），Tanḥumèth（塔恩户麦思）的儿子
 
 ## 读音
 
@@ -10,13 +10,13 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Səřāyāh* / שְׂרָיָה）（瑟喇¯雅¯°）的意思是“Yāh 坚立不动”。*Yāh* 是 **YHWH** 的简短形式。
+（*SəřāYāh* / שְׂרָיָה）（瑟喇¯雅¯°）的意思是“Yāh 坚立不动”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## Mitspāh（米茨帕¯°）的一位队长
 
-[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）已经被攻下，但乡间还有带兵器的人。他们听说 [[Bavel|Bāvèl]]（巴¯苇勒）立了一位总督，就是 [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（葛达勒雅¯胡¯）。他们的队长们到 [[Mitspah|Mitspāh]]（米茨帕¯°）来见他，Səřāyāh（瑟喇¯雅¯°）就是其中一个（*列王纪下* 25:23）。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）已经被攻下，但乡间还有带兵器的人。他们听说 [[Bavel|Bāvèl]]（巴¯苇勒）立了一位总督，就是 [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（葛达勒雅¯胡¯）。他们的队长们到 [[Mitspah|Mitspāh]]（米茨帕¯°）来见他，SəřāYāh（瑟喇¯雅¯°）就是其中一个（*列王纪下* 25:23）。
 
-[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（葛达勒雅¯胡¯）向他们起誓，说他们可以在这地方平安过日子。他叫他们把酒、夏天的果子和油收进来（*耶利米书* 40:10）。总督被杀以后，Səřāyāh（瑟喇¯雅¯°）怎么样了，文本没有说。
+[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（葛达勒雅¯胡¯）向他们起誓，说他们可以在这地方平安过日子。他叫他们把酒、夏天的果子和油收进来（*耶利米书* 40:10）。总督被杀以后，SəřāYāh（瑟喇¯雅¯°）怎么样了，文本没有说。
 
 ## 另见
 
@@ -26,12 +26,12 @@
 
 另有六个人也叫这个名字。
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh（瑟喇¯雅¯°），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh（瑟喇¯雅¯°），Néřiyyāh（内哩伊雅¯°）的儿子]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh（瑟喇¯雅¯°），Qənaz（客纳兹）的儿子]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh（瑟喇¯雅¯°），ʿĂsīʾél（亚˘西¯埃勒）的儿子]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh（瑟喇¯雅¯°），Dāwid（达¯威德）的书记]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh（瑟喇¯雅¯°），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
+- [[Serayah-fils-d-ʿAzaryah|SəřāYāh（瑟喇¯雅¯°），ʿĂzařYāh（亚˘扎尔雅¯°）的儿子]]
+- [[Serayah-fils-de-Neriyyah|SəřāYāh（瑟喇¯雅¯°），NéřiYYāh（内哩伊雅¯°）的儿子]]
+- [[Serayah-fils-de-Qenaz|SəřāYāh（瑟喇¯雅¯°），Qənaz（客纳兹）的儿子]]
+- [[Serayah-fils-de-ʿAsiʾel|SəřāYāh（瑟喇¯雅¯°），ʿĂsīʾÉl（亚˘西¯埃勒）的儿子]]
+- [[Serayah-le-secretaire-de-Dawid|SəřāYāh（瑟喇¯雅¯°），Dāwid（达¯威德）的书记]]
+- [[Serayah-revenu-avec-Zerubbavel|SəřāYāh（瑟喇¯雅¯°），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
 
 ## 我们从哪里知道
 
@@ -44,3 +44,5 @@
 — · שְׂרָיָה
 
 叫这个名字的不止一个人；编号 8304 是他们共用的。
+
+Nature : personne

@@ -14,7 +14,7 @@ Le verbe est transparent : (*zōopoieō* / ζῳοποιέω), de *zōos*, « v
 
 ### Qui peut le faire
 
-Un roi d'[[Yisraʾel|Yisřāʾél]] reçoit une lettre qui lui demande de guérir [[Naʿaman|Naʿămān]]. Il déchire ses vêtements : « *Suis-je* **ʾĔlohīm**, *pour faire mourir et pour faire vivre ?* » (*2 Rois* 5:7). L'hébreu a une forme du verbe *ḥāyāh*, « vivre », qui suffit à dire « faire vivre ». La Septante, la traduction grecque de la Bible hébraïque, y met *zōopoieō*.
+Un roi d'[[Yisraʾel|YisřāʾÉl]] reçoit une lettre qui lui demande de guérir [[Naʿaman|Naʿămān]]. Il déchire ses vêtements : « *Suis-je* **ʾĔlohīm**, *pour faire mourir et pour faire vivre ?* » (*2 Rois* 5:7). L'hébreu a une forme du verbe *ḥāyāh*, « vivre », qui suffit à dire « faire vivre ». La Septante, la traduction grecque de la Bible hébraïque, y met *zōopoieō*.
 
 La question du roi éclaire une phrase de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *comme le père relève les morts et* zōopoiei, *ainsi le fils aussi* zōopoiei *ceux qu'il veut* » (*Jean* 5:21).
 

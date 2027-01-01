@@ -29,9 +29,9 @@ Otras ocho personas lo llevan.
 
 - [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ del noveno grupo de kohănīm]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ, repartidor en las ciudades de los kohănīm]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, hijo de ʾĂzanyāh]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, hijo de ʾĂzanYāh]]
 - [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ, hijo de ʾĔlīʿèzèř]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, hijo de Qadmīʾél]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, hijo de QadmīʾÉl]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ, padre de Yōzāvād]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ, padre de ʿÉzèř]]
 - [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, hijo de Yəhōtsādāq]]
@@ -47,3 +47,5 @@ Otras ocho personas lo llevan.
 — · יֵשׁוּעַ
 
 Varias personas llevan este nombre; el número 3442 es el de todas ellas.
+
+Nature : personne

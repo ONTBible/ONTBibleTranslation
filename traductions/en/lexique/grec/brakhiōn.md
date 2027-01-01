@@ -18,7 +18,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it for one word 
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] tells of that same departure: “*with a raised* brakhiōn, *he brought them out of it*” (*Acts of the Apostles* 13:17). [[Miryam-mère-de-Yeshuaʿ|Miřyām]] says: “*He has done a mighty deed with his* brakhiōn” (*Luke* 1:51).
 
-The third use quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*And the* brakhiōn *of* **YHWH**, *to whom has it been unveiled?*” (*John* 12:38). The Hebrew of *Isaiah* 53:1 does have *zəřōaʿ*. Signs have been done in front of the crowd, and the crowd does not trust.
+The third use quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*And the* brakhiōn *of* **YHWH**, *to whom has it been unveiled?*” (*John* 12:38). The Hebrew of *Isaiah* 53:1 does have *zəřōaʿ*. Signs have been done in front of the crowd, and the crowd does not trust.
 
 ## How we know this
 

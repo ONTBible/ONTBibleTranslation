@@ -24,7 +24,7 @@ Los Skuthai son jinetes venidos de Asia central. Vivieron en las llanuras al sep
 
 Heródoto, un autor griego, cuenta de ellos cosas terribles. Es la mirada de un extranjero. Sus tumbas muestran otro lado: armas, arreos de caballos, y joyas de oro cubiertas de animales.
 
-Cuando se escribe la carta, su poder ha pasado hace mucho. En el país de [[Yisraʾel|Yisřāʾél]], a [[Bet-Sheʾan|Béth Shəʾān]] la llamaban en griego *Skuthopolis*, «la ciudad de los Skuthai». Se ha supuesto que una de sus tropas se había instalado allí.
+Cuando se escribe la carta, su poder ha pasado hace mucho. En el país de [[Yisraʾel|YisřāʾÉl]], a [[Bet-Sheʾan|Béth Shəʾān]] la llamaban en griego *Skuthopolis*, «la ciudad de los Skuthai». Se ha supuesto que una de sus tropas se había instalado allí.
 
 ## Ver también
 
@@ -39,3 +39,5 @@ Los que se nombran con ellos: [[Hellenes|Hellēnes]] y [[Ioudaioi|Yəhūdīm]]. 
 ## Source
 
 G4658 · Σκύθης
+
+Nature : peuple

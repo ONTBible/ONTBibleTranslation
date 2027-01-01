@@ -15,7 +15,7 @@ The body first. It grows, “*fitted and* sumbibazomenon *by every joint*” (*E
 
 Then the mind. ==You put the facts end to end, and a conclusion appears.== In the night, [[Shaʾul-de-Tarsos|Shāʾūl]] saw a man from [[Makedonia]] calling him; he and his companions set out, “sumbibazontes *that* **ʾĔlohīm** *had called us*” (*Acts of the Apostles* 16:10). In [[Dammeseq|Dammèsèq]], he confounds his opponents by “sumbibazōn”, by demonstrating, that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is the Anointed One (*Acts of the Apostles* 9:22).
 
-In the Septuagint, the Greek translation of the Hebrew Bible, the verb means “to instruct”. This is the meaning that [[Shaʾul-de-Tarsos|Shāʾūl]] keeps when he quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*Who has known the mind of* **YHWH**, *so as to* sumbibasei *him?*” (*1 Corinthians* 2:16).
+In the Septuagint, the Greek translation of the Hebrew Bible, the verb means “to instruct”. This is the meaning that [[Shaʾul-de-Tarsos|Shāʾūl]] keeps when he quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*Who has known the mind of* **YHWH**, *so as to* sumbibasei *him?*” (*1 Corinthians* 2:16).
 
 ## How we know this
 

@@ -33,3 +33,5 @@ A man named Iasōn greets the disciples of [[Rome|Rōmē]] at the end of a lette
 G2394 · Ἰάσων
 
 This name comes to us only from the Greek of the New Testament: Ἰάσων.
+
+Nature : personne

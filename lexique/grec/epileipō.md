@@ -8,7 +8,7 @@
 
 Les pluies n'arrivent plus, et les rivières baissent. L'espoir s'en va, et les hommes restent sans rien. Le grec dit alors que la pluie ou l'espoir les (*epileipō* / ἐπιλείπω) : ==la chose fait défaut à quelqu'un==. *Leipō*, dans ce verbe, c'est « laisser ».
 
-La lettre aux Hébreux le dit du temps. Elle vient de raconter plusieurs vies de confiance, et il en reste trop : « *car il me* epileipsei, *le temps, à raconter au sujet de* [[Gidʿon|Gidʿōn]], *de* [[Baraq|Bāřāq]], *de* [[Shimshon|Shimshōn]], *de* [[Yiftaḥ|Yiftāḥ]], *de* [[Dawid|Dāwid]] *et de* [[Shemuʾel|Shəmūʾél]], *et des* **nəvīʾīm** » (*Hébreux* 11:32).
+La lettre aux Hébreux le dit du temps. Elle vient de raconter plusieurs vies de confiance, et il en reste trop : « *car il me* epileipsei, *le temps, à raconter au sujet de* [[Gidʿon|Gidʿōn]], *de* [[Baraq|Bāřāq]], *de* [[Shimshon|Shimshōn]], *de* [[Yiftaḥ|Yiftāḥ]], *de* [[Dawid|Dāwid]] *et de* [[Shemuʾel|ShəmūʾÉl]], *et des* **nəvīʾīm** » (*Hébreux* 11:32).
 
 ## D'où nous le savons
 

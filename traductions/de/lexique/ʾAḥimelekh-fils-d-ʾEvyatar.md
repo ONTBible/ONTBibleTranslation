@@ -16,7 +16,7 @@
 
 [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] und ʾĂḥīmèlèkh sind die **kohănīm** von [[Dawid|Dāwid]], die im Heiligtum dienen (*2. Samuel* 8:17). Beide stammen von [[ʾAharon|ʾAhăřon]] ab, aber über zwei verschiedene Söhne: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] über [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], ʾĂḥīmèlèkh über [[ʾItamar|ʾĪthāmāř]] (*1. Chronik* 24:3).
 
-Gemeinsam helfen sie [[Dawid|Dāwid]], den Dienst unter den Familien aufzuteilen. Das Los entscheidet, für die einen wie für die anderen. Ein Schreiber, [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]], schreibt die Namen vor ihren Augen auf (*1. Chronik* 24:6).
+Gemeinsam helfen sie [[Dawid|Dāwid]], den Dienst unter den Familien aufzuteilen. Das Los entscheidet, für die einen wie für die anderen. Ein Schreiber, [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh]], schreibt die Namen vor ihren Augen auf (*1. Chronik* 24:6).
 
 ## Der Vater und der Sohn
 
@@ -48,3 +48,5 @@ Zwei weitere Personen tragen ihn.
 — · אֲחִימֶלֶךְ
 
 Mehrere Personen tragen diesen Namen; die Nummer 288 gehört ihnen allen.
+
+Nature : personne

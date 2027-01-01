@@ -24,9 +24,9 @@ Zuerst ist es der Name eines Sohnes von [[Léʾāh]], geboren aus einem Handel z
 
 ==Die, die kommen.== Im Lied von [[Devorah|Dəvōřāh]] heißt es: „*Die Oberhäupter von Yissākhāř waren bei [[Devorah|Dəvōřāh]]*“ (*Richter* 5:15) — während [[Reʾuven|Řəʾūvén]] im selben Vers berät und zwischen den Hürden bleibt.
 
-==Die Namen der ersten Söhne.== Nach [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] steht [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], Sohn von [[Puʾah-fils-de-Dodo|Pūʾāh]], auf, um [[Yisřāʾél]] zu befreien, ==ein Mann aus Yissākhāř==, der dreiundzwanzig Jahre **shofét** sein wird (*Richter* 10:1-2). Tōlāʿ und [[Puwwah|Puwwāh]] — hier [[Puʾah-fils-de-Dodo|Pūʾāh]] geschrieben — sind die Namen, die *Genesis* 46:13 den Söhnen von Yissākhāř gibt: Jahrhunderte später nennt der Stamm seine Kinder noch wie seine ersten Väter.
+==Die Namen der ersten Söhne.== Nach [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] steht [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], Sohn von [[Puʾah-fils-de-Dodo|Pūʾāh]], auf, um [[YisřāʾÉl]] zu befreien, ==ein Mann aus Yissākhāř==, der dreiundzwanzig Jahre **shofét** sein wird (*Richter* 10:1-2). Tōlāʿ und [[Puwwah|Puwwāh]] — hier [[Puʾah-fils-de-Dodo|Pūʾāh]] geschrieben — sind die Namen, die *Genesis* 46:13 den Söhnen von Yissākhāř gibt: Jahrhunderte später nennt der Stamm seine Kinder noch wie seine ersten Väter.
 
-==Die, die die Zeiten kennen.== Als die Stämme kommen, um [[Dāwid]] zum König zu machen, nennt *1. Chronik* „*die Söhne von Yissākhāř, die die Zeiten zu unterscheiden wussten, um zu wissen, was [[Yisřāʾél]] tun sollte*“ (*yodəʿé vīnāh la-ʿittīm*, *1. Chronik* 12:33 (12:32)). Das Wort ist **bīnāh**: ==trennen zwischen==, hier zwischen den Stunden.
+==Die, die die Zeiten kennen.== Als die Stämme kommen, um [[Dāwid]] zum König zu machen, nennt *1. Chronik* „*die Söhne von Yissākhāř, die die Zeiten zu unterscheiden wussten, um zu wissen, was [[YisřāʾÉl]] tun sollte*“ (*yodəʿé vīnāh la-ʿittīm*, *1. Chronik* 12:33 (12:32)). Das Wort ist **bīnāh**: ==trennen zwischen==, hier zwischen den Stunden.
 
 Und er gibt dem Norden einen König: [[Baʿshaʾ|Baʿshāʾ]], ==aus dem Haus Yissākhāř==, der sich verschwört und den Thron an sich nimmt (*1. Könige* 15:27).
 
@@ -59,3 +59,5 @@ Das Wort seines am häufigsten zitierten Verses: **bīnāh**.
 G2466 · Ἰσσαχάρ
 
 Diese Nummer gilt auch für den Mann, siebenmal, und für einen Torhüter aus dem Haus von ʿOved-ʾEdom (*1. Chronik* 26:5); der hebräische Text nennt damit viel häufiger den Stamm, fünfunddreißigmal.
+
+Nature : personne · peuple

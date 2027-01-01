@@ -24,13 +24,13 @@ Under [[Shelomoh|Shəlomoh]], the steward [[Ben-Gever|Bèn-Gèvèř]] is station
 
 ## An arrow shot at random
 
-[[ʾAram|ʾĂřām]] has taken the city. [[ʾAḥʾav|ʾAḥʾāv]], king of [[Yisraʾel|Yisřāʾél]], wants to take it back. “*Do you know that Řāmoth Gilʿād is ours?*” (*1 Kings* 22:3). [[Yehoshafat|Yəhōshāfāt]], king of [[Yehudah|Yəhūdāh]], comes with him. Four hundred **nəvīʾīm** promise victory. Only one, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], announces the king's death.
+[[ʾAram|ʾĂřām]] has taken the city. [[ʾAḥʾav|ʾAḥʾāv]], king of [[Yisraʾel|YisřāʾÉl]], wants to take it back. “*Do you know that Řāmoth Gilʿād is ours?*” (*1 Kings* 22:3). [[Yehoshafat|Yəhōshāfāt]], king of [[Yehudah|Yəhūdāh]], comes with him. Four hundred **nəvīʾīm** promise victory. Only one, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], announces the king's death.
 
 [[ʾAḥʾav|ʾAḥʾāv]] disguises himself for the battle. A man draws his bow, aiming at no one. The arrow passes between the pieces of the armour. The king is kept standing in his chariot, facing [[ʾAram|ʾĂřām]], and he dies in the evening (22:34-35).
 
 ## Oil in an inner room
 
-Years later, there is still fighting here. King [[Yoram-fils-de-ʾAḥʾav|Yōřām]], a son of [[ʾAḥʾav|ʾAḥʾāv]], is wounded here by the men of [[Ḥazaʾel|Ḥăzāʾél]] (*2 Kings* 8:28). He goes away to be treated. The army stays.
+Years later, there is still fighting here. King [[Yoram-fils-de-ʾAḥʾav|Yōřām]], a son of [[ʾAḥʾav|ʾAḥʾāv]], is wounded here by the men of [[Ḥazaʾel|ḤăzāʾÉl]] (*2 Kings* 8:28). He goes away to be treated. The army stays.
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] then sends [[Le-jeune-naviʾ-qui-oint-Yehuʾ|a young man]], a **nāvīʾ**. He takes one commander aside, [[Yehuʾ|Yéhūʾ]], pours the oil on his head, makes him **mèlèkh**, opens the door and runs away. The other commanders throw their cloaks on the steps, under the feet of [[Yehuʾ|Yéhūʾ]], and blow the horn (9:1-13). The house of [[ʾAḥʾav|ʾAḥʾāv]] is about to end.
 
@@ -40,7 +40,7 @@ We do not know. Several places have been suggested, among them Tell er-Rumeith a
 
 ## See also
 
-The battle: [[ʾAḥʾav|ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]], [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. The oil: [[ʾElishaʿ|ʾĔlīshāʿ]], [[Yehuʾ|Yéhūʾ]]. The wounded man: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], and [[Ḥazaʾel|Ḥăzāʾél]]. The steward: [[Ben-Gever|Bèn-Gèvèř]].
+The battle: [[ʾAḥʾav|ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]], [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. The oil: [[ʾElishaʿ|ʾĔlīshāʿ]], [[Yehuʾ|Yéhūʾ]]. The wounded man: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], and [[Ḥazaʾel|ḤăzāʾÉl]]. The steward: [[Ben-Gever|Bèn-Gèvèř]].
 
 ## How we know this
 
@@ -52,3 +52,5 @@ The battle: [[ʾAḥʾav|ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]], [[Mikhaye
 ## Source
 
 7433 · רָמֹת גִּלְעָד
+
+Nature : lieu

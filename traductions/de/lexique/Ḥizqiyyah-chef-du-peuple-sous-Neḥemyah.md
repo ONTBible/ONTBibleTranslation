@@ -1,4 +1,4 @@
-# Ḥizqiyyāh, Oberhaupt des Volkes unter Nəḥèmyāh
+# ḤizqiYYāh, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -11,21 +11,21 @@
 
 ## Der **Shém**
 
-(*Ḥizqiyyāh* / חִזְקִיָּה) bedeutet „**YHWH** hat stark gemacht“. Yāh, am Ende, ist eine Kurzform von **YHWH**.
+(*ḤizqiYYāh* / חִזְקִיָּה) bedeutet „**YHWH** hat stark gemacht“. Yāh, am Ende, ist eine Kurzform von **YHWH**.
 
 ## Neben ʾĀtéř
 
-Ḥizqiyyāh ist der dreizehnte der Oberhäupter des Volkes, die die Verpflichtung besiegeln. Er folgt auf [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř]] (*Nehemia* 10:18 (10:17)).
+ḤizqiYYāh ist der dreizehnte der Oberhäupter des Volkes, die die Verpflichtung besiegeln. Er folgt auf [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř]] (*Nehemia* 10:18 (10:17)).
 
-In der Liste der ersten Rückkehr heißt eine Familie genau so: „*Söhne von [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], von [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*“ (*Esra* 2:16). Das Oberhaupt, das hier unterschreibt, ist also vielleicht ein Nachkomme, der den Namen des Vorfahren trägt. Auch ein **mèlèkh** von [[Yehudah|Yəhūdāh]] hieß [[Ḥizqiyyahu|Ḥizqiyyāhū]], viel früher.
+In der Liste der ersten Rückkehr heißt eine Familie genau so: „*Söhne von [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], von [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]]*“ (*Esra* 2:16). Das Oberhaupt, das hier unterschreibt, ist also vielleicht ein Nachkomme, der den Namen des Vorfahren trägt. Auch ein **mèlèkh** von [[Yehudah|Yəhūdāh]] hieß [[Ḥizqiyyahu|ḤizqiYYāhū]], viel früher.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh aus der Familie von ʾĀtéř]]
-- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh, Sohn von Nəʿařyāh]]
-- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh, Vater von ʾĂmařyāh]]
+- [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh aus der Familie von ʾĀtéř]]
+- [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh, Sohn von NəʿařYāh]]
+- [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh, Vater von ʾĂmařYāh]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Drei weitere Personen tragen ihn.
 — · חִזְקִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2396 gehört ihnen allen.
+
+Nature : personne

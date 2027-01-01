@@ -40,3 +40,5 @@ L'île d'avant : [[Kos|Kōs]]. Le port d'après : [[Patara]].
 ## Source
 
 G4499 · Ῥόδος
+
+Nature : lieu

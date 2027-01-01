@@ -33,3 +33,5 @@ Der Bruder: [[Bered|Bèřèd]].
 ## Source
 
 6197 · עֵרָן
+
+Nature : personne

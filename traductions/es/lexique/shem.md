@@ -49,10 +49,6 @@ A un maestro antiguo, Rabbi Aḥa, eso le extrañaba. Tenía en la mano el vers�
 - [*Bereshit Rabbah*, 26, 7](https://www.sefaria.org/Bereshit_Rabbah.26.7), la gran recopilación de los antiguos maestros sobre el Génesis, para la palabra de Rabbi Aḥa. [Rashi](https://www.sefaria.org/Rashi_on_Genesis.6.4) la retoma en el siglo XI.
 - [Real Academia Española, *Diccionario de la lengua española*](https://dle.rae.es/nombre), en la entrada «nombre»: también «fama, opinión, reputación o crédito».
 
-## Formes
-
-shémōth
-
 ## Source
 
 8034 · שֵׁם

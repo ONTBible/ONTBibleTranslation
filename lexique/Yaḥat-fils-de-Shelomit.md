@@ -25,7 +25,7 @@ Quatre autres personnes le portent.
 
 - [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, ancêtre d'ʾĀsāf]]
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath, fils de Shimʿī]]
-- [[Yaḥat-fils-de-Reʾayah|Yaḥath, fils de Řəʾāyāh]]
+- [[Yaḥat-fils-de-Reʾayah|Yaḥath, fils de ŘəʾāYāh]]
 - [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath, surveillant du chantier du Temple]]
 
 ## D'où nous le savons
@@ -40,3 +40,5 @@ Quatre autres personnes le portent.
 — · יַחַת
 
 Plusieurs personnes portent ce nom ; le numéro 3189 est le leur à toutes.
+
+Nature : personne

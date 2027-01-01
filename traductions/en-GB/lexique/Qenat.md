@@ -33,3 +33,5 @@ The one who takes it: [[Novaḥ]]. Those who take it back: [[Geshur|Gəshūř]],
 ## Source
 
 7079 · קְנָת
+
+Nature : lieu

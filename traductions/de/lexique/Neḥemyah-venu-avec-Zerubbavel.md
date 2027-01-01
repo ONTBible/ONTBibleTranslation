@@ -1,4 +1,4 @@
-# Nəḥèmyāh, mit Zəřubbāvèl gekommen
+# NəḥèmYāh, mit Zəřubbāvèl gekommen
 
 ## Aussprache
 
@@ -11,21 +11,21 @@
 
 ## Der **Shém**
 
-(*Nəḥèmyāh* / נְחֶמְיָה) — von **nāḥam** und von *-yah*, **YHWH**: ==Yāh tröstet== oder ==Yāh hat getröstet==. Es ist auch der Name des Statthalters, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], der die Mauer wieder aufrichtet.
+(*NəḥèmYāh* / נְחֶמְיָה) — von **nāḥam** und von *-yah*, **YHWH**: ==Yāh tröstet== oder ==Yāh hat getröstet==. Es ist auch der Name des Statthalters, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], der die Mauer wieder aufrichtet.
 
 ## Ein Name in einer Liste
 
 Er tut nichts in der Erzählung und sagt nichts. Er ist ==ein Name in der Liste derer, die zurückkehren==.
 
-Als der König von [[Pāřas]] die Verbannten ziehen lässt, eröffnet eine Liste die Rückkehr: „*die, die mit [[Zerubbavel|Zəřubbāvèl]] kamen*“. Sie nennt zuerst die Oberhäupter, und Nəḥèmyāh ist der zweite nach [[Zerubbavel|Zəřubbāvèl]], gleich nach [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], der **kohén gādōl** sein wird (*Esra* 2:2; *Nehemia* 7:7). Die Liste steht zweimal da, und die beiden Fassungen sagen nicht ganz dasselbe: *Nehemia* 7:7 zählt ==zwölf Namen mit [[Zerubbavel|Zəřubbāvèl]]==, *Esra* 2:2 zählt nur elf. Nəḥèmyāh steht in beiden, an derselben Stelle.
+Als der König von [[Pāřas]] die Verbannten ziehen lässt, eröffnet eine Liste die Rückkehr: „*die, die mit [[Zerubbavel|Zəřubbāvèl]] kamen*“. Sie nennt zuerst die Oberhäupter, und NəḥèmYāh ist der zweite nach [[Zerubbavel|Zəřubbāvèl]], gleich nach [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], der **kohén gādōl** sein wird (*Esra* 2:2; *Nehemia* 7:7). Die Liste steht zweimal da, und die beiden Fassungen sagen nicht ganz dasselbe: *Nehemia* 7:7 zählt ==zwölf Namen mit [[Zerubbavel|Zəřubbāvèl]]==, *Esra* 2:2 zählt nur elf. NəḥèmYāh steht in beiden, an derselben Stelle.
 
 ## Zwei Männer, ein Name
 
-Er kehrt fast ein Jahrhundert vor dem Statthalter zurück, der denselben Namen trägt und die Mauer wieder aufbaut. Der Text verwechselt sie nicht: Der eine kommt ==mit [[Zerubbavel|Zəřubbāvèl]]==, der andere ist ==Sohn von [[Ḥakhalyah|Ḥăkhalyāh]]==. Das ist alles, was sie in der Schrift trennt, und es genügt.
+Er kehrt fast ein Jahrhundert vor dem Statthalter zurück, der denselben Namen trägt und die Mauer wieder aufbaut. Der Text verwechselt sie nicht: Der eine kommt ==mit [[Zerubbavel|Zəřubbāvèl]]==, der andere ist ==Sohn von [[Ḥakhalyah|ḤăkhalYāh]]==. Das ist alles, was sie in der Schrift trennt, und es genügt.
 
 ## Siehe auch
 
-Derselbe **shém**: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], der Statthalter, der die Mauer wieder aufbaut.
+Derselbe **shém**: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], der Statthalter, der die Mauer wieder aufbaut.
 
 Der, mit dem er zurückkehrt: [[Zerubbavel|Zəřubbāvèl]]. Der, der direkt vor ihm genannt wird: [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]].
 
@@ -33,8 +33,8 @@ Der, mit dem er zurückkehrt: [[Zerubbavel|Zəřubbāvèl]]. Der, der direkt vor
 
 Zwei weitere Personen tragen ihn.
 
-- [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh, Sohn von ʿAzbūq]]
-- [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh, Sohn von Ḥăkhalyāh]]
+- [[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh, Sohn von ʿAzbūq]]
+- [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh, Sohn von ḤăkhalYāh]]
 
 ## Woher wir das wissen
 
@@ -45,4 +45,6 @@ Zwei weitere Personen tragen ihn.
 
 — · נְחֶמְיָה
 
-Die Wörterbücher führen diesen Namen unter der Nummer 5166, der des Statthalters, Nəḥèmyāh, Sohn von Ḥăkhalyāh.
+Die Wörterbücher führen diesen Namen unter der Nummer 5166, der des Statthalters, NəḥèmYāh, Sohn von ḤăkhalYāh.
+
+Nature : personne

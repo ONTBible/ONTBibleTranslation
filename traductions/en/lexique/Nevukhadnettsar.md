@@ -27,7 +27,7 @@ He is the king who takes [[Yerushalayim|Yəřūshālayim]]. A chronicle of Babyl
 
 The Hebrew story tells what came next. He besieges the city, takes away the king and the craftsmen, then, in the nineteenth year of his reign, the commander of his guards burns the house of **YHWH** (2 Kings 25:8). The text dates the ruin by the years of the king who causes it.
 
-And it is of him that **YHWH** says, through [[Yirmeyahu|Yiřməyāhū]]: ==“*my servant*”== (Jeremiah 25:9; 27:6). He gives him the lands, and even the animals of the field. The destroyer is ==an instrument with a name==, and he does not know it.
+And it is of him that **YHWH** says, through [[Yirmeyahu|YiřməYāhū]]: ==“*my servant*”== (Jeremiah 25:9; 27:6). He gives him the lands, and even the animals of the field. The destroyer is ==an instrument with a name==, and he does not know it.
 
 The corpus even keeps his accounts for him. His army wears itself out against [[Tsoř]] — ==every head shaved bare, every shoulder rubbed raw== — and receives no wages. So **YHWH** gives him [[Mitsřayim]] in payment, ==“*because they worked for me*”== (Ezekiel 29:18-20).
 
@@ -41,7 +41,7 @@ In the end, ==he lifts his eyes toward the **shāmayim**, and his understanding 
 
 ## See also
 
-His empire: [[Bāvèl]], the [[Kasdīm]]. Those who cross his path: [[Dāniyyéʾl]], [[Yirmeyahu|Yiřməyāhū]], [[Yeḥezqeʾl|Yəḥèzqéʾl]]. What he besieges: [[Yerushalayim|Yəřūshālayim]] and [[Tsoř]]. The one who gives back the **kélīm** he took: [[Kōřèsh]].
+His empire: [[Bāvèl]], the [[Kasdīm]]. Those who cross his path: [[DāniyyÉʾl]], [[Yirmeyahu|YiřməYāhū]], [[Yeḥezqeʾl|YəḥèzqÉʾl]]. What he besieges: [[Yerushalayim|Yəřūshālayim]] and [[Tsoř]]. The one who gives back the **kélīm** he took: [[Kōřèsh]].
 
 ## How we know this
 
@@ -58,3 +58,5 @@ Nevukhadneʾttsar · Nevukhadreʾttsar · Nevukhadnetsar
 ## Source
 
 5019 + 5020 · נְבוּכַדְנֶאצַּר
+
+Nature : personne

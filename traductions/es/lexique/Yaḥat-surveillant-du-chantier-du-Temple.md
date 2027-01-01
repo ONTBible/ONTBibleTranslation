@@ -13,7 +13,7 @@
 
 ## Una obra bien llevada
 
-Bajo [[Yoʾshiyyahu|Yoʾshiyyāhū]], el Templo está en mal estado y unos obreros lo reparan. «*Estos hombres hacían el trabajo con fidelidad*», dice el libro. Cuatro [[Lewi|Ləwiyyim]] los dirigen. Yaḥath es el primero. Es de la rama de [[Merari|Məřāřī]], como [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadyāhū]] (*2 Crónicas* 34:12). En los tiempos del desierto, los hijos de [[Merari|Məřāřī]] llevaban las tablas y las columnas del santuario (*Números* 3:36). Aquí también se ocupan del edificio.
+Bajo [[Yoʾshiyyahu|YoʾshiYYāhū]], el Templo está en mal estado y unos obreros lo reparan. «*Estos hombres hacían el trabajo con fidelidad*», dice el libro. Cuatro [[Lewi|Ləwiyyim]] los dirigen. Yaḥath es el primero. Es de la rama de [[Merari|Məřāřī]], como [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadYāhū]] (*2 Crónicas* 34:12). En los tiempos del desierto, los hijos de [[Merari|Məřāřī]] llevaban las tablas y las columnas del santuario (*Números* 3:36). Aquí también se ocupan del edificio.
 
 ## El mismo nombre
 
@@ -22,7 +22,7 @@ Otras cuatro personas lo llevan.
 - [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, antepasado de ʾĀsāf]]
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath, hijo de Shimʿī]]
 - [[Yaḥat-fils-de-Shelomit|Yaḥath, hijo de Shəlomīth]]
-- [[Yaḥat-fils-de-Reʾayah|Yaḥath, hijo de Řəʾāyāh]]
+- [[Yaḥat-fils-de-Reʾayah|Yaḥath, hijo de ŘəʾāYāh]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otras cuatro personas lo llevan.
 — · יַחַת
 
 Varias personas llevan este nombre; el número 3189 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Ḥizqiyyāh de la familia de ʾĀtéř
+# ḤizqiYYāh de la familia de ʾĀtéř
 
 ## Pronunciación
 
@@ -11,13 +11,13 @@
 
 ## El **Shém**
 
-(*Ḥizqiyyāh* / חִזְקִיָּה) significa «**YHWH** ha hecho fuerte». Yāh, al final, es una forma corta de **YHWH**.
+(*ḤizqiYYāh* / חִזְקִיָּה) significa «**YHWH** ha hecho fuerte». Yāh, al final, es una forma corta de **YHWH**.
 
 ## Noventa y ocho hombres
 
-La lista de las familias que volvieron de [[Bavel|Bāvèl]] cuenta a los hombres por antepasado. Una línea dice: «*Hijos de [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], de Ḥizqiyyāh: noventa y ocho*» (*Esdras* 2:16). Es uno de los grupos pequeños de la lista. *Nehemías* 7:21 da el mismo número.
+La lista de las familias que volvieron de [[Bavel|Bāvèl]] cuenta a los hombres por antepasado. Una línea dice: «*Hijos de [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], de ḤizqiYYāh: noventa y ocho*» (*Esdras* 2:16). Es uno de los grupos pequeños de la lista. *Nehemías* 7:21 da el mismo número.
 
-Ḥizqiyyāh sirve, pues, para decir de qué rama de la familia de [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] se habla. Un **mèlèkh** de [[Yehudah|Yəhūdāh]] había llevado ese nombre antes que él. Nada dice que esta familia venga de él.
+ḤizqiYYāh sirve, pues, para decir de qué rama de la familia de [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] se habla. Un **mèlèkh** de [[Yehudah|Yəhūdāh]] había llevado ese nombre antes que él. Nada dice que esta familia venga de él.
 
 ## Ver también
 
@@ -27,9 +27,9 @@ Su casa: [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], su padre.
 
 Otras tres personas lo llevan.
 
-- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh, hijo de Nəʿařyāh]]
-- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh, padre de ʾĂmařyāh]]
+- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|ḤizqiYYāh, jefe del pueblo bajo NəḥèmYāh]]
+- [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh, hijo de NəʿařYāh]]
+- [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh, padre de ʾĂmařYāh]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras tres personas lo llevan.
 — · חִזְקִיָּה
 
 Varias personas llevan este nombre; el número 2396 es el de todas ellas.
+
+Nature : personne

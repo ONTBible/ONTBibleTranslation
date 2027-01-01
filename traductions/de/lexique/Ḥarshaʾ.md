@@ -26,3 +26,5 @@ Die Söhne von Ḥařshāʾ sind Diener des Tempels. Sie kehren nach den Söhnen
 ## Source
 
 2797 · חַרְשָׁא
+
+Nature : personne

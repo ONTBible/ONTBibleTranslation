@@ -30,7 +30,7 @@ Von dort aus greift [[Dawid|Dāwid]] Völker der Wüste an, in Richtung [[Mitsra
 
 ## Weggeschickt vor der Schlacht
 
-Die [[Pelishtim|Pəlishtīm]] sammeln sich gegen [[Yisraʾel|Yisřāʾél]]. ʾĀkhīsh will [[Dawid|Dāwid]] mitnehmen und verspricht, ihn zum Hüter seines Kopfes zu machen, das heißt zu seinem Leibwächter (*1. Samuel* 28:2). Die beiden Männer marschieren am Ende des Heeres.
+Die [[Pelishtim|Pəlishtīm]] sammeln sich gegen [[Yisraʾel|YisřāʾÉl]]. ʾĀkhīsh will [[Dawid|Dāwid]] mitnehmen und verspricht, ihn zum Hüter seines Kopfes zu machen, das heißt zu seinem Leibwächter (*1. Samuel* 28:2). Die beiden Männer marschieren am Ende des Heeres.
 
 Die **sāřīm** der [[Pelishtim|Pəlishtīm]], ihre Befehlshaber, weigern sich. Sie fürchten, dass [[Dawid|Dāwid]] sich mitten im Kampf gegen sie wendet. ʾĀkhīsh verteidigt ihn, dann gibt er nach. Er schwört bei **YHWH**, dass er nichts Schlechtes an ihm gefunden hat. Er sagt ihm sogar: „*Du bist **tōv** in meinen Augen wie ein **malʾākh** von **ʾĔlohīm***“ (*1. Samuel* 29:9). Ein **malʾākh** ist ein Gesandter. Am nächsten Tag, im Morgengrauen, geht [[Dawid|Dāwid]] fort.
 
@@ -53,3 +53,5 @@ Das Haus: [[Maʿokh|Māʿōkh]], der Vater.
 ## Source
 
 397 · אָכִישׁ
+
+Nature : personne

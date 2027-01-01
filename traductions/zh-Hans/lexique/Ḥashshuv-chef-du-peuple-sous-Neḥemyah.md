@@ -1,4 +1,4 @@
-# Ḥashshūv（海什舒¯弗），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领
+# Ḥashshūv（海什舒¯弗），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领
 
 ## 读音
 
@@ -16,7 +16,7 @@
 
 ## 工地上的人
 
-Ḥashshūv（海什舒¯弗）是百姓首领里的第三十二个，挨着 [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]]（海˘纳恩雅¯°；*尼希米记* 10:24 (10:23)）。
+Ḥashshūv（海什舒¯弗）是百姓首领里的第三十二个，挨着 [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh]]（海˘纳恩雅¯°；*尼希米记* 10:24 (10:23)）。
 
 有两个 Ḥashshūv（海什舒¯弗）修过城墙。[[Ḥashshuv-fils-de-Paḥat-Moʾav|一个]]是 [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]]（帕海思·摩¯阿¯弗）家的，还修了炉楼（*尼希米记* 3:11）。[[Ḥashshuv-voisin-de-Binyamin|另一个]]和 [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]]（比恩雅¯米恩）一起，修了自己房子前面的城墙（*尼希米记* 3:23）。文件上的这位首领，也许是两人中的一个。文本没有写父亲的名字，没法核对。
 
@@ -39,3 +39,5 @@
 — · חַשּׁוּב
 
 叫这个名字的不止一个人；编号 2815 是他们共用的。
+
+Nature : personne

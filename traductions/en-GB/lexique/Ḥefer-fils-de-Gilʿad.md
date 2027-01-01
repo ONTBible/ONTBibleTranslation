@@ -27,7 +27,7 @@ The tribe receives ten lots on this side of the [[Yarden|Yařdén]] (*Joshua* 17
 
 House: [[Gilʿad-fils-de-Makhir|Gilʿād]], the father.
 
-Brothers: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]] and [[Shemidaʿ|Shəmīdāʿ]].
+Brothers: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]] and [[Shemidaʿ|Shəmīdāʿ]].
 
 Son: [[Tselofḥad|Tsəlofḥād]].
 
@@ -50,3 +50,5 @@ Two other people bear it.
 — · חֵפֶר
 
 Several people bear this name; the number 2660 belongs to all of them.
+
+Nature : personne

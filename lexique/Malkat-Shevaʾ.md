@@ -30,7 +30,7 @@ Alors elle parle. C'était donc vrai, dit-elle, ce que j'avais entendu dans mon 
 
 ## Ce qu'elle dit de YHWH
 
-Cette reine étrangère parle aussi de **YHWH**. Elle le bénit d'avoir mis [[Shelomoh|Shəlomoh]] sur le trône de [[Yisraʾel|Yisřāʾél]]. Elle dit même pourquoi il l'y a mis : « *pour faire **mishpāt** et **tsədāqāh*** », pour juger droit et agir avec justice (*1 Rois* 10:9).
+Cette reine étrangère parle aussi de **YHWH**. Elle le bénit d'avoir mis [[Shelomoh|Shəlomoh]] sur le trône de [[Yisraʾel|YisřāʾÉl]]. Elle dit même pourquoi il l'y a mis : « *pour faire **mishpāt** et **tsədāqāh*** », pour juger droit et agir avec justice (*1 Rois* 10:9).
 
 Le texte ne dit pas si elle s'est mise à servir **YHWH**. Elle l'appelle « *ton **ʾĔlohīm*** », en parlant à [[Shelomoh|Shəlomoh]].
 
@@ -56,3 +56,5 @@ Bien des siècles plus tard, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la donne en exem
 — · מַלְכַּת־שְׁבָא
 
 Le numéro 4436 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

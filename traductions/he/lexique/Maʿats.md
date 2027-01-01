@@ -32,3 +32,5 @@
 ## Source
 
 4619 · מַעַץ
+
+Nature : personne

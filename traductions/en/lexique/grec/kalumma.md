@@ -12,7 +12,7 @@
 
 In this story, the Hebrew has (*maswèh* / מַסְוֶה | *kalumma* / κάλυμμα), a veil, and the Septuagint, the Greek translation, uses this word for it three times (*Exodus* 34:33-35). [[Mosheh|Moshèh]] took it off to go in before **YHWH**.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] starts from there. He writes to the Corinthians that [[Mosheh|Moshèh]] used to put a *kalumma* over his face. Then he moves the cloth: among the sons of [[Yisraʾel|Yisřāʾél]], when [[Mosheh|Moshèh]] is read, “*a* kalumma *lies over their* **lév**” (*2 Corinthians* 3:15). ==From the face of the one who speaks, the veil has passed to those who listen.== And he takes up the gesture of the old story, that of removing it: “*when someone turns to the Lord, the* kalumma *is taken away*” (*2 Corinthians* 3:16).
+[[Shaʾul-de-Tarsos|Shāʾūl]] starts from there. He writes to the Corinthians that [[Mosheh|Moshèh]] used to put a *kalumma* over his face. Then he moves the cloth: among the sons of [[Yisraʾel|YisřāʾÉl]], when [[Mosheh|Moshèh]] is read, “*a* kalumma *lies over their* **lév**” (*2 Corinthians* 3:15). ==From the face of the one who speaks, the veil has passed to those who listen.== And he takes up the gesture of the old story, that of removing it: “*when someone turns to the Lord, the* kalumma *is taken away*” (*2 Corinthians* 3:16).
 
 ## How we know this
 

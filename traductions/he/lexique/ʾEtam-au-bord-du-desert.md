@@ -37,3 +37,5 @@
 ## Source
 
 864 · אֵתָם
+
+Nature : lieu

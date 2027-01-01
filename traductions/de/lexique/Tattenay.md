@@ -34,3 +34,5 @@ Die Schriftrolle wird in [[ʾAḥmetaʾ|ʾAḥməthāʾ]] entdeckt, im Land [[Ma
 ## Source
 
 8674 · תַּתְּנַי
+
+Nature : personne

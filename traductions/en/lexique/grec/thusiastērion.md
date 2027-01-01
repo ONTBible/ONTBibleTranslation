@@ -20,13 +20,13 @@ It matches the Hebrew piece by piece: (*mizbéaḥ* / מִזְבֵּחַ | *thus
 
 ### In the courtyard, in the Temple, up above
 
-It is the altar in the courtyard, where you bring your offering. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to leave the offering there if a brother has something against you, and to go first and make peace with him (*Matthew* 5:23-24). It is also, inside, the altar of incense. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sees a **malʾākh** there, “*standing to the right of the* thusiastēriou” (*Luke* 1:11).
+It is the altar in the courtyard, where you bring your offering. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to leave the offering there if a brother has something against you, and to go first and make peace with him (*Matthew* 5:23-24). It is also, inside, the altar of incense. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sees a **malʾākh** there, “*standing to the right of the* thusiastēriou” (*Luke* 1:11).
 
 *Revelation* sees one in the **shāmayim**. Under it are the **nèfèsh** “*of those who had been slaughtered because of the* **dāvāř** *of* **ʾĔlohīm**” (*Revelation* 6:9).
 
 ### Those of long ago
 
-The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] recalls [[ʾAvraham|ʾAvřāhām]], who brought “[[Yitsḥaq|Yitsḥāq]] *his son up on the* thusiastērion” (*James* 2:21). And [[Shaʾul-de-Tarsos|Shāʾūl]] quotes the complaint of [[ʾEliyyahu|ʾÉliyyāhū]]: “*your* thusiastēria, *they have torn them down, and I am left alone*” (*Romans* 11:3).
+The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] recalls [[ʾAvraham|ʾAvřāhām]], who brought “[[Yitsḥaq|Yitsḥāq]] *his son up on the* thusiastērion” (*James* 2:21). And [[Shaʾul-de-Tarsos|Shāʾūl]] quotes the complaint of [[ʾEliyyahu|ʾÉliYYāhū]]: “*your* thusiastēria, *they have torn them down, and I am left alone*” (*Romans* 11:3).
 
 ## How we know this
 

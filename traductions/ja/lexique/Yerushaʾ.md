@@ -16,7 +16,7 @@
 
 ## Yōthām（ヨーサ゚ーㇺ）の母
 
-Yəřūshāʾ（イェ˘ルーシャーʾ）は[[Tsadoq-pere-de-Yerushaʾ|Tsādōq]]（ツァードーʿㇰ）の娘です。夫の**mèlèkh**（メレ゚ッㇸ）、[[ʿUzziyyahu|ʿUzziyyāhū]]（ʿウッズィッヤーフー）は皮膚の病にかかり、死ぬまで離れて暮らさなければなりません。そこで、二人の息子[[Yotam-fils-de-ʿUzziyyahu|Yōthām]]（ヨーサ゚ーㇺ）が宮殿を取りしきります。
+Yəřūshāʾ（イェ˘ルーシャーʾ）は[[Tsadoq-pere-de-Yerushaʾ|Tsādōq]]（ツァードーʿㇰ）の娘です。夫の**mèlèkh**（メレ゚ッㇸ）、[[ʿUzziyyahu|ʿUzziYYāhū]]（ʿウッズィッヤーフー）は皮膚の病にかかり、死ぬまで離れて暮らさなければなりません。そこで、二人の息子[[Yotam-fils-de-ʿUzziyyahu|Yōthām]]（ヨーサ゚ーㇺ）が宮殿を取りしきります。
 
 彼は二十五歳で**mèlèkh**（メレ゚ッㇸ）になり、書が母の名を挙げるのはそのときです（*列王記下* 15:33）。夫が病んでいるあいだ、彼女は何をしているのでしょうか。二つの節のどちらも、それには触れていません。
 
@@ -24,7 +24,7 @@ Yəřūshāʾ（イェ˘ルーシャーʾ）は[[Tsadoq-pere-de-Yerushaʾ|Tsād�
 
 家：父[[Tsadoq-pere-de-Yerushaʾ|Tsādōq]]（ツァードーʿㇰ）。
 
-この人の**ʾīsh**（イーㇱ）：[[ʿUzziyyahu|ʿUzziyyāhū]]（ʿウッズィッヤーフー）。
+この人の**ʾīsh**（イーㇱ）：[[ʿUzziyyahu|ʿUzziYYāhū]]（ʿウッズィッヤーフー）。
 
 息子：[[Yotam-fils-de-ʿUzziyyahu|Yōthām]]（ヨーサ゚ーㇺ）。
 
@@ -36,3 +36,5 @@ Yəřūshāʾ（イェ˘ルーシャーʾ）は[[Tsadoq-pere-de-Yerushaʾ|Tsād�
 ## Source
 
 3388 · יְרוּשָׁא
+
+Nature : personne

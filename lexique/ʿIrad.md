@@ -16,7 +16,7 @@ L'oreille, elle, entend quelque chose. Le nom commence comme *ʿīř* (*ʿīř* 
 
 ## Ce qu'on sait
 
-Fils de [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], petit-fils de [[Qayin]], père de [[Meḥouyaʾel|Məḥūyāʾél]] : tout tient en un verset (Genèse 4:18). Il ne parle pas, il n'agit pas, on ne raconte pas sa mort.
+Fils de [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], petit-fils de [[Qayin]], père de [[Meḥouyaʾel|MəḥūyāʾÉl]] : tout tient en un verset (Genèse 4:18). Il ne parle pas, il n'agit pas, on ne raconte pas sa mort.
 
 Il est ==un maillon==. La lignée passe par lui pour arriver à [[Lamekh-fils-de-Metoushael|Lèmèkh]], dont les enfants seront les derniers nommés (Genèse 4:19-22).
 
@@ -26,7 +26,7 @@ Les traducteurs grecs écrivent *Gaïdad*. Le *g* du début rend l'*ʿayin*, com
 
 ## Voir aussi
 
-Sa ligne : [[Qayin]], [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] son père, [[Meḥouyaʾel|Məḥūyāʾél]] son fils, puis [[Metoushaʾel|Məthūshāʾél]] et [[Lamekh-fils-de-Metoushael|Lèmèkh]].
+Sa ligne : [[Qayin]], [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] son père, [[Meḥouyaʾel|MəḥūyāʾÉl]] son fils, puis [[Metoushaʾel|MəthūshāʾÉl]] et [[Lamekh-fils-de-Metoushael|Lèmèkh]].
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Sa ligne : [[Qayin]], [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] son père, [[Meḥou
 ## Source
 
 5897 · עִירָד
+
+Nature : personne

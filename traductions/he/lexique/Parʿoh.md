@@ -75,3 +75,5 @@
 ## Source
 
 6547 · פַּרְעֹה
+
+Nature : personne

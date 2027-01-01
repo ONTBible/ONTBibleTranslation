@@ -35,3 +35,5 @@ La ciudad de la que es puerto: [[Antiokheia-de-Syrie|Antiokheia]]. La isla adond
 ## Source
 
 G4581 · Σελεύκεια
+
+Nature : lieu

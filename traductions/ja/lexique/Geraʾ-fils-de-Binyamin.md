@@ -20,7 +20,7 @@
 
 ## 「Géřāʾ（ゲーラーʾ）の息子」
 
-**shofətīm**（ショフェ˘ティーㇺ）の時代、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）は、[[Moʾav|Mōʾāv]]（モーアーヴ）の**mèlèkh**（メレ゚ッㇸ）である[[ʿEglon|ʿÈglōn]]（ʿエㇰ゙ロ゚ーン）に貢ぎ物を納めています。それを運ぶのが「*Géřāʾ（ゲーラーʾ）の息子[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]*（エーフーㇳ゙）」、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の左利きの男です。彼は衣の下に剣を隠し、王を殺します（*士師記* 3:15-21）。
+**shofətīm**（ショフェ˘ティーㇺ）の時代、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）は、[[Moʾav|Mōʾāv]]（モーアーヴ）の**mèlèkh**（メレ゚ッㇸ）である[[ʿEglon|ʿÈglōn]]（ʿエㇰ゙ロ゚ーン）に貢ぎ物を納めています。それを運ぶのが「*Géřāʾ（ゲーラーʾ）の息子[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]*（エーフーㇳ゙）」、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の左利きの男です。彼は衣の下に剣を隠し、王を殺します（*士師記* 3:15-21）。
 
 二人の間には何世紀もの隔たりがあります。「Géřāʾ（ゲーラーʾ）の息子」は、ここでは「Géřāʾ（ゲーラーʾ）の一族の者」という意味かもしれません。あるいは、[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]（エーフーㇳ゙）の父が先祖と同じ名だったのかもしれません。[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代にも、部族にはまだGéřāʾ（ゲーラーʾ）がいます。その息子[[Shimʿi-fils-de-Geraʾ|Shimʿī]]（シㇺʿイー）は、逃げていく**mèlèkh**（メレ゚ッㇸ）をののしります（*サムエル記下* 16:5）。
 
@@ -28,7 +28,7 @@
 
 家：父[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）。
 
-兄弟：[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）、[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）、[[ʾAshbel|ʾAshbél]]（アㇱベーㇽ゚）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（ナʿア˘マーン）、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]（ロʾㇱ）、[[Muppim|Muppīm]]（ムッピーㇺ）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（ʿフッピーㇺ）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（アㇽㇳ゙）、[[ʾAḥiram|ʾĂḥīřām]]（ア˘ʿヒーラーㇺ）、[[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）。
+兄弟：[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）、[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）、[[ʾAshbel|ʾAshbél]]（アㇱベーㇽ゚）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（ナʿア˘マーン）、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]（ロʾㇱ）、[[Muppim|Muppīm]]（ムッピーㇺ）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（ʿフッピーㇺ）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（アㇽㇳ゙）、[[ʾAḥiram|ʾĂḥīřām]]（ア˘ʿヒーラーㇺ）、[[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]]（イェ˘ディーʿア˘エーㇽ゚）。
 
 子孫かもしれない人：[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]（エーフーㇳ゙）。
 
@@ -52,3 +52,5 @@
 — · גֵּרָא
 
 この名を持つ人は何人もいます。1617番は、その全員に共通の番号です。
+
+Nature : personne

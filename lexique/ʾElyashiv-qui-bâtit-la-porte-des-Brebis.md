@@ -14,9 +14,9 @@
 
 ## Le premier au travail
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] a décidé les habitants de [[Yerushalayim|Yəřūshālayim]] à relever la muraille. Le livre fait alors le tour du chantier, porte après porte, et nomme ceux qui bâtissent. Le premier est ʾÈlyāshīv, le **kohén gādōl**, chef de tous les **kohănīm**.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] a décidé les habitants de [[Yerushalayim|Yəřūshālayim]] à relever la muraille. Le livre fait alors le tour du chantier, porte après porte, et nomme ceux qui bâtissent. Le premier est ʾÈlyāshīv, le **kohén gādōl**, chef de tous les **kohănīm**.
 
-Il se lève avec les siens, et ils bâtissent la porte des Brebis. Ils la consacrent, puis ils posent ses battants (*Néhémie* 3:1). Ils continuent jusqu'à deux tours, celle de Méʾāh et celle de [[Ḥananʾel|Ḥănanʾél]].
+Il se lève avec les siens, et ils bâtissent la porte des Brebis. Ils la consacrent, puis ils posent ses battants (*Néhémie* 3:1). Ils continuent jusqu'à deux tours, celle de Méʾāh et celle de [[Ḥananʾel|ḤănanʾÉl]].
 
 ## Une longue maison
 
@@ -32,7 +32,7 @@ Huit autres personnes le portent.
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv de la seconde famille de Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, chanteur marié à une étrangère]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, fils de Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, fils de ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, fils de ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén chargé des réserves]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv, kohén du onzième tour]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, père de Yəhōḥānān]]
@@ -48,3 +48,5 @@ Huit autres personnes le portent.
 — · אֶלְיָשִׁיב
 
 Plusieurs personnes portent ce nom ; le numéro 475 est le leur à toutes.
+
+Nature : personne

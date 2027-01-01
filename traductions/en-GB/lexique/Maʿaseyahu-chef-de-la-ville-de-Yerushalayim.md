@@ -1,4 +1,4 @@
-# Maʿăséyāhū, leader of the city of Yəřūshālayim
+# MaʿăséYāhū, leader of the city of Yəřūshālayim
 
 ## Pronunciation
 
@@ -11,21 +11,21 @@
 
 ## The **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) means “work of Yāhū”. Yāhū is a short form of **YHWH**.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) means “work of Yāhū”. Yāhū is a short form of **YHWH**.
 
 ## Sent with the silver
 
-Maʿăséyāhū is “*the **sař** of the city*”, the leader of [[Yerushalayim|Yəřūshālayim]]. In the eighteenth year of his reign, [[Yoʾshiyyahu|Yoʾshiyyāhū]] wants to repair the Temple. He sends three trusted men: the scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], the leader of the city, and [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]], the man of the archives (*2 Chronicles* 34:8). They go to the **kohén** [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]. The silver given by the people then passes to the workmen, who buy cut stone and wood (*2 Chronicles* 34:9-11).
+MaʿăséYāhū is “*the **sař** of the city*”, the leader of [[Yerushalayim|Yəřūshālayim]]. In the eighteenth year of his reign, [[Yoʾshiyyahu|YoʾshiYYāhū]] wants to repair the Temple. He sends three trusted men: the scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], the leader of the city, and [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]], the man of the archives (*2 Chronicles* 34:8). They go to the **kohén** [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]]. The silver given by the people then passes to the workmen, who buy cut stone and wood (*2 Chronicles* 34:9-11).
 
 ## The same name
 
 Five other people bear it.
 
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, son of ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, son of Shallum the keeper of the threshold]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, son of ʿĂdāyāhū]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, harp player under Dāwid]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, officer of ʿUzziyyāhū]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, son of ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, son of Shallum the keeper of the threshold]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, son of ʿĂdāYāhū]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, harp player under Dāwid]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, officer of ʿUzziYYāhū]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Five other people bear it.
 — · מַעֲשֵׂיָהוּ
 
 Several people bear this name; the number 4641 belongs to all of them.
+
+Nature : personne

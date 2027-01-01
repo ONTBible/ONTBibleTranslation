@@ -40,3 +40,5 @@ Das Haus: [[Kenaʿan|Kənaʿan]], der Vater; [[Ḥam|Ḥām]], der Großvater; d
 6208 · עַרְקִי
 
 Man liest diesen Namen in *Genesis* 10:17.
+
+Nature : peuple

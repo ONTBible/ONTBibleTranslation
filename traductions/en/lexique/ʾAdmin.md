@@ -39,3 +39,5 @@ His son in the list: [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]]. The man of the 
 — · Ἀδμίν
 
 This name comes to us only from the Greek.
+
+Nature : personne

@@ -33,3 +33,5 @@ One other person bears it.
 — · מִקְלוֹת
 
 Several people bear this name; the number 4732 belongs to all of them.
+
+Nature : personne

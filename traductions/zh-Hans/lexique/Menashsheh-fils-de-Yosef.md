@@ -25,7 +25,7 @@
 
 经文说：*sikkél ʾèth（艾思）-yādāw kī Mənashshèh（默纳什榭°） ha-bəkhōř*。这个 *kī* 可以读成==因为==——长子被放在右边，所以必须把手交叉——也可以读成==虽然==——Mənashshèh（默纳什榭°）虽然是长子，他还是把手交叉了。文本不下定论。
 
-[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）想纠正这个动作。父亲不肯：“*我知道，我儿，我知道；他也要成为一个民族，他也要强大；但是他的弟弟，小的那个，要比他更强大*”（48:19）。然后他赋予他们能力，说的话就成了一句固定的话：“[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）*要借着你来赋予人能力，说：愿 **ʾĔlohīm**（艾˘罗熙¯姆）使你像 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（艾夫喇易姆），又像 Mənashshèh*（默纳什榭°）”——==他把 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（艾夫喇易姆）放在 Mənashshèh（默纳什榭°）前面==（48:20）。
+[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）想纠正这个动作。父亲不肯：“*我知道，我儿，我知道；他也要成为一个民族，他也要强大；但是他的弟弟，小的那个，要比他更强大*”（48:19）。然后他赋予他们能力，说的话就成了一句固定的话：“[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）*要借着你来赋予人能力，说：愿 **ʾĔlohīm**（艾˘罗熙¯姆）使你像 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（艾夫喇易姆），又像 Mənashshèh*（默纳什榭°）”——==他把 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（艾夫喇易姆）放在 Mənashshèh（默纳什榭°）前面==（48:20）。
 
 ## 在 Yōséf（约¯塞夫）的膝上
 
@@ -37,7 +37,7 @@
 
 ## 另见
 
-从他出来的支派：[[Menashsheh|Mənashshèh]]（默纳什榭°）。同一个 **shém**（谢姆），[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的一个王也用过：[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh（默纳什榭°），Ḥizqiyyāhū（希兹季伊雅¯胡¯）的儿子]]。
+从他出来的支派：[[Menashsheh|Mənashshèh]]（默纳什榭°）。同一个 **shém**（谢姆），[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的一个王也用过：[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh（默纳什榭°），ḤizqiYYāhū（希兹季伊雅¯胡¯）的儿子]]。
 
 他的弟弟：[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（艾夫喇易姆）。把两手交叉的人：[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）。他出生的地方：[[Mitsřayim]]（米茨喇易姆）。
 
@@ -47,7 +47,7 @@
 
 - [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Mənashshèh（默纳什榭°）]]
 - [[Menashsheh-de-la-famille-de-Ḥashum|Ḥāshum（海¯舒姆）家族的 Mənashshèh（默纳什榭°）]]
-- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh（默纳什榭°），Ḥizqiyyāhū（希兹季伊雅¯胡¯）的儿子]]
+- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh（默纳什榭°），ḤizqiYYāhū（希兹季伊雅¯胡¯）的儿子]]
 
 ## 我们从哪里知道
 
@@ -59,3 +59,5 @@
 — · מְנַשֶּׁה
 
 词典把这个名字放在编号 4519 下面，那是支派 Mənashshèh 的编号：一百四十六次里，将近三分之二指支派和它的土地，指这个人自己的大约六分之一。
+
+Nature : personne

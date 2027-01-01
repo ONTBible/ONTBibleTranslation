@@ -22,13 +22,13 @@ C'est d'abord ==une frontière==. Celle de [[Yehudah|Yəhūdāh]] et de [[Binyā
 
 ### La vallée où l'on brûle
 
-Puis la vallée devient ==le lieu du [[Tofet|Tofèth]]== — le foyer où l'on faisait passer des enfants par le feu. Le roi [[ʾĀḥāz]] y brûle ses fils (*2 Chroniques* 28:3), et le roi [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] après lui (*2 Chroniques* 33:6). [[Yoʾshiyyāhū]] rend le lieu impropre, pour que personne n'y fasse plus passer son fils ou sa fille par le feu pour [[Molèkh]] (*2 Rois* 23:10).
+Puis la vallée devient ==le lieu du [[Tofet|Tofèth]]== — le foyer où l'on faisait passer des enfants par le feu. Le roi [[ʾĀḥāz]] y brûle ses fils (*2 Chroniques* 28:3), et le roi [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] après lui (*2 Chroniques* 33:6). [[YoʾshiYYāhū]] rend le lieu impropre, pour que personne n'y fasse plus passer son fils ou sa fille par le feu pour [[Molèkh]] (*2 Rois* 23:10).
 
-[[Yirmeyahu|Yiřməyāhū]] y descend, par la porte des tessons, une cruche de potier à la main. Il la brise devant les anciens : « *ainsi je briserai ce peuple et cette ville* » (*Jérémie* 19:1-11). Et il annonce que la vallée changera de nom : on ne dira plus [[Tofet|Tofèth]] ni vallée de Bèn-Hinnom, mais ==vallée de la tuerie==, et l'on enterrera au [[Tofet|Tofèth]] faute de place (*Jérémie* 7:31-32).
+[[Yirmeyahu|YiřməYāhū]] y descend, par la porte des tessons, une cruche de potier à la main. Il la brise devant les anciens : « *ainsi je briserai ce peuple et cette ville* » (*Jérémie* 19:1-11). Et il annonce que la vallée changera de nom : on ne dira plus [[Tofet|Tofèth]] ni vallée de Bèn-Hinnom, mais ==vallée de la tuerie==, et l'on enterrera au [[Tofet|Tofèth]] faute de place (*Jérémie* 7:31-32).
 
 ### Le nom qui passe dans les Bəsōřōth
 
-À la fin de son livre, [[Yeshaʿyahu|Yəshaʿyāhū]] montre ceux qui sortent de la ville et regardent ==les cadavres== des hommes qui se sont rebellés : « *leur ver ne mourra pas, leur feu ne s'éteindra pas* » (*Ésaïe* 66:24). Le verset ne nomme pas la vallée ; il est hors des murs, et ==on y regarde des morts==.
+À la fin de son livre, [[Yeshaʿyahu|YəshaʿYāhū]] montre ceux qui sortent de la ville et regardent ==les cadavres== des hommes qui se sont rebellés : « *leur ver ne mourra pas, leur feu ne s'éteindra pas* » (*Ésaïe* 66:24). Le verset ne nomme pas la vallée ; il est hors des murs, et ==on y regarde des morts==.
 
 Dans les Bəsōřōth, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reprend ce verset, et il lui donne le nom de la vallée : « *la* geenna, *où leur ver ne meurt pas et où le feu ne s'éteint pas* » (*Marc* 9:47-48). Le nom revient douze fois, onze dans sa bouche ; la douzième est dans la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Jacques* 3:6).
 
@@ -42,7 +42,7 @@ Le **Shəʾōl** est ==en bas==, sous la terre : tout mort y descend, et il y de
 
 Le lieu du feu dans la vallée : [[Tofet|Tofèth]]. Le dieu à qui l'on y faisait passer les enfants : [[Molèkh]].
 
-La ville qu'elle enveloppe : [[Yerushalayim|Yəřūshālayim]]. Le **nāvīʾ** qui la renomme : [[Yirmeyahu|Yiřməyāhū]].
+La ville qu'elle enveloppe : [[Yerushalayim|Yəřūshālayim]]. Le **nāvīʾ** qui la renomme : [[Yirmeyahu|YiřməYāhū]].
 
 Ce qu'elle n'est pas : le **Shəʾōl**.
 
@@ -61,3 +61,5 @@ Ben-Hinnom
 ## Source
 
 2011 · הִנֹּם
+
+Nature : personne · lieu

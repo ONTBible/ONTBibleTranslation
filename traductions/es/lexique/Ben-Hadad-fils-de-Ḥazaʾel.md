@@ -1,4 +1,4 @@
-# Bèn-Hădad, hijo de Ḥăzāʾél
+# Bèn-Hădad, hijo de ḤăzāʾÉl
 
 ## Pronunciación
 
@@ -14,24 +14,24 @@
 
 ## Tres derrotas
 
-Durante años, [[Ḥazaʾel|Ḥăzāʾél]] y luego su hijo Bèn-Hădad tienen a [[Yisraʾel|Yisřāʾél]] bajo su mano (*2 Reyes* 13:3). Algunas ciudades cambian de dueño, y el ejército de [[Yisraʾel|Yisřāʾél]] ya no es casi nada.
+Durante años, [[Ḥazaʾel|ḤăzāʾÉl]] y luego su hijo Bèn-Hădad tienen a [[Yisraʾel|YisřāʾÉl]] bajo su mano (*2 Reyes* 13:3). Algunas ciudades cambian de dueño, y el ejército de [[Yisraʾel|YisřāʾÉl]] ya no es casi nada.
 
-A la muerte de su padre, Bèn-Hădad pasa a ser **mèlèkh** en [[Dammeseq|Dammèsèq]]. Cambia la suerte. [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], lo derrota tres veces y recupera las ciudades que [[Ḥazaʾel|Ḥăzāʾél]] le había quitado al padre de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] (*2 Reyes* 13:24-25).
+A la muerte de su padre, Bèn-Hădad pasa a ser **mèlèkh** en [[Dammeseq|Dammèsèq]]. Cambia la suerte. [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], lo derrota tres veces y recupera las ciudades que [[Ḥazaʾel|ḤăzāʾÉl]] le había quitado al padre de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] (*2 Reyes* 13:24-25).
 
 ## Palacios en llamas
 
-El **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] anuncia un fuego contra [[Dammeseq|Dammèsèq]]. **YHWH** dice allí: «*Enviaré un fuego a la casa de [[Ḥazaʾel|Ḥăzāʾél]], y devorará los palacios de Bèn-Hădad*» (*Amós* 1:4). Le reprocha haber aplastado el país de [[Gilʿad|Gilʿād]] con rastras de hierro. El versículo puede apuntar a este **mèlèkh**. Puede también hablar de todos los que llevaron este nombre.
+El **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] anuncia un fuego contra [[Dammeseq|Dammèsèq]]. **YHWH** dice allí: «*Enviaré un fuego a la casa de [[Ḥazaʾel|ḤăzāʾÉl]], y devorará los palacios de Bèn-Hădad*» (*Amós* 1:4). Le reprocha haber aplastado el país de [[Gilʿad|Gilʿād]] con rastras de hierro. El versículo puede apuntar a este **mèlèkh**. Puede también hablar de todos los que llevaron este nombre.
 
 ## Ver también
 
-Su casa: [[Ḥazaʾel|Ḥăzāʾél]], su padre.
+Su casa: [[Ḥazaʾel|ḤăzāʾÉl]], su padre.
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
 - [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad, hijo de Tavřimmon]]
-- [[Ben-Hadad-maître-de-Ḥazaʾel|Bèn-Hădad, maestro de Ḥăzāʾél]]
+- [[Ben-Hadad-maître-de-Ḥazaʾel|Bèn-Hădad, maestro de ḤăzāʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -44,3 +44,5 @@ Otras dos personas lo llevan.
 — · בֶּן־הֲדַד
 
 Varias personas llevan este nombre; el número 1130 es el de todas ellas.
+
+Nature : personne

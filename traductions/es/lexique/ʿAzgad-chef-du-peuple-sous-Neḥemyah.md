@@ -1,4 +1,4 @@
-# ʿAzgād, jefe del pueblo bajo Nəḥèmyāh
+# ʿAzgād, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -35,3 +35,5 @@ Otra persona lo lleva.
 — · עַזְגָּד
 
 Varias personas llevan este nombre; el número 5803 es el de todas ellas.
+
+Nature : personne

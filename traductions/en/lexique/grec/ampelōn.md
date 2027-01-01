@@ -18,7 +18,7 @@ You have to fence, dig, build. Whoever has taken that trouble counts on the harv
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the word stands for one Hebrew word only: (*kèřèm* / כֶּרֶם | *ampelōn* / ἀμπελών), in 66 of the 66 uses compared.
 
-A *kèřèm* can be a family property. King [[ʾAḥʾav|ʾAḥʾāv]] wants the one that belongs to [[Navot|Nāvōth]], to make a vegetable garden of it (*1 Kings* 21:2). [[Navot|Nāvōth]] refuses: it came to him from his fathers. It is also a well-known image. [[Yeshaʿyahu|Yəshaʿyāhū]] sings of a friend who cares for his *kèřèm*, builds a tower in it, digs a vat in it, and gets nothing from it but bad grapes (*Isaiah* 5:2). Then he gives the key: “*the* kèřèm *of* **YHWH** *of armies is the house of* [[Yisraʾel|Yisřāʾél]]” (*Isaiah* 5:7).
+A *kèřèm* can be a family property. King [[ʾAḥʾav|ʾAḥʾāv]] wants the one that belongs to [[Navot|Nāvōth]], to make a vegetable garden of it (*1 Kings* 21:2). [[Navot|Nāvōth]] refuses: it came to him from his fathers. It is also a well-known image. [[Yeshaʿyahu|YəshaʿYāhū]] sings of a friend who cares for his *kèřèm*, builds a tower in it, digs a vat in it, and gets nothing from it but bad grapes (*Isaiah* 5:2). Then he gives the key: “*the* kèřèm *of* **YHWH** *of armies is the house of* [[Yisraʾel|YisřāʾÉl]]” (*Isaiah* 5:7).
 
 ### Those who work in it
 

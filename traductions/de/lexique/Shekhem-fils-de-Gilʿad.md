@@ -22,7 +22,7 @@ Die Grenze dieses Stammes verläuft gerade nahe bei der Stadt [[Shekhem|Shəkhè
 
 Das Haus: [[Gilʿad-fils-de-Makhir|Gilʿād]], der Vater.
 
-Die Brüder: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]], [[Shemidaʿ|Shəmīdāʿ]] und [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
+Die Brüder: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]], [[Shemidaʿ|Shəmīdāʿ]] und [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
 
 ## Derselbe Name
 
@@ -43,3 +43,5 @@ Zwei weitere Personen tragen ihn.
 — · שֶׁכֶם
 
 Mehrere Personen tragen diesen Namen; die Nummer 7928 gehört ihnen allen.
+
+Nature : personne

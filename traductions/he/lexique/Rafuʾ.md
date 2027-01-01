@@ -31,3 +31,5 @@
 ## Source
 
 7505 · רָפוּא
+
+Nature : personne

@@ -34,3 +34,5 @@
 ## Source
 
 2979 · יְאָתְרַי
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## Auf dem Hügel ʿOfèl
 
-Im Heiligtum gibt es Diener, die man [[Netinim|nəthīnīm]] nennt, „die Gegebenen“: [[Dawid|Dāwid]] und seine **sāřīm**, seine hohen Verantwortlichen, hatten sie den [[Lewi|Ləwiyyim]] gegeben, um ihnen zu helfen (*Esra* 8:20). Zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] wohnen sie auf dem [[ʿOfel|ʿOfèl]], einem Viertel von [[Yerushalayim|Yəřūshālayim]]. Zwei Männer stehen an ihrer Spitze, [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] und Gishpāʾ (*Nehemia* 11:21).
+Im Heiligtum gibt es Diener, die man [[Netinim|nəthīnīm]] nennt, „die Gegebenen“: [[Dawid|Dāwid]] und seine **sāřīm**, seine hohen Verantwortlichen, hatten sie den [[Lewi|Ləwiyyim]] gegeben, um ihnen zu helfen (*Esra* 8:20). Zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] wohnen sie auf dem [[ʿOfel|ʿOfèl]], einem Viertel von [[Yerushalayim|Yəřūshālayim]]. Zwei Männer stehen an ihrer Spitze, [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] und Gishpāʾ (*Nehemia* 11:21).
 
 ## Woher wir das wissen
 
@@ -25,3 +25,5 @@ Im Heiligtum gibt es Diener, die man [[Netinim|nəthīnīm]] nennt, „die Gegeb
 ## Source
 
 1658 · גִּשְׁפָּא
+
+Nature : personne

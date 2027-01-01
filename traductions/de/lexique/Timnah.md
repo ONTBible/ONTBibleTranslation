@@ -49,3 +49,5 @@ Die dort lebt: [[La-femme-de-Timnah-epouse-de-Shimshon|die Frau aus Timnāh]]. D
 ## Source
 
 8553 · תִּמְנָה
+
+Nature : lieu

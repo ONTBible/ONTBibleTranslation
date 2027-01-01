@@ -13,7 +13,7 @@
 
 ## Un pays auquel on ne touche pas
 
-ʿĀř est chez [[Moʾav|Mōʾāv]], à l'orient de la mer Morte, près du torrent de l'[[ʾArnon|ʾAřnōn]]. Quand [[Yisraʾel|Yisřāʾél]] approche, à la fin du désert, **YHWH** dit à [[Mosheh|Moshèh]] de ne pas attaquer. Ce pays a déjà un maître : « *C'est aux fils de [[Lot|Lōt]] que j'ai donné ʿĀř* » (*Deutéronome* 2:9). Le peuple passe sans se battre.
+ʿĀř est chez [[Moʾav|Mōʾāv]], à l'orient de la mer Morte, près du torrent de l'[[ʾArnon|ʾAřnōn]]. Quand [[Yisraʾel|YisřāʾÉl]] approche, à la fin du désert, **YHWH** dit à [[Mosheh|Moshèh]] de ne pas attaquer. Ce pays a déjà un maître : « *C'est aux fils de [[Lot|Lōt]] que j'ai donné ʿĀř* » (*Deutéronome* 2:9). Le peuple passe sans se battre.
 
 ## Ce que disent les chants
 
@@ -39,3 +39,5 @@ Le pays : [[Moʾav|Mōʾāv]]. Son ancêtre : [[Lot|Lōt]]. Le torrent : l'[[ʾA
 ## Source
 
 6144 · עָר
+
+Nature : lieu

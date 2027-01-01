@@ -35,3 +35,5 @@ Those who bear it: [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] and [[Heman-fils-de-Maḥol
 ## Source
 
 250 · אֶזְרָחִי
+
+Nature : peuple

@@ -1,4 +1,4 @@
-# Zəvadyāh, hijo de Yəřoḥām
+# ZəvadYāh, hijo de Yəřoḥām
 
 ## Pronunciación
 
@@ -10,13 +10,13 @@
 
 ## El **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה) significa «Yāh ha dado». *Yāh* es una forma corta de **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה) significa «Yāh ha dado». *Yāh* es una forma corta de **YHWH**.
 
 ## El mismo sentido que Yōzāvād
 
-Zəvadyāh y [[Yozavad-de-Gederah|Yōzāvād]] están en la misma tropa. Sus nombres están hechos de los dos mismos trozos, el nombre de Dios y el verbo *zāvad*, «hacer un regalo». Uno pone a Dios al final, el otro al principio.
+ZəvadYāh y [[Yozavad-de-Gederah|Yōzāvād]] están en la misma tropa. Sus nombres están hechos de los dos mismos trozos, el nombre de Dios y el verbo *zāvad*, «hacer un regalo». Uno pone a Dios al final, el otro al principio.
 
-Zəvadyāh vino a [[Tsiqlag|Tsīqəlag]] con su hermano [[Yoʿeʾlah|Yōʿéʾlāh]]. Son hijos de [[Yeroḥam-de-Gedor|Yəřoḥām]], «*de [[Gedor-ville-de-Yehudah|Gədōř]]*» (*1 Crónicas* 12:8 (12:7)). Después de él, el relato cambia de lugar: se pasa al desierto.
+ZəvadYāh vino a [[Tsiqlag|Tsīqəlag]] con su hermano [[Yoʿeʾlah|Yōʿéʾlāh]]. Son hijos de [[Yeroḥam-de-Gedor|Yəřoḥām]], «*de [[Gedor-ville-de-Yehudah|Gədōř]]*» (*1 Crónicas* 12:8 (12:7)). Después de él, el relato cambia de lugar: se pasa al desierto.
 
 ## Ver también
 
@@ -28,11 +28,11 @@ Su hermano: [[Yoʿeʾlah|Yōʿéʾlāh]].
 
 Otras cinco personas lo llevan.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, hijo de ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, hijo de Bəřiʿāh]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, hijo de Mīkhāʾél]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, hijo de ʿĂsāhʾél]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén de la familia de ʾImméř]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, hijo de ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, hijo de Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, hijo de MīkhāʾÉl]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, hijo de ʿĂsāhʾÉl]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén de la familia de ʾImméř]]
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Otras cinco personas lo llevan.
 — · זְבַדְיָה
 
 Varias personas llevan este nombre; el número 2069 es el de todas ellas.
+
+Nature : personne

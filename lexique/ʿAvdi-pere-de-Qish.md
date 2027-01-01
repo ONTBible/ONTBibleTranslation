@@ -37,3 +37,5 @@ Deux autres personnes le portent.
 — · עַבְדִּי
 
 Plusieurs personnes portent ce nom ; le numéro 5660 est le leur à toutes.
+
+Nature : personne

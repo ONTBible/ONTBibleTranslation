@@ -15,13 +15,13 @@
 
 ## 一座城也得了这个名字
 
-Ḥèftsī-Vāh（鹤夫齐¯-瓦¯°）是 [[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）的 **ʾishshāh**（以什沙¯°）。她的儿子 [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（默纳什榭°）十二岁作了 **mèlèkh**（麦列赫），在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）作王五十五年。文本就是借这个机会写出母亲的名字（*列王纪下* 21:1）。关于她，别的什么也没有说。
+Ḥèftsī-Vāh（鹤夫齐¯-瓦¯°）是 [[Ḥizqiyyahu|ḤizqiYYāhū]]（希兹季伊雅¯胡¯）的 **ʾishshāh**（以什沙¯°）。她的儿子 [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（默纳什榭°）十二岁作了 **mèlèkh**（麦列赫），在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）作王五十五年。文本就是借这个机会写出母亲的名字（*列王纪下* 21:1）。关于她，别的什么也没有说。
 
 *以赛亚书* 又把这几个字用在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）身上。人不再叫它“被撇弃的”。“*你要称为 Ḥèftsī-Vāh*（鹤夫齐¯-瓦¯°）”，因为 **YHWH** 喜悦你（*以赛亚书* 62:4）。
 
 ## 另见
 
-**ʾīsh**（以¯什）：[[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）。
+**ʾīsh**（以¯什）：[[Ḥizqiyyahu|ḤizqiYYāhū]]（希兹季伊雅¯胡¯）。
 
 儿子：[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（默纳什榭°）。
 
@@ -35,3 +35,5 @@
 — · חֶפְצִי־בָהּ
 
 编号 2657 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne · lieu

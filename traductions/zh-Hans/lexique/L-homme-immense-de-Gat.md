@@ -8,7 +8,7 @@
 
 ## 他嘲笑，然后倒下
 
-“*他辱骂 [[Yisraʾel|Yisřāʾél]]*（易斯喇¯埃勒）”（*撒母耳记下* 21:21）。关于他，故事没有再多说。他骂了些什么，没有记下来。
+“*他辱骂 [[Yisraʾel|YisřāʾÉl]]*（易斯喇¯埃勒）”（*撒母耳记下* 21:21）。关于他，故事没有再多说。他骂了些什么，没有记下来。
 
 杀死他的人叫 [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān]]（耶荷¯纳¯撒¯恩），是 [[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）的儿子，[[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）是 [[Dawid|Dāwid]]（达¯威德）的哥哥。所以他是王的侄子。许多年以前，[[Dawid|Dāwid]]（达¯威德）对付过 [[Golyat|Golyāth]]（戈勒雅¯思），那人也是 [[Gat|Gath]]（加思）人。
 
@@ -21,3 +21,5 @@
 ## Source
 
 — · *（文本没有给出名字）*
+
+Nature : personne

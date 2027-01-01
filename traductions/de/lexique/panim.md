@@ -34,7 +34,7 @@ Neun Verse weiter möchte derselbe Mann sehen, und er hört: „*Du wirst meine*
 
 Beides steht im selben Kapitel, und ==der Text gleicht es nicht aus==. Vielleicht ist es zweierlei, so miteinander zu sprechen und einander so zu sehen. Die Frage bleibt bei dir.
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] hatte schon geglaubt, diese Grenze überschritten zu haben. Eine ganze Nacht hat er gerungen. Danach nennt er den Ort [[Peniʾel|Pənīʾél]], Gesicht Gottes: „*Ich habe **ʾĔlohīm** gesehen* pānīm ʾèl pānīm, *und mein Leben ist gerettet*“ (*Genesis* 32:31 (32:30)).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] hatte schon geglaubt, diese Grenze überschritten zu haben. Eine ganze Nacht hat er gerungen. Danach nennt er den Ort [[Peniʾel|PənīʾÉl]], Gesicht Gottes: „*Ich habe **ʾĔlohīm** gesehen* pānīm ʾèl pānīm, *und mein Leben ist gerettet*“ (*Genesis* 32:31 (32:30)).
 
 ## Siehe auch
 

@@ -12,7 +12,7 @@
 
 ## Padre de un guardián de bueyes
 
-A ʿAdlāy se lo conoce por su hijo [[Shafat-fils-de-ʿAdlay|Shāfāt]], que guarda una parte de los bueyes del **mèlèkh** [[Dawid|Dāwid]] (*1 Crónicas* 27:29). Su nombre solo se lee en este lugar de la Biblia, y no se parece a ninguna palabra hebrea conocida. El texto no da su tribu. La lista mezcla a gente de orígenes diversos: para los camellos, por ejemplo, [[Dawid|Dāwid]] eligió a un [[Yishmaʿeʾl|Yishməʿéʾlī]].
+A ʿAdlāy se lo conoce por su hijo [[Shafat-fils-de-ʿAdlay|Shāfāt]], que guarda una parte de los bueyes del **mèlèkh** [[Dawid|Dāwid]] (*1 Crónicas* 27:29). Su nombre solo se lee en este lugar de la Biblia, y no se parece a ninguna palabra hebrea conocida. El texto no da su tribu. La lista mezcla a gente de orígenes diversos: para los camellos, por ejemplo, [[Dawid|Dāwid]] eligió a un [[Yishmaʿeʾl|YishməʿÉʾlī]].
 
 ## Ver también
 
@@ -27,3 +27,5 @@ Su hijo: [[Shafat-fils-de-ʿAdlay|Shāfāt]].
 ## Source
 
 5724 · עַדְלָי
+
+Nature : personne

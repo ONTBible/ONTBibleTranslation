@@ -14,7 +14,7 @@
 
 ## The last trumpet
 
-The ark of **ʾĔlohīm** leaves the house of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], where it has stayed three months. Some **kohănīm** walk in front and blow the trumpet. There are seven of them, and ʾĔlīʿèzèř is named last, after [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] (*1 Chronicles* 15:24). We know nothing else about him. His work is to blow, so that everyone will know that the ark is passing.
+The ark of **ʾĔlohīm** leaves the house of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], where it has stayed three months. Some **kohănīm** walk in front and blow the trumpet. There are seven of them, and ʾĔlīʿèzèř is named last, after [[Benayahu-musicien-devant-le-coffre|BənāYāhū]] (*1 Chronicles* 15:24). We know nothing else about him. His work is to blow, so that everyone will know that the ark is passing.
 
 ## The same name
 
@@ -42,3 +42,5 @@ Ten other people bear it.
 — · אֱלִיעֶזֶר
 
 Several people bear this name; the number 461 belongs to all of them.
+
+Nature : personne

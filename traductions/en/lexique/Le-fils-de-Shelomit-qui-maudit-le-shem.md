@@ -4,11 +4,11 @@
 
 We know the name of his mother, [[Shelomit-fille-de-Divri|Shəlomīth]], daughter of [[Divri|Divřī]], of the tribe of [[Dan|Dān]]. We know that his father is a man of [[Mitsrayim|Mitsřayim]]. As for him, the text does not give his name.
 
-The people are in the desert. He goes out among the sons of [[Yisraʾel|Yisřāʾél]] and fights in the camp with a man of [[Yisraʾel|Yisřāʾél]] (*Leviticus* 24:10). We do not know what the quarrel is about.
+The people are in the desert. He goes out among the sons of [[Yisraʾel|YisřāʾÉl]] and fights in the camp with a man of [[Yisraʾel|YisřāʾÉl]] (*Leviticus* 24:10). We do not know what the quarrel is about.
 
 ## The **Shém**
 
-In the middle of the fight, “*the son of the woman of [[Yisraʾel|Yisřāʾél]] uttered the **Shém** and cursed it*” (*Leviticus* 24:11). The **Shém** is the name of **YHWH**. The verse does not repeat his words.
+In the middle of the fight, “*the son of the woman of [[Yisraʾel|YisřāʾÉl]] uttered the **Shém** and cursed it*” (*Leviticus* 24:11). The **Shém** is the name of **YHWH**. The verse does not repeat his words.
 
 He is brought to [[Mosheh|Moshèh]] and locked up. No one knows what to do with him: they wait for **YHWH** to say it.
 
@@ -25,3 +25,5 @@ He is taken out of the camp, and he is killed with stones (*Leviticus* 24:23).
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

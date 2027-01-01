@@ -10,11 +10,11 @@
 
 ## Près d'une source
 
-Une femme est assise près d'une source, au désert, sur la route de [[Shur|Shūř]]. Elle est enceinte, et elle s'est enfuie. [[Sarai|Sāřay]], sa maîtresse, l'a courbée. Un **malʾākh** la trouve et lui dit : « *tu enfanteras un fils, et tu appelleras son **shém** [[Yishmaʿeʾl|Yishmāʿéʾl]], car **YHWH** a entendu ton **ʿŏnī*** » (*ʾèl ʿonyékh* / אֶל־עָנְיֵךְ, *Genèse* 16:11).
+Une femme est assise près d'une source, au désert, sur la route de [[Shur|Shūř]]. Elle est enceinte, et elle s'est enfuie. [[Sarai|Sāřay]], sa maîtresse, l'a courbée. Un **malʾākh** la trouve et lui dit : « *tu enfanteras un fils, et tu appelleras son **shém** [[Yishmaʿeʾl|YishmāʿÉʾl]], car **YHWH** a entendu ton **ʿŏnī*** » (*ʾèl ʿonyékh* / אֶל־עָנְיֵךְ, *Genèse* 16:11).
 
 Le mot vient du verbe **ʿānāh**, courber, qu'on a lu cinq versets plus haut. **ʿŎnī** (עֳנִי) est ==ce sous quoi l'on ploie== : la charge, l'oppression, la misère.
 
-Maintenant regarde l'autre verbe. On *voit* un dos courbé ; **YHWH**, lui, l'a ==entendu==. Le texte n'a raconté aucun cri de [[Hāgāř]]. Dans toute la Bible hébraïque, c'est la seule fois où l'on *entend* un **ʿŏnī**. Et l'enfant portera ce verbe dans son nom : [[Yishmaʿeʾl|Yishmāʿéʾl]], « **ʾÉl** entend ».
+Maintenant regarde l'autre verbe. On *voit* un dos courbé ; **YHWH**, lui, l'a ==entendu==. Le texte n'a raconté aucun cri de [[Hāgāř]]. Dans toute la Bible hébraïque, c'est la seule fois où l'on *entend* un **ʿŏnī**. Et l'enfant portera ce verbe dans son nom : [[Yishmaʿeʾl|YishmāʿÉʾl]], « **ʾÉl** entend ».
 
 ## Toujours celui de quelqu'un
 

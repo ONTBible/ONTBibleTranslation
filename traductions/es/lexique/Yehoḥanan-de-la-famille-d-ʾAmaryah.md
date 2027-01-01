@@ -1,4 +1,4 @@
-# Yəhōḥānān de la familia de ʾĂmařyāh
+# Yəhōḥānān de la familia de ʾĂmařYāh
 
 ## Pronunciación
 
@@ -15,7 +15,7 @@
 
 ## Jefe de una casa de kohănīm
 
-[[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]] había vuelto de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]]. Cuando su tiempo ha pasado, Yəhōḥānān se pone a la cabeza de la familia (*Nehemías* 12:13). Es un **kohén**: sirve en el santuario, cuando llega el turno de los suyos. El texto no dice si era hijo de [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]] o un pariente más lejano. Un [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān]] está también presente en la fiesta de la muralla reparada (*Nehemías* 12:42), sin que se sepa si es él.
+[[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh]] había vuelto de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]]. Cuando su tiempo ha pasado, Yəhōḥānān se pone a la cabeza de la familia (*Nehemías* 12:13). Es un **kohén**: sirve en el santuario, cuando llega el turno de los suyos. El texto no dice si era hijo de [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh]] o un pariente más lejano. Un [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān]] está también presente en la fiesta de la muralla reparada (*Nehemías* 12:42), sin que se sepa si es él.
 
 ## El mismo nombre
 
@@ -24,11 +24,11 @@ Otras ocho personas lo llevan.
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la familia de Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, jefe del ejército de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, hijo de ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, hijo de Məshèlèmyāhū]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, hijo de Tōviyyāh]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, hijo de MəshèlèmYāhū]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, hijo de TōviYYāh]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, presente en la fiesta de la muralla]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, padre de Yishmāʿéʾl]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, padre de ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, padre de YishmāʿÉʾl]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, padre de ʿĂzařYāhū]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras ocho personas lo llevan.
 — · יְהוֹחָנָן
 
 Varias personas llevan este nombre; el número 3076 es el de todas ellas.
+
+Nature : personne

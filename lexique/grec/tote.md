@@ -24,7 +24,7 @@ Avec *apo*, « à partir de », il marque un tournant. « *À partir de* tote
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, *tote* rend (*ʾāz* / אָז | *tote* / τότε) 103 fois sur 119 emplois comparés. Dans l'autre sens, *ʾāz* devient *tote* huit fois sur dix.
 
-*ʾāz* aussi peut ouvrir un grand moment. La mer s'est refermée : « ʾāz [[Mosheh|Moshèh]] *chanta, avec les fils* d'[[Yisraʾel|Yisřāʾél]], *ce chant à* **YHWH** » (*Exode* 15:1). Un psaume se souvient du retour à [[Tsiyyon|Tsiyyōn]] : « ʾāz *notre bouche se remplissait de rire* » (*Psaumes* 126:2).
+*ʾāz* aussi peut ouvrir un grand moment. La mer s'est refermée : « ʾāz [[Mosheh|Moshèh]] *chanta, avec les fils* d'[[Yisraʾel|YisřāʾÉl]], *ce chant à* **YHWH** » (*Exode* 15:1). Un psaume se souvient du retour à [[Tsiyyon|Tsiyyōn]] : « ʾāz *notre bouche se remplissait de rire* » (*Psaumes* 126:2).
 
 ### Quand, alors
 

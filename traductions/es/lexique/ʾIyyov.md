@@ -18,7 +18,7 @@
 
 La ONT no elige.
 
-## Un hombre que no es de Yisřāʾél
+## Un hombre que no es de YisřāʾÉl
 
 «*Había un **ʾīsh** en el país de [[ʿOuts|ʿŪts]]; su **shém** era ʾIyyōv*» (*Job* 1:1). Ninguna genealogía, ninguna tribu: un hombre de oriente, en una tierra que el corpus vincula a la casa de [[Shem-fils-de-Noaḥ|Shém]] por [[ʾĂřām]]. El versículo lo dice ==íntegro y recto==, manteniéndose en la **yiřʾāh** de **ʾĔlohīm** y apartándose del **řaʿ**.
 
@@ -34,7 +34,7 @@ Todo lo que tiene le es quitado: los rebaños, los servidores, los hijos, y lueg
 
 ## Lo que los otros libros guardan de él
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] lo nombra con [[Noaḥ]] y [[Daniyyeʾl|Danʾel]] — tres hombres que, en medio de un país condenado, solo se salvarían a sí mismos por su **tsədāqāh** (*Ezequiel* 14:14, 20). El segundo está escrito sin *yod* (דנאל): el texto no dice si es el [[Dāniyyéʾl]] del exilio.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] lo nombra con [[Noaḥ]] y [[Daniyyeʾl|Danʾel]] — tres hombres que, en medio de un país condenado, solo se salvarían a sí mismos por su **tsədāqāh** (*Ezequiel* 14:14, 20). El segundo está escrito sin *yod* (דנאל): el texto no dice si es el [[DāniyyÉʾl]] del exilio.
 
 *Santiago* 5:11 recuerda ==la resistencia de ʾIyyōv== — en griego *hupomonē* (ὑπομονή), el hecho de ==permanecer debajo==.
 
@@ -68,3 +68,5 @@ Lo que toca su libro: **ha-sātān**, la **yiřʾāh**, la **tsədāqāh**.
 
 347 · אִיּוֹב
 G2492 · Ἰώβ
+
+Nature : personne

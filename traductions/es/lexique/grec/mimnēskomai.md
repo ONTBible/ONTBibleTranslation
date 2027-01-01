@@ -18,7 +18,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, traduce con este verb
 
 Cuando es él quien se acuerda, puede seguir un acto. Durante el **mabbūl**, «**ʾĔlohīm** *se acordó de* [[Noaḥ]]»; en la misma frase hace pasar una **řūaḥ** sobre la **ʾèřèts**, y las aguas bajan (*Génesis* 8:1). **YHWH** se acuerda de [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], y ella concibe un hijo (*1 Samuel* 1:19-20). Nada dice que los hubiera olvidado: ==acordarse de alguien es volverse hacia él para actuar==.
 
-[[Miryam-mère-de-Yeshuaʿ|Miřyām]] canta en esa lengua: «*Socorrió a* [[Yisraʾel|Yisřāʾél]] *su siervo,* mnēsthēnai *de su bondad*», es decir, acordándose de ella (*Lucas* 1:54).
+[[Miryam-mère-de-Yeshuaʿ|Miřyām]] canta en esa lengua: «*Socorrió a* [[Yisraʾel|YisřāʾÉl]] *su siervo,* mnēsthēnai *de su bondad*», es decir, acordándose de ella (*Lucas* 1:54).
 
 ### «Acuérdate de mí»
 

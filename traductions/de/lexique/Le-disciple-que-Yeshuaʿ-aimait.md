@@ -33,3 +33,5 @@ Das Buch endet mit ihm: „*Dieser Jünger ist es, der diese Dinge bezeugt und d
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

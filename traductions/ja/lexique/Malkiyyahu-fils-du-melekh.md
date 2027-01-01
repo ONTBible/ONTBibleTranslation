@@ -1,4 +1,4 @@
-# Malkiyyāhū（マㇽ゚キッヤーフー）、mèlèkh（メレ゚ッㇸ）の息子
+# MalkiYYāhū（マㇽ゚キッヤーフー）、mèlèkh（メレ゚ッㇸ）の息子
 
 ## 発音
 
@@ -10,37 +10,37 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Malkiyyāhū* / מַלְכִּיָּהוּ)（マㇽ゚キッヤーフー）は、「**YHWH**はわたしの王」という意味です。
+(*MalkiYYāhū* / מַלְכִּיָּהוּ)（マㇽ゚キッヤーフー）は、「**YHWH**はわたしの王」という意味です。
 
 ## 彼の名のついた水ため
 
-力のある四人の男が、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）の死を望んでいます。彼らは彼を、「*監視の庭にある、**mèlèkh**（メレ゚ッㇸ）の子Malkiyyāhū（マㇽ゚キッヤーフー）の水ための中へ*」投げこみます（*エレミヤ書* 38:6）。水ためとは、雨水をためておくために掘った穴のことです。そこにはもう泥しかなく、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）は泥の中に沈んでいきます。後に[[ʿEved-Melekh|ʿÈvèd-Mèlèkh]]（ʿエヴェㇳ゙＝メレ゚ッㇸ）が、綱で彼を引き上げます（*エレミヤ書* 38:13）。
+力のある四人の男が、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）の死を望んでいます。彼らは彼を、「*監視の庭にある、**mèlèkh**（メレ゚ッㇸ）の子Malkiyyāhū（マㇽ゚キッヤーフー）の水ための中へ*」投げこみます（*エレミヤ書* 38:6）。水ためとは、雨水をためておくために掘った穴のことです。そこにはもう泥しかなく、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）は泥の中に沈んでいきます。後に[[ʿEved-Melekh|ʿÈvèd-Mèlèkh]]（ʿエヴェㇳ゙＝メレ゚ッㇸ）が、綱で彼を引き上げます（*エレミヤ書* 38:13）。
 
-Malkiyyāhū（マㇽ゚キッヤーフー）自身は、物語の中で何もしません。知られているのは、名と、肩書きと、水ためだけです。
+MalkiYYāhū（マㇽ゚キッヤーフー）自身は、物語の中で何もしません。知られているのは、名と、肩書きと、水ためだけです。
 
 ## 王の子なのか
 
-「**mèlèkh**（メレ゚ッㇸ）の子」とは、王子のことかもしれません。宮殿で使われた肩書きだった可能性もあります。[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）を捕らえるために送られる[[Yeraḥmeʾel-fils-du-melekh|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）も、同じように呼ばれています（*エレミヤ書* 36:26）。
+「**mèlèkh**（メレ゚ッㇸ）の子」とは、王子のことかもしれません。宮殿で使われた肩書きだった可能性もあります。[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）を捕らえるために送られる[[Yeraḥmeʾel-fils-du-melekh|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）も、同じように呼ばれています（*エレミヤ書* 36:26）。
 
-訴えた四人の一人は、「[[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]（マㇽ゚キッヤー）*の子*」[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]（パㇱʿフーㇽ）です（*エレミヤ書* 38:1）。この父は、水ための人と同じ人なのでしょうか。そう考える人もいれば、別人だとする人もいます。本文がこの肩書きをつけるのは、水ための人のほうだけです。
+訴えた四人の一人は、「[[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh]]（マㇽ゚キッヤー）*の子*」[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]（パㇱʿフーㇽ）です（*エレミヤ書* 38:1）。この父は、水ための人と同じ人なのでしょうか。そう考える人もいれば、別人だとする人もいます。本文がこの肩書きをつけるのは、水ための人のほうだけです。
 
 ## 同じ名の人
 
 ほかに13人がこの名を持っています。
 
-- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh（マㇽ゚キッヤー）、ʾĀsāf（アーサーㇷ）の先祖]]
-- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh（マㇽ゚キッヤー）、ʿĂdāyāh（ʿア˘ダーヤー）の先祖]]
-- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh（マㇽ゚キッヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
-- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh（マㇽ゚キッヤー）、Řékhāv（レーッハーヴ）の息子]]
-- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh（マㇽ゚キッヤー）、Ḥāřim（ʿハーリㇺ）の息子]]
-- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh（マㇽ゚キッヤー）、第五の組のkohén（コヘーン）]]
-- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh（マㇽ゚キッヤー）、誓約に印を押したkohén（コヘーン）]]
-- [[Malkiyyah-l-orfevre|Malkiyyāh（マㇽ゚キッヤー）、金細工師]]
-- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh（マㇽ゚キッヤー）、Ḥāřim（ʿハーリㇺ）の一族で、よその国の女性をめとった人]]
-- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh（マㇽ゚キッヤー）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）に遣わされたPashḥūř（パㇱʿフーㇽ）の父]]
-- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh（マㇽ゚キッヤー）、Pařʿosh（パㇽʿオㇱ）の一族でこの名の一人目]]
-- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh（マㇽ゚キッヤー）、城壁の祝いにいた人]]
-- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh（マㇽ゚キッヤー）、Pařʿosh（パㇽʿオㇱ）の一族でこの名の二人目]]
+- [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh（マㇽ゚キッヤー）、ʾĀsāf（アーサーㇷ）の先祖]]
+- [[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh（マㇽ゚キッヤー）、ʿĂdāYāh（ʿア˘ダーヤー）の先祖]]
+- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|MalkiYYāh（マㇽ゚キッヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Malkiyyah-fils-de-Rekhav|MalkiYYāh（マㇽ゚キッヤー）、Řékhāv（レーッハーヴ）の息子]]
+- [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh（マㇽ゚キッヤー）、Ḥāřim（ʿハーリㇺ）の息子]]
+- [[Malkiyyah-kohen-du-cinquieme-tour|MalkiYYāh（マㇽ゚キッヤー）、第五の組のkohén（コヘーン）]]
+- [[Malkiyyah-kohen-qui-scelle-l-engagement|MalkiYYāh（マㇽ゚キッヤー）、誓約に印を押したkohén（コヘーン）]]
+- [[Malkiyyah-l-orfevre|MalkiYYāh（マㇽ゚キッヤー）、金細工師]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|MalkiYYāh（マㇽ゚キッヤー）、Ḥāřim（ʿハーリㇺ）の一族で、よその国の女性をめとった人]]
+- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh（マㇽ゚キッヤー）、TsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）に遣わされたPashḥūř（パㇱʿフーㇽ）の父]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|MalkiYYāh（マㇽ゚キッヤー）、Pařʿosh（パㇽʿオㇱ）の一族でこの名の一人目]]
+- [[Malkiyyah-present-à-la-fête-du-mur|MalkiYYāh（マㇽ゚キッヤー）、城壁の祝いにいた人]]
+- [[Malkiyyah-second-du-nom-chez-Parʿosh|MalkiYYāh（マㇽ゚キッヤー）、Pařʿosh（パㇽʿオㇱ）の一族でこの名の二人目]]
 
 ## どうして分かるのか
 
@@ -54,3 +54,5 @@ Malkiyyāhū（マㇽ゚キッヤーフー）自身は、物語の中で何も�
 — · מַלְכִּיָּהוּ
 
 この名を持つ人は何人もいます。4441番は、その全員に共通の番号です。
+
+Nature : personne

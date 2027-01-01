@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-La palabra no es griega. Es arameo, *māmōnāʾ*, los bienes, la riqueza. [[Mattityahu|Mattithyāhū]] y [[Loukas|Lūqās]] la dejan tal cual, con una terminación griega: (*mamōnas* / μαμωνᾶς).
+La palabra no es griega. Es arameo, *māmōnāʾ*, los bienes, la riqueza. [[Mattityahu|MattithYāhū]] y [[Loukas|Lūqās]] la dejan tal cual, con una terminación griega: (*mamōnas* / μαμωνᾶς).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la pone en el lugar de un amo: «*No pueden servir a* **ʾĔlohīm** *y a* mamōna» (*Mateo* 6:24). ==El dinero se vuelve alguien a quien se obedece.== [[Loukas|Lūqās]] refiere la misma palabra (*Lucas* 16:13). A veces se ha hecho de «Mammón» el nombre de un dios; el texto no dice que existiera tal dios.
 

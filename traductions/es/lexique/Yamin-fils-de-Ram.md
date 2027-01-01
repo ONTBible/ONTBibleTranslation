@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · יָמִין
 
 Varias personas llevan este nombre; el número 3226 es el de todas ellas.
+
+Nature : personne

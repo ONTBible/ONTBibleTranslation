@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · דּוֹדוֹ
 
 Plusieurs personnes portent ce nom ; le numéro 1734 est le leur à toutes.
+
+Nature : personne

@@ -16,11 +16,11 @@
 
 A woman of [[Beit-Leḥem|Béth Lèḥèm]] has a name drawn from the same word: [[Naʿomi|Noʿŏmī]], [[Rut|Řūth]]'s mother-in-law. Back in her country without a husband and without sons, she no longer wants to be called that (*Ruth* 1:20).
 
-ʾÈlnāʿam has two sons, [[Yerivay|Yəřīvay]] and [[Yoshawyah|Yōshawyāh]]. They are among [[Dawid|Dāwid]]'s strong men (*1 Chronicles* 11:46). It is through them that the father's name has reached us.
+ʾÈlnāʿam has two sons, [[Yerivay|Yəřīvay]] and [[Yoshawyah|YōshawYāh]]. They are among [[Dawid|Dāwid]]'s strong men (*1 Chronicles* 11:46). It is through them that the father's name has reached us.
 
 ## See also
 
-Children: [[Yerivay|Yəřīvay]] and [[Yoshawyah|Yōshawyāh]].
+Children: [[Yerivay|Yəřīvay]] and [[Yoshawyah|YōshawYāh]].
 
 ## How we know this
 
@@ -30,3 +30,5 @@ Children: [[Yerivay|Yəřīvay]] and [[Yoshawyah|Yōshawyāh]].
 ## Source
 
 493 · אֶלְנָעַם
+
+Nature : personne

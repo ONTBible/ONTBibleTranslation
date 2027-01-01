@@ -10,11 +10,11 @@ No lo confundas con **ʿānī**: *ʿo-NI* es lo que se lleva encima, *ʿa-NI* el
 
 ## Junto a una fuente
 
-Una mujer está sentada junto a una fuente, en el desierto, en el camino de [[Shur|Shūř]]. Está embarazada y se ha escapado. [[Sarai|Sāřay]], su señora, la ha doblegado. Un **malʾākh** la encuentra y le dice: «*darás a luz un hijo, y le pondrás por **shém** [[Yishmaʿeʾl|Yishmāʿéʾl]], porque **YHWH** ha oído tu **ʿŏnī***» (*ʾèl ʿonyékh* / אֶל־עָנְיֵךְ, *Génesis* 16:11).
+Una mujer está sentada junto a una fuente, en el desierto, en el camino de [[Shur|Shūř]]. Está embarazada y se ha escapado. [[Sarai|Sāřay]], su señora, la ha doblegado. Un **malʾākh** la encuentra y le dice: «*darás a luz un hijo, y le pondrás por **shém** [[Yishmaʿeʾl|YishmāʿÉʾl]], porque **YHWH** ha oído tu **ʿŏnī***» (*ʾèl ʿonyékh* / אֶל־עָנְיֵךְ, *Génesis* 16:11).
 
 La palabra sale del verbo **ʿānāh**, doblegar, que está cinco versículos antes. **ʿŎnī** (עֳנִי) es ==lo que a uno lo dobla==: la carga, la opresión, la miseria. Muchas Biblias en español dicen «aflicción», y uno piensa en una pena. El **ʿŏnī** también duele, pero antes que nada pesa.
 
-Fíjate en el otro verbo. Una espalda doblada se *ve*. **YHWH**, en cambio, la ha ==oído==. Y el relato no ha contado ningún grito de [[Hāgāř]]. En toda la Biblia hebrea, es la única vez que un **ʿŏnī** se *oye*. El niño llevará ese verbo en su nombre: [[Yishmaʿeʾl|Yishmāʿéʾl]], «**ʾÉl** oye».
+Fíjate en el otro verbo. Una espalda doblada se *ve*. **YHWH**, en cambio, la ha ==oído==. Y el relato no ha contado ningún grito de [[Hāgāř]]. En toda la Biblia hebrea, es la única vez que un **ʿŏnī** se *oye*. El niño llevará ese verbo en su nombre: [[Yishmaʿeʾl|YishmāʿÉʾl]], «**ʾÉl** oye».
 
 ## Siempre es de alguien
 

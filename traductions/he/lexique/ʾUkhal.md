@@ -27,3 +27,5 @@
 ## Source
 
 401 · אֻכָל
+
+Nature : personne

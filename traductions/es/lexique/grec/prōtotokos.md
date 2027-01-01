@@ -15,7 +15,7 @@ Un hijo abre la serie: el (*prōtotokos* / πρωτότοκος) es el primogén
 
 ### El primogénito, un rango
 
-La Septuaginta, la traducción griega de la Biblia hebrea, lo pone casi siempre por (*bəkhoř* / בְּכֹר | *prōtotokos* / πρωτότοκος): 95 de los 106 usos comparados. Ahora bien, ==el *bəkhoř* puede ser un rango que se recibe==. **YHWH** dice de todo un pueblo: «*Mi hijo, mi* bəkhoř, *es* [[Yisraʾel|Yisřāʾél]]» (*Éxodo* 4:22). Y de [[Dawid|Dāwid]]: «*Haré de él el* bəkhoř» (*Salmos* 89:28).
+La Septuaginta, la traducción griega de la Biblia hebrea, lo pone casi siempre por (*bəkhoř* / בְּכֹר | *prōtotokos* / πρωτότοκος): 95 de los 106 usos comparados. Ahora bien, ==el *bəkhoř* puede ser un rango que se recibe==. **YHWH** dice de todo un pueblo: «*Mi hijo, mi* bəkhoř, *es* [[Yisraʾel|YisřāʾÉl]]» (*Éxodo* 4:22). Y de [[Dawid|Dāwid]]: «*Haré de él el* bəkhoř» (*Salmos* 89:28).
 
 Así hablan las cartas del Ungido: «prōtotokos *entre muchos hermanos*» (*Romanos* 8:29), «prōtotokos *de toda creación*» (*Colosenses* 1:15). Esta última frase puede decir que viene antes que ella, o que tiene sobre ella el rango del primogénito.
 

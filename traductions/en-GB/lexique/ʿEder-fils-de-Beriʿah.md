@@ -13,7 +13,7 @@
 
 ## The sixth son
 
-The list of the sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] moves forward three names at a time. ʿÈdèř closes the second group, after [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]] and [[ʿArad|ʿĂřād]] (*1 Chronicles* 8:15). He is from the tribe of [[Binyamin|Binyāmin]].
+The list of the sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] moves forward three names at a time. ʿÈdèř closes the second group, after [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]] and [[ʿArad|ʿĂřād]] (*1 Chronicles* 8:15). He is from the tribe of [[Binyamin|Binyāmin]].
 
 [[ʿEder-fils-de-Mushi|The other man]] with this name is from the tribe of [[Lewi|Léwī]]. He is one of the three sons of [[Mushi|Mūshī]], and his family carries the equipment of the sanctuary (*1 Chronicles* 23:23).
 
@@ -21,7 +21,7 @@ The list of the sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] moves forward
 
 House: [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], the father.
 
-Brothers: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]], [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]], [[Yishpah|Yishpāh]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
+Brothers: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]], [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]], [[Yishpah|Yishpāh]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
 
 ## The same name
 
@@ -38,3 +38,5 @@ One other person bears it.
 ## Source
 
 5738 · עֶדֶר
+
+Nature : personne

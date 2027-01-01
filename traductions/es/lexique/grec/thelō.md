@@ -28,7 +28,7 @@ En otro lugar se cruzan dos quereres. A [[Yerushalayim|Yəřūshālayim]], [[Yes
 
 ### En el habla de todos los días
 
-El verbo sirve también para cosas pequeñas. Le preguntan por señas a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] cómo querría, *theloi*, que se llamara el niño (*Lucas* 1:62). Ante un hecho extraño, la gente pregunta: «*¿Qué* thelei *ser esto?*» (*Hechos de los Apóstoles* 2:12), es decir: ¿qué quiere decir esto? El español pasa también por «querer».
+El verbo sirve también para cosas pequeñas. Le preguntan por señas a [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] cómo querría, *theloi*, que se llamara el niño (*Lucas* 1:62). Ante un hecho extraño, la gente pregunta: «*¿Qué* thelei *ser esto?*» (*Hechos de los Apóstoles* 2:12), es decir: ¿qué quiere decir esto? El español pasa también por «querer».
 
 ## Cómo lo sabemos
 

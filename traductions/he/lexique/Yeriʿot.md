@@ -32,3 +32,5 @@
 ## Source
 
 3408 · יְרִיעוֹת
+
+Nature : personne

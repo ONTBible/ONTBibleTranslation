@@ -26,7 +26,7 @@ Das Haus: [[Bani-fils-de-Ḥashavyah|Bānī]], der Vater.
 
 Sechs weitere Personen tragen ihn.
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī aus der Familie von Yədaʿyāh]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī aus der Familie von YədaʿYāh]]
 - [[ʿUzzi-fils-de-Buqqi|ʿUzzī, Sohn von Buqqī]]
 - [[ʿUzzi-fils-de-Belaʿ|ʿUzzī, Sohn von Bèlaʿ]]
 - [[ʿUzzi-fils-de-Mikhri|ʿUzzī, Sohn von Mikhřī]]
@@ -45,3 +45,5 @@ Sechs weitere Personen tragen ihn.
 — · עֻזִּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 5813 gehört ihnen allen.
+
+Nature : personne

@@ -10,7 +10,7 @@ Mientras caminan, vuelven a hablar de todo lo que acaba de ocurrir. Un desconoci
 
 El desconocido pregunta de qué hablan. Se detienen, con aire sombrío. [[Kleopas]] responde primero. Después, *Lucas* hace hablar a los dos juntos. Cuentan de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de [[Natsrat|Nātsəřath]], «*un **nāvīʾ** poderoso en actos y en palabras*», entregado por los jefes y puesto en la cruz (*Lucas* 24:19-20).
 
-«*Y nosotros esperábamos que fuera él quien iba a liberar a [[Yisraʾel|Yisřāʾél]]*» (*Lucas* 24:21). Emplean el pasado. Saben, sin embargo, que unas mujeres encontraron la tumba vacía, esa misma mañana, y que les dijeron que estaba vivo. Otros fueron a comprobarlo. «*Pero a él no lo vieron*» (*Lucas* 24:24).
+«*Y nosotros esperábamos que fuera él quien iba a liberar a [[Yisraʾel|YisřāʾÉl]]*» (*Lucas* 24:21). Emplean el pasado. Saben, sin embargo, que unas mujeres encontraron la tumba vacía, esa misma mañana, y que les dijeron que estaba vivo. Otros fueron a comprobarlo. «*Pero a él no lo vieron*» (*Lucas* 24:24).
 
 El desconocido los encuentra muy lentos para apoyarse en lo que dijeron los **nəvīʾīm**. Empieza por [[Mosheh|Moshèh]] y les explica, libro tras libro, lo que se refiere a él.
 
@@ -35,3 +35,5 @@ Ellos cuentan a su vez lo del camino, y cómo lo reconocieron cuando partió el 
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

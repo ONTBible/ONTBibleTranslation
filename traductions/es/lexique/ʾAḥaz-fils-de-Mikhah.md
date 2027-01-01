@@ -46,3 +46,5 @@ Otra persona lo lleva.
 — · אָחָז
 
 Varias personas llevan este nombre; el número 271 es el de todas ellas.
+
+Nature : personne

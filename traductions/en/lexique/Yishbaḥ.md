@@ -15,15 +15,15 @@
 
 Yishbaḥ is “*father of [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]*” (*1 Chronicles* 4:17). [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]] is a town in the mountains of [[Yehudah|Yəhūdāh]]. So he is its founder, or its ancestor. It was later given to the **kohănīm**, those who serve at the altar (*Joshua* 21:14). [[Dawid|Dāwid]] sent it a share of his plunder (*1 Samuel* 30:28).
 
-The verse says “*she conceived*” without naming the mother. She is probably [[Bityah|Bithyāh]], the daughter of [[Parʿoh-pere-de-Bityah|Pařʿoh]], whom the next verse mentions.
+The verse says “*she conceived*” without naming the mother. She is probably [[Bityah|BithYāh]], the daughter of [[Parʿoh-pere-de-Bityah|Pařʿoh]], whom the next verse mentions.
 
 ## See also
 
-Parents: [[Mered|Mèřèd]], the father, and [[Bityah|Bithyāh]], the mother.
+Parents: [[Mered|Mèřèd]], the father, and [[Bityah|BithYāh]], the mother.
 
-Brothers and sisters: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] and [[Yequtiʾel|Yəqūthīʾél]].
+Brothers and sisters: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] and [[Yequtiʾel|YəqūthīʾÉl]].
 
-**ʾishshāh**: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+**ʾishshāh**: [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 Son: [[Garmi|Gařmī]].
 
@@ -36,3 +36,5 @@ Son: [[Garmi|Gařmī]].
 ## Source
 
 3431 · יִשְׁבַּח
+
+Nature : personne

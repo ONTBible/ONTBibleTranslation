@@ -14,13 +14,13 @@ El cerrojo se corre y la puerta cede. De noche, un **malʾākh** del Señor «*a
 
 El *Apocalipsis* es donde más aparece: 27 de los 77 usos. Allí se abren sellos y libros, y una pregunta detiene la escena: «*¿Quién es digno de abrir el rollo?*» (*Apocalipsis* 5:2).
 
-También el **shāmayim** se abre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les dice a [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] y a los demás: «*verán el* **shāmayim** *abierto y a los* **malʾākhīm** *de* **ʾĔlohīm** *subir y bajar*» (*Juan* 1:51). La forma griega dice que está abierto y que sigue estándolo.
+También el **shāmayim** se abre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les dice a [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] y a los demás: «*verán el* **shāmayim** *abierto y a los* **malʾākhīm** *de* **ʾĔlohīm** *subir y bajar*» (*Juan* 1:51). La forma griega dice que está abierto y que sigue estándolo.
 
 ### Abrir la boca
 
 La Septuaginta, la traducción griega de la Biblia hebrea, pone *anoigō* casi siempre en el mismo sitio: en 73 de los 93 usos comparados, el hebreo tiene (*pātaḥ* / פָּתַח | *anoigō* / ἀνοίγω). Los dos verbos se cubren bien, y el griego tomó del hebreo, junto con el verbo, uno de sus giros: ==abrir la boca es empezar a hablar==. «*Después de esto,* [[ʾIyyov|ʾIyyōv]] *abrió la boca*» (*Job* 3:1), y sigue su discurso.
 
-En [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], que llevaba meses mudo, la expresión vuelve a ser del todo concreta: «*al instante se le abrió la boca, y la lengua, y hablaba bendiciendo a* **ʾĔlohīm**» (*Lucas* 1:64).
+En [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], que llevaba meses mudo, la expresión vuelve a ser del todo concreta: «*al instante se le abrió la boca, y la lengua, y hablaba bendiciendo a* **ʾĔlohīm**» (*Lucas* 1:64).
 
 De una boca abierta no siempre sale algo bueno de oír. [[Shaʾul-de-Tarsos|Shāʾūl]] retoma un salmo: «*su garganta es una tumba abierta*» (*Romanos* 3:13). El hebreo tiene ahí el mismo *pātaḥ*, en participio: *qèvèř pātūaḥ* (*Salmos* 5:10).
 

@@ -33,3 +33,5 @@
 ## Source
 
 6334 · פּוֹרָתָא
+
+Nature : personne

@@ -41,3 +41,5 @@ Die Station davor: [[ʾÉl Pāʾřān]]. Die danach: [[Ḥatsatson-Tamar|Ḥats�
 ## Source
 
 5880 · עֵין מִשְׁפָּט
+
+Nature : lieu

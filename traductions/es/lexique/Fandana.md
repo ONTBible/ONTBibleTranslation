@@ -24,7 +24,7 @@ La ONT conserva, sin embargo, *Fandana*, porque es lo que escriben los manuscrit
 
 ## Un camino que el *Génesis* conoce
 
-Unos camellos cargados que bajan a [[Mitsřayim]]: el *Génesis* también los muestra. Son [[Yishmaʿeʾl|Yishməʿéʾlīm]] que vienen de [[Gilʿad|Gilʿād]], con gomas y bálsamos, y es a ellos a quienes unos hermanos venderán a su hermano (*Génesis* 37:25-28).
+Unos camellos cargados que bajan a [[Mitsřayim]]: el *Génesis* también los muestra. Son [[Yishmaʿeʾl|YishməʿÉʾlīm]] que vienen de [[Gilʿad|Gilʿād]], con gomas y bálsamos, y es a ellos a quienes unos hermanos venderán a su hermano (*Génesis* 37:25-28).
 
 El libro sitúa, pues, su historia ==en un camino corriente, en medio de los negocios==. Y lo que hace caer a los dioses no es ni un combate ni un milagro. Es un camello que berrea.
 
@@ -43,3 +43,5 @@ El libro sitúa, pues, su historia ==en un camino corriente, en medio de los neg
 — · *(ningún testigo hebreo)*
 
 El nombre solo nos llega por el eslavo eclesiástico, a través de un griego perdido. No hay ninguna forma hebrea atestiguada, y no se le puede atribuir ningún número.
+
+Nature : lieu

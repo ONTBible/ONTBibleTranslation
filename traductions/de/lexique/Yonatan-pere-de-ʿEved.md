@@ -27,9 +27,9 @@ Sechs weitere Personen tragen ihn.
 
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān aus der Familie von Mallūkh]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān, Sohn von Qāřéaḥ]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, Sohn von Shəmaʿyāh]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, Sohn von ShəmaʿYāh]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān, Sohn von Yādāʿ]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, Sohn von ʿĂsāhʾél]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, Sohn von ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, der Hăřāřī]]
 
 ## Woher wir das wissen
@@ -43,3 +43,5 @@ Sechs weitere Personen tragen ihn.
 — · יוֹנָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3129 gehört ihnen allen.
+
+Nature : personne

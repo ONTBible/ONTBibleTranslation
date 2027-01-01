@@ -17,7 +17,7 @@ El español «bárbaro» engaña, pues, sobre todo en [[Melite|Melitē]]. Los *b
 
 En otro lugar, «*A los* [[Hellenes|Hellēnes]] *y a los* barbarois» quiere decir a todo el mundo (*Romanos* 1:14).
 
-La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece dos usos comparados. En uno, el hebreo tiene *loʿéz*, un verbo que dice farfullar: es el pueblo extranjero de donde sale [[Yisraʾel|Yisřāʾél]] (*Salmos* 114:1).
+La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece dos usos comparados. En uno, el hebreo tiene *loʿéz*, un verbo que dice farfullar: es el pueblo extranjero de donde sale [[Yisraʾel|YisřāʾÉl]] (*Salmos* 114:1).
 
 ## Cómo lo sabemos
 

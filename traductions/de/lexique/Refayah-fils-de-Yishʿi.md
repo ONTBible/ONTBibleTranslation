@@ -1,4 +1,4 @@
-# Řəfāyāh, Sohn von Yishʿī
+# ŘəfāYāh, Sohn von Yishʿī
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Řəfāyāh* / רְפָיָה). Der Name bedeutet „Yāh hat geheilt“. *Yāh* ist eine Kurzform von **YHWH**, und *řāfāʾ* bedeutet heilen.
+(*ŘəfāYāh* / רְפָיָה). Der Name bedeutet „Yāh hat geheilt“. *Yāh* ist eine Kurzform von **YHWH**, und *řāfāʾ* bedeutet heilen.
 
 ## Dort geblieben „bis zu diesem Tag“
 
-Řəfāyāh ist der dritte der vier Brüder, die fünfhundert Männer aus dem Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] befehligen (*1. Chronik* 4:42).
+ŘəfāYāh ist der dritte der vier Brüder, die fünfhundert Männer aus dem Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] befehligen (*1. Chronik* 4:42).
 
 Sie machen keinen bloßen Überfall. Nachdem sie die Leute von [[ʿAmaleq|ʿĂmāléq]] geschlagen haben, bleiben sie: „*Sie wohnten dort bis zu diesem Tag*“ (*1. Chronik* 4:43). „Dieser Tag“, das ist der, an dem man diese Zeilen geschrieben hat. Damals lebten also noch Familien aus [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] im Bergland von [[Seʿir|Séʿīř]].
 
@@ -22,15 +22,15 @@ Sie machen keinen bloßen Überfall. Nachdem sie die Leute von [[ʿAmaleq|ʿĂm�
 
 Das Haus: [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]], der Vater.
 
-Die Brüder: [[Pelatyah-fils-de-Yishʿi|Pəlatyāh]], [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]] und [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]].
+Die Brüder: [[Pelatyah-fils-de-Yishʿi|PəlatYāh]], [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]] und [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]].
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh, Nachkomme von Zəřubbāvèl]]
-- [[Refayah-fils-de-Tolaʿ|Řəfāyāh, Sohn von Tōlāʿ]]
-- [[Refayah-fils-de-Ḥur|Řəfāyāh, Sohn von Ḥūř]]
+- [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh, Nachkomme von Zəřubbāvèl]]
+- [[Refayah-fils-de-Tolaʿ|ŘəfāYāh, Sohn von Tōlāʿ]]
+- [[Refayah-fils-de-Ḥur|ŘəfāYāh, Sohn von Ḥūř]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Drei weitere Personen tragen ihn.
 — · רְפָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 7509 gehört ihnen allen.
+
+Nature : personne

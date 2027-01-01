@@ -17,7 +17,7 @@ This name was already that of his grandfather, [[Naḥor-fils-de-Serug|Nāḥō�
 
 [[Tèřaḥ]] leaves [[ʾŪř Kasdīm]]. The text names those he takes with him: [[ʾAvřām]], [[Lōt]], [[Sarai|Sāřay]] (*Genesis* 11:31). ==Nāḥōř is not in the sentence.==
 
-He does not disappear for all that. He has taken as his **ʾishshāh** his niece [[Milkāh]], and one day the news reaches his brother: she has given him eight sons (*Genesis* 22:20-23). One of them, [[Betuʾel|Bəthūʾél]], is the father of [[Rivqah|Řivqāh]].
+He does not disappear for all that. He has taken as his **ʾishshāh** his niece [[Milkāh]], and one day the news reaches his brother: she has given him eight sons (*Genesis* 22:20-23). One of them, [[Betuʾel|BəthūʾÉl]], is the father of [[Rivqah|Řivqāh]].
 
 Then people come back to him. The servant of [[ʾAvřāhām]] loads ten camels and leaves for “*the city of Nāḥōř*”, to look for an **ʾishshāh** for [[Yitsḥaq|Yitsḥāq]] (*Genesis* 24:10). Later, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] asks some shepherds: “*do you know [[Lavan|Lāvān]], son of Nāḥōř?*” (*Genesis* 29:5).
 
@@ -53,3 +53,5 @@ One other person bears it.
 — · נָחוֹר
 
 The dictionaries give this name a single number, 5152, and two men bear it in *Genesis*. Neither of the two pages has the number, because it refers to one as much as to the other.
+
+Nature : personne

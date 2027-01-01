@@ -31,3 +31,5 @@
 ## Source
 
 3902 · לַחְמִי
+
+Nature : personne

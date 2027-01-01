@@ -28,7 +28,7 @@ Sus hermanos: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-
 
 Otra persona lo lleva.
 
-- [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh, mujer de ʿOthnīʾél]]
+- [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh, mujer de ʿOthnīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · עַכְסָה
 
 Varias personas llevan este nombre; el número 5915 es el de todas ellas.
+
+Nature : personne

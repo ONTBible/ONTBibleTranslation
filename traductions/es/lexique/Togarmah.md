@@ -15,7 +15,7 @@ Se sabe mejor dónde buscarlo. Los reyes de Asiria conocían allá arriba una ci
 
 ## Un mercado de caballos
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] describe el puerto de [[Tsor|Tsoř]] en los tiempos de su riqueza. Cada pueblo lleva allí lo mejor que tiene: plata, marfil, trigo. Y de pronto se oyen cascos: «*de la casa de Togařmāh, caballos, caballos de guerra y mulos*» (*Ezequiel* 27:14).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] describe el puerto de [[Tsor|Tsoř]] en los tiempos de su riqueza. Cada pueblo lleva allí lo mejor que tiene: plata, marfil, trigo. Y de pronto se oyen cascos: «*de la casa de Togařmāh, caballos, caballos de guerra y mulos*» (*Ezequiel* 27:14).
 
 Más adelante, el mismo **nāvīʾ** vuelve a ver esa casa, y ya no vende nada. Baja «*del fondo del septentrión*» con todas sus tropas, en el ejército de [[Gog-du-pays-de-Magog|Gōg]] (*Ezequiel* 38:6). ==Los caballos que se compraban en el puerto llegan ahora con sus jinetes.==
 
@@ -27,7 +27,7 @@ Josefo, en el siglo I, dice que los griegos llamaban frigios a ese pueblo. Más 
 
 Su casa: [[Gomèř]], su padre; [[Yafet|Yèfèth]], su abuelo; sus hermanos [[ʾAshkenaz|ʾAshkənaz]] y [[Rifat|Řīfath]].
 
-Dónde lo retoma el corpus: *Yəḥèzqéʾl* 27 para el mercado, 38 para el ejército de [[Gog-du-pays-de-Magog|Gōg]] — con [[Gomèř]] y [[Māgōg]].
+Dónde lo retoma el corpus: *YəḥèzqÉʾl* 27 para el mercado, 38 para el ejército de [[Gog-du-pays-de-Magog|Gōg]] — con [[Gomèř]] y [[Māgōg]].
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Dónde lo retoma el corpus: *Yəḥèzqéʾl* 27 para el mercado, 38 para el ej�
 8425 · תֹּגַרְמָה
 
 Este nombre se lee en *Génesis* 10:3.
+
+Nature : personne · peuple

@@ -15,11 +15,11 @@
 
 Lākhīsh guarda las colinas entre el mar y la montaña. Su rey se une a otros cuatro contra [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. La ciudad es tomada al segundo día, y [[Horam|Hořām]], rey de [[Gezer|Gèzèř]], que había venido a ayudarla, es derrotado (*Josué* 10:31-33).
 
-[[Reḥavʿam|Řəḥavʿām]] la fortifica (*2 Crónicas* 11:9). Un rey de [[Yehudah|Yəhūdāh]], [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], se refugia en ella cuando quieren matarlo. Lo persiguen hasta allí, y allí lo matan (*2 Reyes* 14:19).
+[[Reḥavʿam|Řəḥavʿām]] la fortifica (*2 Crónicas* 11:9). Un rey de [[Yehudah|Yəhūdāh]], [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]], se refugia en ella cuando quieren matarlo. Lo persiguen hasta allí, y allí lo matan (*2 Reyes* 14:19).
 
 ## El asedio
 
-[[Sanḥeriv|Sanḥéřīv]], rey de [[ʾAssur|ʾAshshūř]], ha tomado las ciudades de [[Yehudah|Yəhūdāh]]. Está ante Lākhīsh. [[Ḥizqiyyahu|Ḥizqiyyāhū]] le escribe: «*He fallado. Aléjate de mí. Lo que me impongas, lo cargaré*» (*2 Reyes* 18:14). Paga trescientos talentos de plata y treinta de oro. No basta: desde Lākhīsh, [[Ravshaqeh|Řavshāqéh]] sale hacia [[Yerushalayim|Yəřūshālayim]] con un ejército (18:17).
+[[Sanḥeriv|Sanḥéřīv]], rey de [[ʾAssur|ʾAshshūř]], ha tomado las ciudades de [[Yehudah|Yəhūdāh]]. Está ante Lākhīsh. [[Ḥizqiyyahu|ḤizqiYYāhū]] le escribe: «*He fallado. Aléjate de mí. Lo que me impongas, lo cargaré*» (*2 Reyes* 18:14). Paga trescientos talentos de plata y treinta de oro. No basta: desde Lākhīsh, [[Ravshaqeh|Řavshāqéh]] sale hacia [[Yerushalayim|Yəřūshālayim]] con un ejército (18:17).
 
 [[Mikhah|Mīkhāh]], que viene de [[Moreshet-Gat|Mōřèshèth]], en la misma región, juega con el nombre. El corcel se dice *řèkhèsh*: «*Engancha el carro al corcel, habitante de Lākhīsh*» (*Miqueas* 1:13). Lo enganchan probablemente para huir.
 
@@ -45,3 +45,5 @@ Es Tell ed-Duweir, al mediodía de [[Gat|Gath]], en las colinas. La idea data de
 ## Source
 
 3923 · לָכִישׁ
+
+Nature : lieu

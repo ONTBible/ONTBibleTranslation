@@ -2,7 +2,7 @@
 
 ## An officer by the lake
 
-He is a centurion: he commands about a hundred soldiers. He lives in [[Kefar-Naḥum|Kəfař-Naḥūm]], by the lake of [[Galil|Gālīl]]. He is not from [[Yisraʾel|Yisřāʾél]], but he had the town's synagogue built (*Luke* 7:5). Neither of the two stories says his name.
+He is a centurion: he commands about a hundred soldiers. He lives in [[Kefar-Naḥum|Kəfař-Naḥūm]], by the lake of [[Galil|Gālīl]]. He is not from [[Yisraʾel|YisřāʾÉl]], but he had the town's synagogue built (*Luke* 7:5). Neither of the two stories says his name.
 
 In his house, someone is lying ill and is going to die. *Luke* 7:2 says that it is a servant, and that the centurion cares about him. *Matthew* 8:6 uses a Greek word, *pais*, which means “child” or “servant”. He is paralysed and in great pain.
 
@@ -20,7 +20,7 @@ He explains himself with what he knows, the army. He has superiors above him and
 
 ## Yéshūaʿ astonished
 
-The stories rarely show [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] surprised. Here, he is. He turns to the crowd that is following him: “*Even in [[Yisraʾel|Yisřāʾél]], I have not found such great **ʾĕmūnāh***” (*Luke* 7:9). **ʾĕmūnāh** is leaning on someone with all one's weight. ==The man he gives as an example is a foreigner, an officer.==
+The stories rarely show [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] surprised. Here, he is. He turns to the crowd that is following him: “*Even in [[Yisraʾel|YisřāʾÉl]], I have not found such great **ʾĕmūnāh***” (*Luke* 7:9). **ʾĕmūnāh** is leaning on someone with all one's weight. ==The man he gives as an example is a foreigner, an officer.==
 
 In *Matthew*, he adds that many will come from the east and the west to sit at table with [[ʾAvraham|ʾAvřāhām]], [[Yitsḥaq|Yitsḥāq]] and [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Matthew* 8:11).
 
@@ -33,3 +33,5 @@ The sick man is healed at that very hour. The friends go back and find him in go
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

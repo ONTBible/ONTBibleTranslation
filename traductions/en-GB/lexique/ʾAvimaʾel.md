@@ -1,4 +1,4 @@
-# ʾĂvīmāʾél
+# ʾĂvīmāʾÉl
 
 ## Pronunciation
 
@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*ʾĂvīmāʾél* / אֲבִימָאֵל). It is a little sentence, and we can open it. *ʾĂvī*, the father. **ʾÉl**, at the very end. In the middle, a syllable, *mā*, like those found in names from the south of Arabia. ==“**ʾÉl** is a father.”==
+(*ʾĂvīmāʾÉl* / אֲבִימָאֵל). It is a little sentence, and we can open it. *ʾĂvī*, the father. **ʾÉl**, at the very end. In the middle, a syllable, *mā*, like those found in names from the south of Arabia. ==“**ʾÉl** is a father.”==
 
 The same sentence exists, with another god. An inscription from Sheba has the name *Abmi-ʿAthtar*: “ʿAthtar is a father”. ==So the name does come from there.== It was not invented by a Hebrew scribe.
 
@@ -36,3 +36,5 @@ The name he bears: **ʾÉl**.
 ## Source
 
 39 · אֲבִימָאֵל
+
+Nature : personne

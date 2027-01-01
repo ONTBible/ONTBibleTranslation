@@ -39,3 +39,5 @@ Une autre personne le porte.
 — · אַחְלָי
 
 Plusieurs personnes portent ce nom ; le numéro 304 est le leur à toutes.
+
+Nature : personne

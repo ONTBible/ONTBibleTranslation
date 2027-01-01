@@ -33,13 +33,13 @@ They have a reproach to make. [[Mosheh|Moshèh]] had promised a land flowing wit
 
 House: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], the father.
 
-Brothers: [[Datan|Dāthān]] and [[Nemuʾel|Nəmūʾél]].
+Brothers: [[Datan|Dāthān]] and [[Nemuʾel|NəmūʾÉl]].
 
 ## The same name
 
 One other person bears it.
 
-- [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām, son of Ḥīʾél]]
+- [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām, son of ḤīʾÉl]]
 
 ## How we know this
 
@@ -52,3 +52,5 @@ One other person bears it.
 — · אֲבִירָם
 
 Several people bear this name; the number 48 belongs to all of them.
+
+Nature : personne

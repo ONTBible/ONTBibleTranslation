@@ -10,7 +10,7 @@
 
 ## Am Fuß des Königsturms
 
-Pālāl arbeitet an einem Ort voller Geschichte. Er bessert die Mauer gegenüber der Ecke und dem Turm aus, „*der aus dem Haus des Königs vorspringt, dem oberen*“, nahe beim Wachhof (*Nehemia* 3:25). Es gibt schon lange keinen König mehr in [[Yerushalayim|Yəřūshālayim]], aber der Ort behält seinen Namen. Im Wachhof hatte man [[Yirmeyahu|Yiřməyāhū]] eingesperrt, den **nāvīʾ**, der das Wort von **YHWH** trug, während das Heer von [[Bavel|Bāvèl]] die Stadt umschloss (*Jeremia* 32:2). Nach Pālāl kommt [[Pedayah-fils-de-Parʿosh|Pədāyāh]].
+Pālāl arbeitet an einem Ort voller Geschichte. Er bessert die Mauer gegenüber der Ecke und dem Turm aus, „*der aus dem Haus des Königs vorspringt, dem oberen*“, nahe beim Wachhof (*Nehemia* 3:25). Es gibt schon lange keinen König mehr in [[Yerushalayim|Yəřūshālayim]], aber der Ort behält seinen Namen. Im Wachhof hatte man [[Yirmeyahu|YiřməYāhū]] eingesperrt, den **nāvīʾ**, der das Wort von **YHWH** trug, während das Heer von [[Bavel|Bāvèl]] die Stadt umschloss (*Jeremia* 32:2). Nach Pālāl kommt [[Pedayah-fils-de-Parʿosh|PədāYāh]].
 
 ## Siehe auch
 
@@ -25,3 +25,5 @@ Das Haus: [[ʾUzay|ʾŪzay]], der Vater.
 ## Source
 
 6420 · פָּלָל
+
+Nature : personne

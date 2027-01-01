@@ -1,4 +1,4 @@
-# Məshullām, chef du peuple sous Nəḥèmyāh
+# Məshullām, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -18,7 +18,7 @@
 
 Məshullām est le vingt-deuxième des chefs du peuple sur l'engagement écrit (*Néhémie* 10:21 (10:20)). Plus haut, [[Meshullam-kohen-qui-scelle-l-engagement|un Məshullām]] a déjà scellé, parmi les **kohănīm**.
 
-Deux hommes de ce nom ont travaillé à la muraille : [[Meshullam-fils-de-Berekhyah|le fils de Bèřèkhyāh]] et [[Meshullam-fils-de-Besodeyah|le fils de Bəsōdəyāh]] (*Néhémie* 3:4 et 3:6). Un autre se tenait à côté d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] pour la grande lecture (*Néhémie* 8:4). Le chef peut être l'un des trois, ou un quatrième. Le document ne donne que son nom.
+Deux hommes de ce nom ont travaillé à la muraille : [[Meshullam-fils-de-Berekhyah|le fils de BèřèkhYāh]] et [[Meshullam-fils-de-Besodeyah|le fils de BəsōdəYāh]] (*Néhémie* 3:4 et 3:6). Un autre se tenait à côté d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] pour la grande lecture (*Néhémie* 8:4). Le chef peut être l'un des trois, ou un quatrième. Le document ne donne que son nom.
 
 ## Le même nom
 
@@ -31,11 +31,11 @@ Deux hommes de ce nom ont travaillé à la muraille : [[Meshullam-fils-de-Berekh
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, envoyé vers ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, fils d'ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, fils d'ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, fils de Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, fils de BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, fils de Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, fils de Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, fils de ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, fils de Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, fils de Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, grand-père de Shāfān]]
@@ -56,3 +56,5 @@ Deux hommes de ce nom ont travaillé à la muraille : [[Meshullam-fils-de-Berekh
 — · מְשֻׁלָּם
 
 Plusieurs personnes portent ce nom ; le numéro 4918 est le leur à toutes.
+
+Nature : personne

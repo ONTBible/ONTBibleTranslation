@@ -38,3 +38,5 @@ Surakousai 在西西里岛的东岸。约公元前 734 年，从 [[Korinthos]]�
 ## Source
 
 G4946 · Συράκουσαι
+
+Nature : lieu

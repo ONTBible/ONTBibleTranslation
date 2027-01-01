@@ -10,7 +10,7 @@ Ahí está la roca, y en ella se abre una cámara quitando piedra. Eso es (*lato
 
 Sus dos usos hablan de la misma tumba. [[Yosef-de-Harimataia|Yōséf de Harimathaia]] deposita el cuerpo de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] «*en su tumba nueva, que* elatomēsen *en la roca*» (*Mateo* 27:60). *Marcos* habla de «*una tumba que estaba* lelatomēmenon *en la roca*» (*Marcos* 15:46), sin nombrar a quien la excavó.
 
-No se construye nada: ==se quita, y el vacío se vuelve un lugar.== La Septuaginta, la traducción griega de la Biblia hebrea, usa este verbo para las cisternas que manda excavar el rey [[ʿUzziyyahu|ʿUzziyyāhū]] (*2 Crónicas* 26:10).
+No se construye nada: ==se quita, y el vacío se vuelve un lugar.== La Septuaginta, la traducción griega de la Biblia hebrea, usa este verbo para las cisternas que manda excavar el rey [[ʿUzziyyahu|ʿUzziYYāhū]] (*2 Crónicas* 26:10).
 
 ## Cómo lo sabemos
 

@@ -19,7 +19,7 @@ Dieselbe Geste kann Spott sein. Soldaten schlagen [[Yeshuaʿ-de-Natsrat|Yéshūa
 
 ### Das Knie beugen
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt so in neun von zehn Fällen (*bèřèkh* / בֶּרֶךְ | *gonu* / γόνυ) wieder, das Knie. ==Wer das Knie beugt, zeigt, von wem er abhängt.== Zur Zeit von [[ʾEliyyahu|ʾÉliyyāhū]] gab es siebentausend Männer, die „*das* gonu *nicht vor* [[Baʿal]] *gebeugt haben*“ (*Römer* 11:4). Bei [[Yeshaʿyahu|Yəshaʿyāhū]] schwört **YHWH**, dass jedes Knie sich vor ihm beugen wird (*Jesaja* 45:23). Ein Brief greift diese Worte für [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auf: „*dass beim* **shém** *von* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *jeder* gonu *sich beugt*“ (*Philipper* 2:10).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt so in neun von zehn Fällen (*bèřèkh* / בֶּרֶךְ | *gonu* / γόνυ) wieder, das Knie. ==Wer das Knie beugt, zeigt, von wem er abhängt.== Zur Zeit von [[ʾEliyyahu|ʾÉliYYāhū]] gab es siebentausend Männer, die „*das* gonu *nicht vor* [[Baʿal]] *gebeugt haben*“ (*Römer* 11:4). Bei [[Yeshaʿyahu|YəshaʿYāhū]] schwört **YHWH**, dass jedes Knie sich vor ihm beugen wird (*Jesaja* 45:23). Ein Brief greift diese Worte für [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auf: „*dass beim* **shém** *von* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *jeder* gonu *sich beugt*“ (*Philipper* 2:10).
 
 ### Wieder aufrichten
 

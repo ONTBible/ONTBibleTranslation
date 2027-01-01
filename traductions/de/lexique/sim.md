@@ -21,7 +21,7 @@ Zuerst tut das eine Hand. Die Mutter von [[Mosheh|Moshèh]] ==legt== das Kind in
 
 Dann kann es ==festsetzen== heißen: etwas so hinsetzen, dass es hält. „*Ich habe dem Meer den Sand als Grenze gesetzt*“, sagt **YHWH** (*Jeremia* 5:22). Die Wellen toben, und sie kommen nicht hinüber.
 
-Und es kann ==in ein Amt einsetzen== heißen. Die Ältesten kommen zu [[Shemuʾel|Shəmūʾél]]: „*Setze uns einen König ein*“ (*1. Samuel* 8:5). Ein einziges Verb reicht vom Kästchen im Schilf bis zum Thron.
+Und es kann ==in ein Amt einsetzen== heißen. Die Ältesten kommen zu [[Shemuʾel|ShəmūʾÉl]]: „*Setze uns einen König ein*“ (*1. Samuel* 8:5). Ein einziges Verb reicht vom Kästchen im Schilf bis zum Thron.
 
 ## Im Garten
 
@@ -36,8 +36,8 @@ Ganz in der Nähe wohnt ein anderes Verb, *nāthān*, geben. Auch damit kann man
 Wir geben jemandem einen Namen. Das Hebräische kann auch sagen: einen **shém** auf ihn *setzen*. So heißt es, wenn ein Name einen anderen ablöst oder wenn ein Herr den seinen gibt.
 
 - **YHWH** setzt für [[ʾAvram|ʾAvřām]] den **shém** [[ʾAvraham|ʾAvřāhām]] (*Nehemia* 9:7).
-- In Babylon setzt ein Hofbeamter neue Namen für [[Daniyyeʾl|Dāniyyéʾl]] und seine Gefährten (*Daniel* 1:7).
-- Die **kohănīm** segnen das Volk, und **YHWH** sagt: „*Sie werden meinen **shém** auf die Söhne von [[Yisraʾel|Yisřāʾél]] setzen, und ich, ich werde sie segnen*“ (*Numeri* 6:27).
+- In Babylon setzt ein Hofbeamter neue Namen für [[Daniyyeʾl|DāniyyÉʾl]] und seine Gefährten (*Daniel* 1:7).
+- Die **kohănīm** segnen das Volk, und **YHWH** sagt: „*Sie werden meinen **shém** auf die Söhne von [[Yisraʾel|YisřāʾÉl]] setzen, und ich, ich werde sie segnen*“ (*Numeri* 6:27).
 
 In einer Nachbarsprache, dem Akkadischen, bedeutet das verwandte Verb *šâmu* ==ein Schicksal festlegen==: Die Götter bestimmen, was aus jedem wird. So weit geht das Hebräische nicht. Aber auch hier gilt: ==Wer jemandem einen Namen gibt, gibt ihm seinen Platz==.
 

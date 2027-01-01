@@ -13,13 +13,13 @@
 
 ## La ville du dernier roi
 
-Pāʿū est en [[ʾEdom|ʾĔdōm]], le pays au midi et à l'orient de la mer Morte. Huit rois s'y suivent, sans jamais se passer le trône de père en fils. La liste donne la ville de plusieurs d'entre eux. Le dernier, [[Hadad-mari-de-Mehetavʾel|Hădad]], est à Pāʿū. La *Genèse* écrit son nom [[Hadad-mari-de-Mehetavʾel|Hădař]], avec une autre lettre à la fin. Le texte nomme aussi sa **ʾishshāh**, [[Mehetavʾel-fille-de-Matred|Məhétavʾél]] (*Genèse* 36:39).
+Pāʿū est en [[ʾEdom|ʾĔdōm]], le pays au midi et à l'orient de la mer Morte. Huit rois s'y suivent, sans jamais se passer le trône de père en fils. La liste donne la ville de plusieurs d'entre eux. Le dernier, [[Hadad-mari-de-Mehetavʾel|Hădad]], est à Pāʿū. La *Genèse* écrit son nom [[Hadad-mari-de-Mehetavʾel|Hădař]], avec une autre lettre à la fin. Le texte nomme aussi sa **ʾishshāh**, [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]] (*Genèse* 36:39).
 
 Après lui, la liste ne donne plus de rois, seulement des chefs de clans. Aucun autre récit ne passe par Pāʿū, et personne ne l'a retrouvée.
 
 ## Voir aussi
 
-Ceux qui y vivent : [[Hadad-mari-de-Mehetavʾel|Hădad]] et [[Mehetavʾel-fille-de-Matred|Məhétavʾél]]. Le pays : [[ʾEdom|ʾĔdōm]].
+Ceux qui y vivent : [[Hadad-mari-de-Mehetavʾel|Hădad]] et [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]]. Le pays : [[ʾEdom|ʾĔdōm]].
 
 ## D'où nous le savons
 
@@ -30,3 +30,5 @@ Ceux qui y vivent : [[Hadad-mari-de-Mehetavʾel|Hădad]] et [[Mehetavʾel-fille-
 ## Source
 
 6464 · פָּעוּ
+
+Nature : lieu

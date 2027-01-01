@@ -26,7 +26,7 @@ Una fórmula hebrea pone dos verbos de palabra uno tras otro: «**YHWH** *habló
 
 ### Ser enviado para hablar
 
-«*Soy* [[Gavriʾel|Gavřīʾél]], *el que está de pie delante de* **ʾĔlohīm**, *y fui enviado para* lalēsai *contigo*» (*Lucas* 1:19). En *Hechos de los Apóstoles*, todos quedan llenos de **Řūaḥ** **qādōsh** y empiezan a «lalein *en otras lenguas, según lo que la* **Řūaḥ** *les daba que pronunciaran*» (*Hechos de los Apóstoles* 2:4).
+«*Soy* [[Gavriʾel|GavřīʾÉl]], *el que está de pie delante de* **ʾĔlohīm**, *y fui enviado para* lalēsai *contigo*» (*Lucas* 1:19). En *Hechos de los Apóstoles*, todos quedan llenos de **Řūaḥ** **qādōsh** y empiezan a «lalein *en otras lenguas, según lo que la* **Řūaḥ** *les daba que pronunciaran*» (*Hechos de los Apóstoles* 2:4).
 
 ## Cómo lo sabemos
 

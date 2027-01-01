@@ -34,3 +34,5 @@ Etwa vier Jahrhunderte später halten Leute, die nach [[Mitsrayim|Mitsřayim]] f
 — · כִּמְהָם
 
 Die Nummer 3643 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

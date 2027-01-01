@@ -39,3 +39,5 @@ Die, deren Titel er ist: [[Devorah|Dəvōřāh]]. Die Fackeln: [[Gidʿōn]], [[S
 3941 · לַפִּידוֹת
 
 Der **shém** hat seine eigene Nummer; das gewöhnliche Wort, *lappīd*, die Fackel, hat die 3940.
+
+Nature : personne

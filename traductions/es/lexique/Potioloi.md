@@ -33,3 +33,5 @@ La etapa anterior: [[Region|Rēgion]]. En el camino de [[Rome|Rōmē]]: [[Appiou
 ## Source
 
 G4223 · Ποτίολοι
+
+Nature : lieu

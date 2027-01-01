@@ -18,7 +18,7 @@ Así que la palabra puede decir «uno solo». Pero tiene también un uso más so
 
 En el desierto se tejen diez cortinas. Se unen con cincuenta broches de oro. «*Y la Morada será* **ʾèḥād**» (Éxodo 26:6). ==No falta ninguna cortina. Y ya no hay más que una tienda.==
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] toma dos maderos, uno por [[Yehudah|Yəhūdāh]], otro por [[Yosef-fils-de-Yaʿaqov|Yōséf]], y los junta. **YHWH** dice: «*Serán* **ʾèḥād** *en mi mano*» (Ezequiel 37:16-19).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] toma dos maderos, uno por [[Yehudah|Yəhūdāh]], otro por [[Yosef-fils-de-Yaʿaqov|Yōséf]], y los junta. **YHWH** dice: «*Serán* **ʾèḥād** *en mi mano*» (Ezequiel 37:16-19).
 
 Un hombre y una mujer se vuelven «*un* **bāsāř ʾèḥād**» (Génesis 2:24). Siguen siendo dos. Pero desde ahora son de la misma carne, de la misma casa. Y en el principio, un anochecer y un amanecer hacen *yōm ʾèḥād* (1:5): «día uno».
 
@@ -32,13 +32,13 @@ El único, el que nadie podría reemplazar: «*Toma a tu hijo, tu* yāḥīd, *e
 
 La Biblia nunca dice *yāḥīd* de **YHWH**. Dice **ʾèḥād**.
 
-## Escucha, Yisřāʾél
+## Escucha, YisřāʾÉl
 
-«*Escucha, [[Yisraʾel|Yisřāʾél]]:* **YHWH** *nuestro* **ʾĔlohīm**, **YHWH** **ʾèḥād**» (Deuteronomio 6:4).
+«*Escucha, [[Yisraʾel|YisřāʾÉl]]:* **YHWH** *nuestro* **ʾĔlohīm**, **YHWH** **ʾèḥād**» (Deuteronomio 6:4).
 
 La frase no tiene verbo. Se puede leer «**YHWH** es uno», o «**YHWH** solo». Las dos lecturas se sostienen. La frase siguiente dice qué se hace con eso: amar a **YHWH** con todo el **lév**, con toda la **nèfèsh**.
 
-La palabra elegida no prueba nada por sí sola, porque **ʾèḥād** es el «uno» de todos los días. El versículo dice que no hay otro. No explica ==cómo== es uno. Y [[Zekharyah-le-naviʾ|Zəkhařyāh]] ve un día en que toda la tierra lo dirá: «*Ese día,* **YHWH** *será* **ʾèḥād**, *y su* **shém** **ʾèḥād**» (14:9).
+La palabra elegida no prueba nada por sí sola, porque **ʾèḥād** es el «uno» de todos los días. El versículo dice que no hay otro. No explica ==cómo== es uno. Y [[Zekharyah-le-naviʾ|ZəkhařYāh]] ve un día en que toda la tierra lo dirá: «*Ese día,* **YHWH** *será* **ʾèḥād**, *y su* **shém** **ʾèḥād**» (14:9).
 
 ## Ver también
 

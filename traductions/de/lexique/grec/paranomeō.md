@@ -10,7 +10,7 @@
 
 Gegen das Gesetz handeln, das ist (*paranomeō* / παρανομέω): *para*, neben, und *nomos*, das Gesetz. Man geht an dem vorbei, was es verlangt. Die Griechen sagen es von einem Verbrechen ebenso wie von einer gesetzwidrigen Handlung in öffentlichen Angelegenheiten.
 
-Das Verb steht hier nur ein einziges Mal, in einem Verhör. Der **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] lässt [[Shaʾul-de-Tarsos|Shāʾūl]] auf den Mund schlagen. [[Shaʾul-de-Tarsos|Shāʾūl]] antwortet: „*Du sitzt da, um nach der* Tōřāh *über mich zu urteilen, und* paranomōn *befiehlst du, mich zu schlagen?*“ (*Apostelgeschichte* 23:3). ==Das Gesetz klingt in dem Satz zweimal an==, in *nomos* und in *paranomōn*.
+Das Verb steht hier nur ein einziges Mal, in einem Verhör. Der **kohén gādōl** [[Ḥananyah-le-kohen-gadol|ḤănanYāh]] lässt [[Shaʾul-de-Tarsos|Shāʾūl]] auf den Mund schlagen. [[Shaʾul-de-Tarsos|Shāʾūl]] antwortet: „*Du sitzt da, um nach der* Tōřāh *über mich zu urteilen, und* paranomōn *befiehlst du, mich zu schlagen?*“ (*Apostelgeschichte* 23:3). ==Das Gesetz klingt in dem Satz zweimal an==, in *nomos* und in *paranomōn*.
 
 ## Woher wir das wissen
 

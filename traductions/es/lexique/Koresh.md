@@ -46,3 +46,5 @@ Su reino: [[Pāřas]], y [[Madai|Māday]] a su lado. Aquel cuya obra deshace: [[
 ## Source
 
 3566 + 3567 · כּוֹרֶשׁ
+
+Nature : personne

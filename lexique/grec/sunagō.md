@@ -26,7 +26,7 @@ Le contraire est « disperser ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] oppose le
 
 La Septante, la traduction grecque de la Bible hébraïque, permet de comparer 227 emplois. Deux verbes y dominent : (*ʾāsaf* / אָסַף | *sunagō* / συνάγω) 96 fois, et (*qāvats* / קָבַץ | *sunagō* / συνάγω) 62 fois. Les deux disent « rassembler ».
 
-Le premier sert pour la récolte que l'on rentre des champs (*Exode* 23:10). Le second est dans une promesse à [[Yisraʾel|Yisřāʾél]] : **YHWH** le ==rassemblera== de tous les peuples où il l'a dispersé (*Deutéronome* 30:3).
+Le premier sert pour la récolte que l'on rentre des champs (*Exode* 23:10). Le second est dans une promesse à [[Yisraʾel|YisřāʾÉl]] : **YHWH** le ==rassemblera== de tous les peuples où il l'a dispersé (*Deutéronome* 30:3).
 
 *Jean* parle de la même façon. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] allait mourir « *non pour la nation seulement, mais afin que les enfants* d'**ʾĔlohīm** *aussi, les dispersés, il les* sunagagē *en un* » (*Jean* 11:52).
 

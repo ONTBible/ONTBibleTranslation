@@ -31,3 +31,5 @@ Magbīsh（マㇰ゙ビーㇱ）は先祖の名なのでしょうか、町の名
 ## Source
 
 4019 · מַגְבִּישׁ
+
+Nature : personne · lieu

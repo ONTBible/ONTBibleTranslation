@@ -10,7 +10,7 @@
 
 Two small words have joined: *kai*, “and, also”, and *ekeise*, “to that place”. This gives (*kakeise* / κἀκεῖσε), “and over there”, or “there too”. The sign placed on the alpha shows the join.
 
-**ʾĔlohīm** hands the dead [[ʾadam|ʾĀdām]] over to [[Mikhaʾel|Mīkhāʾél]]. He tells him to carry him into the Garden, as far as the third of the **shāmayim**. “*And leave him* kakeise *until that great and fearsome day*” (*Apocalypse of Moses*, chapter 37).
+**ʾĔlohīm** hands the dead [[ʾadam|ʾĀdām]] over to [[Mikhaʾel|MīkhāʾÉl]]. He tells him to carry him into the Garden, as far as the third of the **shāmayim**. “*And leave him* kakeise *until that great and fearsome day*” (*Apocalypse of Moses*, chapter 37).
 
 *Ekeise* is said first of the place you are going to. Here, it is also ==the place where you stay==.
 

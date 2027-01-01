@@ -14,7 +14,7 @@
 
 ## The first of the new generation
 
-Twenty-two chiefs of the **kohănīm** had come back from [[Bavel|Bāvèl]]. Time passes, and [[Yoyaqim|Yōyāqīm]] becomes high **kohén**. The book then takes up the list of the families again, in the same order or nearly so, with the name of the man who leads each one now. [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] was at the head the first time. So it is Məřāyāh, the chief of his family, who opens the second list (*Nehemiah* 12:12).
+Twenty-two chiefs of the **kohănīm** had come back from [[Bavel|Bāvèl]]. Time passes, and [[Yoyaqim|Yōyāqīm]] becomes high **kohén**. The book then takes up the list of the families again, in the same order or nearly so, with the name of the man who leads each one now. [[Serayah-revenu-avec-Zerubbavel|SəřāYāh]] was at the head the first time. So it is Məřāyāh, the chief of his family, who opens the second list (*Nehemiah* 12:12).
 
 ## How we know this
 
@@ -25,3 +25,5 @@ Twenty-two chiefs of the **kohănīm** had come back from [[Bavel|Bāvèl]]. Tim
 ## Source
 
 4811 · מְרָיָה
+
+Nature : personne

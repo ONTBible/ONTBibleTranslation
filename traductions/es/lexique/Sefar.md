@@ -40,3 +40,5 @@ Aquellos cuyo país marca: los hijos de [[Yoqtān]]. El otro extremo: [[Meshaʾ|
 ## Source
 
 5611 · סְפָר
+
+Nature : lieu

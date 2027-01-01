@@ -26,3 +26,5 @@ Er sagt auch, dass sie „*herausragend*“ sind unter den **shəlīḥīm**, de
 G2458 · Ἰουνία
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἰουνία.
+
+Nature : personne

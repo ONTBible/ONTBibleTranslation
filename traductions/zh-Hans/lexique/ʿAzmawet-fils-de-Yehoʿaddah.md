@@ -29,8 +29,8 @@
 另有三个人也叫这个名字。
 
 - [[ʿAzmawet-de-Baḥurim|Baḥūřīm（巴户¯哩¯姆）的 ʿAzmāwèth（亚兹玛¯伟思）]]
-- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth（亚兹玛¯伟思），ʿĂdīʾél（亚˘迪¯埃勒）的儿子]]
-- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth（亚兹玛¯伟思），Yəzīʾél（耶济¯埃勒）的父亲]]
+- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth（亚兹玛¯伟思），ʿĂdīʾÉl（亚˘迪¯埃勒）的儿子]]
+- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth（亚兹玛¯伟思），YəzīʾÉl（耶济¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -44,3 +44,5 @@
 — · עַזְמָוֶת
 
 叫这个名字的不止一个人；编号 5820 是他们共用的。
+
+Nature : personne

@@ -36,3 +36,5 @@
 ## Source
 
 1449 · גְּדֵרָה
+
+Nature : lieu

@@ -46,3 +46,5 @@
 ## Source
 
 3566 + 3567 · כּוֹרֶשׁ
+
+Nature : personne

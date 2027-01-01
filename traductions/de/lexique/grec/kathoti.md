@@ -12,7 +12,7 @@
 
 (*kathoti* / καθότι) kommt von *kath' ho ti*, „gemäß dem, was“. Zuerst gab es ein Maß an: „in dem Maß, in dem“, „so viel wie“. Die ersten Jünger verkaufen ihren Besitz und teilen ihn unter allen auf, „kathoti *der eine oder andere es brauchte*“ (*Apostelgeschichte* 2:45).
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es vor allem dort, wo das Hebräische *ʾăshèř* hat, an 41 von 52 verglichenen Stellen. Man liest es bei den Söhnen von [[Yisraʾel|Yisřāʾél]] in [[Mitsrayim|Mitsřayim]]: Je mehr man sie unterdrückte, desto zahlreicher wurden sie (*Exodus* 1:12).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es vor allem dort, wo das Hebräische *ʾăshèř* hat, an 41 von 52 verglichenen Stellen. Man liest es bei den Söhnen von [[Yisraʾel|YisřāʾÉl]] in [[Mitsrayim|Mitsřayim]]: Je mehr man sie unterdrückte, desto zahlreicher wurden sie (*Exodus* 1:12).
 
 ### Weil
 

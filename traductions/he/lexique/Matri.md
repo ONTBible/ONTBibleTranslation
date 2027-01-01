@@ -25,3 +25,5 @@
 ## Source
 
 4309 · מַטְרִי
+
+Nature : peuple

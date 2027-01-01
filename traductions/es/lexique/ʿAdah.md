@@ -57,3 +57,5 @@ Otra persona lo lleva.
 — · עָדָה
 
 Varias personas llevan este nombre; el número 5711 es el de todas ellas.
+
+Nature : personne

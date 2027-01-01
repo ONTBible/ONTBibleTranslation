@@ -45,3 +45,5 @@ Zwei weitere Personen tragen ihn.
 — · עִירָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 5896 gehört ihnen allen.
+
+Nature : personne

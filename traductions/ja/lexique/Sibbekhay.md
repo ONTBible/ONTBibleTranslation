@@ -31,3 +31,5 @@ Sibbəkhay（スィッベ˘ッハィ）は、[[Dawid|Dāwid]]（ダーウィㇳ�
 ## Source
 
 5444 · סִבְּכַי
+
+Nature : personne

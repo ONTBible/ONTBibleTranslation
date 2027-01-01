@@ -23,7 +23,7 @@ La ONT no decide.
 
 Los relatos más tardíos eligieron: es alguien. En [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], ʿĂzāʾzél es uno de los **ʿīřīn** que dejaron su guardia. Enseña a los hombres a hacer espadas y escudos, y también los brazaletes y la pintura de los ojos (*1 Henoc* 8:1).
 
-Su pena se parece al rito. [[Rafaʾel|Řāfāʾél]] recibe la orden de atarle las manos y los pies y de arrojarlo a una abertura del desierto, bajo piedras ásperas. «*Atribúyele toda la* **ḥattāʾth**» (*1 Henoc* 10:4-8). ==El desierto, y la carga de todos sobre uno solo.== Muchos estudiosos piensan que este relato relee el macho cabrío del *Levítico*. El propio relato no lo dice.
+Su pena se parece al rito. [[Rafaʾel|ŘāfāʾÉl]] recibe la orden de atarle las manos y los pies y de arrojarlo a una abertura del desierto, bajo piedras ásperas. «*Atribúyele toda la* **ḥattāʾth**» (*1 Henoc* 10:4-8). ==El desierto, y la carga de todos sobre uno solo.== Muchos estudiosos piensan que este relato relee el macho cabrío del *Levítico*. El propio relato no lo dice.
 
 En el *Ḥăzōn ʾAvřāhām* aparece como un ave impura, y viene a hablar a [[ʾAvraham|ʾAvřāhām]] mientras este hace su ofrenda.
 
@@ -36,7 +36,7 @@ Dónde vuelve el **shém**: *Wa-yiqřāʾ* 16, el macho cabrío enviado al desie
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra está allí cuatro veces, todas en Levítico 16 (versículos 8, 10 y 26).
-- [Talmud de Babilonia, *Yoma* 67b](https://www.sefaria.org/Yoma.67b), para el precipicio duro. El mismo pasaje refiere otra lectura: el macho cabrío repara la falta de dos seres caídos, ʿUzzāʾ y ʿĂzāʾél.
+- [Talmud de Babilonia, *Yoma* 67b](https://www.sefaria.org/Yoma.67b), para el precipicio duro. El mismo pasaje refiere otra lectura: el macho cabrío repara la falta de dos seres caídos, ʿUzzāʾ y ʿĂzāʾÉl.
 - ==Klein==, diccionario etimológico del hebreo, y ==Ben-Yehuda==, *Thesaurus*, en la entrada עֲזָאזֵל, para las otras lecturas. Ben-Yehuda señala que el origen no está aclarado.
 - [R. H. Charles, *The Book of Enoch*](https://www.gutenberg.org/ebooks/77935), 1917, capítulos 8 y 10.
 - [Andrei Orlov, *Azazel as the Celestial Scapegoat*](https://www.marquette.edu/maqom/azazelscapegoat.html), 2009, para la relación entre el macho cabrío y el ser caído, y para el ave del *Ḥăzōn ʾAvřāhām*.
@@ -46,3 +46,5 @@ Dónde vuelve el **shém**: *Wa-yiqřāʾ* 16, el macho cabrío enviado al desie
 5799 · עֲזָאזֵל
 
 Este nombre se lee en *Levítico* 16:8.
+
+Nature : messager

@@ -1,4 +1,4 @@
-# Ḥattūsh, son of Shəmaʿyāh
+# Ḥattūsh, son of ShəmaʿYāh
 
 ## Pronunciation
 
@@ -15,21 +15,21 @@
 
 ## Did he leave with ʿÈzřāʾ?
 
-Ḥattūsh is the first of the sons of [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], and the grandson of [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Chronicles* 3:22). His family descends from [[Dawid|Dāwid]].
+Ḥattūsh is the first of the sons of [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], and the grandson of [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]] (*1 Chronicles* 3:22). His family descends from [[Dawid|Dāwid]].
 
-Under the king of [[Paras|Pāřas]] [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] leaves [[Bavel|Bāvèl]] with heads of families. One of them is recorded like this: “*of the sons of [[Dawid|Dāwid]]: [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*”. The words that follow are: “*of the sons of [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]*” (*Ezra* 8:2-3). The name and the house are the same, and the grandfather too, if these last words are still about him. It is perhaps the same man.
+Under the king of [[Paras|Pāřas]] [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] leaves [[Bavel|Bāvèl]] with heads of families. One of them is recorded like this: “*of the sons of [[Dawid|Dāwid]]: [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*”. The words that follow are: “*of the sons of [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh]]*” (*Ezra* 8:2-3). The name and the house are the same, and the grandfather too, if these last words are still about him. It is perhaps the same man.
 
 ## See also
 
-House: [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], the father.
+House: [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], the father.
 
-Brothers: [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] and [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
+Brothers: [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]] and [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
 
 ## The same name
 
 Three other people bear it.
 
-- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, son of Ḥăshavnəyāh]]
+- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, son of ḤăshavnəYāh]]
 - [[Ḥattush-kohen-chef-de-famille|Ḥattūsh, kohén, head of a family]]
 - [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh, who goes up with ʿÈzřāʾ]]
 
@@ -45,3 +45,5 @@ Three other people bear it.
 — · חַטּוּשׁ
 
 Several people bear this name; the number 2407 belongs to all of them.
+
+Nature : personne

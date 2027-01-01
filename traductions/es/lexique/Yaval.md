@@ -44,3 +44,5 @@ El medio hermano y la media hermana de ambos: [[Tūval-Qayin]] y [[Naʿămāh]].
 ## Source
 
 2989 · יָבָל
+
+Nature : personne

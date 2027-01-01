@@ -23,7 +23,7 @@ Das Griechische hatte also zwei Wörter, wo das Hebräische nur eines hat, und d
 
 ### Was das Hebräische in dieses Wort legt
 
-„*Aller* **bāsāř** *ist Gras*“ (*kol ha-bāsāř ḥātsīř* / כָּל הַבָּשָׂר חָצִיר), ruft eine Stimme bei [[Yeshaʿyahu|Yəshaʿyāhū]], und zwei Verse weiter: „*und der* **Dāvāř** *unseres* **ʾĔlohīm** *steht fest* **lə-ʿōlām**“ (*ū-dəvař ʾĔlohénū yāqūm lə-ʿōlām* / וּדְבַר אֱלֹהֵינוּ יָקוּם לְעוֹלָם), *Jesaja* 40:6 und 40:8. Nichts sagt dort, dass der **bāsāř** schlecht wäre; er ist zerbrechlich, und er vergeht.
+„*Aller* **bāsāř** *ist Gras*“ (*kol ha-bāsāř ḥātsīř* / כָּל הַבָּשָׂר חָצִיר), ruft eine Stimme bei [[Yeshaʿyahu|YəshaʿYāhū]], und zwei Verse weiter: „*und der* **Dāvāř** *unseres* **ʾĔlohīm** *steht fest* **lə-ʿōlām**“ (*ū-dəvař ʾĔlohénū yāqūm lə-ʿōlām* / וּדְבַר אֱלֹהֵינוּ יָקוּם לְעוֹלָם), *Jesaja* 40:6 und 40:8. Nichts sagt dort, dass der **bāsāř** schlecht wäre; er ist zerbrechlich, und er vergeht.
 
 An anderer Stelle stellt dasselbe Buch dem **bāsāř** etwas gegenüber, das nicht er ist: „*Ihre Pferde sind* **bāsāř** *und nicht* **řūaḥ**“ (*wə-sūséhèm bāsāř wə-loʾ řūaḥ* / וְסוּסֵיהֶם בָּשָׂר וְלֹא רוּחַ), *Jesaja* 31:3. Derselbe Vers hatte gerade gesagt: „[[Mitsrayim|Mitsřayim]] *ist* **ʾādām** *und nicht* **ʾÉl**“. ==Was dem **bāsāř** gegenübersteht, ist keine Seele, die in ihm wohnt, sondern das, was auf der Seite von **ʾÉl** ist.==
 

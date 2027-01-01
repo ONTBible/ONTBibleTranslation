@@ -1,4 +1,4 @@
-# Lèmèkh, Sohn von Məthūshāʾél
+# Lèmèkh, Sohn von MəthūshāʾÉl
 
 ## Aussprache
 
@@ -39,7 +39,7 @@ Das Korpus sagt nicht, dass das eine das andere verursacht. Es stellt sie nebene
 
 Derselbe **shém**, getragen von einem anderen: der [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] aus der Linie von [[Shet|Shéth]], Vater von [[Noaḥ]] — der, der seinem Sohn den Namen gibt und dabei sagt, dass er sie **nāḥam**en wird. Der hebräische Text sagt nichts über das Zusammentreffen der beiden Namen. Aber die Zahlen antworten einander: Der eine will „*siebenundsiebzigmal*“ gerächt sein, der andere lebt siebenhundertsiebenundsiebzig Jahre (*Genesis* 5:31). Und ein alter Lehrer hat die beiden Häuser zusammengeführt. Rabbi Abba bar Kahana sagt, dass [[Naʿamah|Naʿămāh]], die Tochter von diesem hier, die **ʾishshāh** von [[Noaḥ]] wurde, dem Sohn des anderen. Andere Lehrer waren nicht einverstanden. ==Für Rabbi Abba enden die beiden Linien in derselben Arche.==
 
-Das Haus: [[Metoushaʾel|Məthūshāʾél]], sein Vater, [[ʿĀdāh]] und [[Tsillāh]], seine **ʾishshāh**, und ihre vier Kinder.
+Das Haus: [[Metoushaʾel|MəthūshāʾÉl]], sein Vater, [[ʿĀdāh]] und [[Tsillāh]], seine **ʾishshāh**, und ihre vier Kinder.
 
 Was sein Lied berührt: das Zeichen, das auf [[Qayin]] gesetzt ist, und der *ḥāmās*, der die Erde vor dem **mabbūl** füllen wird.
 
@@ -61,3 +61,5 @@ Eine weitere Person trägt ihn.
 — · לֶמֶךְ
 
 Die Wörterbücher geben diesem Namen nur eine einzige Nummer, 3929, und zwei Männer tragen ihn in der *Genesis*. Keine der beiden Seiten gibt sie an, weil sie den einen ebenso bezeichnet wie den anderen.
+
+Nature : personne

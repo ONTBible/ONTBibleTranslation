@@ -34,3 +34,5 @@ G3079 · Λυσίας
 G2804 · Κλαύδιος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Λυσίας.
+
+Nature : personne

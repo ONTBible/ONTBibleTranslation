@@ -44,3 +44,5 @@ Die von dort vertrieben werden: [[Akulas]], [[Priskilla]]. Der sie vertreibt: [[
 ## Source
 
 G4516 · Ῥώμη
+
+Nature : lieu

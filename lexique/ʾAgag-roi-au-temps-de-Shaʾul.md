@@ -12,21 +12,21 @@
 
 ## Le seul qu'on laisse vivre
 
-[[ʿAmaleq|ʿĂmāléq]] est un peuple du désert. Il avait attaqué [[Yisraʾel|Yisřāʾél]] à sa sortie de [[Mitsrayim|Mitsřayim]]. **YHWH** ordonne à [[Shaʾul-fils-de-Qish|Shāʾūl]] de le détruire tout entier, hommes et bêtes, sans rien garder.
+[[ʿAmaleq|ʿĂmāléq]] est un peuple du désert. Il avait attaqué [[Yisraʾel|YisřāʾÉl]] à sa sortie de [[Mitsrayim|Mitsřayim]]. **YHWH** ordonne à [[Shaʾul-fils-de-Qish|Shāʾūl]] de le détruire tout entier, hommes et bêtes, sans rien garder.
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] gagne la bataille. Il prend ʾĂgāg, le **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]], et le garde vivant. Avec ses hommes, il épargne aussi le meilleur du bétail. Seul ce qui ne vaut rien est détruit (*1 Samuel* 15:9).
 
 ## Les bêlements
 
-[[Shemuʾel|Shəmūʾél]], le **nāvīʾ**, arrive au [[Gilgal|Gilgāl]]. [[Shaʾul-fils-de-Qish|Shāʾūl]] affirme qu'il a obéi. [[Shemuʾel|Shəmūʾél]] lui demande d'où viennent les cris de moutons qu'il entend.
+[[Shemuʾel|ShəmūʾÉl]], le **nāvīʾ**, arrive au [[Gilgal|Gilgāl]]. [[Shaʾul-fils-de-Qish|Shāʾūl]] affirme qu'il a obéi. [[Shemuʾel|ShəmūʾÉl]] lui demande d'où viennent les cris de moutons qu'il entend.
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] se défend. Les bêtes sont là pour être offertes à **YHWH**, dit-il, et il a bien ramené « *ʾĂgāg, **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]]* » (*1 Samuel* 15:20). Il présente donc le prisonnier comme une preuve. Pour [[Shemuʾel|Shəmūʾél]], c'est la preuve du contraire. ==À cause de cette journée, [[Shaʾul-fils-de-Qish|Shāʾūl]] perd la royauté.==
+[[Shaʾul-fils-de-Qish|Shāʾūl]] se défend. Les bêtes sont là pour être offertes à **YHWH**, dit-il, et il a bien ramené « *ʾĂgāg, **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]]* » (*1 Samuel* 15:20). Il présente donc le prisonnier comme une preuve. Pour [[Shemuʾel|ShəmūʾÉl]], c'est la preuve du contraire. ==À cause de cette journée, [[Shaʾul-fils-de-Qish|Shāʾūl]] perd la royauté.==
 
-## Devant Shəmūʾél
+## Devant ShəmūʾÉl
 
-[[Shemuʾel|Shəmūʾél]] fait approcher ʾĂgāg. Le mot qui décrit sa démarche est rare : on comprend « d'un air joyeux », ou bien « enchaîné ». ʾĂgāg dit : « *Vraiment, l'amertume de la mort s'est éloignée* » (*1 Samuel* 15:32). Se croit-il sauvé, ou est-il prêt à mourir ? Le texte ne tranche pas.
+[[Shemuʾel|ShəmūʾÉl]] fait approcher ʾĂgāg. Le mot qui décrit sa démarche est rare : on comprend « d'un air joyeux », ou bien « enchaîné ». ʾĂgāg dit : « *Vraiment, l'amertume de la mort s'est éloignée* » (*1 Samuel* 15:32). Se croit-il sauvé, ou est-il prêt à mourir ? Le texte ne tranche pas.
 
-[[Shemuʾel|Shəmūʾél]] lui répond : « *Comme ton épée a privé des femmes de leurs enfants, ta mère sera privée d'enfant parmi les femmes* » (*1 Samuel* 15:33). Et il le met en pièces devant **YHWH**.
+[[Shemuʾel|ShəmūʾÉl]] lui répond : « *Comme ton épée a privé des femmes de leurs enfants,* [[La-mere-d-ʾAgag|ta mère]] *sera privée d'enfant parmi les femmes* » (*1 Samuel* 15:33). Et il le met en pièces devant **YHWH**.
 
 ## Le surnom de Hāmān
 
@@ -51,3 +51,5 @@ Une autre personne le porte.
 — · אֲגָג
 
 Plusieurs personnes portent ce nom ; le numéro 90 est le leur à toutes.
+
+Nature : personne

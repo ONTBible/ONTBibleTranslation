@@ -30,3 +30,5 @@ Brothers: [[Melekh-fils-de-Mikhah|Mèlèkh]], [[Taʾreaʿ|Taʾřéaʿ]] and [[ʾ
 ## Source
 
 6377 · פִּיתוֹן
+
+Nature : personne

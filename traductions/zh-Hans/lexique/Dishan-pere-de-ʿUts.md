@@ -46,3 +46,5 @@ Dīshān（迪¯沙¯恩）有两个儿子，[[ʿUts-fils-de-Dishan|ʿŪts]]（�
 ## Source
 
 1789 · דִּישָׁן
+
+Nature : personne

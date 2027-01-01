@@ -44,3 +44,5 @@ Der Halbbruder und die Halbschwester: [[Tūval-Qayin]] und [[Naʿămāh]].
 ## Source
 
 2989 · יָבָל
+
+Nature : personne

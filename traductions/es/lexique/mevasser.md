@@ -31,7 +31,7 @@ El primero grita: ¡**shālōm**! El segundo anuncia la victoria. A los dos les 
 
 El muchacho está muerto. ==La misma carrera traía la victoria y el duelo.== Un comandante se lo había advertido al corredor: hoy no eres hombre de buena noticia, «*porque el hijo del rey ha muerto*» (18:20).
 
-El verbo *bissař* significa casi siempre ==anunciar algo bueno==. Casi. Un día, el **məvasséř** llega al santuario de [[Shiloh]], y dice: [[Yisraʾel|Yisřāʾél]] huyó, tus dos hijos murieron, y el arca de **ʾĔlohīm** ha sido tomada (*1 Samuel* 4:17). Es la misma palabra.
+El verbo *bissař* significa casi siempre ==anunciar algo bueno==. Casi. Un día, el **məvasséř** llega al santuario de [[Shiloh]], y dice: [[Yisraʾel|YisřāʾÉl]] huyó, tus dos hijos murieron, y el arca de **ʾĔlohīm** ha sido tomada (*1 Samuel* 4:17). Es la misma palabra.
 
 ## Unos pies sobre las montañas
 

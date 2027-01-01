@@ -24,7 +24,7 @@ Das Hebräische hat unterschieden. Das Griechische fasst zusammen, und dieses we
 
 ### Die Formel und ihre Nachbarin
 
-„*Die* basileia *der* **shāmayim** *ist nahe gekommen*“, verkündet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] bei [[Mattityahu|Mattithyāhū]] (*Matthäus* 4:17). Bei [[Markos|Mařqūs]] heißt es in derselben Ankündigung: „*die* basileia von **ʾĔlohīm**“ (*Markus* 1:15). Abbott-Smith hält beide Wendungen für gleichbedeutend und stellt die erste neben das hebräische **malkhūth** **shāmayim**. Die **shāmayim** sagen also nicht unbedingt, wo sie sich befindet.
+„*Die* basileia *der* **shāmayim** *ist nahe gekommen*“, verkündet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] bei [[Mattityahu|MattithYāhū]] (*Matthäus* 4:17). Bei [[Markos|Mařqūs]] heißt es in derselben Ankündigung: „*die* basileia von **ʾĔlohīm**“ (*Markus* 1:15). Abbott-Smith hält beide Wendungen für gleichbedeutend und stellt die erste neben das hebräische **malkhūth** **shāmayim**. Die **shāmayim** sagen also nicht unbedingt, wo sie sich befindet.
 
 ### Schon da und noch nicht
 

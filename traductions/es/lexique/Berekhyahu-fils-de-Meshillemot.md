@@ -1,4 +1,4 @@
-# Bèřèkhyāhū, hijo de Məshillémōth
+# BèřèkhYāhū, hijo de Məshillémōth
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Bèřèkhyāhū* / בֶּרֶכְיָהוּ) significa «Yāhū bendice». Yāhū es una forma corta de **YHWH**.
+(*BèřèkhYāhū* / בֶּרֶכְיָהוּ) significa «Yāhū bendice». Yāhū es una forma corta de **YHWH**.
 
 ## Ropa para los cautivos
 
-Bèřèkhyāhū es uno de los cuatro jefes de [[ʾEfrayim|ʾÈfřayim]] que se niegan a retener a los prisioneros de [[Yehudah|Yəhūdāh]] (*2 Crónicas* 28:12). Los soldados dejan allí a los cautivos y el botín. Entonces se levantan unos hombres «*designados por su nombre*». Quizá son esos cuatro. ==Con el botín, visten a los que están desnudos==; les dan sandalias, de comer, de beber, y montan a los más débiles en asnos (*2 Crónicas* 28:15).
+BèřèkhYāhū es uno de los cuatro jefes de [[ʾEfrayim|ʾÈfřayim]] que se niegan a retener a los prisioneros de [[Yehudah|Yəhūdāh]] (*2 Crónicas* 28:12). Los soldados dejan allí a los cautivos y el botín. Entonces se levantan unos hombres «*designados por su nombre*». Quizá son esos cuatro. ==Con el botín, visten a los que están desnudos==; les dan sandalias, de comer, de beber, y montan a los más débiles en asnos (*2 Crónicas* 28:15).
 
 ## Ver también
 
@@ -25,7 +25,7 @@ Su casa: [[Meshillemot|Məshillémōth]], su padre.
 
 Otra persona lo lleva.
 
-- [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū, hijo de Shimʿāʾ]]
+- [[Berekhyahu-fils-de-Shimʿaʾ|BèřèkhYāhū, hijo de Shimʿāʾ]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · בֶּרֶכְיָהוּ
 
 Varias personas llevan este nombre; el número 1296 es el de todas ellas.
+
+Nature : personne

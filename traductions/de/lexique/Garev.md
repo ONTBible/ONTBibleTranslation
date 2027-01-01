@@ -28,3 +28,5 @@ Auch ein Hügel nahe bei [[Yerushalayim|Yəřūshālayim]] heißt Gāřév (*Jer
 — · גָּרֵב
 
 Die Nummer 1619 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

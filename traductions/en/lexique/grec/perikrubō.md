@@ -11,7 +11,7 @@
 
 To hide, *kruptō*; to hide all around, completely: (*perikrubō* / περικρύβω). It is a late form of the verb *perikruptō*.
 
-[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], the wife of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], has just conceived, “*and she* periekruben *herself for five months*” (*Luke* 1:24). The story does not say why she withdraws. It only gives her words: the Lord has set his eyes on her “*to take away my shame among people*” (*Luke* 1:25).
+[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], the wife of [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], has just conceived, “*and she* periekruben *herself for five months*” (*Luke* 1:24). The story does not say why she withdraws. It only gives her words: the Lord has set his eyes on her “*to take away my shame among people*” (*Luke* 1:25).
 
 ## How we know this
 

@@ -33,3 +33,5 @@
 ## Source
 
 8044 · שַׁמְגַּר
+
+Nature : personne

@@ -17,7 +17,7 @@
 
 Pashḥūř is the fourth of the **kohănīm** who seal the pledge of the people (*Nehemiah* 10:4 (10:3)). A seal counts as a signature.
 
-At the first return from [[Bavel|Bāvèl]], four families of **kohănīm** had come home. One of them, “*the sons of Pashḥūř*”, numbered 1,247 men (*Nehemiah* 7:41). The man of the document probably represents it, whether he bears this name himself or signs for the family. Before the exile, another [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], also a **kohén**, had had [[Yirmeyahu|Yiřməyāhū]] beaten and locked up (*Jeremiah* 20:2).
+At the first return from [[Bavel|Bāvèl]], four families of **kohănīm** had come home. One of them, “*the sons of Pashḥūř*”, numbered 1,247 men (*Nehemiah* 7:41). The man of the document probably represents it, whether he bears this name himself or signs for the family. Before the exile, another [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], also a **kohén**, had had [[Yirmeyahu|YiřməYāhū]] beaten and locked up (*Jeremiah* 20:2).
 
 ## The same name
 
@@ -25,8 +25,8 @@ Four other people bear it.
 
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř, ancestor of a family of kohănīm]]
 - [[Pashḥur-fils-d-ʾImmer|Pashḥūř, son of ʾImméř]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, son of Malkiyyāh sent by Tsidqiyyāhū]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, father of Gədalyāhū]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, son of MalkiYYāh sent by TsidqiYYāhū]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, father of GədalYāhū]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Four other people bear it.
 — · פַּשְׁחוּר
 
 Several people bear this name; the number 6583 belongs to all of them.
+
+Nature : personne · peuple

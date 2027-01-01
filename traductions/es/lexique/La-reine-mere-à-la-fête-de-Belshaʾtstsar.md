@@ -10,7 +10,7 @@ Dice «la reina». Pero las mujeres del rey ya están a la mesa con él, y ella 
 
 Primero lo calma: «*Que tus pensamientos no te asusten*». Luego le dice lo que él debería haber sabido: «*Hay en tu reino un hombre en quien está la **řūaḥ** de los **ʾĕlohīm** santos*» (*Daniel* 5:11). La **řūaḥ** es el soplo que anima.
 
-El rey [[Nevukhadnettsar|Nəvūkhadnètstsař]] lo había puesto a la cabeza de todos sus sabios. Él explica los sueños y desata las cosas difíciles. Ella da su nombre: «*Que llamen, pues, a [[Daniyyeʾl|Dāniyyéʾl]]*» (*Daniel* 5:12).
+El rey [[Nevukhadnettsar|Nəvūkhadnètstsař]] lo había puesto a la cabeza de todos sus sabios. Él explica los sueños y desata las cosas difíciles. Ella da su nombre: «*Que llamen, pues, a [[Daniyyeʾl|DāniyyÉʾl]]*» (*Daniel* 5:12).
 
 El rey lo hace venir, y él lee la escritura. Esa misma noche matan a [[Belshaʾtstsar|Bélshaʾtstsař]] (*Daniel* 5:30). De ella no se sabe nada más.
 
@@ -21,3 +21,5 @@ El rey lo hace venir, y él lee la escritura. Esa misma noche matan a [[Belshaʾ
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

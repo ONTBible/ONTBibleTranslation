@@ -16,7 +16,7 @@ A boat follows the coast. [[Shaʾul-de-Tarsos|Shāʾūl]] has chosen to do this 
 
 In the passive, someone is taken, and carried up. In this way [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is “*taken up from you toward the* **shāmayim**” (*Acts of the Apostles* 1:11). ==The form of the verb says that someone takes him.== The end of the same verse also says that he was seen “*going*”. The one does not cancel the other.
 
-The Septuagint, the Greek translation of the Hebrew Bible, already had this verb for [[ʾEliyyahu|ʾÉliyyāhū]], carried off in the storm. The Hebrew there simply says “taken” (*2 Kings* 2:10), from the verb *lāqaḥ*.
+The Septuagint, the Greek translation of the Hebrew Bible, already had this verb for [[ʾEliyyahu|ʾÉliYYāhū]], carried off in the storm. The Hebrew there simply says “taken” (*2 Kings* 2:10), from the verb *lāqaḥ*.
 
 ### Hebrew lifts and carries
 

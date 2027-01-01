@@ -46,3 +46,5 @@ The stage before: [[ʿÉn Mishpāt]]. The battle: the valley of [[Siddīm]].
 2688 · חַצְצֹן תָּמָר
 
 The name is written in two words, but the dictionaries count it as a single name, with a single number (*Genesis* 14:7).
+
+Nature : lieu

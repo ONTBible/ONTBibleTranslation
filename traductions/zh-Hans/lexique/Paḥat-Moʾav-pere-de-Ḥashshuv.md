@@ -26,7 +26,7 @@
 另有两个人也叫这个名字。
 
 - [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv（帕海思·摩¯阿¯弗），第一批回归者中一个家族的祖先]]
-- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv（帕海思·摩¯阿¯弗），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv（帕海思·摩¯阿¯弗），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@
 — · פַּחַת מוֹאָב
 
 叫这个名字的不止一个人；编号 6355 是他们共用的。
+
+Nature : personne · peuple

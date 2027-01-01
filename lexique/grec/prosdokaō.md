@@ -17,7 +17,7 @@ L'attente peut être ==un espoir ou une crainte==. À [[Melite|Melitē]], une vi
 
 ### Attendre quelqu'un
 
-Le peuple attend [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] et s'étonne qu'il s'attarde dans le Temple (*Luc* 1:21). [[Kornelios|Kornēlios]] attend [[Kefaʾ|Kéfāʾ]] et ceux qui l'accompagnent, et il a déjà réuni ses parents et ses amis (*Actes* 10:24).
+Le peuple attend [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] et s'étonne qu'il s'attarde dans le Temple (*Luc* 1:21). [[Kornelios|Kornēlios]] attend [[Kefaʾ|Kéfāʾ]] et ceux qui l'accompagnent, et il a déjà réuni ses parents et ses amis (*Actes* 10:24).
 
 De sa prison, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] fait demander à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Es-tu celui qui vient, ou* prosdokōmen *un autre ?* » (*Matthieu* 11:3).
 

@@ -13,7 +13,7 @@
 
 ## He stayed faithful
 
-[[Dawid|Dāwid]] is old and in bed. His son [[ʾAdoniyyah|ʾĂdoniyyāhū]] is already having himself treated as king, without asking him anything. The commander of the army follows him. The story then names those who refuse: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], [[Natan-le-naviʾ|Nāthān]], [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], Řéʿī and the **gibbōřīm**, [[Dawid|Dāwid]]'s elite fighters (*1 Kings* 1:8).
+[[Dawid|Dāwid]] is old and in bed. His son [[ʾAdoniyyah|ʾĂdoniYYāhū]] is already having himself treated as king, without asking him anything. The commander of the army follows him. The story then names those who refuse: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]], [[Natan-le-naviʾ|Nāthān]], [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], Řéʿī and the **gibbōřīm**, [[Dawid|Dāwid]]'s elite fighters (*1 Kings* 1:8).
 
 This is all we know of Řéʿī. His office is not told. But his name is placed on the side that won, that of [[Shelomoh|Shəlomoh]].
 
@@ -26,3 +26,5 @@ This is all we know of Řéʿī. His office is not told. But his name is placed 
 ## Source
 
 7472 · רֵעִי
+
+Nature : personne

@@ -26,3 +26,5 @@ The Bible gives nothing of him but this greeting. It does not say his trade, or 
 G3044 · Λίνος
 
 This name comes to us only from the Greek of the New Testament: Λίνος.
+
+Nature : personne

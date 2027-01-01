@@ -1,4 +1,4 @@
-# Ḥăshavyāh（海˘沙弗雅¯°），ʾĂmatsyāh（阿˘玛茨雅¯°）的儿子
+# ḤăshavYāh（海˘沙弗雅¯°），ʾĂmatsYāh（阿˘玛茨雅¯°）的儿子
 
 ## 读音
 
@@ -11,15 +11,15 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Ḥăshavyāh* / חֲשַׁבְיָה）（海˘沙弗雅¯°）。这个名字的意思是“Yāh 把他放在心上”。Yāh 是 **YHWH** 的一种简短形式。
+（*ḤăshavYāh* / חֲשַׁבְיָה）（海˘沙弗雅¯°）。这个名字的意思是“Yāh 把他放在心上”。Yāh 是 **YHWH** 的一种简短形式。
 
 ## 三个带 Yāh 的名字
 
-歌手的名单里，有一节只有三个名字：Ḥăshavyāh（海˘沙弗雅¯°），他的父亲 [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]（阿˘玛茨雅¯°），他的祖父 [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]]（希勒季伊雅¯°；*历代志上* 6:30 (6:45)）。三个名字末尾都是 Yāh。可见这个 [[Lewi|Léwī]]（莱威¯）族的家庭，一连三代都把 **YHWH** 的名字放进了一个儿子的名字里。
+歌手的名单里，有一节只有三个名字：ḤăshavYāh（海˘沙弗雅¯°），他的父亲 [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh]]（阿˘玛茨雅¯°），他的祖父 [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh]]（希勒季伊雅¯°；*历代志上* 6:30 (6:45)）。三个名字末尾都是 Yāh。可见这个 [[Lewi|Léwī]]（莱威¯）族的家庭，一连三代都把 **YHWH** 的名字放进了一个儿子的名字里。
 
 ## 另见
 
-家人：父亲 [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]（阿˘玛茨雅¯°）。
+家人：父亲 [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh]]（阿˘玛茨雅¯°）。
 
 儿子：[[Mallukh-fils-de-Ḥashavyah|Mallūkh]]（玛勒鲁¯赫）。
 
@@ -27,12 +27,12 @@
 
 另有六个人也叫这个名字。
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥilqiyyāh（希勒季伊雅¯°）家族的 Ḥăshavyāh（海˘沙弗雅¯°）]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（海˘沙弗雅¯°），在 Qəʿīlāh（客依¯拉¯°）的首领]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh（海˘沙弗雅¯°），Būnnī（布¯恩尼¯）的儿子]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh（海˘沙弗雅¯°），Mattanyāh（玛特塔恩雅¯°）的儿子]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh（海˘沙弗雅¯°），Qəmūʾél（客穆¯埃勒）的儿子]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh（海˘沙弗雅¯°），从 Kāsifyāʾ（卡¯西夫雅¯′）来的人]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤilqiYYāh（希勒季伊雅¯°）家族的 ḤăshavYāh（海˘沙弗雅¯°）]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh（海˘沙弗雅¯°），在 Qəʿīlāh（客依¯拉¯°）的首领]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh（海˘沙弗雅¯°），Būnnī（布¯恩尼¯）的儿子]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh（海˘沙弗雅¯°），MattanYāh（玛特塔恩雅¯°）的儿子]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh（海˘沙弗雅¯°），QəmūʾÉl（客穆¯埃勒）的儿子]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh（海˘沙弗雅¯°），从 Kāsifyāʾ（卡¯西夫雅¯′）来的人]]
 
 ## 我们从哪里知道
 
@@ -46,3 +46,5 @@
 — · חֲשַׁבְיָה
 
 叫这个名字的不止一个人；编号 2811 是他们共用的。
+
+Nature : personne

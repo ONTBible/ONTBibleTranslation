@@ -1,4 +1,4 @@
-# ʾĂdoniyyāh, jefe del pueblo bajo Nəḥèmyāh
+# ʾĂdoniYYāh, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -10,13 +10,13 @@
 
 ## El **Shém**
 
-(*ʾĂdoniyyāh* / אֲדֹנִיָּה) significa «mi señor es **YHWH**». Yāh, al final, es una forma corta de **YHWH**.
+(*ʾĂdoniYYāh* / אֲדֹנִיָּה) significa «mi señor es **YHWH**». Yāh, al final, es una forma corta de **YHWH**.
 
-## ¿ʾĂdoniyyāh o ʾĂdonīqām?
+## ¿ʾĂdoniYYāh o ʾĂdonīqām?
 
-ʾĂdoniyyāh es el noveno de los jefes del pueblo, justo antes de [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]] y [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] (*Nehemías* 10:17 (10:16)).
+ʾĂdoniYYāh es el noveno de los jefes del pueblo, justo antes de [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]] y [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] (*Nehemías* 10:17 (10:16)).
 
-En la lista de la primera vuelta, la familia colocada justo antes de [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]] y [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] se llama [[ʾAdoniqam|ʾĂdonīqām]], 666 hombres (*Esdras* 2:13-15). Los dos nombres empiezan igual y ocupan el mismo lugar. Es quizá la misma familia. Un hijo de [[Dawid|Dāwid]], que había querido ser **mèlèkh** en lugar de [[Shelomoh|Shəlomoh]], se llamaba también [[ʾAdoniyyah|ʾĂdoniyyāh]] (*1 Reyes* 1:5).
+En la lista de la primera vuelta, la familia colocada justo antes de [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]] y [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] se llama [[ʾAdoniqam|ʾĂdonīqām]], 666 hombres (*Esdras* 2:13-15). Los dos nombres empiezan igual y ocupan el mismo lugar. Es quizá la misma familia. Un hijo de [[Dawid|Dāwid]], que había querido ser **mèlèkh** en lugar de [[Shelomoh|Shəlomoh]], se llamaba también [[ʾAdoniyyah|ʾĂdoniYYāh]] (*1 Reyes* 1:5).
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ En la lista de la primera vuelta, la familia colocada justo antes de [[Bigway-an
 — · אֲדֹנִיָּה
 
 Varias personas llevan este nombre; el número 138 es el de todas ellas.
+
+Nature : personne

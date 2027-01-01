@@ -44,3 +44,5 @@ Children: [[ʿEr-fils-de-Shelah|ʿÉř]], [[Laʿdah|Laʿdāh]], [[Yoqim|Yōqīm]
 ## Source
 
 7956 · שֵׁלָה
+
+Nature : personne

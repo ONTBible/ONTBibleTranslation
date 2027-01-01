@@ -31,3 +31,5 @@ Su **mèlèkh**: [[Yovav-melekh-de-Madon|Yōvāv]]. El que lo llama: [[Yavin-adv
 ## Source
 
 4068 · מָדוֹן
+
+Nature : lieu

@@ -42,8 +42,8 @@ An einer Quelle in der Wüste zeigt der **malʾākh** [[Hagar|Hāgāř]], was si
 
 - [[ʾAvraham|ʾAvřāhām]] sagt es dreimal an dem Tag, an dem er seinen Sohn auf den Altar bindet: zu **ʾĔlohīm**, zu seinem Sohn, dann zum **malʾākh** (Genesis 22:1, 22:7 und 22:11).
 - [[Mosheh|Moshèh]] sagt es vor dem brennenden Dornbusch (Exodus 3:4).
-- Der kleine [[Shemuʾel|Shəmūʾél]] sagt es mitten in der Nacht und läuft zum Falschen (1. Samuel 3:4-5).
-- [[Yeshaʿyahu|Yəshaʿyāhū]] sagt es, als jemand gesucht wird, den man schicken kann: „*Hier bin ich, sende mich*“ (Jesaja 6:8).
+- Der kleine [[Shemuʾel|ShəmūʾÉl]] sagt es mitten in der Nacht und läuft zum Falschen (1. Samuel 3:4-5).
+- [[Yeshaʿyahu|YəshaʿYāhū]] sagt es, als jemand gesucht wird, den man schicken kann: „*Hier bin ich, sende mich*“ (Jesaja 6:8).
 
 Und eines Tages kommt die Antwort von der anderen Seite. „*Du wirst rufen, und* **YHWH** *wird antworten. Du wirst schreien, und er wird sagen: Hier bin ich*“ (Jesaja 58:9). ==So antwortet sonst ein Mensch, der zuhört. Jetzt antwortet so **YHWH**.==
 

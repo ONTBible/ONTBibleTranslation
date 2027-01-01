@@ -26,3 +26,5 @@ Four Greek words are enough for [[Shaʾul-de-Tarsos|Shāʾūl]] to introduce him
 G559 · Ἀπελλῆς
 
 This name comes to us only from the Greek of the New Testament: Ἀπελλῆς.
+
+Nature : personne

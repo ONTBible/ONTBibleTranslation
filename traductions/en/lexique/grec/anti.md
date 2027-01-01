@@ -24,7 +24,7 @@ On the mountain, [[ʾAvraham|ʾAvřāhām]] looks up, sees a ram caught by its h
 
 ### The formula of the kings
 
-The royal lists tell the succession in two words: *wa-yimlokh taḥtāw*, “he reigned under him”, that is, in his place (*Genesis* 36:33; *1 Kings* 11:43). The Septuagint translated it with *anti*: *ebasileusen ant' autou*. The *bəsōřāh* of *Mattithyāhū* takes up the formula when a son reigns in [[Yehudah|Yəhūdāh]] *anti tou patros autou*, “in the place of his father”, *Matthew* 2:22. The Greek of the *Bəsōřōth* is speaking here the Greek of the Hebrew lists.
+The royal lists tell the succession in two words: *wa-yimlokh taḥtāw*, “he reigned under him”, that is, in his place (*Genesis* 36:33; *1 Kings* 11:43). The Septuagint translated it with *anti*: *ebasileusen ant' autou*. The *bəsōřāh* of *MattithYāhū* takes up the formula when a son reigns in [[Yehudah|Yəhūdāh]] *anti tou patros autou*, “in the place of his father”, *Matthew* 2:22. The Greek of the *Bəsōřōth* is speaking here the Greek of the Hebrew lists.
 
 ### Because: in exchange for what
 
@@ -47,3 +47,4 @@ anth’ hōn
 
 G473 · ἀντί
 Thème : petits mots
+

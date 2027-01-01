@@ -1,4 +1,4 @@
-# ʿĂdāyāhū
+# ʿĂdāYāhū
 
 ## Aussprache
 
@@ -10,17 +10,17 @@
 
 ## Der **Shém**
 
-(*ʿĂdāyāhū* / עֲדָיָהוּ) bedeutet „**YHWH** hat sich geschmückt“, wie man ein Schmuckstück oder ein schönes Gewand anlegt.
+(*ʿĂdāYāhū* / עֲדָיָהוּ) bedeutet „**YHWH** hat sich geschmückt“, wie man ein Schmuckstück oder ein schönes Gewand anlegt.
 
 ## Der Vater eines der fünf Anführer
 
-[[ʿAtalyah|ʿĂthalyāhū]] hat in [[Yerushalayim|Yəřūshālayim]] die Macht ergriffen und die königliche Familie töten lassen. Ein kleiner Junge, [[Yoʾash|Yōʾāsh]], wurde gerettet und sechs Jahre lang im Tempel versteckt. Im siebten Jahr beschließt der **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], ihn dem Volk zu zeigen.
+[[ʿAtalyah|ʿĂthalYāhū]] hat in [[Yerushalayim|Yəřūshālayim]] die Macht ergriffen und die königliche Familie töten lassen. Ein kleiner Junge, [[Yoʾash|Yōʾāsh]], wurde gerettet und sechs Jahre lang im Tempel versteckt. Im siebten Jahr beschließt der **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], ihn dem Volk zu zeigen.
 
-Er verständigt sich zuerst mit fünf Anführern von je hundert Soldaten. Einer von ihnen ist [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū]], der Sohn von ʿĂdāyāhū (*2. Chronik* 23:1). Das Buch nennt die fünf Männer mit ihren Vätern. ʿĂdāyāhū selbst tritt in der Handlung nicht auf.
+Er verständigt sich zuerst mit fünf Anführern von je hundert Soldaten. Einer von ihnen ist [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū]], der Sohn von ʿĂdāYāhū (*2. Chronik* 23:1). Das Buch nennt die fünf Männer mit ihren Vätern. ʿĂdāYāhū selbst tritt in der Handlung nicht auf.
 
 ## Siehe auch
 
-Der Sohn: [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū]].
+Der Sohn: [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū]].
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Der Sohn: [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū]].
 — · עֲדָיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5718 gehört ihnen allen.
+
+Nature : personne

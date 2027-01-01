@@ -1,4 +1,4 @@
-# Shèlèmyāh（シェレ゚ㇺヤー）、Yəhūkhal（イェ˘フーッハㇽ゚）の父
+# ShèlèmYāh（シェレ゚ㇺヤー）、Yəhūkhal（イェ˘フーッハㇽ゚）の父
 
 ## 発音
 
@@ -10,13 +10,13 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה)（シェレ゚ㇺヤー）は、**YHWH**の短い形*Yāh*と、おそらく*shèlèm*、**YHWH**にささげる感謝の食事を結びつけた名です。正確な意味は確かではありません。
+(*ShèlèmYāh* / שֶׁלֶמְיָה)（シェレ゚ㇺヤー）は、**YHWH**の短い形*Yāh*と、おそらく*shèlèm*、**YHWH**にささげる感謝の食事を結びつけた名です。正確な意味は確かではありません。
 
-## Yiřməyāhū（イィㇽメ˘ヤーフー）のもとへ行く息子
+## YiřməYāhū（イィㇽメ˘ヤーフー）のもとへ行く息子
 
-Shèlèmyāh（シェレ゚ㇺヤー）には、**mèlèkh**（メレ゚ッㇸ）の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）に仕える息子がいます。[[Yehukhal|Yəhūkhal]]（イェ˘フーッハㇽ゚）です。この息子は、はじめは、町のために祈ってくれるよう[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）に頼みに送られます（*エレミヤ書* 37:3）。その後、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）を死なせようとする人々の中に、もう一度出てきます（*エレミヤ書* 38:1）。
+ShèlèmYāh（シェレ゚ㇺヤー）には、**mèlèkh**（メレ゚ッㇸ）の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（ツィㇳ゙ʿキッヤーフー）に仕える息子がいます。[[Yehukhal|Yəhūkhal]]（イェ˘フーッハㇽ゚）です。この息子は、はじめは、町のために祈ってくれるよう[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）に頼みに送られます（*エレミヤ書* 37:3）。その後、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）を死なせようとする人々の中に、もう一度出てきます（*エレミヤ書* 38:1）。
 
-37章で[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）を捕らえる役人も、[[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]（シェレ゚ㇺヤー）という人の息子です。そちらの[[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]（シェレ゚ㇺヤー）は[[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]]（ʿハ˘ナンヤー）の息子だと書かれています。同じ人だとは、本文は言っていません。
+37章で[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）を捕らえる役人も、[[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh]]（シェレ゚ㇺヤー）という人の息子です。そちらの[[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh]]（シェレ゚ㇺヤー）は[[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh]]（ʿハ˘ナンヤー）の息子だと書かれています。同じ人だとは、本文は言っていません。
 
 ## あわせて読む
 
@@ -26,10 +26,10 @@ Shèlèmyāh（シェレ゚ㇺヤー）には、**mèlèkh**（メレ゚ッㇸ�
 
 ほかに4人がこの名を持っています。
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh（シェレ゚ㇺヤー）、Bānī（バーニー）の第二の一族の人]]
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh（シェレ゚ㇺヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の息子]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh（シェレ゚ㇺヤー）、倉の番人であるkohén（コヘーン）]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh（シェレ゚ㇺヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の父]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|ShèlèmYāh（シェレ゚ㇺヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh（シェレ゚ㇺヤー）、ḤănanYāh（ʿハ˘ナンヤー）の息子]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh（シェレ゚ㇺヤー）、倉の番人であるkohén（コヘーン）]]
+- [[Shelemyah-pere-de-Ḥananyah|ShèlèmYāh（シェレ゚ㇺヤー）、ḤănanYāh（ʿハ˘ナンヤー）の父]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@ Shèlèmyāh（シェレ゚ㇺヤー）には、**mèlèkh**（メレ゚ッㇸ�
 — · שֶׁלֶמְיָה
 
 この名を持つ人は何人もいます。8018番は、その全員に共通の番号です。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yéshūaʿ, Sohn von ʾĂzanyāh
+# Yéshūaʿ, Sohn von ʾĂzanYāh
 
 ## Aussprache
 
@@ -15,13 +15,13 @@
 
 ## Auf der Baustelle des Tempels
 
-Yéshūaʿ ist ein Mann aus [[Lewi|Léwī]], einer von denen, die beim Dienst im Heiligtum helfen. Sein Name ist auch der seiner Familie, die mit dem ersten Zug aus [[Bavel|Bāvèl]] heimgekehrt ist (*Esra* 2:40). Im zweiten Jahr beginnt man, das Haus Gottes wieder aufzubauen. Yéshūaʿ, seine Söhne und seine Brüder stehen mit [[Qadmiʾel|Qadmīʾél]] zusammen, „*wie ein Einziger*“, um die Arbeiter zu leiten (*Esra* 3:9).
+Yéshūaʿ ist ein Mann aus [[Lewi|Léwī]], einer von denen, die beim Dienst im Heiligtum helfen. Sein Name ist auch der seiner Familie, die mit dem ersten Zug aus [[Bavel|Bāvèl]] heimgekehrt ist (*Esra* 2:40). Im zweiten Jahr beginnt man, das Haus Gottes wieder aufzubauen. Yéshūaʿ, seine Söhne und seine Brüder stehen mit [[Qadmiʾel|QadmīʾÉl]] zusammen, „*wie ein Einziger*“, um die Arbeiter zu leiten (*Esra* 3:9).
 
 ## Das Buch erklären
 
 Jahrzehnte später öffnet [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] das Buch des Gesetzes vor dem Volk, und alle stehen auf. Dreizehn Männer gehen durch die Reihen, um verständlich zu machen, was gelesen wird. Yéshūaʿ wird als erster genannt (*Nehemia* 8:7). Im selben Monat fastet das Volk, mit Erde auf dem Kopf. Yéshūaʿ steigt mit anderen auf das Podest der [[Lewi|Ləwiyyim]], und sie rufen zu **YHWH** „*mit lauter Stimme*“ (*Nehemia* 9:4). Dann sagen sie dem Volk, es solle aufstehen.
 
-Schließlich unterzeichnet das Volk eine Verpflichtung. Unter den [[Lewi|Ləwiyyim]] ist das erste Siegel das von Yéshūaʿ, Sohn von [[ʾAzanyah|ʾĂzanyāh]] (*Nehemia* 10:10 (10:9)).
+Schließlich unterzeichnet das Volk eine Verpflichtung. Unter den [[Lewi|Ləwiyyim]] ist das erste Siegel das von Yéshūaʿ, Sohn von [[ʾAzanyah|ʾĂzanYāh]] (*Nehemia* 10:10 (10:9)).
 
 ## Ein Mann oder mehrere?
 
@@ -29,7 +29,7 @@ Die Baustelle und die Lesung des Buches liegen zeitlich sehr weit auseinander. H
 
 ## Siehe auch
 
-Das Haus: [[ʾAzanyah|ʾĂzanyāh]], der Vater.
+Das Haus: [[ʾAzanyah|ʾĂzanYāh]], der Vater.
 
 ## Derselbe Name
 
@@ -39,7 +39,7 @@ Acht weitere Personen tragen ihn.
 - [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ aus der neunten Gruppe der kohănīm]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ, Verteiler in den Städten der kohănīm]]
 - [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ, Sohn von ʾĔlīʿèzèř]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, Sohn von Qadmīʾél]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, Sohn von QadmīʾÉl]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ, Vater von Yōzāvād]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ, Vater von ʿÉzèř]]
 - [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, Sohn von Yəhōtsādāq]]
@@ -55,3 +55,5 @@ Acht weitere Personen tragen ihn.
 — · יֵשׁוּעַ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3442 gehört ihnen allen.
+
+Nature : personne · peuple

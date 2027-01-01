@@ -1,4 +1,4 @@
-# Bèřèkhyāhū, son of Məshillémōth
+# BèřèkhYāhū, son of Məshillémōth
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Bèřèkhyāhū* / בֶּרֶכְיָהוּ) means “Yāhū blesses”. Yāhū is a short form of **YHWH**.
+(*BèřèkhYāhū* / בֶּרֶכְיָהוּ) means “Yāhū blesses”. Yāhū is a short form of **YHWH**.
 
 ## Clothes for the captives
 
-Bèřèkhyāhū is one of the four leaders of [[ʾEfrayim|ʾÈfřayim]] who refuse to keep the prisoners of [[Yehudah|Yəhūdāh]] (*2 Chronicles* 28:12). The soldiers leave the captives and the booty there. Then men “*designated by name*” rise up. They may be these four. ==With the booty, they clothe those who are naked==; they give them sandals, food and drink, and put the weakest on donkeys (*2 Chronicles* 28:15).
+BèřèkhYāhū is one of the four leaders of [[ʾEfrayim|ʾÈfřayim]] who refuse to keep the prisoners of [[Yehudah|Yəhūdāh]] (*2 Chronicles* 28:12). The soldiers leave the captives and the booty there. Then men “*designated by name*” rise up. They may be these four. ==With the booty, they clothe those who are naked==; they give them sandals, food and drink, and put the weakest on donkeys (*2 Chronicles* 28:15).
 
 ## See also
 
@@ -25,7 +25,7 @@ House: [[Meshillemot|Məshillémōth]], the father.
 
 One other person bears it.
 
-- [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū, son of Shimʿāʾ]]
+- [[Berekhyahu-fils-de-Shimʿaʾ|BèřèkhYāhū, son of Shimʿāʾ]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · בֶּרֶכְיָהוּ
 
 Several people bear this name; the number 1296 belongs to all of them.
+
+Nature : personne

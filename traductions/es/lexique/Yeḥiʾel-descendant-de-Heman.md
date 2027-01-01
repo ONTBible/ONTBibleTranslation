@@ -1,4 +1,4 @@
-# Yəḥīʾél, descendiente de Hémān
+# YəḥīʾÉl, descendiente de Hémān
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Yəḥīʾél* / יְחִיאֵל) significa «que **ʾÉl** viva». **ʾÉl** es un nombre de Dios. Las letras de este versículo se leen más bien *Yəḥūʾél*.
+(*YəḥīʾÉl* / יְחִיאֵל) significa «que **ʾÉl** viva». **ʾÉl** es un nombre de Dios. Las letras de este versículo se leen más bien *YəḥūʾÉl*.
 
 ## ¿Hijo o descendiente?
 
-Yəḥīʾél es «*de los hijos de [[Heman-le-chanteur|Hémān]]*», como [[Shimʿi-descendant-de-Heman|Shimʿī]] (*2 Crónicas* 29:14). [[Heman-le-chanteur|Hémān]] cantaba en tiempos de [[Dawid|Dāwid]], casi tres siglos antes. «Hijos» significa aquí, pues, «descendientes». Yəḥīʾél ayuda a purificar el Templo. Un [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél]] vigila los almacenes del Templo poco después, según parece (*2 Crónicas* 31:13). Nada dice si es él.
+YəḥīʾÉl es «*de los hijos de [[Heman-le-chanteur|Hémān]]*», como [[Shimʿi-descendant-de-Heman|Shimʿī]] (*2 Crónicas* 29:14). [[Heman-le-chanteur|Hémān]] cantaba en tiempos de [[Dawid|Dāwid]], casi tres siglos antes. «Hijos» significa aquí, pues, «descendientes». YəḥīʾÉl ayuda a purificar el Templo. Un [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl]] vigila los almacenes del Templo poco después, según parece (*2 Crónicas* 31:13). Nada dice si es él.
 
 ## Ver también
 
@@ -26,16 +26,16 @@ Su hermano: [[Shimʿi-descendant-de-Heman|Shimʿī]].
 
 Otras diez personas lo llevan.
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél, jefe del Templo bajo Yoʾshiyyāhū]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél, hijo de Yəhōshāfāt]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél, hijo de Ḥakhmōnī]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél, arpista bajo Dāwid]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél, kohén de la familia de Ḥāřim]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél, el guardián del tesoro]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél, marido de una extranjera, entre los de ʿÉlām]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél, padre de Shəkhanyāh]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél, padre de ʿOvadyāh]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél, supervisor bajo Ḥizqiyyāhū]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|YəḥīʾÉl, jefe del Templo bajo YoʾshiYYāhū]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl, hijo de Yəhōshāfāt]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl, hijo de Ḥakhmōnī]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl, arpista bajo Dāwid]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl, kohén de la familia de Ḥāřim]]
+- [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl, el guardián del tesoro]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|YəḥīʾÉl, marido de una extranjera, entre los de ʿÉlām]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl, padre de ShəkhanYāh]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl, padre de ʿOvadYāh]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -48,3 +48,5 @@ Otras diez personas lo llevan.
 — · יְחִיאֵל
 
 Varias personas llevan este nombre; el número 3171 es el de todas ellas.
+
+Nature : personne

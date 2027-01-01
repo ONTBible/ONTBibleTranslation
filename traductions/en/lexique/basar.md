@@ -23,7 +23,7 @@ The Hebrew ==bāsāř== (*bāsāř* / בָּשָׂר) is simpler and wider. It i
 
 ## You, as someone who passes
 
-The text does set ==bāsāř== against something, but not against your soul. It sets it against the strength of what does not die. [[Yeshaʿyahu|Yəshaʿyāhū]] says of the armies of [[Mitsrayim|Mitsřayim]]: “*their horses are* bāsāř *and not* **řūaḥ**” (Isaiah 31:3). The horses have done nothing wrong. They are ==fragile==, and no one should lean on them.
+The text does set ==bāsāř== against something, but not against your soul. It sets it against the strength of what does not die. [[Yeshaʿyahu|YəshaʿYāhū]] says of the armies of [[Mitsrayim|Mitsřayim]]: “*their horses are* bāsāř *and not* **řūaḥ**” (Isaiah 31:3). The horses have done nothing wrong. They are ==fragile==, and no one should lean on them.
 
 Another verse says it of us: **YHWH** “*remembered that they were* bāsāř, *a breath that goes away and does not come back*” (Psalms 78:39).
 

@@ -70,3 +70,5 @@ Otras cuatro personas lo llevan.
 G1443 · Ἔβερ
 
 Varias personas llevan este nombre; el número 5677 es el de todas ellas.
+
+Nature : personne

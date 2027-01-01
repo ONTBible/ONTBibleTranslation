@@ -43,3 +43,5 @@ Children: [[ʾArmoni|ʾAřmonī]] and [[Mefivoshet-fils-de-Shaʾul|Məfivoshèth
 ## Source
 
 7532 · רִצְפָּה
+
+Nature : personne

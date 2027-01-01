@@ -19,7 +19,7 @@ Bigway ist einer der Männer, die zusammen mit [[Zerubbavel|Zəřubbāvèl]] an 
 Zwei weitere Personen tragen ihn.
 
 - [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway, Vorfahr einer Familie der ersten Rückkehr]]
-- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway, Oberhaupt des Volkes unter NəḥèmYāh]]
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Zwei weitere Personen tragen ihn.
 — · בִּגְוַי
 
 Mehrere Personen tragen diesen Namen; die Nummer 902 gehört ihnen allen.
+
+Nature : personne

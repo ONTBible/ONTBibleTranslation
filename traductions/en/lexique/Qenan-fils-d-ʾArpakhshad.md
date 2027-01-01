@@ -49,3 +49,5 @@ One other person bears it.
 G2536 · Καϊνάμ
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

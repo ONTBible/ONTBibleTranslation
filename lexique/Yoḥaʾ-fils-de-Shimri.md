@@ -13,7 +13,7 @@
 
 ## Le Tītsī
 
-Yoḥāʾ vient en second, après son frère [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]. Il est donc sans doute le plus jeune des deux. C'est à lui que le verset accroche le surnom de la famille : « *le Tītsī* » (*1 Chroniques* 11:45).
+Yoḥāʾ vient en second, après son frère [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]]. Il est donc sans doute le plus jeune des deux. C'est à lui que le verset accroche le surnom de la famille : « *le Tītsī* » (*1 Chroniques* 11:45).
 
 Tītsī désigne un lieu ou un clan. On ne le lit qu'une fois, et on ne sait pas le placer sur une carte. Des frères qui partent ensemble rejoindre [[Dawid|Dāwid]], il y en a plusieurs dans cette liste : la guerre se faisait aussi en famille.
 
@@ -21,7 +21,7 @@ Tītsī désigne un lieu ou un clan. On ne le lit qu'une fois, et on ne sait pas
 
 Sa maison : [[Shimri-pere-de-Yediʿaʾel|Shimřī]] son père.
 
-Son frère : [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]].
+Son frère : [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]].
 
 ## Le même nom
 
@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · יֹחָא
 
 Plusieurs personnes portent ce nom ; le numéro 3109 est le leur à toutes.
+
+Nature : personne

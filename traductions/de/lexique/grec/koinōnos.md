@@ -22,7 +22,7 @@ Teilhaben kann ein Vergehen sein. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wirft Schre
 
 Es kann eine Prüfung sein: „*Wie ihr* koinōnoi *an den Leiden seid, so auch am Trost*“ (*2. Korinther* 1:7).
 
-Und man kann am Tisch teilhaben. In [[Yisraʾel|Yisřāʾél]], fragt [[Shaʾul-de-Tarsos|Shāʾūl]], „*sind da nicht die, die die Opfer essen,* koinōnoi *am Altar?*“ (*1. Korinther* 10:18).
+Und man kann am Tisch teilhaben. In [[Yisraʾel|YisřāʾÉl]], fragt [[Shaʾul-de-Tarsos|Shāʾūl]], „*sind da nicht die, die die Opfer essen,* koinōnoi *am Altar?*“ (*1. Korinther* 10:18).
 
 ## Woher wir das wissen
 

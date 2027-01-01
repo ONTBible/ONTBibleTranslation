@@ -11,7 +11,7 @@
 
 «De cuarenta años»: (*tesserakontaetēs* / τεσσερακονταετής) reúne *tesserakonta*, «cuarenta», y *etos*, «el año». El griego hace con ello un solo adjetivo, que se dice de una persona de esa edad o de una duración. En los dos versículos donde aparece, califica «un tiempo».
 
-[[Stefanos]] cuenta la vida de [[Mosheh|Moshèh]]: «*Cuando se le cumplió un tiempo* tesserakontaetēs, *le subió al* **lév** *visitar a sus hermanos, los hijos de* [[Yisraʾel|Yisřāʾél]]» (*Hechos de los Apóstoles* 7:23). Acababa de decir que [[Mosheh|Moshèh]] había sido formado en la sabiduría de [[Mitsrayim|Mitsřayim]].
+[[Stefanos]] cuenta la vida de [[Mosheh|Moshèh]]: «*Cuando se le cumplió un tiempo* tesserakontaetēs, *le subió al* **lév** *visitar a sus hermanos, los hijos de* [[Yisraʾel|YisřāʾÉl]]» (*Hechos de los Apóstoles* 7:23). Acababa de decir que [[Mosheh|Moshèh]] había sido formado en la sabiduría de [[Mitsrayim|Mitsřayim]].
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] habla del pueblo que salió de [[Mitsrayim|Mitsřayim]]: **ʾĔlohīm** «*los soportó en el desierto un tiempo de unos* tesserakontaetē» (*Hechos de los Apóstoles* 13:18). La duración es entonces la de la estancia en el desierto.
 

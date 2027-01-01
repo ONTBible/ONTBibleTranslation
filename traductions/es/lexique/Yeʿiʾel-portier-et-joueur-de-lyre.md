@@ -1,4 +1,4 @@
-# Yəʿīʾél, portero y tañedor de lira
+# YəʿīʾÉl, portero y tañedor de lira
 
 ## Pronunciación
 
@@ -10,32 +10,32 @@
 
 ## El **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל): no se sabe qué significa este nombre. Acaba en **ʾÉl**, un nombre de Dios.
+(*YəʿīʾÉl* / יְעִיאֵל): no se sabe qué significa este nombre. Acaba en **ʾÉl**, un nombre de Dios.
 
 ## Guardar y tocar
 
-Yəʿīʾél cierra la lista de los músicos elegidos para acompañar el arca de **YHWH**. El versículo termina con «*los porteros*» (*1 Crónicas* 15:18). Esa palabra se refiere al menos a los dos últimos nombrados, Yəʿīʾél y [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]].
+YəʿīʾÉl cierra la lista de los músicos elegidos para acompañar el arca de **YHWH**. El versículo termina con «*los porteros*» (*1 Crónicas* 15:18). Esa palabra se refiere al menos a los dos últimos nombrados, YəʿīʾÉl y [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]].
 
 Pero también tiene una lira, con otros cinco hombres (*1 Crónicas* 15:21). El mismo hombre, pues, guarda la entrada y toca para **YHWH**.
 
 ## Un compañero fiel
 
-Donde está [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], Yəʿīʾél no anda lejos. En el cortejo, dos porteros velan por el arca: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] y un tal Yəḥiyyāh (*1 Crónicas* 15:24). Quizá es el mismo hombre, con un nombre un poco distinto. El texto no lo dice.
+Donde está [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], YəʿīʾÉl no anda lejos. En el cortejo, dos porteros velan por el arca: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] y un tal YəḥiYYāh (*1 Crónicas* 15:24). Quizá es el mismo hombre, con un nombre un poco distinto. El texto no lo dice.
 
-Cuando el arca está en su tienda, los dos nombres siguen uno al lado del otro, al final de la lista de los músicos (*1 Crónicas* 16:5). Otro Yəʿīʾél es citado al principio del mismo versículo. Se trata probablemente de [[Yaʿaziʾel|Yaʿăzīʾél]], cuyo nombre habría sido mal copiado.
+Cuando el arca está en su tienda, los dos nombres siguen uno al lado del otro, al final de la lista de los músicos (*1 Crónicas* 16:5). Otro YəʿīʾÉl es citado al principio del mismo versículo. Se trata probablemente de [[Yaʿaziʾel|YaʿăzīʾÉl]], cuyo nombre habría sido mal copiado.
 
 ## El mismo nombre
 
 Otras ocho personas lo llevan.
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél de la familia de ʾĂdonīqām]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél de la familia de Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, jefe en la tribu de Řəʾūvén]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél, jefe de los Ləwiyyim bajo Yoʾshiyyāhū]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél, descendiente de ʾĔlītsāfān]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, hijo de Mattanyāh]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, hijo de Ḥōthām]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, escriba de ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl de la familia de ʾĂdonīqām]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl de la familia de Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, jefe en la tribu de Řəʾūvén]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|YəʿīʾÉl, jefe de los Ləwiyyim bajo YoʾshiYYāhū]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl, descendiente de ʾĔlītsāfān]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl, hijo de MattanYāh]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, hijo de Ḥōthām]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, escriba de ʿUzziYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -49,3 +49,5 @@ Otras ocho personas lo llevan.
 — · יְעִיאֵל
 
 Varias personas llevan este nombre; el número 3273 es el de todas ellas.
+
+Nature : personne

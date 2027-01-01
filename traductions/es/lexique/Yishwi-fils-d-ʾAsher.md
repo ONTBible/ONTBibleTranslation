@@ -45,3 +45,5 @@ Otra persona lo lleva.
 — · יִשְׁוִי
 
 Varias personas llevan este nombre; el número 3440 es el de todas ellas.
+
+Nature : personne · peuple

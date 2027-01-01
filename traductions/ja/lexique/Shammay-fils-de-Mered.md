@@ -13,13 +13,13 @@
 
 ## Mitsřayim（ミツライィㇺ）の王の孫か
 
-Shammay（シャㇺマィ）の名は、[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（ミㇽヤーㇺ）と[[Yishbaḥ]]（イィㇱバʿㇵ）の間に挙げられています（*歴代誌上* 4:17）。次の節は、「[[Parʿoh-pere-de-Bityah|Pařʿoh]]（パㇽʿオ）*の娘[[Bityah|Bithyāh]]（ビㇲ゚ヤー）の子ら*」のことを語ります。もしそれがこの三人のことなら、Shammay（シャㇺマィ）の祖父は[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の王で、父は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）族に数えられる男だったことになります。彼の生涯について、本文は何も語っていません。同じ部族には、この名の人がほかに二人います。
+Shammay（シャㇺマィ）の名は、[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（ミㇽヤーㇺ）と[[Yishbaḥ]]（イィㇱバʿㇵ）の間に挙げられています（*歴代誌上* 4:17）。次の節は、「[[Parʿoh-pere-de-Bityah|Pařʿoh]]（パㇽʿオ）*の娘[[Bityah|BithYāh]]（ビㇲ゚ヤー）の子ら*」のことを語ります。もしそれがこの三人のことなら、Shammay（シャㇺマィ）の祖父は[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の王で、父は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）族に数えられる男だったことになります。彼の生涯について、本文は何も語っていません。同じ部族には、この名の人がほかに二人います。
 
 ## あわせて読む
 
-両親：父[[Mered|Mèřèd]]（メレㇳ゙）、母[[Bityah|Bithyāh]]（ビㇲ゚ヤー）。
+両親：父[[Mered|Mèřèd]]（メレㇳ゙）、母[[Bityah|BithYāh]]（ビㇲ゚ヤー）。
 
-兄弟姉妹：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（ミㇽヤーㇺ）、[[Yishbaḥ]]（イィㇱバʿㇵ）、[[Yered-pere-de-Gedor|Yèřèd]]（イェレㇳ゙）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yequtiʾel|Yəqūthīʾél]]（イェ˘ʿクース゚ィーエーㇽ゚）。
+兄弟姉妹：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（ミㇽヤーㇺ）、[[Yishbaḥ]]（イィㇱバʿㇵ）、[[Yered-pere-de-Gedor|Yèřèd]]（イェレㇳ゙）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yequtiʾel|YəqūthīʾÉl]]（イェ˘ʿクース゚ィーエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -40,3 +40,5 @@ Shammay（シャㇺマィ）の名は、[[Miryam-enfant-de-la-famille-de-Mered|M
 — · שַׁמַּי
 
 この名を持つ人は何人もいます。8060番は、その全員に共通の番号です。
+
+Nature : personne

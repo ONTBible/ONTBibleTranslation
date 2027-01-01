@@ -23,3 +23,5 @@ The text reports no answer from [[Yonah|Yōnāh]]. After that, the captain is no
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

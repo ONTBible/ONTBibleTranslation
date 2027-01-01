@@ -20,7 +20,7 @@ Un hombre vive entre las tumbas, y «*ni siquiera con una* halusei *podía ya na
 
 ### La de [[Shaʾul-de-Tarsos|Shāʾūl]]
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] lleva una en [[Rome|Rōmē]], y se la menciona a los [[Ioudaioi|Yəhūdīm]] que han venido a verlo: «*por la esperanza* de [[Yisraʾel|Yisřāʾél]] *estoy rodeado de esta* halusin» (*Hechos de los Apóstoles* 28:20). La carta a los Efesios dice que es «*embajador en una* halusei» (*Efesios* 6:20). La segunda carta a [[Timoteos|Timotheos]] pide compasión para la casa de [[Onesiforos|Onēsiforos]]: «*no se avergonzó de mi* halusin» (*2 Timoteo* 1:16).
+[[Shaʾul-de-Tarsos|Shāʾūl]] lleva una en [[Rome|Rōmē]], y se la menciona a los [[Ioudaioi|Yəhūdīm]] que han venido a verlo: «*por la esperanza* de [[Yisraʾel|YisřāʾÉl]] *estoy rodeado de esta* halusin» (*Hechos de los Apóstoles* 28:20). La carta a los Efesios dice que es «*embajador en una* halusei» (*Efesios* 6:20). La segunda carta a [[Timoteos|Timotheos]] pide compasión para la casa de [[Onesiforos|Onēsiforos]]: «*no se avergonzó de mi* halusin» (*2 Timoteo* 1:16).
 
 ### La del dragón
 

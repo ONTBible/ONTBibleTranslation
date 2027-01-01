@@ -1,4 +1,4 @@
-# Bèřèkhyāh, fils de Məshézavʾél
+# BèřèkhYāh, fils de MəshézavʾÉl
 
 ## Prononciation
 
@@ -10,19 +10,19 @@
 
 ## Le **Shém**
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה) veut dire « Yāh bénit ». Yāh est une forme courte de **YHWH**.
+(*BèřèkhYāh* / בֶּרֶכְיָה) veut dire « Yāh bénit ». Yāh est une forme courte de **YHWH**.
 
 ## Nommé trois fois, toujours pour son fils
 
-On ne lit le nom de Bèřèkhyāh qu'à côté de celui de son fils, [[Meshullam-fils-de-Berekhyah|Məshullām]]. Quand [[Meshullam-fils-de-Berekhyah|Məshullām]] répare la muraille de [[Yerushalayim|Yəřūshālayim]] près de la porte des Poissons, il est « *fils de Bèřèkhyāh, fils de [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]]* » (*Néhémie* 3:4). Quand il en répare une autre partie, devant sa propre salle, il est encore « *fils de Bèřèkhyāh* » (*Néhémie* 3:30).
+On ne lit le nom de BèřèkhYāh qu'à côté de celui de son fils, [[Meshullam-fils-de-Berekhyah|Məshullām]]. Quand [[Meshullam-fils-de-Berekhyah|Məshullām]] répare la muraille de [[Yerushalayim|Yəřūshālayim]] près de la porte des Poissons, il est « *fils de BèřèkhYāh, fils de [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl]]* » (*Néhémie* 3:4). Quand il en répare une autre partie, devant sa propre salle, il est encore « *fils de BèřèkhYāh* » (*Néhémie* 3:30).
 
 ## Une petite-fille mariée chez l'adversaire
 
-La troisième fois, il s'agit d'un mariage. La fille de [[Meshullam-fils-de-Berekhyah|Məshullām]] a épousé [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]], le fils de [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] (*Néhémie* 6:18). Or [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] cherche à arrêter le chantier. La petite-fille de Bèřèkhyāh vit donc dans la famille d'un homme que son père, sur la muraille, a contre lui. Le livre ne dit pas si Bèřèkhyāh était encore vivant à ce moment.
+La troisième fois, il s'agit d'un mariage. La fille de [[Meshullam-fils-de-Berekhyah|Məshullām]] a épousé [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]], le fils de [[Toviyyah-l-ʿAmmoni|TōviYYāh]] (*Néhémie* 6:18). Or [[Toviyyah-l-ʿAmmoni|TōviYYāh]] cherche à arrêter le chantier. La petite-fille de BèřèkhYāh vit donc dans la famille d'un homme que son père, sur la muraille, a contre lui. Le livre ne dit pas si BèřèkhYāh était encore vivant à ce moment.
 
 ## Voir aussi
 
-Sa maison : [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]] son père.
+Sa maison : [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl]] son père.
 
 Son fils : [[Meshullam-fils-de-Berekhyah|Məshullām]].
 
@@ -30,9 +30,9 @@ Son fils : [[Meshullam-fils-de-Berekhyah|Məshullām]].
 
 Trois autres personnes le portent.
 
-- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh, fils d'ʾĀsāʾ]]
-- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh, fils de Zəřubbāvèl]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh, fils de ʿIddōʾ]]
+- [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh, fils d'ʾĀsāʾ]]
+- [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh, fils de Zəřubbāvèl]]
+- [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh, fils de ʿIddōʾ]]
 
 ## D'où nous le savons
 
@@ -45,3 +45,5 @@ Trois autres personnes le portent.
 — · בֶּרֶכְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 1296 est le leur à toutes.
+
+Nature : personne

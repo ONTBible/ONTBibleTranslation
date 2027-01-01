@@ -48,3 +48,5 @@ El otro *ʾōnī* del corpus: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], el pri
 ## Source
 
 1126 · בֶּן־אוֹנִי
+
+Nature : personne

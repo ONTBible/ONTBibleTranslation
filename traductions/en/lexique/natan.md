@@ -25,7 +25,7 @@ With this verb, someone can also become what he was not.
 
 - To [[ʾAvřāhām]]: “*I have ==established== you as father of a multitude of **gōyim***” (*Genesis* 17:5).
 - To [[Mosheh|Moshèh]]: “*see, I have ==established== you as **ʾĕlohīm** for [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]*” (*Exodus* 7:1).
-- To [[Yirmeyahu|Yiřməyāhū]]: “*I have ==established== you as **nāvīʾ** for the **gōyim***” (*Jeremiah* 1:5).
+- To [[Yirmeyahu|YiřməYāhū]]: “*I have ==established== you as **nāvīʾ** for the **gōyim***” (*Jeremiah* 1:5).
 
 It is the same man as before, and ==his place has changed==.
 

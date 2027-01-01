@@ -18,7 +18,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, la emplea casi siempr
 
 No se confunde con *nomos*, la palabra griega para la *Tōřāh*. La *Tōřāh* es el conjunto; la *entolē* es una petición precisa: honrar a su padre y a su madre, por ejemplo (*Efesios* 6:2). Las dos palabras se juntan en «*la* Tōřāh *de las* entolōn» (*Efesios* 2:15).
 
-Un escriba pregunta cuál es la primera de todas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde con el llamado a [[Yisraʾel|Yisřāʾél]], «*Escucha*», y con el amor a **YHWH**. Después añade una segunda: «*Amarás a tu prójimo como a ti mismo*» (*Marcos* 12:28-31).
+Un escriba pregunta cuál es la primera de todas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde con el llamado a [[Yisraʾel|YisřāʾÉl]], «*Escucha*», y con el amor a **YHWH**. Después añade una segunda: «*Amarás a tu prójimo como a ti mismo*» (*Marcos* 12:28-31).
 
 ### Cuando la orden despierta lo que prohíbe
 

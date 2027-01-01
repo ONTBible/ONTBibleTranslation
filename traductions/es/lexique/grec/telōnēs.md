@@ -20,7 +20,7 @@ El reproche se adivina en una respuesta de [[Yoḥanan-fils-de-Zekharyah|Yōḥ�
 
 ### En la misma mesa
 
-Muchos de ellos comen con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y sus discípulos, «*porque eran muchos y lo seguían*» (*Marcos* 2:15). Uno de los Doce lleva el título junto a su nombre: «[[Mattityahu|Mattithyāhū]] *el* telōnēs» (*Mateo* 10:3).
+Muchos de ellos comen con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y sus discípulos, «*porque eran muchos y lo seguían*» (*Marcos* 2:15). Uno de los Doce lleva el título junto a su nombre: «[[Mattityahu|MattithYāhū]] *el* telōnēs» (*Mateo* 10:3).
 
 ## Cómo lo sabemos
 

@@ -15,7 +15,7 @@ En griego, la (*pōrōsis* / πώρωσις) es primero el trabajo del cuerpo qu
 
 La carta a los Efesios usa las mismas palabras para los **gōyim**, y pone al lado la ignorancia (*Efesios* 4:18).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] le pone límites: «*una* pōrōsis *le ha sobrevenido en parte a* [[Yisraʾel|Yisřāʾél]], *hasta que haya entrado la plenitud de los* **gōyim**» (*Romanos* 11:25). Solo una parte, y solo hasta un momento.
+[[Shaʾul-de-Tarsos|Shāʾūl]] le pone límites: «*una* pōrōsis *le ha sobrevenido en parte a* [[Yisraʾel|YisřāʾÉl]], *hasta que haya entrado la plenitud de los* **gōyim**» (*Romanos* 11:25). Solo una parte, y solo hasta un momento.
 
 ## Cómo lo sabemos
 

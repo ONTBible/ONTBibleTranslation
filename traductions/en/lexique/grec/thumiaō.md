@@ -11,7 +11,7 @@
 
 To burn something so that it smokes: that is (*thumiaō* / θυμιάω). The Greeks say it of a scented resin, of seeds thrown on the fire, and even of bees being smoked. With nothing after it, the verb means burning incense.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] is a **kohén**. “*According to the custom of the service of the* **kohănīm**, *the lot chose him to* thumiasai, *going into the Temple of the Lord*” (*Luke* 1:9).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] is a **kohén**. “*According to the custom of the service of the* **kohănīm**, *the lot chose him to* thumiasai, *going into the Temple of the Lord*” (*Luke* 1:9).
 
 The Septuagint, the Greek translation of the Hebrew Bible, mostly uses this verb, or a form close to it, for the Hebrew *qātař*, to burn as an offering, to make incense smoke.
 

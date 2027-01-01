@@ -38,3 +38,5 @@ One other person bears it.
 — · כְּלוּב
 
 Several people bear this name; the number 3620 belongs to all of them.
+
+Nature : personne

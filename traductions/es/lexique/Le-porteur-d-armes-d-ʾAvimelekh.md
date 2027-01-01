@@ -27,3 +27,5 @@ Su señor: [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]].
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

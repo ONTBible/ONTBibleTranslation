@@ -43,3 +43,5 @@ One other person bears it.
 — · דְּדָן
 
 Several people bear this name; the number 1719 belongs to all of them.
+
+Nature : personne · peuple

@@ -27,3 +27,5 @@ Da vertraut [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] ihm einen peinlichen Auftrag
 ## Source
 
 2437 · חִירָה
+
+Nature : personne

@@ -13,13 +13,13 @@
 
 ## ʾÈfřayim（艾夫喇易姆）支派的一位父亲
 
-进入 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）以前，**YHWH** 对 [[Mosheh|Moshèh]]（摩榭°）说出要由哪些人来分地。名单一个支派一个支派地往下写。到了 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆），写的是“*一个首领：Shiftān（席夫塔¯恩）的儿子* [[Qemuʾel-fils-de-Shiftan|Qəmūʾél]]（客穆¯埃勒）”（*民数记* 34:24）。
+进入 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）以前，**YHWH** 对 [[Mosheh|Moshèh]]（摩榭°）说出要由哪些人来分地。名单一个支派一个支派地往下写。到了 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆），写的是“*一个首领：Shiftān（席夫塔¯恩）的儿子* [[Qemuʾel-fils-de-Shiftan|QəmūʾÉl]]（客穆¯埃勒）”（*民数记* 34:24）。
 
 Shiftān（席夫塔¯恩）的名字只出现这一次。他多大年纪，家里有谁，做过什么，我们都不知道。文本也没有说那时他是否还在世。
 
 ## 另见
 
-儿子：[[Qemuʾel-fils-de-Shiftan|Qəmūʾél]]（客穆¯埃勒）。
+儿子：[[Qemuʾel-fils-de-Shiftan|QəmūʾÉl]]（客穆¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -29,3 +29,5 @@ Shiftān（席夫塔¯恩）的名字只出现这一次。他多大年纪，家�
 ## Source
 
 8204 · שִׁפְטָן
+
+Nature : personne

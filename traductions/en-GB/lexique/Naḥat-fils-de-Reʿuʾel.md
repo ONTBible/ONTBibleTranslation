@@ -1,4 +1,4 @@
-# Naḥath, son of Řəʿūʾél
+# Naḥath, son of ŘəʿūʾÉl
 
 ## Pronunciation
 
@@ -11,19 +11,19 @@
 
 (*Naḥath* / נַחַת). The same word exists in Hebrew and means “calm”, “rest”. It is found in *Ecclesiastes* 4:6 — better a handful of rest than two handfuls of work.
 
-## First among the sons of Řəʿūʾél
+## First among the sons of ŘəʿūʾÉl
 
-[[ʿEsaw|ʿÉsāw]] has two sons who give him many grandchildren, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] and [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Naḥath is the first one named in the house of [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genesis* 36:13). His grandmother is [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], daughter of [[Yishmaʿeʾl|Yishmāʿéʾl]].
+[[ʿEsaw|ʿÉsāw]] has two sons who give him many grandchildren, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] and [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]. Naḥath is the first one named in the house of [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] (*Genesis* 36:13). His grandmother is [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], daughter of [[Yishmaʿeʾl|YishmāʿÉʾl]].
 
 ## A clan with his name
 
 *Genesis* 36:17 calls him *ʾallūf*, that is, clan chief. His three brothers are chiefs too, “*in the land of [[ʾEdom|ʾĔdōm]]*”. In this family, each son formed his own group.
 
-The list of *1 Chronicles* 1:37 keeps the same order and also begins with him. Men of [[Lewi|Léwī]] will bear his name much later, in [[Yisraʾel|Yisřāʾél]]. They are from another family.
+The list of *1 Chronicles* 1:37 keeps the same order and also begins with him. Men of [[Lewi|Léwī]] will bear his name much later, in [[Yisraʾel|YisřāʾÉl]]. They are from another family.
 
 ## See also
 
-House: [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], the father.
+House: [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], the father.
 
 Brothers: [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] and [[Mizzah|Mizzāh]].
 
@@ -31,7 +31,7 @@ Brothers: [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾel|S
 
 One other person bears it.
 
-- [[Naḥat-surveillant-sous-Ḥizqiyyahu|Naḥath, overseer under Ḥizqiyyāhū]]
+- [[Naḥat-surveillant-sous-Ḥizqiyyahu|Naḥath, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ One other person bears it.
 — · נַחַת
 
 Several people bear this name; the number 5184 belongs to all of them.
+
+Nature : personne

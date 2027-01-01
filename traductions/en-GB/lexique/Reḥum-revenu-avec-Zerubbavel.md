@@ -20,15 +20,15 @@
 
 ## A kohén of the same name
 
-Another list gives the leaders of the **kohănīm**, those who serve at the sanctuary, who also came up with [[Zerubbavel|Zəřubbāvèl]]. In it there is a Řəḥūm, between Shəkhanyāh and Məřémōth (*Nehemiah* 12:3). Is he the same man? It is possible. The text does not say.
+Another list gives the leaders of the **kohănīm**, those who serve at the sanctuary, who also came up with [[Zerubbavel|Zəřubbāvèl]]. In it there is a Řəḥūm, between ShəkhanYāh and Məřémōth (*Nehemiah* 12:3). Is he the same man? It is possible. The text does not say.
 
-The next generation opens another question. When the book goes back over these families one by one, we expect Řəḥūm. We read [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], with [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] as its leader (*Nehemiah* 12:15). In Hebrew, the two names have the same letters, רחם and חרם. ==The first two have changed places.== [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] is also the name we read among the **kohănīm** who sign a pledge in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 10:6 (10:5)). So the family was perhaps called [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], and Řəḥūm would be a copying mistake.
+The next generation opens another question. When the book goes back over these families one by one, we expect Řəḥūm. We read [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], with [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] as its leader (*Nehemiah* 12:15). In Hebrew, the two names have the same letters, רחם and חרם. ==The first two have changed places.== [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] is also the name we read among the **kohănīm** who sign a pledge in the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemiah* 10:6 (10:5)). So the family was perhaps called [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], and Řəḥūm would be a copying mistake.
 
 ## The same name
 
 Three other people bear it.
 
-- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, leader of the people under Nəḥèmyāh]]
+- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, leader of the people under NəḥèmYāh]]
 - [[Reḥum-fils-de-Bani|Řəḥūm, son of Bānī]]
 - [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm, who writes against Yəřūshālayim]]
 
@@ -43,3 +43,5 @@ Three other people bear it.
 — · רְחוּם
 
 Several people bear this name; the number 7348 belongs to all of them.
+
+Nature : personne

@@ -36,3 +36,5 @@
 ## Source
 
 151 · אֲדֹרָם
+
+Nature : personne

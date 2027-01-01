@@ -12,7 +12,7 @@
 
 La (*lutrōsis* / λύτρωσις) est l'acte de racheter : des captifs qu'on libère, un gage qu'on reprend. La rançon, *lutron*, est la somme ; la *lutrōsis* est ce qu'elle obtient.
 
-Les deux premiers emplois sont au début de *Luc*, auprès de deux personnes âgées. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] bénit **ʾĔlohīm**, qui « *a fait une* lutrōsin *pour son peuple* » (*Luc* 1:68). [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] parle de l'enfant à tous ceux qui « *attendaient la* lutrōsin *de* [[Yerushalayim|Yəřūshālayim]] » (*Luc* 2:38). ==C'est un peuple et une ville qu'il s'agit de libérer.==
+Les deux premiers emplois sont au début de *Luc*, auprès de deux personnes âgées. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] bénit **ʾĔlohīm**, qui « *a fait une* lutrōsin *pour son peuple* » (*Luc* 1:68). [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] parle de l'enfant à tous ceux qui « *attendaient la* lutrōsin *de* [[Yerushalayim|Yəřūshālayim]] » (*Luc* 2:38). ==C'est un peuple et une ville qu'il s'agit de libérer.==
 
 Un psaume portait déjà cette attente : auprès de **YHWH** est le **ḥèsèd**, et abondante est la *pədūth*, le rachat (*Psaumes* 130:7). La Septante, la traduction grecque de la Bible hébraïque, y met *lutrōsis*.
 

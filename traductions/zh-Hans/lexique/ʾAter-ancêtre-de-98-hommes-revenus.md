@@ -13,17 +13,17 @@
 
 ## 一个小家族
 
-从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的名单，数到这里，每一家都有几百几千个男人。ʾĀtéř（阿¯泰尔）家只有 98 个（*以斯拉记* 2:16；*尼希米记* 7:21）。文本还加了一个名字：“*ʾĀtéř（阿¯泰尔）的子孙，属 [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]（希兹季伊雅¯°）的*”。说的大概是 ʾĀtéř（阿¯泰尔）家里 [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]（希兹季伊雅¯°）那一支。同时归来的还有另一个 [[ʾAter-le-portier|ʾĀtéř]]（阿¯泰尔）家，就是[[ʾAter-le-portier|守门人]]那一家（*以斯拉记* 2:42）。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的名单，数到这里，每一家都有几百几千个男人。ʾĀtéř（阿¯泰尔）家只有 98 个（*以斯拉记* 2:16；*尼希米记* 7:21）。文本还加了一个名字：“*ʾĀtéř（阿¯泰尔）的子孙，属 [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]]（希兹季伊雅¯°）的*”。说的大概是 ʾĀtéř（阿¯泰尔）家里 [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]]（希兹季伊雅¯°）那一支。同时归来的还有另一个 [[ʾAter-le-portier|ʾĀtéř]]（阿¯泰尔）家，就是[[ʾAter-le-portier|守门人]]那一家（*以斯拉记* 2:42）。
 
 ## 另见
 
-儿子：[[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]（希兹季伊雅¯°）。
+儿子：[[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]]（希兹季伊雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř（阿¯泰尔），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř（阿¯泰尔），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[ʾAter-le-portier|ʾĀtéř（阿¯泰尔），守门人]]
 
 ## 我们从哪里知道
@@ -37,3 +37,5 @@
 — · אָטֵר
 
 叫这个名字的不止一个人；编号 333 是他们共用的。
+
+Nature : personne

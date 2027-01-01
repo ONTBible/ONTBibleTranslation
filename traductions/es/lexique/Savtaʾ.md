@@ -37,3 +37,5 @@ Su casa: [[Koush|Kūsh]], su padre; [[Ḥam|Ḥām]], su abuelo; sus hermanos [[
 5454 · סַבְתָּא
 
 Este nombre se lee en *Génesis* 10:7.
+
+Nature : personne · peuple

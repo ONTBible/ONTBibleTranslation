@@ -28,7 +28,7 @@ La segunda es *lifné*, ==«a la faz de»==. «*Mira, envío a mi* **malʾākh**
 
 ### Los dos en un solo versículo
 
-La llamada de [[Yirmeyahu|Yiřməyāhū]] tiene juntas las dos palabras. «*Antes de que salieras del seno, te puse aparte;* **nāvīʾ** *para los* **gōyim** *te di*» (*ū-və-tèřèm tétséʾ mé-řèḥèm hiqdashtīkhā nāvīʾ la-gōyim nəthattīkhā* / וּבְטֶרֶם תֵּצֵא מֵרֶחֶם הִקְדַּשְׁתִּיךָ נָבִיא לַגּוֹיִם נְתַתִּיךָ), *Jeremías* 1:5.
+La llamada de [[Yirmeyahu|YiřməYāhū]] tiene juntas las dos palabras. «*Antes de que salieras del seno, te puse aparte;* **nāvīʾ** *para los* **gōyim** *te di*» (*ū-və-tèřèm tétséʾ mé-řèḥèm hiqdashtīkhā nāvīʾ la-gōyim nəthattīkhā* / וּבְטֶרֶם תֵּצֵא מֵרֶחֶם הִקְדַּשְׁתִּיךָ נָבִיא לַגּוֹיִם נְתַתִּיךָ), *Jeremías* 1:5.
 
 El comienzo del versículo dice lo mismo: «*antes de que te modelara en el vientre, te conocí*». El griego pone ahí, pues, ==tres *pro*==: dos por los dos *tèřèm*, y uno escondido en *profētēs*, el nombre del **nāvīʾ**. El hebreo no tiene ninguno. Dice dos veces «todavía no», y luego un nombre que no habla de tiempo.
 

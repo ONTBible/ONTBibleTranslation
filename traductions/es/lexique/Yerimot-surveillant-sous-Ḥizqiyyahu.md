@@ -1,4 +1,4 @@
-# Yəřīmōth, supervisor bajo Ḥizqiyyāhū
+# Yəřīmōth, supervisor bajo ḤizqiYYāhū
 
 ## Pronunciación
 
@@ -14,7 +14,7 @@
 
 ## Quinto del equipo
 
-Yəřīmōth trabaja en los almacenes del Templo con otros nueve supervisores. Viene en quinto lugar, después de [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]] y antes de [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] (*2 Crónicas* 31:13). Las salas que guardan acaban de ser preparadas. [[Ḥizqiyyahu|Ḥizqiyyāhū]] lo pidió al ver los montones de ofrendas (*2 Crónicas* 31:11).
+Yəřīmōth trabaja en los almacenes del Templo con otros nueve supervisores. Viene en quinto lugar, después de [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾÉl]] y antes de [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] (*2 Crónicas* 31:13). Las salas que guardan acaban de ser preparadas. [[Ḥizqiyyahu|ḤizqiYYāhū]] lo pidió al ver los montones de ofrendas (*2 Crónicas* 31:11).
 
 ## El mismo nombre
 
@@ -25,7 +25,7 @@ Otras seis personas lo llevan.
 - [[Yerimot-fils-de-Dawid|Yəřīmōth, hijo de Dāwid]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth, hijo de Hémān]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth, hijo de Mūshī]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, hijo de ʿAzřīʾél]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, hijo de ʿAzřīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras seis personas lo llevan.
 — · יְרִימוֹת
 
 Varias personas llevan este nombre; el número 3406 es el de todas ellas.
+
+Nature : personne

@@ -16,7 +16,7 @@
 
 ## Eine Unterstützung
 
-Während der Sache mit den Ehen mit fremden Frauen beziehen [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] und [[Yaḥzeyah|Yaḥzəyāh]] Stellung. Məshullām und [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]] „*halfen ihnen*“ (*Esra* 10:15). Haben sie ihnen geholfen, die Entscheidung abzulehnen oder sie auszuführen? Das hängt vom Anfang des Satzes ab, der nicht klar ist.
+Während der Sache mit den Ehen mit fremden Frauen beziehen [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] und [[Yaḥzeyah|YaḥzəYāh]] Stellung. Məshullām und [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]] „*halfen ihnen*“ (*Esra* 10:15). Haben sie ihnen geholfen, die Entscheidung abzulehnen oder sie auszuführen? Das hängt vom Anfang des Satzes ab, der nicht klar ist.
 
 Ein [[Meshullam-de-la-famille-de-Bani|Məshullām]] steht danach auf der Liste der Männer, die mit fremden Frauen verheiratet sind (*Esra* 10:29). Nichts beweist, dass er es ist.
 
@@ -27,16 +27,16 @@ Ein [[Meshullam-de-la-famille-de-Bani|Məshullām]] steht danach auf der Liste d
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām aus der Familie von ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām aus der Familie von Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām aus der Familie von Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, steht links von ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, zu ʾIddō gesandt]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, Sohn von ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, Sohn von ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, Sohn von Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, Sohn von BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, Sohn von Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, Sohn von Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, Sohn von ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, Sohn von Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, Sohn von Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, Großvater von Shāfān]]
@@ -56,3 +56,5 @@ Ein [[Meshullam-de-la-famille-de-Bani|Məshullām]] steht danach auf der Liste d
 — · מְשֻׁלָּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 4918 gehört ihnen allen.
+
+Nature : personne

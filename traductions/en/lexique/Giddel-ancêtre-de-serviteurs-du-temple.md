@@ -32,3 +32,5 @@ One other person bears it.
 — · גִּדֵּל
 
 Several people bear this name; the number 1435 belongs to all of them.
+
+Nature : personne

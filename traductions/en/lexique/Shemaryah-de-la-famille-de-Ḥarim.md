@@ -1,4 +1,4 @@
-# Shəmařyāh of the family of Ḥāřim
+# ShəmařYāh of the family of Ḥāřim
 
 ## Pronunciation
 
@@ -11,18 +11,18 @@
 
 ## The **Shém**
 
-(*Shəmařyāh* / שְׁמַרְיָה) means “**YHWH** has kept”, he has protected.
+(*ShəmařYāh* / שְׁמַרְיָה) means “**YHWH** has kept”, he has protected.
 
 ## The eighth and last
 
-With Shəmařyāh ends the family of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]], eight men in all, who took wives from other peoples (*Ezra* 10:31-32). Another [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]] is in the same situation, nine verses further on (*Ezra* 10:41). Centuries earlier, [[Shemaryah-fils-de-Reḥavʿam|a son]] of the **mèlèkh** [[Reḥavʿam|Řəḥavʿām]], king of [[Yehudah|Yəhūdāh]], also bore this name (*2 Chronicles* 11:19). Of this one, only the family and the marriage are known.
+With ShəmařYāh ends the family of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]], eight men in all, who took wives from other peoples (*Ezra* 10:31-32). Another [[Shemaryah-de-la-seconde-famille-de-Bani|ShəmařYāh]] is in the same situation, nine verses further on (*Ezra* 10:41). Centuries earlier, [[Shemaryah-fils-de-Reḥavʿam|a son]] of the **mèlèkh** [[Reḥavʿam|Řəḥavʿām]], king of [[Yehudah|Yəhūdāh]], also bore this name (*2 Chronicles* 11:19). Of this one, only the family and the marriage are known.
 
 ## The same name
 
 Two other people bear it.
 
-- [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh of the second family of Bānī]]
-- [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh, son of Řəḥavʿām]]
+- [[Shemaryah-de-la-seconde-famille-de-Bani|ShəmařYāh of the second family of Bānī]]
+- [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh, son of Řəḥavʿām]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ Two other people bear it.
 — · שְׁמַרְיָה
 
 Several people bear this name; the number 8114 belongs to all of them.
+
+Nature : personne

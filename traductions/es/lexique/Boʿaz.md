@@ -32,7 +32,7 @@ Ante diez ancianos, Boʿaz expone el caso: hay que rescatar el campo de [[ʾĔl�
 
 El hombre que no quiere hacer vivir el **shém** de un muerto ==no tiene **shém** en el relato==. El corpus no lo subraya; lo hace.
 
-Boʿaz toma a [[Rut|Řūth]] por **ʾishshāh**, «*para que el **shém** del muerto no sea cortado de entre sus hermanos*». Todo el pueblo y los ancianos lo bendicen: que la **ʾishshāh** sea como [[Řāḥél]] y [[Léʾāh]], que edificaron la casa de [[Yisřāʾél]] (*Rut* 4:11).
+Boʿaz toma a [[Rut|Řūth]] por **ʾishshāh**, «*para que el **shém** del muerto no sea cortado de entre sus hermanos*». Todo el pueblo y los ancianos lo bendicen: que la **ʾishshāh** sea como [[Řāḥél]] y [[Léʾāh]], que edificaron la casa de [[YisřāʾÉl]] (*Rut* 4:11).
 
 ### Después de él
 
@@ -52,7 +52,7 @@ El nombre se escribe de dos maneras: (*Boes* / Βόες) en *Mateo* 1:5, (*Boos*
 
 ## Ver también
 
-Su casa: [[Rut|Řūth]], su **ʾishshāh**, [[ʿŌvéd]], su hijo, [[Yishai|Yishay]] y [[Dāwid]] después de él. Su madre según *Mattithyāhū*: [[Řāḥāv]].
+Su casa: [[Rut|Řūth]], su **ʾishshāh**, [[ʿŌvéd]], su hijo, [[Yishai|Yishay]] y [[Dāwid]] después de él. Su madre según *MattithYāhū*: [[Řāḥāv]].
 
 La que lo puso en movimiento: [[Naʿomi|Noʿŏmī]].
 
@@ -68,3 +68,5 @@ La que lo puso en movimiento: [[Naʿomi|Noʿŏmī]].
 1162 · בֹּעַז
 G1003 · Βόες
 G1003 · Βόος
+
+Nature : personne

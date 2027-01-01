@@ -10,7 +10,7 @@ Una mujer grita desde la ciudad: «*¡Escuchen, escuchen! Díganle a [[Yoʾav|Y�
 
 Primero comprueba con quién habla: «*¿Eres tú [[Yoʾav|Yōʾāv]]?*» Luego le recuerda un viejo dicho. Antes se venía a [[ʾAvel-Bet-Maʿakhah|ʾĀvél]] a pedir consejo, y el asunto quedaba arreglado.
 
-Y hace la pregunta de frente: «*Tú buscas hacer morir a una ciudad, a una madre en [[Yisraʾel|Yisřāʾél]]. ¿Por qué quieres tragarte lo que pertenece a **YHWH**?*» (*2 Samuel* 20:19).
+Y hace la pregunta de frente: «*Tú buscas hacer morir a una ciudad, a una madre en [[Yisraʾel|YisřāʾÉl]]. ¿Por qué quieres tragarte lo que pertenece a **YHWH**?*» (*2 Samuel* 20:19).
 
 ## Una cabeza a cambio de la ciudad
 
@@ -25,3 +25,5 @@ Va a ver a todo el pueblo con su *ḥokhmāh*, su saber hacer, el que lleva una 
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

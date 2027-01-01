@@ -16,7 +16,7 @@
 
 ## Ein Mann aus Léwī an der Mauer
 
-Řəḥūm ist aus dem Stamm [[Lewi|Léwī]]. Seine Brüder und er dienen gewöhnlich im Tempel. Hier bessern sie ein Stück der Mauer aus, nach dem Abschnitt, der an den Gräbern von [[Dawid|Dāwid]] entlangführt (*Nehemia* 3:17). Ihr Nachbar ist [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]], ein Vorsteher aus [[Qeʿilah|Qəʿīlāh]]. Ein [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] unterschreibt später die Verpflichtung, der Tōřāh zu folgen, aber unter den Oberhäuptern des Volkes und nicht unter den [[Lewi|Ləwiyyim]] (*Nehemia* 10:26 (10:25)). Es ist also wohl ein anderer.
+Řəḥūm ist aus dem Stamm [[Lewi|Léwī]]. Seine Brüder und er dienen gewöhnlich im Tempel. Hier bessern sie ein Stück der Mauer aus, nach dem Abschnitt, der an den Gräbern von [[Dawid|Dāwid]] entlangführt (*Nehemia* 3:17). Ihr Nachbar ist [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]], ein Vorsteher aus [[Qeʿilah|Qəʿīlāh]]. Ein [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] unterschreibt später die Verpflichtung, der Tōřāh zu folgen, aber unter den Oberhäuptern des Volkes und nicht unter den [[Lewi|Ləwiyyim]] (*Nehemia* 10:26 (10:25)). Es ist also wohl ein anderer.
 
 ## Siehe auch
 
@@ -26,7 +26,7 @@ Das Haus: [[Bani-pere-de-Reḥum|Bānī]], der Vater.
 
 Drei weitere Personen tragen ihn.
 
-- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm, der gegen Yəřūshālayim schreibt]]
 - [[Reḥum-revenu-avec-Zerubbavel|Řəḥūm, mit Zəřubbāvèl zurückgekehrt]]
 
@@ -41,3 +41,5 @@ Drei weitere Personen tragen ihn.
 — · רְחוּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 7348 gehört ihnen allen.
+
+Nature : personne

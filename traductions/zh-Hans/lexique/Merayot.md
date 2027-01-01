@@ -14,11 +14,11 @@
 
 ## 在 kohănīm（科哈˘尼¯姆）的世系里
 
-Məřāyōth（默喇¯约¯思）是 [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]]（泽喇合雅¯°）的儿子，[[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]]（阿˘玛尔雅¯°）的父亲（*历代志上* 5:32-33 (6:6-7)）。他是第一个 **kohén**（科亥恩） [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的后代。他的曾孙里有 [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻），[[Dawid|Dāwid]]（达¯威德）的 **kohén**（科亥恩）。
+Məřāyōth（默喇¯约¯思）是 [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]]（泽喇合雅¯°）的儿子，[[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]]（阿˘玛尔雅¯°）的父亲（*历代志上* 5:32-33 (6:6-7)）。他是第一个 **kohén**（科亥恩） [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的后代。他的曾孙里有 [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻），[[Dawid|Dāwid]]（达¯威德）的 **kohén**（科亥恩）。
 
 ## 跳过了六个名字
 
-*以斯拉记* 也记下这个世系，从 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）往上数。那里写的是：“[[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]]（亚˘扎尔雅¯°）*的儿子，Məřāyōth（默喇¯约¯思）的儿子*”（*以斯拉记* 7:3）。在 *历代志* 里，这两个人之间还有六个人。
+*以斯拉记* 也记下这个世系，从 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）往上数。那里写的是：“[[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]]（亚˘扎尔雅¯°）*的儿子，Məřāyōth（默喇¯约¯思）的儿子*”（*以斯拉记* 7:3）。在 *历代志* 里，这两个人之间还有六个人。
 
 在希伯来文里，“儿子”也可以是“后代”的意思。*以斯拉记* 的名单短一些，不一定就是错的。也可能是抄写的人漏了一行，因为有好几个名字是重复的。
 
@@ -30,9 +30,9 @@ Məřāyōth（默喇¯约¯思）是 [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]
 
 ## 另见
 
-家人：父亲 [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]]（泽喇合雅¯°）。
+家人：父亲 [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]]（泽喇合雅¯°）。
 
-儿子：[[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]]（阿˘玛尔雅¯°）。
+儿子：[[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]]（阿˘玛尔雅¯°）。
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@ Məřāyōth（默喇¯约¯思）是 [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]
 — · מְרָיוֹת
 
 编号 4812 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne

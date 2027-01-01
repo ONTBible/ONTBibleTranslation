@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Pīnəḥās* / פִּינְחָס) — ==the text does not explain it==. Most often, people recognize in it ==a name that came from [[Mitsřayim]]==: *pꜣ-nḥsy*, “the Nubian”, the man from the land of the south. His mother is ==one of the daughters of [[Putiʾel|Pūtīʾél]]== (*Exodus* 6:25), and the list that names him comes before the departure from [[Mitsrayim|Mitsřayim]]. The explanation from Egyptian is that of the dictionaries; the text itself says nothing about it.
+(*Pīnəḥās* / פִּינְחָס) — ==the text does not explain it==. Most often, people recognize in it ==a name that came from [[Mitsřayim]]==: *pꜣ-nḥsy*, “the Nubian”, the man from the land of the south. His mother is ==one of the daughters of [[Putiʾel|PūtīʾÉl]]== (*Exodus* 6:25), and the list that names him comes before the departure from [[Mitsrayim|Mitsřayim]]. The explanation from Egyptian is that of the dictionaries; the text itself says nothing about it.
 
 ## Three men bear this name
 
@@ -17,11 +17,11 @@ The two best known are **kohănīm**, and they put the same charge to two opposi
 
 ## The son of ʾÈlʿāzāř
 
-He is the son of [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] and the grandson of [[ʾAhăřon]]. At Shittim, across from [[Yeriḥo|Yəřīḥō]], the people have joined themselves to the [[Baʿal]] of [[Peʿor|Pəʿōř]]. A plague strikes the camp. The ʿédāh weeps at the entrance to the tent. And before its eyes, an **ʾīsh** of [[Yisraʾel|Yisřāʾél]] brings a woman of [[Midyan|Midyān]] to his people (*Numbers* 25:6).
+He is the son of [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] and the grandson of [[ʾAhăřon]]. At Shittim, across from [[Yeriḥo|Yəřīḥō]], the people have joined themselves to the [[Baʿal]] of [[Peʿor|Pəʿōř]]. A plague strikes the camp. The ʿédāh weeps at the entrance to the tent. And before its eyes, an **ʾīsh** of [[Yisraʾel|YisřāʾÉl]] brings a woman of [[Midyan|Midyān]] to his people (*Numbers* 25:6).
 
 ==Pīnəḥās sees.== He rises from the middle of the ʿédāh, takes a spear, goes in behind the man to the inner room, and runs them both through. The plague stops (*Numbers* 25:7-8).
 
-**YHWH** says what this act has done: “*he has turned my burning away from the sons of [[Yisraʾel|Yisřāʾél]]*”. And he gives him “*my* **bəřīth** *of* **shālōm**” (25:12) — then a **bəřīth** of the charge of **kohén** for the **ʿōlām**, to him and to his seed (25:13). The word is heavy. The root of **shālōm** says ==to be whole==, and one of its forms, *shillém*, says to give back what was missing. And the next verse explains the gift by an act of repair: he “*covered*”, *wa-yəkhappéř*, the sons of [[Yisraʾel|Yisřāʾél]] (25:13). The text does not give this **shālōm** to a peaceful man: it gives it to the one who has just struck.
+**YHWH** says what this act has done: “*he has turned my burning away from the sons of [[Yisraʾel|YisřāʾÉl]]*”. And he gives him “*my* **bəřīth** *of* **shālōm**” (25:12) — then a **bəřīth** of the charge of **kohén** for the **ʿōlām**, to him and to his seed (25:13). The word is heavy. The root of **shālōm** says ==to be whole==, and one of its forms, *shillém*, says to give back what was missing. And the next verse explains the gift by an act of repair: he “*covered*”, *wa-yəkhappéř*, the sons of [[Yisraʾel|YisřāʾÉl]] (25:13). The text does not give this **shālōm** to a peaceful man: it gives it to the one who has just struck.
 
 ## What the Psalm keeps of it
 
@@ -45,7 +45,7 @@ A third Pīnəḥās appears at the return from exile, in a list (*Ezra* 8:33).
 
 The other [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] serves at [[Shiloh]], with his brother [[Ḥofni|Ḥofnī]]. The text judges them in one line: “*the sons of [[ʿEli-kohen-à-Shiloh|ʿÉlī]] were worthless men, they did not know* **YHWH**” (*1 Samuel* 2:12).
 
-They carry the ark into battle against the [[Pelishtim|Pəlishtīm]]. The ark is taken, and they both die (*1 Samuel* 4:11). Pīnəḥās's wife gives birth at the news and names the child [[ʾI-Khavod|ʾĪ-Khāvōd]] — “*where is the* **kāvōd***?*”, or “*no more* **kāvōd**”: the little word *ʾi* can say either one. For, she says, ==the **kāvōd** has gone into exile from [[Yisraʾel|Yisřāʾél]]== (4:21).
+They carry the ark into battle against the [[Pelishtim|Pəlishtīm]]. The ark is taken, and they both die (*1 Samuel* 4:11). Pīnəḥās's wife gives birth at the news and names the child [[ʾI-Khavod|ʾĪ-Khāvōd]] — “*where is the* **kāvōd***?*”, or “*no more* **kāvōd**”: the little word *ʾi* can say either one. For, she says, ==the **kāvōd** has gone into exile from [[Yisraʾel|YisřāʾÉl]]== (4:21).
 
 Two men, a single name, a single charge. ==One stops the plague; the other loses the ark.==
 
@@ -80,3 +80,5 @@ Pīnəḥās
 — · פִּינְחָס
 
 Several people bear this name; the number 6372 belongs to all of them.
+
+Nature : personne

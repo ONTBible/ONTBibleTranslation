@@ -11,7 +11,7 @@
 
 [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] ist zu laut geworden. Der **kohén** von [[Bet-ʾEl|Béth-ʾÉl]] befiehlt ihm, nach Hause zu gehen. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] antwortet:
 
-> „*Ich bin kein* **nāvīʾ**, *ich bin kein Sohn eines* **nāvīʾ**. *Ich bin Rinderhirt und pflege Maulbeerfeigen. Und* **YHWH** *hat mich* **lāqaḥ** *hinter der Herde weg, und* **YHWH** *hat zu mir gesagt: Geh, sprich als* **nāvīʾ** *zu meinem Volk [[Yisraʾel|Yisřāʾél]].*“ (Amos 7:14-15)
+> „*Ich bin kein* **nāvīʾ**, *ich bin kein Sohn eines* **nāvīʾ**. *Ich bin Rinderhirt und pflege Maulbeerfeigen. Und* **YHWH** *hat mich* **lāqaḥ** *hinter der Herde weg, und* **YHWH** *hat zu mir gesagt: Geh, sprich als* **nāvīʾ** *zu meinem Volk [[Yisraʾel|YisřāʾÉl]].*“ (Amos 7:14-15)
 
 **Lāqaḥ** (לָקַח) heißt ==nehmen==: die Hand ausstrecken, zugreifen, mitnehmen.
 
@@ -35,7 +35,7 @@ Die drei sind nicht austauschbar. Auf einen Ruf kannst du antworten. Erwählen h
 
 ## Und wenn einer nicht will?
 
-Wer genommen wird, darf trotzdem den Mund aufmachen. [[Mosheh|Moshèh]] verhandelt lange und sagt am Ende: „*Schick doch, wen du willst*“ (Exodus 4:13). [[Yirmeyahu|Yiřməyāhū]] wendet ein, er sei zu jung (Jeremia 1:6). [[Yeshaʿyahu|Yəshaʿyāhū]] dagegen meldet sich: „*Hier bin ich, sende mich*“ (Jesaja 6:8). Und [[Yonah|Yōnāh]] nimmt ein Schiff in die Gegenrichtung (Jona 1:3).
+Wer genommen wird, darf trotzdem den Mund aufmachen. [[Mosheh|Moshèh]] verhandelt lange und sagt am Ende: „*Schick doch, wen du willst*“ (Exodus 4:13). [[Yirmeyahu|YiřməYāhū]] wendet ein, er sei zu jung (Jeremia 1:6). [[Yeshaʿyahu|YəshaʿYāhū]] dagegen meldet sich: „*Hier bin ich, sende mich*“ (Jesaja 6:8). Und [[Yonah|Yōnāh]] nimmt ein Schiff in die Gegenrichtung (Jona 1:3).
 
 Aber keiner von ihnen hat sich selbst ernannt. In jeder dieser Szenen ==wird der **nāvīʾ** ergriffen, bevor er irgendetwas getan hat==. Keine Schule und keine Familie hat ihn dazu gemacht. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] sagt das von sich mit klaren Worten.
 
@@ -48,7 +48,7 @@ Was er sagt, kann dagegen falsch sein. Eines Abends ermuntert [[Natan-le-naviʾ|
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Verb steht dort 966-mal. Die hier genannten Szenen wurden dort nachgelesen, jede an ihrem Vers.
-- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort לָקַח: „nehmen“, in die Hand, mit sich, zur Ehefrau, mit Gewalt; und die Bedeutung „wegnehmen, entrücken“, für Ḥănōkh und ʾÉliyyāhū.
+- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort לָקַח: „nehmen“, in die Hand, mit sich, zur Ehefrau, mit Gewalt; und die Bedeutung „wegnehmen, entrücken“, für Ḥănōkh und ʾÉliYYāhū.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, unter dem Stichwort לקח: dasselbe Verb im Phönizischen, im Ugaritischen (*lqḥ*) und im Akkadischen (*leqû*).
 
 ## Formes

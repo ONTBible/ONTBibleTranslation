@@ -24,3 +24,5 @@ Warum nennt man ein Kind „gekauft“? Die Bibel sagt es nicht, und sie nennt d
 ## Source
 
 2081 · זְבִינָא
+
+Nature : personne

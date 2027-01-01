@@ -29,3 +29,5 @@ Sismay（西斯玛伊）是 [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]（艾�
 ## Source
 
 5581 · סִסְמַי
+
+Nature : personne

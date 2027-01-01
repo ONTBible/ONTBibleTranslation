@@ -1,4 +1,4 @@
-# Pəthaḥyāh, son of Məshézavʾél
+# PəthaḥYāh, son of MəshézavʾÉl
 
 ## Pronunciation
 
@@ -11,25 +11,25 @@
 
 ## The **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) means “Yāh has opened”. *Yāh* is a short form of **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) means “Yāh has opened”. *Yāh* is a short form of **YHWH**.
 
 ## The voice of the people before the king
 
-After the return from [[Bavel|Bāvèl]], there is no longer a king in [[Yerushalayim|Yəřūshālayim]]. The land obeys the **mèlèkh** of [[Paras|Pāřas]], who lives very far away. Pəthaḥyāh is the link. He is “*at the hand of the **mèlèkh**, for every matter of the people*” (*Nehemiah* 11:24). “At the hand”, in Hebrew, means at his side, in his service. The text does not say if he lived at the court or in [[Yerushalayim|Yəřūshālayim]].
+After the return from [[Bavel|Bāvèl]], there is no longer a king in [[Yerushalayim|Yəřūshālayim]]. The land obeys the **mèlèkh** of [[Paras|Pāřas]], who lives very far away. PəthaḥYāh is the link. He is “*at the hand of the **mèlèkh**, for every matter of the people*” (*Nehemiah* 11:24). “At the hand”, in Hebrew, means at his side, in his service. The text does not say if he lived at the court or in [[Yerushalayim|Yəřūshālayim]].
 
 He is of the tribe of [[Yehudah|Yəhūdāh]], through [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 
 ## See also
 
-House: [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél]], the father.
+House: [[Meshezavʾel-pere-de-Petaḥyah|MəshézavʾÉl]], the father.
 
 ## The same name
 
 Three other people bear it.
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh, Léwī married to a foreign woman]]
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh, Léwī who calls people to bless]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh, kohén of the nineteenth division]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh, Léwī married to a foreign woman]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh, Léwī who calls people to bless]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh, kohén of the nineteenth division]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Three other people bear it.
 — · פְּתַחְיָה
 
 Several people bear this name; the number 6611 belongs to all of them.
+
+Nature : personne

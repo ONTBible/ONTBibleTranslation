@@ -22,7 +22,7 @@ Un homme y a été tué, [[Antipas|Antipas]]. Les autres ont tenu bon.
 
 ## Le caillou blanc
 
-Un reproche suit. Certains s'attachent à l'enseignement de [[Bilʿam|Bilʿām]], qui avait montré à [[Balaq|Bālāq]] comment faire tomber les fils de [[Yisraʾel|Yisřāʾél]] (2:14). Il s'agit de manger de la viande offerte aux idoles, et de débauche.
+Un reproche suit. Certains s'attachent à l'enseignement de [[Bilʿam|Bilʿām]], qui avait montré à [[Balaq|Bālāq]] comment faire tomber les fils de [[Yisraʾel|YisřāʾÉl]] (2:14). Il s'agit de manger de la viande offerte aux idoles, et de débauche.
 
 À celui qui sort vainqueur, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promet un caillou blanc. Un **shém** nouveau y est écrit, un nom « *que personne ne connaît, sauf celui qui le reçoit* » (2:17).
 
@@ -41,3 +41,5 @@ Celui qui y est tué : [[Antipas|Antipas]]. Les deux noms d'autrefois : [[Bilʿa
 G4010 · Πέργαμος
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

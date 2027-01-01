@@ -33,3 +33,5 @@ Des siècles plus tard, un roi ouvre les tombes de [[Bet-ʾEl|Béth-ʾÉl]] pour
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 Deux parties : *ʾÉlī* (אֵלִי), ==mon **ʾÉl**==, et *shèvaʿ* (שֶׁבַע) — ==sept==, et c'est aussi la racine de ==jurer==. On comprend le plus souvent « mon **ʾÉl** est un serment » : celui sur qui l'on jure. Le texte n'explique pas le nom.
 
-Le grec l'écrit *Elisabet* (Ἐλισάβετ), et ==c'est le même **shém**== que celui de la femme d'[[ʾAhăřon]] : [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]. La Septante écrivait presque de même celui de la première, *Elisabeth* (*Exode* 6:23). *Luc* 1:5 présente la mère de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] avec soin : femme de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], un **kohén** de la classe d'[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]], ==et elle-même « des filles d'[[ʾAharon|ʾAhăřon]] »==. Elle porte donc le nom de la femme d'[[ʾAharon|ʾAhăřon]], et elle descend de lui.
+Le grec l'écrit *Elisabet* (Ἐλισάβετ), et ==c'est le même **shém**== que celui de la femme d'[[ʾAhăřon]] : [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]. La Septante écrivait presque de même celui de la première, *Elisabeth* (*Exode* 6:23). *Luc* 1:5 présente la mère de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] avec soin : femme de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], un **kohén** de la classe d'[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh]], ==et elle-même « des filles d'[[ʾAharon|ʾAhăřon]] »==. Elle porte donc le nom de la femme d'[[ʾAharon|ʾAhăřon]], et elle descend de lui.
 
 ## Avancés dans leurs jours
 
@@ -23,7 +23,7 @@ Elle conçoit, et elle se cache cinq mois (1:24). Puis [[Miryam-mère-de-Yeshua�
 
 ## Le nom de l'enfant
 
-À la naissance, au huitième jour, les proches veulent appeler l'enfant comme son père. ==Elle refuse== : « *non, il s'appellera* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] » (1:60). On lui objecte que personne dans sa parenté ne porte ce nom. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], muet, l'écrit sur une tablette, et sa bouche s'ouvre (1:61-64).
+À la naissance, au huitième jour, les proches veulent appeler l'enfant comme son père. ==Elle refuse== : « *non, il s'appellera* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] » (1:60). On lui objecte que personne dans sa parenté ne porte ce nom. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], muet, l'écrit sur une tablette, et sa bouche s'ouvre (1:61-64).
 
 ## En grec
 
@@ -35,7 +35,7 @@ Notre « Élisabeth » vient de là. Dans cette forme, on n'entend plus *shèv
 
 ## Voir aussi
 
-Sa maison : [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] son **ʾīsh**, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] son fils ; sa parente [[Miryam-mère-de-Yeshuaʿ|Miřyām]] ; [[Sāřāh]], dont elle reprend l'âge.
+Sa maison : [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] son **ʾīsh**, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] son fils ; sa parente [[Miryam-mère-de-Yeshuaʿ|Miřyām]] ; [[Sāřāh]], dont elle reprend l'âge.
 
 Le même **shém**, porté par celle dont elle descend : [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]], la femme d'[[ʾAhăřon]].
 
@@ -59,3 +59,5 @@ Une autre personne le porte.
 G1665 · Ἐλισάβετ
 
 Elle ne nous vient que par le grec des Bəsōřōth, Ἐλισάβετ. Dans le texte hébreu, ce nom porte le numéro 472, et il n'y paraît qu'une fois, pour la femme d'ʾAhăřon.
+
+Nature : personne

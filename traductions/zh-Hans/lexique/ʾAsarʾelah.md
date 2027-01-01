@@ -21,7 +21,7 @@
 
 家人：父亲 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）。
 
-兄弟：[[Zakkur-fils-d-ʾAsaf|Zakkūř]]（扎克库¯尔）、[[Yosef-fils-d-ʾAsaf|Yōséf]]（约¯塞夫）和 [[Netanyah-fils-d-ʾAsaf|Nəthanyāh]]（讷撒恩雅¯°）。
+兄弟：[[Zakkur-fils-d-ʾAsaf|Zakkūř]]（扎克库¯尔）、[[Yosef-fils-d-ʾAsaf|Yōséf]]（约¯塞夫）和 [[Netanyah-fils-d-ʾAsaf|NəthanYāh]]（讷撒恩雅¯°）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@
 ## Source
 
 841 · אֲשַׂרְאֵלָה
+
+Nature : personne

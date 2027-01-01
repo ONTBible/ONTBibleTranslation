@@ -25,7 +25,7 @@ Drei Formen begegnen schon in der *Genesis*:
 
 Woher kommt sie? Vier Kapitel früher hatte [[Pařʿoh]] [[ʾAvřām]] mit Tieren, Knechten und **shəfāḥōth** überhäuft (*Genesis* 12:16). Vielleicht war sie darunter. Der Text sagt es nicht, er lässt den Leser sich daran erinnern.
 
-Hör auch auf das Verb. [[Sarai|Sāřay]] beugt sie, **ʿānāh** (*Genesis* 16:6). Ein Kapitel weiter oben kündigte dasselbe Verb an, was die Nachkommen von [[ʾAvřām]] in einem fremden Land erleiden würden (*Genesis* 15:13). Und es kehrt wieder, wenn [[Mitsřayim]] [[Yisraʾel|Yisřāʾél]] beugt (*Exodus* 1:11-12). ==Die erste Gebeugte ist eine [[Mitsrayim|Mitsřīth]], im Zelt von [[ʾAvřām]].==
+Hör auch auf das Verb. [[Sarai|Sāřay]] beugt sie, **ʿānāh** (*Genesis* 16:6). Ein Kapitel weiter oben kündigte dasselbe Verb an, was die Nachkommen von [[ʾAvřām]] in einem fremden Land erleiden würden (*Genesis* 15:13). Und es kehrt wieder, wenn [[Mitsřayim]] [[Yisraʾel|YisřāʾÉl]] beugt (*Exodus* 1:11-12). ==Die erste Gebeugte ist eine [[Mitsrayim|Mitsřīth]], im Zelt von [[ʾAvřām]].==
 
 ## Wenn das Land die Leute meint
 
@@ -70,3 +70,5 @@ Mitsri · Mitsrit · Mitsrim
 
 4713 · מִצְרִי
 G124 · Αἰγύπτιος
+
+Nature : peuple

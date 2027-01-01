@@ -21,15 +21,15 @@ Se ha propuesto reconocerla en Umm Tuba, entre [[Beit-Leḥem|Béth Lèḥèm]] 
 
 Para ser un lugar tan pequeño, da muchos soldados a [[Dawid|Dāwid]], que creció muy cerca. [[Mahray|Mahřay]] y [[Ḥelev|Ḥélèv]] son de su tropa escogida (*2 Samuel* 23:28-29). [[Mahray|Mahřay]] y [[Ḥelday|Ḥèlday]] mandan cada uno una tropa de veinticuatro mil hombres, un mes al año (*1 Crónicas* 27:13-15).
 
-Siglos más tarde, cuando [[Yerushalayim|Yəřūshālayim]] ha caído, un hombre de Nətofāh está todavía entre los jefes de los soldados. [[Serayah-fils-de-Tanḥumet|Səřāyāh]] va a ver a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], el gobernador nombrado por [[Bavel|Bāvèl]] (*2 Reyes* 25:23).
+Siglos más tarde, cuando [[Yerushalayim|Yəřūshālayim]] ha caído, un hombre de Nətofāh está todavía entre los jefes de los soldados. [[Serayah-fils-de-Tanḥumet|SəřāYāh]] va a ver a [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], el gobernador nombrado por [[Bavel|Bāvèl]] (*2 Reyes* 25:23).
 
 ## Y cantores
 
-Después del regreso, [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]], de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]], vive «*en las aldeas de Nətofāthī*» (*1 Crónicas* 9:16). Cuando se celebra la muralla reconstruida de [[Yerushalayim|Yəřūshālayim]], es de allí, entre otros lugares, de donde hacen venir a los cantores (*Nehemías* 12:28).
+Después del regreso, [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]], de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]], vive «*en las aldeas de Nətofāthī*» (*1 Crónicas* 9:16). Cuando se celebra la muralla reconstruida de [[Yerushalayim|Yəřūshālayim]], es de allí, entre otros lugares, de donde hacen venir a los cantores (*Nehemías* 12:28).
 
 ## Ver también
 
-La aldea vecina: [[Beit-Leḥem|Béth Lèḥèm]]. Sus hombres: [[Mahray|Mahřay]], [[Ḥelev|Ḥélèv]], [[Ḥelday|Ḥèlday]], [[Serayah-fils-de-Tanḥumet|Səřāyāh]]. El que vive en sus aldeas: [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]].
+La aldea vecina: [[Beit-Leḥem|Béth Lèḥèm]]. Sus hombres: [[Mahray|Mahřay]], [[Ḥelev|Ḥélèv]], [[Ḥelday|Ḥèlday]], [[Serayah-fils-de-Tanḥumet|SəřāYāh]]. El que vive en sus aldeas: [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]].
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ La aldea vecina: [[Beit-Leḥem|Béth Lèḥèm]]. Sus hombres: [[Mahray|Mahřay
 5199 · נְטֹפָה
 
 El nombre del habitante, *Nətofāthī*, tiene su propio número: 5200.
+
+Nature : lieu

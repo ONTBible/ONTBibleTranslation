@@ -40,3 +40,5 @@ One other person bears it.
 — · שֶׁמֶר
 
 Several people bear this name; the number 8106 belongs to all of them.
+
+Nature : personne

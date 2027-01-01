@@ -36,3 +36,5 @@
 ## Source
 
 6301 · פְּדָה־צוּר
+
+Nature : personne

@@ -31,3 +31,5 @@ Am dritten Tag gibt [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] ein Festmahl für sei
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

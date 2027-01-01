@@ -31,7 +31,7 @@ And both have work to do. The lamps of the sky separate the day from the night, 
 
 For the neighbours, the sun and the moon were gods. In Babylonia, Shamash, the sun, had his temples at Sippar and at Larsa. Sîn, the moon, had his above all at [[ʾUr Kasdim|ʾŪř]] and at [[Ḥaran|Ḥāřān]], the two cities that the family of [[ʾAvram|ʾAvřām]] comes from.
 
-[[Yisraʾel|Yisřāʾél]] knew the pull of it. The law warns: “*lest you lift your eyes towards the* **shāmayim**, *and see the sun, the moon and the stars, […] and bow down before them*” (Deuteronomy 4:19). And under the last kings of [[Yehudah|Yəhūdāh]], people did burn incense to them (2 Kings 23:5).
+[[Yisraʾel|YisřāʾÉl]] knew the pull of it. The law warns: “*lest you lift your eyes towards the* **shāmayim**, *and see the sun, the moon and the stars, […] and bow down before them*” (Deuteronomy 4:19). And under the last kings of [[Yehudah|Yəhūdāh]], people did burn incense to them (2 Kings 23:5).
 
 So many readers think that the silence of Genesis 1 is deliberate: no names that are also the names of gods, only a task. The text itself does not explain. And this reading should not be pushed too far, because “lamp” is not an insult. In [[Mitsrayim|Mitsřayim]], the sun god was called “the living lamp”, and a song of [[Dawid|Dāwid]] says to **YHWH**: “*you are my lamp*” (2 Samuel 22:29).
 

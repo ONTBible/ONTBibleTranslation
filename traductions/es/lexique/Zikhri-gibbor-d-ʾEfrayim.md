@@ -13,13 +13,13 @@
 
 ## Tres muertos alrededor del trono
 
-Zikhřī es un **gibbōř**, un combatiente poderoso, de la tribu de [[ʾEfrayim|ʾÈfřayim]]. Lucha en el ejército del septentrión contra [[Yehudah|Yəhūdāh]]. ==Mata a tres hombres de la corte de [[ʾAḥaz|ʾĀḥāz]]==: [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū]], hijo del **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], jefe del palacio, y [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], el segundo del reino (*2 Crónicas* 28:7). El texto no dice dónde, ni si fue el mismo día. Zikhřī no vuelve a aparecer después en el relato.
+Zikhřī es un **gibbōř**, un combatiente poderoso, de la tribu de [[ʾEfrayim|ʾÈfřayim]]. Lucha en el ejército del septentrión contra [[Yehudah|Yəhūdāh]]. ==Mata a tres hombres de la corte de [[ʾAḥaz|ʾĀḥāz]]==: [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū]], hijo del **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], jefe del palacio, y [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], el segundo del reino (*2 Crónicas* 28:7). El texto no dice dónde, ni si fue el mismo día. Zikhřī no vuelve a aparecer después en el relato.
 
 ## El mismo nombre
 
 Otras once personas lo llevan.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la familia de ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la familia de ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī de la tribu de Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, hijo de ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, hijo de Shimʿī]]
@@ -28,8 +28,8 @@ Otras once personas lo llevan.
 - [[Zikhri-fils-de-Yoram|Zikhřī, hijo de Yořām]]
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, hijo de Yəřoḥām]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, padre de ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, padre de Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, padre de ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, padre de YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, padre de ʿĂmasYāh]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras once personas lo llevan.
 — · זִכְרִי
 
 Varias personas llevan este nombre; el número 2147 es el de todas ellas.
+
+Nature : personne

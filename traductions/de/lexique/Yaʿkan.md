@@ -21,7 +21,7 @@ Ihr Vater, [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], bekommt im nächsten 
 
 Das Haus: [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], der Vater.
 
-Die Brüder: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Ziaʿ|Zīaʿ]] und [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
+Die Brüder: [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Ziaʿ|Zīaʿ]] und [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Die Brüder: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-
 ## Source
 
 3275 · יַעְכָּן
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʾĂmatsyāh, Sohn von Ḥilqiyyāh
+# ʾĂmatsYāh, Sohn von ḤilqiYYāh
 
 ## Aussprache
 
@@ -10,26 +10,26 @@
 
 ## Der **Shém**
 
-(*ʾĂmatsyāh* / אֲמַצְיָה). Der Name bedeutet „Yāh war mächtig“. Yāh ist eine Kurzform von **YHWH**.
+(*ʾĂmatsYāh* / אֲמַצְיָה). Der Name bedeutet „Yāh war mächtig“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Dasselbe Verb, zweimal in der Familie
 
-Dieser ʾĂmatsyāh ist ein Vorfahr des Sängers [[ʾEtan-fils-de-Qishi|ʾÉthān]], im Stamm [[Lewi|Léwī]] (*1. Chronik* 6:30 (6:45)). Sein Vater ist [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]], und sein Großvater heißt [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] (*1. Chronik* 6:31 (6:46)).
+Dieser ʾĂmatsYāh ist ein Vorfahr des Sängers [[ʾEtan-fils-de-Qishi|ʾÉthān]], im Stamm [[Lewi|Léwī]] (*1. Chronik* 6:30 (6:45)). Sein Vater ist [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh]], und sein Großvater heißt [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] (*1. Chronik* 6:31 (6:46)).
 
-ʾAmtsī und ʾĂmatsyāh kommen von demselben Verb, *ʾāmats*, „stark sein“. Der Enkel trägt also fast den Namen seines Großvaters, mit Yāh dazu.
+ʾAmtsī und ʾĂmatsYāh kommen von demselben Verb, *ʾāmats*, „stark sein“. Der Enkel trägt also fast den Namen seines Großvaters, mit Yāh dazu.
 
 ## Siehe auch
 
-Das Haus: [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]], der Vater.
+Das Haus: [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh]], der Vater.
 
-Der Sohn: [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh]].
+Der Sohn: [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh, kohén von Béth-ʾÉl]]
-- [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh, Vater von Yōshāh]]
+- [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsYāh, kohén von Béth-ʾÉl]]
+- [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsYāh, Vater von Yōshāh]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · אֲמַצְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 558 gehört ihnen allen.
+
+Nature : personne

@@ -35,3 +35,5 @@ Die beiden Enden der Straße: [[Yeriḥo|Yəřīḥō]] und [[Yerushalayim|Yəř
 ## Source
 
 131 · אֲדֻמִּים
+
+Nature : lieu

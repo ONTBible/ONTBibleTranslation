@@ -10,7 +10,7 @@
 
 *Allotrios* ist, „was einem anderen gehört“. Das Verb (*apallotrioomai* / ἀπαλλοτριόομαι) sagt, dass man selbst dieser andere geworden ist: ==fremd gegenüber dem, wozu man gehören könnte==. Die Griechen sagten es auch von einem Besitz, der in andere Hände übergeht.
 
-In den drei Versen, in denen es steht, beschreibt es die **gōyim** oder das, was man früher war. Die Epheser erinnert der Brief: Ihr wart „apēllotriōmenoi *vom Gemeinwesen* von [[Yisraʾel|Yisřāʾél]] *und Fremde für die* **bəřīthōth** *des Versprechens*“ (*Epheser* 2:12). Die Kolosser: „*ihr, die ihr einst* apēllotriōmenous *wart und Feinde in eurem Denken*“ (*Kolosser* 1:21). Beide Male folgt sofort ein „*jetzt aber*“. Die dritte Stelle spricht von den **gōyim**, die vom Leben von **ʾĔlohīm** abgeschnitten sind (*Epheser* 4:18).
+In den drei Versen, in denen es steht, beschreibt es die **gōyim** oder das, was man früher war. Die Epheser erinnert der Brief: Ihr wart „apēllotriōmenoi *vom Gemeinwesen* von [[Yisraʾel|YisřāʾÉl]] *und Fremde für die* **bəřīthōth** *des Versprechens*“ (*Epheser* 2:12). Die Kolosser: „*ihr, die ihr einst* apēllotriōmenous *wart und Feinde in eurem Denken*“ (*Kolosser* 1:21). Beide Male folgt sofort ein „*jetzt aber*“. Die dritte Stelle spricht von den **gōyim**, die vom Leben von **ʾĔlohīm** abgeschnitten sind (*Epheser* 4:18).
 
 In der Septuaginta steht es selten. Man findet es dort in einem Psalm, in dem ein Mann klagt: „*Ich bin für meine Brüder ein Fremder geworden*“ (*Psalmen* 69:9 (69:8)).
 

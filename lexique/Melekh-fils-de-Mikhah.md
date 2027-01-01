@@ -12,7 +12,7 @@
 
 ## Un nom de roi dans une famille qui ne règne plus
 
-Mèlèkh descend de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh**, le premier roi de [[Yisraʾel|Yisřāʾél]]. Entre les deux, il y a [[Yehonatan|Yəhōnāthān]], [[Mefivoshet|Məfīvoshèth]] et [[Mikhah-fils-de-Mefivoshet|Mīkhāh]], son père (*1 Chroniques* 8:34-35). À sa naissance, le trône est passé depuis longtemps à la famille de [[Dawid|Dāwid]]. Ses parents l'ont quand même appelé « roi ». Pensaient-ils à leur ancêtre, ou à Dieu ? Le texte ne l'explique pas. Il le nomme encore dans la seconde liste (*1 Chroniques* 9:41).
+Mèlèkh descend de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh**, le premier roi de [[Yisraʾel|YisřāʾÉl]]. Entre les deux, il y a [[Yehonatan|Yəhōnāthān]], [[Mefivoshet|Məfīvoshèth]] et [[Mikhah-fils-de-Mefivoshet|Mīkhāh]], son père (*1 Chroniques* 8:34-35). À sa naissance, le trône est passé depuis longtemps à la famille de [[Dawid|Dāwid]]. Ses parents l'ont quand même appelé « roi ». Pensaient-ils à leur ancêtre, ou à Dieu ? Le texte ne l'explique pas. Il le nomme encore dans la seconde liste (*1 Chroniques* 9:41).
 
 ## Voir aussi
 
@@ -31,3 +31,5 @@ Ses frères : [[Piton|Pīthōn]], [[Taʾreaʿ|Taʾřéaʿ]] et [[ʾAḥaz-fils-d
 — · מֶלֶךְ
 
 Le numéro 4429 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

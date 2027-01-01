@@ -19,7 +19,7 @@ Zur Zeit von [[Dawid|Dāwid]] sind die **kohănīm**, die Männer, die im Heilig
 
 ## Nach Bāvèl
 
-Bei der Rückkehr aus [[Bavel|Bāvèl]] ist die erste gezählte Familie von **kohănīm** die von [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]], „*aus dem Haus von Yéshūaʿ*“: 973 Männer (*Esra* 2:36; *Nehemia* 7:39). Dieses Haus ist vielleicht das der neunten Gruppe. Es kann seinen Namen aber auch von [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] haben, dem Hohen **kohén**, der mit [[Zerubbavel|Zəřubbāvèl]] die Rückkehr anführt.
+Bei der Rückkehr aus [[Bavel|Bāvèl]] ist die erste gezählte Familie von **kohănīm** die von [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh]], „*aus dem Haus von Yéshūaʿ*“: 973 Männer (*Esra* 2:36; *Nehemia* 7:39). Dieses Haus ist vielleicht das der neunten Gruppe. Es kann seinen Namen aber auch von [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] haben, dem Hohen **kohén**, der mit [[Zerubbavel|Zəřubbāvèl]] die Rückkehr anführt.
 
 Dieselbe Frage stellt sich später. Vier **kohănīm** haben fremde Frauen geheiratet, und das Buch nennt sie „*von den Söhnen von Yéshūaʿ, Sohn von [[Yehotsadaq|Yōtsādāq]]*“ (*Esra* 10:18). Nun hat gerade der Hohe **kohén** der Rückkehr einen Vater dieses Namens (*Esra* 3:8). Der Text denkt also wohl an ihn. Die vier Männer versprechen, ihre Frauen fortzuschicken, und geben einen Widder für ihre Verfehlung (*Esra* 10:19).
 
@@ -29,9 +29,9 @@ Acht weitere Personen tragen ihn.
 
 - [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ aus der Familie von Paḥath Mōʾāv]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ, Verteiler in den Städten der kohănīm]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, Sohn von ʾĂzanyāh]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, Sohn von ʾĂzanYāh]]
 - [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ, Sohn von ʾĔlīʿèzèř]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, Sohn von Qadmīʾél]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, Sohn von QadmīʾÉl]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ, Vater von Yōzāvād]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ, Vater von ʿÉzèř]]
 - [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, Sohn von Yəhōtsādāq]]
@@ -47,3 +47,5 @@ Acht weitere Personen tragen ihn.
 — · יֵשׁוּעַ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3442 gehört ihnen allen.
+
+Nature : personne

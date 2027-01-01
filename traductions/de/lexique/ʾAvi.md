@@ -9,21 +9,21 @@
 
 ## Der **Shém**
 
-(*ʾĂvī* / אֲבִי). Der Name bedeutet „mein Vater“. *2. Chronik* 29:1 gibt ihn vollständig: *ʾĂviyyāh*, „Yāh ist mein Vater“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʾĂvī* / אֲבִי). Der Name bedeutet „mein Vater“. *2. Chronik* 29:1 gibt ihn vollständig: *ʾĂviYYāh*, „Yāh ist mein Vater“. *Yāh* ist eine Kurzform von **YHWH**.
 
-## Die Mutter von Ḥizqiyyāhū
+## Die Mutter von ḤizqiYYāhū
 
-ʾĂvī ist die Tochter von [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh]]. Sie heiratet [[ʾAḥaz|ʾĀḥāz]], den **mèlèkh** von [[Yehudah|Yəhūdāh]]. Das Buch erzählt, dass dieser einen seiner Söhne durch das Feuer gehen ließ (*2. Könige* 16:3).
+ʾĂvī ist die Tochter von [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh]]. Sie heiratet [[ʾAḥaz|ʾĀḥāz]], den **mèlèkh** von [[Yehudah|Yəhūdāh]]. Das Buch erzählt, dass dieser einen seiner Söhne durch das Feuer gehen ließ (*2. Könige* 16:3).
 
-Ein anderer Sohn, der von ʾĂvī, wird mit fünfundzwanzig Jahren **mèlèkh**. Es ist [[Ḥizqiyyahu|Ḥizqiyyāhū]], der die Höhen verschwinden lässt, auf denen man Opfer darbrachte, und neunundzwanzig Jahre herrscht (*2. Könige* 18:2-4). Seine Mutter wird nur am Anfang seiner Herrschaft genannt.
+Ein anderer Sohn, der von ʾĂvī, wird mit fünfundzwanzig Jahren **mèlèkh**. Es ist [[Ḥizqiyyahu|ḤizqiYYāhū]], der die Höhen verschwinden lässt, auf denen man Opfer darbrachte, und neunundzwanzig Jahre herrscht (*2. Könige* 18:2-4). Seine Mutter wird nur am Anfang seiner Herrschaft genannt.
 
 ## Siehe auch
 
-Das Haus: [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh]], der Vater.
+Das Haus: [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh]], der Vater.
 
 Der **ʾīsh**: [[ʾAḥaz|ʾĀḥāz]].
 
-Der Sohn: [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Der Sohn: [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Der Sohn: [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 ## Source
 
 21 · אֲבִי
+
+Nature : personne

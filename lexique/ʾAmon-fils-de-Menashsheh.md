@@ -25,13 +25,13 @@ Le texte compare les deux hommes : « *il ne s'abaissa pas devant **YHWH** comm
 
 Le coup vient de l'intérieur. « *Les serviteurs d'ʾĀmōn complotèrent contre lui, et ils firent mourir le **mèlèkh** dans sa maison* » (*2 Rois* 21:23). Le texte ne donne ni leurs noms, ni leurs raisons.
 
-Les comploteurs n'en profitent pas. ==Le peuple du pays les tue tous et fait **mèlèkh** le fils d'ʾĀmōn.== Cet enfant, [[Yoʾshiyyahu|Yoʾshiyyāhū]], n'a que huit ans (*2 Rois* 22:1). En comptant les années, on voit qu'ʾĀmōn l'avait eu vers seize ans.
+Les comploteurs n'en profitent pas. ==Le peuple du pays les tue tous et fait **mèlèkh** le fils d'ʾĀmōn.== Cet enfant, [[Yoʾshiyyahu|YoʾshiYYāhū]], n'a que huit ans (*2 Rois* 22:1). En comptant les années, on voit qu'ʾĀmōn l'avait eu vers seize ans.
 
 On enterre ʾĀmōn dans le jardin de [[ʿUzzaʾ-du-jardin|ʿUzzāʾ]], là où repose déjà son père (*2 Rois* 21:26).
 
 ## Son nom après lui
 
-On retrouve ʾĀmōn chaque fois qu'on présente son fils. [[Yirmeyahu|Yiřməyāhū]] commence à parler « *aux jours de [[Yoʾshiyyahu|Yoʾshiyyāhū]], fils d'ʾĀmōn* » (*Jérémie* 1:2). [[Tsefanyah|Tsəfanyāh]] aussi (*Sophonie* 1:1).
+On retrouve ʾĀmōn chaque fois qu'on présente son fils. [[Yirmeyahu|YiřməYāhū]] commence à parler « *aux jours de [[Yoʾshiyyahu|YoʾshiYYāhū]], fils d'ʾĀmōn* » (*Jérémie* 1:2). [[Tsefanyah|TsəfanYāh]] aussi (*Sophonie* 1:1).
 
 Bien plus tard, l'Évangile de *Matthieu* le compte parmi les ancêtres de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 1:10).
 
@@ -39,13 +39,13 @@ Bien plus tard, l'Évangile de *Matthieu* le compte parmi les ancêtres de [[Yes
 
 *a-MOS* — on appuie sur *MOS*.
 
-En *Matthieu* 1:10, l'édition de la Society of Biblical Literature écrit (*Amōs* / Ἀμώς). L'hébreu (*ʾĀmōn* / אָמוֹן) finit pourtant par un *n*. L'édition byzantine a ce *n* : (*Amōn* / Ἀμών). C'est la place dans la liste qui dit de qui il s'agit : entre [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], son père, et [[Yoʾshiyyahu|Yoʾshiyyāhū]], son fils.
+En *Matthieu* 1:10, l'édition de la Society of Biblical Literature écrit (*Amōs* / Ἀμώς). L'hébreu (*ʾĀmōn* / אָמוֹן) finit pourtant par un *n*. L'édition byzantine a ce *n* : (*Amōn* / Ἀμών). C'est la place dans la liste qui dit de qui il s'agit : entre [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], son père, et [[Yoʾshiyyahu|YoʾshiYYāhū]], son fils.
 
 ## Voir aussi
 
 Ses parents : [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] son père et [[Meshullemet|Məshullèmèth]] sa mère.
 
-Son fils : [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Son fils : [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 ## Le même nom
 
@@ -66,3 +66,5 @@ Une autre personne le porte.
 G301 · Ἀμώς
 
 Plusieurs personnes portent ce nom ; le numéro 526 est le leur à toutes.
+
+Nature : personne

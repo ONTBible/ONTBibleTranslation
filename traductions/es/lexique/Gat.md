@@ -20,9 +20,9 @@ Cuando los [[Pelishtim|Pəlishtīm]] capturan el arca de **YHWH**, la hacen pasa
 
 Y es a Gath adonde huye [[Dāwid]] cuando [[Shaʾul-fils-de-Qish|Shāʾūl]] lo acosa — con la espada de [[Golyat|Golyāth]] en la mano (*1 Samuel* 21:10-11 (21:9-10)). Los servidores del **mèlèkh** [[ʾAkhish|ʾĀkhīsh]] lo reconocen: ¿no es aquel a quien cantan? Tiene miedo. Se hace el loco: araña las hojas de la puerta, deja correr su saliva por la barba. [[ʾAkhish|ʾĀkhīsh]] dice: «*¿Acaso me faltan locos?*» (*1 Samuel* 21:13-16 (21:12-15)).
 
-Más tarde, vuelve allí con seiscientos hombres, y [[ʾAkhish|ʾĀkhīsh]] le da [[Tsiqlag|Tsīqəlag]] (*1 Samuel* 27:2-6). ==El fugitivo de [[Yisraʾel|Yisřāʾél]] vive en casa del **mèlèkh** de la ciudad de [[Golyat|Golyāth]].==
+Más tarde, vuelve allí con seiscientos hombres, y [[ʾAkhish|ʾĀkhīsh]] le da [[Tsiqlag|Tsīqəlag]] (*1 Samuel* 27:2-6). ==El fugitivo de [[Yisraʾel|YisřāʾÉl]] vive en casa del **mèlèkh** de la ciudad de [[Golyat|Golyāth]].==
 
-Cuando [[ʾAvshālōm]] se rebela y [[Dawid|Dāwid]] huye de [[Yerushalayim|Yəřūshālayim]], seiscientos hombres venidos de Gath pasan delante de él. Su jefe, [[ʾIttay-de-Gat|ʾIttay]], se niega a volverse: «*Allí donde esté mi señor el **mèlèkh**, para la muerte o para la vida, allí estará tu servidor*» (*2 Samuel* 15:18-21). Un hombre de Gath dice al **mèlèkh** de [[Yisraʾel|Yisřāʾél]] lo que [[Rut|Řūth]] la [[Moʾav|Mōʾăviyyāh]] había dicho a [[Naʿomi|Noʿŏmī]] (*Rut* 1:16-17).
+Cuando [[ʾAvshālōm]] se rebela y [[Dawid|Dāwid]] huye de [[Yerushalayim|Yəřūshālayim]], seiscientos hombres venidos de Gath pasan delante de él. Su jefe, [[ʾIttay-de-Gat|ʾIttay]], se niega a volverse: «*Allí donde esté mi señor el **mèlèkh**, para la muerte o para la vida, allí estará tu servidor*» (*2 Samuel* 15:18-21). Un hombre de Gath dice al **mèlèkh** de [[Yisraʾel|YisřāʾÉl]] lo que [[Rut|Řūth]] la [[Moʾav|Mōʾăviyyāh]] había dicho a [[Naʿomi|Noʿŏmī]] (*Rut* 1:16-17).
 
 Otro hombre llamado «el Gittī», [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], guarda el arca tres meses en su casa, y **YHWH** lo dota, a él y a toda su casa (*2 Samuel* 6:10-11). El arca había sembrado el pánico en Gath; en casa de un Gittī, es una fuente de vida. El texto no dice si él es de esta Gath o de otra: [[Gat-Rimmon|Gath-Řimmōn]], ciudad de los *ləwiyyīm*, lleva también la palabra (*Josué* 21:24-25).
 
@@ -30,9 +30,9 @@ La ciudad entra en una frase que se volvió proverbio. Cuando [[Shaʾul-fils-de-
 
 ## El fin de la ciudad
 
-El libro de los Reyes lo cuenta en media frase: [[Ḥazaʾel|Ḥăzāʾél]], **mèlèkh** de [[ʾĂřām]], subió, «*combatió contra Gath y la tomó*» (*2 Reyes* 12:18 (12:17)). El suelo dice más. En Tell es-Safi, donde hoy se reconoce a Gath, las excavaciones encontraron una ciudad incendiada, muertos bajo las casas, y un largo foso cavado todo alrededor por los que la sitiaban. Todo ello data de alrededor de 830 antes de nuestra era, en tiempos de [[Ḥazaʾel|Ḥăzāʾél]].
+El libro de los Reyes lo cuenta en media frase: [[Ḥazaʾel|ḤăzāʾÉl]], **mèlèkh** de [[ʾĂřām]], subió, «*combatió contra Gath y la tomó*» (*2 Reyes* 12:18 (12:17)). El suelo dice más. En Tell es-Safi, donde hoy se reconoce a Gath, las excavaciones encontraron una ciudad incendiada, muertos bajo las casas, y un largo foso cavado todo alrededor por los que la sitiaban. Todo ello data de alrededor de 830 antes de nuestra era, en tiempos de [[Ḥazaʾel|ḤăzāʾÉl]].
 
-Más tarde todavía, [[ʿUzziyyāhū]] derriba la muralla de Gath (*2 Crónicas* 26:6), y [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] invita a bajar a «*Gath de los [[Pelishtim|Pəlishtīm]]*» para compararla con [[Yisraʾel|Yisřāʾél]] (*Amós* 6:2), junto con [[Kalnéh]].
+Más tarde todavía, [[ʿUzziYYāhū]] derriba la muralla de Gath (*2 Crónicas* 26:6), y [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] invita a bajar a «*Gath de los [[Pelishtim|Pəlishtīm]]*» para compararla con [[Yisraʾel|YisřāʾÉl]] (*Amós* 6:2), junto con [[Kalnéh]].
 
 ## Ver también
 
@@ -49,3 +49,5 @@ Las cinco ciudades: [[ʿAzzāh]], [[ʾAshdōd]], [[ʿÈqřōn]], y Gath con [[ʾ
 ## Source
 
 1661 · גַּת
+
+Nature : lieu

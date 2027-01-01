@@ -11,7 +11,7 @@
 
 ## The **Shém**
 
-(*ʿUzziyyāʾ* / עֻזִּיָּא) is another way of writing ʿUzziyyāh, “Yāh is my strength”. *Yāh* is a short form of **YHWH**.
+(*ʿUzziyyāʾ* / עֻזִּיָּא) is another way of writing ʿUzziYYāh, “Yāh is my strength”. *Yāh* is a short form of **YHWH**.
 
 ## The man from ʿAshtāřōth
 
@@ -27,3 +27,5 @@ And from this city comes a man whose name says that Yāh is his strength. He fig
 ## Source
 
 5814 · עֻזִּיָּא
+
+Nature : personne

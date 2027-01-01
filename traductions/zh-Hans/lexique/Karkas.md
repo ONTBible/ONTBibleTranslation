@@ -25,3 +25,5 @@ Kařkas（卡尔卡斯）只在这里提到。他和另外六个人要把 [[Wash
 ## Source
 
 3752 · כַּרְכַּס
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 In the marketplace, the crier announces what is for sale: (*prokērussō* / προκηρύσσω). The verb is the herald's own, *kērussō*, strengthened by *pro*. That *pro* can mean “in front of everyone” or “ahead of time”.
 
-In a synagogue, [[Shaʾul-de-Tarsos|Shāʾūl]] tells of the coming of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], and just before it he places [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], “prokēruxantos, *before the face of his entrance, a* **təvīlāh** *of* metanoia *to all the people of* [[Yisraʾel|Yisřāʾél]]” (*Acts of the Apostles* 13:24). Here both meanings fit: he speaks to everyone, and ==he goes first==.
+In a synagogue, [[Shaʾul-de-Tarsos|Shāʾūl]] tells of the coming of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], and just before it he places [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], “prokēruxantos, *before the face of his entrance, a* **təvīlāh** *of* metanoia *to all the people of* [[Yisraʾel|YisřāʾÉl]]” (*Acts of the Apostles* 13:24). Here both meanings fit: he speaks to everyone, and ==he goes first==.
 
 ## How we know this
 

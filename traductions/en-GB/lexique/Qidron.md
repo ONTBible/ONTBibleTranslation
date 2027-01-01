@@ -29,12 +29,12 @@ Later, [[Shelomoh|Shəlomoh]] allows [[Shimʿi-fils-de-Geraʾ|Shimʿī]] to live
 Three kings of [[Yehudah|Yəhūdāh]] clear the house of **YHWH** of what should not have been in it. Each time, the remains end up here.
 
 - [[ʾAsaʾ|ʾĀsāʾ]] burns there the object that [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] had made for [[ʾAsherah|ʾĂshéřāh]] (*1 Kings* 15:13).
-- Under [[Ḥizqiyyahu|Ḥizqiyyāhū]], the [[Lewi|Ləwiyyim]] carry there what they have taken out of the house (*2 Chronicles* 29:16).
-- [[Yoʾshiyyahu|Yoʾshiyyāhū]] burns the [[ʾAsherah|ʾĂshéřāh]] there, grinds it to dust, and throws the dust on the graves of the common people (*2 Kings* 23:6).
+- Under [[Ḥizqiyyahu|ḤizqiYYāhū]], the [[Lewi|Ləwiyyim]] carry there what they have taken out of the house (*2 Chronicles* 29:16).
+- [[Yoʾshiyyahu|YoʾshiYYāhū]] burns the [[ʾAsherah|ʾĂshéřāh]] there, grinds it to dust, and throws the dust on the graves of the common people (*2 Kings* 23:6).
 
 So the dead were buried around there. Tombs cut into the rock can still be seen on the slope, at Silwan. They date from the time of the kings of [[Yehudah|Yəhūdāh]].
 
-Yet [[Yirmeyahu|Yiřməyāhū]] sees a day when this whole valley, with its corpses and its ashes, as far as the torrent of the Qidřōn, will be **qodèsh** for **YHWH** (*Jeremiah* 31:40).
+Yet [[Yirmeyahu|YiřməYāhū]] sees a day when this whole valley, with its corpses and its ashes, as far as the torrent of the Qidřōn, will be **qodèsh** for **YHWH** (*Jeremiah* 31:40).
 
 ## One night
 
@@ -62,3 +62,5 @@ The city: [[Yerushalayim|Yəřūshālayim]]. The garden: [[Gat-Shemanim|Gath-Sh�
 
 6939 · קִדְרוֹן
 G2748 · Κεδρών
+
+Nature : lieu

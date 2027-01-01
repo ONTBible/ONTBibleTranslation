@@ -66,3 +66,5 @@ The one who quotes him: [[Shaʾul-de-Tarsos|Shāʾūl]].
 ## Source
 
 2265 · חֲבַקּוּק
+
+Nature : personne

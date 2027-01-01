@@ -11,7 +11,7 @@
 
 ## El **Shém**
 
-(*Yəhōyākhīn* / יְהוֹיָכִין). El nombre significa «**YHWH** establece, hace sólido». También lo llaman Yəkhonyāh, o Konyāhū. Son los mismos elementos, en otro orden.
+(*Yəhōyākhīn* / יְהוֹיָכִין). El nombre significa «**YHWH** establece, hace sólido». También lo llaman YəkhonYāh, o KonYāhū. Son los mismos elementos, en otro orden.
 
 ## Sale de la ciudad
 
@@ -23,13 +23,13 @@ Esa vez la ciudad no es quemada. Pero el vencedor toma los tesoros del templo y 
 
 ## El anillo arrancado
 
-[[Yirmeyahu|Yiřməyāhū]], el **nāvīʾ**, había anunciado ese final. Un rey lleva en la mano un anillo grabado que le sirve de firma. **YHWH** declara: aunque Konyāhū fuera «*un sello en mi mano derecha*», te arrancaría de ahí (*Jeremías* 22:24). Morirá en una tierra donde no nació.
+[[Yirmeyahu|YiřməYāhū]], el **nāvīʾ**, había anunciado ese final. Un rey lleva en la mano un anillo grabado que le sirve de firma. **YHWH** declara: aunque KonYāhū fuera «*un sello en mi mano derecha*», te arrancaría de ahí (*Jeremías* 22:24). Morirá en una tierra donde no nació.
 
-En [[Yerushalayim|Yəřūshālayim]], algunos todavía esperan. Un hombre llamado [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] promete su vuelta antes de dos años (*Jeremías* 28:3-4). [[Yirmeyahu|Yiřməyāhū]] dice que es falso. Yəhōyākhīn no vuelve.
+En [[Yerushalayim|Yəřūshālayim]], algunos todavía esperan. Un hombre llamado [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] promete su vuelta antes de dos años (*Jeremías* 28:3-4). [[Yirmeyahu|YiřməYāhū]] dice que es falso. Yəhōyākhīn no vuelve.
 
 ## Los años se cuentan a partir de él
 
-La gente de [[Yehudah|Yəhūdāh]] llevada a [[Bavel|Bāvèl]] toma su partida como punto de referencia. [[Yeḥezqeʾl|Yəḥèzqéʾl]] fecha su primera visión en «*el quinto año del exilio del **mèlèkh** Yōyākhīn*» (*Ezequiel* 1:2). En *Ester* 2:6, todavía se recuerda a los que partieron con él.
+La gente de [[Yehudah|Yəhūdāh]] llevada a [[Bavel|Bāvèl]] toma su partida como punto de referencia. [[Yeḥezqeʾl|YəḥèzqÉʾl]] fecha su primera visión en «*el quinto año del exilio del **mèlèkh** Yōyākhīn*» (*Ezequiel* 1:2). En *Ester* 2:6, todavía se recuerda a los que partieron con él.
 
 ## La puerta se abre
 
@@ -39,15 +39,15 @@ Treinta y siete años después de su partida, un nuevo **mèlèkh** reina en [[B
 
 ## Su descendencia
 
-Su hijo [[Sheʾaltiʾel|Shəʾaltīʾél]] nació en esa familia en el exilio (*1 Crónicas* 3:17). Más tarde, [[Zerubbavel|Zəřubbāvèl]], hijo de [[Sheʾaltiʾel|Shəʾaltīʾél]], gobierna [[Yehudah|Yəhūdāh]] a la vuelta. **YHWH** le dice: «*Haré de ti como un sello*» (*Ageo* 2:23). Es la misma palabra que se había dicho contra Yəhōyākhīn.
+Su hijo [[Sheʾaltiʾel|ShəʾaltīʾÉl]] nació en esa familia en el exilio (*1 Crónicas* 3:17). Más tarde, [[Zerubbavel|Zəřubbāvèl]], hijo de [[Sheʾaltiʾel|ShəʾaltīʾÉl]], gobierna [[Yehudah|Yəhūdāh]] a la vuelta. **YHWH** le dice: «*Haré de ti como un sello*» (*Ageo* 2:23). Es la misma palabra que se había dicho contra Yəhōyākhīn.
 
-El Evangelio de *Mateo* nombra a Yəkhonyāh entre los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 1:11-12).
+El Evangelio de *Mateo* nombra a YəkhonYāh entre los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 1:11-12).
 
 ## En griego
 
 *i-e-kho-NI-as* — el acento va en *NI*.
 
-*Mateo* lo llama (*Iekhonias* / Ἰεχονίας). Lo que se reconoce ahí no es *Yəhōyākhīn*, sino su otro nombre, *Yəkhonyāh*. Los sonidos están en el mismo orden: *Ie-khon-ia*.
+*Mateo* lo llama (*Iekhonias* / Ἰεχονίας). Lo que se reconoce ahí no es *Yəhōyākhīn*, sino su otro nombre, *YəkhonYāh*. Los sonidos están en el mismo orden: *Ie-khon-ia*.
 
 La *h* del final no se escribe. Una *s* termina el nombre y permite declinarlo: *Iekhonian* en *Mateo* 1:11, *Iekhonias* en el versículo siguiente.
 
@@ -55,7 +55,7 @@ La *h* del final no se escribe. Una *s* termina el nombre y permite declinarlo: 
 
 Sus padres: [[Yehoyaqim|Yəhōyāqīm]], su padre, y [[Neḥushtaʾ|Nəḥushtāʾ]], su madre.
 
-Sus hijos: [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|Tsidqiyyāh]] y [[Sheʾaltiʾel|Shəʾaltīʾél]].
+Sus hijos: [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|TsidqiYYāh]] y [[Sheʾaltiʾel|ShəʾaltīʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -67,3 +67,5 @@ Sus hijos: [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|Tsidqiyyāh]] y [[Sheʾaltiʾe
 
 3078 · יְהוֹיָכִין
 G2423 · Ἰεχονίας
+
+Nature : personne

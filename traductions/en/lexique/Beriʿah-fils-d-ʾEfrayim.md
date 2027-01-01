@@ -49,3 +49,5 @@ Three other people bear it.
 — · בְּרִיעָה
 
 Several people bear this name; the number 1283 belongs to all of them.
+
+Nature : personne

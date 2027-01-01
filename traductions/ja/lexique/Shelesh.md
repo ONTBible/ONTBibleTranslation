@@ -31,3 +31,5 @@ Shélèsh（シェーレ゚ㇱ）は、三を思わせる名を持ち、[[Ḥota
 ## Source
 
 8028 · שֵׁלֶשׁ
+
+Nature : personne

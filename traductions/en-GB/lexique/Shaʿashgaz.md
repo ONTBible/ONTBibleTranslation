@@ -26,3 +26,5 @@ She stays there. She will see the king again only if he desires her and “*call
 ## Source
 
 8190 · שַׁעֲשְׁגַז
+
+Nature : personne

@@ -19,13 +19,13 @@ In deutschen Bibeln steht hier „Priester“. Dabei denkst du vielleicht an ein
 
 Einen Altar gibt es allerdings. Aber achte auf die Reihenfolge, wenn [[Mosheh|Moshèh]] den Stamm [[Lewi|Léwī]] segnet:
 
-„*Sie lehren deine Rechtsentscheide [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] und deine Tōřāh [[Yisraʾel|Yisřāʾél]]; sie legen das Räucherwerk vor dich und die ganze Opfergabe auf deinen Altar*“ (Deuteronomium 33:10).
+„*Sie lehren deine Rechtsentscheide [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] und deine Tōřāh [[Yisraʾel|YisřāʾÉl]]; sie legen das Räucherwerk vor dich und die ganze Opfergabe auf deinen Altar*“ (Deuteronomium 33:10).
 
 ==Zuerst kommt das Lehren.== Ein **nāvīʾ** sagt es noch einmal: „*Die Lippen des kohén bewahren die **daʿath**, und aus seinem Mund sucht man die Tōřāh*“ (Maleachi 2:7). Der kohén bringt den Leuten bei, das, was reserviert ist, vom Gewöhnlichen zu unterscheiden (Levitikus 10:10-11). Dafür braucht er **bīnāh**.
 
 ## Der erste
 
-Der erste kohén der Bibel gehört nicht zu [[Yisraʾel|Yisřāʾél]]. [[ʾAvram|ʾAvřām]] kommt aus einer Schlacht zurück. Ein König geht ihm mit Brot und Wein entgegen: [[Malki-tsedeq|Malkī-Tsèdèq]], König von [[Shalem|Shālém]], „*kohén von **ʾÉl ʿÈlyōn***“ (Genesis 14:18). Er segnet ihn und tritt wieder aus der Erzählung hinaus.
+Der erste kohén der Bibel gehört nicht zu [[Yisraʾel|YisřāʾÉl]]. [[ʾAvram|ʾAvřām]] kommt aus einer Schlacht zurück. Ein König geht ihm mit Brot und Wein entgegen: [[Malki-tsedeq|Malkī-Tsèdèq]], König von [[Shalem|Shālém]], „*kohén von **ʾÉl ʿÈlyōn***“ (Genesis 14:18). Er segnet ihn und tritt wieder aus der Erzählung hinaus.
 
 Noch gibt es keinen Tempel, kein Gesetz, keinen Stamm [[Lewi|Léwī]]. ==Die Aufgabe war vor der Einrichtung da.== Auch andere Völker haben kohănīm: [[Yosef-fils-de-Yaʿaqov|Yōséf]] heiratet die Tochter des kohén der Stadt [[ʾOn-ville-de-Mitsrayim|ʾŌn]] (Genesis 41:45), und der Schwiegervater von [[Mosheh|Moshèh]] ist kohén von [[Midyan|Midyān]] (Exodus 3:1).
 

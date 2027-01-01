@@ -18,7 +18,7 @@
 
 **YHWH** sagt zu [[Mosheh|Moshèh]], er soll Männer schicken, die sich das Land [[Kenaʿan|Kənaʿan]] ansehen, bevor das Volk hineingeht. Es braucht einen aus jedem Stamm, und jeder muss ein Oberhaupt sein.
 
-Die Liste beginnt mit dem Stamm [[Reʾuven|Řəʾūvén]], dem Erstgeborenen der Söhne von [[Yisraʾel|Yisřāʾél]]. Er hat Shammūaʿ gewählt (*Numeri* 13:4). Dieser bricht mit elf Gefährten aus der Wüste [[Paʾran|Pāʾřān]] auf und ist vierzig Tage unterwegs. Als er zurückkommt, gehört er zu denen, die davon abraten, in das Land zu gehen: Nur [[Kalev|Kālév]] und [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sagen das Gegenteil.
+Die Liste beginnt mit dem Stamm [[Reʾuven|Řəʾūvén]], dem Erstgeborenen der Söhne von [[Yisraʾel|YisřāʾÉl]]. Er hat Shammūaʿ gewählt (*Numeri* 13:4). Dieser bricht mit elf Gefährten aus der Wüste [[Paʾran|Pāʾřān]] auf und ist vierzig Tage unterwegs. Als er zurückkommt, gehört er zu denen, die davon abraten, in das Land zu gehen: Nur [[Kalev|Kālév]] und [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sagen das Gegenteil.
 
 ## Siehe auch
 
@@ -43,3 +43,5 @@ Zwei weitere Personen tragen ihn.
 — · שַׁמּוּעַ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8051 gehört ihnen allen.
+
+Nature : personne

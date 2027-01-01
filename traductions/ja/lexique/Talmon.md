@@ -31,3 +31,5 @@ Talmōn（タㇽ゚モーン）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）�
 ## Source
 
 2929 · טַלְמוֹן
+
+Nature : personne

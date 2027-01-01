@@ -23,7 +23,7 @@ Sie verliert keine Zeit. Sie lässt zweihundert Brote auf Esel laden, zwei Schl�
 
 [[Dawid|Dāwid]] kommt mit vierhundert bewaffneten Männern herab. Er hat geschworen, vor dem Morgen alle Männer des Hauses zu töten. ʾĂvīgayil begegnet ihm unterwegs. Sie steigt schnell von ihrem Esel und wirft sich vor ihm zur Erde.
 
-Sie nimmt die Schuld auf sich und bittet, dass man sich nicht um [[Naval|Nāvāl]] kümmert. Dann spricht sie von der Zukunft. **YHWH** wird [[Dawid|Dāwid]] zum Oberhaupt über [[Yisraʾel|Yisřāʾél]] machen. An jenem Tag wird er froh sein, nicht umsonst Blut vergossen zu haben. Über sein Leben sagt sie: „*Die **nèfèsh** meines Herrn wird eingebunden sein im Beutel der Lebenden*“ (*1. Samuel* 25:29).
+Sie nimmt die Schuld auf sich und bittet, dass man sich nicht um [[Naval|Nāvāl]] kümmert. Dann spricht sie von der Zukunft. **YHWH** wird [[Dawid|Dāwid]] zum Oberhaupt über [[Yisraʾel|YisřāʾÉl]] machen. An jenem Tag wird er froh sein, nicht umsonst Blut vergossen zu haben. Über sein Leben sagt sie: „*Die **nèfèsh** meines Herrn wird eingebunden sein im Beutel der Lebenden*“ (*1. Samuel* 25:29).
 
 ==[[Dawid|Dāwid]] tötet nicht.== Er dankt ihr dafür, dass sie ihn aufgehalten hat, und nimmt ihre Geschenke an.
 
@@ -37,7 +37,7 @@ Da schickt [[Dawid|Dāwid]] Männer und lässt sie bitten, seine **ʾishshāh** 
 
 Sie teilt sein Leben als Flüchtling in [[Gat|Gath]], bei den [[Pelishtim|Pəlishtīm]], mit [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], seiner anderen **ʾishshāh**. In [[Tsiqlag|Tsīqəlag]] verschleppen Plünderer aus [[ʿAmaleq|ʿĂmāléq]] die beiden Frauen. [[Dawid|Dāwid]] verfolgt sie und befreit die beiden (*1. Samuel* 30:5-18).
 
-Danach zieht sie mit ihm nach [[Ḥevron|Ḥèvřōn]] hinauf, wo er **mèlèkh** wird, König. Dort bringt sie einen Sohn zur Welt, den zweiten von [[Dawid|Dāwid]]. Er heißt [[Kilʾav|Kilʾāv]] in *2. Samuel* 3:3 und Dāniyyéʾl in *1. Chronik* 3:1.
+Danach zieht sie mit ihm nach [[Ḥevron|Ḥèvřōn]] hinauf, wo er **mèlèkh** wird, König. Dort bringt sie einen Sohn zur Welt, den zweiten von [[Dawid|Dāwid]]. Er heißt [[Kilʾav|Kilʾāv]] in *2. Samuel* 3:3 und DāniyyÉʾl in *1. Chronik* 3:1.
 
 ## Siehe auch
 
@@ -62,3 +62,5 @@ Eine weitere Person trägt ihn.
 — · אֲבִיגַיִל
 
 Mehrere Personen tragen diesen Namen; die Nummer 26 gehört ihnen allen.
+
+Nature : personne

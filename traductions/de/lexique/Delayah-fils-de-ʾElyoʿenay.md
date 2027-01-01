@@ -1,4 +1,4 @@
-# Dəlāyāh, Sohn von ʾÈlyōʿénay
+# DəlāYāh, Sohn von ʾÈlYōʿénay
 
 ## Aussprache
 
@@ -9,24 +9,24 @@
 
 ## Der **Shém**
 
-(*Dəlāyāh* / דְּלָיָה). Der Name bedeutet „**YHWH** hat geschöpft“, so wie man einen Eimer aus dem Brunnen zieht. Gewöhnlich sieht man darin das Bild von jemandem, der aus der Gefahr gezogen wird.
+(*DəlāYāh* / דְּלָיָה). Der Name bedeutet „**YHWH** hat geschöpft“, so wie man einen Eimer aus dem Brunnen zieht. Gewöhnlich sieht man darin das Bild von jemandem, der aus der Gefahr gezogen wird.
 
 ## Ein Name bei den letzten Königen
 
-Vor der Einnahme von [[Yerushalayim|Yəřūshālayim]] hatte ein Oberhaupt namens [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]] den König angefleht, die Schriftrolle von [[Yirmeyahu|Yiřməyāhū]] nicht zu verbrennen. Der König hörte nicht auf ihn (*Jeremia* 36:25). Der Dəlāyāh dieses Eintrags trägt denselben Namen, nur kürzer. Er lebt lange danach. Er stammt von den Königen von [[Yehudah|Yəhūdāh]] ab und ist der sechste der sieben Söhne von [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1. Chronik* 3:24).
+Vor der Einnahme von [[Yerushalayim|Yəřūshālayim]] hatte ein Oberhaupt namens [[Delayahu-fils-de-Shemaʿyahu|DəlāYāhū]] den König angefleht, die Schriftrolle von [[Yirmeyahu|YiřməYāhū]] nicht zu verbrennen. Der König hörte nicht auf ihn (*Jeremia* 36:25). Der DəlāYāh dieses Eintrags trägt denselben Namen, nur kürzer. Er lebt lange danach. Er stammt von den Königen von [[Yehudah|Yəhūdāh]] ab und ist der sechste der sieben Söhne von [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] (*1. Chronik* 3:24).
 
 ## Siehe auch
 
-Das Haus: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], der Vater.
+Das Haus: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], der Vater.
 
-Die Brüder: [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]] und [[ʿAnani|ʿĂnānī]].
+Die Brüder: [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]] und [[ʿAnani|ʿĂnānī]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh, Vorfahr einer Familie von ungewisser Herkunft]]
-- [[Delayah-pere-de-Shemaʿyah|Dəlāyāh, Vater von Shəmaʿyāh]]
+- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh, Vorfahr einer Familie von ungewisser Herkunft]]
+- [[Delayah-pere-de-Shemaʿyah|DəlāYāh, Vater von ShəmaʿYāh]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · דְּלָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1806 gehört ihnen allen.
+
+Nature : personne

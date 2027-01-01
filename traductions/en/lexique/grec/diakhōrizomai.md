@@ -13,7 +13,7 @@ People were together, and they move apart: (*diakhōrizomai* / διαχωρίζ�
 
 The Septuagint uses this verb 5 times out of 12 for (*bādal* / בָּדַל | *diakhōrizō* / διαχωρίζω), “to separate”. It is the gesture of the first day: “**ʾĔlohīm** *separated the light from the darkness*” (*Genesis* 1:4).
 
-*Luke* places it on the mountain. [[Mosheh|Moshèh]] and [[ʾEliyyahu|ʾÉliyyāhū]] were talking with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. “*As they were* diakhōrizesthai *from him*”, [[Kefaʾ|Kéfāʾ]] offers to put up three tents, without knowing what he is saying (*Luke* 9:33).
+*Luke* places it on the mountain. [[Mosheh|Moshèh]] and [[ʾEliyyahu|ʾÉliYYāhū]] were talking with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. “*As they were* diakhōrizesthai *from him*”, [[Kefaʾ|Kéfāʾ]] offers to put up three tents, without knowing what he is saying (*Luke* 9:33).
 
 ## How we know this
 

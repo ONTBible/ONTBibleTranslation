@@ -47,7 +47,7 @@ Su casa: [[Lewi-fils-de-Yaʿaqov|Léwī]], su padre.
 
 Sus hermanos y hermanas: [[Gereshon|Géřəshōn]], [[Merari|Məřāřī]] y [[Yokheved|Yōkhèvèd]].
 
-Sus hijos: [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[Yitshar|Yitshāř]], [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] y [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]].
+Sus hijos: [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[Yitshar|Yitshāř]], [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] y [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -58,3 +58,5 @@ Sus hijos: [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[Yitshar|Yitshāř]], [[Ḥevro
 ## Source
 
 6955 · קְהָת
+
+Nature : personne

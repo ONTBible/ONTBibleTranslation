@@ -13,7 +13,7 @@
 
 ## 被追赶的战车
 
-[[Yehuʾ|Yéhūʾ]]（叶胡¯′）刚刚一箭射死了 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的王 [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]]（耶荷¯喇¯姆）。当时还有另一位王和他在一起：[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王 [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]（阿˘海兹雅¯°）。他看见这事，就驾着战车逃走。
+[[Yehuʾ|Yéhūʾ]]（叶胡¯′）刚刚一箭射死了 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的王 [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]]（耶荷¯喇¯姆）。当时还有另一位王和他在一起：[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王 [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]]（阿˘海兹雅¯°）。他看见这事，就驾着战车逃走。
 
 [[Yehuʾ|Yéhūʾ]]（叶胡¯′）在后面追，喊道：“*他也一样，打他！*”那是“*在 [[Gur|Gūř]]（古¯尔）的上坡，靠近* [[Bilʿam-ville-de-Menashsheh|Yivləʿām]]（易弗乐亚¯姆）”（*列王纪下* 9:27）。希伯来文留下了这道命令，却没有讲那一击。但是看后文就明白了：王又逃到 [[Megiddo|Məgiddō]]（默吉德多¯），==死在那里==。
 
@@ -25,7 +25,7 @@
 
 ## 另见
 
-逃跑的人：[[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]（阿˘海兹雅¯°）。追他的人：[[Yehuʾ|Yéhūʾ]]（叶胡¯′）。邻近的城：[[Bilʿam-ville-de-Menashsheh|Yivləʿām]]（易弗乐亚¯姆）。*Ḥăzōn ʾAvřāhām*（海˘佐¯恩·阿弗喇¯哈¯姆）里有一条河也叫这个名字：[[Gur|Gūř（古¯尔）河]]。
+逃跑的人：[[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]]（阿˘海兹雅¯°）。追他的人：[[Yehuʾ|Yéhūʾ]]（叶胡¯′）。邻近的城：[[Bilʿam-ville-de-Menashsheh|Yivləʿām]]（易弗乐亚¯姆）。*Ḥăzōn ʾAvřāhām*（海˘佐¯恩·阿弗喇¯哈¯姆）里有一条河也叫这个名字：[[Gur|Gūř（古¯尔）河]]。
 
 ## 我们从哪里知道
 
@@ -36,3 +36,5 @@
 ## Source
 
 1483 · גּוּר
+
+Nature : lieu

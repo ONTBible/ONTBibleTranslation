@@ -24,9 +24,9 @@ Deshalb übersetzt die ONT hier nicht mit „Gesetz“. Eine **ḥuqqāh** sagt 
 
 Meistens sind es Regeln für den Dienst: die Pèsaḥ, der Tag der Sühne, die Lampen des Heiligtums. Dreiundzwanzigmal steht **ʿōlām** dabei: *ḥuqqath ʿōlām*, eine Anordnung, deren Ende man nicht sieht (Exodus 12:14, Levitikus 16:34).
 
-Aber auch der Himmel hat welche. **YHWH** fragt [[ʾIyyov|ʾIyyōv]]: „*Kennst du die* ḥuqqōth *des Himmels?*“ (Ijob 38:33). Bei [[Yirmeyahu|Yiřməyāhū]] haben Mond und Sterne ihre *ḥuqqōth* (Jeremia 31:35). Ein einziges Wort gilt für die Bahn der Gestirne und für die Handgriffe im Heiligtum.
+Aber auch der Himmel hat welche. **YHWH** fragt [[ʾIyyov|ʾIyyōv]]: „*Kennst du die* ḥuqqōth *des Himmels?*“ (Ijob 38:33). Bei [[Yirmeyahu|YiřməYāhū]] haben Mond und Sterne ihre *ḥuqqōth* (Jeremia 31:35). Ein einziges Wort gilt für die Bahn der Gestirne und für die Handgriffe im Heiligtum.
 
-Auch andere Völker haben ihre eigenen *ḥuqqōth*, und [[Yisraʾel|Yisřāʾél]] soll ihnen nicht folgen (Levitikus 18:3). Ob gut ist, was da eingraviert wurde, sagt das Wort also nicht. Es sagt nur: ==Das steht fest==.
+Auch andere Völker haben ihre eigenen *ḥuqqōth*, und [[Yisraʾel|YisřāʾÉl]] soll ihnen nicht folgen (Levitikus 18:3). Ob gut ist, was da eingraviert wurde, sagt das Wort also nicht. Es sagt nur: ==Das steht fest==.
 
 ## Der Zwilling, ḥoq
 
@@ -37,7 +37,7 @@ Im Hebräischen gibt es ein zweites Wort aus derselben Wurzel, in der männliche
 | *ḥoq* (חֹק) | der Anteil, der jemandem zusteht, die festgesetzte Aufgabe, die Grenze, die man nicht überschreitet — das Meer hat die seine (Jeremia 5:22) |
 | **ḥuqqāh** (חֻקָּה) | die Regel eines Ritus, die Anordnung, die bleibt |
 
-Mach den Unterschied nicht zu groß. In einem Vers schreibt [[Yirmeyahu|Yiřməyāhū]] *ḥuqqōth*, im nächsten nennt er dasselbe *ḥuqqīm* (Jeremia 31:35-36). Und die Regel der Pèsaḥ trägt im selben Kapitel beide Namen (Exodus 12:14 und 12:24).
+Mach den Unterschied nicht zu groß. In einem Vers schreibt [[Yirmeyahu|YiřməYāhū]] *ḥuqqōth*, im nächsten nennt er dasselbe *ḥuqqīm* (Jeremia 31:35-36). Und die Regel der Pèsaḥ trägt im selben Kapitel beide Namen (Exodus 12:14 und 12:24).
 
 ## Warum die ONT ihre Texte so nennt
 

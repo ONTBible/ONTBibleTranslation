@@ -23,7 +23,7 @@
 
 家：父[[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]]（ゼラʿㇵ）。
 
-息子：[[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]]（マㇽ゚キッヤー）。
+息子：[[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh]]（マㇽ゚キッヤー）。
 
 ## どうして分かるのか
 
@@ -34,3 +34,5 @@
 ## Source
 
 2979 · יְאָתְרַי
+
+Nature : personne

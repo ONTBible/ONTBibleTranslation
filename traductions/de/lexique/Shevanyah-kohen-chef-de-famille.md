@@ -1,4 +1,4 @@
-# Shəvanyāh, kohén und Familienoberhaupt
+# ShəvanYāh, kohén und Familienoberhaupt
 
 ## Aussprache
 
@@ -12,24 +12,24 @@
 
 ## Der **Shém**
 
-(*Shəvanyāh* / שְׁבַנְיָה). Man weiß nicht genau, was dieser Name bedeutet. Er endet auf Yāh, eine Kurzform von **YHWH**.
+(*ShəvanYāh* / שְׁבַנְיָה). Man weiß nicht genau, was dieser Name bedeutet. Er endet auf Yāh, eine Kurzform von **YHWH**.
 
 ## Ein kleiner Strich aus Tinte
 
 Im Hebräischen ähneln sich zwei Buchstaben sehr: ב und כ. Ein kleiner Strich unten, etwas länger, macht den Unterschied.
 
-In der Liste der **kohănīm**, die bei der ersten Rückkehr aus [[Bavel|Bāvèl]] heraufgezogen sind, liest man Shəkhanyāh, mit einem כ (*Nehemia* 12:3). In der folgenden Generation steht an derselben Stelle der Liste Shəvanyāh, mit einem ב. Die Familie wird dann von [[Yosef-de-la-famille-de-Shevanyah|Yōséf]] geleitet (*Nehemia* 12:14). Es ist wohl ein einziger Name, den ein Abschreiber falsch gelesen hat. Man weiß nicht, welche der beiden Formen die erste ist.
+In der Liste der **kohănīm**, die bei der ersten Rückkehr aus [[Bavel|Bāvèl]] heraufgezogen sind, liest man ShəkhanYāh, mit einem כ (*Nehemia* 12:3). In der folgenden Generation steht an derselben Stelle der Liste ShəvanYāh, mit einem ב. Die Familie wird dann von [[Yosef-de-la-famille-de-Shevanyah|Yōséf]] geleitet (*Nehemia* 12:14). Es ist wohl ein einziger Name, den ein Abschreiber falsch gelesen hat. Man weiß nicht, welche der beiden Formen die erste ist.
 
 ## Der kohén, der siegelt
 
-Zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] ist es Shəvanyāh, was man auf der schriftlichen Verpflichtung des Volkes liest. Er ist der achte der **kohănīm**, zwischen [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] und [[Mallukh-kohen-chef-de-famille|Mallūkh]] (*Nehemia* 10:5 (10:4)). Ist es der Mann, der aus [[Bavel|Bāvèl]] zurückkam, ein Nachkomme oder die ganze Familie unter einem einzigen Namen? Der Text lässt die Frage offen. Weiter unten siegeln auch zwei [[Lewi|Ləwiyyim]] mit Namen Shəvanyāh.
+Zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] ist es ShəvanYāh, was man auf der schriftlichen Verpflichtung des Volkes liest. Er ist der achte der **kohănīm**, zwischen [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] und [[Mallukh-kohen-chef-de-famille|Mallūkh]] (*Nehemia* 10:5 (10:4)). Ist es der Mann, der aus [[Bavel|Bāvèl]] zurückkam, ein Nachkomme oder die ganze Familie unter einem einzigen Namen? Der Text lässt die Frage offen. Weiter unten siegeln auch zwei [[Lewi|Ləwiyyim]] mit Namen ShəvanYāh.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Shevanyah-Lewi-nomme-apres-Shereveyah|Shəvanyāh, Léwī, nach Shéřévəyāh genannt]]
-- [[Shevanyah-Lewi-sur-les-marches|Shəvanyāh, Léwī auf den Stufen]]
+- [[Shevanyah-Lewi-nomme-apres-Shereveyah|ShəvanYāh, Léwī, nach ShéřévəYāh genannt]]
+- [[Shevanyah-Lewi-sur-les-marches|ShəvanYāh, Léwī auf den Stufen]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Zwei weitere Personen tragen ihn.
 — · שְׁבַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 7645 gehört ihnen allen.
+
+Nature : personne

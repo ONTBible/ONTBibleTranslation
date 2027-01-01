@@ -26,7 +26,7 @@ En *1 Crónicas* 7:13, la misma lista vuelve, pero el cuarto hijo se llama allí
 
 Su casa: [[Naftali|Naftālī]], su padre.
 
-Sus hermanos: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]] y [[Yetser-fils-de-Naftali|Yétsèř]].
+Sus hermanos: [[Yaḥtseʾel|YaḥtsəʾÉl]], [[Guni-fils-de-Naftali|Gūnī]] y [[Yetser-fils-de-Naftali|Yétsèř]].
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Sus hermanos: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]] y
 ## Source
 
 8006 · שִׁלֵּם
+
+Nature : personne

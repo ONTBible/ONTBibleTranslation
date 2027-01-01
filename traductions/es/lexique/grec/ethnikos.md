@@ -11,7 +11,7 @@
 
 «*Y si ustedes saludan solo a sus hermanos, ¿qué hacen de más? ¿Acaso los* ethnikoi *no hacen también lo mismo?*» (*Mateo* 5:47).
 
-El (*ethnikos* / ἐθνικός) es el hombre de los **gōyim**, el que no es de [[Yisraʾel|Yisřāʾél]]. En griego, el adjetivo significa primero «nacional», luego «extranjero». Viene de *ethnos*, el pueblo. «Pagano» lo convierte en un asunto de religión; la palabra griega parte ==del pueblo==. Abbott-Smith señala, sin embargo, que aquí apunta a una manera de ser más que a una simple pertenencia.
+El (*ethnikos* / ἐθνικός) es el hombre de los **gōyim**, el que no es de [[Yisraʾel|YisřāʾÉl]]. En griego, el adjetivo significa primero «nacional», luego «extranjero». Viene de *ethnos*, el pueblo. «Pagano» lo convierte en un asunto de religión; la palabra griega parte ==del pueblo==. Abbott-Smith señala, sin embargo, que aquí apunta a una manera de ser más que a una simple pertenencia.
 
 *Mateo* lo emplea tres veces, como punto de comparación. No hay que machacar palabras al orar «*como los* ethnikoi» (*Mateo* 6:7). El hermano que no escucha ni siquiera al **qāhāl**, «*que sea para ti como el* ethnikos *y el recaudador de impuestos*» (*Mateo* 18:17).
 

@@ -14,9 +14,9 @@
 
 ## In the middle of a line of leaders
 
-Shimʿī is of the tribe of [[Reʾuven|Řəʾūvén]]. His great-grandfather [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]] opens a list of eight men, each the son of the one before. He is the fourth in it (*1 Chronicles* 5:4).
+Shimʿī is of the tribe of [[Reʾuven|Řəʾūvén]]. His great-grandfather [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl]] opens a list of eight men, each the son of the one before. He is the fourth in it (*1 Chronicles* 5:4).
 
-His grandfather was called [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh]], “Yāh has heard”. So the same verb is found in the two names, two generations apart. About fifteen other men named Shimʿī appear in the Bible.
+His grandfather was called [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh]], “Yāh has heard”. So the same verb is found in the two names, two generations apart. About fifteen other men named Shimʿī appear in the Bible.
 
 ## See also
 
@@ -39,9 +39,9 @@ Son: [[Mikhah-fils-de-Shimʿi|Mīkhāh]].
 - [[Shimʿi-fils-de-Gereshon|Shimʿī, son of Géřəshōn]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, son of Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, son of Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, son of Pədāyāh]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, son of PədāYāh]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, son of Zakkūř]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, brother of Kōnanyāhū]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, brother of KōnanYāhū]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, keeper of the vineyards of Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, grandfather of Mořdŏkhay]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī, father of Yāqīm]]
@@ -58,3 +58,5 @@ Son: [[Mikhah-fils-de-Shimʿi|Mīkhāh]].
 — · שִׁמְעִי
 
 Several people bear this name; the number 8096 belongs to all of them.
+
+Nature : personne

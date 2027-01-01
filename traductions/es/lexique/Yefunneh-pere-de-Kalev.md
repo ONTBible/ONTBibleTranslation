@@ -59,3 +59,5 @@ Otra persona lo lleva.
 — · יְפֻנֶּה
 
 Varias personas llevan este nombre; el número 3312 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Zəkhařyāh, Vater von ʾĂvī
+# ZəkhařYāh, Vater von ʾĂvī
 
 ## Aussprache
 
@@ -11,13 +11,13 @@
 
 ## Der **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה). Der Name bedeutet „Yāh hat sich erinnert“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה). Der Name bedeutet „Yāh hat sich erinnert“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Großvater eines Königs
 
-Viele Männer tragen diesen Namen in der Bibel. Dieser hier hat eine Tochter, [[ʾAvi|ʾĂvī]], die [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** von [[Yehudah|Yəhūdāh]], geheiratet hat. Sein Enkel ist der **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Viele Männer tragen diesen Namen in der Bibel. Dieser hier hat eine Tochter, [[ʾAvi|ʾĂvī]], die [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** von [[Yehudah|Yəhūdāh]], geheiratet hat. Sein Enkel ist der **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
-Man kennt ihn durch einen einzigen Satz, den, der die neue Herrschaft vorstellt: das Alter des **mèlèkh**, die Dauer, dann „*der Name seiner Mutter war [[ʾAvi|ʾĂvī]], Tochter von Zəkhařyāh*“ (*2. Könige* 18:2). *2. Chronik* 29:1 sagt dasselbe. Niemand sagt, ob er in [[Yerushalayim|Yəřūshālayim]] lebte oder was seine Arbeit war.
+Man kennt ihn durch einen einzigen Satz, den, der die neue Herrschaft vorstellt: das Alter des **mèlèkh**, die Dauer, dann „*der Name seiner Mutter war [[ʾAvi|ʾĂvī]], Tochter von ZəkhařYāh*“ (*2. Könige* 18:2). *2. Chronik* 29:1 sagt dasselbe. Niemand sagt, ob er in [[Yerushalayim|Yəřūshālayim]] lebte oder was seine Arbeit war.
 
 ## Siehe auch
 
@@ -27,23 +27,23 @@ Die Tochter: [[ʾAvi|ʾĂvī]].
 
 17 weitere Personen tragen ihn.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh aus der Familie von ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh aus der Familie von Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh aus der Familie von ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, Oberhaupt unter Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, steht links von ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, zu ʾIddō gesandt]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, Sohn von ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, Sohn von Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, Sohn von Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, Sohn von Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, Sohn von Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, Sohn von Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, Sohn des Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, Trompeter beim Fest]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, der nāvīʾ]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, Vater von Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, Aufseher der Bauarbeiten am Tempel]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh aus der Familie von ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh aus der Familie von Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh aus der Familie von ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, Oberhaupt unter Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, steht links von ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, zu ʾIddō gesandt]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, Sohn von ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, Sohn von Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, Sohn von Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, Sohn von Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, Sohn von Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, Sohn von Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, Sohn des Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, Trompeter beim Fest]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, der nāvīʾ]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, Vater von Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, Aufseher der Bauarbeiten am Tempel]]
 
 ## Woher wir das wissen
 
@@ -57,3 +57,5 @@ Die Tochter: [[ʾAvi|ʾĂvī]].
 — · זְכַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2148 gehört ihnen allen.
+
+Nature : personne

@@ -30,3 +30,5 @@ Taḥpənés（タʿㇵペ˘ネーㇲ）は[[Parʿoh-au-temps-de-Shelomoh|Pařʿ
 ## Source
 
 8472 · תַּחְפְּנֵיס
+
+Nature : personne

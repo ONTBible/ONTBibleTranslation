@@ -37,9 +37,9 @@ Are they the same men? *1 Kings* also speaks of “*sons of [[Maḥol|Māḥōl]
 
 ## A clan that lasts
 
-In the desert, the descendants of Zèřaḥ form one of the clans of [[Yehudah|Yəhūdāh]] (*Numbers* 26:20). After the return from [[Bavel|Bāvèl]], six hundred and ninety of them live in [[Yerushalayim|Yəřūshālayim]], with [[Yeʿuʾel|Yəʿūʾél]] (*1 Chronicles* 9:6).
+In the desert, the descendants of Zèřaḥ form one of the clans of [[Yehudah|Yəhūdāh]] (*Numbers* 26:20). After the return from [[Bavel|Bāvèl]], six hundred and ninety of them live in [[Yerushalayim|Yəřūshālayim]], with [[Yeʿuʾel|YəʿūʾÉl]] (*1 Chronicles* 9:6).
 
-Another, [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], stands “*at the hand of the **mèlèkh**, for every matter of the people*” (*Nehemiah* 11:24). He deals with the king of [[Paras|Pāřas]] in what concerns his own people.
+Another, [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]], stands “*at the hand of the **mèlèkh**, for every matter of the people*” (*Nehemiah* 11:24). He deals with the king of [[Paras|Pāřas]] in what concerns his own people.
 
 ## In Greek
 
@@ -63,7 +63,7 @@ Five other people bear it.
 
 - [[Zeraḥ-de-Kush|Zèřaḥ of Kūsh]]
 - [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ, son of Shimʿōn]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, son of Řəʿūʾél]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, son of ŘəʿūʾÉl]]
 - [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ, son of ʿIddō]]
 - [[Zeraḥ-pere-de-Yovav|Zèřaḥ, father of Yōvāv]]
 
@@ -81,3 +81,5 @@ Five other people bear it.
 G2196 · Ζάρα
 
 Several people bear this name; the number 2226 belongs to all of them.
+
+Nature : personne

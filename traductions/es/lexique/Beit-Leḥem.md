@@ -24,7 +24,7 @@ El relato pasa por allí con duelos y nacimientos:
 
 - [[Řāḥél]] muere de parto en el camino, y la entierran allí; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] levanta una estela sobre su tumba (*Génesis* 35:16-20);
 - un hambre empuja a [[ʾĔlīmèlèkh]] y a [[Naʿomi|Noʿŏmī]] fuera de ==la casa del pan==; [[Naʿomi|Noʿŏmī]] vuelve allí vacía, con [[Rut|Řūth]], al comienzo de la siega de la cebada (*Rut* 1:1-22);
-- [[Shemuʾel|Shəmūʾél]] viene allí a ungir al más joven de los hijos de [[Yishai|Yishay]], al que habían dejado con los animales: [[Dāwid]] (*1 Samuel* 16:1-13).
+- [[Shemuʾel|ShəmūʾÉl]] viene allí a ungir al más joven de los hijos de [[Yishai|Yishay]], al que habían dejado con los animales: [[Dāwid]] (*1 Samuel* 16:1-13).
 
 ### El agua de la puerta
 
@@ -32,7 +32,7 @@ Años más tarde, [[Dāwid]] está escondido en una cueva, y una guarnición de 
 
 ### La pequeña entre los millares
 
-*Miqueas* 5:1 (5:2) se dirige a ella: «*y tú, Béth Lèḥèm [[ʾEfratah|ʾÈfřāthāh]], pequeña para contar entre los millares de* [[Yehudah|Yəhūdāh]], *de ti saldrá para mí el que gobernará* [[Yisřāʾél]] *— y sus orígenes son de antaño, de los días* de **ʿōlām**.» *Mateo* 2 cita este versículo para el nacimiento de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]; *Lucas* 2:4 llama a Béth Lèḥèm «*la ciudad de* [[Dāwid]]». Y cuando el rey hace matar a los niños del pueblo, *Mateo* 2:18 retoma *Jeremías* 31:15 — ==[[Řāḥél]] llora a sus hijos== — la que está enterrada en ese camino.
+*Miqueas* 5:1 (5:2) se dirige a ella: «*y tú, Béth Lèḥèm [[ʾEfratah|ʾÈfřāthāh]], pequeña para contar entre los millares de* [[Yehudah|Yəhūdāh]], *de ti saldrá para mí el que gobernará* [[YisřāʾÉl]] *— y sus orígenes son de antaño, de los días* de **ʿōlām**.» *Mateo* 2 cita este versículo para el nacimiento de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]; *Lucas* 2:4 llama a Béth Lèḥèm «*la ciudad de* [[Dāwid]]». Y cuando el rey hace matar a los niños del pueblo, *Mateo* 2:18 retoma *Jeremías* 31:15 — ==[[Řāḥél]] llora a sus hijos== — la que está enterrada en ese camino.
 
 ## En griego
 
@@ -66,3 +66,5 @@ Béth Lèḥèm
 
 1035 · בֵּית לֶחֶם
 G965 · Βηθλέεμ
+
+Nature : lieu

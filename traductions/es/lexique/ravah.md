@@ -46,7 +46,7 @@ La primera anuncia una pena; las otras dos, una promesa. ==La criada que huye re
 
 ## Un rey tiene miedo
 
-Al principio del *Éxodo*, la fórmula se ha cumplido: los hijos de [[Yisraʾel|Yisřāʾél]] «*dieron fruto, pulularon, se hicieron numerosos*» (*Éxodo* 1:7). [[Parʿoh|Pařʿoh]] los mira y se inquieta. Hay que pararlos, «*no sea que se hagan numerosos*» (1:10). Los aplasta a trabajo.
+Al principio del *Éxodo*, la fórmula se ha cumplido: los hijos de [[Yisraʾel|YisřāʾÉl]] «*dieron fruto, pulularon, se hicieron numerosos*» (*Éxodo* 1:7). [[Parʿoh|Pařʿoh]] los mira y se inquieta. Hay que pararlos, «*no sea que se hagan numerosos*» (1:10). Los aplasta a trabajo.
 
 «*Cuanto más los doblegaban, más numerosos se hacían*» (1:12). ==El rey pelea contra un verbo.==
 

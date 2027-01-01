@@ -48,3 +48,5 @@ The verb heard in it: **shālīaḥ**.
 
 7974 · שֶׁלַח
 G4527 · Σαλά
+
+Nature : personne

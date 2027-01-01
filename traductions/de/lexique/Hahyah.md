@@ -43,3 +43,5 @@ Wen die Versammlung schickt: [[Mahaway]].
 Langue : araméen
 
 Der Name ist aramäisch. Man liest ihn auf den Fragmenten von Qumran, ohne Vokale (4Q203, 4Q530). Er steht in keinem Buch des hebräischen Textes: Deshalb hat er keine Nummer.
+
+Nature : personne

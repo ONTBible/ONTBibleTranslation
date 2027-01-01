@@ -17,21 +17,21 @@ Taḥpanḥés（塔合帕恩黑斯）守着 [[Mitsrayim|Mitsřayim]]（米茨�
 
 ## 逃跑的人
 
-[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）刚刚被毁。[[Bavel|Bāvèl]]（巴¯苇勒）留下一个总督，[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（葛达勒雅¯胡¯），他刚刚被人杀了。剩下的人害怕受罚（*耶利米书* 41:18）。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）叫他们不要走。他们还是走了，==还把他一起带走==，连同 [[Barukh|Bāřūkh]]（巴¯噜¯赫）。“*他们一直来到* Taḥpanḥés（塔合帕恩黑斯）”（*耶利米书* 43:5-7）。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）刚刚被毁。[[Bavel|Bāvèl]]（巴¯苇勒）留下一个总督，[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（葛达勒雅¯胡¯），他刚刚被人杀了。剩下的人害怕受罚（*耶利米书* 41:18）。[[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）叫他们不要走。他们还是走了，==还把他一起带走==，连同 [[Barukh|Bāřūkh]]（巴¯噜¯赫）。“*他们一直来到* Taḥpanḥés（塔合帕恩黑斯）”（*耶利米书* 43:5-7）。
 
 ## 铺砖下面的石头
 
-[[Parʿoh|Pařʿoh]]（帕尔俄°）在城里有一所宅子。**YHWH** 吩咐 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）拿几块大石头，埋在门口铺砖的地面下。要让一些 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）人看着他做。
+[[Parʿoh|Pařʿoh]]（帕尔俄°）在城里有一所宅子。**YHWH** 吩咐 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）拿几块大石头，埋在门口铺砖的地面下。要让一些 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）人看着他做。
 
 然后他要开口说：[[Nevukhadnettsar|Nəvūkhadnètstsař]]（讷武¯桦德聂茨察尔）会一直来到这里，“*我要把他的宝座安在这些石头上面*”（*耶利米书* 43:8-10）。他们以为和 [[Bavel|Bāvèl]]（巴¯苇勒）之间隔了一道边界。[[Bavel|Bāvèl]]（巴¯苇勒）会越过这道边界。
 
 ## 砖砌的平台
 
-1886 年，考古学家 Flinders Petrie 发掘了这座土丘。他找到一座堡垒，堡垒前面有一大片砖砌的平台。他认为这就是 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）的那片铺砖地面。有可能，但没有得到证明。当地人把这处废墟叫作“[[Ioudaioi|Yəhūdī]]（耶胡¯迪¯）女儿的城堡”。
+1886 年，考古学家 Flinders Petrie 发掘了这座土丘。他找到一座堡垒，堡垒前面有一大片砖砌的平台。他认为这就是 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）的那片铺砖地面。有可能，但没有得到证明。当地人把这处废墟叫作“[[Ioudaioi|Yəhūdī]]（耶胡¯迪¯）女儿的城堡”。
 
 ## 另见
 
-来到那里的人：[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）、[[Barukh|Bāřūkh]]（巴¯噜¯赫）、[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（约¯海¯纳¯恩）。他们躲避的人：[[Nevukhadnettsar|Nəvūkhadnètstsař]]（讷武¯桦德聂茨察尔）。
+来到那里的人：[[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）、[[Barukh|Bāřūkh]]（巴¯噜¯赫）、[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（约¯海¯纳¯恩）。他们躲避的人：[[Nevukhadnettsar|Nəvūkhadnètstsař]]（讷武¯桦德聂茨察尔）。
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@ Taḥpanḥés（塔合帕恩黑斯）守着 [[Mitsrayim|Mitsřayim]]（米茨�
 ## Source
 
 8471 · תַּחְפַּנְחֵס
+
+Nature : lieu

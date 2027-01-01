@@ -12,7 +12,7 @@ Der (*oiketēs* / οἰκέτης) ist der Diener des Hauses, *oikos*. Das Wort 
 
 [[Kornelios|Kornēlios]] ruft zwei seiner *oiketai* und einen Soldaten und schickt sie [[Kefaʾ|Kéfāʾ]] holen (*Apostelgeschichte* 10:7).
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 28 der 32 verglichenen Stellen (*ʿèvèd* / עֶבֶד | *oiketēs* / οἰκέτης) wieder, den Knecht oder Sklaven. Dieses Wort hat das Hebräische, wenn es [[Yisraʾel|Yisřāʾél]] daran erinnert, was es in [[Mitsrayim|Mitsřayim]] war (*Deuteronomium* 5:15).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 28 der 32 verglichenen Stellen (*ʿèvèd* / עֶבֶד | *oiketēs* / οἰκέτης) wieder, den Knecht oder Sklaven. Dieses Wort hat das Hebräische, wenn es [[Yisraʾel|YisřāʾÉl]] daran erinnert, was es in [[Mitsrayim|Mitsřayim]] war (*Deuteronomium* 5:15).
 
 Wo ein *oiketēs* ist, da ist auch ein Herr, dem er Antwort schuldet: „*Kein* oiketēs *kann zwei Herren dienen*“ (*Lukas* 16:13). [[Shaʾul-de-Tarsos|Shāʾūl]] bremst damit die, die einen anderen wegen seines Essens verurteilen: „*Du, wer bist du, dass du über den* oiketēn *eines anderen urteilst?*“ (*Römer* 14:4).
 

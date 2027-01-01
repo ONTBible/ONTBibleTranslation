@@ -58,3 +58,5 @@ Nine other people bear it.
 G1648 · Ἐλεάζαρ
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

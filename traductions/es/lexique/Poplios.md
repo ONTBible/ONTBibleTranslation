@@ -26,3 +26,5 @@ Su padre está en cama, con fiebre y enfermo del vientre. [[Shaʾul-de-Tarsos|Sh
 G4196 · Πόπλιος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Πόπλιος.
+
+Nature : personne

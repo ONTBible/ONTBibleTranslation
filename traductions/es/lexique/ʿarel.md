@@ -33,7 +33,7 @@ Pero la Biblia no se queda en el cuerpo. Emplea la palabra para ==todo lo que es
 - El oído. «*Su oído es* ʿăřélāh, *no pueden escuchar*» (*Jeremías* 6:10).
 - El corazón. *Levítico* 26:41 habla de un **lévāv** **ʿāřél** que termina por doblegarse.
 
-Y ahí la palabra se da la vuelta. Jeremías hace la lista de los pueblos vecinos, y mete en ella al suyo. Luego concluye: todos los **gōyim** son *ʿăřélīm*, y «*toda la casa de [[Yisraʾel|Yisřāʾél]] es **ʿāřél** de corazón*» (*Jeremías* 9:25 (9:26)). ==Los que llevaban la marca en la piel se creían dentro.==
+Y ahí la palabra se da la vuelta. Jeremías hace la lista de los pueblos vecinos, y mete en ella al suyo. Luego concluye: todos los **gōyim** son *ʿăřélīm*, y «*toda la casa de [[Yisraʾel|YisřāʾÉl]] es **ʿāřél** de corazón*» (*Jeremías* 9:25 (9:26)). ==Los que llevaban la marca en la piel se creían dentro.==
 
 ## Abrir
 

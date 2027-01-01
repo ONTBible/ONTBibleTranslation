@@ -37,3 +37,5 @@ The island: [[Kupros]]. The other end of the island: [[Pafos]]. The travellers: 
 G4529 · Σαλαμίς
 
 This name comes to us only from the Greek.
+
+Nature : lieu

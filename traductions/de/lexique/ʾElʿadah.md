@@ -32,3 +32,5 @@ Der Sohn: [[Taḥat-fils-d-ʾElʿadah|Taḥath]].
 ## Source
 
 497 · אֶלְעָדָה
+
+Nature : personne

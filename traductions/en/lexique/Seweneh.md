@@ -16,7 +16,7 @@
 
 As you go up the Nile, Səwénéh is the last city of [[Mitsrayim|Mitsřayim]]. There, rocks block the river: it is the first cataract. After that, [[Koush|Kūsh]] begins.
 
-The **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]] uses it to say “the whole country”. [[Mitsrayim|Mitsřayim]] will be ruined “*from [[Migdol]] to* Səwénéh, *and as far as the border of* [[Koush|Kūsh]]” (*Ezekiel* 29:10). [[Migdol]] is at the other end, near the sea. ==It is like saying: from one end to the other, leaving nothing out.== He says it again a little further on (*Ezekiel* 30:6).
+The **nāvīʾ** [[Yeḥezqeʾl|YəḥèzqÉʾl]] uses it to say “the whole country”. [[Mitsrayim|Mitsřayim]] will be ruined “*from [[Migdol]] to* Səwénéh, *and as far as the border of* [[Koush|Kūsh]]” (*Ezekiel* 29:10). [[Migdol]] is at the other end, near the sea. ==It is like saying: from one end to the other, leaving nothing out.== He says it again a little further on (*Ezekiel* 30:6).
 
 ## Yəhūdīm beside the cataract
 
@@ -24,7 +24,7 @@ An island, Elephantine, lies across from the city. Papyri have been found there.
 
 ## See also
 
-The country that ends there: [[Mitsrayim|Mitsřayim]]. The one that begins: [[Koush|Kūsh]]. The one who names it: [[Yeḥezqeʾl|Yəḥèzqéʾl]].
+The country that ends there: [[Mitsrayim|Mitsřayim]]. The one that begins: [[Koush|Kūsh]]. The one who names it: [[Yeḥezqeʾl|YəḥèzqÉʾl]].
 
 ## How we know this
 
@@ -36,3 +36,5 @@ The country that ends there: [[Mitsrayim|Mitsřayim]]. The one that begins: [[Ko
 ## Source
 
 5482 · סְוֵנֵה
+
+Nature : lieu

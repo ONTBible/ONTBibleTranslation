@@ -17,3 +17,5 @@ The text does not give her name and does not say in which house she served. It d
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

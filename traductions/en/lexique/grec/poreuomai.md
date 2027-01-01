@@ -22,7 +22,7 @@ You can hear it in a way of telling things. Hebrew likes to say “go and do”.
 
 ### Walking is living
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] and [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] are **tsaddīqīm**, “poreuomenoi *in all the commandments and rules of the Lord*” (*Luke* 1:6). They are not traveling. Here the way you live your life is spoken of as a walk. The *Tōřāh* already talks this way: to keep the commandments is “*to walk in his ways*” (*Deuteronomy* 8:6).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] and [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] are **tsaddīqīm**, “poreuomenoi *in all the commandments and rules of the Lord*” (*Luke* 1:6). They are not traveling. Here the way you live your life is spoken of as a walk. The *Tōřāh* already talks this way: to keep the commandments is “*to walk in his ways*” (*Deuteronomy* 8:6).
 
 The walk can take another road. In the past, **ʾĔlohīm** let all the **gōyim** “poreuesthai *in their own ways*” (*Acts of the Apostles* 14:16).
 

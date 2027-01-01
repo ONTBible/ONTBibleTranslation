@@ -47,3 +47,5 @@ Die Städte: [[Efesos]], [[Pergamos]], [[Miletos|Milētos]], [[Troas|Trōas]], [
 G773 · Ἀσία
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

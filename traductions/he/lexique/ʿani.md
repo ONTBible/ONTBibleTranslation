@@ -69,7 +69,7 @@
 
 ## Formes
 
-ʿani · ʿaniyyim · ʿaniyyei · ʿaniyyah · he-ʿani · le-ʿani · la-ʿaniyyekha · me-ʿani · ha-ʿaniyyim · we-ʿani
+ʿani · ʿaniyyah · he-ʿani · le-ʿani · me-ʿani · we-ʿani
 
 ## Source
 

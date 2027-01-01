@@ -30,3 +30,5 @@ House: [[Shizaʾ|Shīzāʾ]], the father.
 ## Source
 
 5721 · עֲדִינָא
+
+Nature : personne

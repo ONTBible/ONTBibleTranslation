@@ -23,7 +23,7 @@ La palabra viene de **gāvař**, prevalecer. El **gibbōř** es el hombre que pr
 
 ## Una palabra para los anales
 
-Cuando un reinado termina, el libro de los Reyes remite a unos archivos. De diez reyes nombra la **gəvūřāh**, sus hazañas, y a veces precisa: «*cómo hizo la guerra*» (*2 Reyes* 14:28). De [[Ḥizqiyyahu|Ḥizqiyyāhū]] cuenta otra cosa: «*toda su **gəvūřāh**, y cómo hizo el estanque y el canal, y llevó las aguas a la ciudad*» (*2 Reyes* 20:20).
+Cuando un reinado termina, el libro de los Reyes remite a unos archivos. De diez reyes nombra la **gəvūřāh**, sus hazañas, y a veces precisa: «*cómo hizo la guerra*» (*2 Reyes* 14:28). De [[Ḥizqiyyahu|ḤizqiYYāhū]] cuenta otra cosa: «*toda su **gəvūřāh**, y cómo hizo el estanque y el canal, y llevó las aguas a la ciudad*» (*2 Reyes* 20:20).
 
 Un sabio vio el límite de esta fuerza. Una ciudad pequeña, pocos hombres dentro; un gran rey la asedia. Un pobre la salva con su **ḥokhmāh**, y nadie se acuerda de él. «*Más vale la **ḥokhmāh** que la **gəvūřāh***», concluye, y añade que la **ḥokhmāh** del pobre es despreciada (*Eclesiastés* 9:14-16).
 
@@ -45,7 +45,7 @@ Y cuando ese pueblo busca caballos y aliados, **YHWH** le responde:
 
 Es *Isaías* 30:15. ==La fuerza está donde nadie iría a buscarla: en gente que ya no corre.== La respuesta llega en el versículo siguiente: no, huiremos a caballo.
 
-«*Que el **gibbōř** no se alabe de su **gəvūřāh***», dice [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 9:22 (9:23)). Que se alabe más bien de conocer al que hace el **ḥèsèd**, el **mishpāt** y la **tsədāqāh**.
+«*Que el **gibbōř** no se alabe de su **gəvūřāh***», dice [[Yirmeyahu|YiřməYāhū]] (*Jeremías* 9:22 (9:23)). Que se alabe más bien de conocer al que hace el **ḥèsèd**, el **mishpāt** y la **tsədāqāh**.
 
 ## En plural: lo que ha hecho
 
@@ -65,7 +65,7 @@ De ahí viene el nombre que la ONT da al libro de los Hechos: *Gəvūřōth ha-N
 
 ## Formes
 
-gəvūřāh · gəvūřōth
+gəvūřāh
 
 ## Source
 

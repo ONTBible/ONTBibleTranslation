@@ -32,3 +32,5 @@
 ## Source
 
 2807 · חֲשֻׁבָה
+
+Nature : personne

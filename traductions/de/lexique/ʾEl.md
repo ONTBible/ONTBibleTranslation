@@ -14,7 +14,7 @@ Geh von Ugarit an der Küste Syriens bis nach Babylon. Die Sprachen wechseln, da
 
 In Ugarit ist daraus auch ==der Name eines Einzelnen== geworden. Auf den Tafeln ist **ʾÉl** ein alter Vater mit grauem Bart. Man nennt ihn „*Vater der Götter*“ und „*Schöpfer der Geschöpfe*“. Er hat eine Gefährtin, [[ʾAsherah|ʾAthirat]]. Er leitet den Rat der Götter, und wenn ein anderer herrschen soll, muss er zustimmen.
 
-Beides kannst du im Deutschen nachmachen: „ein Gott“ ist irgendeiner, „Gott“ ohne Artikel klingt wie ein Name. ==Auch *ʾÉl* kann eine Art von Wesen nennen oder ein einziges.== Das Hebräische hat beides geerbt. Es sagt *ʾÉl* vom Gott von [[Yisraʾel|Yisřāʾél]], und es sagt *ʾÉl* von der Figur, die ein Handwerker gerade gegossen hat (Jesaja 44:10).
+Beides kannst du im Deutschen nachmachen: „ein Gott“ ist irgendeiner, „Gott“ ohne Artikel klingt wie ein Name. ==Auch *ʾÉl* kann eine Art von Wesen nennen oder ein einziges.== Das Hebräische hat beides geerbt. Es sagt *ʾÉl* vom Gott von [[Yisraʾel|YisřāʾÉl]], und es sagt *ʾÉl* von der Figur, die ein Handwerker gerade gegossen hat (Jesaja 44:10).
 
 Woher das Wort selbst kommt, weiß niemand. Vorgeschlagen wurden „stark sein“, „vorne sein“ und „der, zu dem man sich hinstreckt“. Durchgesetzt hat sich nichts davon.
 
@@ -30,7 +30,7 @@ Hätte der Text ein eigenes Wort erfunden, gäbe es diese Szene nicht.
 
 ## **ʾĔlohīm** ist ein anderes Wort
 
-**ʾĔlohīm** sieht aus wie eine Mehrzahl. Spricht der Text vom Gott von [[Yisraʾel|Yisřāʾél]], behandelt er es aber meistens als Einzahl. Die eigentliche Einzahl dazu heißt *ʾĕlōah*, nicht *ʾÉl*. Die Wörter ähneln sich; ob sie aus derselben Wurzel kommen, ist umstritten.
+**ʾĔlohīm** sieht aus wie eine Mehrzahl. Spricht der Text vom Gott von [[Yisraʾel|YisřāʾÉl]], behandelt er es aber meistens als Einzahl. Die eigentliche Einzahl dazu heißt *ʾĕlōah*, nicht *ʾÉl*. Die Wörter ähneln sich; ob sie aus derselben Wurzel kommen, ist umstritten.
 
 Sie sind auch nicht an denselben Orten zu Hause. *ʾÉl* steht 245-mal, und es liebt die Dichtung: 77-mal in den *Psalmen*, 56-mal in *Hiob*. In der Erzählung hat es fast immer ein zweites Wort bei sich, das es näher bestimmt: **ʾÉl ʿÈlyōn**, **ʾÉl Shadday**, **ʾÉl Řŏʾī**. **ʾĔlohīm** ist das Wort für alle Tage.
 
@@ -38,9 +38,9 @@ Sie sind auch nicht an denselben Orten zu Hause. *ʾÉl* steht 245-mal, und es l
 
 Am lebendigsten ist *ʾÉl* in den **shémōth**. Ein solcher Name ist oft ein kurzer Satz:
 
-- [[Mīkhāʾél]], im Deutschen Michael — ==wer ist wie **ʾÉl**?== Eine Frage, und sie wartet auf die Antwort „niemand“.
-- [[Řāfāʾél]], im Deutschen Raphael — ==**ʾÉl** heilt==.
-- [[Yishmāʿéʾl]] — ==**ʾÉl** hört==. Die Erzählung von [[Hāgāř]] in der Wüste beweist es, noch bevor das Kind geboren ist.
+- [[MīkhāʾÉl]], im Deutschen Michael — ==wer ist wie **ʾÉl**?== Eine Frage, und sie wartet auf die Antwort „niemand“.
+- [[ŘāfāʾÉl]], im Deutschen Raphael — ==**ʾÉl** heilt==.
+- [[YishmāʿÉʾl]] — ==**ʾÉl** hört==. Die Erzählung von [[Hāgāř]] in der Wüste beweist es, noch bevor das Kind geboren ist.
 - [[Bařaqel]] — ==Blitz von **ʾÉl**==. So heißt ein Vater von **gibbarayaʾ**.
 - [[Bet-ʾEl|Béth-ʾÉl]] — ==Haus von **ʾÉl**==. Das ist ein Ort, kein Mensch.
 
@@ -48,7 +48,7 @@ Wer in diesen Erzählungen jemanden ruft, ==spricht einen Satz über **ʾÉl** a
 
 ## Die Nichtse
 
-Ein Wort klingt ganz ähnlich: *ʾĕlīlīm*, die falschen Götter, „die Nichtse“. *Yəshaʿyāhū* verwendet es zehnmal. Ein Psalm stellt die Klänge nebeneinander: „*denn alle* **ʾĕlohīm** *der Völker sind* ʾĕlīlīm“ (Psalmen 96:5). „Götter“ und „Götzen“ liegen im Deutschen ähnlich nah beieinander. Nur sagt „Götze“ nicht, dass da gar nichts ist.
+Ein Wort klingt ganz ähnlich: *ʾĕlīlīm*, die falschen Götter, „die Nichtse“. *YəshaʿYāhū* verwendet es zehnmal. Ein Psalm stellt die Klänge nebeneinander: „*denn alle* **ʾĕlohīm** *der Völker sind* ʾĕlīlīm“ (Psalmen 96:5). „Götter“ und „Götzen“ liegen im Deutschen ähnlich nah beieinander. Nur sagt „Götze“ nicht, dass da gar nichts ist.
 
 ## Siehe auch
 
@@ -56,7 +56,7 @@ Die Verbindungen, die jeweils einen eigenen Eintrag haben: **ʾÉl ʿÈlyōn**, 
 
 Das Wort für alle Tage: **ʾĔlohīm**, und was die beiden trennt.
 
-Die Träger: [[Mīkhāʾél]], [[Řāfāʾél]], [[Yishmāʿéʾl]], [[Bařaqel]], [[Bet-ʾEl|Béth-ʾÉl]] und alle, deren Name mit dieser Silbe endet.
+Die Träger: [[MīkhāʾÉl]], [[ŘāfāʾÉl]], [[YishmāʿÉʾl]], [[Bařaqel]], [[Bet-ʾEl|Béth-ʾÉl]] und alle, deren Name mit dieser Silbe endet.
 
 Was er nicht ist: *ʾĕlīlīm*, die Nichtse.
 
@@ -73,4 +73,4 @@ Was er nicht ist: *ʾĕlīlīm*, die Nichtse.
 
 410 · אֵל
 
-Nature : mot
+Nature : nom divin

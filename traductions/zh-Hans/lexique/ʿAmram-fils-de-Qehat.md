@@ -30,13 +30,13 @@
 
 他的后代是 [[Qehat|Qəhāth]]（客哈¯思）的四个家族之一（*民数记* 3:27）。在荒漠里，这些家族用肩膀抬最珍贵的东西：**YHWH** 的约柜、桌子、灯台。
 
-[[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）和他的儿子们被分别出来，要在 **YHWH** 面前烧香，奉他的名祝福（*历代志上* 23:13）。[[Mosheh|Moshèh]]（摩榭°）的儿子们没有这个职分：他们和 [[Lewi|Léwī]]（莱威¯）支派其余的人算在一起。他们的一个后代 [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]]（舍武¯埃勒），在 [[Dawid|Dāwid]]（达¯威德）的时代看管库房（*历代志上* 26:24）。
+[[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）和他的儿子们被分别出来，要在 **YHWH** 面前烧香，奉他的名祝福（*历代志上* 23:13）。[[Mosheh|Moshèh]]（摩榭°）的儿子们没有这个职分：他们和 [[Lewi|Léwī]]（莱威¯）支派其余的人算在一起。他们的一个后代 [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]]（舍武¯埃勒），在 [[Dawid|Dāwid]]（达¯威德）的时代看管库房（*历代志上* 26:24）。
 
 ## 另见
 
 家人：父亲 [[Qehat|Qəhāth]]（客哈¯思）。
 
-兄弟：[[Yitshar|Yitshāř]]（易茨哈¯尔）、[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）和 [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（伍兹济¯埃勒）。
+兄弟：[[Yitshar|Yitshāř]]（易茨哈¯尔）、[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）和 [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（伍兹济¯埃勒）。
 
 **ʾishshāh**（以什沙¯°）：[[Yokheved|Yōkhèvèd]]（约¯淮苇德）。
 
@@ -60,3 +60,5 @@
 — · עַמְרָם
 
 叫这个名字的不止一个人；编号 6019 是他们共用的。
+
+Nature : personne

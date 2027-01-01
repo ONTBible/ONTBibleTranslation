@@ -1,4 +1,4 @@
-# Bèn-Hădad, master of Ḥăzāʾél
+# Bèn-Hădad, master of ḤăzāʾÉl
 
 ## Pronunciation
 
@@ -20,16 +20,16 @@ One night, his soldiers think they hear chariots and horses. They think a foreig
 
 ## “Shall I live?”
 
-Later, Bèn-Hădad is ill at [[Dammeseq|Dammèsèq]]. He learns that [[ʾElishaʿ|ʾĔlīshāʿ]] is in the city. He sends [[Ḥazaʾel|Ḥăzāʾél]] to him, with forty camels loaded with presents and this question: “*Shall I live, after this illness?*” (*2 Kings* 8:9).
+Later, Bèn-Hădad is ill at [[Dammeseq|Dammèsèq]]. He learns that [[ʾElishaʿ|ʾĔlīshāʿ]] is in the city. He sends [[Ḥazaʾel|ḤăzāʾÉl]] to him, with forty camels loaded with presents and this question: “*Shall I live, after this illness?*” (*2 Kings* 8:9).
 
-[[ʾElishaʿ|ʾĔlīshāʿ]] answers two things. The **mèlèkh** may recover from his illness, and yet **YHWH** has shown that he will die. [[Ḥazaʾel|Ḥăzāʾél]] reports only the first part. ==The next day, a blanket soaked in water is spread over the face of the sick man==, and he dies. [[Ḥazaʾel|Ḥăzāʾél]] reigns in his place (*2 Kings* 8:15).
+[[ʾElishaʿ|ʾĔlīshāʿ]] answers two things. The **mèlèkh** may recover from his illness, and yet **YHWH** has shown that he will die. [[Ḥazaʾel|ḤăzāʾÉl]] reports only the first part. ==The next day, a blanket soaked in water is spread over the face of the sick man==, and he dies. [[Ḥazaʾel|ḤăzāʾÉl]] reigns in his place (*2 Kings* 8:15).
 
 ## The same name
 
 Two other people bear it.
 
 - [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad, son of Tavřimmon]]
-- [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad, son of Ḥăzāʾél]]
+- [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad, son of ḤăzāʾÉl]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Two other people bear it.
 — · בֶּן־הֲדַד
 
 Several people bear this name; the number 1130 belongs to all of them.
+
+Nature : personne

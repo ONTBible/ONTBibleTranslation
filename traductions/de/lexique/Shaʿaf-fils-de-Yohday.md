@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · שַׁעַף
 
 Mehrere Personen tragen diesen Namen; die Nummer 8174 gehört ihnen allen.
+
+Nature : personne

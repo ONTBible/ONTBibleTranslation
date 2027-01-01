@@ -33,3 +33,5 @@ Un pueblo ha conservado el nombre, a unos diez kilómetros de [[Natsrat|Nātsřa
 — · בֵּית לֶחֶם
 
 El número 1035 sirve también para [[Beit-Leḥem|la ciudad de Dāwid]].
+
+Nature : lieu

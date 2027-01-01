@@ -28,3 +28,5 @@ Der Brief an die Leute in [[Kolossai]] endet fast mit einem Befehl, den die Vers
 G751 · Ἄρχιππος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἄρχιππος.
+
+Nature : personne

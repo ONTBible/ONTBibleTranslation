@@ -14,7 +14,7 @@
 
 ## Al frente de los servidores del santuario
 
-Los [[Netinim|nəthīnīm]], «los dados», ayudan a los [[Lewi|Ləwiyyim]] en la casa de Dios. En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] viven en [[ʿOfel|ʿOfèl]], muy cerca de la Puerta del Agua (*Nehemías* 3:26). Tsīḥāʾ y [[Gishpaʾ|Gishpāʾ]] los dirigen (*Nehemías* 11:21).
+Los [[Netinim|nəthīnīm]], «los dados», ayudan a los [[Lewi|Ləwiyyim]] en la casa de Dios. En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] viven en [[ʿOfel|ʿOfèl]], muy cerca de la Puerta del Agua (*Nehemías* 3:26). Tsīḥāʾ y [[Gishpaʾ|Gishpāʾ]] los dirigen (*Nehemías* 11:21).
 
 En la lista de los [[Netinim|nəthīnīm]] que volvieron de [[Bavel|Bāvèl]], la primera familia es la de los [[Tsiḥaʾ-ancêtre-d-une-famille-du-premier-retour|hijos de Tsīḥāʾ]] (*Esdras* 2:43). Quizá él sea su jefe, designado por el nombre de su familia. El texto no lo precisa.
 
@@ -36,3 +36,5 @@ Otra persona lo lleva.
 — · צִיחָא
 
 Varias personas llevan este nombre; el número 6727 es el de todas ellas.
+
+Nature : personne

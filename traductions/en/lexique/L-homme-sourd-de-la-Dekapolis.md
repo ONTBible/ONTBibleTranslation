@@ -21,3 +21,5 @@ The [[Dekapolis]], “the ten cities”, is a region east of the lake of [[Galil
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

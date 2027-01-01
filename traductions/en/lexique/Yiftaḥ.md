@@ -18,15 +18,15 @@ He flees to the land of Tōv. Men with no ties gather around him and go out raid
 
 ## “You hated me”
 
-The sons of [[ʿAmmon|ʿAmmōn]] attack [[Yisraʾel|Yisřāʾél]]. The elders of [[Gilʿad|Gilʿād]] then go to fetch the man who was driven out. Yiftāḥ answers them: “*Is it not you who hated me and drove me out of my father's house? Why do you come to me now that you are in distress?*” (*Judges* 11:7).
+The sons of [[ʿAmmon|ʿAmmōn]] attack [[Yisraʾel|YisřāʾÉl]]. The elders of [[Gilʿad|Gilʿād]] then go to fetch the man who was driven out. Yiftāḥ answers them: “*Is it not you who hated me and drove me out of my father's house? Why do you come to me now that you are in distress?*” (*Judges* 11:7).
 
 He negotiates. If he wins, he will be their leader. The elders swear it before **YHWH**, and the people put him at their head at [[Mitspah-de-Gilʿad|Mitspāh]].
 
 ## Messengers before the sword
 
-Yiftāḥ first sends messengers to the **mèlèkh** of the sons of [[ʿAmmon|ʿAmmōn]]: “*What is there between you and me, that you come to me to fight in my land?*” (*Judges* 11:12). The other man claims lands. [[Yisraʾel|Yisřāʾél]], he says, took them when it came up from [[Mitsrayim|Mitsřayim]].
+Yiftāḥ first sends messengers to the **mèlèkh** of the sons of [[ʿAmmon|ʿAmmōn]]: “*What is there between you and me, that you come to me to fight in my land?*” (*Judges* 11:12). The other man claims lands. [[Yisraʾel|YisřāʾÉl]], he says, took them when it came up from [[Mitsrayim|Mitsřayim]].
 
-Yiftāḥ tells him the history of the land, point by point. [[Yisraʾel|Yisřāʾél]] has lived there for three hundred years, he adds; why was nothing taken back in all that time? He concludes: may **YHWH**, the judge, judge today between us (*Judges* 11:27). The **mèlèkh** does not listen.
+Yiftāḥ tells him the history of the land, point by point. [[Yisraʾel|YisřāʾÉl]] has lived there for three hundred years, he adds; why was nothing taken back in all that time? He concludes: may **YHWH**, the judge, judge today between us (*Judges* 11:27). The **mèlèkh** does not listen.
 
 ## The door of his house
 
@@ -34,7 +34,7 @@ The **Řūaḥ** of **YHWH**, his breath, comes upon Yiftāḥ. He marches again
 
 He wins. He goes home to [[Mitspah-de-Gilʿad|Mitspāh]]. ==His daughter comes out to meet him with tambourines and dancing. She is his only child.== He tears his clothes: “*I have opened my mouth to **YHWH**, and I cannot turn back*” (*Judges* 11:35).
 
-She accepts. She asks only for two months to go and weep in the mountains with her friends, since she will have no husband. When she comes back, “*he did to her what he had promised*” (*Judges* 11:39). The story says no more. Many understand that she died. Others think that she remained without a husband, because the verse adds that she had not known a man. Every year, the daughters of [[Yisraʾel|Yisřāʾél]] go for four days to sing for her.
+She accepts. She asks only for two months to go and weep in the mountains with her friends, since she will have no husband. When she comes back, “*he did to her what he had promised*” (*Judges* 11:39). The story says no more. Many understand that she died. Others think that she remained without a husband, because the verse adds that she had not known a man. Every year, the daughters of [[Yisraʾel|YisřāʾÉl]] go for four days to sing for her.
 
 ## A word mispronounced
 
@@ -42,7 +42,7 @@ The men of [[ʾEfrayim|ʾÈfřayim]] threaten to burn down Yiftāḥ's house: he
 
 The people of [[Gilʿad|Gilʿād]] guard the crossings of the [[Yarden|Yařdén]]. They make every fugitive say *shibbolèth*. Whoever says *sibbolèth* is from [[ʾEfrayim|ʾÈfřayim]], and he is killed (*Judges* 12:6). Forty-two thousand men fall.
 
-Yiftāḥ judges [[Yisraʾel|Yisřāʾél]] for six years, then he dies. *1 Samuel* 12:11 names him among those whom **YHWH** sent to deliver the people. The letter to the *Hebrews* also mentions him (*Hebrews* 11:32).
+Yiftāḥ judges [[Yisraʾel|YisřāʾÉl]] for six years, then he dies. *1 Samuel* 12:11 names him among those whom **YHWH** sent to deliver the people. The letter to the *Hebrews* also mentions him (*Hebrews* 11:32).
 
 ## In Greek
 
@@ -69,3 +69,5 @@ House: [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]], the father.
 G2422 · Ἰεφθάε
 
 The number 3316 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne · lieu

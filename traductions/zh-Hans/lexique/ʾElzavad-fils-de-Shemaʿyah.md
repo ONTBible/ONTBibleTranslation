@@ -1,4 +1,4 @@
-# ʾÈlzāvād（艾勒扎¯瓦¯德），Shəmaʿyāh（舍玛鄂雅¯°）的儿子
+# ʾÈlzāvād（艾勒扎¯瓦¯德），ShəmaʿYāh（舍玛鄂雅¯°）的儿子
 
 ## 读音
 
@@ -14,13 +14,13 @@
 
 ## 和叔叔几乎同名
 
-ʾÈlzāvād（艾勒扎¯瓦¯德）是 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）的儿子里第四个写到的（*历代志上* 26:7）。他的叔叔叫 [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（耶荷¯扎¯瓦¯德），“**YHWH** 送了礼物”。动词是同一个，换的是上帝的名字：侄子用的是 **ʾÉl**（埃勒），叔叔用的是 **YHWH** 的一个形式。两人都是 **YHWH** 家的守门人。圣经里还有一个 [[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād]]（艾勒扎¯瓦¯德），是来投奔 [[Dawid|Dāwid]]（达¯威德）的战士（*历代志上* 12:13 (12:12)）。
+ʾÈlzāvād（艾勒扎¯瓦¯德）是 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（舍玛鄂雅¯°）的儿子里第四个写到的（*历代志上* 26:7）。他的叔叔叫 [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（耶荷¯扎¯瓦¯德），“**YHWH** 送了礼物”。动词是同一个，换的是上帝的名字：侄子用的是 **ʾÉl**（埃勒），叔叔用的是 **YHWH** 的一个形式。两人都是 **YHWH** 家的守门人。圣经里还有一个 [[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād]]（艾勒扎¯瓦¯德），是来投奔 [[Dawid|Dāwid]]（达¯威德）的战士（*历代志上* 12:13 (12:12)）。
 
 ## 另见
 
-家人：父亲 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）。
+家人：父亲 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（舍玛鄂雅¯°）。
 
-兄弟：[[ʿOtni|ʿOthnī]]（俄思尼¯）、[[Refaʾel|Řəfāʾél]]（叻法¯埃勒）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（俄¯韦德）、[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（艾˘利¯胡¯）和 [[Semakhyahu|Səmakhyāhū]]（瑟玛赫雅¯胡¯）。
+兄弟：[[ʿOtni|ʿOthnī]]（俄思尼¯）、[[Refaʾel|ŘəfāʾÉl]]（叻法¯埃勒）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（俄¯韦德）、[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（艾˘利¯胡¯）和 [[Semakhyahu|SəmakhYāhū]]（瑟玛赫雅¯胡¯）。
 
 ## 同名的人
 
@@ -39,3 +39,5 @@
 — · אֶלְזָבָד
 
 叫这个名字的不止一个人；编号 443 是他们共用的。
+
+Nature : personne

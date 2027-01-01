@@ -14,9 +14,9 @@
 
 ## The twelfth of the Ləwiyyim
 
-Zakkūř puts his seal on the people's pledge, before [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]] (*Nehemiah* 10:13 (10:12)).
+Zakkūř puts his seal on the people's pledge, before [[Shereveyah-Lewi-qui-scelle-l-engagement|ShéřévəYāh]] (*Nehemiah* 10:13 (10:12)).
 
-Another [[Zakkur-fils-de-Mattanyah|Zakkūř]] is the father of [[Ḥanan-fils-de-Zakkur|Ḥānān]], a trusted man whom [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] puts in charge of sharing out the grain, the wine and the oil among the [[Lewi|Ləwiyyim]] (*Nehemiah* 13:13). The two Zakkūř lived in about the same period. The text does not connect them, and the name was widespread: a third one rebuilt a section of the wall (*Nehemiah* 3:2).
+Another [[Zakkur-fils-de-Mattanyah|Zakkūř]] is the father of [[Ḥanan-fils-de-Zakkur|Ḥānān]], a trusted man whom [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] puts in charge of sharing out the grain, the wine and the oil among the [[Lewi|Ləwiyyim]] (*Nehemiah* 13:13). The two Zakkūř lived in about the same period. The text does not connect them, and the name was widespread: a third one rebuilt a section of the wall (*Nehemiah* 3:2).
 
 ## The same name
 
@@ -25,9 +25,9 @@ Seven other people bear it.
 - [[Zakkur-de-la-famille-de-Bigway|Zakkūř of the family of Bigway]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, son of ʾImřī]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, son of ʾĀsāf]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř, son of Mattanyāh]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, son of Yaʿăziyyāhū]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, son of Ḥammūʾél]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, son of MattanYāh]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, son of YaʿăziYYāhū]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, son of ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, father of Shammūaʿ]]
 
 ## How we know this
@@ -42,3 +42,5 @@ Seven other people bear it.
 — · זַכּוּר
 
 Several people bear this name; the number 2139 belongs to all of them.
+
+Nature : personne

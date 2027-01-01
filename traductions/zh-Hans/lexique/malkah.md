@@ -32,7 +32,7 @@
 
 ## 作过王，却没有这个词的女人
 
-有一个女人独自坐过 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王位。她叫 [[ʿAtalyah|ʿĂthalyāhū]]（亚˘撒勒雅¯胡¯）。她儿子死了；她叫人杀了王室一家，六年之久，她“*在那地* molèkhèth，*作王*”（列王纪下 11:1-3）。
+有一个女人独自坐过 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王位。她叫 [[ʿAtalyah|ʿĂthalYāhū]]（亚˘撒勒雅¯胡¯）。她儿子死了；她叫人杀了王室一家，六年之久，她“*在那地* molèkhèth，*作王*”（列王纪下 11:1-3）。
 
 故事里提到她的名字十五次。==一次也没有称她为 **malkāh**（玛勒卡¯°）。==动词，用了；名词，没有。文本没有说为什么。也许在它看来，她的位置来得不正。
 
@@ -56,7 +56,7 @@
 
 ## 我们从哪里知道
 
-- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个词在其中出现 35 次：八次说 Shəvāʾ（舍瓦¯′）的，二十五次在以斯帖记，两次在雅歌，*Tōřāh*（托¯喇¯°）里一次也没有。ʿĂthalyāhū（亚˘撒勒雅¯胡¯）的名字，是在列王纪下和历代志下里一路查下来的。
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个词在其中出现 35 次：八次说 Shəvāʾ（舍瓦¯′）的，二十五次在以斯帖记，两次在雅歌，*Tōřāh*（托¯喇¯°）里一次也没有。ʿĂthalYāhū（亚˘撒勒雅¯胡¯）的名字，是在列王纪下和历代志下里一路查下来的。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 מַלְכָּה、גְּבֶרֶת 和 גְּבִירָה 各条：在位的女王和王的妻子；女主人；贵妇人和王的母亲。
 - [Ernest Klein，*A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)，1987 年，见 מַלְכָּה 条：*mèlèkh*（麦列赫）的阴性形式。
 - 《重编国语辞典修订本》，[“女王”条](https://www.moedict.tw/%E5%A5%B3%E7%8E%8B)和[“王后”条](https://www.moedict.tw/%E7%8E%8B%E5%90%8E)：“女性的君主”；“帝王的正妻”。
@@ -64,7 +64,7 @@
 
 ## Formes
 
-malkah · ha-malkah · malkat · melakhot · məlākhōth
+malkah · ha-malkah · malkat
 
 ## Source
 

@@ -27,3 +27,5 @@ After the defeat, he is pulled out of the cave of [[Maqqedah|Maqqédāh]] with t
 ## Source
 
 6502 · פִּרְאָם
+
+Nature : personne

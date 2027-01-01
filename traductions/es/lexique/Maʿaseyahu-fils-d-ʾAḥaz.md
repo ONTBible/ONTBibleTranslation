@@ -1,4 +1,4 @@
-# Maʿăséyāhū, hijo de ʾĀḥāz
+# MaʿăséYāhū, hijo de ʾĀḥāz
 
 ## Pronunciación
 
@@ -11,21 +11,21 @@
 
 ## El **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) significa «obra de Yāhū». Yāhū es una forma corta de **YHWH**.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) significa «obra de Yāhū». Yāhū es una forma corta de **YHWH**.
 
 ## Un hijo del rey
 
-El versículo lo llama «*el hijo del **mèlèkh***». El rey es entonces [[ʾAḥaz|ʾĀḥāz]]. Unos soldados del reino del septentrión han entrado en [[Yehudah|Yəhūdāh]], y [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], uno de sus combatientes, lo mata (*2 Crónicas* 28:7). El texto no da su edad y no dice si debía reinar. Es otro hijo, [[Ḥizqiyyahu|Ḥizqiyyāhū]], quien subirá al trono después de su padre.
+El versículo lo llama «*el hijo del **mèlèkh***». El rey es entonces [[ʾAḥaz|ʾĀḥāz]]. Unos soldados del reino del septentrión han entrado en [[Yehudah|Yəhūdāh]], y [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], uno de sus combatientes, lo mata (*2 Crónicas* 28:7). El texto no da su edad y no dice si debía reinar. Es otro hijo, [[Ḥizqiyyahu|ḤizqiYYāhū]], quien subirá al trono después de su padre.
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, jefe de la ciudad de Yəřūshālayim]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, hijo de Shallum el guardián del umbral]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, hijo de ʿĂdāyāhū]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, arpista bajo Dāwid]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, oficial de ʿUzziyyāhū]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, jefe de la ciudad de Yəřūshālayim]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, hijo de Shallum el guardián del umbral]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, hijo de ʿĂdāYāhū]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, arpista bajo Dāwid]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, oficial de ʿUzziYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras cinco personas lo llevan.
 — · מַעֲשֵׂיָהוּ
 
 Varias personas llevan este nombre; el número 4641 es el de todas ellas.
+
+Nature : personne

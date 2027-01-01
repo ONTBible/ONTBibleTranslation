@@ -12,7 +12,7 @@
 
 El (*sfagion* / σφάγιον) es el animal que se degüella como ofrenda, la víctima. El griego lo emplea sobre todo en plural, *sfagia*. Se dijo también de seres humanos, entregados como víctimas por su país.
 
-Ante sus jueces, [[Stefanos]] cita a los **nəvīʾīm**: «*¿Acaso me presentaron* sfagia *y sacrificios, cuarenta años en el desierto, casa* de [[Yisraʾel|Yisřāʾél]]*?*» (*Hechos de los Apóstoles* 7:42). El giro griego espera la respuesta «no». En el hebreo de *Amós* 5:25, la palabra es *zəvāḥīm*, los sacrificios.
+Ante sus jueces, [[Stefanos]] cita a los **nəvīʾīm**: «*¿Acaso me presentaron* sfagia *y sacrificios, cuarenta años en el desierto, casa* de [[Yisraʾel|YisřāʾÉl]]*?*» (*Hechos de los Apóstoles* 7:42). El giro griego espera la respuesta «no». En el hebreo de *Amós* 5:25, la palabra es *zəvāḥīm*, los sacrificios.
 
 ## Cómo lo sabemos
 

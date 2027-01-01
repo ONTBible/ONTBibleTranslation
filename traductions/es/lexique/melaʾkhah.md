@@ -17,7 +17,7 @@
 
 ## La obra de la tienda
 
-La palabra vuelve en tropel en el Éxodo, cuando se fabrica la tienda del desierto. El artesano principal, [[Betsalʾel|Bətsalʾél]], está lleno de **ḥokhmāh**, de *təvūnāh*, de **daʿath** «*y de toda* məlāʾkhāh» (Éxodo 31:3). Talla, funde el oro, y se tejen **kəřuvīm** en las cortinas (Éxodo 36:8).
+La palabra vuelve en tropel en el Éxodo, cuando se fabrica la tienda del desierto. El artesano principal, [[Betsalʾel|BətsalʾÉl]], está lleno de **ḥokhmāh**, de *təvūnāh*, de **daʿath** «*y de toda* məlāʾkhāh» (Éxodo 31:3). Talla, funde el oro, y se tejen **kəřuvīm** en las cortinas (Éxodo 36:8).
 
 Y al final se repite la frase del Génesis: «*y* [[Mosheh|Moshèh]] **kālāh** *la* məlāʾkhāh» (Éxodo 40:33). No es lo único que se repite.
 
@@ -40,7 +40,7 @@ No creas por eso que la palabra sea cosa de artistas. Sirve para cualquier ocupa
 
 Cuando dices *sábado* ya estás diciendo *shabbāth*, aunque tu sábado sea para dormir hasta tarde. Aquí no se trata tanto de cansarse menos. Se trata de ==parar==: soltar la obra y dejarla quieta, uno mismo, los hijos, los servidores, los animales y el extranjero que está de paso.
 
-¿Qué hay que dejar, exactamente? La ley no da una lista completa. [[Yirmeyahu|Yiřməyāhū]] da un ejemplo: llevar una carga por las puertas de la ciudad (Jeremías 17:22).
+¿Qué hay que dejar, exactamente? La ley no da una lista completa. [[Yirmeyahu|YiřməYāhū]] da un ejemplo: llevar una carga por las puertas de la ciudad (Jeremías 17:22).
 
 ## Ver también
 

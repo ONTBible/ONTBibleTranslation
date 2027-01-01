@@ -32,3 +32,5 @@ Su casa: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], su padre.
 ## Source
 
 5119 · נוֹחָה
+
+Nature : personne

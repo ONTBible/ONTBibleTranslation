@@ -44,3 +44,5 @@ One other person bears it.
 G3197 · Μελχί
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

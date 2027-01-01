@@ -36,3 +36,5 @@
 ## Source
 
 3794 · כִּתִּים
+
+Nature : peuple · lieu

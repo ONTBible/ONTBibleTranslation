@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, kohén principal bajo ʿUzziyyāhū
+# ʿĂzařYāhū, kohén principal bajo ʿUzziYYāhū
 
 ## Pronunciación
 
@@ -11,26 +11,26 @@
 
 ## El **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ) significa «**YHWH** ha ayudado».
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ) significa «**YHWH** ha ayudado».
 
 ## Detiene a un mèlèkh
 
-[[ʿUzziyyahu|ʿUzziyyāhū]] se ha vuelto poderoso. Un día entra en el Templo para quemar el incienso sobre el altar. Pero solo los **kohănīm**, los hijos de [[ʾAharon|ʾAhăřon]], tienen ese cargo.
+[[ʿUzziyyahu|ʿUzziYYāhū]] se ha vuelto poderoso. Un día entra en el Templo para quemar el incienso sobre el altar. Pero solo los **kohănīm**, los hijos de [[ʾAharon|ʾAhăřon]], tienen ese cargo.
 
-ʿĂzařyāhū entra detrás de él, con ochenta **kohănīm** valientes (*2 Crónicas* 26:17). Se plantan ante él: «*Sal del santuario*» (*2 Crónicas* 26:18). El **mèlèkh** se enfurece, con el incensario en la mano. ==En ese instante, una enfermedad de la piel aparece en su frente.== ʿĂzařyāhū y los demás la ven, y lo hacen salir deprisa. Él mismo se apresura a irse (*2 Crónicas* 26:20). Seguirá enfermo hasta su muerte.
+ʿĂzařYāhū entra detrás de él, con ochenta **kohănīm** valientes (*2 Crónicas* 26:17). Se plantan ante él: «*Sal del santuario*» (*2 Crónicas* 26:18). El **mèlèkh** se enfurece, con el incensario en la mano. ==En ese instante, una enfermedad de la piel aparece en su frente.== ʿĂzařYāhū y los demás la ven, y lo hacen salir deprisa. Él mismo se apresura a irse (*2 Crónicas* 26:20). Seguirá enfermo hasta su muerte.
 
 ## El mismo nombre
 
 Otras ocho personas lo llevan.
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū, hijo de Nāthān]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, hijo de Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū, hijo de Yəhōḥānān]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū, hijo de Yəřoḥām]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, hijo de ʿŌdéd]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū, hijo de ʿŌvéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū, kohén principal bajo Ḥizqiyyāhū]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, padre de Yōʾél]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū, hijo de Nāthān]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, hijo de YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū, hijo de Yəhōḥānān]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū, hijo de Yəřoḥām]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū, hijo de ʿŌdéd]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū, hijo de ʿŌvéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū, kohén principal bajo ḤizqiYYāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū, padre de YōʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras ocho personas lo llevan.
 — · עֲזַרְיָהוּ
 
 Varias personas llevan este nombre; el número 5838 es el de todas ellas.
+
+Nature : personne

@@ -22,11 +22,11 @@ When **YHWH** promises the land to [[ʾAvřām]], he names ten peoples who live 
 
 ## Faithful neighbors
 
-We find them always very close to [[Yisraʾel|Yisřāʾél]], and almost never mixed in with it:
+We find them always very close to [[Yisraʾel|YisřāʾÉl]], and almost never mixed in with it:
 
 - the family of [[Mosheh|Moshèh]]'s father-in-law is called *Qénī* (*Judges* 1:16);
 - [[Yaʿel|Yāʿél]], the **ʾishshāh** of [[Ḥever-le-Qeni|Ḥèvèř]] the Qénī, takes a fleeing enemy commander into her tent, and kills him with a tent peg (*Judges* 4:17-21);
-- [[Shaʾul-fils-de-Qish|Shāʾūl]], before attacking their neighbors, tells them to move away: “*you acted with **ḥèsèd** toward all the sons of [[Yisraʾel|Yisřāʾél]], when they were coming up from [[Mitsřayim]]*” (*1 Samuel* 15:6).
+- [[Shaʾul-fils-de-Qish|Shāʾūl]], before attacking their neighbors, tells them to move away: “*you acted with **ḥèsèd** toward all the sons of [[Yisraʾel|YisřāʾÉl]], when they were coming up from [[Mitsřayim]]*” (*1 Samuel* 15:6).
 
 A people on the list, and yet a friend. ==What they did on the road is remembered.==
 
@@ -46,3 +46,5 @@ The similar name: [[Qayin]], and [[Tūval-Qayin]] who works bronze and iron.
 ## Source
 
 7017 · קֵינִי
+
+Nature : peuple

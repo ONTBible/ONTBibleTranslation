@@ -19,7 +19,7 @@ Die andere Liste nennt ihn *Ḥélèd*, mit demselben Vater und demselben Dorf (
 
 ## Der letzte Monat des Jahres
 
-Dieser Ḥèlday befehligt die zwölfte Abteilung des Heeres, die des zwölften Monats: vierundzwanzigtausend Mann. Er stammt von [[ʿOtniʾel|ʿOthnīʾél]] ab (*1. Chronik* 27:15). [[ʿOtniʾel|ʿOthnīʾél]] hatte zur Zeit von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] eine Stadt eingenommen und dann [[Yisraʾel|Yisřāʾél]] befreit. Die Familie hatte also schon einmal einen Kriegsmann hervorgebracht.
+Dieser Ḥèlday befehligt die zwölfte Abteilung des Heeres, die des zwölften Monats: vierundzwanzigtausend Mann. Er stammt von [[ʿOtniʾel|ʿOthnīʾÉl]] ab (*1. Chronik* 27:15). [[ʿOtniʾel|ʿOthnīʾÉl]] hatte zur Zeit von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] eine Stadt eingenommen und dann [[Yisraʾel|YisřāʾÉl]] befreit. Die Familie hatte also schon einmal einen Kriegsmann hervorgebracht.
 
 ## Siehe auch
 
@@ -34,3 +34,5 @@ Das Haus: [[Baʿanah-pere-de-Ḥelev|Baʿănāh]], der Vater.
 ## Source
 
 2460 · חֵלֶב
+
+Nature : personne

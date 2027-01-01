@@ -16,7 +16,7 @@
 
 Bəʾéřī ist der Vater von [[Hosheaʿ|Hōshéaʿ]]. Man begegnet ihm nur in der ersten Zeile des Buches seines Sohnes: „*Wort von YHWH, das an [[Hosheaʿ|Hōshéaʿ]] erging, den Sohn von Bəʾéřī*“ (*Hosea* 1:1).
 
-Der Vers nennt danach die Zeit. Vier **məlākhīm**, vier Könige, folgen in [[Yehudah|Yəhūdāh]] aufeinander, und [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], Sohn von [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], herrscht in [[Yisraʾel|Yisřāʾél]]. Der Text nennt weder die Stadt von Bəʾéřī noch seinen Beruf.
+Der Vers nennt danach die Zeit. Vier **məlākhīm**, vier Könige, folgen in [[Yehudah|Yəhūdāh]] aufeinander, und [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], Sohn von [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], herrscht in [[Yisraʾel|YisřāʾÉl]]. Der Text nennt weder die Stadt von Bəʾéřī noch seinen Beruf.
 
 ## Siehe auch
 
@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · בְּאֵרִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 882 gehört ihnen allen.
+
+Nature : personne

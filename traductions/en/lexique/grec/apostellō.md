@@ -20,11 +20,11 @@ The line is not always sharp. “*As the Father* apestalken *me, I too send you*
 
 The Septuagint, the Greek translation of the Hebrew Bible, lets us compare 476 uses. In 454, the Hebrew has (*shālaḥ* / שָׁלַח | *apostellō* / ἀποστέλλω), “to send”. That is more than nine times out of ten.
 
-The Hebrew verb also says ==to let go==. In the synagogue of [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads [[Yeshaʿyahu|Yəshaʿyāhū]], and the Greek verb appears twice in the same sentence: “*he* apestalken *me to proclaim release to the captives* […], aposteilai *released those who are broken*” (*Luke* 4:18). The first time, he is sent. The second time, he sends people off free. At the place of the first verb, *Isaiah* 61:1 does have *shālaḥ*. The second phrase recalls *Isaiah* 58:6, where the Hebrew again has *shālaḥ*, for sending crushed people away free.
+The Hebrew verb also says ==to let go==. In the synagogue of [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads [[Yeshaʿyahu|YəshaʿYāhū]], and the Greek verb appears twice in the same sentence: “*he* apestalken *me to proclaim release to the captives* […], aposteilai *released those who are broken*” (*Luke* 4:18). The first time, he is sent. The second time, he sends people off free. At the place of the first verb, *Isaiah* 61:1 does have *shālaḥ*. The second phrase recalls *Isaiah* 58:6, where the Hebrew again has *shālaḥ*, for sending crushed people away free.
 
 ### Those who are sent
 
-A **malʾākh** introduces himself this way to [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]: “*I am* [[Gavriʾel|Gavřīʾél]]*, the one who stands before* **ʾĔlohīm**, *and I was* apestalēn *to speak to you*” (*Luke* 1:19). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] is “*a man* apestalmenos *from* **ʾĔlohīm**” (*John* 1:6).
+A **malʾākh** introduces himself this way to [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]: “*I am* [[Gavriʾel|GavřīʾÉl]]*, the one who stands before* **ʾĔlohīm**, *and I was* apestalēn *to speak to you*” (*Luke* 1:19). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] is “*a man* apestalmenos *from* **ʾĔlohīm**” (*John* 1:6).
 
 From this verb comes *apostolos*, the **shālīaḥ**, the one who is sent. [[Shaʾul-de-Tarsos|Shāʾūl]] measures his task by his sending: “*the Anointed One did not* apesteilen *me to immerse, but to announce the good news*” (*1 Corinthians* 1:17). And he asks: “*how will they proclaim, if they are not* apostalōsin?” (*Romans* 10:15).
 

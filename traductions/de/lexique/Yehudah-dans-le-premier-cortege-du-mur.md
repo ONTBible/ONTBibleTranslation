@@ -46,3 +46,5 @@ Elf weitere Personen tragen ihn.
 — · יְהוּדָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3063 gehört ihnen allen.
+
+Nature : personne

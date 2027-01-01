@@ -28,3 +28,5 @@ Después de Hermas vienen «*los hermanos que están con ellos*». Los nombres d
 G2057 · Ἑρμᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἑρμᾶς.
+
+Nature : personne

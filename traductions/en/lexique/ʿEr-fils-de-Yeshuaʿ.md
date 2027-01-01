@@ -48,3 +48,5 @@ Two other people bear it.
 G2262 · Ἤρ
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

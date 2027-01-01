@@ -28,7 +28,7 @@ En esta historia se oye a todo el mundo, menos a ella. La Biblia no recoge ni un
 
 ## Ver también
 
-Sus padres: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], su padre, y [[Leʾah|Léʾāh]], su madre.
+Sus padres: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]], su padre, y [[Leʾah|Léʾāh]], su madre.
 
 Sus hermanos: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] y [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
@@ -41,3 +41,5 @@ Sus hermanos: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Ya�
 ## Source
 
 1783 · דִּינָה
+
+Nature : personne

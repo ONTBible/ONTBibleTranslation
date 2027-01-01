@@ -31,7 +31,7 @@ Otras tres personas lo llevan.
 
 - [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ, jefe en ʾAyyālōn]]
 - [[Shemaʿ-debout-à-droite-de-ʿEzraʾ|Shèmaʿ, de pie a la derecha de ʿÈzřāʾ]]
-- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ, hijo de Yōʾél]]
+- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ, hijo de YōʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Otras tres personas lo llevan.
 — · שֶׁמַע
 
 Varias personas llevan este nombre; el número 8087 es el de todas ellas.
+
+Nature : personne

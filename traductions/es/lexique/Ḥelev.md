@@ -19,7 +19,7 @@ La otra lista lo llama *Ḥélèd*, con el mismo padre y la misma aldea (*1 Cró
 
 ## El último mes del año
 
-Ese Ḥèlday manda la duodécima tropa del ejército, la del duodécimo mes: veinticuatro mil hombres. Desciende de [[ʿOtniʾel|ʿOthnīʾél]] (*1 Crónicas* 27:15). [[ʿOtniʾel|ʿOthnīʾél]] había tomado una ciudad en tiempos de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], y luego librado a [[Yisraʾel|Yisřāʾél]]. La familia ya había dado, pues, un hombre de guerra.
+Ese Ḥèlday manda la duodécima tropa del ejército, la del duodécimo mes: veinticuatro mil hombres. Desciende de [[ʿOtniʾel|ʿOthnīʾÉl]] (*1 Crónicas* 27:15). [[ʿOtniʾel|ʿOthnīʾÉl]] había tomado una ciudad en tiempos de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], y luego librado a [[Yisraʾel|YisřāʾÉl]]. La familia ya había dado, pues, un hombre de guerra.
 
 ## Ver también
 
@@ -34,3 +34,5 @@ Su casa: [[Baʿanah-pere-de-Ḥelev|Baʿănāh]], su padre.
 ## Source
 
 2460 · חֵלֶב
+
+Nature : personne

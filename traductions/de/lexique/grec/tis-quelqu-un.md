@@ -10,7 +10,7 @@
 
 ### Jemand, ohne zu sagen, wer
 
-„*In den Tagen von* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], *dem König von* [[Yehudah|Yəhūdāh]], *gab es einen gewissen* **kohén** *mit Namen* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]“ (*Lukas* 1:5). Dieses „ein gewisser“ ist (*tis* / τις). Das Wort kündigt jemanden an, den man noch nicht kennt. Hier folgt der Name sofort.
+„*In den Tagen von* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], *dem König von* [[Yehudah|Yəhūdāh]], *gab es einen gewissen* **kohén** *mit Namen* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]“ (*Lukas* 1:5). Dieses „ein gewisser“ ist (*tis* / τις). Das Wort kündigt jemanden an, den man noch nicht kennt. Hier folgt der Name sofort.
 
 Allein bedeutet es „jemand“. Im Neutrum, der Form für Dinge, bedeutet *ti* „etwas“. Im Plural, *tines*, sind es „einige“, „manche“.
 
@@ -28,7 +28,7 @@ Das Wort ist praktisch, wenn man etwas nicht weiß oder es lieber nicht sagt. [[
 
 Es dient auch dazu, eine Regel für alle zu öffnen. Die ersten Jünger teilten ihren Besitz, „*je nachdem, wie* tis *es nötig hatte*“ (*Apostelgeschichte* 2:45): jeder Beliebige, sobald ihm etwas fehlt. Und wenn dein Bruder „ti *gegen dich hat*“ (*Matthäus* 5:23), sagt der Satz weder, was, noch, ob es schlimm ist.
 
-In einer Frage kann es spitz klingen. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] fragt: „*Kann aus* [[Natsrat|Nātsəřath]] ti **tōv** *kommen?*“ (*Johannes* 1:46).
+In einer Frage kann es spitz klingen. [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] fragt: „*Kann aus* [[Natsrat|Nātsəřath]] ti **tōv** *kommen?*“ (*Johannes* 1:46).
 
 ## Woher wir das wissen
 

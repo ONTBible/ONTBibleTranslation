@@ -16,13 +16,13 @@
 
 ʿOfřāh appartient à la famille d'[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], de la tribu de [[Menashsheh|Mənashshèh]]. On ne sait plus où elle était.
 
-En ce temps-là, les gens de [[Midyan|Midyān]] pillent toutes les récoltes. [[Gidʿon|Gidʿōn]] bat donc son blé dans un pressoir, un creux où l'on foule d'habitude le raisin, pour que personne ne le voie. Un **malʾākh** de **YHWH**, son envoyé, vient s'asseoir sous le grand arbre d'ʿOfřāh. Il appelle cet homme caché « *vaillant* **gibbōř** » et l'envoie sauver [[Yisraʾel|Yisřāʾél]] (*Juges* 6:11-14).
+En ce temps-là, les gens de [[Midyan|Midyān]] pillent toutes les récoltes. [[Gidʿon|Gidʿōn]] bat donc son blé dans un pressoir, un creux où l'on foule d'habitude le raisin, pour que personne ne le voie. Un **malʾākh** de **YHWH**, son envoyé, vient s'asseoir sous le grand arbre d'ʿOfřāh. Il appelle cet homme caché « *vaillant* **gibbōř** » et l'envoie sauver [[Yisraʾel|YisřāʾÉl]] (*Juges* 6:11-14).
 
 [[Gidʿon|Gidʿōn]] bâtit là un autel. Il le nomme « **YHWH** **shālōm** » (*Juges* 6:24).
 
 ## L'or de la victoire
 
-[[Gidʿon|Gidʿōn]] gagne la guerre et refuse de devenir roi. Mais il demande les anneaux d'or pris à l'ennemi. Il en fait un *ʾéfōd*, un objet sacré, et le place à ʿOfřāh. Tout [[Yisraʾel|Yisřāʾél]] vient se tourner vers cet objet, et il devient « *un piège pour [[Gidʿon|Gidʿōn]] et pour sa maison* » (*Juges* 8:27).
+[[Gidʿon|Gidʿōn]] gagne la guerre et refuse de devenir roi. Mais il demande les anneaux d'or pris à l'ennemi. Il en fait un *ʾéfōd*, un objet sacré, et le place à ʿOfřāh. Tout [[Yisraʾel|YisřāʾÉl]] vient se tourner vers cet objet, et il devient « *un piège pour [[Gidʿon|Gidʿōn]] et pour sa maison* » (*Juges* 8:27).
 
 Il meurt vieux, et on l'enterre à ʿOfřāh, dans la tombe de son père [[Yoʾash-pere-de-Gidʿon|Yōʾāsh]].
 
@@ -43,3 +43,5 @@ Sa maison : [[Yoʾash-pere-de-Gidʿon|Yōʾāsh]], [[Gidʿon|Gidʿōn]], [[ʾAvi
 ## Source
 
 6084 · עָפְרָה
+
+Nature : lieu

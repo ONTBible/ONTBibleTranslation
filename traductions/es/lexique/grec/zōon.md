@@ -20,9 +20,9 @@ Los otros veinte usos están en el *Apocalipsis*, y son siempre los mismos seres
 
 «Animales» los rebaja, y «bestias» engaña, porque la bestia que sube del mar lleva otro nombre, *thērion* (*Apocalipsis* 13:1). ==Es mejor decir: los cuatro vivientes.==
 
-### Los de [[Yeḥezqeʾl|Yəḥèzqéʾl]]
+### Los de [[Yeḥezqeʾl|YəḥèzqÉʾl]]
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] había visto, en medio de un fuego, «*la semejanza de cuatro* ḥayyōth» (*Ezequiel* 1:5). Es el plural de (*ḥayyāh* / חַיָּה | *zōon* / ζῷον), el viviente. En la Septuaginta, la traducción griega de la Biblia hebrea, *zōon* corresponde a esa palabra en 10 de los 14 usos comparados. En él, cada uno tiene los cuatro rostros a la vez: hombre, león, toro, águila (*Ezequiel* 1:10).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] había visto, en medio de un fuego, «*la semejanza de cuatro* ḥayyōth» (*Ezequiel* 1:5). Es el plural de (*ḥayyāh* / חַיָּה | *zōon* / ζῷον), el viviente. En la Septuaginta, la traducción griega de la Biblia hebrea, *zōon* corresponde a esa palabra en 10 de los 14 usos comparados. En él, cada uno tiene los cuatro rostros a la vez: hombre, león, toro, águila (*Ezequiel* 1:10).
 
 ## Cómo lo sabemos
 

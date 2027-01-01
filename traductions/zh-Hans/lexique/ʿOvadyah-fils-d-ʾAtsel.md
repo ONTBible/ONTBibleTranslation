@@ -1,4 +1,4 @@
-# ʿOvadyāh（俄瓦德雅¯°），ʾĀtsél（阿¯采勒）的儿子
+# ʿOvadYāh（俄瓦德雅¯°），ʾĀtsél（阿¯采勒）的儿子
 
 ## 读音
 
@@ -10,32 +10,32 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʿOvadyāh* / עֹבַדְיָה）（俄瓦德雅¯°）。这个名字的意思是“*Yāh* 的仆人”。*Yāh* 是 **YHWH** 的一种简短形式。
+（*ʿOvadYāh* / עֹבַדְיָה）（俄瓦德雅¯°）。这个名字的意思是“*Yāh* 的仆人”。*Yāh* 是 **YHWH** 的一种简短形式。
 
 ## 第五个儿子
 
-[[ʾAtsel|ʾĀtsél]]（阿¯采勒）有六个儿子，ʿOvadyāh（俄瓦德雅¯°）写在 [[Sheʿaryah|Shəʿařyāh]]（舍亚尔雅¯°）和 [[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（海¯纳¯恩）中间（*历代志上* 8:38 和 9:44）。他是 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）王家的人。
+[[ʾAtsel|ʾĀtsél]]（阿¯采勒）有六个儿子，ʿOvadYāh（俄瓦德雅¯°）写在 [[Sheʿaryah|ShəʿařYāh]]（舍亚尔雅¯°）和 [[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（海¯纳¯恩）中间（*历代志上* 8:38 和 9:44）。他是 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）王家的人。
 
-很多人叫这个名字。圣经里有一卷短短的书也用这个名字，是 [[ʿOvadyah|nāvīʾ ʿOvadyāh]]（纳¯维¯′·俄瓦德雅¯°）的书，他是传上帝的话的人（*俄巴底亚书* 1:1）。那是另外一个人。
+很多人叫这个名字。圣经里有一卷短短的书也用这个名字，是 [[ʿOvadyah|nāvīʾ ʿOvadYāh]]（纳¯维¯′·俄瓦德雅¯°）的书，他是传上帝的话的人（*俄巴底亚书* 1:1）。那是另外一个人。
 
 ## 另见
 
 家人：父亲 [[ʾAtsel|ʾĀtsél]]（阿¯采勒）。
 
-兄弟：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（亚兹哩¯喀¯姆）、[[Bokhru|Bokhřū]]（博赫噜¯）、[[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]]（易什玛¯蔼′勒）、[[Sheʿaryah|Shəʿařyāh]]（舍亚尔雅¯°）和 [[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（海¯纳¯恩）。
+兄弟：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（亚兹哩¯喀¯姆）、[[Bokhru|Bokhřū]]（博赫噜¯）、[[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]]（易什玛¯蔼′勒）、[[Sheʿaryah|ShəʿařYāh]]（舍亚尔雅¯°）和 [[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（海¯纳¯恩）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh（俄瓦德雅¯°），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh（俄瓦德雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的后代]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh（俄瓦德雅¯°），Gād（加¯德）的第二位首领]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh（俄瓦德雅¯°），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh（俄瓦德雅¯°），Yizřaḥyāh（易兹喇合雅¯°）的儿子]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh（俄瓦德雅¯°），Yəḥīʾél（耶希¯埃勒）的儿子]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh（俄瓦德雅¯°），在誓约上盖印的 kohén（科亥恩）]]
-- [[ʿOvadyah|ʿOvadyāh（俄瓦德雅¯°），nāvīʾ（纳¯维¯′）]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh（俄瓦德雅¯°），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh（俄瓦德雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的后代]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh（俄瓦德雅¯°），Gād（加¯德）的第二位首领]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh（俄瓦德雅¯°），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh（俄瓦德雅¯°），YizřaḥYāh（易兹喇合雅¯°）的儿子]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh（俄瓦德雅¯°），YəḥīʾÉl（耶希¯埃勒）的儿子]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh（俄瓦德雅¯°），在誓约上盖印的 kohén（科亥恩）]]
+- [[ʿOvadyah|ʿOvadYāh（俄瓦德雅¯°），nāvīʾ（纳¯维¯′）]]
 
 ## 我们从哪里知道
 
@@ -48,3 +48,5 @@
 — · עֹבַדְיָה
 
 叫这个名字的不止一个人；编号 5662 是他们共用的。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yədāyāh, Sohn von Ḥăřūmaf
+# YədāYāh, Sohn von Ḥăřūmaf
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Yədāyāh* / יְדָיָה). Der Name bedeutet vielleicht „Yāh ist gelobt“. Yāh ist eine Kurzform von **YHWH**.
+(*YədāYāh* / יְדָיָה). Der Name bedeutet vielleicht „Yāh ist gelobt“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Die Mauer vor seiner Tür
 
-Yədāyāh bessert die Mauer „*gegenüber seinem Haus*“ aus (*Nehemia* 3:10). Er ist der Erste auf der Baustelle, von dem man das sagt. Andere werden es weiter weg ebenso machen, auf der Ostseite (*Nehemia* 3:23 und 3:28-30). Wer vor der eigenen Tür baut, schützt zuerst die Seinen: Kommt der Feind dort durch, dann kommt er in sein Haus. Yədāyāh arbeitet zwischen [[Refayah-fils-de-Ḥur|Řəfāyāh]], einem Oberhaupt der Stadt, und [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]].
+YədāYāh bessert die Mauer „*gegenüber seinem Haus*“ aus (*Nehemia* 3:10). Er ist der Erste auf der Baustelle, von dem man das sagt. Andere werden es weiter weg ebenso machen, auf der Ostseite (*Nehemia* 3:23 und 3:28-30). Wer vor der eigenen Tür baut, schützt zuerst die Seinen: Kommt der Feind dort durch, dann kommt er in sein Haus. YədāYāh arbeitet zwischen [[Refayah-fils-de-Ḥur|ŘəfāYāh]], einem Oberhaupt der Stadt, und [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]].
 
 ## Siehe auch
 
@@ -23,7 +23,7 @@ Das Haus: [[Ḥarumaf|Ḥăřūmaf]], der Vater.
 
 Eine weitere Person trägt ihn.
 
-- [[Yedayah-fils-de-Shimri|Yədāyāh, Sohn von Shimřī]]
+- [[Yedayah-fils-de-Shimri|YədāYāh, Sohn von Shimřī]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Eine weitere Person trägt ihn.
 — · יְדָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3042 gehört ihnen allen.
+
+Nature : personne

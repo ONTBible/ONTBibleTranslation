@@ -13,7 +13,7 @@
 
 Im Griechischen bedeutet das Adjektiv zuerst „schuppig, rau“. Man sagte es von einer Küste ebenso wie von einer Haut. Als Nomen meint es den Menschen, der *lepra* hat. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, übersetzt es an allen sieben Stellen das Verb (*tsāřaʿ* / צָרַע | *lepros* / λεπρός), von diesem Übel befallen sein.
 
-In der Synagoge erinnert [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] daran, dass es zur Zeit von [[ʾElishaʿ|ʾĔlīshāʿ]] viele *leproi* in [[Yisraʾel|Yisřāʾél]] gab, „*und keiner von ihnen wurde rein gemacht, nur* [[Naʿaman|Naʿămān]], *der Mann aus* [[ʾAram|ʾĂřām]]“ (*Lukas* 4:27).
+In der Synagoge erinnert [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] daran, dass es zur Zeit von [[ʾElishaʿ|ʾĔlīshāʿ]] viele *leproi* in [[Yisraʾel|YisřāʾÉl]] gab, „*und keiner von ihnen wurde rein gemacht, nur* [[Naʿaman|Naʿămān]], *der Mann aus* [[ʾAram|ʾĂřām]]“ (*Lukas* 4:27).
 
 Das Wort kann auch an einem Namen hängen bleiben. In [[Beit-Anyah|Béth-ʿAnyāh]] ist [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] im Haus von „[[Shimʿon-le-lepreux|Shimʿōn]], *dem* leprou“ (*Matthäus* 26:6). Ob er es noch war, sagt der Vers nicht.
 

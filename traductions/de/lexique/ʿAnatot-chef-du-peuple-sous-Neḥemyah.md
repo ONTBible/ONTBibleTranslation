@@ -1,4 +1,4 @@
-# ʿĂnāthōth, Oberhaupt des Volkes unter Nəḥèmyāh
+# ʿĂnāthōth, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*ʿĂnāthōth* / עֲנָתוֹת). Man weiß nicht, was dieser Name bedeutet. Es ist auch der einer Stadt nahe bei [[Yerushalayim|Yəřūshālayim]], im Norden: der von [[Yirmeyahu|Yiřməyāhū]] (*Jeremia* 1:1).
+(*ʿĂnāthōth* / עֲנָתוֹת). Man weiß nicht, was dieser Name bedeutet. Es ist auch der einer Stadt nahe bei [[Yerushalayim|Yəřūshālayim]], im Norden: der von [[Yirmeyahu|YiřməYāhū]] (*Jeremia* 1:1).
 
 ## Ein Mann oder eine Stadt?
 
@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · עֲנָתוֹת
 
 Mehrere Personen tragen diesen Namen; die Nummer 6068 gehört ihnen allen.
+
+Nature : personne

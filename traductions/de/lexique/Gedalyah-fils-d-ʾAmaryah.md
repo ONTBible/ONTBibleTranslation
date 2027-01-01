@@ -1,4 +1,4 @@
-# Gədalyāh, Sohn von ʾĂmařyāh
+# GədalYāh, Sohn von ʾĂmařYāh
 
 ## Aussprache
 
@@ -10,17 +10,17 @@
 
 ## Der **Shém**
 
-(*Gədalyāh* / גְּדַלְיָה). Der Name bedeutet „Yāh ist groß“. *Yāh* ist eine Kurzform von **YHWH**.
+(*GədalYāh* / גְּדַלְיָה). Der Name bedeutet „Yāh ist groß“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Großvater
 
-Gədalyāh ist der Großvater von [[Tsefanyah|Tsəfanyāh]]. Er wird nur einmal genannt, in der ersten Zeile des Buches, zwischen seinem Sohn [[Kushi-fils-de-Gedalyah|Kūshī]] und seinem Vater [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]] (*Zefanja* 1:1).
+GədalYāh ist der Großvater von [[Tsefanyah|TsəfanYāh]]. Er wird nur einmal genannt, in der ersten Zeile des Buches, zwischen seinem Sohn [[Kushi-fils-de-Gedalyah|Kūshī]] und seinem Vater [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]] (*Zefanja* 1:1).
 
-[[Tsefanyah|Tsəfanyāh]] spricht unter [[Yoʾshiyyahu|Yoʾshiyyāhū]]. Sein Großvater hat also wohl unter der langen Herrschaft von [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] gelebt, zwei Könige früher. Das ist eine Berechnung: Der Text gibt für ihn weder ein Datum noch eine Stadt noch einen Beruf an.
+[[Tsefanyah|TsəfanYāh]] spricht unter [[Yoʾshiyyahu|YoʾshiYYāhū]]. Sein Großvater hat also wohl unter der langen Herrschaft von [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] gelebt, zwei Könige früher. Das ist eine Berechnung: Der Text gibt für ihn weder ein Datum noch eine Stadt noch einen Beruf an.
 
 ## Siehe auch
 
-Das Haus: [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]], der Vater.
+Das Haus: [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]], der Vater.
 
 Der Sohn: [[Kushi-fils-de-Gedalyah|Kūshī]].
 
@@ -28,7 +28,7 @@ Der Sohn: [[Kushi-fils-de-Gedalyah|Kūshī]].
 
 Eine weitere Person trägt ihn.
 
-- [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|Gədalyāh, kohén aus der Familie von Yéshūaʿ]]
+- [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|GədalYāh, kohén aus der Familie von Yéshūaʿ]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · גְּדַלְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1436 gehört ihnen allen.
+
+Nature : personne

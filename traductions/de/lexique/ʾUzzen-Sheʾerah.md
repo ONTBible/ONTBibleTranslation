@@ -36,3 +36,5 @@ Die sie baut: [[Sheʾerah|Shèʾĕřāh]]. Die andere Stadt, die sie baut: [[Bet
 ## Source
 
 242 · אֻזֵּן שֶׁאֱרָה
+
+Nature : lieu

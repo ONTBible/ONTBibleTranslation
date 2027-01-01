@@ -31,3 +31,5 @@
 ## Source
 
 G4949 · Συροφοινίκισσα
+
+Nature : personne

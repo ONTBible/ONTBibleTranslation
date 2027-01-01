@@ -15,7 +15,7 @@ What is *prokheiros* is at hand, ready to be used. From it comes (*prokheirizoma
 
 ### Three times in Acts
 
-Twice, the man chosen is [[Shaʾul-de-Tarsos|Shāʾūl]]. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] tells him: “The **ʾĔlohīm** *of our fathers* proekheirisato *you to know his will*” (*Acts of the Apostles* 22:14). The Lord himself speaks to him this way: “*I have appeared to you to* prokheirisasthai *you as servant and witness*” (*Acts of the Apostles* 26:16).
+Twice, the man chosen is [[Shaʾul-de-Tarsos|Shāʾūl]]. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] tells him: “The **ʾĔlohīm** *of our fathers* proekheirisato *you to know his will*” (*Acts of the Apostles* 22:14). The Lord himself speaks to him this way: “*I have appeared to you to* prokheirisasthai *you as servant and witness*” (*Acts of the Apostles* 26:16).
 
 The third time, it is [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], “*the Anointed One* prokekheirismenon *for you*” (*Acts of the Apostles* 3:20). ==He is already appointed==; the verse is waiting for him to be sent.
 

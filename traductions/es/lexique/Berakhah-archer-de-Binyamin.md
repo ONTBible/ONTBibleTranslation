@@ -30,3 +30,5 @@ Un valle lleva el mismo nombre. Mucho después de [[Dawid|Dāwid]], un pueblo sa
 — · בְּרָכָה
 
 El número 1294 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

@@ -2,7 +2,7 @@
 
 ## Un oficial a orillas del lago
 
-Es centurión: manda a un centenar de soldados. Vive en [[Kefar-Naḥum|Kəfař-Naḥūm]], a orillas del lago de [[Galil|Gālīl]]. No es de [[Yisraʾel|Yisřāʾél]], pero mandó construir la sinagoga de la ciudad (*Lucas* 7:5). Ninguno de los dos relatos dice su nombre.
+Es centurión: manda a un centenar de soldados. Vive en [[Kefar-Naḥum|Kəfař-Naḥūm]], a orillas del lago de [[Galil|Gālīl]]. No es de [[Yisraʾel|YisřāʾÉl]], pero mandó construir la sinagoga de la ciudad (*Lucas* 7:5). Ninguno de los dos relatos dice su nombre.
 
 En su casa, alguien está acostado y va a morir. *Lucas* 7:2 dice que es un servidor, y que el centurión lo aprecia mucho. *Mateo* 8:6 emplea una palabra griega, *pais*, que significa «niño» o «servidor». Está paralizado y sufre mucho.
 
@@ -20,7 +20,7 @@ Se explica con lo que conoce, el ejército. Tiene jefes por encima de él y sold
 
 ## Yéshūaʿ asombrado
 
-Los relatos muestran pocas veces a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sorprendido. Aquí lo está. Se vuelve hacia la multitud que lo sigue: «*Ni siquiera en [[Yisraʾel|Yisřāʾél]] he encontrado una **ʾĕmūnāh** tan grande*» (*Lucas* 7:9). La **ʾĕmūnāh** es apoyarse en alguien con todo el peso. ==El hombre al que pone de ejemplo es un extranjero, un oficial.==
+Los relatos muestran pocas veces a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sorprendido. Aquí lo está. Se vuelve hacia la multitud que lo sigue: «*Ni siquiera en [[Yisraʾel|YisřāʾÉl]] he encontrado una **ʾĕmūnāh** tan grande*» (*Lucas* 7:9). La **ʾĕmūnāh** es apoyarse en alguien con todo el peso. ==El hombre al que pone de ejemplo es un extranjero, un oficial.==
 
 En *Mateo*, añade que muchos vendrán de oriente y de occidente para sentarse a la mesa con [[ʾAvraham|ʾAvřāhām]], [[Yitsḥaq|Yitsḥāq]] y [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Mateo* 8:11).
 
@@ -33,3 +33,5 @@ El enfermo se cura en esa misma hora. Los amigos vuelven y lo encuentran con bue
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

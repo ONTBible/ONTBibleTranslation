@@ -27,3 +27,5 @@ Asiste al consejo donde se decide que [[Washti|Washtī]] ya no será reina. Una 
 ## Source
 
 8369 · שֵׁתָר
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿĂdīʾél aus dem Stamm Shimʿōn
+# ʿĂdīʾÉl aus dem Stamm Shimʿōn
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*ʿĂdīʾél* / עֲדִיאֵל). Der Name bedeutet „**ʾÉl** ist ein Schmuck“, wie ein Schmuckstück, das man an sich trägt. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*ʿĂdīʾÉl* / עֲדִיאֵל). Der Name bedeutet „**ʾÉl** ist ein Schmuck“, wie ein Schmuckstück, das man an sich trägt. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Der Fünfte in einem Vers mit sieben Namen
 
-Ein Vers der *Chronik* enthält nur Namen: sieben Oberhäupter aus dem Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], einer nach dem anderen (*1. Chronik* 4:36). ʿĂdīʾél ist der fünfte, nach [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh]].
+Ein Vers der *Chronik* enthält nur Namen: sieben Oberhäupter aus dem Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], einer nach dem anderen (*1. Chronik* 4:36). ʿĂdīʾÉl ist der fünfte, nach [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh]].
 
 Was folgt, zeigt sie alle zusammen. Ihre Familien sind sehr groß geworden. Den Tieren fehlt das Gras. Also brechen sie auf zum Eingang von [[Gedor-ville-de-Yehudah|Gədoř]], östlich des Tals, „*um eine Weide für ihr Kleinvieh zu suchen*“ (*1. Chronik* 4:39).
 
@@ -21,8 +21,8 @@ Was folgt, zeigt sie alle zusammen. Ihre Familien sind sehr groß geworden. Den 
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél, Sohn von Yaḥzéřāh]]
-- [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél, Vater von ʿAzmāwèth]]
+- [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl, Sohn von Yaḥzéřāh]]
+- [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾÉl, Vater von ʿAzmāwèth]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Zwei weitere Personen tragen ihn.
 — · עֲדִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 5717 gehört ihnen allen.
+
+Nature : personne

@@ -26,3 +26,5 @@ Səʿořīm steht an der Spitze einer Familie von **kohănīm**, derer, die am A
 ## Source
 
 8188 · שְׂעֹרִים
+
+Nature : personne

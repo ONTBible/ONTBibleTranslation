@@ -28,7 +28,7 @@ Su hijo: [[Shallum-fils-de-Tiqwah|Shallum]].
 
 Otra persona lo lleva.
 
-- [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh, padre de Yaḥzəyāh]]
+- [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh, padre de YaḥzəYāh]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · תִּקְוָה
 
 Varias personas llevan este nombre; el número 8616 es el de todas ellas.
+
+Nature : personne

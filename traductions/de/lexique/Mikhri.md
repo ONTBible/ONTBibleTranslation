@@ -28,3 +28,5 @@ Der Sohn: [[ʿUzzi-fils-de-Mikhri|ʿUzzī]].
 ## Source
 
 4381 · מִכְרִי
+
+Nature : personne

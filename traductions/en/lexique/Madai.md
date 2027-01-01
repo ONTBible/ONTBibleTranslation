@@ -14,7 +14,7 @@ At that time they are clans, each with its own chiefs. Later they have a king. I
 
 He is the third son of [[Yafet|Yèfèth]] (*Genesis* 10:2). After that, we find him again at two grave moments.
 
-The first is an exile. When the king of [[ʾAssur|ʾAshshūř]] takes [[Shomron|Shoməřōn]], he carries off the people of [[Yisraʾel|Yisřāʾél]] and settles them, among other places, “*in the towns of Māday*” (*2 Kings* 17:6). ==So the table of peoples names a country where the children of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] will go to live by force.==
+The first is an exile. When the king of [[ʾAssur|ʾAshshūř]] takes [[Shomron|Shoməřōn]], he carries off the people of [[Yisraʾel|YisřāʾÉl]] and settles them, among other places, “*in the towns of Māday*” (*2 Kings* 17:6). ==So the table of peoples names a country where the children of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] will go to live by force.==
 
 The second is a fall, that of [[Bavel|Bāvèl]]. *Isaiah* 13:17 announces it: “*look, I am stirring up Māday against them, who do not count silver and take no pleasure in gold*”. So it will not be possible to buy them. *Jeremiah* 51:11 says the same thing in another way: **YHWH** “*has awakened the **řūaḥ** of the kings of Māday*”.
 
@@ -48,3 +48,5 @@ Māday
 
 4074 · מָדַי
 G3370 · Μῆδος
+
+Nature : personne · peuple

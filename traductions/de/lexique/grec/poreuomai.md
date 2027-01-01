@@ -22,7 +22,7 @@ Man hört es in einer Art zu erzählen. Das Hebräische sagt gern „geh und tu�
 
 ### Gehen heißt leben
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] und [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] sind **tsaddīqīm**, „poreuomenoi *in allen Geboten und Regeln des Herrn*“ (*Lukas* 1:6). Sie sind nicht auf Reisen. Wie jemand sein Leben führt, wird hier als ein Gehen beschrieben, so wie wir vom „Lebenswandel“ reden. Schon die *Tōřāh* spricht so: Die Gebote halten heißt „*auf seinen Wegen gehen*“ (*Deuteronomium* 8:6).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] und [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] sind **tsaddīqīm**, „poreuomenoi *in allen Geboten und Regeln des Herrn*“ (*Lukas* 1:6). Sie sind nicht auf Reisen. Wie jemand sein Leben führt, wird hier als ein Gehen beschrieben, so wie wir vom „Lebenswandel“ reden. Schon die *Tōřāh* spricht so: Die Gebote halten heißt „*auf seinen Wegen gehen*“ (*Deuteronomium* 8:6).
 
 Das Gehen kann einen anderen Weg nehmen. Früher hat **ʾĔlohīm** alle **gōyim** „*auf ihren Wegen* poreuesthai“ lassen (*Apostelgeschichte* 14:16).
 

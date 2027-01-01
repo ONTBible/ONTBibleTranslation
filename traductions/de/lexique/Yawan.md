@@ -54,3 +54,5 @@ Das Haus: [[Yafet|Yèfèth]], der Vater, [[Noaḥ]], der Großvater. Die Söhne:
 
 3120 · יָוָן
 G1671 · Ἑλλάς
+
+Nature : personne · peuple · lieu

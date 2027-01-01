@@ -33,3 +33,5 @@
 ## Source
 
 6159 · עֹרֵב
+
+Nature : personne

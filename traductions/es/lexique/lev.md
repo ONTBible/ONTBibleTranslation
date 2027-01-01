@@ -54,7 +54,7 @@ La palabra tiene dos formas, una corta, **lév**, y una larga, **lévāv** (לֵ
 - Éxodo 14:5, «*el* **lévāv** *de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] se dio la vuelta*»;
 - Éxodo 14:8, «**YHWH** *puso rígido el* **lév** *de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]*».
 
-La larga es la que se recita en el *Shəmaʿ*: amar a **YHWH** «*con todo tu* **lévāv**» (Deuteronomio 6:5). Y es también la que sale cuando **YHWH** descarta a un muchacho alto y fuerte que [[Shemuʾel|Shəmūʾél]] tomaba por el futuro rey: «*el hombre mira a los ojos, y* **YHWH** *mira al* **lévāv**» (1 Samuel 16:7).
+La larga es la que se recita en el *Shəmaʿ*: amar a **YHWH** «*con todo tu* **lévāv**» (Deuteronomio 6:5). Y es también la que sale cuando **YHWH** descarta a un muchacho alto y fuerte que [[Shemuʾel|ShəmūʾÉl]] tomaba por el futuro rey: «*el hombre mira a los ojos, y* **YHWH** *mira al* **lévāv**» (1 Samuel 16:7).
 
 ## Dos falsos parientes
 

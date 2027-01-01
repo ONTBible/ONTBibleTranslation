@@ -16,7 +16,7 @@ Sie bittet nur um eines, um zwei Monate. Sie will mit ihren Freundinnen in die B
 
 Nach den zwei Monaten kommt sie von selbst zurück. „*Er tat mit ihr nach dem Gelübde, das er abgelegt hatte*“ (*Richter* 11:39). Mehr sagt der Vers nicht. Die meisten verstehen, dass er sie getötet hat. Andere denken, dass sie ohne Mann für **YHWH** bewahrt wurde, weil der Satz so weitergeht: „*Sie hatte keinen Mann erkannt*“. Der Text beschreibt nichts.
 
-Durch sie entsteht ein Brauch. Jedes Jahr gehen die Töchter von [[Yisraʾel|Yisřāʾél]] vier Tage lang hin und singen für die Tochter von [[Yiftaḥ|Yiftāḥ]] (*Richter* 11:40).
+Durch sie entsteht ein Brauch. Jedes Jahr gehen die Töchter von [[Yisraʾel|YisřāʾÉl]] vier Tage lang hin und singen für die Tochter von [[Yiftaḥ|Yiftāḥ]] (*Richter* 11:40).
 
 ## Woher wir das wissen
 
@@ -25,3 +25,5 @@ Durch sie entsteht ein Brauch. Jedes Jahr gehen die Töchter von [[Yisraʾel|Yis
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

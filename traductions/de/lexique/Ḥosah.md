@@ -26,7 +26,7 @@ Die Lade von **YHWH** ist in [[Yerushalayim|Yəřūshālayim]], aber ihr Haus is
 
 ## Siehe auch
 
-Die Kinder: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]], [[Tevalyahu|Təvalyāhū]] und [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]].
+Die Kinder: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]], [[Tevalyahu|TəvalYāhū]] und [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]].
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Die Kinder: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|
 — · חֹסָה
 
 Die Nummer 2621 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

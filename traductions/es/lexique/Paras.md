@@ -20,23 +20,23 @@ El libro de [[ʾÈstéř]] transcurre por entero en su corte, y allí enseña al
 
 ## La palabra en la pared
 
-Una noche, en [[Bāvèl]], el rey bebe en los **kélīm** de oro tomados de la casa de [[Yerushalayim|Yəřūshālayim]]. Una mano escribe en el enlucido de la pared. [[Dāniyyéʾl]] lee la inscripción y explica su última palabra: *pəřés* — «*tu reino está dividido, y dado a [[Madai|Māday]] y a Pāřas*» (*Daniel* 5:28). La palabra que juzga y el nombre del que viene son ==las mismas consonantes==. Esa misma noche, el reino cambia de manos.
+Una noche, en [[Bāvèl]], el rey bebe en los **kélīm** de oro tomados de la casa de [[Yerushalayim|Yəřūshālayim]]. Una mano escribe en el enlucido de la pared. [[DāniyyÉʾl]] lee la inscripción y explica su última palabra: *pəřés* — «*tu reino está dividido, y dado a [[Madai|Māday]] y a Pāřas*» (*Daniel* 5:28). La palabra que juzga y el nombre del que viene son ==las mismas consonantes==. Esa misma noche, el reino cambia de manos.
 
 ## El *sař* de Pāřas
 
-*Daniel* 10 mira el mismo imperio desde otro lugar. Un enviado a quien el texto no nombra viene hacia [[Dāniyyéʾl]], y le explica su retraso: «*el **sař** del reino de Pāřas se mantuvo contra mí veintiún días; y he aquí que [[Mīkhāʾél]], uno de los primeros **sāřīm**, vino en mi ayuda*» (*Daniel* 10:13).
+*Daniel* 10 mira el mismo imperio desde otro lugar. Un enviado a quien el texto no nombra viene hacia [[DāniyyÉʾl]], y le explica su retraso: «*el **sař** del reino de Pāřas se mantuvo contra mí veintiún días; y he aquí que [[MīkhāʾÉl]], uno de los primeros **sāřīm**, vino en mi ayuda*» (*Daniel* 10:13).
 
 **Sař** (*sař* / שַׂר) es una palabra de cargo: el comandante de un ejército, el alto funcionario de una corte. La Biblia la emplea para hombres, y aquí para una figura que no se ve, ==unida a un reino==. El mismo versículo se acaba con «*los reyes de Pāřas*», junto a los cuales se quedó el enviado; el texto nombra a los dos en una sola frase y no dice qué los une.
 
-Veintiún días: es la duración exacta del duelo que [[Daniyyeʾl|Dāniyyéʾl]] acaba de guardar, ==tres semanas== sin pan selecto, sin carne ni vino (*Daniel* 10:2-3). El texto pone las dos duraciones una al lado de la otra, y no dice más.
+Veintiún días: es la duración exacta del duelo que [[Daniyyeʾl|DāniyyÉʾl]] acaba de guardar, ==tres semanas== sin pan selecto, sin carne ni vino (*Daniel* 10:2-3). El texto pone las dos duraciones una al lado de la otra, y no dice más.
 
 Y lo que sigue amplía la escena: «*vuelvo a combatir al **sař** de Pāřas; y cuando yo salga, he aquí que vendrá el **sař** de [[Yāwān]]*» (*Daniel* 10:20). La sucesión de los imperios, Pāřas y luego [[Yawan|Yāwān]], se cuenta también ==de ese lado==.
 
-Qué es ese **sař**, el texto no lo dice. No lo llama **malʾākh**, no dice ni de dónde viene ni cómo se libra el combate. Un versículo más antiguo toca la cuestión sin resolverla; *Deuteronomio* 32:8 dice que ʿÈlyōn fijó los límites de los pueblos «*según el número de los hijos de [[Yisraʾel|Yisřāʾél]]*». Un manuscrito de Qumrán lee allí «*de los hijos de* **ʾĔlohīm**», y la Septuaginta «de los **malʾākhīm** de Dios». Los manuscritos no concuerdan, y *Daniel* no decide.
+Qué es ese **sař**, el texto no lo dice. No lo llama **malʾākh**, no dice ni de dónde viene ni cómo se libra el combate. Un versículo más antiguo toca la cuestión sin resolverla; *Deuteronomio* 32:8 dice que ʿÈlyōn fijó los límites de los pueblos «*según el número de los hijos de [[Yisraʾel|YisřāʾÉl]]*». Un manuscrito de Qumrán lee allí «*de los hijos de* **ʾĔlohīm**», y la Septuaginta «de los **malʾākhīm** de Dios». Los manuscritos no concuerdan, y *Daniel* no decide.
 
 ## Ver también
 
-Sus reyes: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Su vecino y asociado: [[Madai|Māday]]. Aquel a quien reemplaza: [[Bāvèl]]; el que lo reemplazará: [[Yāwān]]. El **sař** del pueblo de [[Daniyyeʾl|Dāniyyéʾl]]: [[Mīkhāʾél]].
+Sus reyes: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Su vecino y asociado: [[Madai|Māday]]. Aquel a quien reemplaza: [[Bāvèl]]; el que lo reemplazará: [[Yāwān]]. El **sař** del pueblo de [[Daniyyeʾl|DāniyyÉʾl]]: [[MīkhāʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -48,3 +48,5 @@ Sus reyes: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Su vec
 ## Source
 
 6539 + 6540 · פָּרַס
+
+Nature : peuple · lieu

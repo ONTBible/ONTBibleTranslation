@@ -21,7 +21,7 @@ Der Stamm bewohnte dieses Land bis nach [[Salkhah|Salkhāh]], einer Stadt am Ran
 
 Vier weitere Personen tragen ihn.
 
-- [[Shafat-fils-de-Shemaʿyah|Shāfāt, Sohn von Shəmaʿyāh]]
+- [[Shafat-fils-de-Shemaʿyah|Shāfāt, Sohn von ShəmaʿYāh]]
 - [[Shafat-fils-de-ʿAdlay|Shāfāt, Sohn von ʿAdlāy]]
 - [[Shafat-fils-de-Ḥori|Shāfāt, Sohn von Ḥōřī]]
 - [[Shafat-pere-d-ʾElishaʿ|Shāfāt, Vater von ʾĔlīshāʿ]]
@@ -37,3 +37,5 @@ Vier weitere Personen tragen ihn.
 — · שָׁפָט
 
 Mehrere Personen tragen diesen Namen; die Nummer 8202 gehört ihnen allen.
+
+Nature : personne

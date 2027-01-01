@@ -41,3 +41,5 @@
 ## Source
 
 187 · אוּזָל
+
+Nature : personne · lieu

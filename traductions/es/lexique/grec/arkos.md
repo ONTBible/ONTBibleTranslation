@@ -13,7 +13,7 @@ El oso: (*arkos* / ἄρκος). Los griegos decían en épocas más antiguas *a
 
 La Septuaginta, la traducción griega de la Biblia hebrea, ofrece diez usos comparados, y todos traducen (*dov* / דֹּב | *arkos* / ἄρκος). Es el animal que [[Dawid|Dāwid]], cuando era pastor, veía venir, con el león, a llevarse una oveja del rebaño (*1 Samuel* 17:34).
 
-En el Apocalipsis, una bestia sube del mar. Se parece a una pantera, «*sus pies como los de un* arkou, *y su boca como una boca de león*» (*Apocalipsis* 13:2). En [[Daniyyeʾl|Dāniyyéʾl]], el león, el oso y la pantera eran tres bestias separadas (*Daniel* 7:4-6).
+En el Apocalipsis, una bestia sube del mar. Se parece a una pantera, «*sus pies como los de un* arkou, *y su boca como una boca de león*» (*Apocalipsis* 13:2). En [[Daniyyeʾl|DāniyyÉʾl]], el león, el oso y la pantera eran tres bestias separadas (*Daniel* 7:4-6).
 
 ## Cómo lo sabemos
 

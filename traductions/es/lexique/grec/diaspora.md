@@ -11,7 +11,7 @@
 
 «Diáspora», en español, es la palabra griega, apenas cambiada. (*diaspora* / διασπορά) viene del verbo *diaspeirō*, «sembrar por todos lados». Es la dispersión, y también ==la propia gente dispersa==.
 
-La Septuaginta, la traducción griega de la Biblia hebrea, la emplea para [[Yisraʾel|Yisřāʾél]] expulsado entre las naciones. Solo se han podido comparar tres usos. En *Deuteronomio* 28:25, el hebreo anuncia que el pueblo se volverá «un horror» para todos los reinos. El griego, en cambio, escribe *diaspora*.
+La Septuaginta, la traducción griega de la Biblia hebrea, la emplea para [[Yisraʾel|YisřāʾÉl]] expulsado entre las naciones. Solo se han podido comparar tres usos. En *Deuteronomio* 28:25, el hebreo anuncia que el pueblo se volverá «un horror» para todos los reinos. El griego, en cambio, escribe *diaspora*.
 
 En [[Yerushalayim|Yəřūshālayim]] se preguntan adónde piensa irse [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «¿*Acaso irá hacia la* diaspora *de los* [[Hellenes|Hellēnes]], *y enseñará a los* [[Hellenes|Hellēnes]]?» (*Juan* 7:35).
 

@@ -32,3 +32,5 @@ Su hijo: [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm]].
 G3190 · Μελεά
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Μελεᾶς.
+
+Nature : personne

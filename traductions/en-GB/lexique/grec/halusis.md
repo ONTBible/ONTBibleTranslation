@@ -20,7 +20,7 @@ A man lives among the tombs, and “*even with a* halusei *no one could bind him
 
 ### The one on [[Shaʾul-de-Tarsos|Shāʾūl]]
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] wears one in [[Rome|Rōmē]], and he speaks of it to the [[Ioudaioi|Yəhūdīm]] who have come to see him: “*it is because of the hope* of [[Yisraʾel|Yisřāʾél]] *that I have this* halusin *around me*” (*Acts of the Apostles* 28:20). The letter to the Ephesians says that he is “*an ambassador in a* halusei” (*Ephesians* 6:20). The second letter to [[Timoteos|Timotheos]] asks for pity on the house of [[Onesiforos|Onēsiforos]]: “*he was not ashamed of my* halusin” (*2 Timothy* 1:16).
+[[Shaʾul-de-Tarsos|Shāʾūl]] wears one in [[Rome|Rōmē]], and he speaks of it to the [[Ioudaioi|Yəhūdīm]] who have come to see him: “*it is because of the hope* of [[Yisraʾel|YisřāʾÉl]] *that I have this* halusin *around me*” (*Acts of the Apostles* 28:20). The letter to the Ephesians says that he is “*an ambassador in a* halusei” (*Ephesians* 6:20). The second letter to [[Timoteos|Timotheos]] asks for pity on the house of [[Onesiforos|Onēsiforos]]: “*he was not ashamed of my* halusin” (*2 Timothy* 1:16).
 
 ### The dragon's
 

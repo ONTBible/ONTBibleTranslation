@@ -16,7 +16,7 @@ Gād es el séptimo hijo de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Nace de [[
 
 ## «¿Y ustedes se quedarán aquí?»
 
-Cuando [[Yisraʾel|Yisřāʾél]] llega cerca del [[Yarden|Yařdén]], la gente de Gād y de [[Reʾuven|Řəʾūvén]] tiene rebaños inmensos. Miran a su alrededor: es un país de hierba. Piden instalarse allí sin cruzar el río (*Números* 32:1-5).
+Cuando [[Yisraʾel|YisřāʾÉl]] llega cerca del [[Yarden|Yařdén]], la gente de Gād y de [[Reʾuven|Řəʾūvén]] tiene rebaños inmensos. Miran a su alrededor: es un país de hierba. Piden instalarse allí sin cruzar el río (*Números* 32:1-5).
 
 [[Mosheh|Moshèh]] se enoja: «*Sus hermanos irán a la guerra, ¿y ustedes se quedarán aquí?*» (*Números* 32:6). Entonces prometen. Construirán cercados para los animales y ciudades para los niños, y luego pasarán armados, delante de todos los demás. «*No volveremos a nuestras casas*» hasta que cada uno tenga su parte (*Números* 32:18). Cumplen su palabra. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] solo los manda de vuelta a casa cuando el país está repartido (*Josué* 22:1-4).
 
@@ -32,7 +32,7 @@ Vivir en esa orilla es vivir expuesto. [[Mosheh|Moshèh]] compara a Gād con una
 
 Cuando [[Dawid|Dāwid]] se esconde en el desierto, once jefes de Gād vienen a unirse a él. «*Sus caras eran caras de león*», y corrían como gacelas por las montañas (*1 Crónicas* 12:9 (12:8)). Habían cruzado el [[Yarden|Yařdén]] en el primer mes, cuando se desborda (*1 Crónicas* 12:16 (12:15)).
 
-Más tarde, el **mèlèkh** de [[ʾAssur|ʾAshshūř]] se lleva a Gād lejos (*1 Crónicas* 5:26). El libro de *Jeremías* muestra a la gente de [[ʿAmmon|ʿAmmōn]] instalada en sus ciudades, y pregunta: «*¿Acaso [[Yisraʾel|Yisřāʾél]] no tiene hijos? ¿No tiene heredero?*» (*Jeremías* 49:1).
+Más tarde, el **mèlèkh** de [[ʾAssur|ʾAshshūř]] se lleva a Gād lejos (*1 Crónicas* 5:26). El libro de *Jeremías* muestra a la gente de [[ʿAmmon|ʿAmmōn]] instalada en sus ciudades, y pregunta: «*¿Acaso [[Yisraʾel|YisřāʾÉl]] no tiene hijos? ¿No tiene heredero?*» (*Jeremías* 49:1).
 
 ## En griego
 
@@ -42,7 +42,7 @@ El Nuevo Testamento lo llama (*Gad* / Γάδ), una sola vez, en la lista de las 
 
 ## Ver también
 
-Sus padres: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], su padre, y [[Zilpah|Zilpāh]], su madre.
+Sus padres: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]], su padre, y [[Zilpah|Zilpāh]], su madre.
 
 Sus hermanos y hermanas: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Naftali|Naftālī]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Dinah|Dīnāh]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] y [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
@@ -67,3 +67,5 @@ Otra persona lo lleva.
 G1045 · Γάδ
 
 Varias personas llevan este nombre; el número 1410 es el de todas ellas.
+
+Nature : personne · peuple

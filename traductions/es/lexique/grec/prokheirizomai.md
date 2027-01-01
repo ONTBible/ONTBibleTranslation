@@ -15,7 +15,7 @@ Lo que es *prokheiros* está a mano, listo para servir. De ahí viene (*prokheir
 
 ### Tres veces en Hechos
 
-Dos veces, el elegido es [[Shaʾul-de-Tarsos|Shāʾūl]]. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] le dice: «*El* **ʾĔlohīm** *de nuestros padres te ha* proekheirisato *para conocer su voluntad*» (*Hechos de los Apóstoles* 22:14). El Señor mismo le habla así: «*me he aparecido a ti para* prokheirisasthai *servidor y testigo*» (*Hechos de los Apóstoles* 26:16).
+Dos veces, el elegido es [[Shaʾul-de-Tarsos|Shāʾūl]]. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] le dice: «*El* **ʾĔlohīm** *de nuestros padres te ha* proekheirisato *para conocer su voluntad*» (*Hechos de los Apóstoles* 22:14). El Señor mismo le habla así: «*me he aparecido a ti para* prokheirisasthai *servidor y testigo*» (*Hechos de los Apóstoles* 26:16).
 
 La tercera vez es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], «*el Ungido* prokekheirismenon *para ustedes*» (*Hechos de los Apóstoles* 3:20). ==Ya está designado==; el versículo espera que sea enviado.
 

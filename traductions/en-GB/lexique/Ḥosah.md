@@ -26,7 +26,7 @@ The ark of **YHWH** is in [[Yerushalayim|Yəřūshālayim]], but its house is no
 
 ## See also
 
-Children: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]], [[Tevalyahu|Təvalyāhū]] and [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]].
+Children: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]], [[Tevalyahu|TəvalYāhū]] and [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]].
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Children: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|�
 — · חֹסָה
 
 The number 2621 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

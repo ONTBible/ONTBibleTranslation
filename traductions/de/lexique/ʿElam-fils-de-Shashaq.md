@@ -13,7 +13,7 @@
 
 ## Ein Land, ein Vorfahr, ein Sohn
 
-Der erste ʿÉlām ist [[ʿElam|ein Sohn von Shém]], der selbst ein Sohn von [[Noaḥ]] ist (*Genesis* 10:22). Das Land hat seinen Namen angenommen. [[Daniyyeʾl|Dāniyyéʾl]] wird sich später in einer Vision in seiner großen Stadt sehen, [[Shushan|Shūshan]] (*Daniel* 8:2).
+Der erste ʿÉlām ist [[ʿElam|ein Sohn von Shém]], der selbst ein Sohn von [[Noaḥ]] ist (*Genesis* 10:22). Das Land hat seinen Namen angenommen. [[Daniyyeʾl|DāniyyÉʾl]] wird sich später in einer Vision in seiner großen Stadt sehen, [[Shushan|Shūshan]] (*Daniel* 8:2).
 
 Der Mann aus dieser Liste hat keine bekannte Verbindung zu diesem Land. Er ist der achte Sohn von [[Shashaq|Shāshāq]], aus dem Stamm [[Binyamin|Binyāmin]] (*1. Chronik* 8:24).
 
@@ -21,7 +21,7 @@ Der Mann aus dieser Liste hat keine bekannte Verbindung zu diesem Land. Er ist d
 
 Das Haus: [[Shashaq|Shāshāq]], der Vater.
 
-Die Brüder: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] und [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Die Brüder: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|YifdəYāh]] und [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## Derselbe Name
 
@@ -29,8 +29,8 @@ Fünf weitere Personen tragen ihn.
 
 - [[ʿElam|ʿÉlām]]
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, Vorfahr einer Familie der ersten Rückkehr]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, Sohn von Məshèlèmyāhū]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, Sohn von MəshèlèmYāhū]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, dabei beim Fest der Mauer]]
 
 ## Woher wir das wissen
@@ -45,3 +45,5 @@ Fünf weitere Personen tragen ihn.
 — · עֵילָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 5867 gehört ihnen allen.
+
+Nature : personne

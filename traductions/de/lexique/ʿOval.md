@@ -23,7 +23,7 @@ Im selben Buch gibt es noch einen anderen [[ʿEval|ʿÉvāl]]: einen Enkel von [
 
 ## Siehe auch
 
-Das Haus: [[Yoqtān]], der Vater; [[ʿÉvèř]], der Großvater. Die Nachbarn in der Liste: [[Diqlāh]] und [[ʾĂvīmāʾél]].
+Das Haus: [[Yoqtān]], der Vater; [[ʿÉvèř]], der Großvater. Die Nachbarn in der Liste: [[Diqlāh]] und [[ʾĂvīmāʾÉl]].
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Das Haus: [[Yoqtān]], der Vater; [[ʿÉvèř]], der Großvater. Die Nachbarn in
 ## Source
 
 5745 · עוֹבָל
+
+Nature : personne

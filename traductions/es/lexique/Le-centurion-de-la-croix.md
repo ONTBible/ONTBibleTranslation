@@ -19,3 +19,5 @@ El centurión se lo confirma. Solo entonces entrega [[Pilatos]] el cuerpo a [[Yo
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

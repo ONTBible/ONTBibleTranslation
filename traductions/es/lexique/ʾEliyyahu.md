@@ -1,4 +1,4 @@
-# ʾÉliyyāhū
+# ʾÉliYYāhū
 
 ## Pronunciación
 
@@ -11,7 +11,7 @@
 
 ## Un nombre que es una frase
 
-(*ʾÉliyyāhū* / אֵלִיָּהוּ) — **ʾÉl**, luego *ī*, «mi», luego *Yāhū*, la forma corta de **YHWH**. ==Mi **ʾÉl** es **YHWH**.==
+(*ʾÉliYYāhū* / אֵלִיָּהוּ) — **ʾÉl**, luego *ī*, «mi», luego *Yāhū*, la forma corta de **YHWH**. ==Mi **ʾÉl** es **YHWH**.==
 
 Vive en un reino donde el rey sirve al [[Baʿal]]. ==Le basta decir su nombre para decir de qué lado está.==
 
@@ -29,7 +29,7 @@ Entonces la reina jura matarlo. Él huye al desierto, se sienta bajo un arbusto,
 
 Camina hasta la montaña de [[Ḥorev|Ḥořév]]. Un gran viento desgarra las rocas: **YHWH** no está en el viento. La tierra tiembla, y no está en el temblor. Pasa un fuego, y no está en el fuego.
 
-Después del fuego hay *qōl dəmāmāh daqqāh*, ==«una voz de silencio, fina»== (19:12). ʾÉliyyāhū se cubre el rostro con su manto.
+Después del fuego hay *qōl dəmāmāh daqqāh*, ==«una voz de silencio, fina»== (19:12). ʾÉliYYāhū se cubre el rostro con su manto.
 
 ## Su řūaḥ pasa a otro
 
@@ -37,7 +37,7 @@ El día en que debe ser llevado, cruza el [[Yařdén]] con [[ʾElishaʿ|ʾĔlīs
 
 La doble parte es lo que la ley da al ==hijo mayor== (*Deuteronomio* 21:17). [[ʾElishaʿ|ʾĔlīshāʿ]] pide ser el heredero.
 
-Un carro de fuego y caballos de fuego los separan, y ʾÉliyyāhū sube en la tempestad. El manto ha quedado en el suelo. Cuando [[ʾElishaʿ|ʾĔlīshāʿ]] vuelve, los otros dicen al verlo: «*la **řūaḥ** de ʾÉliyyāhū se ha posado sobre [[ʾElishaʿ|ʾĔlīshāʿ]]*» (2:15).
+Un carro de fuego y caballos de fuego los separan, y ʾÉliYYāhū sube en la tempestad. El manto ha quedado en el suelo. Cuando [[ʾElishaʿ|ʾĔlīshāʿ]] vuelve, los otros dicen al verlo: «*la **řūaḥ** de ʾÉliYYāhū se ha posado sobre [[ʾElishaʿ|ʾĔlīshāʿ]]*» (2:15).
 
 Ahí aprendemos algo sobre la **řūaḥ**. ==Es de alguien, viene de él, y sin embargo puede posarse sobre otro.==
 
@@ -67,3 +67,5 @@ El hebreo terminaba con la forma corta de **YHWH**. En griego ya no se la oye.
 
 452 · אֵלִיָּהוּ
 G2243 · Ἠλίας
+
+Nature : personne

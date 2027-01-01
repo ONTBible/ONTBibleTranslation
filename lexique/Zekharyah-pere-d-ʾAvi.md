@@ -1,4 +1,4 @@
-# Zəkhařyāh, père d'ʾĂvī
+# ZəkhařYāh, père d'ʾĂvī
 
 ## Prononciation
 
@@ -11,13 +11,13 @@
 
 ## Le **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה). Le nom veut dire « Yāh s'est souvenu ». *Yāh* est une forme courte de **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה). Le nom veut dire « Yāh s'est souvenu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le grand-père d'un roi
 
-Beaucoup d'hommes portent ce nom dans la Bible. Celui-ci a une fille, [[ʾAvi|ʾĂvī]], que [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** de [[Yehudah|Yəhūdāh]], a épousée. Son petit-fils est le **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Beaucoup d'hommes portent ce nom dans la Bible. Celui-ci a une fille, [[ʾAvi|ʾĂvī]], que [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** de [[Yehudah|Yəhūdāh]], a épousée. Son petit-fils est le **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
-On le connaît par une seule phrase, celle qui présente le nouveau règne : l'âge du **mèlèkh**, sa durée, puis « *le nom de sa mère était [[ʾAvi|ʾĂvī]], fille de Zəkhařyāh* » (*2 Rois* 18:2). *2 Chroniques* 29:1 dit la même chose. Personne ne précise s'il vivait à [[Yerushalayim|Yəřūshālayim]], ni quel était son travail.
+On le connaît par une seule phrase, celle qui présente le nouveau règne : l'âge du **mèlèkh**, sa durée, puis « *le nom de sa mère était [[ʾAvi|ʾĂvī]], fille de ZəkhařYāh* » (*2 Rois* 18:2). *2 Chroniques* 29:1 dit la même chose. Personne ne précise s'il vivait à [[Yerushalayim|Yəřūshālayim]], ni quel était son travail.
 
 ## Voir aussi
 
@@ -27,23 +27,23 @@ Sa fille : [[ʾAvi|ʾĂvī]].
 
 17 autres personnes le portent.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh de la famille d'ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh de la famille de Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh de la famille de ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, chef sous Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, debout à gauche de ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, envoyé vers ʾIddō]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, fils d'ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, fils de Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, fils de Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, fils de Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, fils de Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, fils de Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, fils du Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, joueur de trompette à la fête]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, le nāvīʾ]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, père de Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, surveillant du chantier du Temple]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh de la famille d'ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh de la famille de Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh de la famille de ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, chef sous Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, debout à gauche de ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, envoyé vers ʾIddō]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, fils d'ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, fils de Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, fils de Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, fils de Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, fils de Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, fils de Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, fils du Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, joueur de trompette à la fête]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, le nāvīʾ]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, père de Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, surveillant du chantier du Temple]]
 
 ## D'où nous le savons
 
@@ -57,3 +57,5 @@ Sa fille : [[ʾAvi|ʾĂvī]].
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

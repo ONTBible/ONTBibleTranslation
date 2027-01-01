@@ -19,11 +19,11 @@
 
 Ḥăvatstsinyāh pertenece al clan de los [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]. Descienden de [[Rekhav-pere-de-Yehonadav|Řékhāv]], y su antepasado [[Yehonadav|Yōnādāv]] les dejó una regla: nada de vino, nada de casas, nada de campos ni de viñas. Viven en tiendas.
 
-El ejército de [[Bavel|Bāvèl]] los empujó a refugiarse en [[Yerushalayim|Yəřūshālayim]]. Su nieto [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]] es entonces el hombre a quien [[Yirmeyahu|Yiřməyāhū]] va a buscar, con toda la familia (*Jeremías* 35:3).
+El ejército de [[Bavel|Bāvèl]] los empujó a refugiarse en [[Yerushalayim|Yəřūshālayim]]. Su nieto [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]] es entonces el hombre a quien [[Yirmeyahu|YiřməYāhū]] va a buscar, con toda la familia (*Jeremías* 35:3).
 
 ## Ver también
 
-Su hijo: [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]].
+Su hijo: [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū]].
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Su hijo: [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]].
 ## Source
 
 2262 · חֲבַצִּנְיָה
+
+Nature : personne

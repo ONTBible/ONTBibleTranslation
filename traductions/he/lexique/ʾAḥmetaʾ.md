@@ -40,3 +40,5 @@
 307 · אַחְמְתָא
 
 Langue : araméen
+
+Nature : lieu

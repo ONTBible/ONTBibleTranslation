@@ -38,7 +38,7 @@ After the waters, human beings receive meat, with a limit: “*But the flesh wit
 
 [[ʾAvřāhām]] serves curds, milk and a calf. He stays standing under the tree near his three visitors, “*and they ate*” (Genesis 18:8). In the next chapter, [[Lōt]] bakes unleavened bread for his two visitors, “*and they ate*” (19:3). The verb has the same form, in two houses that open their door.
 
-Eating also seals a peace. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] and [[Lavan|Lāvān]], who had every reason to fight, part after a meal (31:54). And on the mountain, the elders of [[Yisraʾel|Yisřāʾél]] saw **ʾĔlohīm**, “*and they ate and drank*” (Exodus 24:11).
+Eating also seals a peace. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] and [[Lavan|Lāvān]], who had every reason to fight, part after a meal (31:54). And on the mountain, the elders of [[Yisraʾel|YisřāʾÉl]] saw **ʾĔlohīm**, “*and they ate and drank*” (Exodus 24:11).
 
 ## How we know this
 

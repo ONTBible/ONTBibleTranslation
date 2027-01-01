@@ -27,3 +27,5 @@ So he is hesitating between two men, Artemas and [[Tukhikos]]. He trusted Artema
 G734 · Ἀρτεμᾶς
 
 This name comes to us only from the Greek of the New Testament: Ἀρτεμάς.
+
+Nature : personne

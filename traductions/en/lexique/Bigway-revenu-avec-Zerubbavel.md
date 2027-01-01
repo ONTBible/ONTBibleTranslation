@@ -19,7 +19,7 @@ Bigway is one of the men who walk at the head, with [[Zerubbavel|Zəřubbāvèl]
 Two other people bear it.
 
 - [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway, ancestor of a family of the first return]]
-- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway, leader of the people under Nəḥèmyāh]]
+- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Two other people bear it.
 — · בִּגְוַי
 
 Several people bear this name; the number 902 belongs to all of them.
+
+Nature : personne

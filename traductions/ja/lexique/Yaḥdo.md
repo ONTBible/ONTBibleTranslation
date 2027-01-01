@@ -31,3 +31,5 @@ Yaḥdō（ヤʿㇵドー）から[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]
 ## Source
 
 3163 · יַחְדּוֹ
+
+Nature : personne

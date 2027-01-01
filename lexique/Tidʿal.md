@@ -27,7 +27,7 @@ On l'a compris de plusieurs façons, depuis longtemps :
 
 Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
 
-Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
+Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et [[Le-roi-de-Belaʿ|le roi]] de [[Bèlaʿ]].
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ
 8413 · תִּדְעָל
 
 On lit ce nom en *Genèse* 14:1.
+
+Nature : personne

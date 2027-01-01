@@ -1,4 +1,4 @@
-# Būnnī, padre de Ḥăshavyāh
+# Būnnī, padre de ḤăshavYāh
 
 ## Pronunciación
 
@@ -13,18 +13,18 @@
 
 ## El último nombre del linaje
 
-[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]] es el primero de los [[Lewi|Ləwiyyim]] citados en [[Yerushalayim|Yəřūshālayim]], en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Son los hombres de la tribu de [[Lewi|Léwī]] que ayudan en el santuario. Se dan cuatro antepasados, y Būnnī es el más lejano (*Nehemías* 11:15). El libro de las *Crónicas* copia el mismo linaje, pero termina de otra manera: en lugar de Būnnī, escribe «*de entre los hijos de [[Merari|Məřāřī]]*» (*1 Crónicas* 9:14). [[Merari|Məřāřī]] es una de las tres ramas de la tribu.
+[[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]] es el primero de los [[Lewi|Ləwiyyim]] citados en [[Yerushalayim|Yəřūshālayim]], en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Son los hombres de la tribu de [[Lewi|Léwī]] que ayudan en el santuario. Se dan cuatro antepasados, y Būnnī es el más lejano (*Nehemías* 11:15). El libro de las *Crónicas* copia el mismo linaje, pero termina de otra manera: en lugar de Būnnī, escribe «*de entre los hijos de [[Merari|Məřāřī]]*» (*1 Crónicas* 9:14). [[Merari|Məřāřī]] es una de las tres ramas de la tribu.
 
 ## Ver también
 
-Su hijo: [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]].
+Su hijo: [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
 - [[Bunni-Lewi-sur-les-marches|Bunnī, Léwī en los escalones]]
-- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī, jefe del pueblo bajo NəḥèmYāh]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras dos personas lo llevan.
 — · בּוּנִּי
 
 Varias personas llevan este nombre; el número 1138 es el de todas ellas.
+
+Nature : personne

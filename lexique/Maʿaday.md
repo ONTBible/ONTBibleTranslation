@@ -22,3 +22,5 @@ Maʿăday ouvre la ligne de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], 
 ## Source
 
 4572 · מַעֲדַי
+
+Nature : personne

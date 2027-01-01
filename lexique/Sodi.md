@@ -12,11 +12,11 @@
 
 Dans le livre de *Job*, ces mêmes lettres veulent dire « mon cercle d'intimes ». Job se plaint que tous ces proches-là le détestent (*Job* 19:19).
 
-L'homme qui le porte est de la tribu de [[Zevulun|Zəvūlun]]. Il n'est cité qu'une fois, comme père de [[Gaddiʾel|Gaddīʾél]], sur la liste des douze explorateurs de [[Kenaʿan|Kənaʿan]] (*Nombres* 13:10). Personne d'autre ne s'appelle ainsi dans la Bible.
+L'homme qui le porte est de la tribu de [[Zevulun|Zəvūlun]]. Il n'est cité qu'une fois, comme père de [[Gaddiʾel|GaddīʾÉl]], sur la liste des douze explorateurs de [[Kenaʿan|Kənaʿan]] (*Nombres* 13:10). Personne d'autre ne s'appelle ainsi dans la Bible.
 
 ## Voir aussi
 
-Son fils : [[Gaddiʾel|Gaddīʾél]].
+Son fils : [[Gaddiʾel|GaddīʾÉl]].
 
 ## D'où nous le savons
 
@@ -27,3 +27,5 @@ Son fils : [[Gaddiʾel|Gaddīʾél]].
 ## Source
 
 5476 · סוֹדִי
+
+Nature : personne

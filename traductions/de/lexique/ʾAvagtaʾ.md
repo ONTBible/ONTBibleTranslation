@@ -26,3 +26,5 @@ Das hebräische Wort für diese Männer ist *sāřīsīm*: Diener des Palastes, 
 ## Source
 
 5 · אֲבַגְתָא
+
+Nature : personne

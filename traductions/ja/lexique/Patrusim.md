@@ -37,3 +37,5 @@
 ## Source
 
 6625 · פַּתְרֻסִים
+
+Nature : peuple

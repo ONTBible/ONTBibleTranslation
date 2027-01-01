@@ -12,7 +12,7 @@ Ponerle la mano encima a alguien, llevarle la guerra a su casa, presentar una ac
 
 Los dos usos de aquí están del lado que pesa. [[Shaʾul-de-Tarsos|Shāʾūl]] hace una pregunta que él mismo juzga demasiado humana: «*¿Sería injusto* **ʾĔlohīm**, *él que* epiferōn *la ira? Hablo a la manera de un ser humano*» (*Romanos* 3:5).
 
-El otro uso es una negativa. [[Mikhaʾel|Mīkhāʾél]] le disputa al *diabolos*, el acusador, el cuerpo de [[Mosheh|Moshèh]]. Y sin embargo «*no se atrevió a* epenenkein *un juicio insultante, sino que dijo: Que el Señor te reprenda*» (*Judas* 1:9).
+El otro uso es una negativa. [[Mikhaʾel|MīkhāʾÉl]] le disputa al *diabolos*, el acusador, el cuerpo de [[Mosheh|Moshèh]]. Y sin embargo «*no se atrevió a* epenenkein *un juicio insultante, sino que dijo: Que el Señor te reprenda*» (*Judas* 1:9).
 
 ## Cómo lo sabemos
 

@@ -29,3 +29,5 @@ Son: [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān]].
 ## Source
 
 6997 · קָטָן
+
+Nature : personne

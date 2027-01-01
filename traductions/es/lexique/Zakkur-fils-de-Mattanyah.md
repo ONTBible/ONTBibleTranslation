@@ -1,4 +1,4 @@
-# Zakkūř, hijo de Mattanyāh
+# Zakkūř, hijo de MattanYāh
 
 ## Pronunciación
 
@@ -16,11 +16,11 @@
 
 Zakkūř no hace nada en este relato. Se lo nombra para decir de quién es hijo [[Ḥanan-fils-de-Zakkur|Ḥānān]].
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] acaba de elegir a tres hombres para guardar los almacenes de la casa de Dios. [[Ḥanan-fils-de-Zakkur|Ḥānān]] debe ayudarlos. Solo a él se lo presenta con su padre y su abuelo: «[[Ḥanan-fils-de-Zakkur|Ḥānān]]*, hijo de Zakkūř, hijo de [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh]]*» (*Nehemías* 13:13). El versículo da la razón de todas estas elecciones: se los tenía por hombres de confianza.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] acaba de elegir a tres hombres para guardar los almacenes de la casa de Dios. [[Ḥanan-fils-de-Zakkur|Ḥānān]] debe ayudarlos. Solo a él se lo presenta con su padre y su abuelo: «[[Ḥanan-fils-de-Zakkur|Ḥānān]]*, hijo de Zakkūř, hijo de [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh]]*» (*Nehemías* 13:13). El versículo da la razón de todas estas elecciones: se los tenía por hombres de confianza.
 
 ## Ver también
 
-Su casa: [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh]], su padre.
+Su casa: [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh]], su padre.
 
 Su hijo: [[Ḥanan-fils-de-Zakkur|Ḥānān]].
 
@@ -32,8 +32,8 @@ Otras siete personas lo llevan.
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī que sella el compromiso]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, hijo de ʾImřī]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, hijo de ʾĀsāf]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, hijo de Yaʿăziyyāhū]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, hijo de Ḥammūʾél]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, hijo de YaʿăziYYāhū]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, hijo de ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, padre de Shammūaʿ]]
 
 ## Cómo lo sabemos
@@ -48,3 +48,5 @@ Otras siete personas lo llevan.
 — · זַכּוּר
 
 Varias personas llevan este nombre; el número 2139 es el de todas ellas.
+
+Nature : personne

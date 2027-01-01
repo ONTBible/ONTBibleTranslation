@@ -1,4 +1,4 @@
-# Pənūʾél, father of Ḥannāh
+# PənūʾÉl, father of Ḥannāh
 
 ## Pronunciation
 
@@ -10,15 +10,15 @@
 
 ## The **Shém**
 
-(*Pənūʾél* / פְּנוּאֵל) — *pəné*, ==the face of==, and **ʾÉl**: ==Face of ʾÉl==.
+(*PənūʾÉl* / פְּנוּאֵל) — *pəné*, ==the face of==, and **ʾÉl**: ==Face of ʾÉl==.
 
-It is first the name of a place: the one where [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] struggled a whole night and said he had seen **ʾĔlohīm** face to face. The text writes it [[Peniʾel|Pənīʾél]] when the place is named, then *Pənūʾél* from the very next verse (see [[Peniʾel|Pənīʾél]]). The name then passes to men: *Chronicles* counts two of them, one from [[Yehudah|Yəhūdāh]], the other from [[Binyāmin]] (*1 Chronicles* 4:4; 8:25, where the written text has [[Peniʾel|Pənīʾél]] and the reading tradition *Pənūʾél*). The one in *Luke* appears only in the Greek of the *Bəsōřōth*, written Φανουήλ.
+It is first the name of a place: the one where [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] struggled a whole night and said he had seen **ʾĔlohīm** face to face. The text writes it [[Peniʾel|PənīʾÉl]] when the place is named, then *PənūʾÉl* from the very next verse (see [[Peniʾel|PənīʾÉl]]). The name then passes to men: *Chronicles* counts two of them, one from [[Yehudah|Yəhūdāh]], the other from [[Binyāmin]] (*1 Chronicles* 4:4; 8:25, where the written text has [[Peniʾel|PənīʾÉl]] and the reading tradition *PənūʾÉl*). The one in *Luke* appears only in the Greek of the *Bəsōřōth*, written Φανουήλ.
 
 ## What the corpus does with it
 
 He is named only once, and ==to say whose daughter his daughter is==.
 
-The scene is in the Temple of [[Yerushalayim|Yəřūshālayim]]. A couple has come to present their firstborn, and an old man has just taken the child in his arms. Then a very old woman arrives: “*there was also a nəvīʾāh, [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], daughter of Pənūʾél, of the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]]*” (*Luke* 2:36).
+The scene is in the Temple of [[Yerushalayim|Yəřūshālayim]]. A couple has come to present their firstborn, and an old man has just taken the child in his arms. Then a very old woman arrives: “*there was also a nəvīʾāh, [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], daughter of PənūʾÉl, of the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]]*” (*Luke* 2:36).
 
 [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] is a *nəvīʾāh* — the feminine of **nāvīʾ**, the title of [[Miryam-sœur-de-Mosheh|Miřyām]], of [[Devorah|Dəvōřāh]] and of [[Ḥuldāh]]. She does not leave the Temple; she serves night and day through fasting and pleading. She comes forward at that hour, gives praise, and ==speaks of the child== to all those who are waiting for the deliverance of [[Yerushalayim|Yəřūshālayim]] (*Luke* 2:37-38).
 
@@ -40,7 +40,7 @@ The Greek adds nothing at the end. The “face of **ʾÉl**” can no longer be 
 
 Daughter: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]].
 
-The place whose name he bears: [[Peniʾel|Pənīʾél]], the ford where [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] becomes [[Yisřāʾél]].
+The place whose name he bears: [[Peniʾel|PənīʾÉl]], the ford where [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] becomes [[YisřāʾÉl]].
 
 Not to be confused: in *1 Enoch* 40:9, the same name — written Fanuel — is that of one of the four who stand on the four sides of the one who sits enthroned. It is a **shém** of function, which names a charge and not a person, and it is not this man.
 
@@ -48,8 +48,8 @@ Not to be confused: in *1 Enoch* 40:9, the same name — written Fanuel — is t
 
 Two other people bear it.
 
-- [[Penuʾel-fils-de-Shashaq|Pənūʾél, son of Shāshāq]]
-- [[Penuʾel-pere-de-Gedor|Pənūʾél, father of Gədoř]]
+- [[Penuʾel-fils-de-Shashaq|PənūʾÉl, son of Shāshāq]]
+- [[Penuʾel-pere-de-Gedor|PənūʾÉl, father of Gədoř]]
 
 ## How we know this
 
@@ -63,4 +63,6 @@ Two other people bear it.
 — · פְּנוּאֵל
 G5323 · Φανουήλ
 
-This man comes to us only from the Greek of *Luke* 2:36, Φανουήλ. The Hebrew name is that of the place in *Genesis* 32, where [[Peniʾel|Pənīʾél]] is explained.
+This man comes to us only from the Greek of *Luke* 2:36, Φανουήλ. The Hebrew name is that of the place in *Genesis* 32, where [[Peniʾel|PənīʾÉl]] is explained.
+
+Nature : personne

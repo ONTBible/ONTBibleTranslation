@@ -12,7 +12,7 @@
 
 ## 一人の人か、部族か
 
-修復された[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁の上を、行列が進みます。長たちの後に、この節は「[[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]（イェ˘フーダー）*、そしてBinyāmin（ビンヤーミン）、そして[[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]]（シェ˘マʿァヤー）、そして[[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]]*（イィㇽメ˘ヤー）」と名を挙げます（*ネヘミヤ記* 12:34）。[[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]]（シェ˘マʿァヤー）と[[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]]（イィㇽメ˘ヤー）は人です。けれども[[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]（イェ˘フーダー）とBinyāmin（ビンヤーミン）は、この町に住む二つの部族の名でもあります。二人の人のことでしょうか。それとも、その部族の人々のことでしょうか。本文は、どちらの読み方も残しています。そして、この名は場面と響き合います。そこには*yāmīn*（ヤーミーン）、右、が聞こえ、この行列は「*右のほうへ*」出発するのです（*ネヘミヤ記* 12:31）。
+修復された[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁の上を、行列が進みます。長たちの後に、この節は「[[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]（イェ˘フーダー）*、そしてBinyāmin（ビンヤーミン）、そして[[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]]（シェ˘マʿァヤー）、そして[[Yirmeyah-kohen-chef-de-famille|YiřməYāh]]*（イィㇽメ˘ヤー）」と名を挙げます（*ネヘミヤ記* 12:34）。[[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]]（シェ˘マʿァヤー）と[[Yirmeyah-kohen-chef-de-famille|YiřməYāh]]（イィㇽメ˘ヤー）は人です。けれども[[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]（イェ˘フーダー）とBinyāmin（ビンヤーミン）は、この町に住む二つの部族の名でもあります。二人の人のことでしょうか。それとも、その部族の人々のことでしょうか。本文は、どちらの読み方も残しています。そして、この名は場面と響き合います。そこには*yāmīn*（ヤーミーン）、右、が聞こえ、この行列は「*右のほうへ*」出発するのです（*ネヘミヤ記* 12:31）。
 
 ## 同じ名の人
 
@@ -34,3 +34,5 @@
 — · בִּנְיָמִן
 
 この名を持つ人は何人もいます。1144番は、その全員に共通の番号です。
+
+Nature : personne · peuple

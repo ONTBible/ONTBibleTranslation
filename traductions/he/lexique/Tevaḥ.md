@@ -30,3 +30,5 @@
 ## Source
 
 2875 · טֶבַח
+
+Nature : personne

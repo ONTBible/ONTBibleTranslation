@@ -12,7 +12,7 @@ Der Helm: das, was „um den Kopf“ kommt. Das Wort (*perikefalaia* / περι�
 
 Hier dient es nur als Bild, zweimal, und beide Male geht es um die Befreiung. „*Empfangt die* perikefalaian *der Befreiung*“, sagt der Brief an die Epheser (*Epheser* 6:17). Den Thessalonichern schreibt [[Shaʾul-de-Tarsos|Shāʾūl]], sie sollen „*als* perikefalaian *die Hoffnung auf Befreiung*“ anlegen (*1. Thessalonicher* 5:8).
 
-Das Bild kommt von [[Yeshaʿyahu|Yəshaʿyāhū]]. Dort rüstet sich **YHWH** selbst: Er zieht die **tsədāqāh** an wie einen Panzer, mit „*einem Helm der Befreiung auf seinem Kopf*“ (*Jesaja* 59:17). Im Hebräischen steht *kōvaʿ*, und die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt dafür *perikefalaia*.
+Das Bild kommt von [[Yeshaʿyahu|YəshaʿYāhū]]. Dort rüstet sich **YHWH** selbst: Er zieht die **tsədāqāh** an wie einen Panzer, mit „*einem Helm der Befreiung auf seinem Kopf*“ (*Jesaja* 59:17). Im Hebräischen steht *kōvaʿ*, und die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt dafür *perikefalaia*.
 
 ## Woher wir das wissen
 

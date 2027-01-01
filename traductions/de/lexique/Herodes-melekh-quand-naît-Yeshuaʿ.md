@@ -34,7 +34,7 @@ Das Kind, auf das er es abgesehen hatte, ist nicht mehr da. [[Yosef-epoux-de-Mir
 
 ## Ein Name, der als Datum dient
 
-Auch *Lukas* beginnt seine Erzählung „*in den Tagen von Hērōdēs, König von [[Yehudah|Yəhūdāh]]*“ (*Lukas* 1:5). Es ist die Zeit, in der [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], ein **kohén**, im Tempel dient.
+Auch *Lukas* beginnt seine Erzählung „*in den Tagen von Hērōdēs, König von [[Yehudah|Yəhūdāh]]*“ (*Lukas* 1:5). Es ist die Zeit, in der [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], ein **kohén**, im Tempel dient.
 
 Etwa sechzig Jahre nach seinem Tod trägt ein Gebäude noch immer seinen Namen: das Prätorium von Hērōdēs, in [[Kaisareia-au-bord-de-la-mer|Kaisareia]], am Meer. [[Shaʾul-de-Tarsos|Shāʾūl]] wird dort bewacht, bis der Statthalter ihn anhört (*Apostelgeschichte* 23:35).
 
@@ -60,3 +60,5 @@ Zwei weitere Personen tragen ihn.
 G2264 · Ἡρῴδης
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἡρώδης.
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## En el ruido de la fiesta
 
-Yōshāfāt es **kohén**: sirve en el santuario. El día en que [[Dawid|Dāwid]] hace subir el arca de **ʾĔlohīm**, él es la segunda de las siete trompetas, entre [[Shevanyahu|Shəvanyāhū]] y [[Netanʾel-kohen-à-la-trompette|Nəthanʾél]] (*1 Crónicas* 15:24). No es el único que hace ruido. Están también los gritos del pueblo, el cuerno, los címbalos, las arpas y las liras (*1 Crónicas* 15:28). Es el único día de su vida que se conoce.
+Yōshāfāt es **kohén**: sirve en el santuario. El día en que [[Dawid|Dāwid]] hace subir el arca de **ʾĔlohīm**, él es la segunda de las siete trompetas, entre [[Shevanyahu|ShəvanYāhū]] y [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl]] (*1 Crónicas* 15:24). No es el único que hace ruido. Están también los gritos del pueblo, el cuerno, los címbalos, las arpas y las liras (*1 Crónicas* 15:28). Es el único día de su vida que se conoce.
 
 ## El mismo nombre
 
@@ -32,3 +32,5 @@ Otra persona lo lleva.
 — · יוֹשָׁפָט
 
 Varias personas llevan este nombre; el número 3146 es el de todas ellas.
+
+Nature : personne

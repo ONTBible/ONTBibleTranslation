@@ -1,4 +1,4 @@
-# Ḥattūsh, hijo de Shəmaʿyāh
+# Ḥattūsh, hijo de ShəmaʿYāh
 
 ## Pronunciación
 
@@ -15,21 +15,21 @@
 
 ## ¿Partió con ʿÈzřāʾ?
 
-Ḥattūsh es el primero de los hijos de [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], y el nieto de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Crónicas* 3:22). Su familia desciende de [[Dawid|Dāwid]].
+Ḥattūsh es el primero de los hijos de [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], y el nieto de [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]] (*1 Crónicas* 3:22). Su familia desciende de [[Dawid|Dāwid]].
 
-Bajo el rey de [[Paras|Pāřas]] [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sale de [[Bavel|Bāvèl]] con unos jefes de familia. Uno de ellos está anotado así: «*de los hijos de [[Dawid|Dāwid]]: [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*». Las palabras siguientes son: «*de los hijos de [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]*» (*Esdras* 8:2-3). El nombre y la casa son los mismos, y el antepasado también, si estas últimas palabras hablan todavía de él. Es quizá el mismo hombre.
+Bajo el rey de [[Paras|Pāřas]] [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sale de [[Bavel|Bāvèl]] con unos jefes de familia. Uno de ellos está anotado así: «*de los hijos de [[Dawid|Dāwid]]: [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*». Las palabras siguientes son: «*de los hijos de [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh]]*» (*Esdras* 8:2-3). El nombre y la casa son los mismos, y el antepasado también, si estas últimas palabras hablan todavía de él. Es quizá el mismo hombre.
 
 ## Ver también
 
-Su casa: [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], su padre.
+Su casa: [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], su padre.
 
-Sus hermanos: [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] y [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
+Sus hermanos: [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]] y [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, hijo de Ḥăshavnəyāh]]
+- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, hijo de ḤăshavnəYāh]]
 - [[Ḥattush-kohen-chef-de-famille|Ḥattūsh, kohén jefe de familia]]
 - [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh, que sube con ʿÈzřāʾ]]
 
@@ -45,3 +45,5 @@ Otras tres personas lo llevan.
 — · חַטּוּשׁ
 
 Varias personas llevan este nombre; el número 2407 es el de todas ellas.
+
+Nature : personne

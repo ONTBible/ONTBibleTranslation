@@ -52,3 +52,5 @@
 ## Source
 
 4232 · מְחוּיָאֵל
+
+Nature : personne

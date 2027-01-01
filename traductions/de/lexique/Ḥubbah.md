@@ -34,3 +34,5 @@ Die Brüder: [[ʾAḥi-fils-de-Shomer|ʾĂḥī]], [[Rohgah|Řohgāh]] und [[ʾA
 ## Source
 
 3160 · חֻבָּה
+
+Nature : personne

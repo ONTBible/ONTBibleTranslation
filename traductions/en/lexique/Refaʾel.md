@@ -1,4 +1,4 @@
-# Řəfāʾél
+# ŘəfāʾÉl
 
 ## Pronunciation
 
@@ -10,17 +10,17 @@
 
 ## The **Shém**
 
-(*Řəfāʾél* / רְפָאֵל) means “God has healed”, from *řāfāʾ*, to heal.
+(*ŘəfāʾÉl* / רְפָאֵל) means “God has healed”, from *řāfāʾ*, to heal.
 
-## A gatekeeper named Řəfāʾél
+## A gatekeeper named ŘəfāʾÉl
 
-Many people know this name without knowing that a gatekeeper bore it. Řəfāʾél is the second son of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Chronicles* 26:7). He belongs to a large house of sixty-two men, that of his grandfather [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. The lot gave them the south gate and the storerooms (*1 Chronicles* 26:15). Of this Řəfāʾél, the book says nothing more.
+Many people know this name without knowing that a gatekeeper bore it. ŘəfāʾÉl is the second son of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] (*1 Chronicles* 26:7). He belongs to a large house of sixty-two men, that of his grandfather [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. The lot gave them the south gate and the storerooms (*1 Chronicles* 26:15). Of this ŘəfāʾÉl, the book says nothing more.
 
 ## See also
 
-House: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], the father.
+House: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], the father.
 
-Brothers: [[ʿOtni|ʿOthnī]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] and [[Semakhyahu|Səmakhyāhū]].
+Brothers: [[ʿOtni|ʿOthnī]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] and [[Semakhyahu|SəmakhYāhū]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Brothers: [[ʿOtni|ʿOthnī]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzav
 ## Source
 
 7501 · רְפָאֵל
+
+Nature : personne

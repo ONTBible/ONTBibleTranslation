@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · תַּחַן
 
 Varias personas llevan este nombre; el número 8465 es el de todas ellas.
+
+Nature : personne

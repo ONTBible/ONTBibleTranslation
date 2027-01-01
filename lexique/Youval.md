@@ -25,7 +25,7 @@ La lyre, *kinnōř* (*kinnōř* / כִּנּוֹר), est un instrument à cordes
 
 Regarde qui l'entoure. Avant lui, [[Yāvāl]], la tente et le troupeau. Après lui, [[Tūval-Qayin]], le bronze et le fer. ==La musique est placée entre les deux==, comme une chose dont on a besoin pour vivre.
 
-Et le chapitre qui donne la musique au monde se termine par un chant. C'est celui de leur père, [[Lamekh-fils-de-Metoushael|Lèmèkh]], et il parle d'un homme tué.
+Et le chapitre qui donne la musique au monde se termine par un chant. C'est celui de leur père, [[Lamekh-fils-de-Metoushael|Lèmèkh]], et il parle d'[[L-homme-tue-par-Lamekh|un homme tué]].
 
 ## Voir aussi
 
@@ -47,3 +47,5 @@ Yūvāl
 ## Source
 
 3106 · יוּבָל
+
+Nature : personne

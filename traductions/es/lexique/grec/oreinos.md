@@ -13,7 +13,7 @@ Todo lo que es de la montaña puede llamarse (*oreinos* / ὀρεινός): un p
 
 [[Miryam-mère-de-Yeshuaʿ|Miřyām]] va allí después de la visita del **malʾākh**: «*fue a la* oreinēn, *de prisa, a una ciudad de* [[Yehudah|Yəhūdāh]]» (*Lucas* 1:39). La ciudad no se nombra. Allí vive [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]].
 
-Más tarde, cuando a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] se le suelta la lengua, la noticia corre «*por toda la* oreinē *de* [[Yehudah|Yəhūdāh]]» (*Lucas* 1:65).
+Más tarde, cuando a [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] se le suelta la lengua, la noticia corre «*por toda la* oreinē *de* [[Yehudah|Yəhūdāh]]» (*Lucas* 1:65).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, solo tiene cinco usos comparados. Tres traducen *hař*, que dice la montaña y también la región de colinas (*Josué* 11:16).
 

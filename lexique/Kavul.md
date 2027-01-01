@@ -31,3 +31,5 @@ Un village de Kāvūl est sur la frontière de la tribu d'[[ʾAsher-fils-de-Yisr
 ## Source
 
 3521 · כָּבוּל
+
+Nature : lieu

@@ -11,7 +11,7 @@
 
 Con una piedrecita, *psēfos*, los griegos votaban y sacaban cuentas. Está dentro de la palabra (*sunkatapsēfizomai* / συγκαταψηφίζομαι). En otros textos, este verbo significa «condenar junto con otros». En su único uso del Nuevo Testamento significa «ser contado con».
 
-A los Doce les falta un hombre. Se proponen dos nombres, se ora y luego se echa a suertes. «*La suerte cayó sobre* [[Mattityah-choisi-par-le-sort|Mattithyāh]], *y fue* contado con *los once* **shəlīḥīm**» (*Hechos de los Apóstoles* 1:26). La piedrecita ya solo está en el verbo: el relato habla de suertes, no de votos.
+A los Doce les falta un hombre. Se proponen dos nombres, se ora y luego se echa a suertes. «*La suerte cayó sobre* [[Mattityah-choisi-par-le-sort|MattithYāh]], *y fue* contado con *los once* **shəlīḥīm**» (*Hechos de los Apóstoles* 1:26). La piedrecita ya solo está en el verbo: el relato habla de suertes, no de votos.
 
 ## Cómo lo sabemos
 

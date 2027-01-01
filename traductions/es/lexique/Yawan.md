@@ -54,3 +54,5 @@ Su casa: [[Yafet|Yèfèth]], su padre; [[Noaḥ]], su abuelo. Sus hijos: [[ʾEli
 
 3120 · יָוָן
 G1671 · Ἑλλάς
+
+Nature : personne · peuple · lieu

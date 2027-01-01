@@ -40,3 +40,5 @@ Two other people bear it.
 — · דּוֹדוֹ
 
 Several people bear this name; the number 1734 belongs to all of them.
+
+Nature : personne

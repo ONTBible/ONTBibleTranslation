@@ -15,21 +15,21 @@
 
 Der erste Vers stellt ihn hin wie eine Statue. Befehlshaber des Heeres des Königs von [[ʾĂřām]], ==groß vor seinem Herrn==, mit erhobenem Gesicht; und der Text fügt etwas hinzu, das man nicht liest, ohne innezuhalten: ==Durch ihn hatte **YHWH** [[ʾAram|ʾĂřām]] die Befreiung gegeben==. Das Wort ist *təshūʿāh* — genau die Wurzel des Namens von [[ʾĔlīshāʿ]]. Dann endet der Satz mit einem einzigen Wort, das alles Vorige umstürzt: *gibbōř ḥayil, mətsořāʿ* — ein tüchtiger Mann, ==befallen von *tsāřaʿath*==, jener Krankheit der Haut, die **loʾ tāhōř** macht.
 
-Die Hilfe kommt von unten. Bei einem Raubzug haben Aramäer aus [[Yisřāʾél]] ==ein kleines Mädchen== mitgebracht, das der Frau von Naʿămān dient. Sie ist es, die spricht: „Wenn mein Herr doch vor dem **nāvīʾ** wäre, der in [[Shomron|Shoməřōn]] ist…“
+Die Hilfe kommt von unten. Bei einem Raubzug haben Aramäer aus [[YisřāʾÉl]] ==ein kleines Mädchen== mitgebracht, das der Frau von Naʿămān dient. Sie ist es, die spricht: „Wenn mein Herr doch vor dem **nāvīʾ** wäre, der in [[Shomron|Shoməřōn]] ist…“
 
-Der König von [[ʾAram|ʾĂřām]] schreibt an den König von [[Yisraʾel|Yisřāʾél]], und der zerreißt seine Kleider: Bin ich etwa **ʾĔlohīm**, dass ich töten und lebendig machen kann? [[ʾElishaʿ|ʾĔlīshāʿ]] lässt sagen: Er soll kommen, ==und er wird wissen, dass es in [[Yisraʾel|Yisřāʾél]] einen **nāvīʾ** gibt==.
+Der König von [[ʾAram|ʾĂřām]] schreibt an den König von [[Yisraʾel|YisřāʾÉl]], und der zerreißt seine Kleider: Bin ich etwa **ʾĔlohīm**, dass ich töten und lebendig machen kann? [[ʾElishaʿ|ʾĔlīshāʿ]] lässt sagen: Er soll kommen, ==und er wird wissen, dass es in [[Yisraʾel|YisřāʾÉl]] einen **nāvīʾ** gibt==.
 
 Naʿămān kommt mit seinen Pferden und seinem Wagen und hält vor der Tür. [[ʾElishaʿ|ʾĔlīshāʿ]] ==kommt nicht heraus==. Er schickt einen Boten: Geh, tauche siebenmal im [[Yařdén]] unter, dein **bāsāř** wird dir zurückkommen, und du wirst **tāhōř** sein.
 
-Naʿămān geht zornig weg, und er sagt, was er erwartet hatte: „Ich dachte mir: Er wird herauskommen, sich hinstellen, den **shém** von **YHWH**, seinem **ʾĔlohīm**, anrufen, die Hand über der Stelle bewegen…“ Er erwartete ==eine Geste==. Und die Flüsse von [[Dammeseq|Dammèsèq]], der Amanah und der Parpar, sind sie nicht besser als alle Wasser von [[Yisraʾel|Yisřāʾél]]? Seine Knechte bringen ihn zurück: „Mein Vater, wenn der **nāvīʾ** etwas Großes von dir verlangt hätte, hättest du es nicht getan?“
+Naʿămān geht zornig weg, und er sagt, was er erwartet hatte: „Ich dachte mir: Er wird herauskommen, sich hinstellen, den **shém** von **YHWH**, seinem **ʾĔlohīm**, anrufen, die Hand über der Stelle bewegen…“ Er erwartete ==eine Geste==. Und die Flüsse von [[Dammeseq|Dammèsèq]], der Amanah und der Parpar, sind sie nicht besser als alle Wasser von [[Yisraʾel|YisřāʾÉl]]? Seine Knechte bringen ihn zurück: „Mein Vater, wenn der **nāvīʾ** etwas Großes von dir verlangt hätte, hättest du es nicht getan?“
 
 Er steigt hinab und taucht siebenmal unter — das Verb ist *tāval*, von dem die **təvīlāh** kommt. Und sein **bāsāř** wird wieder ==wie der **bāsāř** eines kleinen Jungen==. Das Hebräische sagt *naʿař qāton*; am Anfang der Erzählung war die Gefangene eine *naʿăřāh qətannāh*. ==Der große Befehlshaber wird durch das Wort eines Kindes der Kindheit zurückgegeben.==
 
-Er kehrt um und stellt sich vor den **nāvīʾ**: „Jetzt weiß ich, dass es auf der ganzen **ʾèřèts** keinen **ʾĔlohīm** gibt außer in [[Yisraʾel|Yisřāʾél]].“ Das Geschenk wird abgelehnt. Da bittet er um ==zwei Maultierlasten **ʾădāmāh**== — Erde aus diesem Land, um bei sich zu Hause die **ʿolāh** allein für **YHWH** darzubringen. Und er bittet im Voraus, dass man ihm eines vergibt: Wenn sein Herr in das Haus von Rimmon geht, um sich niederzuwerfen, auf seinen Arm gestützt, wird er sich mit ihm verneigen müssen.
+Er kehrt um und stellt sich vor den **nāvīʾ**: „Jetzt weiß ich, dass es auf der ganzen **ʾèřèts** keinen **ʾĔlohīm** gibt außer in [[Yisraʾel|YisřāʾÉl]].“ Das Geschenk wird abgelehnt. Da bittet er um ==zwei Maultierlasten **ʾădāmāh**== — Erde aus diesem Land, um bei sich zu Hause die **ʿolāh** allein für **YHWH** darzubringen. Und er bittet im Voraus, dass man ihm eines vergibt: Wenn sein Herr in das Haus von Rimmon geht, um sich niederzuwerfen, auf seinen Arm gestützt, wird er sich mit ihm verneigen müssen.
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] antwortet mit zwei Wörtern: „Geh lə-**shālōm**.“ Mehr entscheidet er nicht.
 
-In den *Bəsōřōth* nennt ihn [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in [[Natsrat|Nātsəřath]]: Zur Zeit von [[ʾElishaʿ|ʾĔlīshāʿ]] hatten viele Menschen in [[Yisraʾel|Yisřāʾél]] die *tsāřaʿath*, ==und keiner wurde **tāhōř** gemacht außer Naʿămān, dem Aramäer== (*Lukas* 4:27).
+In den *Bəsōřōth* nennt ihn [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in [[Natsrat|Nātsəřath]]: Zur Zeit von [[ʾElishaʿ|ʾĔlīshāʿ]] hatten viele Menschen in [[Yisraʾel|YisřāʾÉl]] die *tsāřaʿath*, ==und keiner wurde **tāhōř** gemacht außer Naʿămān, dem Aramäer== (*Lukas* 4:27).
 
 ## Auf Griechisch
 
@@ -63,3 +63,5 @@ Drei weitere Personen tragen ihn.
 G3497 · Ναιμάν
 
 Mehrere Personen tragen diesen Namen; die Nummer 5283 gehört ihnen allen.
+
+Nature : personne

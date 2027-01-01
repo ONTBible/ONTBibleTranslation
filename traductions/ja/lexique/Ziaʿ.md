@@ -21,7 +21,7 @@ Zīaʿ（ズィーァʿ）は、[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]�
 
 家：父[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（ア˘ヴィーʿハイィㇽ゚）。
 
-兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（シェヴァʿァ）、[[Yoray|Yōřay]]（ヨーラィ）、[[Yaʿkan|Yaʿkān]]（ヤʿァカーン）、[[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]（ʿエーヴェㇽ）。
+兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]]（ミーッハーエーㇽ゚）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（シェヴァʿァ）、[[Yoray|Yōřay]]（ヨーラィ）、[[Yaʿkan|Yaʿkān]]（ヤʿァカーン）、[[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]（ʿエーヴェㇽ）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@ Zīaʿ（ズィーァʿ）は、[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]�
 ## Source
 
 2127 · זִיעַ
+
+Nature : personne

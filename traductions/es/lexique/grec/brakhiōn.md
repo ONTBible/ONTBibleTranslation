@@ -18,7 +18,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, la pone bajo una pala
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] cuenta esa misma salida: «*con un* brakhiōn *en alto, los hizo salir de allí*» (*Hechos de los Apóstoles* 13:17). [[Miryam-mère-de-Yeshuaʿ|Miřyām]] dice: «*Hizo un acto de fuerza con su* brakhiōn» (*Lucas* 1:51).
 
-El tercer uso cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Y el* brakhiōn *de* **YHWH**, *¿a quién le fue desvelado?*» (*Juan* 12:38). El hebreo de *Isaías* 53:1 lleva, en efecto, *zəřōaʿ*. Se han hecho signos delante de la multitud, y la multitud no confía.
+El tercer uso cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*Y el* brakhiōn *de* **YHWH**, *¿a quién le fue desvelado?*» (*Juan* 12:38). El hebreo de *Isaías* 53:1 lleva, en efecto, *zəřōaʿ*. Se han hecho signos delante de la multitud, y la multitud no confía.
 
 ## Cómo lo sabemos
 

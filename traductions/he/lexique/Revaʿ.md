@@ -27,3 +27,5 @@
 ## Source
 
 7254 · רֶבַע
+
+Nature : personne

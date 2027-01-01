@@ -25,11 +25,11 @@ The plural already changes the title. The text does not say who these *kosmokrat
 
 The Septuagint uses this word for no Hebrew word. But the Hebrew text knows of powers that preside over a people, and it calls them (*sař* / שַׂר) — the **sař**, the one who holds a charge over others.
 
-A messenger tells [[Daniyyeʾl|Dāniyyéʾl]] that he was held back twenty-one days by “*sař malkhūth Pāřas*”, the **sař** of the kingdom of [[Paras|Pāřas]], and that [[Mikhaʾel|Mīkhāʾél]], “*one of the first* **sāřīm**”, came to help him (*Daniel* 10:13). He then announces the **sař** of [[Yawan|Yāwān]] (*Daniel* 10:20). And [[Mikhaʾel|Mīkhāʾél]] is “*ha-sař ha-gādol*”, the great **sař**, who stands over the sons of his people (*Daniel* 12:1).
+A messenger tells [[Daniyyeʾl|DāniyyÉʾl]] that he was held back twenty-one days by “*sař malkhūth Pāřas*”, the **sař** of the kingdom of [[Paras|Pāřas]], and that [[Mikhaʾel|MīkhāʾÉl]], “*one of the first* **sāřīm**”, came to help him (*Daniel* 10:13). He then announces the **sař** of [[Yawan|Yāwān]] (*Daniel* 10:20). And [[Mikhaʾel|MīkhāʾÉl]] is “*ha-sař ha-gādol*”, the great **sař**, who stands over the sons of his people (*Daniel* 12:1).
 
 ### A charge, and not the world
 
-The difference between the two words lies in how far they reach. The Greek says “master of the world”, a title that knows no edge. The Hebrew says **sař** of a people: ==a charge over one part==, and other charges stand facing it: [[Mikhaʾel|Mīkhāʾél]] comes to help against the **sař** of [[Paras|Pāřas]].
+The difference between the two words lies in how far they reach. The Greek says “master of the world”, a title that knows no edge. The Hebrew says **sař** of a people: ==a charge over one part==, and other charges stand facing it: [[Mikhaʾel|MīkhāʾÉl]] comes to help against the **sař** of [[Paras|Pāřas]].
 
 The plural of *Ephesians* 6:12 brings the Greek closer to the Hebrew: where there are several masters, none of them holds the whole.
 

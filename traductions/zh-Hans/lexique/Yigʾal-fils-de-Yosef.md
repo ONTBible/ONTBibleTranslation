@@ -25,7 +25,7 @@
 另有两个人也叫这个名字。
 
 - [[Yigʾal-fils-de-Natan|Yigʾāl（易格阿¯勒），Nāthān（纳¯撒¯恩）的儿子]]
-- [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl（易格阿¯勒），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl（易格阿¯勒），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -38,3 +38,5 @@
 — · יִגְאָל
 
 叫这个名字的不止一个人；编号 3008 是他们共用的。
+
+Nature : personne

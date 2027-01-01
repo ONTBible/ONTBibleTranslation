@@ -48,3 +48,5 @@ G1393 · Δορκάς
 Langue : araméen
 
 ここに示したヘブライ語は、その後ろにある名です。
+
+Nature : personne

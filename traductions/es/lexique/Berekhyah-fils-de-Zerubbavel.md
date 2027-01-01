@@ -1,4 +1,4 @@
-# Bèřèkhyāh, hijo de Zəřubbāvèl
+# BèřèkhYāh, hijo de Zəřubbāvèl
 
 ## Pronunciación
 
@@ -10,25 +10,25 @@
 
 ## El **Shém**
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה). El nombre significa «Yāh bendice». *Yāh* es una forma corta de **YHWH**.
+(*BèřèkhYāh* / בֶּרֶכְיָה). El nombre significa «Yāh bendice». *Yāh* es una forma corta de **YHWH**.
 
 ## En medio de los cinco
 
-Los hijos de [[Zerubbavel|Zəřubbāvèl]] se dan en dos grupos. Hay primero dos hijos varones y su hermana. Luego vienen otros cinco nombres, contados aparte: «*cinco*», dice el final del versículo (*1 Crónicas* 3:20). Bèřèkhyāh es el tercero de esos cinco. El texto no dice por qué se los separa. Quizá tenían otra madre. En la misma época vive otro [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]], el padre del **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] (*Zacarías* 1:1).
+Los hijos de [[Zerubbavel|Zəřubbāvèl]] se dan en dos grupos. Hay primero dos hijos varones y su hermana. Luego vienen otros cinco nombres, contados aparte: «*cinco*», dice el final del versículo (*1 Crónicas* 3:20). BèřèkhYāh es el tercero de esos cinco. El texto no dice por qué se los separa. Quizá tenían otra madre. En la misma época vive otro [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh]], el padre del **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] (*Zacarías* 1:1).
 
 ## Ver también
 
 Su casa: [[Zerubbavel|Zəřubbāvèl]], su padre.
 
-Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Ḥasadyah|Ḥăsadyāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] y [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Ḥasadyah|ḤăsadYāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] y [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh, hijo de ʾĀsāʾ]]
-- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh, hijo de Məshézavʾél]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh, hijo de ʿIddōʾ]]
+- [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh, hijo de ʾĀsāʾ]]
+- [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh, hijo de MəshézavʾÉl]]
+- [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh, hijo de ʿIddōʾ]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras tres personas lo llevan.
 — · בֶּרֶכְיָה
 
 Varias personas llevan este nombre; el número 1296 es el de todas ellas.
+
+Nature : personne

@@ -20,7 +20,7 @@ Quand les chefs des **kohănīm** et les anciens se réunissent, « *ils délib
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*miřmāh* / מִרְמָה | *dolos* / δόλος), la tromperie : 16 fois sur 27 emplois comparés. [[Yitsḥaq|Yitsḥāq]] le dit à [[ʿEsaw|ʿÉsāw]] : « *Ton frère est venu avec* miřmāh, *et il a pris ta bénédiction* » (*Genèse* 27:35).
 
-Ce frère est [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], celui qui recevra le nom de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Or [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit en voyant [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] : « *Voici vraiment un homme* d'[[Yisraʾel|Yisřāʾél]], *en qui il n'y a pas de* dolos » (*Jean* 1:47). Le récit ne fait pas lui-même le rapprochement.
+Ce frère est [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], celui qui recevra le nom de [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]. Or [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit en voyant [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] : « *Voici vraiment un homme* d'[[Yisraʾel|YisřāʾÉl]], *en qui il n'y a pas de* dolos » (*Jean* 1:47). Le récit ne fait pas lui-même le rapprochement.
 
 ### Dans la bouche
 

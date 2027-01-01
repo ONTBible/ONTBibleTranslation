@@ -29,3 +29,5 @@ He then leaves with her, to escape a famine of seven years. On their return, the
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

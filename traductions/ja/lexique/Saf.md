@@ -29,3 +29,5 @@ Saf（サㇷ）は[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）の�
 ## Source
 
 5593 · סַף
+
+Nature : personne

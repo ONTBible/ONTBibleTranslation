@@ -40,3 +40,5 @@ Die Leute des **qāhāl**: [[Barnabas]], [[Shaʾul-de-Tarsos|Shāʾūl]], [[Shim
 ## Source
 
 G490 · Ἀντιόχεια
+
+Nature : lieu

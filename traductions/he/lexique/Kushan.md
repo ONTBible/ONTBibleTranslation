@@ -29,3 +29,5 @@
 ## Source
 
 3572 · כוּשָׁן
+
+Nature : peuple

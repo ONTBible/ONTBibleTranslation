@@ -14,7 +14,7 @@ Im Sturm schlagen die Wellen über das Boot, „*er aber* ekatheuden“ (*Matth�
 
 ### Im Hebräischen: sich hinlegen
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es an 17 von 19 verglichenen Stellen für (*shākhav* / שָׁכַב | *katheudō* / καθεύδω), „sich hinlegen“. Dieses Verb gehört zu der Nacht, in der der kleine [[Shemuʾel|Shəmūʾél]] zu [[ʿEli-kohen-à-Shiloh|ʿÉlī]] läuft und zu hören bekommt: „*Ich habe nicht gerufen, geh, leg dich wieder hin*“ (*1. Samuel* 3:5). Das hebräische Verb sagt man auch von den Toten.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es an 17 von 19 verglichenen Stellen für (*shākhav* / שָׁכַב | *katheudō* / καθεύδω), „sich hinlegen“. Dieses Verb gehört zu der Nacht, in der der kleine [[Shemuʾel|ShəmūʾÉl]] zu [[ʿEli-kohen-à-Shiloh|ʿÉlī]] läuft und zu hören bekommt: „*Ich habe nicht gerufen, geh, leg dich wieder hin*“ (*1. Samuel* 3:5). Das hebräische Verb sagt man auch von den Toten.
 
 ### „Sie schläft“
 

@@ -38,3 +38,5 @@ Quatre autres personnes le portent.
 — · אֶלְנָתָן
 
 Plusieurs personnes portent ce nom ; le numéro 494 est le leur à toutes.
+
+Nature : personne

@@ -27,3 +27,5 @@ Bei Krēskēs gibt es keinen Vorwurf. Er ist wohl gegangen, um zu arbeiten, viel
 G2913 · Κρήσκης
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κρήσκης.
+
+Nature : personne

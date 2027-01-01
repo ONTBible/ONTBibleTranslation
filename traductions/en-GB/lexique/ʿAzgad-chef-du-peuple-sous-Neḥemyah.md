@@ -1,4 +1,4 @@
-# ʿAzgād, leader of the people under Nəḥèmyāh
+# ʿAzgād, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -35,3 +35,5 @@ One other person bears it.
 — · עַזְגָּד
 
 Several people bear this name; the number 5803 belongs to all of them.
+
+Nature : personne

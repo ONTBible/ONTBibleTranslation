@@ -27,7 +27,7 @@ On the road, the disciples argued about which of them was the greatest. [[Yeshua
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses *eskhatos* mostly for two related words. One is (*ʾaḥăřīth* / אַחֲרִית | *eskhatos* / ἔσχατος), the end, 29 times out of 86. The other is *ʾaḥăřōn*, the last, 27 times.
 
-The first belongs to a well-known Hebrew expression: *bə-ʾaḥăřīth ha-yāmīm*, “at the end of the days”. Then, says [[Yeshaʿyahu|Yəshaʿyāhū]], the mountain of the house of **YHWH** will be set at the head of the mountains (*Isaiah* 2:2).
+The first belongs to a well-known Hebrew expression: *bə-ʾaḥăřīth ha-yāmīm*, “at the end of the days”. Then, says [[Yeshaʿyahu|YəshaʿYāhū]], the mountain of the house of **YHWH** will be set at the head of the mountains (*Isaiah* 2:2).
 
 The letters take up this language, and sometimes for their own time. **ʾĔlohīm** “*has spoken to us, at the* eskhatou *of these days, through a son*” (*Hebrews* 1:2). The gospel of *John* says instead “*the last day*”, in the singular: the day when people will be raised (*John* 6:39). But the same expression there also means, quite simply, the last day of a feast (*John* 7:37).
 

@@ -14,7 +14,7 @@
 
 ## El miedo en Yəřūshālayim
 
-ʾĂdonī-Tsèdèq es el **mèlèkh**, el rey, de [[Yerushalayim|Yəřūshālayim]]. Se entera de que [[Yeriḥo|Yəřīḥō]] y [[ʿAi|ʿAy]] han caído. Peor aún: [[Givʿon|Givʿōn]], una gran ciudad de guerreros, acaba de hacer la paz con [[Yisraʾel|Yisřāʾél]] (*Josué* 10:1-2).
+ʾĂdonī-Tsèdèq es el **mèlèkh**, el rey, de [[Yerushalayim|Yəřūshālayim]]. Se entera de que [[Yeriḥo|Yəřīḥō]] y [[ʿAi|ʿAy]] han caído. Peor aún: [[Givʿon|Givʿōn]], una gran ciudad de guerreros, acaba de hacer la paz con [[Yisraʾel|YisřāʾÉl]] (*Josué* 10:1-2).
 
 Llama a otros cuatro reyes: «*Suban hacia mí y ayúdenme, golpeemos a [[Givʿon|Givʿōn]]*» (*Josué* 10:4).
 
@@ -33,3 +33,5 @@ Los cinco reyes se esconden en una cueva, en [[Maqqedah|Maqqédāh]]. Ruedan gra
 ## Source
 
 139 · אֲדֹנִי־צֶדֶק
+
+Nature : personne

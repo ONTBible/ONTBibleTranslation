@@ -20,11 +20,11 @@ En los evangelios no ocurre nada en Harimathaia. Solo se conoce la ciudad por un
 
 ## Dónde se encuentra
 
-El hebreo llama «las dos alturas» a la ciudad de la familia de [[Shemuʾel|Shəmūʾél]], en la montaña de [[ʾEfrayim|ʾÈfřayim]] (*1 Samuel* 1:1). Es también una [[Ramah|Řāmāh]]. En el siglo IV, Eusebio dice que es la misma ciudad que Harimathaia, y la sitúa cerca de [[Lod|Lod]]. Se han propuesto otros lugares. Ninguno está demostrado.
+El hebreo llama «las dos alturas» a la ciudad de la familia de [[Shemuʾel|ShəmūʾÉl]], en la montaña de [[ʾEfrayim|ʾÈfřayim]] (*1 Samuel* 1:1). Es también una [[Ramah|Řāmāh]]. En el siglo IV, Eusebio dice que es la misma ciudad que Harimathaia, y la sitúa cerca de [[Lod|Lod]]. Se han propuesto otros lugares. Ninguno está demostrado.
 
 ## Ver también
 
-El que viene de allí: [[Yosef-de-Harimataia|Yōséf]]. La ciudad de [[Shemuʾel|Shəmūʾél]]: [[Ramah|Řāmāh]].
+El que viene de allí: [[Yosef-de-Harimataia|Yōséf]]. La ciudad de [[Shemuʾel|ShəmūʾÉl]]: [[Ramah|Řāmāh]].
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ El que viene de allí: [[Yosef-de-Harimataia|Yōséf]]. La ciudad de [[Shemuʾel
 G707 · Ἁριμαθαία
 
 Este nombre solo nos llega por el griego.
+
+Nature : lieu

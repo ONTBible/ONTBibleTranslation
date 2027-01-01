@@ -43,3 +43,5 @@ Die, denen sie helfen: die [[Lewi|Ləwiyyim]]. Ihr Viertel: [[ʿOfel|ʿOfèl]]. 
 ## Source
 
 5411 · נְתִינִים
+
+Nature : peuple

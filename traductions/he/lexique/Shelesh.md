@@ -31,3 +31,5 @@
 ## Source
 
 8028 · שֵׁלֶשׁ
+
+Nature : personne

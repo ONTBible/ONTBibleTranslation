@@ -1,4 +1,4 @@
-# ʿĂdāyāh, father of Yədīdāh
+# ʿĂdāYāh, father of Yədīdāh
 
 ## Pronunciation
 
@@ -9,13 +9,13 @@
 
 ## The **Shém**
 
-(*ʿĂdāyāh* / עֲדָיָה). The name means “Yāh has adorned himself”, as one puts on a jewel. *Yāh* is a short form of **YHWH**.
+(*ʿĂdāYāh* / עֲדָיָה). The name means “Yāh has adorned himself”, as one puts on a jewel. *Yāh* is a short form of **YHWH**.
 
 ## The man of Botsqath
 
-ʿĂdāyāh lives in [[Botsqat|Botsqath]]. It is a town of [[Yehudah|Yəhūdāh]], mentioned elsewhere between [[Lakhish|Lākhīsh]] and [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] (*Joshua* 15:39). His daughter [[Yedidah|Yədīdāh]] married the **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
+ʿĂdāYāh lives in [[Botsqat|Botsqath]]. It is a town of [[Yehudah|Yəhūdāh]], mentioned elsewhere between [[Lakhish|Lākhīsh]] and [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] (*Joshua* 15:39). His daughter [[Yedidah|Yədīdāh]] married the **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
 
-Their son [[Yoʾshiyyahu|Yoʾshiyyāhū]] becomes **mèlèkh** at eight years old. So ʿĂdāyāh is the grandfather of a child king. We know him only through this sentence (*2 Kings* 22:1).
+Their son [[Yoʾshiyyahu|YoʾshiYYāhū]] becomes **mèlèkh** at eight years old. So ʿĂdāYāh is the grandfather of a child king. We know him only through this sentence (*2 Kings* 22:1).
 
 ## See also
 
@@ -25,11 +25,11 @@ Daughter: [[Yedidah|Yədīdāh]].
 
 Five other people bear it.
 
-- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh of the first family of Bānī]]
-- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh of the second family of Bānī]]
-- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh, son of Shimʿī]]
-- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh, son of Yōyāřīv]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh, son of Yəřoḥām]]
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāYāh of the first family of Bānī]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāYāh of the second family of Bānī]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh, son of Shimʿī]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh, son of Yōyāřīv]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh, son of Yəřoḥām]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Five other people bear it.
 — · עֲדָיָה
 
 Several people bear this name; the number 5718 belongs to all of them.
+
+Nature : personne

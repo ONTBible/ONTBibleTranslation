@@ -51,3 +51,5 @@ G2500 · Ἰωσῆς
 G2501 · Ἰωσήφ
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

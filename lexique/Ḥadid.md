@@ -32,3 +32,5 @@ Les villes voisines : [[ʾOno|ʾŌnō]], [[Tsevoʿim|Tsəvoʿīm]]. Celui qui re
 ## Source
 
 2307 · חָדִיד
+
+Nature : lieu

@@ -23,3 +23,5 @@ El narrador cuenta su muerte dos veces y repite palabra por palabra la conversac
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

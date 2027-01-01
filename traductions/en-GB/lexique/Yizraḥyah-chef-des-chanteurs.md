@@ -1,4 +1,4 @@
-# Yizřaḥyāh, leader of the singers
+# YizřaḥYāh, leader of the singers
 
 ## Pronunciation
 
@@ -10,19 +10,19 @@
 
 ## The **Shém**
 
-(*Yizřaḥyāh* / יִזְרַחְיָה) means “Yāh will shine”. The verb *zāřaḥ* is used of the rising sun. *Yāh* is a short form of **YHWH**.
+(*YizřaḥYāh* / יִזְרַחְיָה) means “Yāh will shine”. The verb *zāřaḥ* is used of the rising sun. *Yāh* is a short form of **YHWH**.
 
 ## The one who leads the voices
 
-The trumpets are in place. Then “*the singers made themselves heard, with Yizřaḥyāh, the one in charge*” (*Nehemiah* 12:42). These singers came from villages built around [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 12:29). Someone was needed to lead them, and it is he.
+The trumpets are in place. Then “*the singers made themselves heard, with YizřaḥYāh, the one in charge*” (*Nehemiah* 12:42). These singers came from villages built around [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 12:29). Someone was needed to lead them, and it is he.
 
-What he leads is heard beyond the walls that have just been celebrated: the joy of the city carries very far (*Nehemiah* 12:43). Yizřaḥyāh is named only on that day.
+What he leads is heard beyond the walls that have just been celebrated: the joy of the city carries very far (*Nehemiah* 12:43). YizřaḥYāh is named only on that day.
 
 ## The same name
 
 One other person bears it.
 
-- [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh, son of ʿUzzī]]
+- [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh, son of ʿUzzī]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ One other person bears it.
 — · יִזְרַחְיָה
 
 Several people bear this name; the number 3156 belongs to all of them.
+
+Nature : personne

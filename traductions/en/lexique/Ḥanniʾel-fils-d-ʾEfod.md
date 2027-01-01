@@ -1,4 +1,4 @@
-# Ḥannīʾél, son of ʾÉfod
+# ḤannīʾÉl, son of ʾÉfod
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Ḥannīʾél* / חַנִּיאֵל). The name means “favor of **ʾÉl**”, favor of God.
+(*ḤannīʾÉl* / חַנִּיאֵל). The name means “favor of **ʾÉl**”, favor of God.
 
 ## For half of a tribe
 
-Ḥannīʾél is the leader chosen in [[Menashsheh|Mənashshèh]] to divide up [[Kenaʿan|Kənaʿan]] (*Numbers* 34:23). His situation is a little different: half of his tribe already has its land, on the other side of the [[Yarden|Yařdén]] (*Numbers* 34:14).
+ḤannīʾÉl is the leader chosen in [[Menashsheh|Mənashshèh]] to divide up [[Kenaʿan|Kənaʿan]] (*Numbers* 34:23). His situation is a little different: half of his tribe already has its land, on the other side of the [[Yarden|Yařdén]] (*Numbers* 34:14).
 
 So he represents the other half. It is in that division that five sisters of his tribe, the daughters of [[Tselofḥad|Tsəlofḥād]], will come to claim their share (*Joshua* 17:4).
 
@@ -26,7 +26,7 @@ House: [[ʾEfod-pere-de-Ḥanniʾel|ʾÉfod]], the father.
 
 One other person bears it.
 
-- [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél, son of ʿUllāʾ]]
+- [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl, son of ʿUllāʾ]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ One other person bears it.
 — · חַנִּיאֵל
 
 Several people bear this name; the number 2592 belongs to all of them.
+
+Nature : personne

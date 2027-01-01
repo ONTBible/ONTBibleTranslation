@@ -27,7 +27,7 @@ Er ist der König, der [[Yerushalayim|Yəřūshālayim]] einnimmt. Eine Chronik 
 
 Die hebräische Erzählung berichtet, was folgt. Er belagert die Stadt, führt den König und die Handwerker weg, und dann, im neunzehnten Jahr seiner Herrschaft, verbrennt der Befehlshaber seiner Leibwache das Haus von **YHWH** (2. Könige 25:8). Der Text datiert die Zerstörung nach den Jahren des Königs, der sie vollbringt.
 
-Und von ihm sagt **YHWH** durch [[Yirmeyahu|Yiřməyāhū]]: ==„*mein Knecht*“== (Jeremia 25:9; 27:6). Er gibt ihm die Länder und sogar die Tiere des Feldes. Der Zerstörer ist ==ein Werkzeug mit Namen==, und er weiß es nicht.
+Und von ihm sagt **YHWH** durch [[Yirmeyahu|YiřməYāhū]]: ==„*mein Knecht*“== (Jeremia 25:9; 27:6). Er gibt ihm die Länder und sogar die Tiere des Feldes. Der Zerstörer ist ==ein Werkzeug mit Namen==, und er weiß es nicht.
 
 Das Korpus führt sogar Buch für ihn. Sein Heer reibt sich an [[Tsoř]] auf — ==jeder Kopf kahl, jede Schulter wundgescheuert== — und bekommt keinen Lohn. Da gibt **YHWH** ihm [[Mitsřayim]] als Bezahlung, ==„*weil sie für mich gearbeitet haben*“== (Ezechiel 29:18-20).
 
@@ -41,7 +41,7 @@ Am Ende ==hebt er die Augen zu den **shāmayim**, und der Verstand kehrt ihm zur
 
 ## Siehe auch
 
-Das Reich: [[Bāvèl]], die [[Kasdīm]]. Die, die ihm begegnen: [[Dāniyyéʾl]], [[Yirmeyahu|Yiřməyāhū]], [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Was er belagert: [[Yerushalayim|Yəřūshālayim]] und [[Tsoř]]. Der, der die **kélīm** zurückgibt, die er genommen hat: [[Kōřèsh]].
+Das Reich: [[Bāvèl]], die [[Kasdīm]]. Die, die ihm begegnen: [[DāniyyÉʾl]], [[Yirmeyahu|YiřməYāhū]], [[Yeḥezqeʾl|YəḥèzqÉʾl]]. Was er belagert: [[Yerushalayim|Yəřūshālayim]] und [[Tsoř]]. Der, der die **kélīm** zurückgibt, die er genommen hat: [[Kōřèsh]].
 
 ## Woher wir das wissen
 
@@ -58,3 +58,5 @@ Nevukhadneʾttsar · Nevukhadreʾttsar · Nevukhadnetsar
 ## Source
 
 5019 + 5020 · נְבוּכַדְנֶאצַּר
+
+Nature : personne

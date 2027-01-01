@@ -27,7 +27,7 @@ The book of *Ḥănōkh* lists the leaders who came down with [[Shemiḥazah]], 
 
 Read again the list of those who came down: almost all their names end in **ʾÉl**. They left their place, and ==their name still speaks of the one they left==.
 
-*Genesis* gives another example, without comment. In the house of [[Qayin]], two men are called [[Meḥouyaʾel|Məḥūyāʾél]] and [[Metoushaʾel|Məthūshāʾél]] (*Genesis* 4:18). Their line ends with a song of vengeance (4:23-24). An ancient master, Rabbi Yehoshua ben Levi, heard in [[Meḥouyaʾel|Məḥūyāʾél]] the verb *māḥāh*, to wipe out, and it is God who speaks: “*I wipe them out of the world*”. It is a play on words, not an etymology. But it says what the two stories show: ==carrying **ʾÉl** in one's name protected no one==.
+*Genesis* gives another example, without comment. In the house of [[Qayin]], two men are called [[Meḥouyaʾel|MəḥūyāʾÉl]] and [[Metoushaʾel|MəthūshāʾÉl]] (*Genesis* 4:18). Their line ends with a song of vengeance (4:23-24). An ancient master, Rabbi Yehoshua ben Levi, heard in [[Meḥouyaʾel|MəḥūyāʾÉl]] the verb *māḥāh*, to wipe out, and it is God who speaks: “*I wipe them out of the world*”. It is a play on words, not an etymology. But it says what the two stories show: ==carrying **ʾÉl** in one's name protected no one==.
 
 ## See also
 
@@ -41,7 +41,7 @@ What he is: one of the **ʿīřīn**. And those born of them: the **gibbarayaʾ*
 - [*The Book of Enoch*, translation by R. H. Charles, chapter 6](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06) and [chapter 8](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_08), for the list of leaders and for what they teach.
 - [James R. Davila, introduction to the *Book of the Giants*, in *Old Testament Pseudepigrapha: More Noncanonical Scriptures*, volume 2](https://web.archive.org/web/20250713024034/https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/2025-04/Davila-BauckhamExcerptGiants_0.pdf), 2025. Bařaqel is there the father of Mahaway, under his Aramaic name and under his Persian name.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בָּרָק, for lightning and the neighbouring words.
-- [*Bereshit Rabbah*, 23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2), the great collection of the ancient masters on Genesis, for the play on words on Məḥūyāʾél.
+- [*Bereshit Rabbah*, 23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2), the great collection of the ancient masters on Genesis, for the play on words on MəḥūyāʾÉl.
 
 ## Source
 
@@ -50,3 +50,5 @@ What he is: one of the **ʿīřīn**. And those born of them: the **gibbarayaʾ*
 Langue : araméen
 
 The name is Aramaic. It is read on the fragments of Qumrân, without vowels (4Q203, and the list of leaders in the Aramaic book of Enoch). It appears in no book of the Hebrew text: so it has no number.
+
+Nature : messager

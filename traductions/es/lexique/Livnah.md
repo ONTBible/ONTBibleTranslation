@@ -21,7 +21,7 @@ Más tarde, [[Sanḥeriv|Sanḥéřīv]] la ataca. Allí se le une [[Ravshaqeh|�
 
 ## La madre de dos reyes
 
-[[Ḥamutal|Ḥămūtal]] es de Livnāh, hija de un [[Yirmeyahu-de-Livnah|Yiřməyāhū]] que no es el **nāvīʾ**. Dos de sus hijos, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] y [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], reinan en [[Yerushalayim|Yəřūshālayim]] (*2 Reyes* 23:31 y 24:18).
+[[Ḥamutal|Ḥămūtal]] es de Livnāh, hija de un [[Yirmeyahu-de-Livnah|YiřməYāhū]] que no es el **nāvīʾ**. Dos de sus hijos, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] y [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]], reinan en [[Yerushalayim|Yəřūshālayim]] (*2 Reyes* 23:31 y 24:18).
 
 ## Dónde se encuentra
 
@@ -39,3 +39,5 @@ Otro Livnāh es una etapa del desierto (*Números* 33:20-21).
 ## Source
 
 3841 · לִבְנָה
+
+Nature : lieu

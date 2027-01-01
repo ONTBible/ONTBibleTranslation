@@ -33,7 +33,7 @@ One letter is called *Hebrews*. But the word is only in its title: the text does
 
 ## See also
 
-The ancestor: [[ʿEver|ʿÉvèř]]. A man who has this word for a name: [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]. The other names of the people: [[Ioudaioi|Yəhūdīm]], [[Yisraʾel|Yisřāʾél]].
+The ancestor: [[ʿEver|ʿÉvèř]]. A man who has this word for a name: [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]. The other names of the people: [[Ioudaioi|Yəhūdīm]], [[Yisraʾel|YisřāʾÉl]].
 
 ## How we know this
 
@@ -46,3 +46,5 @@ The ancestor: [[ʿEver|ʿÉvèř]]. A man who has this word for a name: [[ʿIvri
 5680 · עִבְרִים
 
 G1445 · Ἑβραῖος
+
+Nature : peuple

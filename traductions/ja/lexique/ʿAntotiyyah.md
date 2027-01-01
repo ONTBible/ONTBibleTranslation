@@ -16,13 +16,13 @@
 
 ## Binyāmin（ビンヤーミン）の町の名か
 
-[[ʿAnatot|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）のすぐ近く、[[Binyamin|Binyāmin]]（ビンヤーミン）の地にあります。神の言葉を運ぶために遣わされる**nāvīʾ**（ナーヴィーʾ）、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）は、ここから出ます（*エレミヤ書* 1:1）。ʿAnthothiyyāh（ʿアンソ゚ス゚ィッヤー）も同じ部族の人で、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の九番目の息子です（*歴代誌上* 8:24）。彼の名は、町の名をとどめているのかもしれません。家族がそこに住んでいたとは、本文は言いません。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいたとしています。
+[[ʿAnatot|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）のすぐ近く、[[Binyamin|Binyāmin]]（ビンヤーミン）の地にあります。神の言葉を運ぶために遣わされる**nāvīʾ**（ナーヴィーʾ）、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）は、ここから出ます（*エレミヤ書* 1:1）。ʿAnthothiyyāh（ʿアンソ゚ス゚ィッヤー）も同じ部族の人で、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の九番目の息子です（*歴代誌上* 8:24）。彼の名は、町の名をとどめているのかもしれません。家族がそこに住んでいたとは、本文は言いません。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいたとしています。
 
 ## あわせて読む
 
 家：父[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）。
 
-兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Yifdeyah|Yifdəyāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
+兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Yifdeyah|YifdəYāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -33,3 +33,5 @@
 ## Source
 
 6070 · עַנְתֹתִיָּה
+
+Nature : personne

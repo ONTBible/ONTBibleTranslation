@@ -43,3 +43,5 @@ The island: [[Kupros]]. The other port: [[Salamis]]. The people in the story: [[
 G3974 · Πάφος
 
 This name comes to us only from the Greek.
+
+Nature : lieu

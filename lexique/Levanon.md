@@ -12,7 +12,7 @@
 
 Ləvānōn (*Ləvānōn* / לְבָנוֹן), c'est ==le Liban==. On y entend *lāvān*, ==blanc==, et c'est sans doute le sens du nom. Blanc de quoi ? Le corpus ne le dit pas.
 
-Peut-être de ses falaises claires. Peut-être de sa neige : « *la neige du Ləvānōn quitte-t-elle le rocher ?* », demande [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 18:14). Dans les deux cas, ==on l'a nommée d'en bas==, en la regardant de loin.
+Peut-être de ses falaises claires. Peut-être de sa neige : « *la neige du Ləvānōn quitte-t-elle le rocher ?* », demande [[Yirmeyahu|YiřməYāhū]] (*Jérémie* 18:14). Dans les deux cas, ==on l'a nommée d'en bas==, en la regardant de loin.
 
 [[Moshèh]] aussi la regarde de loin. À la fin de sa vie, il supplie qu'on le laisse passer pour voir « *cette bonne montagne et le Ləvānōn* » (*Deutéronome* 3:25). Il ne passera pas.
 
@@ -28,7 +28,7 @@ Tout l'Orient en voulait. Des bateaux en portaient en [[Mitsrayim|Mitsřayim]]. 
 
 ## Le plus haut, abattu
 
-Quand on voulait dire « grand », on disait cèdre du Ləvānōn. [[Yeḥezqeʾl|Yəḥèzqéʾl]] prend l'image et la pousse jusqu'au bout. [[ʾAssur|ʾAshshūř]] était un cèdre du Ləvānōn, plus haut que tous les arbres. Les oiseaux nichaient dans ses branches, les bêtes mettaient bas dessous, et des peuples entiers vivaient à son ombre (*Ézéchiel* 31:3-6).
+Quand on voulait dire « grand », on disait cèdre du Ləvānōn. [[Yeḥezqeʾl|YəḥèzqÉʾl]] prend l'image et la pousse jusqu'au bout. [[ʾAssur|ʾAshshūř]] était un cèdre du Ləvānōn, plus haut que tous les arbres. Les oiseaux nichaient dans ses branches, les bêtes mettaient bas dessous, et des peuples entiers vivaient à son ombre (*Ézéchiel* 31:3-6).
 
 « *Son **lév** s'est élevé avec sa hauteur* » (*Ézéchiel* 31:10). Alors on le coupe. Ses branches tombent dans les vallées, et ==ceux qui vivaient à son ombre s'en vont== (31:12).
 
@@ -36,7 +36,7 @@ Le Psaume ne garde pas la même leçon. Le **tsaddīq**, dit-il, « *grandira c
 
 ## Dans le Livre des Géants
 
-Au *Sefar Gibbaraya*, un des **gibbarayaʾ** rêve d'arbres qui montent, et se réveille le souffle court. Celui qui a lu [[Yeḥezqeʾl|Yəḥèzqéʾl]] comprend sa peur : ==il sait comment finissent les arbres trop hauts==.
+Au *Sefar Gibbaraya*, un des **gibbarayaʾ** rêve d'arbres qui montent, et se réveille le souffle court. Celui qui a lu [[Yeḥezqeʾl|YəḥèzqÉʾl]] comprend sa peur : ==il sait comment finissent les arbres trop hauts==.
 
 ## Voir aussi
 
@@ -58,3 +58,5 @@ Au *Sefar Gibbaraya*, un des **gibbarayaʾ** rêve d'arbres qui montent, et se r
 ## Source
 
 3844 · לְבָנוֹן
+
+Nature : lieu

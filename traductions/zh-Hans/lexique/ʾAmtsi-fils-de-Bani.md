@@ -22,13 +22,13 @@
 
 家人：父亲 [[Bani-fils-de-Shemer|Bānī]]（巴¯尼¯）。
 
-儿子：[[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]]（希勒季伊雅¯°）。
+儿子：[[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh]]（希勒季伊雅¯°）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī（阿姆齐¯），Zəkhařyāh（泽桦尔雅¯°）的儿子]]
+- [[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī（阿姆齐¯），ZəkhařYāh（泽桦尔雅¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@
 — · אַמְצִי
 
 叫这个名字的不止一个人；编号 557 是他们共用的。
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## Celui qui veut être le premier
 
-« *J'ai écrit quelque chose à l'assemblée ; mais Diotrefēs, qui aime être le premier parmi eux, ne nous reçoit pas* » (*3 Jean* 1:9). C'est un homme qui se nomme « l'ancien » qui s'en plaint.
+« *J'ai écrit quelque chose à l'assemblée ; mais Diotrefēs, qui aime être le premier parmi eux, ne nous reçoit pas* » (*3 Jean* 1:9). C'est [[L-ancien-qui-ecrit-a-Gaios|un homme]] qui se nomme « l'ancien » qui s'en plaint.
 
 Il raconte la suite. Diotrefēs dit du mal de lui. Il refuse de loger les frères de passage. ==Ceux qui veulent les accueillir, il les en empêche et les chasse de l'assemblée== (*3 Jean* 1:10). L'ancien compte venir et en parler devant tous. On n'a pas la version de Diotrefēs.
 
@@ -27,3 +27,5 @@ Il raconte la suite. Diotrefēs dit du mal de lui. Il refuse de loger les frère
 G1361 · Διοτρέφης
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Διοτρεφής.
+
+Nature : personne

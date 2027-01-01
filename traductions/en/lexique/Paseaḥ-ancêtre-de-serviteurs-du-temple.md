@@ -14,7 +14,7 @@
 
 ## A nickname that became a family name
 
-Did the ancestor limp? His name suggests it, but no verse tells it. He left it to a family of temple servants. On the return from [[Bavel|Bāvèl]], it is counted after that of [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Ezra* 2:49; *Nehemiah* 7:51). In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the son of another [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]] repairs a gate of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 3:6).
+Did the ancestor limp? His name suggests it, but no verse tells it. He left it to a family of temple servants. On the return from [[Bavel|Bāvèl]], it is counted after that of [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Ezra* 2:49; *Nehemiah* 7:51). In the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], the son of another [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]] repairs a gate of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 3:6).
 
 ## The same name
 
@@ -34,3 +34,5 @@ Two other people bear it.
 — · פָּסֵחַ
 
 Several people bear this name; the number 6454 belongs to all of them.
+
+Nature : personne · peuple

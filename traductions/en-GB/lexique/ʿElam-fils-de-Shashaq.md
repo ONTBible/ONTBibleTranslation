@@ -13,7 +13,7 @@
 
 ## A land, an ancestor, a son
 
-The first ʿÉlām is [[ʿElam|a son of Shém]], himself the son of [[Noaḥ]] (*Genesis* 10:22). The land took his name. [[Daniyyeʾl|Dāniyyéʾl]] will later see himself, in a vision, in its great city, [[Shushan|Shūshan]] (*Daniel* 8:2).
+The first ʿÉlām is [[ʿElam|a son of Shém]], himself the son of [[Noaḥ]] (*Genesis* 10:22). The land took his name. [[Daniyyeʾl|DāniyyÉʾl]] will later see himself, in a vision, in its great city, [[Shushan|Shūshan]] (*Daniel* 8:2).
 
 The man on this list has no known link with that land. He is the eighth son of [[Shashaq|Shāshāq]], of the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:24).
 
@@ -21,7 +21,7 @@ The man on this list has no known link with that land. He is the eighth son of [
 
 House: [[Shashaq|Shāshāq]], the father.
 
-Brothers: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] and [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Brothers: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|YifdəYāh]] and [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## The same name
 
@@ -29,8 +29,8 @@ Five other people bear it.
 
 - [[ʿElam|ʿÉlām]]
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, ancestor of a family of the first return]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, leader of the people under Nəḥèmyāh]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, son of Məshèlèmyāhū]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, leader of the people under NəḥèmYāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, son of MəshèlèmYāhū]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, present at the celebration of the wall]]
 
 ## How we know this
@@ -45,3 +45,5 @@ Five other people bear it.
 — · עֵילָם
 
 Several people bear this name; the number 5867 belongs to all of them.
+
+Nature : personne

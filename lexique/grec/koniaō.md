@@ -10,7 +10,7 @@ Un mur, une couche de chaux, et l'on ne voit plus ce qu'il y a dessous : (*koni
 
 Les deux emplois sont des reproches. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compare des scribes et des [[Farisaioi|Pəřūshīm]] « *à des tombeaux* kekoniamenois », beaux au-dehors et pleins au-dedans d'os de morts (*Matthieu* 23:27).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] comparaît devant le conseil. Le **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] ordonne qu'on le frappe sur la bouche. Il répond : « **ʾĔlohīm** *va te frapper, mur* kekoniamene *!* » (*Actes* 23:3). Cet homme, ajoute-t-il, siège pour juger selon la *Tōřāh* et fait frapper contre elle.
+[[Shaʾul-de-Tarsos|Shāʾūl]] comparaît devant le conseil. Le **kohén gādōl** [[Ḥananyah-le-kohen-gadol|ḤănanYāh]] ordonne qu'on le frappe sur la bouche. Il répond : « **ʾĔlohīm** *va te frapper, mur* kekoniamene *!* » (*Actes* 23:3). Cet homme, ajoute-t-il, siège pour juger selon la *Tōřāh* et fait frapper contre elle.
 
 ## D'où nous le savons
 

@@ -27,3 +27,5 @@
 ## Source
 
 6502 · פִּרְאָם
+
+Nature : personne

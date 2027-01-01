@@ -31,3 +31,5 @@
 — · שָׁמִיר
 
 编号 8069 也用于 [[Shamir-ville-d-ʾEfrayim|Shāmīř，ʾÈfřayim 的城]]。
+
+Nature : lieu

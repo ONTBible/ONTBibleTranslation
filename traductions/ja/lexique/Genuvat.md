@@ -33,3 +33,5 @@
 ## Source
 
 1592 · גְּנֻבַת
+
+Nature : personne

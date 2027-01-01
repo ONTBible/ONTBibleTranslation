@@ -9,7 +9,7 @@
 
 ## What the word says
 
-[[Yirmeyahu|Yiřməyāhū]] goes down to the potter's house. The man is working at his wheel, and the pot he is making goes wrong in his hand. He does not throw the clay away: “*he made it again into another vessel, as seemed good to him*” (Jeremiah 18:3-4).
+[[Yirmeyahu|YiřməYāhū]] goes down to the potter's house. The man is working at his wheel, and the pot he is making goes wrong in his hand. He does not throw the clay away: “*he made it again into another vessel, as seemed good to him*” (Jeremiah 18:3-4).
 
 The craftsman in this scene is called *yōtsér*, the potter, and his name comes from our verb: *yātsař* (יָצַר), ==to shape==, to give something a form with your hands.
 
@@ -35,9 +35,9 @@ We say that a plan “takes shape”. Hebrew knows that kind of pottery too. The
 
 ## In the potter's hand
 
-“*Like the clay in the potter's hand, so are you in my hand, house of [[Yisraʾel|Yisřāʾél]]*” (Jeremiah 18:6). It is a warning: what the potter has made, he can unmake. It also leaves a door open, since the spoiled pot was ==taken up again==, and not thrown away.
+“*Like the clay in the potter's hand, so are you in my hand, house of [[Yisraʾel|YisřāʾÉl]]*” (Jeremiah 18:6). It is a warning: what the potter has made, he can unmake. It also leaves a door open, since the spoiled pot was ==taken up again==, and not thrown away.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] laughs about it: will the clay say to the one who shapes it “*what are you making?*” (Isaiah 45:9). Further on, he turns it into a prayer: “*we are the clay, and you, you are our potter*” (Isaiah 64:7 (64:8)).
+[[Yeshaʿyahu|YəshaʿYāhū]] laughs about it: will the clay say to the one who shapes it “*what are you making?*” (Isaiah 45:9). Further on, he turns it into a prayer: “*we are the clay, and you, you are our potter*” (Isaiah 64:7 (64:8)).
 
 ## How we know this
 

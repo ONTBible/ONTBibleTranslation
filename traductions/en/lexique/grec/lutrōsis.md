@@ -12,7 +12,7 @@
 
 The (*lutrōsis* / λύτρωσις) is the act of redeeming: captives who are set free, a pledge that is taken back. The ransom, *lutron*, is the sum; the *lutrōsis* is what it obtains.
 
-The first two uses are at the beginning of *Luke*, with two elderly people. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] blesses **ʾĔlohīm**, who “*has made a* lutrōsin *for his people*” (*Luke* 1:68). [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] speaks of the child to all those who “*were waiting for the* lutrōsin *of* [[Yerushalayim|Yəřūshālayim]]” (*Luke* 2:38). ==What is to be set free is a people and a city.==
+The first two uses are at the beginning of *Luke*, with two elderly people. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] blesses **ʾĔlohīm**, who “*has made a* lutrōsin *for his people*” (*Luke* 1:68). [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] speaks of the child to all those who “*were waiting for the* lutrōsin *of* [[Yerushalayim|Yəřūshālayim]]” (*Luke* 2:38). ==What is to be set free is a people and a city.==
 
 A psalm already carried this expectation: with **YHWH** there is **ḥèsèd**, and abundant is the *pədūth*, the redemption (*Psalms* 130:7). The Septuagint, the Greek translation of the Hebrew Bible, puts *lutrōsis* there.
 

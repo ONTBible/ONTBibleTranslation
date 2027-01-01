@@ -13,15 +13,15 @@
 
 ## 王后的母亲
 
-[[ʾEdom|ʾĔdōm]]（艾˘多¯姆）的第八位王有一位 **ʾishshāh**（以什沙¯°），文本把她的来历全都写了出来：“[[Mehetavʾel-fille-de-Matred|Məhétavʾél]]（默亥塔弗埃勒）*，Matřéd（玛特嘞德）的女儿，[[Me-Zahav|Mé Zāhāv]]（梅·扎¯哈¯弗）的女儿*”（*创世记* 36:39；*历代志上* 1:50）。
+[[ʾEdom|ʾĔdōm]]（艾˘多¯姆）的第八位王有一位 **ʾishshāh**（以什沙¯°），文本把她的来历全都写了出来：“[[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]]（默亥塔弗埃勒）*，Matřéd（玛特嘞德）的女儿，[[Me-Zahav|Mé Zāhāv]]（梅·扎¯哈¯弗）的女儿*”（*创世记* 36:39；*历代志上* 1:50）。
 
-平常介绍一个人，说的是父亲。在这里，介绍 [[Mehetavʾel-fille-de-Matred|Məhétavʾél]]（默亥塔弗埃勒）用的是她的母亲 Matřéd（玛特嘞德）。Matřéd（玛特嘞德）的丈夫没有提到。这个女人应该很有名，她自己或者她的家族；为什么，文本没有解释。
+平常介绍一个人，说的是父亲。在这里，介绍 [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]]（默亥塔弗埃勒）用的是她的母亲 Matřéd（玛特嘞德）。Matřéd（玛特嘞德）的丈夫没有提到。这个女人应该很有名，她自己或者她的家族；为什么，文本没有解释。
 
 ## 另见
 
 家人：父亲 [[Me-Zahav|Mé Zāhāv]]（梅·扎¯哈¯弗）。
 
-女儿：[[Mehetavʾel-fille-de-Matred|Məhétavʾél]]（默亥塔弗埃勒）。
+女儿：[[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]]（默亥塔弗埃勒）。
 
 ## 我们从哪里知道
 
@@ -31,3 +31,5 @@
 ## Source
 
 4308 · מַטְרֵד
+
+Nature : personne

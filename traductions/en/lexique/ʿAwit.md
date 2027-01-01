@@ -14,7 +14,7 @@
 
 ## A king's city
 
-Before [[Yisraʾel|Yisřāʾél]] had kings, [[ʾEdom|ʾĔdōm]] already had some. The fourth on the list is [[Hadad-fils-de-Bedad|Hădad]], son of [[Bedad|Bədad]]. He had defeated [[Midyan|Midyān]] “*in the open country of [[Moʾav|Mōʾāv]]. And the name of his city was ʿĂwīth*” (*Genesis* 36:35).
+Before [[Yisraʾel|YisřāʾÉl]] had kings, [[ʾEdom|ʾĔdōm]] already had some. The fourth on the list is [[Hadad-fils-de-Bedad|Hădad]], son of [[Bedad|Bədad]]. He had defeated [[Midyan|Midyān]] “*in the open country of [[Moʾav|Mōʾāv]]. And the name of his city was ʿĂwīth*” (*Genesis* 36:35).
 
 Each of these kings comes from a different place. The next one, [[Samlah|Samlāh]], is from [[Masreqah|Masřéqāh]].
 
@@ -31,3 +31,5 @@ The city was probably in [[ʾEdom|ʾĔdōm]]. We do not know where.
 ## Source
 
 5762 · עֲוִית
+
+Nature : lieu

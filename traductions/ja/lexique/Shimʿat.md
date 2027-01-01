@@ -32,3 +32,5 @@ Shimʿāth（シㇺʿアーㇲ゚）には息子が一人います。[[Yerushala
 ## Source
 
 8100 · שִׁמְעָת
+
+Nature : personne

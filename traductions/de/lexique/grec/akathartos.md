@@ -20,9 +20,9 @@ Ein großes Tuch senkt sich vor [[Kefaʾ|Kéfāʾ]] herab, voller Tiere. Man sag
 
 ### Eine **řūaḥ**, die nicht an ihrem Platz ist
 
-Bei *Matthäus*, *Markus* und *Lukas* beschreibt *akathartos* nie ein Nahrungsmittel: Es begleitet immer eine **řūaḥ**. „*In ihrer Synagoge war ein Mann, ergriffen von einer* **řūaḥ**, akathartos“ (*Markus* 1:23). Der Ausdruck hat ein Vorbild im Hebräischen: [[Zekharyah-le-naviʾ|Zəkhařyāh]] kündigt an, dass **YHWH** „*die* **řūaḥ** *der* tumʾāh“ aus dem Land schaffen wird (*Sacharja* 13:2), und *tumʾāh* ist der Name dieses Zustands.
+Bei *Matthäus*, *Markus* und *Lukas* beschreibt *akathartos* nie ein Nahrungsmittel: Es begleitet immer eine **řūaḥ**. „*In ihrer Synagoge war ein Mann, ergriffen von einer* **řūaḥ**, akathartos“ (*Markus* 1:23). Der Ausdruck hat ein Vorbild im Hebräischen: [[Zekharyah-le-naviʾ|ZəkhařYāh]] kündigt an, dass **YHWH** „*die* **řūaḥ** *der* tumʾāh“ aus dem Land schaffen wird (*Sacharja* 13:2), und *tumʾāh* ist der Name dieses Zustands.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert auch [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Berührt nichts, was* akathartos *ist*“ (*2. Korinther* 6:17). Das Hebräische hat an dieser Stelle tatsächlich *tāméʾ* (*Jesaja* 52:11). Der Befehl galt denen, die die Geräte von **YHWH** tragen.
+[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert auch [[Yeshaʿyahu|YəshaʿYāhū]]: „*Berührt nichts, was* akathartos *ist*“ (*2. Korinther* 6:17). Das Hebräische hat an dieser Stelle tatsächlich *tāméʾ* (*Jesaja* 52:11). Der Befehl galt denen, die die Geräte von **YHWH** tragen.
 
 ## Woher wir das wissen
 

@@ -30,3 +30,5 @@ Su hijo: [[ʾAgur|ʾĀgūř]].
 ## Source
 
 3348 · יָקֶה
+
+Nature : personne

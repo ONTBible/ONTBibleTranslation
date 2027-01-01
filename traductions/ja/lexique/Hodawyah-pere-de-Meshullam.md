@@ -1,4 +1,4 @@
-# Hōdawyāh（ホーダゥヤー）、Məshullām（メ˘シュッラ゚ーㇺ）の父
+# HōdawYāh（ホーダゥヤー）、Məshullām（メ˘シュッラ゚ーㇺ）の父
 
 ## 発音
 
@@ -9,11 +9,11 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Hōdawyāh* / הוֹדַוְיָה)（ホーダゥヤー）。この名は、**YHWH**の短い形*Yāh*で終わります。初めのほうは、*hōd*（ホーㇳ゙）、「輝き」「威光」を思わせます。
+(*HōdawYāh* / הוֹדַוְיָה)（ホーダゥヤー）。この名は、**YHWH**の短い形*Yāh*で終わります。初めのほうは、*hōd*（ホーㇳ゙）、「輝き」「威光」を思わせます。
 
 ## Sallūʾ（サッル゚ーʾ）の祖父
 
-[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]（サッル゚ーʾ）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還のあと、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住みます。彼を紹介するために、本文は父の[[Meshullam-fils-de-Hodawyah|Məshullām]]（メ˘シュッラ゚ーㇺ）、それから「*ha-Sənuʾāhの息子*」Hōdawyāh（ホーダゥヤー）までさかのぼります（*歴代誌上* 9:7）。最後の名は、一人の男ではなく、ある集団の名かもしれません。[[Senaʾah|ha-Sənāʾāh（ハ＝セ˘ナーアー）の子ら]]は町の門の一つを建てていて（*ネヘミヤ記* 3:3）、二つの名はとてもよく似ています。
+[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]（サッル゚ーʾ）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還のあと、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住みます。彼を紹介するために、本文は父の[[Meshullam-fils-de-Hodawyah|Məshullām]]（メ˘シュッラ゚ーㇺ）、それから「*ha-Sənuʾāhの息子*」HōdawYāh（ホーダゥヤー）までさかのぼります（*歴代誌上* 9:7）。最後の名は、一人の男ではなく、ある集団の名かもしれません。[[Senaʾah|ha-Sənāʾāh（ハ＝セ˘ナーアー）の子ら]]は町の門の一つを建てていて（*ネヘミヤ記* 3:3）、二つの名はとてもよく似ています。
 
 ## あわせて読む
 
@@ -25,9 +25,9 @@
 
 ほかに3人がこの名を持っています。
 
-- [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh（ホーダゥヤー）、Mənashshèh（メ˘ナッシェ）の部族の人]]
-- [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh（ホーダゥヤー）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
-- [[Hodawyah-le-Lewi|Hōdawyāh（ホーダゥヤー）、Léwī（レ゚ーウィー）]]
+- [[Hodawyah-de-la-tribu-de-Menashsheh|HōdawYāh（ホーダゥヤー）、Mənashshèh（メ˘ナッシェ）の部族の人]]
+- [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh（ホーダゥヤー）、ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
+- [[Hodawyah-le-Lewi|HōdawYāh（ホーダゥヤー）、Léwī（レ゚ーウィー）]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@
 — · הוֹדַוְיָה
 
 この名を持つ人は何人もいます。1938番は、その全員に共通の番号です。
+
+Nature : personne

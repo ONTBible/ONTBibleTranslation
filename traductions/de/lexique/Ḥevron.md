@@ -27,7 +27,7 @@ Viel später kauft er dort ein Feld und eine Höhle, in [[Makhpelah|Makhpélāh]
 
 *Numeri* 13:22 sagt, sie sei sieben Jahre vor [[Tsoʿan]] in [[Mitsřayim]] gebaut worden. So sagte man: Sie ist sehr alt. Die Ausgrabungen stimmen damit überein. Auf dem Hügel Tell er-Rumeida hat man eine Stadt gefunden, die schon in der Bronzezeit befestigt war.
 
-In Ḥèvřōn herrscht [[Dawid|Dāwid]] zuerst, sieben Jahre und sechs Monate (*2. Samuel* 2:11). Und dorthin kommt ganz [[Yisraʾel|Yisřāʾél]] zu ihm. „*Der König [[Dawid|Dāwid]] schnitt für sie eine **bəřīth** in Ḥèvřōn*“ (5:3). ==Wieder verbindet man sich dort.==
+In Ḥèvřōn herrscht [[Dawid|Dāwid]] zuerst, sieben Jahre und sechs Monate (*2. Samuel* 2:11). Und dorthin kommt ganz [[Yisraʾel|YisřāʾÉl]] zu ihm. „*Der König [[Dawid|Dāwid]] schnitt für sie eine **bəřīth** in Ḥèvřōn*“ (5:3). ==Wieder verbindet man sich dort.==
 
 ## Siehe auch
 
@@ -46,3 +46,5 @@ Die, von denen die Höhle gekauft wird: die Söhne von [[Ḥet|Ḥéth]].
 ## Source
 
 2275 a · חֶבְרוֹן
+
+Nature : lieu

@@ -18,7 +18,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it a great deal:
 
 ### In the book of Revelation
 
-Nine of the ten uses are in *Revelation*. Four living beings say without rest: “**Qādōsh**, **qādōsh**, **qādōsh**, **YHWH** **ʾĔlohīm**, *the* pantokratōr” (*Revelation* 4:8). This is the cry that [[Yeshaʿyahu|Yəshaʿyāhū]] heard, where the Hebrew says “**YHWH** *tsəvāʾōth*” (*Isaiah* 6:3).
+Nine of the ten uses are in *Revelation*. Four living beings say without rest: “**Qādōsh**, **qādōsh**, **qādōsh**, **YHWH** **ʾĔlohīm**, *the* pantokratōr” (*Revelation* 4:8). This is the cry that [[Yeshaʿyahu|YəshaʿYāhū]] heard, where the Hebrew says “**YHWH** *tsəvāʾōth*” (*Isaiah* 6:3).
 
 At the end of the book, the city has no Temple, “*for the Lord* **ʾĔlohīm**, *the* pantokratōr, *is its Temple, and the lamb*” (*Revelation* 21:22).
 

@@ -15,11 +15,11 @@
 
 Lākhīsh garde les collines entre la mer et la montagne. Son roi se joint à quatre autres contre [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. La ville est prise le deuxième jour, et [[Horam|Hořām]], roi de [[Gezer|Gèzèř]], venu l'aider, est battu (*Josué* 10:31-33).
 
-[[Reḥavʿam|Řəḥavʿām]] la fortifie (*2 Chroniques* 11:9). Un roi de [[Yehudah|Yəhūdāh]], [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], s'y réfugie quand on veut le tuer. On le poursuit jusque-là, et on l'y tue (*2 Rois* 14:19).
+[[Reḥavʿam|Řəḥavʿām]] la fortifie (*2 Chroniques* 11:9). Un roi de [[Yehudah|Yəhūdāh]], [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]], s'y réfugie quand on veut le tuer. On le poursuit jusque-là, et on l'y tue (*2 Rois* 14:19).
 
 ## Le siège
 
-[[Sanḥeriv|Sanḥéřīv]], roi d'[[ʾAssur|ʾAshshūř]], a pris les villes de [[Yehudah|Yəhūdāh]]. Il est devant Lākhīsh. [[Ḥizqiyyahu|Ḥizqiyyāhū]] lui écrit : « *J'ai manqué. Éloigne-toi de moi. Ce que tu m'imposeras, je le porterai* » (*2 Rois* 18:14). Il paie trois cents talents d'argent et trente d'or. Cela ne suffit pas : de Lākhīsh, [[Ravshaqeh|Řavshāqéh]] part vers [[Yerushalayim|Yəřūshālayim]] avec une armée (18:17).
+[[Sanḥeriv|Sanḥéřīv]], roi d'[[ʾAssur|ʾAshshūř]], a pris les villes de [[Yehudah|Yəhūdāh]]. Il est devant Lākhīsh. [[Ḥizqiyyahu|ḤizqiYYāhū]] lui écrit : « *J'ai manqué. Éloigne-toi de moi. Ce que tu m'imposeras, je le porterai* » (*2 Rois* 18:14). Il paie trois cents talents d'argent et trente d'or. Cela ne suffit pas : de Lākhīsh, [[Ravshaqeh|Řavshāqéh]] part vers [[Yerushalayim|Yəřūshālayim]] avec une armée (18:17).
 
 [[Mikhah|Mīkhāh]], qui vient de [[Moreshet-Gat|Mōřèshèth]], dans la même région, joue sur le nom. Le coursier se dit *řèkhèsh* : « *Attelle le char au coursier, habitante de Lākhīsh* » (*Michée* 1:13). On attelle sans doute pour fuir.
 
@@ -45,3 +45,5 @@ C'est Tell ed-Duweir, au midi de [[Gat|Gath]], dans les collines. L'idée date d
 ## Source
 
 3923 · לָכִישׁ
+
+Nature : lieu

@@ -36,3 +36,5 @@ Celle qui la bâtit : [[Sheʾerah|Shèʾĕřāh]]. L'autre ville qu'elle bâtit 
 ## Source
 
 242 · אֻזֵּן שֶׁאֱרָה
+
+Nature : lieu

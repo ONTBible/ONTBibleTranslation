@@ -33,3 +33,5 @@ En otra carta, [[Shaʾul-de-Tarsos|Shāʾūl]] da noticias de los suyos: «*Eras
 G2037 · Ἔραστος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἔραστος.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿĂnānəyāh, city of Binyāmin
+# ʿĂnānəYāh, city of Binyāmin
 
 ## Pronunciation
 
@@ -10,17 +10,17 @@
 
 ## The **Shém**
 
-(*ʿĂnānəyāh* / עֲנָנְיָה). The end of the name, *yāh*, is a short form of **YHWH**. The beginning has the letters of *ʿānān*, “cloud”. The meaning “Yāh has covered” has been suggested, as a cloud covers.
+(*ʿĂnānəYāh* / עֲנָנְיָה). The end of the name, *yāh*, is a short form of **YHWH**. The beginning has the letters of *ʿānān*, “cloud”. The meaning “Yāh has covered” has been suggested, as a cloud covers.
 
 ## A name in a list
 
-After the return from [[Bavel|Bāvèl]], [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] writes down where each group settled. For the sons of [[Binyamin|Binyāmin]], he lines up villages: “[[ʿAnatot|ʿĂnāthōth]], [[Nov]]*, ʿĂnānəyāh*” (*Nehemiah* 11:32). This is the only time we hear of this one.
+After the return from [[Bavel|Bāvèl]], [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] writes down where each group settled. For the sons of [[Binyamin|Binyāmin]], he lines up villages: “[[ʿAnatot|ʿĂnāthōth]], [[Nov]]*, ʿĂnānəYāh*” (*Nehemiah* 11:32). This is the only time we hear of this one.
 
 The first two are very near [[Yerushalayim|Yəřūshālayim]]. The third probably was too. Many think of [[Beit-Anyah|Béth-ʿAnyāh]], on the slope of the Mount of Olives, whose name would come from it. Others propose Beit Hanina, on the other side of the city. The text does not allow us to choose.
 
 ## See also
 
-The neighboring villages: [[ʿAnatot|ʿĂnāthōth]] and perhaps [[Beit-Anyah|Béth-ʿAnyāh]]. A man bears almost the same name: [[ʿAnanyah|ʿĂnanyāh]].
+The neighboring villages: [[ʿAnatot|ʿĂnāthōth]] and perhaps [[Beit-Anyah|Béth-ʿAnyāh]]. A man bears almost the same name: [[ʿAnanyah|ʿĂnanYāh]].
 
 ## How we know this
 
@@ -33,4 +33,6 @@ The neighboring villages: [[ʿAnatot|ʿĂnāthōth]] and perhaps [[Beit-Anyah|B�
 
 — · עֲנָנְיָה
 
-The number 6055 is also used for a man, ʿĂnanyāh, in *Nehemiah* 3:23.
+The number 6055 is also used for a man, ʿĂnanYāh, in *Nehemiah* 3:23.
+
+Nature : lieu

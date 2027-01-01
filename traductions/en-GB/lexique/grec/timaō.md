@@ -10,7 +10,7 @@
 
 The verb (*timaō* / τιμάω) comes from *timē*, which is both the price and the honour. It keeps the two sides: to set the value of a thing, and to treat someone according to what he is worth.
 
-The first meaning appears in only one verse. In it, thirty pieces of silver are “*the price of the* tetimēmenou, *whom some of the sons of* [[Yisraʾel|Yisřāʾél]] etimēsanto” (*Matthew* 27:9). ==He was appraised, like merchandise.==
+The first meaning appears in only one verse. In it, thirty pieces of silver are “*the price of the* tetimēmenou, *whom some of the sons of* [[Yisraʾel|YisřāʾÉl]] etimēsanto” (*Matthew* 27:9). ==He was appraised, like merchandise.==
 
 ### Father and mother
 

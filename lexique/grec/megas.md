@@ -21,7 +21,7 @@ La voix est un cas à part, tant elle revient : une *fōnē megalē* est une voi
 
 ### Qui est le plus grand ?
 
-Le mot dit enfin le rang. À [[Efesos]], la foule crie pendant environ deux heures : « Megalē *est* l'[[Artemis|Artémis]] *des Éphésiens !* » (*Actes* 19:34). C'était un titre courant pour les dieux.
+Le mot dit enfin le rang. À [[Efesos]], la foule crie pendant environ deux heures : « Megalē *est* l'[[Artemis|Artemis]] *des Éphésiens !* » (*Actes* 19:34). C'était un titre courant pour les dieux.
 
 Les disciples, eux, se comparent. « *Qui donc est* meizōn *dans le règne des* **shāmayim** *?* » (*Matthieu* 18:1). *Meizōn*, « plus grand », est la forme de comparaison de *megas*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond ailleurs : « *celui qui est le plus petit parmi vous tous, c'est lui qui est* megas » (*Luc* 9:48).
 

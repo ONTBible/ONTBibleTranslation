@@ -23,7 +23,7 @@ To separate, then to name: ==here, *ʾōř* is what lets you tell one thing from
 
 An ancient Jewish commentary imagines what **ʾĔlohīm** said as he gave the light its name: “*the day will be your domain*”. And Job speaks of an edge traced on the waters, “*to the boundary of the light and the* ḥoshèkh” (Job 26:10).
 
-The opposite shows it too. When the *ḥoshèkh* falls on [[Mitsrayim|Mitsřayim]], “*they no longer saw one another*”, while among the sons of [[Yisraʾel|Yisřāʾél]] there was *ʾōř* (Exodus 10:23).
+The opposite shows it too. When the *ḥoshèkh* falls on [[Mitsrayim|Mitsřayim]], “*they no longer saw one another*”, while among the sons of [[Yisraʾel|YisřāʾÉl]] there was *ʾōř* (Exodus 10:23).
 
 ## Everyday light
 

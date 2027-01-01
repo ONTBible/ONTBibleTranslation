@@ -27,3 +27,5 @@ The father of the two brothers: [[Rimmon|Řimmōn]]. The town they left: [[Beʾe
 ## Source
 
 1664 · גִּתַּיִם
+
+Nature : lieu

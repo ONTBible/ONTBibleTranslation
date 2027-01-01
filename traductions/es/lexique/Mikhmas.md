@@ -24,7 +24,7 @@ Entre los dos campamentos hay un barranco. Lo bordean dos dientes de roca. Cada 
 
 ## Más tarde
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] ve a un invasor bajar hacia [[Yerushalayim|Yəřūshālayim]], aldea tras aldea. En Mikhmās deja su equipaje (*Isaías* 10:28). Después del exilio, 122 hombres de Mikhmās vuelven de [[Bavel|Bāvèl]] (*Esdras* 2:27).
+[[Yeshaʿyahu|YəshaʿYāhū]] ve a un invasor bajar hacia [[Yerushalayim|Yəřūshālayim]], aldea tras aldea. En Mikhmās deja su equipaje (*Isaías* 10:28). Después del exilio, 122 hombres de Mikhmās vuelven de [[Bavel|Bāvèl]] (*Esdras* 2:27).
 
 ## Dónde está
 
@@ -44,3 +44,5 @@ Los del relato: [[Yehonatan|Yōnāthān]], [[Shaʾul-fils-de-Qish|Shāʾūl]], l
 ## Source
 
 4363 · מִכְמָשׂ
+
+Nature : lieu

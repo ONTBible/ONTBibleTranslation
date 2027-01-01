@@ -34,3 +34,5 @@ Das Haus: [[Ḥur-pere-de-l-intendant|Ḥūř]], der Vater.
 — · בֶּן־חוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 1133 gehört ihnen allen.
+
+Nature : personne

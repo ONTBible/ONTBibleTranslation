@@ -33,3 +33,5 @@
 ## Source
 
 6070 · עַנְתֹתִיָּה
+
+Nature : personne

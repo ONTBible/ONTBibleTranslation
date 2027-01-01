@@ -32,3 +32,5 @@ Hémām（亥玛¯姆）是 [[Lotan|Lōtān]]（罗¯塔¯恩）的第二个儿�
 ## Source
 
 1950 · הֵימָם
+
+Nature : personne

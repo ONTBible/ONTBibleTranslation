@@ -14,13 +14,13 @@ It is first of all an ordinary number. A woman has been losing blood for twelve 
 
 ### The sons of Yaʿăqov
 
-In the *Tōřāh*, twelve is ==the count of the tribes==. “*All these are the tribes of* [[Yisraʾel|Yisřāʾél]], *twelve*” (*Genesis* 49:28). At the foot of the mountain, [[Mosheh|Moshèh]] sets up twelve stones for these twelve tribes (*Exodus* 24:4).
+In the *Tōřāh*, twelve is ==the count of the tribes==. “*All these are the tribes of* [[Yisraʾel|YisřāʾÉl]], *twelve*” (*Genesis* 49:28). At the foot of the mountain, [[Mosheh|Moshèh]] sets up twelve stones for these twelve tribes (*Exodus* 24:4).
 
 Centuries later, [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] still addresses his letter “*to the* dōdeka *tribes that are in the dispersion*” (*James* 1:1).
 
 ### The Twelve
 
-On a mountain, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] calls those he wants. “*And he made* dōdeka *of them, so that they would be with him and so that he could send them out to proclaim*” (*Mark* 3:14). The link with the tribes is stated elsewhere: they will sit “*on* dōdeka *thrones, judging the* dōdeka *tribes of* [[Yisraʾel|Yisřāʾél]]” (*Matthew* 19:28).
+On a mountain, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] calls those he wants. “*And he made* dōdeka *of them, so that they would be with him and so that he could send them out to proclaim*” (*Mark* 3:14). The link with the tribes is stated elsewhere: they will sit “*on* dōdeka *thrones, judging the* dōdeka *tribes of* [[Yisraʾel|YisřāʾÉl]]” (*Matthew* 19:28).
 
 The number then becomes a name. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] is “*one of the* dōdeka” at the very moment when he is about to hand over his master (*Mark* 14:10). When [[Shaʾul-de-Tarsos|Shāʾūl]] lists those who saw the Anointed One raised, he writes: “*he was seen by* [[Kefaʾ|Kéfāʾ]], *then by the* dōdeka” (*1 Corinthians* 15:5).
 

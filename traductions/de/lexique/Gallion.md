@@ -31,3 +31,5 @@ Da packen alle [[Sostenes|Sōsthenēs]], den Vorsteher der Synagoge, und schlage
 G1058 · Γαλλίων
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Γαλλίων.
+
+Nature : personne

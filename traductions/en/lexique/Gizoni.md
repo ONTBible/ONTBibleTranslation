@@ -29,3 +29,5 @@ The man in the other list: [[Yashen|Yāshén]]. The one who comes after him: [[Y
 ## Source
 
 1493 · גִּזוֹנִי
+
+Nature : peuple

@@ -1,4 +1,4 @@
-# Yəzīʾél
+# YəzīʾÉl
 
 ## Pronunciation
 
@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*Yəzīʾél* / יְזִיאֵל). We do not know what this name means. It ends with **ʾÉl**, “God”.
+(*YəzīʾÉl* / יְזִיאֵל). We do not know what this name means. It ends with **ʾÉl**, “God”.
 
 ## A name hard to read
 
-Even the ancient copyists hesitated. In the line, they wrote יזואל. When reading aloud, people said Yəzīʾél. Only one letter changes.
+Even the ancient copyists hesitated. In the line, they wrote יזואל. When reading aloud, people said YəzīʾÉl. Only one letter changes.
 
 The man himself is the son of [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth]] and the brother of [[Pelet-fils-de-ʿAzmawet|Pèlèt]] (*1 Chronicles* 12:3). Both are from [[Binyamin|Binyāmin]], the tribe of [[Shaʾul-fils-de-Qish|Shāʾūl]]. Yet they go over to [[Dawid|Dāwid]]'s side. They know how to shoot a bow and throw a stone with either hand, which always surprises the opponent.
 
@@ -32,3 +32,5 @@ Brother: [[Pelet-fils-de-ʿAzmawet|Pèlèt]].
 ## Source
 
 3149 · יְזִיאֵל
+
+Nature : personne

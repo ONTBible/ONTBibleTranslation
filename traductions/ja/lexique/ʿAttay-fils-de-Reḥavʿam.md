@@ -13,13 +13,13 @@
 
 ## 次の王の兄弟
 
-ʿAttay（ʿアッタィ）の母は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の未来の**mèlèkh**（メレ゚ッㇸ）、[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）の母と同じです。[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）がいちばん愛した妻、[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（マʿア˘ッハー）です。彼女には四人の子がいます。[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）、ʿAttay（ʿアッタィ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）です（*歴代誌下* 11:20）。王は、治める者として一人目を選びます。二人目のʿAttay（ʿアッタィ）の名は、もう出てきません。彼より前に、[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとへ来た[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の部族の戦士が、この名を持っていました（*歴代誌上* 12:12 (12:11)）。
+ʿAttay（ʿアッタィ）の母は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の未来の**mèlèkh**（メレ゚ッㇸ）、[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]（ア˘ヴィッヤー）の母と同じです。[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）がいちばん愛した妻、[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（マʿア˘ッハー）です。彼女には四人の子がいます。[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]（ア˘ヴィッヤー）、ʿAttay（ʿアッタィ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）です（*歴代誌下* 11:20）。王は、治める者として一人目を選びます。二人目のʿAttay（ʿアッタィ）の名は、もう出てきません。彼より前に、[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとへ来た[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の部族の戦士が、この名を持っていました（*歴代誌上* 12:12 (12:11)）。
 
 ## あわせて読む
 
 両親：父[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）、母[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（マʿア˘ッハー）。
 
-兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]（シェ˘マㇽヤー）、[[Zaham|Zāham]]（ザーハㇺ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）。
+兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]（ア˘ヴィッヤー）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]]（シェ˘マㇽヤー）、[[Zaham|Zāham]]（ザーハㇺ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）。
 
 ## 同じ名の人
 
@@ -40,3 +40,5 @@
 — · עַתַּי
 
 この名を持つ人は何人もいます。6262番は、その全員に共通の番号です。
+
+Nature : personne

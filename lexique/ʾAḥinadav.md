@@ -30,3 +30,5 @@ Sa maison : [[ʿIddoʾ-pere-d-ʾAḥinadav|ʿIddoʾ]] son père.
 ## Source
 
 292 · אֲחִינָדָב
+
+Nature : personne

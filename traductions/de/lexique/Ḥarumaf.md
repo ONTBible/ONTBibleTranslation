@@ -14,11 +14,11 @@
 
 ## Der Vater dessen, der bei sich zu Hause baut
 
-Ḥăřūmaf hat einen Sohn, [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]], der die Mauer von [[Yerushalayim|Yəřūshālayim]] ausbessert. Er tut es „*seinem Haus gegenüber*“ (*Nehemia* 3:10). Die Familie wohnte also an der Mauer oder ganz in der Nähe. Das Buch sagt nicht, ob Ḥăřūmaf noch dort lebte. Sein Name steht an keiner anderen Stelle.
+Ḥăřūmaf hat einen Sohn, [[Yedayah-fils-de-Ḥarumaf|YədāYāh]], der die Mauer von [[Yerushalayim|Yəřūshālayim]] ausbessert. Er tut es „*seinem Haus gegenüber*“ (*Nehemia* 3:10). Die Familie wohnte also an der Mauer oder ganz in der Nähe. Das Buch sagt nicht, ob Ḥăřūmaf noch dort lebte. Sein Name steht an keiner anderen Stelle.
 
 ## Siehe auch
 
-Der Sohn: [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]].
+Der Sohn: [[Yedayah-fils-de-Ḥarumaf|YədāYāh]].
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Der Sohn: [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]].
 ## Source
 
 2739 · חֲרוּמַף
+
+Nature : personne

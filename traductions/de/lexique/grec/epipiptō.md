@@ -14,7 +14,7 @@ Bei den griechischen Schriftstellern ist es auch das Verb für den Angriff, den 
 
 ### Die Angst und die **Řūaḥ**
 
-Auch die Angst fällt auf die Menschen. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sieht einen **malʾākh**, „*und Angst* epepesen *auf ihn*“ (*Lukas* 1:12). Genauso die **Řūaḥ ha-Qodèsh**: Sie fällt auf alle, die [[Kefaʾ|Kéfāʾ]] zuhören, während er noch spricht (*Apostelgeschichte* 10:44). ==In diesen Sätzen handelt die Angst oder die **Řūaḥ**, und der Mensch empfängt.==
+Auch die Angst fällt auf die Menschen. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sieht einen **malʾākh**, „*und Angst* epepesen *auf ihn*“ (*Lukas* 1:12). Genauso die **Řūaḥ ha-Qodèsh**: Sie fällt auf alle, die [[Kefaʾ|Kéfāʾ]] zuhören, während er noch spricht (*Apostelgeschichte* 10:44). ==In diesen Sätzen handelt die Angst oder die **Řūaḥ**, und der Mensch empfängt.==
 
 ### Das hebräische Verb
 

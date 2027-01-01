@@ -31,7 +31,7 @@ Später zählt man den Stamm [[Reʾuven|Řəʾūvén]] noch einmal. Beim Namen D
 
 Das Haus: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], der Vater.
 
-Die Brüder: [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] und [[Nemuʾel|Nəmūʾél]].
+Die Brüder: [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] und [[Nemuʾel|NəmūʾÉl]].
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Die Brüder: [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] und [[Nemuʾel|Nəmūʾ
 ## Source
 
 1885 · דָּתָן
+
+Nature : personne

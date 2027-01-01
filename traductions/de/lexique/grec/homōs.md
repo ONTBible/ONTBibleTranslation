@@ -11,7 +11,7 @@
 
 Man gibt etwas zu und hält trotzdem an etwas anderem fest. Dafür ist das kleine Wort (*homōs* / ὅμως) da: „trotzdem“, „dennoch“. Es kommt von einem fast gleichen Wort, das „ebenso“ bedeutete.
 
-*Johannes* hat gerade [[Yeshaʿyahu|Yəshaʿyāhū]] über Menschen zitiert, die nicht sehen. Dann fügt er hinzu: „homōs *aber setzten auch von den Oberhäuptern viele ihr Vertrauen auf ihn*“ (*Johannes* 12:42).
+*Johannes* hat gerade [[Yeshaʿyahu|YəshaʿYāhū]] über Menschen zitiert, die nicht sehen. Dann fügt er hinzu: „homōs *aber setzten auch von den Oberhäuptern viele ihr Vertrauen auf ihn*“ (*Johannes* 12:42).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] verwendet es zweimal, jeweils am Anfang eines Vergleichs, und da wird der Satz schwieriger. „Homōs *die leblosen Dinge, die einen Klang geben*“: Wenn Flöte oder Leier ihre Töne nicht unterscheiden, wie soll man die Melodie erkennen? (*1. Korinther* 14:7). Und dann: „homōs *hebt niemand die* **bəřīth** *eines Menschen auf, wenn sie einmal gültig ist*“ (*Galater* 3:15).
 

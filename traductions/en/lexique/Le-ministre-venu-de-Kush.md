@@ -4,7 +4,7 @@
 
 He comes from [[Koush|Kūsh]], the country south of [[Mitsrayim|Mitsřayim]]. He is in charge of the whole treasury of the [[Kandake|Kandakē]], the **malkāh** of [[Koush|Kūsh]], the queen. The text also says that he is a eunuch: he has been deprived of the power to father children, as was often the case for those who served a queen. It does not give his name.
 
-He went up to [[Yerushalayim|Yəřūshālayim]] to bow down before **ʾĔlohīm**. He is on his way back, sitting in his chariot, on the road to [[ʿAzzah|ʿAzzāh]]. He is reading aloud the book of the **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] (*Acts of the Apostles* 8:28).
+He went up to [[Yerushalayim|Yəřūshālayim]] to bow down before **ʾĔlohīm**. He is on his way back, sitting in his chariot, on the road to [[ʿAzzah|ʿAzzāh]]. He is reading aloud the book of the **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] (*Acts of the Apostles* 8:28).
 
 ## “How could I understand?”
 
@@ -31,3 +31,5 @@ When they come up again, the **Řūaḥ** of the Lord carries [[Filippos-un-des-
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

@@ -15,7 +15,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, lo emplea sobre todo 
 
 En el Nuevo Testamento, son unos días los que así se acaban. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pasa cuarenta días en el desierto sin comer: «*cuando estuvieron* suntelestheisōn, *tuvo hambre*» (*Lucas* 4:2). Cuatro discípulos preguntan cuál será la señal «*cuando todo eso esté a punto de* sunteleisthai» (*Marcos* 13:4).
 
-La carta a los hebreos cita a [[Yirmeyahu|Yiřməyāhū]]: «suntelesō […] *una* **bəřīth** *nueva*» (*Hebreos* 8:8). En *Jeremías* 31:31, el hebreo dice *kārath*, «cortar», que se dice también para concluir una **bəřīth**. La Septuaginta tiene en ese lugar otro verbo más.
+La carta a los hebreos cita a [[Yirmeyahu|YiřməYāhū]]: «suntelesō […] *una* **bəřīth** *nueva*» (*Hebreos* 8:8). En *Jeremías* 31:31, el hebreo dice *kārath*, «cortar», que se dice también para concluir una **bəřīth**. La Septuaginta tiene en ese lugar otro verbo más.
 
 ## Cómo lo sabemos
 

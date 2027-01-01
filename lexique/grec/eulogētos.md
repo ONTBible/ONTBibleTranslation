@@ -13,7 +13,7 @@ Le **kohén gādōl** interroge [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et ne prononc
 
 Le mot vient de *eulogeō*, bénir. Dans la Septante, la traduction grecque de la Bible hébraïque, il rend presque toujours une forme de (*bāřakh* / בָּרַךְ | *eulogētos* / εὐλογητός), 40 emplois comparés sur 42. C'est par lui que commencent des prières : « bāřūkh **YHWH** », dit déjà [[Noaḥ]] (*Genèse* 9:26).
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ouvre la sienne ainsi : « Eulogētos *le Seigneur*, l'**ʾĔlohīm** d'[[Yisraʾel|Yisřāʾél]] » (*Luc* 1:68). [[Shaʾul-de-Tarsos|Shāʾūl]] fait de même en tête d'une lettre (*2 Corinthiens* 1:3). Il le glisse aussi au milieu d'une phrase, dès qu'il a nommé le créateur : celui « *qui est* eulogētos *pour les âges,* amēn » (*Romains* 1:25).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ouvre la sienne ainsi : « Eulogētos *le Seigneur*, l'**ʾĔlohīm** d'[[Yisraʾel|YisřāʾÉl]] » (*Luc* 1:68). [[Shaʾul-de-Tarsos|Shāʾūl]] fait de même en tête d'une lettre (*2 Corinthiens* 1:3). Il le glisse aussi au milieu d'une phrase, dès qu'il a nommé le créateur : celui « *qui est* eulogētos *pour les âges,* amēn » (*Romains* 1:25).
 
 On dit d'un homme qu'il est *eulogēmenos*, « qui a reçu la bénédiction ». ==Le Nouveau Testament garde *eulogētos* pour **ʾĔlohīm**.== Un seul verset se discute, *Romains* 9:5 : selon la ponctuation, le mot s'y rapporte à **ʾĔlohīm** ou à l'Oint.
 

@@ -34,9 +34,9 @@ On the day set for killing them, the [[Ioudaioi|Yəhūdīm]] fight, and they are
 
 ## Two other men
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is in the king's service there. It is there that his brother [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]] tells him that the wall of [[Yerushalayim|Yəřūshālayim]] has been breached and that its gates have been burned (*Nehemiah* 1:1-3).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] is in the king's service there. It is there that his brother [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]] tells him that the wall of [[Yerushalayim|Yəřūshālayim]] has been breached and that its gates have been burned (*Nehemiah* 1:1-3).
 
-[[Daniyyeʾl|Dāniyyéʾl]] sees himself there in a vision, on the bank of the [[ʾUlay|ʾŪlāy]], before a ram with two horns (*Daniel* 8:2-3).
+[[Daniyyeʾl|DāniyyÉʾl]] sees himself there in a vision, on the bank of the [[ʾUlay|ʾŪlāy]], before a ram with two horns (*Daniel* 8:2-3).
 
 ## What the earth has given back
 
@@ -44,7 +44,7 @@ King Darius built a great palace there. French archaeologists found its glazed b
 
 ## See also
 
-Those who live there: [[ʾEster|ʾÈstéř]], [[Mordekhai|Mořdŏkhay]], [[Haman|Hāmān]], [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. The land: [[ʿElam|ʿÉlām]], [[Paras|Pāřas]].
+Those who live there: [[ʾEster|ʾÈstéř]], [[Mordekhai|Mořdŏkhay]], [[Haman|Hāmān]], [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. The land: [[ʿElam|ʿÉlām]], [[Paras|Pāřas]].
 
 ## How we know this
 
@@ -56,3 +56,5 @@ Those who live there: [[ʾEster|ʾÈstéř]], [[Mordekhai|Mořdŏkhay]], [[Haman
 ## Source
 
 7800 · שׁוּשַׁן
+
+Nature : lieu

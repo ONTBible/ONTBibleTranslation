@@ -13,7 +13,7 @@
 
 ## Zwei Jahre in Tiřtsāh
 
-[[Baʿshaʾ|Baʿshāʾ]] stirbt, und man begräbt ihn in [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], der Stadt, von der aus er regierte. Sein Sohn ʾÉlāh wird **mèlèkh** von [[Yisraʾel|Yisřāʾél]] (*1. Könige* 16:6). Er herrscht zwei Jahre, und die Erzählung bewahrt nur einen einzigen seiner Tage: den letzten.
+[[Baʿshaʾ|Baʿshāʾ]] stirbt, und man begräbt ihn in [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], der Stadt, von der aus er regierte. Sein Sohn ʾÉlāh wird **mèlèkh** von [[Yisraʾel|YisřāʾÉl]] (*1. Könige* 16:6). Er herrscht zwei Jahre, und die Erzählung bewahrt nur einen einzigen seiner Tage: den letzten.
 
 ## Betrunken beim Verwalter
 
@@ -23,7 +23,7 @@ Das Heer ist weit weg: Es belagert [[Gibbeton|Gibbəthōn]], eine Stadt der [[Pe
 
 ## Derselbe Ablauf
 
-Vierundzwanzig Jahre vorher hatte sein Vater dasselbe getan. Er hatte seinen **mèlèkh** getötet, nach zwei Jahren Herrschaft, während einer Belagerung derselben Stadt. Die Erzählung stellt Vater und Sohn übrigens in denselben Satz: Beide haben [[Yisraʾel|Yisřāʾél]] vom Weg abgebracht (*1. Könige* 16:13).
+Vierundzwanzig Jahre vorher hatte sein Vater dasselbe getan. Er hatte seinen **mèlèkh** getötet, nach zwei Jahren Herrschaft, während einer Belagerung derselben Stadt. Die Erzählung stellt Vater und Sohn übrigens in denselben Satz: Beide haben [[Yisraʾel|YisřāʾÉl]] vom Weg abgebracht (*1. Könige* 16:13).
 
 ## Siehe auch
 
@@ -49,3 +49,5 @@ Vier weitere Personen tragen ihn.
 — · אֵלָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 425 gehört ihnen allen.
+
+Nature : personne

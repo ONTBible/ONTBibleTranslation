@@ -11,7 +11,7 @@
 
 Uno admite una cosa y, a pesar de ella, mantiene otra. De eso se encarga la palabrita (*homōs* / ὅμως): «aun así», «sin embargo». Viene de una palabra casi idéntica, que significaba «de igual manera».
 
-*Juan* acaba de citar a [[Yeshaʿyahu|Yəshaʿyāhū]] sobre los que no ven. Y añade: «homōs, *con todo, incluso entre los jefes, muchos confiaron en él*» (*Juan* 12:42).
+*Juan* acaba de citar a [[Yeshaʿyahu|YəshaʿYāhū]] sobre los que no ven. Y añade: «homōs, *con todo, incluso entre los jefes, muchos confiaron en él*» (*Juan* 12:42).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] la usa dos veces, al comienzo de una comparación, y la frase es más difícil. «Homōs, *las cosas sin vida que dan un sonido*»: si la flauta o la cítara no distinguen sus notas, ¿cómo reconocer la melodía? (*1 Corintios* 14:7). Y luego: «homōs, *una* **bəřīth** *de hombre, una vez ratificada, nadie la anula*» (*Gálatas* 3:15).
 

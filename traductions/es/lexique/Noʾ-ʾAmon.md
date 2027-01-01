@@ -22,7 +22,7 @@ Y sin embargo cayó. Hacia 663 antes de nuestra era, el ejército de [[ʾAssur|�
 
 [[Naḥum-le-naviʾ|Naḥūm]] le cuenta esto a [[Ninweh|Nīnəwéh]], la capital de [[ʾAssur|ʾAshshūř]]. Le pregunta: «*¿Vales tú más que Noʾ ʾĀmōn?*» (*Nahúm* 3:8). Lo que le hiciste a ella, te lo harán a ti.
 
-[[Yirmeyahu|Yiřməyāhū]] y [[Yeḥezqeʾl|Yəḥèzqéʾl]] anuncian todavía otros golpes contra ella. [[Yirmeyahu|Yiřməyāhū]] incluye a su dios: «*Voy a castigar a [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] de Noʾ*» (*Jeremías* 46:25).
+[[Yirmeyahu|YiřməYāhū]] y [[Yeḥezqeʾl|YəḥèzqÉʾl]] anuncian todavía otros golpes contra ella. [[Yirmeyahu|YiřməYāhū]] incluye a su dios: «*Voy a castigar a [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] de Noʾ*» (*Jeremías* 46:25).
 
 ## Ver también
 
@@ -38,3 +38,5 @@ El país: [[Mitsrayim|Mitsřayim]]. Sus aliados: [[Koush|Kūsh]] y [[Put|Pūt]].
 ## Source
 
 4996 · נֹא
+
+Nature : lieu

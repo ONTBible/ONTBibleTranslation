@@ -39,3 +39,5 @@ Une autre personne le porte.
 — · אִתַּי
 
 Plusieurs personnes portent ce nom ; le numéro 863 est le leur à toutes.
+
+Nature : personne

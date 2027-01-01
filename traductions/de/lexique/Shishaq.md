@@ -21,7 +21,7 @@ Vor ihm nennt die Bibel alle Könige von [[Mitsrayim|Mitsřayim]] „[[Parʿoh|P
 
 Fünf Jahre später steht Shīshaq selbst vor [[Yerushalayim|Yəřūshālayim]], wo [[Reḥavʿam|Řəḥavʿām]] herrscht (*1. Könige* 14:25). *2. Chronik* 12:3 zählt tausendzweihundert Wagen, sechzigtausend Reiter und eine unzählbare Menge. Die befestigten Städte fallen eine nach der anderen.
 
-Der **nāvīʾ** [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh]] bringt dem **mèlèkh** und den **sāřīm** das Wort von **YHWH**: „*Ihr habt mich verlassen; auch ich habe euch verlassen, in die Hand von Shīshaq*“ (*2. Chronik* 12:5). Sie beugen sich. Die Stadt wird also nicht zerstört werden, aber sie wird Shīshaq dienen.
+Der **nāvīʾ** [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh]] bringt dem **mèlèkh** und den **sāřīm** das Wort von **YHWH**: „*Ihr habt mich verlassen; auch ich habe euch verlassen, in die Hand von Shīshaq*“ (*2. Chronik* 12:5). Sie beugen sich. Die Stadt wird also nicht zerstört werden, aber sie wird Shīshaq dienen.
 
 Er leert die Schatzkammern des Hauses von **YHWH** und die des **mèlèkh**. „*Er nahm alles*“, sagt der Text, sogar die goldenen Schilde, die [[Shelomoh|Shəlomoh]] gemacht hatte (*2. Chronik* 12:9). Dann verschwindet er aus der Erzählung.
 
@@ -33,3 +33,5 @@ Er leert die Schatzkammern des Hauses von **YHWH** und die des **mèlèkh**. „
 ## Source
 
 7895 · שִׁישַׁק
+
+Nature : personne

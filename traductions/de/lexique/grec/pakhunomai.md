@@ -11,7 +11,7 @@
 
 Ein Körper setzt Fett an, ein Fruchtsaft wird dickflüssig, Öl wird zäh. Für all das hat das Griechische (*pakhunomai* / παχύνομαι), „dick werden“, von *pakhus*, „dick“. Es sagt das auch von einem Verstand, der schwerfällig wird, zum Beispiel weil man zu viel isst.
 
-Die beiden Stellen hier sind derselbe Satz, übernommen von [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Denn der* **lév** *dieses Volkes* epakhunthē, *und mit ihren Ohren haben sie schwer gehört*“ (*Matthäus* 13:15, *Apostelgeschichte* 28:27). Der **lév** ist der Ort, an dem man versteht und entscheidet. ==Dick geworden, versteht er nicht mehr.==
+Die beiden Stellen hier sind derselbe Satz, übernommen von [[Yeshaʿyahu|YəshaʿYāhū]]: „*Denn der* **lév** *dieses Volkes* epakhunthē, *und mit ihren Ohren haben sie schwer gehört*“ (*Matthäus* 13:15, *Apostelgeschichte* 28:27). Der **lév** ist der Ort, an dem man versteht und entscheidet. ==Dick geworden, versteht er nicht mehr.==
 
 Das Hebräische von *Jesaja* 6:10 ist schroffer. Dort ist es ein Befehl an den, der zum Reden geschickt wird: „*Mach den* **lév** *dieses Volkes fett*“. Die Septuaginta, die griechische Übersetzung, hatte daraus schon eine Feststellung gemacht, und ihr folgen die beiden Erzählungen: Das Hebräische befiehlt, das Griechische sagt, was geschehen ist.
 

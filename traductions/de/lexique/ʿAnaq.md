@@ -53,3 +53,5 @@ Womit die Ausgesandten ihn verbinden: die **nəfīlīm** und die **řəfāʾīm*
 6061 · עֲנָק
 
 Der Vorfahre trägt die Nummer 6061 und das Volk, die ʿĂnāqīm, die 6062. *Josua* 21:11 schreibt ihn einmal ʿAnoq (עֲנוֹק).
+
+Nature : personne

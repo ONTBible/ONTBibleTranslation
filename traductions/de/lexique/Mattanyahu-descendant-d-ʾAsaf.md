@@ -1,4 +1,4 @@
-# Mattanyāhū, Nachkomme von ʾĀsāf
+# MattanYāhū, Nachkomme von ʾĀsāf
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*Mattanyāhū* / מַתַּנְיָהוּ) bedeutet „Gabe von Yāhū“. Yāhū ist eine Kurzform von **YHWH**.
+(*MattanYāhū* / מַתַּנְיָהוּ) bedeutet „Gabe von Yāhū“. Yāhū ist eine Kurzform von **YHWH**.
 
 ## Ein Sänger beim Saubermachen
 
-Die Familie von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] singt seit der Zeit von [[Dawid|Dāwid]] im Tempel. Aber unter [[ʾAḥaz|ʾĀḥāz]] hat man die Türen geschlossen, und es gibt keinen Dienst mehr. Als [[Ḥizqiyyahu|Ḥizqiyyāhū]] das Haus wieder öffnet, kommen Mattanyāhū und [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū]] im Namen dieser Familie (*2. Chronik* 29:13). Zuerst muss man ausräumen und reinigen. Danach beginnt die Musik wieder, mit den Zimbeln, den Harfen und den Leiern (*2. Chronik* 29:25).
+Die Familie von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] singt seit der Zeit von [[Dawid|Dāwid]] im Tempel. Aber unter [[ʾAḥaz|ʾĀḥāz]] hat man die Türen geschlossen, und es gibt keinen Dienst mehr. Als [[Ḥizqiyyahu|ḤizqiYYāhū]] das Haus wieder öffnet, kommen MattanYāhū und [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū]] im Namen dieser Familie (*2. Chronik* 29:13). Zuerst muss man ausräumen und reinigen. Danach beginnt die Musik wieder, mit den Zimbeln, den Harfen und den Leiern (*2. Chronik* 29:25).
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Mattanyahu-fils-de-Heman|Mattanyāhū, Sohn von Hémān]]
+- [[Mattanyahu-fils-de-Heman|MattanYāhū, Sohn von Hémān]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · מַתַּנְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 4983 gehört ihnen allen.
+
+Nature : personne

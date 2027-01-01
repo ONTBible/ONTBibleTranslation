@@ -38,3 +38,5 @@ His son does not dare to strike. The prisoners then say to [[Gidʿon|Gidʿōn]]:
 ## Source
 
 6759 · צַלְמֻנָּע
+
+Nature : personne

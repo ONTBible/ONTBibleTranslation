@@ -23,7 +23,7 @@ También en otros pasajes la palabra pasa la página. «Kakeithen *salieron, y a
 
 ### Del lugar al tiempo
 
-Una vez no hay camino. [[Shaʾul-de-Tarsos|Shāʾūl]] resume la historia de [[Yisraʾel|Yisřāʾél]]: hubo jueces, hasta [[Shemuʾel|Shəmūʾél]]. «Kakeithen *pidieron un rey*» (*Hechos de los Apóstoles* 13:21). «De allí» quiere decir aquí «a partir de ese momento».
+Una vez no hay camino. [[Shaʾul-de-Tarsos|Shāʾūl]] resume la historia de [[Yisraʾel|YisřāʾÉl]]: hubo jueces, hasta [[Shemuʾel|ShəmūʾÉl]]. «Kakeithen *pidieron un rey*» (*Hechos de los Apóstoles* 13:21). «De allí» quiere decir aquí «a partir de ese momento».
 
 ## Cómo lo sabemos
 

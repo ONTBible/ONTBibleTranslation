@@ -9,7 +9,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Mīkhāh* / מִיכָה）（米¯桦¯°）。这是 Mīkhāyāh（米¯桦¯雅¯°）的简短形式，这个名字是一个问句：“谁像 Yāh？”*Yāh* 是 **YHWH** 的一个简短形式。
+（*Mīkhāh* / מִיכָה）（米¯桦¯°）。这是 MīkhāYāh（米¯桦¯雅¯°）的简短形式，这个名字是一个问句：“谁像 Yāh？”*Yāh* 是 **YHWH** 的一个简短形式。
 
 ## 在 Yařdén（雅尔代恩）的另一边
 
@@ -21,7 +21,7 @@ Mīkhāh（米¯桦¯°）属于 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）�
 
 家人：父亲 [[Shimʿi-fils-de-Gog|Shimʿī]]（席姆依¯）。
 
-儿子：[[Reʾayah-fils-de-Mikhah|Řəʾāyāh]]（叻阿¯雅¯°）。
+儿子：[[Reʾayah-fils-de-Mikhah|ŘəʾāYāh]]（叻阿¯雅¯°）。
 
 ## 同名的人
 
@@ -30,7 +30,7 @@ Mīkhāh（米¯桦¯°）属于 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）�
 - [[Mikhah|Mōřèshèth（摩¯咧榭思）的 Mīkhāh（米¯桦¯°）]]
 - [[Mikhah-de-la-montagne-d-ʾEfrayim|ʾÈfřayim（艾夫喇易姆）山地的 Mīkhāh（米¯桦¯°）]]
 - [[Mikhah-fils-de-Mefivoshet|Mīkhāh（米¯桦¯°），Məfīvoshèth（默菲¯沃榭思）的儿子]]
-- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh（米¯桦¯°），ʿUzzīʾél（伍兹济¯埃勒）的儿子]]
+- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh（米¯桦¯°），ʿUzzīʾÉl（伍兹济¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@ Mīkhāh（米¯桦¯°）属于 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）�
 — · מִיכָה
 
 叫这个名字的不止一个人；编号 4318 是他们共用的。
+
+Nature : personne

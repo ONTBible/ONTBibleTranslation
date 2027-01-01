@@ -14,7 +14,7 @@
 
 ## 外号变成了家族的名字
 
-这位祖先是瘸腿的吗？他的名字让人这样想，但没有一节讲过这件事。他把这个名字留给了一个圣殿仆役的家族。从 [[Bavel|Bāvèl]]（巴¯苇勒）归来时，这一家数在 [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]]（伍兹扎¯′）家后面（*以斯拉记* 2:49；*尼希米记* 7:51）。在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的时候，另一个 [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]]（帕¯塞娅合）的儿子修理了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的一座城门（*尼希米记* 3:6）。
+这位祖先是瘸腿的吗？他的名字让人这样想，但没有一节讲过这件事。他把这个名字留给了一个圣殿仆役的家族。从 [[Bavel|Bāvèl]]（巴¯苇勒）归来时，这一家数在 [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]]（伍兹扎¯′）家后面（*以斯拉记* 2:49；*尼希米记* 7:51）。在 [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）的时候，另一个 [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]]（帕¯塞娅合）的儿子修理了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的一座城门（*尼希米记* 3:6）。
 
 ## 同名的人
 
@@ -34,3 +34,5 @@
 — · פָּסֵחַ
 
 叫这个名字的不止一个人；编号 6454 是他们共用的。
+
+Nature : personne · peuple

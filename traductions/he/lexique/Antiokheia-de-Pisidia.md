@@ -34,3 +34,5 @@
 ## Source
 
 G490 · Ἀντιόχεια
+
+Nature : lieu

@@ -16,7 +16,7 @@ Una flecha cuya punta ya no se clava es (*kōfos* / κωφός), «roma». Tambi
 
 Aplicada a una persona, la palabra deja una pregunta. ¿Es el oído, o la boca? El español tiene que elegir; el griego no. Lo que sigue en la frase decide. Cuando el *daimonion* es expulsado, «*el* kōfos *habló*» (*Mateo* 9:33): era mudo. En la respuesta enviada a [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], «*los* kōfoi *oyen*» (*Lucas* 7:22): eran sordos.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sale del Templo sin poder hablar; hace señas, «*y seguía* kōfos» (*Lucas* 1:22). Más adelante, son los demás los que le hacen señas para preguntarle (*Lucas* 1:62). Uno puede preguntarse, pues, si oía.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sale del Templo sin poder hablar; hace señas, «*y seguía* kōfos» (*Lucas* 1:22). Más adelante, son los demás los que le hacen señas para preguntarle (*Lucas* 1:62). Uno puede preguntarse, pues, si oía.
 
 ### Del lado del hebreo
 

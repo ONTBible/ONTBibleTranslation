@@ -14,7 +14,7 @@
 
 ## 不要把两个家族弄混
 
-从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的圣殿仆役里，有一个 Nəqōdāʾ（讷廓¯达¯′）家族。它排在 [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]]（叻齐¯恩）家族后面（*以斯拉记* 2:48；*尼希米记* 7:50）。再过十二节，又出现另一个 [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]（讷廓¯达¯′）家族。那一家没能证明自己属于 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒；*以斯拉记* 2:59-60）。书里没有说这两家是不是亲属。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的圣殿仆役里，有一个 Nəqōdāʾ（讷廓¯达¯′）家族。它排在 [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]]（叻齐¯恩）家族后面（*以斯拉记* 2:48；*尼希米记* 7:50）。再过十二节，又出现另一个 [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]（讷廓¯达¯′）家族。那一家没能证明自己属于 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒；*以斯拉记* 2:59-60）。书里没有说这两家是不是亲属。
 
 ## 同名的人
 
@@ -34,3 +34,5 @@
 — · נְקוֹדָא
 
 叫这个名字的不止一个人；编号 5353 是他们共用的。
+
+Nature : personne

@@ -14,7 +14,7 @@ Someone was sitting, lying down or fallen, and now he is standing. That is (*ana
 
 The Septuagint, the Greek translation of the Hebrew Bible, hardly ever has it: only three uses could be compared. One of them stands for *qīmāh*, the act of standing up (*Lamentations* 3:63).
 
-[[Shimʿon-qui-attend-au-Temple|Shimʿōn]] keeps this simple meaning. He has taken the child [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in his arms, and he says: “*This one is here for the fall and the* anastasis *of many in* [[Yisraʾel|Yisřāʾél]]” (*Luke* 2:34). Do the same people fall before they get up again, or are there two groups? The sentence does not say.
+[[Shimʿon-qui-attend-au-Temple|Shimʿōn]] keeps this simple meaning. He has taken the child [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in his arms, and he says: “*This one is here for the fall and the* anastasis *of many in* [[Yisraʾel|YisřāʾÉl]]” (*Luke* 2:34). Do the same people fall before they get up again, or are there two groups? The sentence does not say.
 
 ### Standing up from among the dead
 

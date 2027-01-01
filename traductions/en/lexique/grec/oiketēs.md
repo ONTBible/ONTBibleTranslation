@@ -12,7 +12,7 @@ The (*oiketēs* / οἰκέτης) is the servant of the house, *oikos*. The wor
 
 [[Kornelios|Kornēlios]] calls two of his *oiketai* and a soldier, and sends them to fetch [[Kefaʾ|Kéfāʾ]] (*Acts of the Apostles* 10:7).
 
-In the Septuagint, the Greek translation of the Hebrew Bible, 28 of the 32 uses compared stand for (*ʿèvèd* / עֶבֶד | *oiketēs* / οἰκέτης), the servant or the slave. Hebrew has this word when it reminds [[Yisraʾel|Yisřāʾél]] what he was in [[Mitsrayim|Mitsřayim]] (*Deuteronomy* 5:15).
+In the Septuagint, the Greek translation of the Hebrew Bible, 28 of the 32 uses compared stand for (*ʿèvèd* / עֶבֶד | *oiketēs* / οἰκέτης), the servant or the slave. Hebrew has this word when it reminds [[Yisraʾel|YisřāʾÉl]] what he was in [[Mitsrayim|Mitsřayim]] (*Deuteronomy* 5:15).
 
 Where there is an *oiketēs*, there is a master to answer to: “*no* oiketēs *can serve two masters*” (*Luke* 16:13). [[Shaʾul-de-Tarsos|Shāʾūl]] uses it to stop those who judge someone else by what he eats: “*You, who are you to judge someone else's* oiketēn?” (*Romans* 14:4).
 

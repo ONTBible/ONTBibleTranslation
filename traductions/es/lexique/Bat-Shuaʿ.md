@@ -39,3 +39,5 @@ Sus hijos: [[ʿEr-fils-de-Yehudah|ʿÉř]], [[ʾOnan|ʾŌnān]] y [[Shelah|Shél
 — · בַּת־שׁוּעַ
 
 El número 1323 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

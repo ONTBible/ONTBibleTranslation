@@ -10,7 +10,7 @@
 
 Un pájaro deja caer las alas a lo largo del cuerpo, un hilo cuelga hasta el suelo. El verbo (*pariēmi* / παρίημι) dice ese gesto: ==dejar ir hacia un lado==. De ahí, dejar de lado, descuidar.
 
-La carta a los Hebreos habla de unas manos que se dejaron caer, ya sin fuerzas: «*enderecen las manos* pareimenas *y las rodillas deshechas*» (*Hebreos* 12:12). La imagen está ya en [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Fortalezcan las manos débiles*» (*Isaías* 35:3).
+La carta a los Hebreos habla de unas manos que se dejaron caer, ya sin fuerzas: «*enderecen las manos* pareimenas *y las rodillas deshechas*» (*Hebreos* 12:12). La imagen está ya en [[Yeshaʿyahu|YəshaʿYāhū]]: «*Fortalezcan las manos débiles*» (*Isaías* 35:3).
 
 El otro sentido se lee en *Lucas*. Había que hacer esto «*y no* pareinai *aquello*» (*Lucas* 11:42), no omitirlo. Esta forma se escribe como la del verbo *pareimi*, «estar ahí»; solo la frase las distingue.
 

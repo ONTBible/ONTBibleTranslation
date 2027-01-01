@@ -31,3 +31,5 @@
 ## Source
 
 300 · אֲחִישָׁחַר
+
+Nature : personne

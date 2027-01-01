@@ -23,7 +23,7 @@ Otras tres personas lo llevan.
 
 - [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh de la familia de Paḥath Mōʾāv]]
 - [[Menashsheh-fils-de-Yosef|Mənashshèh, hijo de Yōséf]]
-- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, hijo de Ḥizqiyyāhū]]
+- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, hijo de ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras tres personas lo llevan.
 — · מְנַשֶּׁה
 
 Varias personas llevan este nombre; el número 4519 es el de todas ellas.
+
+Nature : personne

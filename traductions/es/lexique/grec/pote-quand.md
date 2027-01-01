@@ -14,7 +14,7 @@ También los discípulos hacen la pregunta: «*Dinos* pote *sucederá esto*» (*
 
 ### Hasta cuándo
 
-Con *heōs*, «hasta», la pregunta se vuelve queja. En la Septuaginta, la traducción griega de la Biblia hebrea, *pote* tiene las más de las veces debajo (*mātay* / מָתַי | *pote* / πότε): 28 de los 39 usos comparados. El hebreo tiene el mismo giro: *ʿad mātay*, «hasta cuándo». [[ʾEliyyahu|ʾÉliyyāhū]] se lo lanza al pueblo que cojea entre dos partidos (*1 Reyes* 18:21).
+Con *heōs*, «hasta», la pregunta se vuelve queja. En la Septuaginta, la traducción griega de la Biblia hebrea, *pote* tiene las más de las veces debajo (*mātay* / מָתַי | *pote* / πότε): 28 de los 39 usos comparados. El hebreo tiene el mismo giro: *ʿad mātay*, «hasta cuándo». [[ʾEliyyahu|ʾÉliYYāhū]] se lo lanza al pueblo que cojea entre dos partidos (*1 Reyes* 18:21).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice a su vez: «*¡Oh generación sin confianza! ¿*Heōs pote *estaré con ustedes?*» (*Marcos* 9:19). Y los que fueron degollados gritan: «¿Heōs pote, *Amo* **qādōsh** *y verdadero, no juzgas* […]*?*» (*Apocalipsis* 6:10).
 

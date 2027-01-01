@@ -15,7 +15,7 @@
 
 [[ʾEtser|ʾÉtsèř]]（埃蔡尔）有三个儿子，名单由 Bilhān（比勒哈¯恩）开头（*创世记* 36:27）。他们一家属于 [[Ḥorim|Ḥořī]]（豁哩¯）族。*历代志上* 1:42 也把他排在第一。
 
-他的名字很像 [[Bilhah|Bilhāh]]（比勒哈¯°），就是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）家里 [[Raḥel|Řāḥél]]（喇¯黑勒）的那个女仆。后来在 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒），[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）的一个孙子也叫 [[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（比勒哈¯恩；*历代志上* 7:10）。这几个人之间，没有什么关联。
+他的名字很像 [[Bilhah|Bilhāh]]（比勒哈¯°），就是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）家里 [[Raḥel|Řāḥél]]（喇¯黑勒）的那个女仆。后来在 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒），[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）的一个孙子也叫 [[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（比勒哈¯恩；*历代志上* 7:10）。这几个人之间，没有什么关联。
 
 ## 另见
 
@@ -27,7 +27,7 @@
 
 另有一个人也叫这个名字。
 
-- [[Bilhan-fils-de-Yediʿaʾel|Bilhān（比勒哈¯恩），Yədīʿăʾél（耶迪¯亚˘埃勒）的儿子]]
+- [[Bilhan-fils-de-Yediʿaʾel|Bilhān（比勒哈¯恩），YədīʿăʾÉl（耶迪¯亚˘埃勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@
 — · בִּלְהָן
 
 叫这个名字的不止一个人；编号 1092 是他们共用的。
+
+Nature : personne

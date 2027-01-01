@@ -18,7 +18,7 @@ In jener Zeit konnte man das Wort wohl auch von **YHWH** sagen, dem Herrn. Spät
 
 ## Siehe auch
 
-Das Haus: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], die Mutter; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]], der Vater.
+Das Haus: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], die Mutter; [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]], der Vater.
 
 Die Brüder: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] und [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 
@@ -26,7 +26,7 @@ Die Brüder: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aî
 
 Eine weitere Person trägt ihn.
 
-- [[Baʿal-fils-de-Reʾayah|Baʿal, Sohn von Řəʾāyāh]]
+- [[Baʿal-fils-de-Reʾayah|Baʿal, Sohn von ŘəʾāYāh]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · בַּעַל
 
 Mehrere Personen tragen diesen Namen; die Nummer 1168 gehört ihnen allen.
+
+Nature : personne

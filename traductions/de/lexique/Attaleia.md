@@ -31,3 +31,5 @@ Die Stadt davor: [[Perge|Pergē]]. Das Land: [[Pamfulia]]. Die Stadt, in die das
 ## Source
 
 G825 · Ἀττάλεια
+
+Nature : lieu

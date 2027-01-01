@@ -1,4 +1,4 @@
-# Bilhān, hijo de Yədīʿăʾél
+# Bilhān, hijo de YədīʿăʾÉl
 
 ## Pronunciación
 
@@ -13,13 +13,13 @@
 
 ## Un único hijo, siete nietos
 
-Bilhān es el único hijo nombrado de [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]], en la tribu de [[Binyamin|Binyāmin]]. Él tiene siete (*1 Crónicas* 7:10). Por él pasa, pues, toda la familia: 17 200 hombres capaces de salir a la guerra (*1 Crónicas* 7:11).
+Bilhān es el único hijo nombrado de [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]], en la tribu de [[Binyamin|Binyāmin]]. Él tiene siete (*1 Crónicas* 7:10). Por él pasa, pues, toda la familia: 17 200 hombres capaces de salir a la guerra (*1 Crónicas* 7:11).
 
 Un [[Bilhan-fils-de-ʾEtser|segundo Bilhān]] es hijo de [[ʾEtser|ʾÉtsèř]], en las montañas de [[Seʿir|Séʿīř]] (*Génesis* 36:27).
 
 ## Ver también
 
-Su casa: [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]], su padre.
+Su casa: [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]], su padre.
 
 Sus hijos: [[Yeʿush-fils-de-Bilhan|Yəʿūsh]], [[Binyamin-fils-de-Bilhan|Binyāmin]], [[ʾEhud-fils-de-Bilhan|ʾÉhūd]], [[Kenaʿanah-fils-de-Bilhan|Kənaʿănāh]], [[Zetan|Zéthān]], [[Tarshish-fils-de-Bilhan|Tařshīsh]] y [[ʾAḥishaḥar|ʾĂḥīshāḥař]].
 
@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · בִּלְהָן
 
 Varias personas llevan este nombre; el número 1092 es el de todas ellas.
+
+Nature : personne

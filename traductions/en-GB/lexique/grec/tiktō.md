@@ -16,7 +16,7 @@ One verse sets two verbs side by side: “*The woman, when she* tiktē, *is in p
 
 In the Septuagint, the Greek translation of the Hebrew Bible, *tiktō* stands for (*yālad* / יָלַד | *tiktō* / τίκτω) in 127 of the 129 uses compared. Hebrew uses this one verb for the mother giving birth and for the father fathering a child.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*Be glad, barren woman, you who do not* tiktousa” (*Galatians* 4:27). The Hebrew does have *yālad* (*Isaiah* 54:1).
+[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*Be glad, barren woman, you who do not* tiktousa” (*Galatians* 4:27). The Hebrew does have *yālad* (*Isaiah* 54:1).
 
 ### The ʾèřèts and desire
 

@@ -32,3 +32,5 @@
 ## Source
 
 4824 · מֵרֹנֹתִי
+
+Nature : lieu

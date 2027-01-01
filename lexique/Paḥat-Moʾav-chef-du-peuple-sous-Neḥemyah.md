@@ -1,4 +1,4 @@
-# Paḥath Mōʾāv, chef du peuple sous Nəḥèmyāh
+# Paḥath Mōʾāv, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -38,3 +38,5 @@ Deux autres personnes le portent.
 — · פַּחַת מוֹאָב
 
 Plusieurs personnes portent ce nom ; le numéro 6355 est le leur à toutes.
+
+Nature : personne · peuple

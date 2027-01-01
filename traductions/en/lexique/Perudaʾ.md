@@ -26,3 +26,5 @@ After the temple servants, the list of the return counts “*the sons of the ser
 ## Source
 
 6514 · פְּרוּדָא
+
+Nature : personne

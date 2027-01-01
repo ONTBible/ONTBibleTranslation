@@ -67,7 +67,7 @@
 
 ## Formes
 
-gəvūřāh · gəvūřōth
+gəvūřāh
 
 ## Source
 

@@ -31,3 +31,5 @@
 ## Source
 
 3521 · כָּבוּל
+
+Nature : lieu

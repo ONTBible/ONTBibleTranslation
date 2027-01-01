@@ -36,3 +36,5 @@
 ## Source
 
 5682 · עֲבָרִים
+
+Nature : lieu

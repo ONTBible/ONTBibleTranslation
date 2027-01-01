@@ -17,7 +17,7 @@
 
 ## Le bout du désert
 
-[[Yisraʾel|Yisřāʾél]] approche enfin des terres habitées. Il quitte [[ʾOvot|ʾOvoth]] et campe à ʿIyyé hā-ʿĂvāřīm, « *dans le désert qui est en face de* [[Moʾav|Mōʾāv]], *du côté du soleil levant* » (*Nombres* 21:11). La liste des étapes dit : « *à la frontière de* [[Moʾav|Mōʾāv]] » (*Nombres* 33:44).
+[[Yisraʾel|YisřāʾÉl]] approche enfin des terres habitées. Il quitte [[ʾOvot|ʾOvoth]] et campe à ʿIyyé hā-ʿĂvāřīm, « *dans le désert qui est en face de* [[Moʾav|Mōʾāv]], *du côté du soleil levant* » (*Nombres* 21:11). La liste des étapes dit : « *à la frontière de* [[Moʾav|Mōʾāv]] » (*Nombres* 33:44).
 
 ==Au bord d'un pays habité, le camp porte le nom d'un tas de ruines.== Le texte ne dit pas quelle ville était tombée là.
 
@@ -38,3 +38,5 @@ L'étape d'avant : [[ʾOvot|ʾOvoth]]. Les montagnes : [[ʿAvarim|ʿĂvāřīm]]
 ## Source
 
 5863 · עִיֵּי הָעֲבָרִים
+
+Nature : lieu

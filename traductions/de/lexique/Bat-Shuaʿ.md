@@ -39,3 +39,5 @@ Die Kinder: [[ʿEr-fils-de-Yehudah|ʿÉř]], [[ʾOnan|ʾŌnān]] und [[Shelah|Sh
 — · בַּת־שׁוּעַ
 
 Die Nummer 1323 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

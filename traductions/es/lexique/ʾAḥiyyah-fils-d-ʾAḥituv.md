@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, hijo de ʾĂḥitūv
+# ʾĂḥiYYāh, hijo de ʾĂḥitūv
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה). El nombre significa «Yāh es mi hermano». Yāh es una forma corta de **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה). El nombre significa «Yāh es mi hermano». Yāh es una forma corta de **YHWH**.
 
 ## El kohén en el campamento
 
-La guerra está ahí, y [[Shaʾul-fils-de-Qish|Shāʾūl]] espera bajo un árbol con seiscientos hombres. ʾĂḥiyyāh está cerca de él. Lleva el *ʾéfōd*, la prenda con la que se consulta a **YHWH** (*1 Samuel* 14:3).
+La guerra está ahí, y [[Shaʾul-fils-de-Qish|Shāʾūl]] espera bajo un árbol con seiscientos hombres. ʾĂḥiYYāh está cerca de él. Lleva el *ʾéfōd*, la prenda con la que se consulta a **YHWH** (*1 Samuel* 14:3).
 
 Viene de una familia herida. Su bisabuelo es [[ʿEli-kohen-à-Shiloh|ʿÉlī]], el viejo **kohén** de [[Shiloh]]. Su abuelo [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] murió el día en que se perdió el arca de **YHWH**.
 
@@ -35,14 +35,14 @@ Su casa: [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]], su padre.
 
 Otras ocho personas lo llevan.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh de Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, hijo de ʾÉhūd]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, hijo de Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, guardián de los tesoros]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, el Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, padre de Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, escriba de Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh de Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, jefe del pueblo bajo NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, hijo de ʾÉhūd]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, hijo de YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, guardián de los tesoros]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, el Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, padre de Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, escriba de Shəlomoh]]
 
 ## Cómo lo sabemos
 
@@ -55,3 +55,5 @@ Otras ocho personas lo llevan.
 — · אֲחִיָּה
 
 Varias personas llevan este nombre; el número 281 es el de todas ellas.
+
+Nature : personne

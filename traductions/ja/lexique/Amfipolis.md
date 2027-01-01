@@ -35,3 +35,5 @@ Amfipolisは丘の上にあり、海から数キロメートルのところで�
 ## Source
 
 G295 · Ἀμφίπολις
+
+Nature : lieu

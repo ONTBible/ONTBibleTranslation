@@ -1,4 +1,4 @@
-# ʾÉliyyāhū
+# ʾÉliYYāhū
 
 ## Pronunciation
 
@@ -11,7 +11,7 @@
 
 ## A name that is a sentence
 
-(*ʾÉliyyāhū* / אֵלִיָּהוּ) — **ʾÉl**, then *ī*, “my”, then *Yāhū*, the short form of **YHWH**. ==My **ʾÉl** is **YHWH**.==
+(*ʾÉliYYāhū* / אֵלִיָּהוּ) — **ʾÉl**, then *ī*, “my”, then *Yāhū*, the short form of **YHWH**. ==My **ʾÉl** is **YHWH**.==
 
 He lives in a kingdom where the king serves the [[Baʿal]]. ==He only has to say his name to say which side he is on.==
 
@@ -29,7 +29,7 @@ Then the queen swears to kill him. He flees into the desert, he sits down under 
 
 He walks as far as the mountain of [[Ḥorev|Ḥořév]]. A great wind tears the rocks: **YHWH** is not in the wind. The earth shakes, and he is not in the shaking. A fire passes, and he is not in the fire.
 
-After the fire, there is *qōl dəmāmāh daqqāh*, ==“a voice of silence, thin”== (19:12). ʾÉliyyāhū covers his face with his cloak.
+After the fire, there is *qōl dəmāmāh daqqāh*, ==“a voice of silence, thin”== (19:12). ʾÉliYYāhū covers his face with his cloak.
 
 ## His řūaḥ passes to another
 
@@ -37,7 +37,7 @@ On the day he is to be taken away, he crosses the [[Yařdén]] with [[ʾElishaʿ
 
 The double share is what the law gives to the ==eldest son== (*Deuteronomy* 21:17). [[ʾElishaʿ|ʾĔlīshāʿ]] is asking to be the heir.
 
-A chariot of fire and horses of fire separate them, and ʾÉliyyāhū goes up in the storm. The cloak is left on the ground. When [[ʾElishaʿ|ʾĔlīshāʿ]] comes back, the others say on seeing him: “*the **řūaḥ** of ʾÉliyyāhū has settled on [[ʾElishaʿ|ʾĔlīshāʿ]]*” (2:15).
+A chariot of fire and horses of fire separate them, and ʾÉliYYāhū goes up in the storm. The cloak is left on the ground. When [[ʾElishaʿ|ʾĔlīshāʿ]] comes back, the others say on seeing him: “*the **řūaḥ** of ʾÉliYYāhū has settled on [[ʾElishaʿ|ʾĔlīshāʿ]]*” (2:15).
 
 Here we learn something about the **řūaḥ**. ==It is someone's, it comes from him, and yet it can settle on another.==
 
@@ -67,3 +67,5 @@ The Hebrew ended with the short form of **YHWH**. In Greek, you no longer hear i
 
 452 · אֵלִיָּהוּ
 G2243 · Ἠλίας
+
+Nature : personne

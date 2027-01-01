@@ -21,7 +21,7 @@
 
 ## あわせて読む
 
-子ども：[[Shamsheray|Shamshəřay]]（シャㇺシェ˘ラィ）、[[Sheḥaryah|Shəḥařyāh]]（シェ˘ʿハㇽヤー）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]（ʿア˘サ゚ㇽ゚ヤー）、[[Yaʿareshyah|Yaʿăřèshyāh]]（ヤʿア˘レㇱヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（エーリ゚ッヤー）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）。
+子ども：[[Shamsheray|Shamshəřay]]（シャㇺシェ˘ラィ）、[[Sheḥaryah|ShəḥařYāh]]（シェ˘ʿハㇽヤー）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]]（ʿア˘サ゚ㇽ゚ヤー）、[[Yaʿareshyah|YaʿăřèshYāh]]（ヤʿア˘レㇱヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]]（エーリ゚ッヤー）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）。
 
 ## 同じ名の人
 
@@ -30,9 +30,9 @@
 - [[Yeroḥam-de-Gedor|Gədōř（ゲ˘ドーㇽ）のYəřoḥām（イェ˘ロʿハーㇺ）]]
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām（イェ˘ロʿハーㇺ）、Dān（ダーン）の部族の人]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām（イェ˘ロʿハーㇺ）、ʾĔlīhūʾ（エ˘リ゚ーフーʾ）の息子]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（イェ˘ロʿハーㇺ）、Pəlalyāh（ペ˘ラ゚ㇽ゚ヤー）の息子]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（イェ˘ロʿハーㇺ）、Yivnəyāh（イィヴネ˘ヤー）の父]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（イェ˘ロʿハーㇺ）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の父]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（イェ˘ロʿハーㇺ）、PəlalYāh（ペ˘ラ゚ㇽ゚ヤー）の息子]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（イェ˘ロʿハーㇺ）、YivnəYāh（イィヴネ˘ヤー）の父]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（イェ˘ロʿハーㇺ）、ʿĂzařYāhū（ʿア˘ザㇽヤーフー）の父]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@
 — · יְרֹחָם
 
 この名を持つ人は何人もいます。3395番は、その全員に共通の番号です。
+
+Nature : personne

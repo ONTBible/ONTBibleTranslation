@@ -14,9 +14,9 @@
 
 ## After the serpents
 
-[[Yisraʾel|Yisřāʾél]] goes around [[ʾEdom|ʾĔdōm]] through the desert. The people are worn out. Serpents bite them, many die, and [[Mosheh|Moshèh]] sets up a serpent of copper on a pole: whoever looks at it lives (*Numbers* 21:6-9).
+[[Yisraʾel|YisřāʾÉl]] goes around [[ʾEdom|ʾĔdōm]] through the desert. The people are worn out. Serpents bite them, many die, and [[Mosheh|Moshèh]] sets up a serpent of copper on a pole: whoever looks at it lives (*Numbers* 21:6-9).
 
-The next sentence is very simple: “*The sons of [[Yisraʾel|Yisřāʾél]] set out, and they camped at ʾOvoth*” (*Numbers* 21:10). ==The march begins again.== The next stop is [[ʿIyye-ha-ʿAvarim|ʿIyyé hā-ʿĂvāřīm]], in the desert, facing [[Moʾav|Mōʾāv]], “*on the side of the rising sun*” (*Numbers* 21:11).
+The next sentence is very simple: “*The sons of [[Yisraʾel|YisřāʾÉl]] set out, and they camped at ʾOvoth*” (*Numbers* 21:10). ==The march begins again.== The next stop is [[ʿIyye-ha-ʿAvarim|ʿIyyé hā-ʿĂvāřīm]], in the desert, facing [[Moʾav|Mōʾāv]], “*on the side of the rising sun*” (*Numbers* 21:11).
 
 The great list of stages puts ʾOvoth at the same point on the route, just after [[Punon|Pūnon]] (*Numbers* 33:43-44).
 
@@ -37,3 +37,5 @@ The stage before: [[Punon|Pūnon]]. The land they go around: [[ʾEdom|ʾĔdōm]]
 ## Source
 
 88 · אֹבֹת
+
+Nature : lieu

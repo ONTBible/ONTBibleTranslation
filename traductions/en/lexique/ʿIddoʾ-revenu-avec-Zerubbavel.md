@@ -12,18 +12,18 @@
 
 (*ʿIddōʾ* / עִדּוֹא). We do not know what this name means.
 
-## A family where a Zəkhařyāh is born
+## A family where a ZəkhařYāh is born
 
-ʿIddōʾ is one of the leaders of the **kohănīm** who came home from [[Bavel|Bāvèl]] with the first exiles (*Nehemiah* 12:4). They are the men who serve in the sanctuary. A generation later, his family is led by a certain [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh]] (*Nehemiah* 12:16).
+ʿIddōʾ is one of the leaders of the **kohănīm** who came home from [[Bavel|Bāvèl]] with the first exiles (*Nehemiah* 12:4). They are the men who serve in the sanctuary. A generation later, his family is led by a certain [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh]] (*Nehemiah* 12:16).
 
-Now the **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]], who carries the word of **YHWH** at that time, is also from the family of an [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] (*Zechariah* 1:1). It may be the same family, and the same man. The text does not write it.
+Now the **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]], who carries the word of **YHWH** at that time, is also from the family of an [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] (*Zechariah* 1:1). It may be the same family, and the same man. The text does not write it.
 
 ## The same name
 
 Two other people bear it.
 
 - [[ʿIddoʾ-pere-d-ʾAḥinadav|ʿIddoʾ, father of ʾĂḥīnādāv]]
-- [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ, grandfather of the nāvīʾ Zəkhařyāh]]
+- [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ, grandfather of the nāvīʾ ZəkhařYāh]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Two other people bear it.
 — · עִדּוֹא
 
 Several people bear this name; the number 5714 belongs to all of them.
+
+Nature : personne

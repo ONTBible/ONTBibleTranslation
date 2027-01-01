@@ -45,3 +45,5 @@ G5347 · Φῆστος
 G4201 · Πόρκιος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Φῆστος.
+
+Nature : personne

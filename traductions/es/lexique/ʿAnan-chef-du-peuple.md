@@ -26,3 +26,5 @@ Solo quedan tres nombres después del suyo. Luego el documento pasa a los que no
 ## Source
 
 6052 · עָנָן
+
+Nature : personne

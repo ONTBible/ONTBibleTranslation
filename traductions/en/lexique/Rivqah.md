@@ -59,3 +59,5 @@ Her house: [[Yitsḥāq]] her **ʾīsh**, [[ʿÉsāw]] and [[Yaʿaqov-fils-de-Yi
 
 7259 · רִבְקָה
 G4479 · Ῥεβέκκα
+
+Nature : personne

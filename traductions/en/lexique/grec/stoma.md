@@ -12,7 +12,7 @@
 
 A man's mouth, a lion's jaws, a horse's mouth where the bit goes: Greek has only one word, (*stoma* / στόμα). It also uses it for things that open, the mouth of a river or the entrance to an alley.
 
-The mouth is also what speaks. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], who has been left mute, writes his son's **shém** on a tablet. At once “*his mouth was opened, and his tongue, and he was speaking, blessing* **ʾĔlohīm**” (*Luke* 1:64).
+The mouth is also what speaks. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], who has been left mute, writes his son's **shém** on a tablet. At once “*his mouth was opened, and his tongue, and he was speaking, blessing* **ʾĔlohīm**” (*Luke* 1:64).
 
 ### The Hebrew word underneath
 

@@ -32,3 +32,5 @@
 ## Source
 
 456 · אֱלִיחֹרֶף
+
+Nature : personne

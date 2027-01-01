@@ -31,3 +31,5 @@ Sus hermanos: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéf
 ## Source
 
 6889 · צֶרֶת
+
+Nature : personne

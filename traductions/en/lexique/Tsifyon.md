@@ -31,3 +31,5 @@ Brothers: [[Ḥaggi|Ḥaggī]], [[Shuni|Shūnī]], [[ʾEtsbon-fils-de-Gad|ʾÈts
 ## Source
 
 6837 · צִפְיוֹן
+
+Nature : personne

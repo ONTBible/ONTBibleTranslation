@@ -40,8 +40,8 @@ Das Haus: [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]], der Vater.
 - [[Shimʿi-fils-de-Gog|Shimʿī, Sohn von Gōg]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, Sohn von Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, Sohn von Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, Sohn von Pədāyāh]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, Bruder von Kōnanyāhū]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, Sohn von PədāYāh]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, Bruder von KōnanYāhū]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, Hüter der Weinberge von Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, Großvater von Mořdŏkhay]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī, Vater von Yāqīm]]
@@ -58,3 +58,5 @@ Das Haus: [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]], der Vater.
 — · שִׁמְעִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 8096 gehört ihnen allen.
+
+Nature : personne

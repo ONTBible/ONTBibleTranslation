@@ -27,13 +27,13 @@ Los [[Pelishtim|Pəlishtīm]] tomaron el arca de **YHWH** en la guerra. Les trae
 
 Los hombres de Qiřyath Yəʿāřīm vienen a buscarla. La dejan en casa de [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], en la altura, y a su hijo [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]] lo ponen aparte para cuidar de ella (*1 Samuel* 7:1). «*Y los días se multiplicaron, y fueron veinte años*» (7:2).
 
-Luego [[Dawid|Dāwid]] sube con todo [[Yisraʾel|Yisřāʾél]] para llevarla a [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 13:6).
+Luego [[Dawid|Dāwid]] sube con todo [[Yisraʾel|YisřāʾÉl]] para llevarla a [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 13:6).
 
 ## Su gente
 
 [[Shoval-fils-de-Ḥur|Shōvāl]] es el padre de la ciudad (*1 Crónicas* 2:50). Sus familias, entre ellas los Yithřī, se nombran justo después.
 
-El **nāvīʾ** [[ʾUriyyahu|ʾŪřiyyāhū]] también viene de allí. Habla contra [[Yerushalayim|Yəřūshālayim]] y contra el país, como [[Yirmeyahu|Yiřməyāhū]]. El rey [[Yehoyaqim|Yəhōyāqīm]] manda traerlo de vuelta de [[Mitsrayim|Mitsřayim]] y matarlo a espada (*Jeremías* 26:20-23).
+El **nāvīʾ** [[ʾUriyyahu|ʾŪřiYYāhū]] también viene de allí. Habla contra [[Yerushalayim|Yəřūshālayim]] y contra el país, como [[Yirmeyahu|YiřməYāhū]]. El rey [[Yehoyaqim|Yəhōyāqīm]] manda traerlo de vuelta de [[Mitsrayim|Mitsřayim]] y matarlo a espada (*Jeremías* 26:20-23).
 
 Después del exilio, se cuenta junta a la gente de tres ciudades vecinas que vuelve, Qiřyath Yəʿāřīm, [[Kefirah|Kəfīřāh]] y [[Beʾerot|Bəʾéřōth]]: 743 hombres (*Nehemías* 7:29).
 
@@ -43,7 +43,7 @@ Se la busca sobre todo en Deir el-Azar, una altura cerca de Abu Ghosh, a unos di
 
 ## Ver también
 
-Los que guardan el arca: [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]]. El que viene a llevársela: [[Dawid|Dāwid]]. El **nāvīʾ** al que matan: [[ʾUriyyahu|ʾŪřiyyāhū]].
+Los que guardan el arca: [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]]. El que viene a llevársela: [[Dawid|Dāwid]]. El **nāvīʾ** al que matan: [[ʾUriyyahu|ʾŪřiYYāhū]].
 
 ## Cómo lo sabemos
 
@@ -54,3 +54,5 @@ Los que guardan el arca: [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], [[ʾE
 ## Source
 
 7157 · קִרְיַת יְעָרִים
+
+Nature : lieu

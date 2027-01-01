@@ -13,13 +13,13 @@
 
 ## The second son
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] is the eldest son of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. In his house, Būnāh comes right after [[Ram-fils-de-Yeraḥmeʾel|Řām]], the firstborn (*1 Chronicles* 2:25). The children of [[Ram-fils-de-Yeraḥmeʾel|Řām]] are named two verses later. For Būnāh, the list stops with him, without saying whether he had sons. His name is read only in this place in the Bible.
+[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] is the eldest son of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. In his house, Būnāh comes right after [[Ram-fils-de-Yeraḥmeʾel|Řām]], the firstborn (*1 Chronicles* 2:25). The children of [[Ram-fils-de-Yeraḥmeʾel|Řām]] are named two verses later. For Būnāh, the list stops with him, without saying whether he had sons. His name is read only in this place in the Bible.
 
 ## See also
 
-House: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], the father.
+House: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], the father.
 
-Brothers: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]] and [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
+Brothers: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]] and [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
 ## How we know this
 
@@ -29,3 +29,5 @@ Brothers: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fi
 ## Source
 
 946 · בּוּנָה
+
+Nature : personne

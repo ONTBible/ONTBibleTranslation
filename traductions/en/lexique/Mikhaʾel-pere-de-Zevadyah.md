@@ -1,4 +1,4 @@
-# Mīkhāʾél, father of Zəvadyāh
+# MīkhāʾÉl, father of ZəvadYāh
 
 ## Pronunciation
 
@@ -9,32 +9,32 @@
 
 ## The **Shém**
 
-(*Mīkhāʾél* / מִיכָאֵל). The name is a question: “Who is like **ʾÉl**?” **ʾÉl** is a name of God.
+(*MīkhāʾÉl* / מִיכָאֵל). The name is a question: “Who is like **ʾÉl**?” **ʾÉl** is a name of God.
 
 ## A name borne by many others
 
-About ten men in the Bible are called Mīkhāʾél. It is also the name of [[Mikhaʾel|the heavenly being]] who defends the people of [[Yisraʾel|Yisřāʾél]] in the book of *Daniel*.
+About ten men in the Bible are called MīkhāʾÉl. It is also the name of [[Mikhaʾel|the heavenly being]] who defends the people of [[Yisraʾel|YisřāʾÉl]] in the book of *Daniel*.
 
-This one is from the family of [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]]. He is named only once, as the father of [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]], a chief who comes back from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:8).
+This one is from the family of [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh]]. He is named only once, as the father of [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh]], a chief who comes back from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:8).
 
 ## See also
 
-Son: [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]].
+Son: [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh]].
 
 ## The same name
 
 Ten other people bear it.
 
-- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, leader of a thousand from Mənashshèh]]
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, son of ʾĂvīḥayil]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, son of Baʿăséyāh]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, son of Bəřiʿāh]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, son of Yizřaḥyāh]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, son of Yəhōshāfāt]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, son of Yəshīshay]]
-- [[Mikhaʾel|Mīkhāʾél, the malʾākh]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, father of Səthūř]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, father of ʿOmřī]]
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl, leader of a thousand from Mənashshèh]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl, son of ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl, son of BaʿăséYāh]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl, son of Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl, son of YizřaḥYāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl, son of Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl, son of Yəshīshay]]
+- [[Mikhaʾel|MīkhāʾÉl, the malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl, father of Səthūř]]
+- [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl, father of ʿOmřī]]
 
 ## How we know this
 
@@ -47,3 +47,5 @@ Ten other people bear it.
 — · מִיכָאֵל
 
 Several people bear this name; the number 4317 belongs to all of them.
+
+Nature : personne

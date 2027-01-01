@@ -35,3 +35,5 @@ Hăthākh（哈˘撒¯赫）是王宫里的一个仆人，王派他在 [[ʾEster
 ## Source
 
 2047 · הֲתָךְ
+
+Nature : personne

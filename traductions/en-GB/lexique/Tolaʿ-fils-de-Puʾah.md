@@ -12,9 +12,9 @@
 
 ## Twenty-three years in two verses
 
-After the bloody reign of [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], Tōlāʿ “*rose up to save [[Yisraʾel|Yisřāʾél]]*” (*Judges* 10:1). The text does not say from which enemy. He is from the tribe of [[Yissakhar|Yissākhāř]], but he lives in [[Shamir-ville-d-ʾEfrayim|Shāmīř]], in the hill country of [[ʾEfrayim|ʾÈfřayim]].
+After the bloody reign of [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], Tōlāʿ “*rose up to save [[Yisraʾel|YisřāʾÉl]]*” (*Judges* 10:1). The text does not say from which enemy. He is from the tribe of [[Yissakhar|Yissākhāř]], but he lives in [[Shamir-ville-d-ʾEfrayim|Shāmīř]], in the hill country of [[ʾEfrayim|ʾÈfřayim]].
 
-==He judges [[Yisraʾel|Yisřāʾél]] for twenty-three years==: he settles disputes and leads the people. He dies and is buried at [[Shamir-ville-d-ʾEfrayim|Shāmīř]] (*Judges* 10:2). No battle and no words of his are told.
+==He judges [[Yisraʾel|YisřāʾÉl]] for twenty-three years==: he settles disputes and leads the people. He dies and is buried at [[Shamir-ville-d-ʾEfrayim|Shāmīř]] (*Judges* 10:2). No battle and no words of his are told.
 
 ## See also
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · תּוֹלָע
 
 Several people bear this name; the number 8439 belongs to all of them.
+
+Nature : personne

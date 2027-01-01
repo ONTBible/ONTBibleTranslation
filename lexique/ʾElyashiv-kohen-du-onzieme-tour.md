@@ -14,7 +14,7 @@
 
 ## Le onzième tour
 
-Un **kohén** sert à l'autel. Mais ils sont trop nombreux pour y être tous à la fois. Le sort fixe donc l'ordre de vingt-quatre groupes, et celui d'ʾÈlyāshīv est le onzième (*1 Chroniques* 24:12). Un autre [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] est bien plus connu. Il est grand **kohén** au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], et il rebâtit avec ses frères la porte des Brebis, à [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 3:1). Des siècles les séparent, et rien ne dit qu'ils soient parents.
+Un **kohén** sert à l'autel. Mais ils sont trop nombreux pour y être tous à la fois. Le sort fixe donc l'ordre de vingt-quatre groupes, et celui d'ʾÈlyāshīv est le onzième (*1 Chroniques* 24:12). Un autre [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] est bien plus connu. Il est grand **kohén** au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], et il rebâtit avec ses frères la porte des Brebis, à [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 3:1). Des siècles les séparent, et rien ne dit qu'ils soient parents.
 
 ## Le même nom
 
@@ -24,7 +24,7 @@ Huit autres personnes le portent.
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv de la seconde famille de Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, chanteur marié à une étrangère]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, fils de Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, fils de ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, fils de ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén chargé des réserves]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, père de Yəhōḥānān]]
 - [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv, qui bâtit la porte des Brebis]]
@@ -40,3 +40,5 @@ Huit autres personnes le portent.
 — · אֶלְיָשִׁיב
 
 Plusieurs personnes portent ce nom ; le numéro 475 est le leur à toutes.
+
+Nature : personne

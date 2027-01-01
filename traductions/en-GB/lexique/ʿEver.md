@@ -70,3 +70,5 @@ Four other people bear it.
 G1443 · Ἔβερ
 
 Several people bear this name; the number 5677 belongs to all of them.
+
+Nature : personne

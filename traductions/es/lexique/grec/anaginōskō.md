@@ -15,7 +15,7 @@ Un hombre ve unos signos en un rollo. Los reconoce, y las palabras vuelven. El g
 
 ### En voz alta
 
-«Leer» hace pensar en unos ojos silenciosos. Aquí, la lectura se oye. [[Filippos-un-des-Sept|Filippos]] corre junto a un carro, oye al hombre leer a [[Yeshaʿyahu|Yəshaʿyāhū]], y juega con los dos verbos: «*¿Acaso* ginōskeis *lo que* anaginōskeis?» (*Hechos de los Apóstoles* 8:30), ¿entiendes lo que lees?
+«Leer» hace pensar en unos ojos silenciosos. Aquí, la lectura se oye. [[Filippos-un-des-Sept|Filippos]] corre junto a un carro, oye al hombre leer a [[Yeshaʿyahu|YəshaʿYāhū]], y juega con los dos verbos: «*¿Acaso* ginōskeis *lo que* anaginōskeis?» (*Hechos de los Apóstoles* 8:30), ¿entiendes lo que lees?
 
 En [[Natsrat|Nātsəřath]], un día de *shabbāth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entra en la sinagoga «*y se levantó a leer*» (*Lucas* 4:16). Las cartas de [[Shaʾul-de-Tarsos|Shāʾūl]] también están hechas para eso. La carta a los Colosenses, una vez leída entre ellos, debe leerse también entre sus vecinos (*Colosenses* 4:16).
 

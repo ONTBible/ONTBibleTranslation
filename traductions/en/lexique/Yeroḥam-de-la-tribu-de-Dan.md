@@ -15,11 +15,11 @@
 
 ## Father of the leader of Dān
 
-Yəřoḥām's son, [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]], leads the tribe of [[Dan|Dān]] in the time of [[Dawid|Dāwid]] (*1 Chronicles* 27:22). Seven men in the Bible are called Yəřoḥām. The best known is [[Yeroḥam-fils-d-ʾElihuʾ|the grandfather]] of [[Shemuʾel|Shəmūʾél]], the one who poured the oil on [[Dawid|Dāwid]]'s head (*1 Samuel* 1:1). This one lives one or two generations later, in another tribe.
+Yəřoḥām's son, [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾÉl]], leads the tribe of [[Dan|Dān]] in the time of [[Dawid|Dāwid]] (*1 Chronicles* 27:22). Seven men in the Bible are called Yəřoḥām. The best known is [[Yeroḥam-fils-d-ʾElihuʾ|the grandfather]] of [[Shemuʾel|ShəmūʾÉl]], the one who poured the oil on [[Dawid|Dāwid]]'s head (*1 Samuel* 1:1). This one lives one or two generations later, in another tribe.
 
 ## See also
 
-Son: [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]].
+Son: [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾÉl]].
 
 ## The same name
 
@@ -27,10 +27,10 @@ Six other people bear it.
 
 - [[Yeroḥam-de-Gedor|Yəřoḥām of Gədōř]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, son of ʾĔlīhūʾ]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, son of Pəlalyāh]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, son of PəlalYāh]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, father of Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, father of Yivnəyāh]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, father of ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, father of YivnəYāh]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Six other people bear it.
 — · יְרֹחָם
 
 Several people bear this name; the number 3395 belongs to all of them.
+
+Nature : personne

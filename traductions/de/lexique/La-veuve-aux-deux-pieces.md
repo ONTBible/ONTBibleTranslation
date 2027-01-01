@@ -25,3 +25,5 @@ Kurz davor hatte er vor Schreibern gewarnt, gebildeten und geachteten Männern, 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

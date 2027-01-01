@@ -8,7 +8,7 @@
 
 ### Bitten, um zu bekommen
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] kann nicht mehr sprechen. Er bittet um eine Schreibtafel und schreibt (*Lukas* 1:63). Ein Mann, der noch nie gegangen ist, wird jeden Tag an das Tor des Tempels gesetzt, „*um Almosen zu* erbitten“ (*Apostelgeschichte* 3:2). Ein Sohn bittet seinen Vater um Brot (*Matthäus* 7:9).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] kann nicht mehr sprechen. Er bittet um eine Schreibtafel und schreibt (*Lukas* 1:63). Ein Mann, der noch nie gegangen ist, wird jeden Tag an das Tor des Tempels gesetzt, „*um Almosen zu* erbitten“ (*Apostelgeschichte* 3:2). Ein Sohn bittet seinen Vater um Brot (*Matthäus* 7:9).
 
 Das ist (*aiteō* / αἰτέω). Man hat die Sache nicht, ein anderer hat sie, und man streckt die Hand aus. Es geht darum, ==etwas zu bekommen==, nicht darum, etwas zu erfahren. Für das Fragen hat das Griechische ein anderes Verb, *erōtaō*. Aber in dieser Zeit rücken die beiden zusammen, und manchmal steht das eine für das andere.
 

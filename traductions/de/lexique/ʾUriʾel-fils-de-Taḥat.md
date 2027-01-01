@@ -1,4 +1,4 @@
-# ʾŪřīʾél, Sohn von Taḥath
+# ʾŪřīʾÉl, Sohn von Taḥath
 
 ## Aussprache
 
@@ -10,26 +10,26 @@
 
 ## Der **Shém**
 
-(*ʾŪřīʾél* / אוּרִיאֵל). Der Name bedeutet „mein Licht ist **ʾÉl**“ oder „Flamme von **ʾÉl**“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*ʾŪřīʾÉl* / אוּרִיאֵל). Der Name bedeutet „mein Licht ist **ʾÉl**“ oder „Flamme von **ʾÉl**“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## In der Familie von Qəhāth
 
-ʾŪřīʾél ist aus dem Stamm [[Lewi|Léwī]], Sohn von [[Taḥat-fils-d-ʾAssir|Taḥath]] (*1. Chronik* 6:9 (6:24)). Seine Familie, die von [[Qehat|Qəhāth]], trug auf dem Zug durch die Wüste die Gegenstände des Heiligtums auf der Schulter.
+ʾŪřīʾÉl ist aus dem Stamm [[Lewi|Léwī]], Sohn von [[Taḥat-fils-d-ʾAssir|Taḥath]] (*1. Chronik* 6:9 (6:24)). Seine Familie, die von [[Qehat|Qəhāth]], trug auf dem Zug durch die Wüste die Gegenstände des Heiligtums auf der Schulter.
 
-Zur Zeit von [[Dawid|Dāwid]] heißt das Oberhaupt derselben Familie ebenfalls [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾél]]. Er bringt die Lade von **YHWH** nach [[Yerushalayim|Yəřūshālayim]] hinauf (*1. Chronik* 15:5). In der zweiten Liste heißt der Sohn von [[Taḥat-fils-d-ʾAssir|Taḥath]] [[Tsefanyah-fils-de-Taḥat|Tsəfanyāh]] (*1. Chronik* 6:21 (6:36)).
+Zur Zeit von [[Dawid|Dāwid]] heißt das Oberhaupt derselben Familie ebenfalls [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾÉl]]. Er bringt die Lade von **YHWH** nach [[Yerushalayim|Yəřūshālayim]] hinauf (*1. Chronik* 15:5). In der zweiten Liste heißt der Sohn von [[Taḥat-fils-d-ʾAssir|Taḥath]] [[Tsefanyah-fils-de-Taḥat|TsəfanYāh]] (*1. Chronik* 6:21 (6:36)).
 
 ## Siehe auch
 
 Das Haus: [[Taḥat-fils-d-ʾAssir|Taḥath]], der Vater.
 
-Der Sohn: [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh]].
+Der Sohn: [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziYYāh]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʾUriʾel-de-Givʿah|ʾŪřīʾél von Givʿāh]]
-- [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾél, Oberhaupt der Söhne von Qəhāth]]
+- [[ʾUriʾel-de-Givʿah|ʾŪřīʾÉl von Givʿāh]]
+- [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾÉl, Oberhaupt der Söhne von Qəhāth]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · אוּרִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 222 gehört ihnen allen.
+
+Nature : personne

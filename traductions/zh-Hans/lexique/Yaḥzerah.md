@@ -14,7 +14,7 @@
 
 ## 只读到一次
 
-Yaḥzéřāh（雅合载喇¯°）夹在一个 **kohănīm**（科哈˘尼¯姆）世家的中间：他是 [[Meshullam-fils-de-Meshillemit|Məshullām]]（默舒勒拉¯姆）的儿子，[[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]]（亚˘迪¯埃勒）的父亲（*历代志上* 9:12）。这是 [[Maʿsay]]（玛鄂萨伊）的家谱，[[Maʿsay]]（玛鄂萨伊）从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。
+Yaḥzéřāh（雅合载喇¯°）夹在一个 **kohănīm**（科哈˘尼¯姆）世家的中间：他是 [[Meshullam-fils-de-Meshillemit|Məshullām]]（默舒勒拉¯姆）的儿子，[[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl]]（亚˘迪¯埃勒）的父亲（*历代志上* 9:12）。这是 [[Maʿsay]]（玛鄂萨伊）的家谱，[[Maʿsay]]（玛鄂萨伊）从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。
 
 *尼希米记* 11:13 抄的差不多是同一串名字。本该是 Yaḥzéřāh（雅合载喇¯°）的地方，写的是 ʾAḥzay。两个名字有几个字母相同。也许一个就是另一个的变形。
 
@@ -22,7 +22,7 @@ Yaḥzéřāh（雅合载喇¯°）夹在一个 **kohănīm**（科哈˘尼¯姆
 
 家人：父亲 [[Meshullam-fils-de-Meshillemit|Məshullām]]（默舒勒拉¯姆）。
 
-儿子：[[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]]（亚˘迪¯埃勒）。
+儿子：[[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl]]（亚˘迪¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -33,3 +33,5 @@ Yaḥzéřāh（雅合载喇¯°）夹在一个 **kohănīm**（科哈˘尼¯姆
 ## Source
 
 3170 · יַחְזֵרָה
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿAzzūř（ʿアッズーㇽ）、Ḥănanyāh（ʿハ˘ナンヤー）の父
+# ʿAzzūř（ʿアッズーㇽ）、ḤănanYāh（ʿハ˘ナンヤー）の父
 
 ## 発音
 
@@ -15,20 +15,20 @@
 
 ## Givʿōn（ギヴʿオーン）の人
 
-ʿAzzūř（ʿアッズーㇽ）は、[[Givʿon|Givʿōn]]（ギヴʿオーン）の町の[[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]]（ʿハ˘ナンヤー）の父です（*エレミヤ書* 28:1）。この息子は**YHWH**の名によって、[[Bavel|Bāvèl]]（バーヴェㇽ゚）のくびきは砕かれた、捕囚の人々は二年のうちに帰って来る、と告げます。
+ʿAzzūř（ʿアッズーㇽ）は、[[Givʿon|Givʿōn]]（ギヴʿオーン）の町の[[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]]（ʿハ˘ナンヤー）の父です（*エレミヤ書* 28:1）。この息子は**YHWH**の名によって、[[Bavel|Bāvèl]]（バーヴェㇽ゚）のくびきは砕かれた、捕囚の人々は二年のうちに帰って来る、と告げます。
 
-[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）は、首に木のくびきをつけていました。[[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]]（ʿハ˘ナンヤー）はそれをもぎ取り、みなの前で折ります。[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）は、**YHWH**はあなたを遣わしていない、と彼に答えます。[[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]]（ʿハ˘ナンヤー）はその年のうちに死にます。父については、名しか分かっていません。
+[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）は、首に木のくびきをつけていました。[[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]]（ʿハ˘ナンヤー）はそれをもぎ取り、みなの前で折ります。[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）は、**YHWH**はあなたを遣わしていない、と彼に答えます。[[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]]（ʿハ˘ナンヤー）はその年のうちに死にます。父については、名しか分かっていません。
 
 ## あわせて読む
 
-息子：[[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]]（ʿハ˘ナンヤー）。
+息子：[[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]]（ʿハ˘ナンヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř（ʿアッズㇽ）、Yaʾăzanyāh（ヤア˘ザンヤー）の父]]
-- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř（ʿアッズーㇽ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř（ʿアッズㇽ）、YaʾăzanYāh（ヤア˘ザンヤー）の父]]
+- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř（ʿアッズーㇽ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@
 — · עַזּוּר
 
 この名を持つ人は何人もいます。5809番は、その全員に共通の番号です。
+
+Nature : personne

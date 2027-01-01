@@ -1,4 +1,4 @@
-# Səgūv, son of Ḥīʾél
+# Səgūv, son of ḤīʾÉl
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## The day of the gates
 
-Səgūv is the youngest son of [[Ḥiʾel|Ḥīʾél]], the man who rebuilds [[Yeriḥo|Yəřīḥoh]]. His elder brother died when the foundations were laid. He himself dies at the end, when his father sets up the gates of the city (*1 Kings* 16:34).
+Səgūv is the youngest son of [[Ḥiʾel|ḤīʾÉl]], the man who rebuilds [[Yeriḥo|Yəřīḥoh]]. His elder brother died when the foundations were laid. He himself dies at the end, when his father sets up the gates of the city (*1 Kings* 16:34).
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had announced it long before (*Joshua* 6:26). Between the two deaths, the building went on. The story gives no explanation.
 
 ## See also
 
-House: [[Ḥiʾel|Ḥīʾél]], the father.
+House: [[Ḥiʾel|ḤīʾÉl]], the father.
 
 Brother: [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]].
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · שְׂגוּב
 
 Several people bear this name; the number 7687 belongs to all of them.
+
+Nature : personne

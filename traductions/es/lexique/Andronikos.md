@@ -27,3 +27,5 @@ Añade: «*estaban en el Ungido antes que yo*» (*Romanos* 16:7). Andronikos seg
 G408 · Ἀνδρόνικος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀνδρόνικος.
+
+Nature : personne

@@ -16,7 +16,7 @@ Cinco días después, llegan los acusadores. Su abogado empieza con cumplidos. F
 
 ## «Por ahora, vete»
 
-Fēlix vuelve con [[Drousilla]], su **ʾishshāh**, que es Yəhūdīth, del pueblo de [[Yisraʾel|Yisřāʾél]]. Hace venir a [[Shaʾul-de-Tarsos|Shāʾūl]]. Este habla de la **tsədāqāh**, la conducta recta, del dominio de sí y del juicio que viene. ==El juez se asusta ante su prisionero.== Lo interrumpe: «*Por ahora, vete*» (*Hechos de los Apóstoles* 24:25).
+Fēlix vuelve con [[Drousilla]], su **ʾishshāh**, que es Yəhūdīth, del pueblo de [[Yisraʾel|YisřāʾÉl]]. Hace venir a [[Shaʾul-de-Tarsos|Shāʾūl]]. Este habla de la **tsədāqāh**, la conducta recta, del dominio de sí y del juicio que viene. ==El juez se asusta ante su prisionero.== Lo interrumpe: «*Por ahora, vete*» (*Hechos de los Apóstoles* 24:25).
 
 Sin embargo, lo vuelve a llamar a menudo. El texto da la razón: espera que [[Shaʾul-de-Tarsos|Shāʾūl]] le dé dinero (*Hechos de los Apóstoles* 24:26).
 
@@ -38,3 +38,5 @@ Su **ʾishshāh**: [[Drousilla]].
 G5344 · Φῆλιξ
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Φῆλιξ.
+
+Nature : personne

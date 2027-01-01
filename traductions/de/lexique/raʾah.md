@@ -40,7 +40,7 @@ Das Verb hat eine Form, die ==gesehen werden, sich zeigen== bedeutet. So kommt *
 
 ## Was der Mensch sieht
 
-[[Shemuʾel|Shəmūʾél]] sucht einen König. Er sieht einen großen, schönen jungen Mann und glaubt, er habe ihn gefunden. Da sagt **YHWH** zu ihm: „*Es ist nicht das, was der **ʾādām** sieht. Der **ʾādām** sieht, was vor den Augen ist, und **YHWH** sieht den* **lévāv**“ (*1. Samuel* 16:7).
+[[Shemuʾel|ShəmūʾÉl]] sucht einen König. Er sieht einen großen, schönen jungen Mann und glaubt, er habe ihn gefunden. Da sagt **YHWH** zu ihm: „*Es ist nicht das, was der **ʾādām** sieht. Der **ʾādām** sieht, was vor den Augen ist, und **YHWH** sieht den* **lévāv**“ (*1. Samuel* 16:7).
 
 ## Siehe auch
 

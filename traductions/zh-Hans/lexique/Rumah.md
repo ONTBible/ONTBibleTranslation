@@ -14,13 +14,13 @@
 
 ## 一位母亲的城
 
-这个名字只出现一次。[[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）二十五岁作了 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王。文本接着写出他母亲的名字：[[Zevudah|Zəvūdāh]]（泽武¯达¯°），“*Řūmāh（噜¯玛¯°）人 [[Pedayah-pere-de-Zevudah|Pədāyāh]]（珀达¯雅¯°）的女儿*”（*列王纪下* 23:36）。
+这个名字只出现一次。[[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）二十五岁作了 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王。文本接着写出他母亲的名字：[[Zevudah|Zəvūdāh]]（泽武¯达¯°），“*Řūmāh（噜¯玛¯°）人 [[Pedayah-pere-de-Zevudah|PədāYāh]]（珀达¯雅¯°）的女儿*”（*列王纪下* 23:36）。
 
 它在哪里，我们不知道。有人提出 [[Shekhem|Shəkhèm]]（舍淮姆）附近的一个地方，有人提出 [[Galil|Gālīl]]（加¯利¯勒）的另一个地方，也有人提出 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）一座名字几乎一样的城，[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（杜¯玛¯°）。文本不下定论。
 
 ## 另见
 
-它的人：[[Pedayah-pere-de-Zevudah|Pədāyāh]]（珀达¯雅¯°）、[[Zevudah|Zəvūdāh]]（泽武¯达¯°）。儿子：[[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）。
+它的人：[[Pedayah-pere-de-Zevudah|PədāYāh]]（珀达¯雅¯°）、[[Zevudah|Zəvūdāh]]（泽武¯达¯°）。儿子：[[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）。
 
 ## 我们从哪里知道
 
@@ -30,3 +30,5 @@
 ## Source
 
 7316 · רוּמָה
+
+Nature : lieu

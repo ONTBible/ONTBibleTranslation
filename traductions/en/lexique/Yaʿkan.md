@@ -21,7 +21,7 @@ Their father, [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], is given a whole l
 
 House: [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], the father.
 
-Brothers: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Ziaʿ|Zīaʿ]] and [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
+Brothers: [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Ziaʿ|Zīaʿ]] and [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Brothers: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾA
 ## Source
 
 3275 · יַעְכָּן
+
+Nature : personne

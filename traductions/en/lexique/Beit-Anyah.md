@@ -14,10 +14,10 @@
 The village is known to us only by its Greek name, *Bēthania* (Βηθανία), which English calls Bethany. *Béth* (בֵּית) is ==the house of== — the form that *bayith* takes before another word. The rest is ==uncertain==. Three readings are possible:
 
 - *ʿanyah* — ==the house of the bowed one==, of the family of **ʿānī**, the one whom life has made bend;
-- *Ḥănanyāh* — ==the house of Ḥănanyāh==, a personal name;
-- or an echo of [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]], a town of [[Binyāmin]] that *Nehemiah* 11:32 names in this area.
+- *ḤănanYāh* — ==the house of ḤănanYāh==, a personal name;
+- or an echo of [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəYāh]], a town of [[Binyāmin]] that *Nehemiah* 11:32 names in this area.
 
-The Greek cannot decide: ==it writes neither the ʿayin nor the alef, and often not the ḥéth== — in Greek, Ḥănanyāh becomes *Ananias*. All three readings would give the same Greek word. The ONT writes *ʿAnyāh*, following the first; this is a choice, not a letter that a Hebrew text would have kept.
+The Greek cannot decide: ==it writes neither the ʿayin nor the alef, and often not the ḥéth== — in Greek, ḤănanYāh becomes *Ananias*. All three readings would give the same Greek word. The ONT writes *ʿAnyāh*, following the first; this is a choice, not a letter that a Hebrew text would have kept.
 
 ## What the corpus does with it
 
@@ -60,3 +60,5 @@ Béth-ʿAnyāh
 G963 · Βηθανία
 
 The village comes to us only from the Greek of the Bəsōřōth, Βηθανία. No Hebrew book names it, and ==no Hebrew form can be given without choosing== among the readings above.
+
+Nature : lieu

@@ -14,7 +14,7 @@ Im Palast, vor den Gemächern der Frauen, wacht ein Mann. Daher kommt das Wort (
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es für (*sāřīs* / סָרִיס | *eunoukhos* / εὐνοῦχος), an 9 von 10 verglichenen Stellen. Der *sāřīs* ist ein Mann des Hofes. [[Potifar|Pōtīfař]], der eine **ʾishshāh** hat, ist *sāřīs* von [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] (*Genesis* 39:1): Man fragt sich also, ob alle kastriert waren.
 
-Der aus den *Apostelgeschichte* kommt aus [[Koush|Kūsh]]. Er ist für den ganzen Schatz der Königin [[Kandake|Kandakē]] verantwortlich und kehrt aus [[Yerushalayim|Yəřūshālayim]] zurück; auf seinem Wagen liest er [[Yeshaʿyahu|Yəshaʿyāhū]]. [[Filippos-un-des-Sept|Filippos]] holt ihn ein. Etwas später sagt „der eunoukhos: *Hier ist Wasser; was hindert mich, untergetaucht zu werden?*“ (*Apostelgeschichte* 8:36).
+Der aus den *Apostelgeschichte* kommt aus [[Koush|Kūsh]]. Er ist für den ganzen Schatz der Königin [[Kandake|Kandakē]] verantwortlich und kehrt aus [[Yerushalayim|Yəřūshālayim]] zurück; auf seinem Wagen liest er [[Yeshaʿyahu|YəshaʿYāhū]]. [[Filippos-un-des-Sept|Filippos]] holt ihn ein. Etwas später sagt „der eunoukhos: *Hier ist Wasser; was hindert mich, untergetaucht zu werden?*“ (*Apostelgeschichte* 8:36).
 
 ## Woher wir das wissen
 

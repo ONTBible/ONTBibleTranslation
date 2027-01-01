@@ -36,3 +36,5 @@ The one who shouts its name: the [[Ravshaqeh|Řavshāqéh]]. The empire that too
 ## Source
 
 774 · אַרְפָּד
+
+Nature : lieu

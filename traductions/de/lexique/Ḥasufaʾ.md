@@ -26,3 +26,5 @@ Nach den Torhütern zählt die Liste der Rückkehr aus [[Bavel|Bāvèl]] die [[N
 ## Source
 
 2817 · חֲשׂוּפָא
+
+Nature : personne

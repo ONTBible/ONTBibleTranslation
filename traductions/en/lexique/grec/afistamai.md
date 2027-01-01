@@ -16,7 +16,7 @@ It serves for a simple parting. The **malʾākh** who brought [[Kefaʾ|Kéfāʾ]
 
 ### Drawing others after you
 
-In another form, the verb means to make others move, to stir them to revolt. This is how [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] recalls [[Yehudah-de-Galil|Yəhūdāh of Gālīl]], who “*stirred up people to follow him*” (*Acts of the Apostles* 5:37). The story ends badly for him.
+In another form, the verb means to make others move, to stir them to revolt. This is how [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] recalls [[Yehudah-de-Galil|Yəhūdāh of Gālīl]], who “*stirred up people to follow him*” (*Acts of the Apostles* 5:37). The story ends badly for him.
 
 ### Turning away from someone
 

@@ -41,3 +41,5 @@ Un guerrero de [[Dawid|Dāwid]] que probablemente venía de allí: [[ʿAzmawet-d
 ## Source
 
 980 · בַּחֻרִים
+
+Nature : lieu

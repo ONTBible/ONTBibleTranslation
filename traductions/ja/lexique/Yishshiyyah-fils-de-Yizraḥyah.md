@@ -1,4 +1,4 @@
-# Yishshiyyāh（イィッシッヤー）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子
+# YishshiYYāh（イィッシッヤー）、YizřaḥYāh（イィㇲ゙ラʿㇵヤー）の息子
 
 ## 発音
 
@@ -10,27 +10,27 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yishshiyyāh* / יִשִּׁיָּה)（イィッシッヤー）は「Yāhは貸すだろう」という意味です。Yāhは**YHWH**の短い形です。
+(*YishshiYYāh* / יִשִּׁיָּה)（イィッシッヤー）は「Yāhは貸すだろう」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 首をかしげる数
 
-Yishshiyyāh（イィッシッヤー）は、[[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]（イィㇲ゙ラʿㇵヤー）の息子たちの最後です。息子を数えると四人います。それなのに、節はこう結びます。「*五人、みな長であった*」（*歴代誌上* 7:3）。
+YishshiYYāh（イィッシッヤー）は、[[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]]（イィㇲ゙ラʿㇵヤー）の息子たちの最後です。息子を数えると四人います。それなのに、節はこう結びます。「*五人、みな長であった*」（*歴代誌上* 7:3）。
 
-父も一緒に数えているのかもしれません。[[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]（イィㇲ゙ラʿㇵヤー）と四人の息子で、五人になります。本文は説明していません。[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族の一族です。
+父も一緒に数えているのかもしれません。[[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]]（イィㇲ゙ラʿㇵヤー）と四人の息子で、五人になります。本文は説明していません。[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族の一族です。
 
 ## あわせて読む
 
-家：父[[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]（イィㇲ゙ラʿㇵヤー）。
+家：父[[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]]（イィㇲ゙ラʿㇵヤー）。
 
-兄弟：[[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）、[[Yoʾel-fils-de-Yizraḥyah|Yōʾél]]（ヨーエーㇽ゚）。
+兄弟：[[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl]]（ミーッハーエーㇽ゚）、[[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh]]（ʿオヴァㇳ゙ヤー）、[[Yoʾel-fils-de-Yizraḥyah|YōʾÉl]]（ヨーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Yishshiyyah-de-la-famille-de-Ḥarim|Yishshiyyāh（イィッシッヤー）、Ḥāřim（ʿハーリㇺ）の一族の人]]
-- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh（イィッシッヤー）、Řəḥavyāh（レ˘ʿハヴヤー）の息子]]
-- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh（イィッシッヤー）、ʿUzzīʾél（ʿウッズィーエーㇽ゚）の息子]]
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|YishshiYYāh（イィッシッヤー）、Ḥāřim（ʿハーリㇺ）の一族の人]]
+- [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh（イィッシッヤー）、ŘəḥavYāh（レ˘ʿハヴヤー）の息子]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh（イィッシッヤー）、ʿUzzīʾÉl（ʿウッズィーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@ Yishshiyyāh（イィッシッヤー）は、[[Yizraḥyah-fils-de-ʿUzzi|Yizřa
 — · יִשִּׁיָּה
 
 この名を持つ人は何人もいます。3449番は、その全員に共通の番号です。
+
+Nature : personne

@@ -17,15 +17,15 @@
 
 ## Ein Name aus dem Land der Sieger
 
-Im selben Vers tragen vier von sechs Namen eine Kurzform von **YHWH**: [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] und [[Nedavyah|Nədavyāh]]. Shènʾatstsař, mitten unter ihnen, hat einen Namen aus [[Bavel|Bāvèl]] (*1. Chronik* 3:18). Diese Familie aus dem Haus von [[Dawid|Dāwid]] lebt dort zu jener Zeit in Gefangenschaft.
+Im selben Vers tragen vier von sechs Namen eine Kurzform von **YHWH**: [[Pedayah-pere-de-Zerubbavel|PədāYāh]], [[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] und [[Nedavyah|NədavYāh]]. Shènʾatstsař, mitten unter ihnen, hat einen Namen aus [[Bavel|Bāvèl]] (*1. Chronik* 3:18). Diese Familie aus dem Haus von [[Dawid|Dāwid]] lebt dort zu jener Zeit in Gefangenschaft.
 
 Bei der Rückkehr werden die Gegenstände des Hauses von **YHWH** einem Oberhaupt von [[Yehudah|Yəhūdāh]] mit Namen [[Sheshbatstsar-chef-de-Yehudah|Shéshbatstsař]] übergeben (*Esra* 1:8). Die beiden Namen ähneln sich. Ist es derselbe Mann? Kein Vers sagt es.
 
 ## Siehe auch
 
-Das Haus: [[Sheʾaltiʾel|Shəʾaltīʾél]], der Vater.
+Das Haus: [[Sheʾaltiʾel|ShəʾaltīʾÉl]], der Vater.
 
-Die Brüder: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] und [[Nedavyah|Nədavyāh]].
+Die Brüder: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|PədāYāh]], [[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] und [[Nedavyah|NədavYāh]].
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Die Brüder: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]]
 ## Source
 
 8137 · שֶׁנְאַצַּר
+
+Nature : personne

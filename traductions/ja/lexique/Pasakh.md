@@ -30,3 +30,5 @@ Pāsakh（パーサッㇵ）は、[[Yaflet|Yaflét]]（ヤㇷレ゚ーㇳ）の�
 ## Source
 
 6457 · פָּסַךְ
+
+Nature : personne

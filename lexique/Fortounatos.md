@@ -28,3 +28,5 @@ Ont-ils apporté cette lettre ? Sont-ils repartis avec la réponse ? C'est possi
 G5415 · Φορτουνᾶτος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Φορτουνᾶτος.
+
+Nature : personne

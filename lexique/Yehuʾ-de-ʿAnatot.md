@@ -14,7 +14,7 @@
 
 ## Un homme de ʿĂnāthōth
 
-Yéhūʾ quitte sa ville, dans le pays de [[Binyamin|Binyāmin]], pour rejoindre [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]] (*1 Chroniques* 12:3). [[ʿAnatot|ʿĂnāthōth]] est tout près de [[Yerushalayim|Yəřūshālayim]]. Des **kohănīm**, ceux qui servent au sanctuaire, y habitent (*Josué* 21:18). Le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], qui portera la parole de **YHWH**, y naîtra des siècles plus tard (*Jérémie* 1:1).
+Yéhūʾ quitte sa ville, dans le pays de [[Binyamin|Binyāmin]], pour rejoindre [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]] (*1 Chroniques* 12:3). [[ʿAnatot|ʿĂnāthōth]] est tout près de [[Yerushalayim|Yəřūshālayim]]. Des **kohănīm**, ceux qui servent au sanctuaire, y habitent (*Josué* 21:18). Le **nāvīʾ** [[Yirmeyahu|YiřməYāhū]], qui portera la parole de **YHWH**, y naîtra des siècles plus tard (*Jérémie* 1:1).
 
 Un [[Yehuʾ|Yéhūʾ]] beaucoup plus connu renversera une famille de rois. Celui-ci est un simple archer.
 
@@ -23,7 +23,7 @@ Un [[Yehuʾ|Yéhūʾ]] beaucoup plus connu renversera une famille de rois. Celui
 Quatre autres personnes le portent.
 
 - [[Yehuʾ-fils-d-ʿOved|Yéhūʾ, fils d'ʿŌvéd]]
-- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, fils de Yōshivyāh]]
+- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, fils de YōshivYāh]]
 - [[Yehuʾ|Yéhūʾ, fils de Yəhōshāfāt]]
 - [[Yehuʾ-naviʾ-fils-de-Ḥanani|Yéhūʾ, nāvīʾ fils de Ḥănānī]]
 
@@ -39,3 +39,5 @@ Quatre autres personnes le portent.
 — · יֵהוּא
 
 Plusieurs personnes portent ce nom ; le numéro 3058 est le leur à toutes.
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 Der Fuß stößt an etwas, und man verliert das Gleichgewicht. Das ist (*ptaiō* / πταίω): stolpern, falsch auftreten. Die Griechen sagten es auch von einem Arzt, der sich irrt, von einer Zunge, die stottert, von einem Land, das im Krieg geschlagen wird.
 
-Hier ist es immer ein Bild. [[Shaʾul-de-Tarsos|Shāʾūl]] fragt über [[Yisraʾel|Yisřāʾél]]: „*Sind sie* eptaisan, *um zu fallen? Auf keinen Fall!*“ (*Römer* 11:11). ==Stolpern und fallen sind zweierlei.==
+Hier ist es immer ein Bild. [[Shaʾul-de-Tarsos|Shāʾūl]] fragt über [[Yisraʾel|YisřāʾÉl]]: „*Sind sie* eptaisan, *um zu fallen? Auf keinen Fall!*“ (*Römer* 11:11). ==Stolpern und fallen sind zweierlei.==
 
 Im Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] steht das Verb dreimal. Wer die ganze *Tōřāh* hält, „*aber in einem einzigen Punkt* ptaisē, *der ist in allen schuldig geworden*“ (*Jakobus* 2:10). Dann schließt sich der, der schreibt, selbst mit ein: „*Denn wir alle* ptaiomen *in vielem. Wenn jemand im Reden nicht* ptaiei, *der ist ein vollkommener Mann*“ (*Jakobus* 3:2).
 

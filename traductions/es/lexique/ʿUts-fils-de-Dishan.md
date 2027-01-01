@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · עוּץ
 
 Varias personas llevan este nombre; el número 5780 es el de todas ellas.
+
+Nature : personne

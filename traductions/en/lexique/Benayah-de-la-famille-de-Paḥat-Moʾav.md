@@ -1,4 +1,4 @@
-# Bənāyāh of the family of Paḥath Mōʾāv
+# BənāYāh of the family of Paḥath Mōʾāv
 
 ## Pronunciation
 
@@ -9,22 +9,22 @@
 
 ## The **Shém**
 
-(*Bənāyāh* / בְּנָיָה) means “Yāh has built”. Yāh is a short form of **YHWH**.
+(*BənāYāh* / בְּנָיָה) means “Yāh has built”. Yāh is a short form of **YHWH**.
 
-## One of the four Bənāyāh of the list
+## One of the four BənāYāh of the list
 
-Four men called Bənāyāh married foreign women, in four different families (*Ezra* 10:25, 30, 35 and 43). This one is of the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], one of the most numerous at the first return from [[Bavel|Bāvèl]]: 2,812 men (*Ezra* 2:6). He is the third of the eight names of his line, after [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] and [[Kelal|Kəlāl]]. The Bible tells nothing else about him.
+Four men called BənāYāh married foreign women, in four different families (*Ezra* 10:25, 30, 35 and 43). This one is of the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], one of the most numerous at the first return from [[Bavel|Bāvèl]]: 2,812 men (*Ezra* 2:6). He is the third of the eight names of his line, after [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] and [[Kelal|Kəlāl]]. The Bible tells nothing else about him.
 
 ## The same name
 
 Six other people bear it.
 
-- [[Benayah-de-Pirʿaton|Bənāyāh of Piřʿāthōn]]
-- [[Benayah-de-la-famille-de-Nevo|Bənāyāh of the family of Nəvō]]
-- [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh of the family of Pařʿosh]]
-- [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh of the second family of Bānī]]
-- [[Benayah-de-la-tribu-de-Shimʿon|Bənāyāh of the tribe of Shimʿōn]]
-- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh, son of Yəʿīʾél]]
+- [[Benayah-de-Pirʿaton|BənāYāh of Piřʿāthōn]]
+- [[Benayah-de-la-famille-de-Nevo|BənāYāh of the family of Nəvō]]
+- [[Benayah-de-la-famille-de-Parʿosh|BənāYāh of the family of Pařʿosh]]
+- [[Benayah-de-la-seconde-famille-de-Bani|BənāYāh of the second family of Bānī]]
+- [[Benayah-de-la-tribu-de-Shimʿon|BənāYāh of the tribe of Shimʿōn]]
+- [[Benayah-fils-de-Yeʿiʾel|BənāYāh, son of YəʿīʾÉl]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Six other people bear it.
 — · בְּנָיָה
 
 Several people bear this name; the number 1141 belongs to all of them.
+
+Nature : personne

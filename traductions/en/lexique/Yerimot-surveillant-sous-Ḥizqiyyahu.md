@@ -1,4 +1,4 @@
-# Yəřīmōth, overseer under Ḥizqiyyāhū
+# Yəřīmōth, overseer under ḤizqiYYāhū
 
 ## Pronunciation
 
@@ -14,7 +14,7 @@
 
 ## Fifth on the team
 
-Yəřīmōth works at the storerooms of the Temple with nine other overseers. He comes fifth, after [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]] and before [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] (*2 Chronicles* 31:13). The rooms they guard have just been prepared. [[Ḥizqiyyahu|Ḥizqiyyāhū]] asked for this when he saw the heaps of gifts (*2 Chronicles* 31:11).
+Yəřīmōth works at the storerooms of the Temple with nine other overseers. He comes fifth, after [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾÉl]] and before [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] (*2 Chronicles* 31:13). The rooms they guard have just been prepared. [[Ḥizqiyyahu|ḤizqiYYāhū]] asked for this when he saw the heaps of gifts (*2 Chronicles* 31:11).
 
 ## The same name
 
@@ -25,7 +25,7 @@ Six other people bear it.
 - [[Yerimot-fils-de-Dawid|Yəřīmōth, son of Dāwid]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth, son of Hémān]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth, son of Mūshī]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, son of ʿAzřīʾél]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, son of ʿAzřīʾÉl]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Six other people bear it.
 — · יְרִימוֹת
 
 Several people bear this name; the number 3406 belongs to all of them.
+
+Nature : personne

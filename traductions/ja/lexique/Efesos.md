@@ -50,3 +50,5 @@ Efesos（エフェソㇲ′）は、[[Rome|Rōmē]]（ローメー′）の属�
 ## Source
 
 G2181 · Ἔφεσος
+
+Nature : lieu

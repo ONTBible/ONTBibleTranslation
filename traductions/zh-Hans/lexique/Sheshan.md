@@ -13,7 +13,7 @@
 
 ## “没有儿子，只有女儿”
 
-Shéshān（谢沙¯恩）是 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）的后代，属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。前面一句说他有一个孩子，[[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]]（阿合拉¯伊；*历代志上* 2:31）。另一句又说明：“*Shéshān（谢沙¯恩）没有儿子，只有女儿*”（*历代志上* 2:34）。所以 [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]]（阿合拉¯伊）大概是个女儿。
+Shéshān（谢沙¯恩）是 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）的后代，属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。前面一句说他有一个孩子，[[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]]（阿合拉¯伊；*历代志上* 2:31）。另一句又说明：“*Shéshān（谢沙¯恩）没有儿子，只有女儿*”（*历代志上* 2:34）。所以 [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]]（阿合拉¯伊）大概是个女儿。
 
 在那个世界里，土地和名字都由儿子往下传。没有男孩，这一家就有断绝的危险。
 
@@ -38,3 +38,5 @@ Shéshān（谢沙¯恩）家里有一个从 [[Mitsrayim|Mitsřayim]]（米茨�
 ## Source
 
 8348 · שֵׁשָׁן
+
+Nature : personne

@@ -25,7 +25,7 @@ La lista precisa que es «*de los hijos de [[ʾEfrayim|ʾÈfřayim]]*» (*1 Cró
 
 Otra persona lo lleva.
 
-- [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts, hijo de ʿĂzařyāh]]
+- [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts, hijo de ʿĂzařYāh]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · חֶלֶץ
 
 Varias personas llevan este nombre; el número 2503 es el de todas ellas.
+
+Nature : personne

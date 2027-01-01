@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · שַׁמָּא
 
 Mehrere Personen tragen diesen Namen; die Nummer 8037 gehört ihnen allen.
+
+Nature : personne

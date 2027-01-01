@@ -20,7 +20,7 @@ Er hieß Shimʿōn. Die Texte geben ihm einen Vater und sind sich über dessen N
 
 Drei *Bəsōřōth* erzählen von dem neuen Namen, und sie setzen ihn nicht an denselben Zeitpunkt. Bei *Johannes* wird er ==bei der ersten Begegnung== gegeben: Sein Bruder [[Andreas]] bringt ihn, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sieht ihn an und spricht (*Johannes* 1:42). Bei *Markus*, als die Zwölf eingesetzt werden (*Markus* 3:16). Bei *Matthäus* später, in der Gegend von [[Kaisareia-de-Filippos|Kaisareia]] des [[Filippos-tetrarque-de-l-Itouraia|Filippos]], mit dem Wortspiel vom Stein (*Matthäus* 16:18).
 
-Das Korpus kennt **shémōth**, die sich ändern: Aus [[ʾAvřām]] wird [[ʾAvřāhām]], aus [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] wird [[Yisřāʾél]]. Hier wird nichts ausgelöscht. Im letzten Kapitel von *Johannes*, am Ufer des Sees, nennt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihn noch dreimal „*Shimʿōn, Sohn von [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]*“ (*Johannes* 21:15-17). ==Der neue Name kommt zum alten hinzu, er ersetzt ihn nicht.==
+Das Korpus kennt **shémōth**, die sich ändern: Aus [[ʾAvřām]] wird [[ʾAvřāhām]], aus [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] wird [[YisřāʾÉl]]. Hier wird nichts ausgelöscht. Im letzten Kapitel von *Johannes*, am Ufer des Sees, nennt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihn noch dreimal „*Shimʿōn, Sohn von [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]*“ (*Johannes* 21:15-17). ==Der neue Name kommt zum alten hinzu, er ersetzt ihn nicht.==
 
 ## Der Fischer
 
@@ -83,3 +83,5 @@ Langue : araméen
 Der Name ist uns nur aus dem Griechisch der *Bəsōřōth* und der *ʾIggəřōth* bekannt, Κηφᾶς, das das Aramäische in griechische Buchstaben überträgt. ==Keine hebräische Nummer kann ihm zugewiesen werden==: Der hebräische Text enthält dieses aramäische Wort nicht.
 
 Dafür enthält er dessen hebräischen Verwandten, *kéf* (3710), in der Mehrzahl und nur zweimal: *Jeremia* 4:29 und *Ijob* 30:6.
+
+Nature : personne

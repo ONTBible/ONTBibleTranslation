@@ -23,7 +23,7 @@ The two young men wait outside the walls, at the spring of [[ʿEn-Rogel|Řogél]
 
 A boy sees them and warns [[ʾAvshalom|ʾAvshālōm]]. They flee quickly to [[Baḥurim|Baḥūřīm]], to the house of a man who has a well in his courtyard. They go down into it.
 
-The woman of the house spreads a cover over the well and scatters grain on it. Nothing can be seen anymore. The servants of [[ʾAvshalom|ʾAvshālōm]] arrive: “*Where are ʾĂḥīmaʿats and [[Yonatan|Yəhōnāthān]]?*” They have crossed the water, she answers. The men search, find nothing, and go back to [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 17:20).
+The woman of the house spreads a cover over the well and scatters grain on it. Nothing can be seen anymore. The servants of [[ʾAvshalom|ʾAvshālōm]] arrive: “*Where are ʾĂḥīmaʿats and [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]]?*” They have crossed the water, she answers. The men search, find nothing, and go back to [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 17:20).
 
 The two come back up and run to warn [[Dawid|Dāwid]]: he must cross the river at once. ==At daybreak, all his people have passed to the other side of the [[Yarden|Yařdén]].==
 
@@ -41,13 +41,13 @@ He shouts “***shālōm***” as he arrives: all is well. He bows down and anno
 
 He answers that he saw a great commotion and did not know what it was (*2 Samuel* 18:29). Yet [[Yoʾav|Yōʾāv]] had told him that the son of the **mèlèkh** was dead. The text does not comment on his answer. [[Dawid|Dāwid]] has him stand aside. It is the [[Le-Kushi-qui-court-vers-Dawid|Kūshī]], arriving behind him, who makes the truth understood.
 
-The list of the **kohănīm** gives ʾĂḥīmaʿats a son, [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]] (*1 Chronicles* 5:35 (6:9)).
+The list of the **kohănīm** gives ʾĂḥīmaʿats a son, [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]] (*1 Chronicles* 5:35 (6:9)).
 
 ## See also
 
 House: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], the father.
 
-Son: [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]].
+Son: [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]].
 
 ## The same name
 
@@ -67,3 +67,5 @@ Two other people bear it.
 — · אֲחִימַעַץ
 
 Several people bear this name; the number 290 belongs to all of them.
+
+Nature : personne

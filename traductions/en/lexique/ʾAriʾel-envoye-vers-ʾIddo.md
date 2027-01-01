@@ -1,4 +1,4 @@
-# ʾĂřīʾél, sent to ʾIddō
+# ʾĂřīʾÉl, sent to ʾIddō
 
 ## Pronunciation
 
@@ -9,13 +9,13 @@
 
 ## The **Shém**
 
-(*ʾĂřīʾél* / אֲרִיאֵל) means “lion of **ʾÉl**”. **ʾÉl** is a name of God. The book of *Isaiah* also gives this name to [[Yerushalayim|Yəřūshālayim]] (*Isaiah* 29:1).
+(*ʾĂřīʾÉl* / אֲרִיאֵל) means “lion of **ʾÉl**”. **ʾÉl** is a name of God. The book of *Isaiah* also gives this name to [[Yerushalayim|Yəřūshālayim]] (*Isaiah* 29:1).
 
 ## A mission at the departure
 
 Those who are coming back from [[Bavel|Bāvèl]] camp beside a river. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reviews the people. He finds **kohănīm**, but not a single man of the tribe of [[Lewi|Léwī]] to help them at the sanctuary.
 
-So he sends eleven men to fetch some, from a certain [[ʾIddo|ʾIddō]]. ʾĂřīʾél is the second one named, right after [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]]. He is one of the nine whom the text calls leaders (*Ezra* 8:16).
+So he sends eleven men to fetch some, from a certain [[ʾIddo|ʾIddō]]. ʾĂřīʾÉl is the second one named, right after [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]]. He is one of the nine whom the text calls leaders (*Ezra* 8:16).
 
 ## How we know this
 
@@ -27,3 +27,5 @@ So he sends eleven men to fetch some, from a certain [[ʾIddo|ʾIddō]]. ʾĂř�
 — · אֲרִיאֵל
 
 The number 740 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

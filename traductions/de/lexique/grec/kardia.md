@@ -24,7 +24,7 @@ Dieser **lév** ist nicht in erster Linie der Ort der Gefühle. Dort denkt man n
 
 Schreiber sitzen da und „*überlegen in ihren* kardiais“ (*Markus* 2:6). Sie haben gerade gehört, wie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] Verfehlungen erlässt, und sie fragen sich, wer das kann, außer **ʾĔlohīm** (*Markus* 2:7). Es ist eine Debatte, die im Inneren geführt wird.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]], von [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] zitiert, verbindet die Augen, die sehen, mit der *kardia*, die versteht (*Johannes* 12:40). Bei [[Shaʾul-de-Tarsos|Shāʾūl]] kann es ihr an Verstand fehlen: „*Ihre* kardia *ohne Verstand ist finster geworden*“ (*Römer* 1:21).
+[[Yeshaʿyahu|YəshaʿYāhū]], von [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] zitiert, verbindet die Augen, die sehen, mit der *kardia*, die versteht (*Johannes* 12:40). Bei [[Shaʾul-de-Tarsos|Shāʾūl]] kann es ihr an Verstand fehlen: „*Ihre* kardia *ohne Verstand ist finster geworden*“ (*Römer* 1:21).
 
 ### Dort bewahrt man, dort freut man sich
 

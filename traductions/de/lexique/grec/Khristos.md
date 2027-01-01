@@ -12,7 +12,7 @@
 
 ### Das Öl auf dem Kopf
 
-[[Shemuʾel|Shəmūʾél]] nimmt das Horn mit dem Öl und salbt [[Dawid|Dāwid]] mitten unter seinen Brüdern. Da kommt die **Řūaḥ** von **YHWH** mit Macht über [[Dawid|Dāwid]], „*von diesem Tag an*“ (*1. Samuel* 16:13). Den Mann, der dieses Öl empfangen hat, nennt das Hebräische *māshīaḥ*, den Gesalbten. Das Griechische sagt (*māshīaḥ* / מָשִׁיחַ | *Khristos* / Χριστός).
+[[Shemuʾel|ShəmūʾÉl]] nimmt das Horn mit dem Öl und salbt [[Dawid|Dāwid]] mitten unter seinen Brüdern. Da kommt die **Řūaḥ** von **YHWH** mit Macht über [[Dawid|Dāwid]], „*von diesem Tag an*“ (*1. Samuel* 16:13). Den Mann, der dieses Öl empfangen hat, nennt das Hebräische *māshīaḥ*, den Gesalbten. Das Griechische sagt (*māshīaḥ* / מָשִׁיחַ | *Khristos* / Χριστός).
 
 Das griechische Wort kommt vom Verb *khriō*, „einreiben, salben“. Außerhalb der Schrift sagt man es zuerst von einem Mittel, das man durch Einreiben aufträgt, wie eine Salbe. Erst die Septuaginta, die griechische Übersetzung der hebräischen Bibel, macht daraus ein Wort für Menschen. Von 27 verglichenen Stellen geben 24 *māshīaḥ* wieder.
 

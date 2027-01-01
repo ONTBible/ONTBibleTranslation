@@ -31,3 +31,5 @@ Sus hijos: [[Yeter-fils-de-ʿEzrah|Yèthèř]], [[Mered|Mèřèd]], [[ʿEfer-fil
 ## Source
 
 5834 · עֶזְרָה
+
+Nature : personne

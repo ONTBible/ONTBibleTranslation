@@ -1,4 +1,4 @@
-# ʾĔlīʾél, jefe de los hijos de Ḥèvřōn
+# ʾĔlīʾÉl, jefe de los hijos de Ḥèvřōn
 
 ## Pronunciación
 
@@ -8,23 +8,23 @@
 
 ## El **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל) significa «**ʾÉl** es Dios», o «mi Dios es **ʾÉl**».
+(*ʾĔlīʾÉl* / אֱלִיאֵל) significa «**ʾÉl** es Dios», o «mi Dios es **ʾÉl**».
 
 ## La más pequeña de las seis tropas
 
-Ochenta hombres siguen a ʾĔlīʾél (*1 Crónicas* 15:9). Es poco al lado de los doscientos veinte de [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Descienden de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], un nieto de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Ese nombre es también el de la ciudad donde [[Dawid|Dāwid]] reinó primero, pero aquí se trata del antepasado. ʾĔlīʾél es llamado como los otros jefes, y recibe la misma orden: ponerse aparte, él y sus hermanos, y luego hacer subir el arca de **YHWH** (*1 Crónicas* 15:11-12).
+Ochenta hombres siguen a ʾĔlīʾÉl (*1 Crónicas* 15:9). Es poco al lado de los doscientos veinte de [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh]]. Descienden de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], un nieto de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Ese nombre es también el de la ciudad donde [[Dawid|Dāwid]] reinó primero, pero aquí se trata del antepasado. ʾĔlīʾÉl es llamado como los otros jefes, y recibe la misma orden: ponerse aparte, él y sus hermanos, y luego hacer subir el arca de **YHWH** (*1 Crónicas* 15:11-12).
 
 ## El mismo nombre
 
 Otras siete personas lo llevan.
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél de la tribu de Mənashshèh]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, hijo de Shimʿī]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, hijo de Shāshāq]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél, gibbōř nombrado con ʿŌvéd]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél, el Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél, séptimo de los jefes de Gād]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél, supervisor bajo Ḥizqiyyāhū]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾÉl de la tribu de Mənashshèh]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, hijo de Shimʿī]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, hijo de Shāshāq]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl, gibbōř nombrado con ʿŌvéd]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl, el Maḥăwīm]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl, séptimo de los jefes de Gād]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras siete personas lo llevan.
 — · אֱלִיאֵל
 
 Varias personas llevan este nombre; el número 447 es el de todas ellas.
+
+Nature : personne

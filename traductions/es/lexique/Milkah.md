@@ -18,7 +18,7 @@ Su padre [[Hāřān]] murió. Su tío [[Naḥor-fils-de-Teraḥ|Nāḥōř]] la 
 
 Pasan los años. Un día le traen una noticia a [[ʾAvřāhām]]: «*mira, Milkāh ha dado a luz, también ella, hijos a [[Naḥor-fils-de-Teraḥ|Nāḥōř]], tu hermano*» (*Génesis* 22:20). ==«También ella».== [[ʾAvřāhām]] acaba de volver de la montaña, donde estuvo a punto de perder al suyo.
 
-Son ocho. El último, [[Betuʾel|Bəthūʾél]], es el padre de [[Rivqah|Řivqāh]] (*Génesis* 22:23). Cuando la muchacha salga con su cántaro al hombro, el texto la presentará así: hija de [[Betuʾel|Bəthūʾél]], «*hijo de Milkāh*» (*Génesis* 24:15). ==Se nombra a la abuela antes que al abuelo.==
+Son ocho. El último, [[Betuʾel|BəthūʾÉl]], es el padre de [[Rivqah|Řivqāh]] (*Génesis* 22:23). Cuando la muchacha salga con su cántaro al hombro, el texto la presentará así: hija de [[Betuʾel|BəthūʾÉl]], «*hijo de Milkāh*» (*Génesis* 24:15). ==Se nombra a la abuela antes que al abuelo.==
 
 Milkāh no dice una palabra en todo el libro. Pero [[Rivqah|Řivqāh]], [[Yitsḥaq|Yitsḥāq]] y todo lo que sigue pasan por ella.
 
@@ -47,3 +47,5 @@ Otra persona lo lleva.
 — · מִלְכָּה
 
 Varias personas llevan este nombre; el número 4435 es el de todas ellas.
+
+Nature : personne

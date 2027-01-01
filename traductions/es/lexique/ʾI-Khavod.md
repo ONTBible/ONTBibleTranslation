@@ -15,13 +15,13 @@
 
 ## Nacido el día del desastre
 
-El ejército de [[Yisraʾel|Yisřāʾél]] ha sido vencido. Sus enemigos, los [[Pelishtim|Pəlishtīm]], han tomado el arca, el cofre de **YHWH**. [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], el padre del niño, ha muerto en el combate. Su abuelo [[ʿEli-kohen-à-Shiloh|ʿÉlī]] acaba de morir también.
+El ejército de [[Yisraʾel|YisřāʾÉl]] ha sido vencido. Sus enemigos, los [[Pelishtim|Pəlishtīm]], han tomado el arca, el cofre de **YHWH**. [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], el padre del niño, ha muerto en el combate. Su abuelo [[ʿEli-kohen-à-Shiloh|ʿÉlī]] acaba de morir también.
 
 Su madre da a luz en el momento en que le dicen todo eso. Las mujeres la animan: «*No tengas miedo, es un hijo lo que has dado a luz*» (*1 Samuel* 4:20). Ella no responde.
 
 ## El nombre que le da su madre
 
-Antes de morir, pone nombre al niño y dice por qué: ==«*La **kāvōd** se ha ido al exilio lejos de [[Yisraʾel|Yisřāʾél]], porque el arca de **ʾĔlohīm** ha sido tomada*»== (*1 Samuel* 4:22).
+Antes de morir, pone nombre al niño y dice por qué: ==«*La **kāvōd** se ha ido al exilio lejos de [[Yisraʾel|YisřāʾÉl]], porque el arca de **ʾĔlohīm** ha sido tomada*»== (*1 Samuel* 4:22).
 
 No se sabe nada de su vida. Su nombre vuelve una vez, para situar a su hermano [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]] (*1 Samuel* 14:3).
 
@@ -39,3 +39,5 @@ Su hermano: [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]].
 ## Source
 
 350 · אִי־כָבוֹד
+
+Nature : personne

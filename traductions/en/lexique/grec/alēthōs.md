@@ -17,7 +17,7 @@
 
 ### The word of recognition
 
-It often comes from the mouth of a person who has just understood who is standing in front of him. In the boat, after the storm: “Alēthōs, *you are a son of* **ʾĔlohīm**” (*Matthew* 14:33). When [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] comes near, it is [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] who says it of him: “*Here is* alēthōs *a man of* [[Yisraʾel|Yisřāʾél]], *in whom there is no cunning*” (*John* 1:47).
+It often comes from the mouth of a person who has just understood who is standing in front of him. In the boat, after the storm: “Alēthōs, *you are a son of* **ʾĔlohīm**” (*Matthew* 14:33). When [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] comes near, it is [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] who says it of him: “*Here is* alēthōs *a man of* [[Yisraʾel|YisřāʾÉl]], *in whom there is no cunning*” (*John* 1:47).
 
 It can also accuse. In the courtyard, on the night of the arrest, someone tells [[Kefaʾ|Kéfāʾ]]: “Alēthōs *you are one of them*” (*Mark* 14:70). His way of speaking has given him away. The accusers are right, and he is the one lying.
 

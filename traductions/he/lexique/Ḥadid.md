@@ -32,3 +32,5 @@
 ## Source
 
 2307 · חָדִיד
+
+Nature : lieu

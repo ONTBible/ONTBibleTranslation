@@ -28,3 +28,5 @@
 ## Source
 
 316 · אֲחַרְחֵל
+
+Nature : personne

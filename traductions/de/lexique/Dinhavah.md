@@ -14,7 +14,7 @@
 
 ## Die Stadt des ersten Königs
 
-Bevor in [[Yisraʾel|Yisřāʾél]] ein König herrscht, hat [[ʾEdom|ʾĔdōm]] schon acht gehabt. *Genesis* 36 gibt die Liste. Der erste ist [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], Sohn von [[Beʿor-pere-de-Belaʿ|Bəʿōř]], „*und der Name seiner Stadt war Dinhāvāh*“ (*Genesis* 36:32).
+Bevor in [[Yisraʾel|YisřāʾÉl]] ein König herrscht, hat [[ʾEdom|ʾĔdōm]] schon acht gehabt. *Genesis* 36 gibt die Liste. Der erste ist [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], Sohn von [[Beʿor-pere-de-Belaʿ|Bəʿōř]], „*und der Name seiner Stadt war Dinhāvāh*“ (*Genesis* 36:32).
 
 Das Land [[ʾEdom|ʾĔdōm]] erstreckt sich südlich des Salzmeers. Niemand hat die Stadt wiedergefunden. Man hat einen Ort östlich des Salzmeers vorgeschlagen, im alten Land [[Moʾav|Mōʾāv]], aber er scheint zu weit im Norden zu liegen.
 
@@ -33,3 +33,5 @@ Ihr König: [[Belaʿ-fils-de-Beʿor|Bèlaʿ]]. Ihr Land: [[ʾEdom|ʾĔdōm]].
 ## Source
 
 1838 · דִּנְהָבָה
+
+Nature : lieu

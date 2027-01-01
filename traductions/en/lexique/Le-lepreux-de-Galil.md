@@ -33,3 +33,5 @@ This has a consequence. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] can no longer enter a
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

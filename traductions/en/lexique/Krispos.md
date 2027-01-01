@@ -27,3 +27,5 @@ Later, the disciples of [[Korinthos]] quarrel: each one claims to follow a certa
 G2921 · Κρίσπος
 
 This name comes to us only from the Greek of the New Testament: Κρίσπος.
+
+Nature : personne

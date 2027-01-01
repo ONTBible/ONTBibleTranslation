@@ -37,3 +37,5 @@
 ## Source
 
 8344 · שֵׁשַׁי
+
+Nature : personne

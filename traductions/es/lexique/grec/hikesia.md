@@ -11,7 +11,7 @@
 
 El griego llama *hiketēs* al suplicante, al que viene a pedir auxilio. Su ruego es la (*hikesia* / ἱκεσία). Una ciudad entera puede hacer una, con súplicas públicas.
 
-[[Shet|Shéth]] y su madre [[Ḥawwah|Ḥawwāh]] lloran cerca del Jardín. Piden el aceite del árbol para [[ʾadam|ʾĀdām]], que está enfermo. [[Mikhaʾel|Mīkhāʾél]] viene a responderles: «*No te canses rogando con esta* hikesia *por el árbol del que mana el aceite*» (*Apocalipsis de Moisés*, capítulo 13).
+[[Shet|Shéth]] y su madre [[Ḥawwah|Ḥawwāh]] lloran cerca del Jardín. Piden el aceite del árbol para [[ʾadam|ʾĀdām]], que está enfermo. [[Mikhaʾel|MīkhāʾÉl]] viene a responderles: «*No te canses rogando con esta* hikesia *por el árbol del que mana el aceite*» (*Apocalipsis de Moisés*, capítulo 13).
 
 La petición se niega por ahora. Él habla luego de los últimos tiempos, en los que todo **bāsāř** se levantará.
 

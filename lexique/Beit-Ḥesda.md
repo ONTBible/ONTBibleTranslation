@@ -51,3 +51,5 @@ Béth-Ḥèsdāʾ
 G964 · Βηθεσδά
 
 Le nom ne nous vient que du grec de *Jean* 5:2, qui le donne pour hébreu, et les manuscrits ne s'accordent pas sur sa forme. ==Aucune forme hébraïque ou araméenne ne peut être donnée sans choisir entre eux.==
+
+Nature : lieu

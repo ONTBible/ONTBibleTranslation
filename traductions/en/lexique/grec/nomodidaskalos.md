@@ -10,7 +10,7 @@
 
 “Teacher of law”: (*nomodidaskalos* / νομοδιδάσκαλος) joins *nomos*, the law, and *didaskalos*, the one who teaches. According to Abbott-Smith, this word is found only in the *Bəřīth Ḥădāshāh* and in Christian authors. Elsewhere, Greek has similar compounds.
 
-One day when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is teaching, “*sitting there were* [[Farisaioi|Pəřūshīm]] *and* nomodidaskaloi *who had come from every village*” (*Luke* 5:17). The law they teach is the *Tōřāh*. Only one of them is named: [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], “*a* nomodidaskalos *honored by all the people*” (*Acts of the Apostles* 5:34). He stands up in the council and, before speaking, has the men on trial taken outside for a moment.
+One day when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is teaching, “*sitting there were* [[Farisaioi|Pəřūshīm]] *and* nomodidaskaloi *who had come from every village*” (*Luke* 5:17). The law they teach is the *Tōřāh*. Only one of them is named: [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], “*a* nomodidaskalos *honored by all the people*” (*Acts of the Apostles* 5:34). He stands up in the council and, before speaking, has the men on trial taken outside for a moment.
 
 The third use is a reproach. Some people want to be *nomodidaskaloi* “*without grasping either what they are saying or what they are asserting*” (*1 Timothy* 1:7).
 

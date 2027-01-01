@@ -28,3 +28,5 @@ Der König [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] befiehlt ihnen, die Königin 
 ## Source
 
 968 · בִּזְּתָא
+
+Nature : personne

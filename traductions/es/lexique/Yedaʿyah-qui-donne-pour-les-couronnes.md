@@ -1,4 +1,4 @@
-# Yədaʿyāh, que da para las coronas
+# YədaʿYāh, que da para las coronas
 
 ## Pronunciación
 
@@ -10,21 +10,21 @@
 
 ## El **Shém**
 
-(*Yədaʿyāh* / יְדַעְיָה). El nombre viene de *yādaʿ*, conocer. Significa «Yāh ha conocido». *Yāh* es una forma corta de **YHWH**.
+(*YədaʿYāh* / יְדַעְיָה). El nombre viene de *yādaʿ*, conocer. Significa «Yāh ha conocido». *Yāh* es una forma corta de **YHWH**.
 
 ## Coronas guardadas en el templo
 
-Yədaʿyāh vuelve de [[Bavel|Bāvèl]]. Con [[Ḥelday|Ḥèlday]] y [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]], trae una parte de la plata y del oro con que se harán las coronas de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] (*Zacarías* 6:10-11).
+YədaʿYāh vuelve de [[Bavel|Bāvèl]]. Con [[Ḥelday|Ḥèlday]] y [[Toviyyah-venu-de-Bavel-avec-Ḥelday|TōviYYāh]], trae una parte de la plata y del oro con que se harán las coronas de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] (*Zacarías* 6:10-11).
 
-Esas coronas no se quedarán en su cabeza. Se depositarán en el templo de **YHWH**, para que se recuerde a los que dieron: cuatro nombres, entre ellos el de Yədaʿyāh (*Zacarías* 6:14). Un grupo de **kohănīm** lleva el mismo nombre. El texto no dice si él formaba parte de ese grupo.
+Esas coronas no se quedarán en su cabeza. Se depositarán en el templo de **YHWH**, para que se recuerde a los que dieron: cuatro nombres, entre ellos el de YədaʿYāh (*Zacarías* 6:14). Un grupo de **kohănīm** lleva el mismo nombre. El texto no dice si él formaba parte de ese grupo.
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Yedaʿyah-dernier-des-vingt-deux-chefs|Yədaʿyāh, último de los veintidós jefes]]
-- [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh, hijo de Yōyāřīv]]
-- [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh, kohén del segundo turno]]
+- [[Yedaʿyah-dernier-des-vingt-deux-chefs|YədaʿYāh, último de los veintidós jefes]]
+- [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh, hijo de Yōyāřīv]]
+- [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh, kohén del segundo turno]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras tres personas lo llevan.
 — · יְדַעְיָה
 
 Varias personas llevan este nombre; el número 3048 es el de todas ellas.
+
+Nature : personne

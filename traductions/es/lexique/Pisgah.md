@@ -20,7 +20,7 @@ Sube. **YHWH** le muestra todo el país, desde [[Gilʿad|Gilʿād]] hasta [[Dan|
 
 ## Otra mirada, antes
 
-Antes que él, otro hombre miró desde esa cima. El rey [[Balaq|Bālāq]] llevó allí a [[Bilʿam|Bilʿām]], al «campo de los vigías». Quería que maldijera a [[Yisraʾel|Yisřāʾél]], acampado abajo. [[Balaq|Bālāq]] construye allí siete altares (*Números* 23:14). Pero [[Bilʿam|Bilʿām]] responde que ha recibido la orden contraria: decir a ese pueblo palabras que le den fuerza y vida. No cambiará nada de eso (*Números* 23:20).
+Antes que él, otro hombre miró desde esa cima. El rey [[Balaq|Bālāq]] llevó allí a [[Bilʿam|Bilʿām]], al «campo de los vigías». Quería que maldijera a [[Yisraʾel|YisřāʾÉl]], acampado abajo. [[Balaq|Bālāq]] construye allí siete altares (*Números* 23:14). Pero [[Bilʿam|Bilʿām]] responde que ha recibido la orden contraria: decir a ese pueblo palabras que le den fuerza y vida. No cambiará nada de eso (*Números* 23:20).
 
 ## El Pisgāh y el Nəvō
 
@@ -39,3 +39,5 @@ El que sube allí: [[Mosheh|Moshèh]]. La cima: [[Nevo|Nəvō]]. Los del otro re
 ## Source
 
 6449 · פִּסְגָּה
+
+Nature : lieu

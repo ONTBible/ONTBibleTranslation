@@ -21,7 +21,7 @@ El texto enumera entonces lo que ha comprado: el campo, la cueva y todos los ár
 
 ## Seis personas
 
-[[Sarah|Sāřāh]] es la primera que descansa allí. [[ʾAvraham|ʾAvřāhām]] se reúne con ella, enterrado por sus dos hijos, [[Yitsḥaq|Yitsḥāq]] y [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 25:9). Después vienen [[Yitsḥaq|Yitsḥāq]], [[Rivqah|Řivqāh]] y [[Leʾah|Léʾāh]] (*Génesis* 49:31).
+[[Sarah|Sāřāh]] es la primera que descansa allí. [[ʾAvraham|ʾAvřāhām]] se reúne con ella, enterrado por sus dos hijos, [[Yitsḥaq|Yitsḥāq]] y [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Génesis* 25:9). Después vienen [[Yitsḥaq|Yitsḥāq]], [[Rivqah|Řivqāh]] y [[Leʾah|Léʾāh]] (*Génesis* 49:31).
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] muere en [[Mitsrayim|Mitsřayim]]. Antes de morir, vuelve a decir a sus hijos dónde está la cueva y quiénes duermen en ella (*Génesis* 49:29-32). Ellos lo llevan de vuelta hasta allí (*Génesis* 50:13).
 
@@ -43,3 +43,5 @@ El vendedor: [[ʿEfron|ʿÈfřōn]]. El lugar de enfrente: [[Mamreʾ|Mamřéʾ]]
 ## Source
 
 4375 · מַכְפֵּלָה
+
+Nature : lieu

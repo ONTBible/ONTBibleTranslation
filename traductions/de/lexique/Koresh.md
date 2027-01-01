@@ -46,3 +46,5 @@ Sein Reich: [[Pāřas]], und [[Madai|Māday]] an seiner Seite. Der, dessen Werk 
 ## Source
 
 3566 + 3567 · כּוֹרֶשׁ
+
+Nature : personne

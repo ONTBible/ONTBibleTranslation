@@ -25,3 +25,5 @@ Kařkas is named only here. With the six others, he has to bring [[Washti|Washt�
 ## Source
 
 3752 · כַּרְכַּס
+
+Nature : personne

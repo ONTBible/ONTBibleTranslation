@@ -43,3 +43,5 @@
 ## Source
 
 211 · אוֹפִיר
+
+Nature : personne · lieu

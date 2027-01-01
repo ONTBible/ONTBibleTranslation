@@ -8,7 +8,7 @@
 
 Una zanja, un río, un brazo de mar: se quiere llegar al otro lado. El verbo (*diabainō* / διαβαίνω) dice primero la zancada, las piernas abiertas, y después la travesía.
 
-La Septuaginta lo emplea 89 de las 98 veces para (*ʿāvař* / עָבַר | *diabainō* / διαβαίνω), «pasar». Es el verbo del río cruzado: «*En seco pasó* [[Yisraʾel|Yisřāʾél]] *este* [[Yarden|Yařdén]]» (*Josué* 4:22).
+La Septuaginta lo emplea 89 de las 98 veces para (*ʿāvař* / עָבַר | *diabainō* / διαβαίνω), «pasar». Es el verbo del río cruzado: «*En seco pasó* [[Yisraʾel|YisřāʾÉl]] *este* [[Yarden|Yařdén]]» (*Josué* 4:22).
 
 La carta a los Hebreos guarda este verbo para la otra travesía: «*Por confianza* diebēsan *el mar Rojo como por tierra seca*» (*Hebreos* 11:29). En [[Troas|Trōas]], un hombre de [[Makedonia]] se le aparece de noche a [[Shaʾul-de-Tarsos|Shāʾūl]]: «Diabas *a* [[Makedonia]], *socórrenos*» (*Hechos de los Apóstoles* 16:9).
 

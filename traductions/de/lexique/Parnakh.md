@@ -15,7 +15,7 @@
 
 Pařnākh ist aus dem Stamm [[Zevulun|Zəvūlun]]. Sein Sohn [[ʾElitsafan-fils-de-Parnakh|ʾĔlītsāfān]] wird als Oberhaupt für die Aufteilung von [[Kenaʿan|Kənaʿan]] ausgewählt, und so wird der Vater genannt, ein einziges Mal (*Numeri* 34:25).
 
-Der Name kommt bei niemand anderem in der Bibel vor. Er stammt vielleicht aus einer anderen Sprache: Die Familien von [[Yisraʾel|Yisřāʾél]] haben lange in [[Mitsrayim|Mitsřayim]] gelebt, dann in der Wüste. Der Text gibt keinen Hinweis.
+Der Name kommt bei niemand anderem in der Bibel vor. Er stammt vielleicht aus einer anderen Sprache: Die Familien von [[Yisraʾel|YisřāʾÉl]] haben lange in [[Mitsrayim|Mitsřayim]] gelebt, dann in der Wüste. Der Text gibt keinen Hinweis.
 
 ## Siehe auch
 
@@ -30,3 +30,5 @@ Der Sohn: [[ʾElitsafan-fils-de-Parnakh|ʾĔlītsāfān]].
 ## Source
 
 6535 · פַּרְנָךְ
+
+Nature : personne

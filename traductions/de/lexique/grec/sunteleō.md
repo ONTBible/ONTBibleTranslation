@@ -15,7 +15,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet 
 
 Im Neuen Testament gehen auf diese Weise Tage zu Ende. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verbringt vierzig Tage in der Wüste, ohne zu essen: „*Als sie* suntelestheisōn *waren, hatte er Hunger*“ (*Lukas* 4:2). Vier Jünger fragen nach dem Zeichen dafür, „*wann das alles kurz davor ist,* sunteleisthai“ (*Markus* 13:4).
 
-Der Brief an die Hebräer zitiert [[Yirmeyahu|Yiřməyāhū]]: „*Ich* suntelesō […] *eine neue* **bəřīth**“ (*Hebräer* 8:8). In *Jeremia* 31:31 sagt das Hebräische *kārath*, „schneiden“; so heißt es auch, wenn man eine **bəřīth** schließt. Die Septuaginta hat an dieser Stelle noch ein anderes Verb.
+Der Brief an die Hebräer zitiert [[Yirmeyahu|YiřməYāhū]]: „*Ich* suntelesō […] *eine neue* **bəřīth**“ (*Hebräer* 8:8). In *Jeremia* 31:31 sagt das Hebräische *kārath*, „schneiden“; so heißt es auch, wenn man eine **bəřīth** schließt. Die Septuaginta hat an dieser Stelle noch ein anderes Verb.
 
 ## Woher wir das wissen
 

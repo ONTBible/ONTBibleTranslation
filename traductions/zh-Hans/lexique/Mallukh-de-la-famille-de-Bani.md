@@ -22,7 +22,7 @@
 
 - [[Mallukh-de-la-famille-de-Ḥarim|Ḥāřim（海¯哩姆）家族的 Mallūkh（玛勒鲁¯赫）]]
 - [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh（玛勒鲁¯赫），在誓约上签名的百姓首领]]
-- [[Mallukh-fils-de-Ḥashavyah|Mallūkh（玛勒鲁¯赫），Ḥăshavyāh（海˘沙弗雅¯°）的儿子]]
+- [[Mallukh-fils-de-Ḥashavyah|Mallūkh（玛勒鲁¯赫），ḤăshavYāh（海˘沙弗雅¯°）的儿子]]
 - [[Mallukh-kohen-chef-de-famille|Mallūkh（玛勒鲁¯赫），作家族首领的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
@@ -37,3 +37,5 @@
 — · מַלּוּךְ
 
 叫这个名字的不止一个人；编号 4409 是他们共用的。
+
+Nature : personne

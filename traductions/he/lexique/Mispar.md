@@ -23,3 +23,5 @@
 ## Source
 
 4558 · מִסְפָּר
+
+Nature : personne

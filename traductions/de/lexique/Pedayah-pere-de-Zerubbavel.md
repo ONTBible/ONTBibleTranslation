@@ -1,4 +1,4 @@
-# Pədāyāh, Vater von Zəřubbāvèl
+# PədāYāh, Vater von Zəřubbāvèl
 
 ## Aussprache
 
@@ -9,19 +9,19 @@
 
 ## Der **Shém**
 
-(*Pədāyāh* / פְּדָיָה). Der Name bedeutet „Yāh hat losgekauft“, so wie man zahlt, damit jemand frei wird. *Yāh* ist eine Kurzform von **YHWH**.
+(*PədāYāh* / פְּדָיָה). Der Name bedeutet „Yāh hat losgekauft“, so wie man zahlt, damit jemand frei wird. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Vater, den die anderen Bücher nicht nennen
 
-Pədāyāh ist aus dem Haus von [[Dawid|Dāwid]], zu der Zeit, als es in [[Bavel|Bāvèl]] gefangen ist. Er hat zwei Söhne: [[Zerubbavel|Zəřubbāvèl]] und [[Shimʿi-fils-de-Pedayah|Shimʿī]] (*1. Chronik* 3:19).
+PədāYāh ist aus dem Haus von [[Dawid|Dāwid]], zu der Zeit, als es in [[Bavel|Bāvèl]] gefangen ist. Er hat zwei Söhne: [[Zerubbavel|Zəřubbāvèl]] und [[Shimʿi-fils-de-Pedayah|Shimʿī]] (*1. Chronik* 3:19).
 
-Der erste wird der Anführer der Rückkehr nach [[Yerushalayim|Yəřūshālayim]]. Überall sonst aber nennt man ihn „*Sohn von [[Sheʾaltiʾel|Shəʾaltīʾél]]*“ (*Esra* 3:2). ==Ein einziger Vers der Bibel gibt ihm Pədāyāh zum Vater.== Vielleicht hat Pədāyāh dieses Kind im Namen von [[Sheʾaltiʾel|Shəʾaltīʾél]] bekommen, der ohne Sohn gestorben war, wie es der Brauch erlaubte. Der Text sagt es nicht.
+Der erste wird der Anführer der Rückkehr nach [[Yerushalayim|Yəřūshālayim]]. Überall sonst aber nennt man ihn „*Sohn von [[Sheʾaltiʾel|ShəʾaltīʾÉl]]*“ (*Esra* 3:2). ==Ein einziger Vers der Bibel gibt ihm PədāYāh zum Vater.== Vielleicht hat PədāYāh dieses Kind im Namen von [[Sheʾaltiʾel|ShəʾaltīʾÉl]] bekommen, der ohne Sohn gestorben war, wie es der Brauch erlaubte. Der Text sagt es nicht.
 
 ## Siehe auch
 
-Das Haus: [[Sheʾaltiʾel|Shəʾaltīʾél]], der Vater.
+Das Haus: [[Sheʾaltiʾel|ShəʾaltīʾÉl]], der Vater.
 
-Die Brüder: [[Malkiram|Malkīřām]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] und [[Nedavyah|Nədavyāh]].
+Die Brüder: [[Malkiram|Malkīřām]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] und [[Nedavyah|NədavYāh]].
 
 Die Kinder: [[Zerubbavel|Zəřubbāvèl]] und [[Shimʿi-fils-de-Pedayah|Shimʿī]].
 
@@ -29,11 +29,11 @@ Die Kinder: [[Zerubbavel|Zəřubbāvèl]] und [[Shimʿi-fils-de-Pedayah|Shimʿī
 
 Fünf weitere Personen tragen ihn.
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh, Léwī, Hüter der Vorratskammern]]
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh, steht links von ʿÈzřāʾ]]
-- [[Pedayah-fils-de-Parʿosh|Pədāyāh, Sohn von Pařʿosh]]
-- [[Pedayah-fils-de-Qolayah|Pədāyāh, Sohn von Qōlāyāh]]
-- [[Pedayah-pere-de-Zevudah|Pədāyāh, Vater von Zəvūdāh]]
+- [[Pedayah-Lewi-gardien-des-reserves|PədāYāh, Léwī, Hüter der Vorratskammern]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh, steht links von ʿÈzřāʾ]]
+- [[Pedayah-fils-de-Parʿosh|PədāYāh, Sohn von Pařʿosh]]
+- [[Pedayah-fils-de-Qolayah|PədāYāh, Sohn von QōlāYāh]]
+- [[Pedayah-pere-de-Zevudah|PədāYāh, Vater von Zəvūdāh]]
 
 ## Woher wir das wissen
 
@@ -46,3 +46,5 @@ Fünf weitere Personen tragen ihn.
 — · פְּדָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6305 gehört ihnen allen.
+
+Nature : personne

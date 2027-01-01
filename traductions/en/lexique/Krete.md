@@ -37,3 +37,5 @@ It is Crete, the largest of the Greek islands, 260 kilometers long. [[Ioudaioi|Y
 ## Source
 
 G2914 · Κρήτη
+
+Nature : lieu

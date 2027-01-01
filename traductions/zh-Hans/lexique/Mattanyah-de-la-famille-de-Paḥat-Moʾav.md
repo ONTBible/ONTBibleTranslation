@@ -1,4 +1,4 @@
-# Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Mattanyāh（玛特塔恩雅¯°）
+# Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 MattanYāh（玛特塔恩雅¯°）
 
 ## 读音
 
@@ -10,23 +10,23 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Mattanyāh* / מַתַּנְיָה）（玛特塔恩雅¯°）的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
+（*MattanYāh* / מַתַּנְיָה）（玛特塔恩雅¯°）的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
 
 ## 末代王的第一个名字
 
-[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）最后的 **mèlèkh**（麦列赫），它的末代王，起初名叫 Mattanyāh（玛特塔恩雅¯°）。[[Bavel|Bāvèl]]（巴¯苇勒）的王立他坐上王位，给他另起了一个名字：[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯；*列王纪下* 24:17）。从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，这个名字还很常见。这里的这个 Mattanyāh（玛特塔恩雅¯°），是 [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（帕海思·摩¯阿¯弗）家族娶了外族女人的八个男人中的第五个（*以斯拉记* 10:30）。
+[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）最后的 **mèlèkh**（麦列赫），它的末代王，起初名叫 MattanYāh（玛特塔恩雅¯°）。[[Bavel|Bāvèl]]（巴¯苇勒）的王立他坐上王位，给他另起了一个名字：[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（齐德季伊雅¯胡¯；*列王纪下* 24:17）。从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，这个名字还很常见。这里的这个 MattanYāh（玛特塔恩雅¯°），是 [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（帕海思·摩¯阿¯弗）家族娶了外族女人的八个男人中的第五个（*以斯拉记* 10:30）。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Zattūʾ（扎特图¯′）家族的 Mattanyāh（玛特塔恩雅¯°）]]
-- [[Mattanyah-de-la-famille-de-ʿElam|ʿÉlām（蔼拉¯姆）家族的 Mattanyāh（玛特塔恩雅¯°）]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Mattanyāh（玛特塔恩雅¯°）]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh（玛特塔恩雅¯°），ʿUzzī（伍兹济¯）的曾祖父]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh（玛特塔恩雅¯°），Ḥānān（海¯纳¯恩）的祖父]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh（玛特塔恩雅¯°），Yəʿīʾél（耶依¯埃勒）的父亲]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh（玛特塔恩雅¯°），领唱赞美的人]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|Zattūʾ（扎特图¯′）家族的 MattanYāh（玛特塔恩雅¯°）]]
+- [[Mattanyah-de-la-famille-de-ʿElam|ʿÉlām（蔼拉¯姆）家族的 MattanYāh（玛特塔恩雅¯°）]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 MattanYāh（玛特塔恩雅¯°）]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh（玛特塔恩雅¯°），ʿUzzī（伍兹济¯）的曾祖父]]
+- [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh（玛特塔恩雅¯°），Ḥānān（海¯纳¯恩）的祖父]]
+- [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh（玛特塔恩雅¯°），YəʿīʾÉl（耶依¯埃勒）的父亲]]
+- [[Mattanyah-qui-entonne-la-louange|MattanYāh（玛特塔恩雅¯°），领唱赞美的人]]
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@
 — · מַתַּנְיָה
 
 叫这个名字的不止一个人；编号 4983 是他们共用的。
+
+Nature : personne

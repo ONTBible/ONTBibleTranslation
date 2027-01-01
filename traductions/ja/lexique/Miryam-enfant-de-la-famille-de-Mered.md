@@ -15,13 +15,13 @@
 
 [[Mosheh|Moshèh]]（モシェ）の[[Miryam-sœur-de-Mosheh|姉妹]]も、[[Miryam-sœur-de-Mosheh|Miřyām]]（ミㇽヤーㇺ）といいます。海を渡った後、小さな手太鼓を取って、女たちを踊らせる人です（*出エジプト記* 15:20）。
 
-もう一人のMiřyām（ミㇽヤーㇺ）のことは、わずかな言葉で終わります。「*そして彼女はMiřyām（ミㇽヤーㇺ）、[[Shammay-fils-de-Mered|Shammay]]（シャㇺマィ）、[[Yishbaḥ]]（イィㇱバʿㇵ）を身ごもった*」（*歴代誌上* 4:17）。母はおそらく[[Bityah|Bithyāh]]（ビㇲ゚ヤー）、父は[[Mered|Mèřèd]]（メレㇳ゙）です。名からすると、娘のように思えます。けれども一覧ははっきり言わず、男の子と見る人もいます。
+もう一人のMiřyām（ミㇽヤーㇺ）のことは、わずかな言葉で終わります。「*そして彼女はMiřyām（ミㇽヤーㇺ）、[[Shammay-fils-de-Mered|Shammay]]（シャㇺマィ）、[[Yishbaḥ]]（イィㇱバʿㇵ）を身ごもった*」（*歴代誌上* 4:17）。母はおそらく[[Bityah|BithYāh]]（ビㇲ゚ヤー）、父は[[Mered|Mèřèd]]（メレㇳ゙）です。名からすると、娘のように思えます。けれども一覧ははっきり言わず、男の子と見る人もいます。
 
 ## あわせて読む
 
-両親：父[[Mered|Mèřèd]]（メレㇳ゙）、母[[Bityah|Bithyāh]]（ビㇲ゚ヤー）。
+両親：父[[Mered|Mèřèd]]（メレㇳ゙）、母[[Bityah|BithYāh]]（ビㇲ゚ヤー）。
 
-兄弟：[[Shammay-fils-de-Mered|Shammay]]（シャㇺマィ）、[[Yishbaḥ]]（イィㇱバʿㇵ）、[[Yered-pere-de-Gedor|Yèřèd]]（イェレㇳ゙）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yequtiʾel|Yəqūthīʾél]]（イェ˘ʿクース゚ィーエーㇽ゚）。
+兄弟：[[Shammay-fils-de-Mered|Shammay]]（シャㇺマィ）、[[Yishbaḥ]]（イィㇱバʿㇵ）、[[Yered-pere-de-Gedor|Yèřèd]]（イェレㇳ゙）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yequtiʾel|YəqūthīʾÉl]]（イェ˘ʿクース゚ィーエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -46,3 +46,5 @@
 — · מִרְיָם
 
 この名を持つ人は何人もいます。4813番は、その全員に共通の番号です。
+
+Nature : personne

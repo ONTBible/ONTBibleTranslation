@@ -22,7 +22,7 @@ Fünfzehn von einundzwanzig Stellen stehen in den Briefen an [[Timoteos|Timotheo
 
 Nur viermal steht das Wort im Plural. Jedes Mal sind es die Lehren von Menschen oder die von *daimonia*.
 
-So zitiert [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Vergeblich verehren sie mich, denn sie lehren als* didaskalias *Gebote von Menschen*“ (*Matthäus* 15:9). Das Hebräische spricht von ihrer **yiřʾāh**, die zu einem Gebot von **ʾănāshīm** geworden ist, zu etwas Angelerntem (*Jesaja* 29:13).
+So zitiert [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] [[Yeshaʿyahu|YəshaʿYāhū]]: „*Vergeblich verehren sie mich, denn sie lehren als* didaskalias *Gebote von Menschen*“ (*Matthäus* 15:9). Das Hebräische spricht von ihrer **yiřʾāh**, die zu einem Gebot von **ʾănāshīm** geworden ist, zu etwas Angelerntem (*Jesaja* 29:13).
 
 ## Woher wir das wissen
 

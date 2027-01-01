@@ -12,7 +12,7 @@
 
 ## Aus einer anderen Stadt gekommen
 
-Yādōn wohnt nicht in [[Yerushalayim|Yəřūshālayim]]. Er wird „*der [[Meronot|Méřonothī]]*“ genannt, nach einem Ort, den man fast nicht kennt. Er bessert die Mauer aus, zusammen mit [[Melatyah|Məlatyāh]] und Männern aus [[Givʿon|Givʿōn]] und [[Mitspah|Mitspāh]] (*Nehemia* 3:7). Zur Zeit von [[Dawid|Dāwid]] war ein anderer Mann aus demselben Ort für die Eselinnen des Königs zuständig (*1. Chronik* 27:30).
+Yādōn wohnt nicht in [[Yerushalayim|Yəřūshālayim]]. Er wird „*der [[Meronot|Méřonothī]]*“ genannt, nach einem Ort, den man fast nicht kennt. Er bessert die Mauer aus, zusammen mit [[Melatyah|MəlatYāh]] und Männern aus [[Givʿon|Givʿōn]] und [[Mitspah|Mitspāh]] (*Nehemia* 3:7). Zur Zeit von [[Dawid|Dāwid]] war ein anderer Mann aus demselben Ort für die Eselinnen des Königs zuständig (*1. Chronik* 27:30).
 
 Das Ende des Verses spricht vom Sitz des Statthalters jenseits des Stromes. Das Hebräische erlaubt zwei Lesungen: Diese Männer unterstanden ihm, oder sie haben bis zu seiner Residenz ausgebessert.
 
@@ -25,3 +25,5 @@ Das Ende des Verses spricht vom Sitz des Statthalters jenseits des Stromes. Das 
 ## Source
 
 3036 · יָדוֹן
+
+Nature : personne

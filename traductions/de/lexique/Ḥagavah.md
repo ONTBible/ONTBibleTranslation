@@ -25,3 +25,5 @@ Die Söhne von Ḥăgāvāh kehren mit den anderen Dienern des Tempels aus [[Bav
 ## Source
 
 2286 · חֲגָבָה
+
+Nature : personne

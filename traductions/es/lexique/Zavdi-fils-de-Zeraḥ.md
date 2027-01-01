@@ -12,7 +12,7 @@
 
 ## La casa señalada
 
-Después de la derrota de [[ʿAi|ʿAy]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] se levanta temprano y hace avanzar a [[Yisraʾel|Yisřāʾél]], tribu por tribu. Queda señalado [[Yehudah|Yəhūdāh]]. Luego, en [[Yehudah|Yəhūdāh]], el clan de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Luego, en ese clan, la casa de Zavdī (*Josué* 7:17).
+Después de la derrota de [[ʿAi|ʿAy]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] se levanta temprano y hace avanzar a [[Yisraʾel|YisřāʾÉl]], tribu por tribu. Queda señalado [[Yehudah|Yəhūdāh]]. Luego, en [[Yehudah|Yəhūdāh]], el clan de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Luego, en ese clan, la casa de Zavdī (*Josué* 7:17).
 
 Falta hacer avanzar a los hombres de esa casa, uno por uno. La suerte cae sobre [[ʿAkhan|ʿĀkhān]], «*hijo de [[Karmi-fils-de-Zavdi|Kařmī]], hijo de Zavdī, hijo de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], de la tribu de [[Yehudah|Yəhūdāh]]*» (*Josué* 7:18). Es él quien robó lo que correspondía a **YHWH**. Zavdī es su abuelo; a él mismo no se lo acusa.
 
@@ -47,3 +47,5 @@ Otras dos personas lo llevan.
 — · זַבְדִּי
 
 Varias personas llevan este nombre; el número 2067 es el de todas ellas.
+
+Nature : personne

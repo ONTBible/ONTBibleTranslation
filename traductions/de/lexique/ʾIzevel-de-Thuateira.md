@@ -53,3 +53,5 @@ Die Königin: [[ʾIzevel|ʾĪzèvèl]]. Die Stadt: [[Thuateira|Thuateira]]. Eine
 G2403 · Ἰεζάβελ
 
 Die hebräische Nummer des Namens, 348, ist die der Königin.
+
+Nature : personne

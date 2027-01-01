@@ -17,7 +17,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, gave it full-grown an
 
 The *pař* is the animal that [[ʾAharon|ʾAhăřon]] brings in order to enter the **qodèsh** (*Leviticus* 16:3). The letter to the Hebrews has it in mind: the Anointed One entered “*not by the blood of goats and of* moskhōn, *but by his own blood*” (*Hebrews* 9:12).
 
-Near the throne, the second living being is “*like a* moskhō” (*Revelation* 4:7). In [[Yeḥezqeʾl|Yəḥèzqéʾl]], one of the four faces is that of a *shōř* (*Ezekiel* 1:10).
+Near the throne, the second living being is “*like a* moskhō” (*Revelation* 4:7). In [[Yeḥezqeʾl|YəḥèzqÉʾl]], one of the four faces is that of a *shōř* (*Ezekiel* 1:10).
 
 ## How we know this
 

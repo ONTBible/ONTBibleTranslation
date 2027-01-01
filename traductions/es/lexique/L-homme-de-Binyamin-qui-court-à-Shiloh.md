@@ -2,7 +2,7 @@
 
 ## Corre desde la batalla
 
-[[Yisraʾel|Yisřāʾél]] acaba de ser derrotado por los [[Pelishtim|Pəlishtīm]]. Un hombre de la tribu de [[Binyamin|Binyāmin]] deja las filas y corre hasta [[Shiloh]], el mismo día. Tiene la ropa desgarrada y tierra sobre la cabeza (*1 Samuel* 4:12). Son señales de duelo. El texto no dice su nombre.
+[[Yisraʾel|YisřāʾÉl]] acaba de ser derrotado por los [[Pelishtim|Pəlishtīm]]. Un hombre de la tribu de [[Binyamin|Binyāmin]] deja las filas y corre hasta [[Shiloh]], el mismo día. Tiene la ropa desgarrada y tierra sobre la cabeza (*1 Samuel* 4:12). Son señales de duelo. El texto no dice su nombre.
 
 ## El que no ve
 
@@ -12,7 +12,7 @@ El hombre se apresura entonces a ir hacia él. Se presenta: «*Soy yo el que lle
 
 ## Cuatro noticias
 
-[[ʿEli-kohen-à-Shiloh|ʿÉlī]] pregunta: «*¿Cómo ha sido la cosa, hijo mío?*» El hombre lo dice todo de un tirón. [[Yisraʾel|Yisřāʾél]] ha huido. El pueblo ha sufrido una gran matanza. «*También tus dos hijos han muerto, [[Ḥofni|Ḥofnī]] y [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], y el arca de **ʾĔlohīm** ha sido tomada*» (*1 Samuel* 4:17).
+[[ʿEli-kohen-à-Shiloh|ʿÉlī]] pregunta: «*¿Cómo ha sido la cosa, hijo mío?*» El hombre lo dice todo de un tirón. [[Yisraʾel|YisřāʾÉl]] ha huido. El pueblo ha sufrido una gran matanza. «*También tus dos hijos han muerto, [[Ḥofni|Ḥofnī]] y [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], y el arca de **ʾĔlohīm** ha sido tomada*» (*1 Samuel* 4:17).
 
 El anciano escucha hasta el final. ==Es al oír la palabra «arca» cuando cae de su asiento==, hacia atrás, y se rompe la nuca (*1 Samuel* 4:18). El texto llama al corredor *məvasséř*, «el que trae el anuncio». De costumbre, esa palabra sirve más bien para una buena noticia. No se sabe qué fue después de ese hombre.
 
@@ -23,3 +23,5 @@ El anciano escucha hasta el final. ==Es al oír la palabra «arca» cuando cae d
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

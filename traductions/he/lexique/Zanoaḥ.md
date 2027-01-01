@@ -39,3 +39,5 @@
 ## Source
 
 2182 · זָנוֹחַ
+
+Nature : lieu

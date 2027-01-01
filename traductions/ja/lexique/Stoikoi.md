@@ -40,3 +40,5 @@ Stoikoiと[[Epikoureioi]]（エピクーレイオイ′）の何人かが、広�
 ## Source
 
 G4770 · Στοϊκός
+
+Nature : peuple

@@ -26,7 +26,7 @@ But Géřəshom is the son of [[Mosheh|Moshèh]]. In Hebrew, a single letter sep
 
 ## The keepers of the treasuries
 
-In [[Dawid|Dāwid]]'s time, another descendant, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], is in charge of the treasuries of the house of **YHWH** (*1 Chronicles* 26:24). “Son of Géřəshom” means here that he is from his family, several generations later.
+In [[Dawid|Dāwid]]'s time, another descendant, [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], is in charge of the treasuries of the house of **YHWH** (*1 Chronicles* 26:24). “Son of Géřəshom” means here that he is from his family, several generations later.
 
 ## See also
 
@@ -34,7 +34,7 @@ Parents: [[Mosheh|Moshèh]], the father, and [[Tsipporah|Tsippořāh]], the moth
 
 Brother: [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]].
 
-Children: [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]] and [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]].
+Children: [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]] and [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]].
 
 ## The same name
 
@@ -55,3 +55,5 @@ One other person bears it.
 — · גֵּרְשֹׁם
 
 Several people bear this name; the number 1647 belongs to all of them.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Pařʿosh（パㇽʿオㇱ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
+# Pařʿosh（パㇽʿオㇱ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
@@ -14,7 +14,7 @@
 
 ## いつも先頭
 
-[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った一族を数えると、[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（パㇽʿオㇱ）が最初で、2172人です（*エズラ記* 2:3）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代、民の長たちが誓約に印を押すときも、最初はやはりPařʿosh（パㇽʿオㇱ）です（*ネヘミヤ記* 10:15 (10:14)）。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った一族を数えると、[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（パㇽʿオㇱ）が最初で、2172人です（*エズラ記* 2:3）。[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代、民の長たちが誓約に印を押すときも、最初はやはりPařʿosh（パㇽʿオㇱ）です（*ネヘミヤ記* 10:15 (10:14)）。
 
 その二つの間には、何世代もが過ぎています。印を押す長は、先祖の名をもらった人かもしれませんし、一族の名で署名しているのかもしれません。本文は何も言っていません。
 
@@ -23,8 +23,8 @@
 ほかに3人がこの名を持っています。
 
 - [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh（パㇽʿオㇱ）、最初に帰還した一族の先祖]]
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh（パㇽʿオㇱ）、Zəkhařyāh（ゼ˘ッハㇽヤー）の先祖]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh（パㇽʿオㇱ）、Pədāyāh（ペ˘ダーヤー）の父]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh（パㇽʿオㇱ）、ZəkhařYāh（ゼ˘ッハㇽヤー）の先祖]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh（パㇽʿオㇱ）、PədāYāh（ペ˘ダーヤー）の父]]
 
 ## どうして分かるのか
 
@@ -38,3 +38,5 @@
 — · פַּרְעֹשׁ
 
 この名を持つ人は何人もいます。6551番は、その全員に共通の番号です。
+
+Nature : personne · peuple

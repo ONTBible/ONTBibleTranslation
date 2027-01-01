@@ -40,3 +40,5 @@ Drei weitere Personen tragen ihn.
 — · פֶּלֶת
 
 Mehrere Personen tragen diesen Namen; die Nummer 6431 gehört ihnen allen.
+
+Nature : personne

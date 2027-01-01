@@ -15,7 +15,7 @@ Un soldado sale del combate y retrocede hacia los suyos. En los viejos relatos g
 
 ### Cuando se acerca el peligro
 
-[[Mattityahu|Mattithyāhū]] tiene diez de los catorce usos, y en él el verbo sigue a menudo a una amenaza. Los magos se retiran por otro camino (*Mateo* 2:12). [[Yosef-epoux-de-Miryam|Yōséf]] se levanta de noche y se retira a [[Mitsrayim|Mitsřayim]] con el niño y su madre (*Mateo* 2:14). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se entera de que quieren acabar con él, y «*se retiró de allí*» (*Mateo* 12:15).
+[[Mattityahu|MattithYāhū]] tiene diez de los catorce usos, y en él el verbo sigue a menudo a una amenaza. Los magos se retiran por otro camino (*Mateo* 2:12). [[Yosef-epoux-de-Miryam|Yōséf]] se levanta de noche y se retira a [[Mitsrayim|Mitsřayim]] con el niño y su madre (*Mateo* 2:14). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se entera de que quieren acabar con él, y «*se retiró de allí*» (*Mateo* 12:15).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, ofrece pocos casos: ocho comparados, cinco de ellos por verbos que significan «huir». Así se aleja [[Mosheh|Moshèh]] cuando el **mèlèkh** de [[Mitsrayim|Mitsřayim]] quiere matarlo (*Éxodo* 2:15).
 

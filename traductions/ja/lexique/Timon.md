@@ -26,3 +26,5 @@ Timōn（ティモーン）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ル
 G5096 · Τίμων
 
 この名は、新約聖書のギリシア語からしか伝わっていません：Τίμων。
+
+Nature : personne

@@ -26,13 +26,13 @@ Das Haus von [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] endet dort. Ein Kapit
 
 Noch einmal vergehen Jahrhunderte. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] führt eine Gruppe von [[Bavel|Bāvèl]] nach [[Yerushalayim|Yəřūshālayim]] zurück. Er lagert am Ufer des Flusses [[ʾAhawaʾ|ʾAhăwāʾ]], zählt seine Leute und merkt, dass er niemanden aus dem Stamm [[Lewi|Léwī]] hat, der im Haus von **ʾĔlohīm** dienen könnte.
 
-Er schickt nach Leuten. Man bringt ihm „*einen klugen Mann, von den Söhnen von Maḥlī*“: [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], mit seinen Söhnen und Brüdern, achtzehn Personen (*Esra* 8:18). ==Der Name Maḥlī dient nach dem Exil noch immer dazu, zu sagen, woher ein Mann kommt.==
+Er schickt nach Leuten. Man bringt ihm „*einen klugen Mann, von den Söhnen von Maḥlī*“: [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]], mit seinen Söhnen und Brüdern, achtzehn Personen (*Esra* 8:18). ==Der Name Maḥlī dient nach dem Exil noch immer dazu, zu sagen, woher ein Mann kommt.==
 
 ## Siehe auch
 
 Das Haus: [[Merari|Məřāřī]], der Vater.
 
-Die Brüder: [[Mushi|Mūshī]] und [[Yaʿaziyyahu|Yaʿăziyyāhū]].
+Die Brüder: [[Mushi|Mūshī]] und [[Yaʿaziyyahu|YaʿăziYYāhū]].
 
 Die Kinder: [[Livni-fils-de-Maḥli|Livnī]], [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] und [[Qish-fils-de-Maḥli|Qīsh]].
 
@@ -54,3 +54,5 @@ Eine weitere Person trägt ihn.
 — · מַחְלִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 4249 gehört ihnen allen.
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 Un niño tiene ocho días. El griego puede decirlo en una palabra, (*oktaēmeros* / ὀκταήμερος), hecha de *oktō*, «ocho», y de *hēmera*, «día».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] enumera sus títulos, y este va el primero: «*para la* **mīlāh**, oktaēmeros, *del linaje de* [[Yisraʾel|Yisřāʾél]], *de la tribu de* [[Binyamin|Binyāmin]]» (*Filipenses* 3:5).
+[[Shaʾul-de-Tarsos|Shāʾūl]] enumera sus títulos, y este va el primero: «*para la* **mīlāh**, oktaēmeros, *del linaje de* [[Yisraʾel|YisřāʾÉl]], *de la tribu de* [[Binyamin|Binyāmin]]» (*Filipenses* 3:5).
 
 Es la edad que **ʾĔlohīm** le fija a [[ʾAvraham|ʾAvřāhām]] para la **mīlāh** (*Génesis* 17:12). El hebreo dice allí «un hijo de ocho días». [[Shaʾul-de-Tarsos|Shāʾūl]], pues, la recibió recién nacido, en el día prescrito.
 

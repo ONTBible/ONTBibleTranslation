@@ -24,3 +24,5 @@ Die [[Netinim|nəthīnīm]], die dem Tempel „gegebenen“ Diener, werden bei d
 ## Source
 
 2412 · חֲטִיפָא
+
+Nature : personne

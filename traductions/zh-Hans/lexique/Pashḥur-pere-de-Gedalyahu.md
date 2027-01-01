@@ -1,4 +1,4 @@
-# Pashḥūř（帕什户¯尔），Gədalyāhū（葛达勒雅¯胡¯）的父亲
+# Pashḥūř（帕什户¯尔），GədalYāhū（葛达勒雅¯胡¯）的父亲
 
 ## 读音
 
@@ -15,13 +15,13 @@
 
 ## 一节里有两个 Pashḥūř（帕什户¯尔）
 
-*耶利米书* 38:1 提到“*Pashḥūř（帕什户¯尔）的儿子 [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]*（葛达勒雅¯胡¯）”，稍后又提到“[[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]（玛勒基伊雅¯°）*的儿子 [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]*（帕什户¯尔）”。前一个是 [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]（葛达勒雅¯胡¯）的父亲；后一个属于要置 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）于死地的那伙人。
+*耶利米书* 38:1 提到“*Pashḥūř（帕什户¯尔）的儿子 [[Gedalyahu-fils-de-Pashḥur|GədalYāhū]]*（葛达勒雅¯胡¯）”，稍后又提到“[[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh]]（玛勒基伊雅¯°）*的儿子 [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]*（帕什户¯尔）”。前一个是 [[Gedalyahu-fils-de-Pashḥur|GədalYāhū]]（葛达勒雅¯胡¯）的父亲；后一个属于要置 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）于死地的那伙人。
 
-[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]（葛达勒雅¯胡¯）的父亲，就是给 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）上枷的那个 **kohén**（科亥恩），[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]]（以姆梅尔）的儿子 [[Pashḥur-fils-d-ʾImmer|Pashḥūř]]（帕什户¯尔）吗？那么儿子就是接着父亲的争端继续下去。这有可能，但文本没有说。
+[[Gedalyahu-fils-de-Pashḥur|GədalYāhū]]（葛达勒雅¯胡¯）的父亲，就是给 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）上枷的那个 **kohén**（科亥恩），[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]]（以姆梅尔）的儿子 [[Pashḥur-fils-d-ʾImmer|Pashḥūř]]（帕什户¯尔）吗？那么儿子就是接着父亲的争端继续下去。这有可能，但文本没有说。
 
 ## 另见
 
-儿子：[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]（葛达勒雅¯胡¯）。
+儿子：[[Gedalyahu-fils-de-Pashḥur|GədalYāhū]]（葛达勒雅¯胡¯）。
 
 ## 同名的人
 
@@ -29,7 +29,7 @@
 
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř（帕什户¯尔），一个 kohănīm（科哈˘尼¯姆）家族的祖先]]
 - [[Pashḥur-fils-d-ʾImmer|Pashḥūř（帕什户¯尔），ʾImméř（以姆梅尔）的儿子]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř（帕什户¯尔），Malkiyyāh（玛勒基伊雅¯°）的儿子，Tsidqiyyāhū（齐德季伊雅¯胡¯）所差的人]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř（帕什户¯尔），MalkiYYāh（玛勒基伊雅¯°）的儿子，TsidqiYYāhū（齐德季伊雅¯胡¯）所差的人]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř（帕什户¯尔），在誓约上盖印的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
@@ -44,3 +44,5 @@
 — · פַּשְׁחוּר
 
 叫这个名字的不止一个人；编号 6583 是他们共用的。
+
+Nature : personne

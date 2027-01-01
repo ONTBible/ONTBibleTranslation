@@ -24,15 +24,15 @@ The kings of [[Kenaʿan|Kənaʿan]] fight there against [[Devorah|Dəvōřāh]] 
 
 [[Shelomoh|Shəlomoh]] builds it, with [[Ḥātsōř]] and [[Gezer|Gèzèř]] (*1 Kings* 9:15).
 
-Two kings of [[Yehudah|Yəhūdāh]] are struck there, or die there. [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], wounded, flees there and dies there (*2 Kings* 9:27). And [[Yoʾshiyyāhū]] goes up there to meet [[Pařʿoh]] [[Nekho|Nəkhō]], ==who sends him word not to stand in the way==. He goes all the same, in disguise, and the archers hit him ==in the plain of Məgiddō== (*2 Chronicles* 35:21-23).
+Two kings of [[Yehudah|Yəhūdāh]] are struck there, or die there. [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], wounded, flees there and dies there (*2 Kings* 9:27). And [[YoʾshiYYāhū]] goes up there to meet [[Pařʿoh]] [[Nekho|Nəkhō]], ==who sends him word not to stand in the way==. He goes all the same, in disguise, and the archers hit him ==in the plain of Məgiddō== (*2 Chronicles* 35:21-23).
 
 The two accounts do not tell the same end. *2 Kings* 23:29-30 has him die at Məgiddō, and brought back dead. *2 Chronicles* 35:24 brings him back wounded to [[Yerushalayim|Yəřūshālayim]], where he dies, and all [[Yehudah|Yəhūdāh]] weeps for him.
 
 ### The plain of mourning
 
-The **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] announces a day when people will weep in [[Yerushalayim|Yəřūshālayim]] ==like the mourning of [[Hadad-Rimmon|Hădad-Řimmōn]] in the plain of Məgiddōn== (*Zechariah* 12:11), with the form in *n*. Which mourning is this? ==The text does not say.==
+The **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] announces a day when people will weep in [[Yerushalayim|Yəřūshālayim]] ==like the mourning of [[Hadad-Rimmon|Hădad-Řimmōn]] in the plain of Məgiddōn== (*Zechariah* 12:11), with the form in *n*. Which mourning is this? ==The text does not say.==
 
-The Targum puts two mournings there: that of king [[ʾAḥʾav|ʾAḥʾāv]], killed by a man named [[Hadad-Rimmon|Hădad-Řimmōn]], and that of [[Yoʾshiyyāhū]], killed in the plain of Məgiddō. Others think of a rite for a god, because the name joins two names of storm gods: Hădad, and *Rammânu*, as the Assyrians called him.
+The Targum puts two mournings there: that of king [[ʾAḥʾav|ʾAḥʾāv]], killed by a man named [[Hadad-Rimmon|Hădad-Řimmōn]], and that of [[YoʾshiYYāhū]], killed in the plain of Məgiddō. Others think of a rite for a god, because the name joins two names of storm gods: Hădad, and *Rammânu*, as the Assyrians called him.
 
 ### Har Məgiddō
 
@@ -50,7 +50,7 @@ The *n* at the end is not in the form *Məgiddō*, but *Zechariah* writes it too
 
 ## See also
 
-Those who fight there: [[Devorah|Dəvōřāh]], [[Yoʾshiyyāhū]]. The one who builds it: [[Shelomoh|Shəlomoh]], with [[Ḥātsōř]].
+Those who fight there: [[Devorah|Dəvōřāh]], [[YoʾshiYYāhū]]. The one who builds it: [[Shelomoh|Shəlomoh]], with [[Ḥātsōř]].
 
 ## How we know this
 
@@ -68,3 +68,5 @@ Megiddon
 
 4023 · מְגִדּוֹ
 G717 · Ἁρμαγεδών
+
+Nature : lieu

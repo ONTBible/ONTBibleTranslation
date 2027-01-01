@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · יְדוּתוּן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3038 gehört ihnen allen.
+
+Nature : personne

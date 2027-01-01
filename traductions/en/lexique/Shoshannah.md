@@ -37,3 +37,5 @@ The Hebrew word is the name of a flower, the lily. Greek keeps its sounds and do
 G4677 · Σουσάννα
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

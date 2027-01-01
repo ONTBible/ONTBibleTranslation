@@ -16,7 +16,7 @@ Un barco bordea la costa. [[Shaʾul-de-Tarsos|Shāʾūl]] eligió hacer la etapa
 
 En pasiva, alguien es tomado, y llevado hacia lo alto. Así [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] es «*llevado de junto a ustedes al* **shāmayim**» (*Hechos de los Apóstoles* 1:11). ==La forma del verbo dice que alguien lo toma.== El final del mismo versículo dice también que lo vieron «*ir*». Lo uno no borra lo otro.
 
-La Septuaginta, la traducción griega de la Biblia hebrea, tenía ya este verbo para [[ʾEliyyahu|ʾÉliyyāhū]], arrebatado en la tempestad. El hebreo dice ahí simplemente «tomado» (*2 Reyes* 2:10), del verbo *lāqaḥ*.
+La Septuaginta, la traducción griega de la Biblia hebrea, tenía ya este verbo para [[ʾEliyyahu|ʾÉliYYāhū]], arrebatado en la tempestad. El hebreo dice ahí simplemente «tomado» (*2 Reyes* 2:10), del verbo *lāqaḥ*.
 
 ### El hebreo levanta y lleva
 

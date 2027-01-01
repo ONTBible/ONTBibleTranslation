@@ -24,3 +24,5 @@ Makhnadvay（玛赫纳德瓦伊）不像圣经里的任何一个名字，而且�
 ## Source
 
 4367 · מַכְנַדְבַי
+
+Nature : personne

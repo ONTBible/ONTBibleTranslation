@@ -14,7 +14,7 @@
 
 ʿĀzāz gehört zum Stamm [[Reʾuven|Řəʾūvén]]. Sein Sohn [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]] bewohnt ein großes Gebiet im Osten des Salzmeers, „*in [[ʿAroʿer|ʿĂřoʿéř]] und bis nach [[Nevo|Nəvō]] und [[Baʿal-Meʿon|Baʿal Məʿōn]]*“ (*1. Chronik* 5:8).
 
-Hatte ʿĀzāz dieses Land schon? Der Text spricht nur von seinem Sohn. Danach geht er zwei Generationen zurück: ʿĀzāz ist der Sohn von [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]], dem Sohn von [[Yoʾel-pere-de-Shemaʿ|Yōʾél]]. Er ist der Einzige in der Bibel, der diesen Namen trägt.
+Hatte ʿĀzāz dieses Land schon? Der Text spricht nur von seinem Sohn. Danach geht er zwei Generationen zurück: ʿĀzāz ist der Sohn von [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]], dem Sohn von [[Yoʾel-pere-de-Shemaʿ|YōʾÉl]]. Er ist der Einzige in der Bibel, der diesen Namen trägt.
 
 ## Siehe auch
 
@@ -31,3 +31,5 @@ Der Sohn: [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]].
 ## Source
 
 5811 · עָזָז
+
+Nature : personne

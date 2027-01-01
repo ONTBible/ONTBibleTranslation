@@ -15,13 +15,13 @@
 
 Yōḥāʾ ist der letzte der neun Söhne von [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Nach ihm nennt der Text endlich den Namen des Vaters: „*Söhne von [[Beriʿah-chef-à-ʾAyyalon|Bəřīʿāh]]*“ (*1. Chronik* 8:16). Man muss also bis zu Yōḥāʾ kommen, um zu wissen, wessen Söhne die acht ersten sind.
 
-Nur ein einziger anderer Mann trägt diesen Namen. Es ist [[Yoḥaʾ-fils-de-Shimri|ein Kämpfer von Dāwid]], der mit seinem Bruder [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] genannt wird (*1. Chronik* 11:45).
+Nur ein einziger anderer Mann trägt diesen Namen. Es ist [[Yoḥaʾ-fils-de-Shimri|ein Kämpfer von Dāwid]], der mit seinem Bruder [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]] genannt wird (*1. Chronik* 11:45).
 
 ## Siehe auch
 
 Das Haus: [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], der Vater.
 
-Die Brüder: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]] und [[Yishpah|Yishpāh]].
+Die Brüder: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]] und [[Yishpah|Yishpāh]].
 
 ## Derselbe Name
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · יוֹחָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 3109 gehört ihnen allen.
+
+Nature : personne

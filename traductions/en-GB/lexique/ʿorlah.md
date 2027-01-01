@@ -36,7 +36,7 @@ A mouth, an ear, a **lév**: each time, ==something is there, whole, and it is n
 
 The word can wound. The sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] say that giving their sister to a man who has his ==**ʿořlāh**== would be “*a shame*” for them (*Genesis* 34:14). And when [[Dawid|Dāwid]] speaks of [[Golyat|Golyāth]], he says: “*this [[Pelishtim|Pəlishtī]], this* **ʿāřél**” (*1 Samuel* 17:26). ==The word does draw a border between peoples.==
 
-But [[Yirmeyahu|Yiřməyāhū]] turns the insult back on his own people. He names [[Mitsrayim|Mitsřayim]], [[Yehudah|Yəhūdāh]], [[ʾEdom|ʾĔdōm]], [[ʿAmmon|ʿAmmōn]] and [[Moʾav|Mōʾāv]], all in one breath, and he ends: “*all the house of [[Yisraʾel|Yisřāʾél]] is **ʿāřél** of* **lév**” (*Jeremiah* 9:25 (9:26)). To carry the sign in the flesh is not enough. ==The sign is still awaited deeper down, where a person decides.==
+But [[Yirmeyahu|YiřməYāhū]] turns the insult back on his own people. He names [[Mitsrayim|Mitsřayim]], [[Yehudah|Yəhūdāh]], [[ʾEdom|ʾĔdōm]], [[ʿAmmon|ʿAmmōn]] and [[Moʾav|Mōʾāv]], all in one breath, and he ends: “*all the house of [[Yisraʾel|YisřāʾÉl]] is **ʿāřél** of* **lév**” (*Jeremiah* 9:25 (9:26)). To carry the sign in the flesh is not enough. ==The sign is still awaited deeper down, where a person decides.==
 
 ## How we know this
 

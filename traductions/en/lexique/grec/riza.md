@@ -18,7 +18,7 @@ The sun comes up on a young shoot, it is scorched, and “*because it had no* ri
 
 The Hebrew underneath is almost always (*shořèsh* / שֹׁרֶשׁ | *riza* / ῥίζα), “root”: 12 of the 15 uses compared in the Septuagint.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] announces the *shořèsh* of [[Yishai|Yishay]], standing like a signal for the peoples (*Isaiah* 11:10). [[Shaʾul-de-Tarsos|Shāʾūl]] quotes him: “*There will be the* riza *of* [[Yishai|Yishay]]” (*Romans* 15:12). [[Yishai|Yishay]] is the father of [[Dawid|Dāwid]]. ==Here the root is what comes up from the stump==, a new shoot.
+[[Yeshaʿyahu|YəshaʿYāhū]] announces the *shořèsh* of [[Yishai|Yishay]], standing like a signal for the peoples (*Isaiah* 11:10). [[Shaʾul-de-Tarsos|Shāʾūl]] quotes him: “*There will be the* riza *of* [[Yishai|Yishay]]” (*Romans* 15:12). [[Yishai|Yishay]] is the father of [[Dawid|Dāwid]]. ==Here the root is what comes up from the stump==, a new shoot.
 
 Revelation keeps the picture and doubles it. There [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “*I am the* riza *and the descendant of* [[Dawid|Dāwid]]” (*Revelation* 22:16).
 

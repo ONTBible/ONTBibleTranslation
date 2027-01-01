@@ -32,7 +32,7 @@ Maʿăkhāh（マʿア˘ッハー）は、妻より低い立場で[[Kalev-fils-d
 - [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh（マʿア˘ッハー）、Nāḥōř（ナーʿホーㇽ）の子]]
 - [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh（マʿア˘ッハー）、Givʿōn（ギヴʿオーン）の父の妻]]
 - [[Maʿakhah-fille-de-Talmay|Maʿăkhāh（マʿア˘ッハー）、Talmay（タㇽ゚マィ）の娘]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（マʿア˘ッハー）、ʾĂviyyāh（ア˘ヴィッヤー）の母]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（マʿア˘ッハー）、ʾĂviYYāh（ア˘ヴィッヤー）の母]]
 - [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh（マʿア˘ッハー）、Ḥānān（ʿハーナーン）の親]]
 - [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh（マʿア˘ッハー）、Mākhīř（マーッヒーㇽ）のʾishshāh（イッシャー）]]
 
@@ -48,3 +48,5 @@ Maʿăkhāh（マʿア˘ッハー）は、妻より低い立場で[[Kalev-fils-d
 — · מַעֲכָה
 
 この名を持つ人は何人もいます。4601番は、その全員に共通の番号です。
+
+Nature : personne

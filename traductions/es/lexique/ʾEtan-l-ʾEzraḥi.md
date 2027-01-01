@@ -45,3 +45,5 @@ Otras dos personas lo llevan.
 — · אֵיתָן
 
 Varias personas llevan este nombre; el número 387 es el de todas ellas.
+
+Nature : personne

@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · *(in keinem hebräischen Text belegt)*
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Σαλώμη.
+
+Nature : personne

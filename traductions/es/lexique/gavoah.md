@@ -16,7 +16,7 @@ Las aguas del **mabbūl** suben. Levantan el arca, cubren el suelo, siguen subie
 
 ## Lo que es alto
 
-Mira a qué suele acompañar. Murallas, las de las ciudades del [[Bashan|Bāshān]] (*Deuteronomio* 3:5). Puertas, torres, colinas. Un poste de cincuenta codos levantado para colgar a un hombre (*Ester* 5:14). El altar de madera que ve [[Yeḥezqeʾl|Yəḥèzqéʾl]], de «*tres codos de alto*» (*Ezequiel* 41:22).
+Mira a qué suele acompañar. Murallas, las de las ciudades del [[Bashan|Bāshān]] (*Deuteronomio* 3:5). Puertas, torres, colinas. Un poste de cincuenta codos levantado para colgar a un hombre (*Ester* 5:14). El altar de madera que ve [[Yeḥezqeʾl|YəḥèzqÉʾl]], de «*tres codos de alto*» (*Ezequiel* 41:22).
 
 Y este versículo, en un canto que da la vuelta al mundo y le da a cada uno su sitio:
 
@@ -32,9 +32,9 @@ Como en español, la palabra vale para una montaña, para un hombre de buena est
 
 Cuando la altura está por dentro, el hebreo señala el lugar: «*alto de **lév***» (*gəvah lév* / גְּבַהּ לֵב), *Proverbios* 16:5. La Reina-Valera de 1909 traduce «*altivo de corazón*». O son los ojos, o la **řūaḥ**: «*más vale una **řūaḥ** paciente que una **řūaḥ** alta*» (*Eclesiastés* 7:8).
 
-## El error de Shəmūʾél
+## El error de ShəmūʾÉl
 
-[[Shemuʾel|Shəmūʾél]] va a casa de [[Yishai|Yishay]] a designar un rey. Ve entrar al hijo mayor, alto, fuerte, y piensa: es este. **YHWH** lo detiene:
+[[Shemuʾel|ShəmūʾÉl]] va a casa de [[Yishai|Yishay]] a designar un rey. Ve entrar al hijo mayor, alto, fuerte, y piensa: es este. **YHWH** lo detiene:
 
 > «*No mires su apariencia, ni su alta **qōmāh**, porque lo he descartado. El **ʾādām** ve lo que está ante los ojos, y **YHWH** ve el **lévāv**.*»
 

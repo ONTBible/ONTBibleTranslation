@@ -15,7 +15,7 @@
 
 That is the real question, and ==the ONT does not decide it==.
 
-The book opens like this: “*burden of the word of* **YHWH** *to* [[Yisřāʾél]], *by the hand of Malʾākhī*” (*Malachi* 1:1). Nothing else — no father, no town, no king. And in the third chapter, **YHWH** says: “*look, I am sending* malʾākhī” — ==the one I send, the same word, the same letters== (*Malachi* 3:1).
+The book opens like this: “*burden of the word of* **YHWH** *to* [[YisřāʾÉl]], *by the hand of Malʾākhī*” (*Malachi* 1:1). Nothing else — no father, no town, no king. And in the third chapter, **YHWH** says: “*look, I am sending* malʾākhī” — ==the one I send, the same word, the same letters== (*Malachi* 3:1).
 
 So the title has been read in two ways. ==A man who had this name==. Or ==an anonymous book that took for its name the word from its third chapter==.
 
@@ -29,11 +29,11 @@ Then the announcement: a messenger who prepares the way, and suddenly the master
 
 ## The last page of the Nəvīʾīm
 
-In the order of the ONT, his book closes the **Nəvīʾīm**, and its last words open forward: “*look, I am sending you* [[ʾÉliyyāhū]] *the* **nāvīʾ**, *before the day of* **YHWH** *comes*”, and he will bring back ==the **lév** of the fathers to the sons, and the **lév** of the sons to their fathers== (*Malachi* 3:23-24 (4:5-6)).
+In the order of the ONT, his book closes the **Nəvīʾīm**, and its last words open forward: “*look, I am sending you* [[ʾÉliYYāhū]] *the* **nāvīʾ**, *before the day of* **YHWH** *comes*”, and he will bring back ==the **lév** of the fathers to the sons, and the **lév** of the sons to their fathers== (*Malachi* 3:23-24 (4:5-6)).
 
-This is exactly what [[Gavřīʾél]] says to [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] about the son who is going to be born to him: he will go ==in the **řūaḥ** and the power of [[ʾÉliyyāhū]]==, to bring back the **lév** of the fathers to the children (*Luke* 1:17). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] will say it of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: ==it is about him that it is written== “*look, I am sending my messenger before your face*” (*Matthew* 11:10).
+This is exactly what [[GavřīʾÉl]] says to [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] about the son who is going to be born to him: he will go ==in the **řūaḥ** and the power of [[ʾÉliYYāhū]]==, to bring back the **lév** of the fathers to the children (*Luke* 1:17). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] will say it of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: ==it is about him that it is written== “*look, I am sending my messenger before your face*” (*Matthew* 11:10).
 
-And ==the Greek manuscripts differ== on whom this verse is attributed to in *Mark* 1:2, where some introduce it with “*as it is written in* [[Yeshaʿyahu|Yəshaʿyāhū]] *the* **nāvīʾ**”, and others with “*in the* **nəvīʾīm**”. Yet the text quoted first is the one from Malʾākhī.
+And ==the Greek manuscripts differ== on whom this verse is attributed to in *Mark* 1:2, where some introduce it with “*as it is written in* [[Yeshaʿyahu|YəshaʿYāhū]] *the* **nāvīʾ**”, and others with “*in the* **nəvīʾīm**”. Yet the text quoted first is the one from Malʾākhī.
 
 ## The book that bears this name
 
@@ -43,7 +43,7 @@ And ==the Greek manuscripts differ== on whom this verse is attributed to in *Mar
 
 The word in his name: **malʾākh**. And what separates a **malʾākh** from a **nāvīʾ**: [[Ḥaggai|Ḥaggay]], whom one verse calls ==*malʾākh* **YHWH**==.
 
-The one he announces: [[ʾÉliyyāhū]]. The one in whom the Bəsōřōth see him coming: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
+The one he announces: [[ʾÉliYYāhū]]. The one in whom the Bəsōřōth see him coming: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
 
 ## How we know this
 
@@ -56,3 +56,5 @@ The one he announces: [[ʾÉliyyāhū]]. The one in whom the Bəsōřōth see hi
 ## Source
 
 4401 · מַלְאָכִי
+
+Nature : personne

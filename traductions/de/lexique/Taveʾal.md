@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Tāvəʾal* / טָבְאַל), so geschrieben, scheint „zu nichts gut“ zu bedeuten. Ein einziger Vokal trennt ihn von [[Taveʾel|Tāvəʾél]], einem Namen, in dem man „**ʾÉl** ist gut“ hört (*Esra* 4:7).
+(*Tāvəʾal* / טָבְאַל), so geschrieben, scheint „zu nichts gut“ zu bedeuten. Ein einziger Vokal trennt ihn von [[Taveʾel|TāvəʾÉl]], einem Namen, in dem man „**ʾÉl** ist gut“ hört (*Esra* 4:7).
 
 ## Ein Ersatzkönig
 
-Der **mèlèkh** von [[ʾAram|ʾĂřām]] und der von [[Yisraʾel|Yisřāʾél]] haben einen Plan: gegen [[Yehudah|Yəhūdāh]] hinaufziehen, eine Bresche schlagen und dort „*den Sohn von Tāvəʾal*“ zum König machen (*Jesaja* 7:6). Er würde den Platz von [[ʾAḥaz|ʾĀḥāz]] einnehmen, dem **mèlèkh** von [[Yerushalayim|Yəřūshālayim]].
+Der **mèlèkh** von [[ʾAram|ʾĂřām]] und der von [[Yisraʾel|YisřāʾÉl]] haben einen Plan: gegen [[Yehudah|Yəhūdāh]] hinaufziehen, eine Bresche schlagen und dort „*den Sohn von Tāvəʾal*“ zum König machen (*Jesaja* 7:6). Er würde den Platz von [[ʾAḥaz|ʾĀḥāz]] einnehmen, dem **mèlèkh** von [[Yerushalayim|Yəřūshālayim]].
 
 Man weiß nicht, wer Tāvəʾal ist, und nicht einmal, wie sein Sohn heißt. Vielleicht war er ein Mann aus [[ʾAram|ʾĂřām]]. Die Antwort von **YHWH** folgt sofort: „*Das wird nicht bestehen, das wird nicht sein*“ (*Jesaja* 7:7).
 
@@ -29,3 +29,5 @@ Man weiß nicht, wer Tāvəʾal ist, und nicht einmal, wie sein Sohn heißt. Vie
 — · טָבְאַל
 
 Mehrere Personen tragen diesen Namen; die Nummer 2870 gehört ihnen allen.
+
+Nature : personne

@@ -12,7 +12,7 @@ Un paso, y luego otro: (*probainō* / προβαίνω) es ir más adelante. A l
 
 ### Avanzar en los días
 
-También se avanza en edad. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] y [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] no tenían hijos, y los dos estaban «probebēkotes *en sus días*» (*Lucas* 1:7). El mismo giro sirve para [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], «*avanzada en muchos días*» (*Lucas* 2:36).
+También se avanza en edad. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] y [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] no tenían hijos, y los dos estaban «probebēkotes *en sus días*» (*Lucas* 1:7). El mismo giro sirve para [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], «*avanzada en muchos días*» (*Lucas* 2:36).
 
 El giro viene de la Biblia hebrea. En la Septuaginta, su traducción griega, los seis usos comparados corresponden todos a (*bōʾ* / בּוֹא | *probainō* / προβαίνω), «venir», «entrar». [[ʾAvraham|ʾAvřāhām]] y [[Sarah|Sāřāh]] son allí viejos, «*bāʾīm ba-yāmīm*» (*Génesis* 18:11): palabra por palabra, ==entrados en los días==, casi como decimos «entrados en años». El relato de *Lucas* habla de esta pareja anciana con las palabras de la otra.
 

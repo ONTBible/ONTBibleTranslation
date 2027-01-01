@@ -42,3 +42,5 @@
 G184 · Ἁκελδαμάχ
 
 Langue : araméen
+
+Nature : lieu

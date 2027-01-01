@@ -13,15 +13,15 @@
 
 ## そこから来た二人の男
 
-一人目は[[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]]（イェʿㇸデ˘ヤーフー）です。[[Dawid|Dāwid]]（ダーウィㇳ゙）の雌ろばの世話を任されています（*歴代誌上* 27:30）。
+一人目は[[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū]]（イェʿㇸデ˘ヤーフー）です。[[Dawid|Dāwid]]（ダーウィㇳ゙）の雌ろばの世話を任されています（*歴代誌上* 27:30）。
 
-二人目は、何世紀も後の人です。[[Yadon|Yādōn]]（ヤードーン）は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を修理しています。隣には[[Melatyah|Məlatyāh]]（メ˘ラ゚ㇳヤー）や、[[Givʿon|Givʿōn]]（ギヴʿオーン）と[[Mitspah|Mitspāh]]（ミツパー）の男たちがいます（*ネヘミヤ記* 3:7）。
+二人目は、何世紀も後の人です。[[Yadon|Yādōn]]（ヤードーン）は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を修理しています。隣には[[Melatyah|MəlatYāh]]（メ˘ラ゚ㇳヤー）や、[[Givʿon|Givʿōn]]（ギヴʿオーン）と[[Mitspah|Mitspāh]]（ミツパー）の男たちがいます（*ネヘミヤ記* 3:7）。
 
 この二つの町は、[[Binyamin|Binyāmin]]（ビンヤーミン）の地で互いに近くにあります。Méřonoth（メーロノㇲ゚）も、そこから遠くなかったのかもしれません。場所は見つかっていません。
 
 ## あわせて読む
 
-そこから来た二人：[[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]]（イェʿㇸデ˘ヤーフー）と[[Yadon|Yādōn]]（ヤードーン）。
+そこから来た二人：[[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū]]（イェʿㇸデ˘ヤーフー）と[[Yadon|Yādōn]]（ヤードーン）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@
 ## Source
 
 4824 · מֵרֹנֹתִי
+
+Nature : lieu

@@ -16,7 +16,7 @@
 
 ʾÈlʿāzāř is a man of [[Lewi|Léwī]], of the family of [[Merari|Məřāřī]]. [[Maḥli-fils-de-Merari|Maḥlī]], his father, has two sons: him and [[Qish-fils-de-Maḥli|Qīsh]] (*1 Chronicles* 23:21). “*ʾÈlʿāzāř died, and he had no sons, but daughters*” (*1 Chronicles* 23:22).
 
-In [[Yisraʾel|Yisřāʾél]], a man's name and share pass through his sons. Without them, his house may die out.
+In [[Yisraʾel|YisřāʾÉl]], a man's name and share pass through his sons. Without them, his house may die out.
 
 ## The cousins
 
@@ -24,7 +24,7 @@ In [[Yisraʾel|Yisřāʾél]], a man's name and share pass through his sons. Wit
 
 ## A house without a leader
 
-When the service is divided among the [[Lewi|Ləwiyyim]], ʾÈlʿāzāř's branch has no one to present. The list notes it in a few words: “*He had no sons*” (*1 Chronicles* 24:28). It then moves on to [[Qish-fils-de-Maḥli|Qīsh]], whose son is called [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]] (*1 Chronicles* 24:29).
+When the service is divided among the [[Lewi|Ləwiyyim]], ʾÈlʿāzāř's branch has no one to present. The list notes it in a few words: “*He had no sons*” (*1 Chronicles* 24:28). It then moves on to [[Qish-fils-de-Maḥli|Qīsh]], whose son is called [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl]] (*1 Chronicles* 24:29).
 
 ## See also
 
@@ -57,3 +57,5 @@ Nine other people bear it.
 — · אֶלְעָזָר
 
 Several people bear this name; the number 499 belongs to all of them.
+
+Nature : personne

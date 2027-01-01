@@ -20,7 +20,7 @@ Siebzehn der einundzwanzig Stellen stehen in der Apostelgeschichte, und fast all
 
 ### Die *sārīm* über Tausende
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bietet nur zwölf Stellen zum Vergleich. Achtmal steht im Hebräischen (*ʾèlèf* / אֶלֶף | *khiliarkhos* / χιλίαρχος), „tausend“. Als [[Shemuʾel|Shəmūʾél]] das Volk davor warnt, was ein König tun wird, kündigt er *sārīm* an, Befehlshaber „*über Tausende*“ und „*über Fünfzig*“ (*1. Samuel* 8:12). Das Griechische drängt die beiden hebräischen Wörter in ein einziges zusammen.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bietet nur zwölf Stellen zum Vergleich. Achtmal steht im Hebräischen (*ʾèlèf* / אֶלֶף | *khiliarkhos* / χιλίαρχος), „tausend“. Als [[Shemuʾel|ShəmūʾÉl]] das Volk davor warnt, was ein König tun wird, kündigt er *sārīm* an, Befehlshaber „*über Tausende*“ und „*über Fünfzig*“ (*1. Samuel* 8:12). Das Griechische drängt die beiden hebräischen Wörter in ein einziges zusammen.
 
 In der Offenbarung verstecken sich diese Befehlshaber in den Höhlen, zusammen mit den Königen, den Reichen und den Sklaven (*Offenbarung* 6:15).
 

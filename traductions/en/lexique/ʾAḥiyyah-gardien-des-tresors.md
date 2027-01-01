@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, keeper of the treasuries
+# ʾĂḥiYYāh, keeper of the treasuries
 
 ## Pronunciation
 
@@ -11,24 +11,24 @@
 
 ## The **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה) means “brother of Yāh”. *Yāh* is a short form of **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה) means “brother of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## Two kinds of treasures
 
-After the gatekeepers, the book moves on to the guardians of the riches. The first one named is ʾĂḥiyyāh, a man of [[Lewi|Léwī]]. He is in charge of the treasures of the house of God, and of those of the things given to **YHWH** (*1 Chronicles* 26:20). These last come partly from the wars, like the plunder offered by [[Dawid|Dāwid]] (*1 Chronicles* 26:26-27). The verse gives neither his father nor his town.
+After the gatekeepers, the book moves on to the guardians of the riches. The first one named is ʾĂḥiYYāh, a man of [[Lewi|Léwī]]. He is in charge of the treasures of the house of God, and of those of the things given to **YHWH** (*1 Chronicles* 26:20). These last come partly from the wars, like the plunder offered by [[Dawid|Dāwid]] (*1 Chronicles* 26:26-27). The verse gives neither his father nor his town.
 
 ## The same name
 
 Eight other people bear it.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh of Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, leader of the people under Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, son of ʾÉhūd]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, son of ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, son of Yəřaḥməʾél]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, the Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, father of Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, scribe of Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh of Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, leader of the people under NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, son of ʾÉhūd]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, son of ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, son of YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, the Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, father of Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, scribe of Shəlomoh]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Eight other people bear it.
 — · אֲחִיָּה
 
 Several people bear this name; the number 281 belongs to all of them.
+
+Nature : personne

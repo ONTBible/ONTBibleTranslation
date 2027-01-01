@@ -33,3 +33,5 @@ The second well: [[Sitnah|Sitnāh]]. The third, without a dispute: [[Reḥovot|�
 ## Source
 
 6230 · עֵשֶׂק
+
+Nature : lieu

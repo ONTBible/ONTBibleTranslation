@@ -27,7 +27,7 @@ Sus hermanos: [[Rohgah|Řohgāh]], [[Ḥubbah|Ḥubbāh]] y [[ʾAram-fils-de-Sho
 
 Otra persona lo lleva.
 
-- [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī, hijo de ʿAvdīʾél]]
+- [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī, hijo de ʿAvdīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · אֲחִי
 
 Varias personas llevan este nombre; el número 277 es el de todas ellas.
+
+Nature : personne

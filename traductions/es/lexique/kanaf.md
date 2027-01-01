@@ -26,13 +26,13 @@ Los seres de lo alto también las tienen, y el número cambia según las visione
 
 - Los **kəřuvīm** del arca de **YHWH** extienden sus alas y cubren la tapa (Éxodo 25:20).
 - Los *səřāfīm* tienen seis: dos para cubrirse el rostro, dos para cubrirse los pies, dos para volar (Isaías 6:2).
-- Los vivientes que ve [[Yeḥezqeʾl|Yəḥèzqéʾl]] tienen cuatro (Ezequiel 1:6).
+- Los vivientes que ve [[Yeḥezqeʾl|YəḥèzqÉʾl]] tienen cuatro (Ezequiel 1:6).
 
 ## El borde que se agarra, el borde que se corta
 
 El borde del manto habla por el que lo lleva. Sigue este hilo en la historia de los primeros reyes.
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] agarra la *kānāf* del manto de [[Shemuʾel|Shəmūʾél]], y se desgarra. «**YHWH** *ha desgarrado hoy de ti la realeza de [[Yisraʾel|Yisřāʾél]]*» (1 Samuel 15:27-28). Más tarde, en una cueva, [[Dawid|Dāwid]] corta en silencio la *kānāf* del manto de [[Shaʾul-fils-de-Qish|Shāʾūl]], y luego se la enseña de lejos: habría podido matarte (1 Samuel 24:5 (24:4) y 24:12 (24:11)).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] agarra la *kānāf* del manto de [[Shemuʾel|ShəmūʾÉl]], y se desgarra. «**YHWH** *ha desgarrado hoy de ti la realeza de [[Yisraʾel|YisřāʾÉl]]*» (1 Samuel 15:27-28). Más tarde, en una cueva, [[Dawid|Dāwid]] corta en silencio la *kānāf* del manto de [[Shaʾul-fils-de-Qish|Shāʾūl]], y luego se la enseña de lejos: habría podido matarte (1 Samuel 24:5 (24:4) y 24:12 (24:11)).
 
 Y diez hombres de todas las lenguas agarrarán un día la *kānāf* de un hombre de [[Yehudah|Yəhūdāh]]: «*iremos con ustedes*» (Zacarías 8:23).
 
@@ -46,7 +46,7 @@ El ala, el borde, la esquina: cada vez, ==lo que se extiende hasta la orilla==.
 
 ## Ver también
 
-*ʿōf*, lo que vuela. **kəřūv**, el guardián de las alas extendidas. **bəřīth**, el compromiso que el gesto del manto acompaña en [[Yeḥezqeʾl|Yəḥèzqéʾl]].
+*ʿōf*, lo que vuela. **kəřūv**, el guardián de las alas extendidas. **bəřīth**, el compromiso que el gesto del manto acompaña en [[Yeḥezqeʾl|YəḥèzqÉʾl]].
 
 ## Cómo lo sabemos
 

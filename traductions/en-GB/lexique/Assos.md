@@ -37,3 +37,5 @@ The stop before: [[Troas|Trōas]]. The one after: [[Mitulene|Mitulēnē]]. Its c
 ## Source
 
 G789 · Ἆσσος
+
+Nature : lieu

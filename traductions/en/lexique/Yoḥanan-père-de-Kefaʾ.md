@@ -33,7 +33,7 @@ In *John*, his Greek name is (*Iōannēs* / Ἰωάννης), but you read it on
 
 Son: [[Kéfāʾ]].
 
-The same **shém**, borne by others: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of Zəkhařyāh]], [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]].
+The same **shém**, borne by others: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of ZəkhařYāh]], [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]].
 
 The **nāvīʾ** whose name *Matthew* gives him: [[Yōnāh]].
 
@@ -46,12 +46,12 @@ Twelve other people bear it.
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, son of Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, son of Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, son of Yōyādāʿ]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of YoʾshiYYāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of Zəkhařyāh]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of ZəkhařYāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, son of ha-Qātān]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, son of ʾÈlyōʿénay]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, son of ʿĂzařyāh]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, son of ʾÈlYōʿénay]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, son of ʿĂzařYāh]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, eighth of the leaders of Gād]]
 
 ## How we know this
@@ -65,3 +65,5 @@ Twelve other people bear it.
 G2491 · Ἰωάννης
 
 The name exists in Hebrew (3110), but for other men, first of all Yōḥānān son of Qāřéaḥ. This one comes to us only from the Greek, Ἰωάννου.
+
+Nature : personne

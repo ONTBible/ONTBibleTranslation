@@ -13,7 +13,7 @@
 
 ## Il a pris le nom de sa belle-famille
 
-Cet homme est un **kohén** : il sert au sanctuaire. On ne connaît pas son premier nom. Il a épousé une fille de [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] le [[Gilʿad|Gilʿādī]], et « *il fut appelé de leur nom* » (*Esdras* 2:61 ; *Néhémie* 7:63). Ce Bařzillay-là était un homme très important. Il avait nourri [[Dawid|Dāwid]] en fuite (*2 Samuel* 17:27-29 et 19:33 (19:32)).
+Cet homme est un **kohén** : il sert au sanctuaire. On ne connaît pas son premier nom. Il a épousé [[La-fille-de-Barzillay-epouse-d-un-kohen|une fille]] de [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] le [[Gilʿad|Gilʿādī]], et « *il fut appelé de leur nom* » (*Esdras* 2:61 ; *Néhémie* 7:63). Ce Bařzillay-là était un homme très important. Il avait nourri [[Dawid|Dāwid]] en fuite (*2 Samuel* 17:27-29 et 19:33 (19:32)).
 
 Au retour de [[Bavel|Bāvèl]], ses descendants cherchent leurs noms dans les registres des **kohănīm**. Ils ne les trouvent pas, et on les écarte du service (*Esdras* 2:62).
 
@@ -22,7 +22,7 @@ Au retour de [[Bavel|Bāvèl]], ses descendants cherchent leurs noms dans les re
 Deux autres personnes le portent.
 
 - [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay de Řogəlīm en Gilʿād]]
-- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay, père de ʿAdřīʾél]]
+- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay, père de ʿAdřīʾÉl]]
 
 ## D'où nous le savons
 
@@ -35,3 +35,5 @@ Deux autres personnes le portent.
 — · בַּרְזִלַּי
 
 Plusieurs personnes portent ce nom ; le numéro 1271 est le leur à toutes.
+
+Nature : personne

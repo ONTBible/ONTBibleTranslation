@@ -37,3 +37,5 @@
 ## Source
 
 6077 · עֹפֶל
+
+Nature : lieu

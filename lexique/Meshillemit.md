@@ -34,3 +34,5 @@ Son fils : [[Meshullam-fils-de-Meshillemit|Məshullām]].
 ## Source
 
 4921 · מְשִׁלֵּמִית
+
+Nature : personne

@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · אֱלִיעָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 463 gehört ihnen allen.
+
+Nature : personne

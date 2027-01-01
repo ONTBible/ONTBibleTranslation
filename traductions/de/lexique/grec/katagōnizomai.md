@@ -10,7 +10,7 @@
 
 Der *agōn* ist der Kampf bei den Spielen; *agōnizomai* heißt kämpfen. Mit *kata* geht das Verb (*katagōnizomai* / καταγωνίζομαι) bis zur Entscheidung: kämpfen und siegen, oder sich etwas erkämpfen.
 
-Dem Brief an die Hebräer fehlt, wie er sagt, die Zeit, alles zu erzählen. Er nennt [[Gidʿon|Gidʿōn]], [[Baraq|Bāřāq]], [[Shimshon|Shimshōn]], [[Yiftaḥ|Yiftāḥ]], [[Dawid|Dāwid]], [[Shemuʾel|Shəmūʾél]] und die **nəvīʾīm**, „*die durch Vertrauen Königreiche* katēgōnisanto“ (*Hebräer* 11:33). Die Liste geht weiter: Sie haben die **tsədāqāh** geübt, sie haben Löwen das Maul verschlossen. Der nächste Vers fügt hinzu, dass Schwache Kraft bekommen haben.
+Dem Brief an die Hebräer fehlt, wie er sagt, die Zeit, alles zu erzählen. Er nennt [[Gidʿon|Gidʿōn]], [[Baraq|Bāřāq]], [[Shimshon|Shimshōn]], [[Yiftaḥ|Yiftāḥ]], [[Dawid|Dāwid]], [[Shemuʾel|ShəmūʾÉl]] und die **nəvīʾīm**, „*die durch Vertrauen Königreiche* katēgōnisanto“ (*Hebräer* 11:33). Die Liste geht weiter: Sie haben die **tsədāqāh** geübt, sie haben Löwen das Maul verschlossen. Der nächste Vers fügt hinzu, dass Schwache Kraft bekommen haben.
 
 ## Woher wir das wissen
 

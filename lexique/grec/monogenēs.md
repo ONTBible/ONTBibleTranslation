@@ -15,7 +15,7 @@ La tradition a souvent traduit « unique engendré ». Le grec dit d'abord l'u
 
 ### L'unique
 
-La lettre aux Hébreux le dit de [[Yitsḥaq|Yitsḥāq]], que [[ʾAvraham|ʾAvřāhām]] offrait (*Hébreux* 11:17). Il avait pourtant un premier fils, [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 16:15). Dans la *Genèse*, l'hébreu appelle [[Yitsḥaq|Yitsḥāq]] *yāḥīd* (יָחִיד), l'unique (*Genèse* 22:2). La Septante, la traduction grecque de la Bible hébraïque, y met un autre mot, *agapētos*, « aimé ». Mais *yāḥīd* se trouve sous les quatre emplois de *monogenēs* que l'on a pu comparer dans cette traduction. Quatre, c'est peu.
+La lettre aux Hébreux le dit de [[Yitsḥaq|Yitsḥāq]], que [[ʾAvraham|ʾAvřāhām]] offrait (*Hébreux* 11:17). Il avait pourtant un premier fils, [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genèse* 16:15). Dans la *Genèse*, l'hébreu appelle [[Yitsḥaq|Yitsḥāq]] *yāḥīd* (יָחִיד), l'unique (*Genèse* 22:2). La Septante, la traduction grecque de la Bible hébraïque, y met un autre mot, *agapētos*, « aimé ». Mais *yāḥīd* se trouve sous les quatre emplois de *monogenēs* que l'on a pu comparer dans cette traduction. Quatre, c'est peu.
 
 Dans les écrits de Jean, le mot est pour le Fils : « **ʾĔlohīm** *a envoyé son fils, le* monogenē, *dans le monde, afin que nous vivions par lui* » (*1 Jean* 4:9).
 

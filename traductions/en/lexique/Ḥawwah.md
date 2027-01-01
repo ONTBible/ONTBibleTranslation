@@ -70,3 +70,5 @@ What her story touches: **kāvōd** and *tsèlèm*.
 
 2332 · חַוָּה
 G2096 · Εὕα
+
+Nature : personne

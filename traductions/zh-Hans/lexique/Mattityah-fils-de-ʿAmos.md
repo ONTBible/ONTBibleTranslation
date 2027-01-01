@@ -1,4 +1,4 @@
-# Mattithyāh（玛特提思雅¯°），ʿĀmōs（亚¯摩¯斯）的儿子
+# MattithYāh（玛特提思雅¯°），ʿĀmōs（亚¯摩¯斯）的儿子
 
 ## 读音
 
@@ -10,13 +10,13 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Mattithyāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας）（玛特提思雅¯°）。希腊文把这个希伯来名字稍微拉长了一点，它的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
+（*MattithYāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας）（玛特提思雅¯°）。希腊文把这个希伯来名字稍微拉长了一点，它的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
 
 ## 再往上六代，名字又出现
 
-Mattithyāh（玛特提思雅¯°）是 [[ʿAmos-fils-de-Naḥum|ʿĀmōs]]（亚¯摩¯斯）的儿子，也是名单上第二个 [[Yosef-fils-de-Mattityah|Yōséf]]（约¯塞夫）的父亲（*路加福音* 3:24-25）。从 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）的丈夫 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）往上数，他排第八。
+MattithYāh（玛特提思雅¯°）是 [[ʿAmos-fils-de-Naḥum|ʿĀmōs]]（亚¯摩¯斯）的儿子，也是名单上第二个 [[Yosef-fils-de-Mattityah|Yōséf]]（约¯塞夫）的父亲（*路加福音* 3:24-25）。从 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）的丈夫 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）往上数，他排第八。
 
-下一节里还有[[Mattityah-fils-de-Shimʿi|第二个 Mattithyāh（玛特提思雅¯°）]]。那是这一个的祖先。只有凭父亲的名字才能分清他们。
+下一节里还有[[Mattityah-fils-de-Shimʿi|第二个 MattithYāh（玛特提思雅¯°）]]。那是这一个的祖先。只有凭父亲的名字才能分清他们。
 
 ## 在希腊文里
 
@@ -24,7 +24,7 @@ Mattithyāh（玛特提思雅¯°）是 [[ʿAmos-fils-de-Naḥum|ʿĀmōs]]（�
 
 *路加福音* 叫他（*Mattathias* / Ματταθίας）。希伯来文的 *-yāh* 成了 *-ias*，一个会随着句子变的词尾：名单里写的是 *Mattathiou*，“Mattathias 的”。第一个 *i* 成了 *a*。
 
-同一份名单里，[[Mattityah-fils-de-Shimʿi|Mattithyāh（玛特提思雅¯°），Shimʿī（席姆依¯）的儿子]]用的也是这个名字。
+同一份名单里，[[Mattityah-fils-de-Shimʿi|MattithYāh（玛特提思雅¯°），Shimʿī（席姆依¯）的儿子]]用的也是这个名字。
 
 ## 另见
 
@@ -36,11 +36,11 @@ Mattithyāh（玛特提思雅¯°）是 [[ʿAmos-fils-de-Naḥum|ʿĀmōs]]（�
 
 另有五个人也叫这个名字。
 
-- [[Mattityah-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 Mattithyāh（玛特提思雅¯°）]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh（玛特提思雅¯°），抽签选出的人]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh（玛特提思雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh（玛特提思雅¯°），Shallūm（沙勒鲁¯姆）的儿子]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh（玛特提思雅¯°），Shimʿī（席姆依¯）的儿子]]
+- [[Mattityah-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 MattithYāh（玛特提思雅¯°）]]
+- [[Mattityah-choisi-par-le-sort|MattithYāh（玛特提思雅¯°），抽签选出的人]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh（玛特提思雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
+- [[Mattityah-fils-de-Shallum|MattithYāh（玛特提思雅¯°），Shallūm（沙勒鲁¯姆）的儿子]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh（玛特提思雅¯°），Shimʿī（席姆依¯）的儿子]]
 
 ## 我们从哪里知道
 
@@ -54,3 +54,5 @@ Mattithyāh（玛特提思雅¯°）是 [[ʿAmos-fils-de-Naḥum|ʿĀmōs]]（�
 G3161 · Ματταθίας
 
 这里给出的希伯来文，是它背后的那个名字。
+
+Nature : personne

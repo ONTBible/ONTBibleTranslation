@@ -42,3 +42,5 @@
 ## Source
 
 1112 · בֵּלְשַׁאצַּר
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## El tercer hijo de Řām
 
-A ʿÉqèř se lo cita una sola vez, después de sus hermanos [[Maʿats]] y [[Yamin-fils-de-Ram|Yāmīn]]. Su padre [[Ram-fils-de-Yeraḥmeʾel|Řām]] es el primogénito de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Crónicas* 2:27).
+A ʿÉqèř se lo cita una sola vez, después de sus hermanos [[Maʿats]] y [[Yamin-fils-de-Ram|Yāmīn]]. Su padre [[Ram-fils-de-Yeraḥmeʾel|Řām]] es el primogénito de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] (*1 Crónicas* 2:27).
 
 Con esos tres nombres, la rama de [[Ram-fils-de-Yeraḥmeʾel|Řām]] ya ha terminado. El versículo siguiente pasa a otra familia. ¿Quiere decir el nombre de ʿÉqèř que habían entrado extranjeros en la familia? Podemos preguntárnoslo. El texto no dice nada de ello.
 
@@ -33,3 +33,5 @@ Sus hermanos: [[Maʿats]] y [[Yamin-fils-de-Ram|Yāmīn]].
 ## Source
 
 6134 · עֵקֶר
+
+Nature : personne

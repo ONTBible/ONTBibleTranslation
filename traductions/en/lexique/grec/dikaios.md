@@ -22,7 +22,7 @@ Twenty-four times, the Hebrew has **tsèdèq**, the right order. A merchant must
 
 ### People, and what is due
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] and [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] “*were both* dikaioi *before* **ʾĔlohīm**” (*Luke* 1:6). [[Yosef-epoux-de-Miryam|Yōséf]] is too, “*being* dikaios *and not wanting to expose her*”: he means to send [[Miryam-mère-de-Yeshuaʿ|Miřyām]] away in secret (*Matthew* 1:19). The Greek does not say whether this is because he is **tsaddīq**, or even though he is.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] and [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] “*were both* dikaioi *before* **ʾĔlohīm**” (*Luke* 1:6). [[Yosef-epoux-de-Miryam|Yōséf]] is too, “*being* dikaios *and not wanting to expose her*”: he means to send [[Miryam-mère-de-Yeshuaʿ|Miřyām]] away in secret (*Matthew* 1:19). The Greek does not say whether this is because he is **tsaddīq**, or even though he is.
 
 The word is also used for something that is fitting. The owner of a vineyard promises some workers: “*whatever is* dikaion, *I will give you*” (*Matthew* 20:4).
 

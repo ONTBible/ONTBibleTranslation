@@ -45,3 +45,5 @@ Sus habitantes: los [[Pelishtim|Pəlishtīm]]. Las ciudades hermanas: [[ʿAzzah|
 ## Source
 
 831 · אַשְׁקְלוֹן
+
+Nature : lieu

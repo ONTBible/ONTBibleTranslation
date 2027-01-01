@@ -15,7 +15,7 @@
 
 ### 在使徒行传里三次
 
-有两次，被挑中的是 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）。[[Ḥananyah-de-Dammaseq|Ḥănanyāh]]（海˘纳恩雅¯°）对他说：“*我们祖先的* **ʾĔlohīm**（艾˘罗熙¯姆） proekheirisato *了你，叫你知道他的意思*”（*使徒行传* 22:14）。主也亲自对他这样说：“*我向你显现，是要* prokheirisasthai *你作仆人，作见证人*”（*使徒行传* 26:16）。
+有两次，被挑中的是 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）。[[Ḥananyah-de-Dammaseq|ḤănanYāh]]（海˘纳恩雅¯°）对他说：“*我们祖先的* **ʾĔlohīm**（艾˘罗熙¯姆） proekheirisato *了你，叫你知道他的意思*”（*使徒行传* 22:14）。主也亲自对他这样说：“*我向你显现，是要* prokheirisasthai *你作仆人，作见证人*”（*使徒行传* 26:16）。
 
 第三次是 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂），“*为你们* prokekheirismenon *的受膏者*”（*使徒行传* 3:20）。==他已经选定了==；这一节等着的，是他被差来。
 

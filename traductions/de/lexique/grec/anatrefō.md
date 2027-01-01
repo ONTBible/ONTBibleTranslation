@@ -12,7 +12,7 @@ Ein Kind muss man ernähren, und das dauert Jahre. (*anatrefō* / ἀνατρέ�
 
 [[Stefanos]] erzählt so die Anfänge von [[Mosheh|Moshèh]], in zwei Häusern. Er „*wurde drei Monate im Haus seines Vaters ernährt*“ (*Apostelgeschichte* 7:20). Dann wird er ausgesetzt, und die Tochter von [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] nimmt ihn auf „*und zog ihn für sich auf, als ihren Sohn*“ (*Apostelgeschichte* 7:21). ==Dasselbe Verb steht für beides.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] stellt sich der Menge in [[Yerushalayim|Yəřūshālayim]] mit drei Verben vor, die aufeinander folgen: geboren in [[Tarsos]], „*aufgezogen in dieser Stadt*“, unterwiesen nach dem Gesetz der Väter (*Apostelgeschichte* 22:3). Der Name von [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] steht zwischen den beiden letzten.
+[[Shaʾul-de-Tarsos|Shāʾūl]] stellt sich der Menge in [[Yerushalayim|Yəřūshālayim]] mit drei Verben vor, die aufeinander folgen: geboren in [[Tarsos]], „*aufgezogen in dieser Stadt*“, unterwiesen nach dem Gesetz der Väter (*Apostelgeschichte* 22:3). Der Name von [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] steht zwischen den beiden letzten.
 
 ## Woher wir das wissen
 

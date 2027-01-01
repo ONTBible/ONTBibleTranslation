@@ -36,3 +36,5 @@
 ## Source
 
 8294 · שֶׂרַח
+
+Nature : personne

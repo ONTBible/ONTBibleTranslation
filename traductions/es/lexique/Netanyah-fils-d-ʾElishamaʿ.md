@@ -1,4 +1,4 @@
-# Nəthanyāh, hijo de ʾĔlīshāmāʿ
+# NəthanYāh, hijo de ʾĔlīshāmāʿ
 
 ## Pronunciación
 
@@ -11,35 +11,35 @@
 
 ## El **Shém**
 
-(*Nəthanyāh* / נְתַנְיָה) significa «Yāh ha dado», de *nāthan*, dar. *Yāh* es una forma corta de **YHWH**.
+(*NəthanYāh* / נְתַנְיָה) significa «Yāh ha dado», de *nāthan*, dar. *Yāh* es una forma corta de **YHWH**.
 
 ## El padre de un asesino
 
-Nəthanyāh no habla y no hace nada en el relato. Se lo nombra porque su hijo, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], mató a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], el gobernador que [[Bavel|Bāvèl]] había puesto a la cabeza del país.
+NəthanYāh no habla y no hace nada en el relato. Se lo nombra porque su hijo, [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]], mató a [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], el gobernador que [[Bavel|Bāvèl]] había puesto a la cabeza del país.
 
-El texto escribe casi en todas partes «[[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] *hijo de Nəthanyāh*». Se lee cuando llega a [[Mitspah|Mitspāh]], cuando come a la mesa del gobernador, cuando se levanta para golpearlo. Se lee también cuando huye adonde los hijos de [[ʿAmmon|ʿAmmōn]] (*Jeremías* 41:15).
+El texto escribe casi en todas partes «[[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]] *hijo de NəthanYāh*». Se lee cuando llega a [[Mitspah|Mitspāh]], cuando come a la mesa del gobernador, cuando se levanta para golpearlo. Se lee también cuando huye adonde los hijos de [[ʿAmmon|ʿAmmōn]] (*Jeremías* 41:15).
 
 ## Una familia real
 
-Un detalle explica quizá por qué se insiste en esta familia. Dos veces, el texto se remonta más arriba que Nəthanyāh: «[[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] *hijo de Nəthanyāh, hijo de [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ]], de la descendencia real*» (*2 Reyes* 25:25; *Jeremías* 41:1).
+Un detalle explica quizá por qué se insiste en esta familia. Dos veces, el texto se remonta más arriba que NəthanYāh: «[[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]] *hijo de NəthanYāh, hijo de [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ]], de la descendencia real*» (*2 Reyes* 25:25; *Jeremías* 41:1).
 
-Nəthanyāh pertenecía, pues, a la casa de los reyes de [[Yehudah|Yəhūdāh]]. A [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], en cambio, no se lo presenta como pariente de los reyes: su padre [[ʾAḥiqam|ʾĂḥīqām]] y su abuelo [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] servían en la corte. [[Bavel|Bāvèl]] confió el país a ese hombre. El texto pone a las dos familias una al lado de la otra. No dice que esa sea la razón del asesinato.
+NəthanYāh pertenecía, pues, a la casa de los reyes de [[Yehudah|Yəhūdāh]]. A [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], en cambio, no se lo presenta como pariente de los reyes: su padre [[ʾAḥiqam|ʾĂḥīqām]] y su abuelo [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] servían en la corte. [[Bavel|Bāvèl]] confió el país a ese hombre. El texto pone a las dos familias una al lado de la otra. No dice que esa sea la razón del asesinato.
 
 ## Lo que no se sabe de él
 
-¿Vivía todavía cuando su hijo entró en [[Mitspah|Mitspāh]] con diez hombres? ¿Se lo habían llevado a [[Bavel|Bāvèl]]? Nada lo dice. Otro [[Netanyah-fils-d-ʾAsaf|Nəthanyāh]], un músico, vivía en tiempos de [[Dawid|Dāwid]].
+¿Vivía todavía cuando su hijo entró en [[Mitspah|Mitspāh]] con diez hombres? ¿Se lo habían llevado a [[Bavel|Bāvèl]]? Nada lo dice. Otro [[Netanyah-fils-d-ʾAsaf|NəthanYāh]], un músico, vivía en tiempos de [[Dawid|Dāwid]].
 
 ## Ver también
 
 Su casa: [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ]], su padre.
 
-Su hijo: [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]].
+Su hijo: [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Netanyah-fils-d-ʾAsaf|Nəthanyāh, hijo de ʾĀsāf]]
+- [[Netanyah-fils-d-ʾAsaf|NəthanYāh, hijo de ʾĀsāf]]
 
 ## Cómo lo sabemos
 
@@ -53,3 +53,5 @@ Otra persona lo lleva.
 — · נְתַנְיָה
 
 Varias personas llevan este nombre; el número 5418 es el de todas ellas.
+
+Nature : personne

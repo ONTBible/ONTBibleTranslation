@@ -14,7 +14,7 @@
 
 ## Un nom dans un complot
 
-[[Peqaḥ|Pèqaḥ]], un officier, tue le **mèlèkh** [[Peqaḥyah|Pəqaḥyāh]] dans son palais de [[Shomron|Shoməřōn]]. Cinquante hommes de [[Gilʿad|Gilʿād]] sont avec lui. Au milieu de la phrase se trouvent deux noms, ʾAřgov et [[ʾAryeh|ʾAřyéh]] (*2 Rois* 15:25).
+[[Peqaḥ|Pèqaḥ]], un officier, tue le **mèlèkh** [[Peqaḥyah|PəqaḥYāh]] dans son palais de [[Shomron|Shoməřōn]]. Cinquante hommes de [[Gilʿad|Gilʿād]] sont avec lui. Au milieu de la phrase se trouvent deux noms, ʾAřgov et [[ʾAryeh|ʾAřyéh]] (*2 Rois* 15:25).
 
 L'hébreu ne dit pas clairement leur rôle. Ils peuvent être deux fidèles du **mèlèkh**, tués avec lui. Ils peuvent aussi être deux complices de [[Peqaḥ|Pèqaḥ]]. Comme ʾAřgov est ailleurs un nom de lieu, certains pensent même qu'il n'y a ici aucune personne.
 
@@ -29,3 +29,5 @@ L'hébreu ne dit pas clairement leur rôle. Ils peuvent être deux fidèles du *
 — · אַרְגֹּב
 
 Le numéro 709 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne · lieu

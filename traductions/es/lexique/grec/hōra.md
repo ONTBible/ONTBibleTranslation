@@ -29,7 +29,7 @@ Después la frase se da vuelta: «*Ha llegado la* hōra *de que el hijo del homb
 
 ### Lo que el hebreo pone en ella
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, se han podido comparar 24 usos. Catorce traducen (*ʿéth* / עֵת | *hōra* / ὥρα), «el tiempo», el momento en que una cosa llega. Es la palabra que se lee en [[Daniyyeʾl|Dāniyyéʾl]], cuando se entera de que la visión es «*para el* ʿéth *del fin*» (*Daniel* 8:17).
+En la Septuaginta, la traducción griega de la Biblia hebrea, se han podido comparar 24 usos. Catorce traducen (*ʿéth* / עֵת | *hōra* / ὥρα), «el tiempo», el momento en que una cosa llega. Es la palabra que se lee en [[Daniyyeʾl|DāniyyÉʾl]], cuando se entera de que la visión es «*para el* ʿéth *del fin*» (*Daniel* 8:17).
 
 Una carta tiene una expresión cercana: «*Hijitos, es la última* hōra» (*1 Juan* 2:18).
 

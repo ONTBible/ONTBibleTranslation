@@ -12,7 +12,7 @@
 
 ## Ein Mann oder ein Stamm?
 
-Ein Festzug bewegt sich auf der ausgebesserten Mauer von [[Yerushalayim|Yəřūshālayim]]. Nach den Oberhäuptern nennt der Vers „[[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]*, und Binyāmin, und [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]], und [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]]*“ (*Nehemia* 12:34). [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]] und [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] sind Männer. Aber [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]] und Binyāmin sind auch die Namen der beiden Stämme, die in der Stadt leben. Sind es zwei Personen oder die Leute dieser Stämme? Der Text lässt beide Lesarten offen. Und der Name passt zur Szene: Man hört darin *yāmīn*, die Rechte, und dieser Festzug zieht „*nach rechts*“ los (*Nehemia* 12:31).
+Ein Festzug bewegt sich auf der ausgebesserten Mauer von [[Yerushalayim|Yəřūshālayim]]. Nach den Oberhäuptern nennt der Vers „[[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]*, und Binyāmin, und [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]], und [[Yirmeyah-kohen-chef-de-famille|YiřməYāh]]*“ (*Nehemia* 12:34). [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]] und [[Yirmeyah-kohen-chef-de-famille|YiřməYāh]] sind Männer. Aber [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]] und Binyāmin sind auch die Namen der beiden Stämme, die in der Stadt leben. Sind es zwei Personen oder die Leute dieser Stämme? Der Text lässt beide Lesarten offen. Und der Name passt zur Szene: Man hört darin *yāmīn*, die Rechte, und dieser Festzug zieht „*nach rechts*“ los (*Nehemia* 12:31).
 
 ## Derselbe Name
 
@@ -34,3 +34,5 @@ Vier weitere Personen tragen ihn.
 — · בִּנְיָמִן
 
 Mehrere Personen tragen diesen Namen; die Nummer 1144 gehört ihnen allen.
+
+Nature : personne · peuple

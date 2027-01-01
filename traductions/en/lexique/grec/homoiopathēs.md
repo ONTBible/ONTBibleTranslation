@@ -14,7 +14,7 @@ In [[Lustra]], bulls and wreaths are brought. The crowd takes [[Barnabas]] for [
 
 The word (*homoiopathēs* / ὁμοιοπαθής) joins *homoios*, “like”, and the family of *paskhō*, “to undergo, to feel”. It describes ==someone to whom the same things happen as to others==. “Of the same nature” is more abstract than the Greek, which speaks of what people feel and what they endure.
 
-The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] uses it about a **nāvīʾ**: “[[ʾEliyyahu|ʾÉliyyāhū]] *was a man* homoiopathēs *with us*” (*James* 5:17). He prayed that it would not rain, and no rain fell on the **ʾèřèts** for three years and six months.
+The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] uses it about a **nāvīʾ**: “[[ʾEliyyahu|ʾÉliYYāhū]] *was a man* homoiopathēs *with us*” (*James* 5:17). He prayed that it would not rain, and no rain fell on the **ʾèřèts** for three years and six months.
 
 ## How we know this
 

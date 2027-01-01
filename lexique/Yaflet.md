@@ -39,3 +39,5 @@ Ses enfants : [[Pasakh|Pāsakh]], [[Bimhal|Bimhāl]] et [[ʿAshwat|ʿAshwāth]].
 ## Source
 
 3310 · יַפְלֵט
+
+Nature : personne

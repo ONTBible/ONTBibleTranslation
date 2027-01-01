@@ -37,3 +37,5 @@ Un homme au nom presque pareil : [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], pèr
 ## Source
 
 1050 · בֵּית רְחוֹב
+
+Nature : lieu

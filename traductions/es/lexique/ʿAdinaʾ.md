@@ -30,3 +30,5 @@ Su casa: [[Shizaʾ|Shīzāʾ]], su padre.
 ## Source
 
 5721 · עֲדִינָא
+
+Nature : personne

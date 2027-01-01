@@ -14,7 +14,7 @@ Ein Weinschlauch ist ein Sack aus Tierhaut. Man gießt jungen Wein hinein, die H
 
 Es bedeutet auch zerreißen. Man soll seine Perlen nicht vor die Schweine werfen, sonst drehen sie sich um und „*zerreißen euch*“ (*Matthäus* 7:6).
 
-Auch die Stimme kann ausbrechen. [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]], der zu einer Frau ohne Kind spricht: „*Brich los und schrei, du, die keine Wehen hat*“ (*Galater* 4:27). Das Hebräische hat dort ein ähnliches Verb, *pātsaḥ*, „ausbrechen“, und danach das Wort „Schrei“ (*Jesaja* 54:1).
+Auch die Stimme kann ausbrechen. [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]], der zu einer Frau ohne Kind spricht: „*Brich los und schrei, du, die keine Wehen hat*“ (*Galater* 4:27). Das Hebräische hat dort ein ähnliches Verb, *pātsaḥ*, „ausbrechen“, und danach das Wort „Schrei“ (*Jesaja* 54:1).
 
 Bleibt das Kind, das ein Vater bringt und das eine **řūaḥ** zu Boden wirft (*Markus* 9:18). Die Form ist fast dieselbe. Abbott-Smith sieht darin eine andere Verwendung, gleich der eines verwandten Verbs, das „umwerfen, schleudern“ bedeutet.
 

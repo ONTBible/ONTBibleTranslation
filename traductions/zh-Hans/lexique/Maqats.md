@@ -30,3 +30,5 @@
 ## Source
 
 4739 · מָקַץ
+
+Nature : lieu

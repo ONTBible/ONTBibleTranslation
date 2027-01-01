@@ -23,3 +23,5 @@ Kəlāl ist der zweite in der Familie von [[Paḥat-Moʾav-ancêtre-d-une-famill
 ## Source
 
 3636 · כְּלָל
+
+Nature : personne

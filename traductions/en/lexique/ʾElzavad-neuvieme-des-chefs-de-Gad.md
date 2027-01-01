@@ -22,7 +22,7 @@ He is of [[Gad-fils-de-Yaʿaqov|Gād]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]
 
 One other person bears it.
 
-- [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād, son of Shəmaʿyāh]]
+- [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād, son of ShəmaʿYāh]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ One other person bears it.
 — · אֶלְזָבָד
 
 Several people bear this name; the number 443 belongs to all of them.
+
+Nature : personne

@@ -23,7 +23,7 @@ Les fils de ʿAqqūv sont des serviteurs du temple, comptés au retour de [[Bave
 Trois autres personnes le portent.
 
 - [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv, chef d'une famille de portiers]]
-- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, fils de ʾÈlyōʿénay]]
+- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, fils de ʾÈlYōʿénay]]
 - [[ʿAqquv-qui-explique-la-torah|ʿAqqūv, qui explique la tōřāh]]
 
 ## D'où nous le savons
@@ -38,3 +38,5 @@ Trois autres personnes le portent.
 — · עַקּוּב
 
 Plusieurs personnes portent ce nom ; le numéro 6126 est le leur à toutes.
+
+Nature : personne

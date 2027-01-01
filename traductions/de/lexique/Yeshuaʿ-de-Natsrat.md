@@ -15,7 +15,7 @@ Hier geht es um Yéshūaʿ von [[Natsrat|Nātsəřath]], ==*ha-Māshīaḥ*, den
 
 (*Yéshūaʿ* / יֵשׁוּעַ) ist ==derselbe **shém**== wie der von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], dem Nachfolger von [[Moshèh]], in der Form, die ihm das Hebräisch des Zweiten Tempels gibt. Der hebräische Text zeigt es selbst, und zwar auf zwei Arten.
 
-Der **kohén gādōl**, der mit [[Zerubbavel|Zəřubbāvèl]] aus dem Exil heimkehrt, heißt bei den **nəvīʾīm** [[Ḥaggai|Ḥaggay]] und [[Zekharyah-le-naviʾ|Zəkhařyāh]] *Yəhōshuaʿ* und in der Erzählung von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] und [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] *Yéshūaʿ*: Es ist [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, Sohn von Yəhōtsādāq]]. ==Ein einziger Mann, zwei Zeitalter der Sprache.==
+Der **kohén gādōl**, der mit [[Zerubbavel|Zəřubbāvèl]] aus dem Exil heimkehrt, heißt bei den **nəvīʾīm** [[Ḥaggai|Ḥaggay]] und [[Zekharyah-le-naviʾ|ZəkhařYāh]] *Yəhōshuaʿ* und in der Erzählung von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] und [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] *Yéshūaʿ*: Es ist [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, Sohn von Yəhōtsādāq]]. ==Ein einziger Mann, zwei Zeitalter der Sprache.==
 
 Und *Nehemia* 8:17 will sagen, seit wann das Hüttenfest nicht mehr so gefeiert worden war, und geht zurück „*bis zu den Tagen von Yéshūaʿ bin [[Nun|Nūn]]*“: der Sohn von [[Nūn]] selbst, mit der kurzen Form genannt.
 
@@ -33,7 +33,7 @@ Daher die Art, ihn zu bezeichnen. Man sagt nicht nur „Yéshūaʿ“: Man sagt 
 
 ## Ein gegebener Name und sein Grund
 
-Die *Bəsōřōth* überlassen diesen Namen nicht der Wahl der Familie. Bei *Lukas* wird er angekündigt, bevor das Kind empfangen ist (*Lukas* 1:31), und am achten Tag gegeben, bei der **mīlāh**, so wie [[Gavřīʾél]] ihn genannt hatte (*Lukas* 2:21). Bei *Matthäus* wird der Grund gesagt (*Matthäus* 1:21). „*Du sollst seinen* **shém** *Yéshūaʿ nennen, denn er wird sein Volk von seinen Verfehlungen befreien*“. Im Hebräischen wäre das Verb *yāshaʿ*, das, aus dem der Name gemacht ist. Und das griechische Wort für diese Verfehlungen, *hamartia*, ist das, mit dem die Septuaginta gewöhnlich **ḥattāʾth** wiedergibt.
+Die *Bəsōřōth* überlassen diesen Namen nicht der Wahl der Familie. Bei *Lukas* wird er angekündigt, bevor das Kind empfangen ist (*Lukas* 1:31), und am achten Tag gegeben, bei der **mīlāh**, so wie [[GavřīʾÉl]] ihn genannt hatte (*Lukas* 2:21). Bei *Matthäus* wird der Grund gesagt (*Matthäus* 1:21). „*Du sollst seinen* **shém** *Yéshūaʿ nennen, denn er wird sein Volk von seinen Verfehlungen befreien*“. Im Hebräischen wäre das Verb *yāshaʿ*, das, aus dem der Name gemacht ist. Und das griechische Wort für diese Verfehlungen, *hamartia*, ist das, mit dem die Septuaginta gewöhnlich **ḥattāʾth** wiedergibt.
 
 Das Griechische behält den Sinn und verliert den Klang: *Iēsous* und *sōsei*, „er wird befreien“, ähneln sich nicht. Im Hebräischen klingen *Yéshūaʿ* und *yōshīaʿ* ==wie ein Echo zueinander==. Der Satz erklärt den Namen nur dem, der Hebräisch kann.
 
@@ -76,3 +76,5 @@ Yéshūaʿ de Nātsəřath
 G2424 · Ἰησοῦς
 
 Dieser Mann steht in keinem hebräischen Vers; er ist uns nur aus dem Griechischen bekannt, Ἰησοῦς. Der Name selbst steht sehr wohl im hebräischen Text, unter der Nummer 3442: neunundzwanzigmal, davon zehnmal für den **kohén gādōl** der Rückkehr, dem diese Nummer gehört. Die lange Form, יְהוֹשֻׁעַ, hat die Nummer 3091; sie gehört dem Sohn von Nūn.
+
+Nature : personne

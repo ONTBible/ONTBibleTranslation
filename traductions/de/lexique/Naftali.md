@@ -26,7 +26,7 @@ In [[Qedesh-de-Naftali|Qèdèsh]] wohnt [[Baraq|Bāřāq]]. [[Devorah|Dəvōřā
 
 Sie steigen zusammen auf den Berg [[Tavor|Tāvōř]], und sie siegen. Im Siegeslied steht Naftālī „*auf den Höhen des Feldes*“ (*Richter* 5:18), dort, wo man sein Leben aufs Spiel setzt.
 
-Später folgen Männer aus Naftālī auch dem Ruf von [[Gidʿon|Gidʿōn]] (*Richter* 6:35). Und an dem Tag, an dem man [[Dawid|Dāwid]] zum **mèlèkh** von ganz [[Yisraʾel|Yisřāʾél]] macht, kommen die aus Naftālī mit Eseln, Kamelen und Maultieren, beladen mit Mehl, Feigen und Wein (*1. Chronik* 12:41 (12:40)).
+Später folgen Männer aus Naftālī auch dem Ruf von [[Gidʿon|Gidʿōn]] (*Richter* 6:35). Und an dem Tag, an dem man [[Dawid|Dāwid]] zum **mèlèkh** von ganz [[Yisraʾel|YisřāʾÉl]] macht, kommen die aus Naftālī mit Eseln, Kamelen und Maultieren, beladen mit Mehl, Feigen und Wein (*1. Chronik* 12:41 (12:40)).
 
 ## Das erste Land, das fällt
 
@@ -44,11 +44,11 @@ Die Form ändert sich nie, ob es um das Land geht (*Matthäus* 4:15) oder um den
 
 ## Siehe auch
 
-Die Eltern: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], der Vater, und [[Bilhah|Bilhāh]], die Mutter.
+Die Eltern: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]], der Vater, und [[Bilhah|Bilhāh]], die Mutter.
 
 Die Geschwister: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Dinah|Dīnāh]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] und [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
-Die Kinder: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]], [[Yetser-fils-de-Naftali|Yétsèř]] und [[Shillem|Shillém]].
+Die Kinder: [[Yaḥtseʾel|YaḥtsəʾÉl]], [[Guni-fils-de-Naftali|Gūnī]], [[Yetser-fils-de-Naftali|Yétsèř]] und [[Shillem|Shillém]].
 
 ## Woher wir das wissen
 
@@ -61,3 +61,5 @@ Die Kinder: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]], [[
 
 5321 · נַפְתָּלִי
 G3508 · Νεφθαλίμ
+
+Nature : personne · peuple

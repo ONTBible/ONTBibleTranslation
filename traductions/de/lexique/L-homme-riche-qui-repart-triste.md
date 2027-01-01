@@ -33,3 +33,5 @@ Der Text sagt nicht, ob der Mann wiedergekommen ist, und auch nicht, was er mit 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

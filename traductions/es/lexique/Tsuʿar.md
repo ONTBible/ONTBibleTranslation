@@ -21,13 +21,13 @@ Para Tsūʿāř, la Biblia no da ninguna explicación.
 
 ## Citado con su hijo
 
-Es de la tribu de [[Yissakhar|Yissākhāř]]. Su nombre vuelve cinco veces en los *Números*, y cada vez detrás del de [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]], su hijo: cuando se cuenta a los hombres, cuando se ordena el campamento, dos veces el día de la ofrenda, y luego al partir del [[Sinai|Sīnay]].
+Es de la tribu de [[Yissakhar|Yissākhāř]]. Su nombre vuelve cinco veces en los *Números*, y cada vez detrás del de [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl]], su hijo: cuando se cuenta a los hombres, cuando se ordena el campamento, dos veces el día de la ofrenda, y luego al partir del [[Sinai|Sīnay]].
 
-Unos diez hombres de la Biblia se llaman Nəthanʾél. «*Hijo de Tsūʿāř*» basta para decir de cuál se habla.
+Unos diez hombres de la Biblia se llaman NəthanʾÉl. «*Hijo de Tsūʿāř*» basta para decir de cuál se habla.
 
 ## Ver también
 
-Su hijo: [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]].
+Su hijo: [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Su hijo: [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]].
 ## Source
 
 6686 · צוּעָר
+
+Nature : personne

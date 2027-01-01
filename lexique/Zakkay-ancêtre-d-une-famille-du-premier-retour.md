@@ -29,3 +29,5 @@ Une autre personne le porte.
 ## Source
 
 2140 · זַכַּי
+
+Nature : personne

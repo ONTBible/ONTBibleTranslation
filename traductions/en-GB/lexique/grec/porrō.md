@@ -10,7 +10,7 @@
 
 An army is coming, twice as large. The king who cannot face it does not wait until it arrives: “*while the other is still* porrō, *he sends a delegation*” (*Luke* 14:32). The word (*porrō* / πόρρω) means “far away”. It comes from *pro*, “in front”: among the Greeks, it first means “forward”, then “at a distance”.
 
-The two other uses measure another kind of distance. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*This people honours me with the lips, but their* **lév** *stays* porrō, *far from me*” (*Mark* 7:6; likewise *Matthew* 15:8).
+The two other uses measure another kind of distance. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*This people honours me with the lips, but their* **lév** *stays* porrō, *far from me*” (*Mark* 7:6; likewise *Matthew* 15:8).
 
 In the original verse, the Hebrew has not an adverb but a verb: (*řiḥaq* / רִחַק), “he has put far away” (*Isaiah* 29:13). The Hebrew shows a **lév** ==that someone puts at a distance==; the Greek, a **lév** that is far away.
 

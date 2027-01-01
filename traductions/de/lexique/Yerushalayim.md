@@ -12,7 +12,7 @@
 
 ## Der **Shém**
 
-(*Yəřūshālayim* / יְרוּשָׁלַיִם), auf Deutsch Jerusalem. Der Name ist ==älter als [[Yisraʾel|Yisřāʾél]]==. Man erkennt ihn schon um das 19. Jahrhundert vor unserer Zeitrechnung in Texten aus [[Mitsrayim|Mitsřayim]], die fremde Städte und Könige verfluchen. Im 14. Jahrhundert schreibt sein Fürst an den Pharao, und seine Tafeln sagen *Urusalim*.
+(*Yəřūshālayim* / יְרוּשָׁלַיִם), auf Deutsch Jerusalem. Der Name ist ==älter als [[Yisraʾel|YisřāʾÉl]]==. Man erkennt ihn schon um das 19. Jahrhundert vor unserer Zeitrechnung in Texten aus [[Mitsrayim|Mitsřayim]], die fremde Städte und Könige verfluchen. Im 14. Jahrhundert schreibt sein Fürst an den Pharao, und seine Tafeln sagen *Urusalim*.
 
 Seine Bedeutung ist umstritten, und die ONT legt sich nicht fest. Meistens liest man darin *yāřāh* — ==ein Fundament legen== — und *shālém*. Aber *shālém* kann zweierlei sein: das Wort für das Ganze, das von **shālōm**, oder der Name eines Gottes, [[Shalem]], von dessen Geburt die Tafeln von Ugarit erzählen. ==Das Fundament von Shālém== oder ==das Fundament des Ganzen==: Die Gelehrten bevorzugen die erste Lesart, und der Name kann beides hören lassen.
 
@@ -24,7 +24,7 @@ Dorthin ==steigt man hinauf==, sagt das Hebräische. Die Stadt sitzt auf einem K
 
 ==Die Grenze zwischen zwei Stämmen verläuft direkt unter ihren Mauern.== Josua 15:8 lässt sie durch den Grund des Tals von [[Hinnom]] laufen, „*bis zur Schulter des* [[Yevousi|Yəvūsī]], *im Süden — das ist Yəřūshālayim*“. Die Stadt wird [[Binyāmin]] zugerechnet und berührt [[Yehudah|Yəhūdāh]].
 
-Bevor sie [[Yisraʾel|Yisřāʾél]] gehört, gehört sie anderen. *Richter* 19:10 nennt sie noch [[Yevousi|Yəvūs]], die Stadt des [[Yevousi|Yəvūsī]]; ein Mann aus [[Lewi|Léwī]] kommt am Abend an ihr vorbei und weigert sich, dort zu schlafen, ==weil sie fremd ist==.
+Bevor sie [[Yisraʾel|YisřāʾÉl]] gehört, gehört sie anderen. *Richter* 19:10 nennt sie noch [[Yevousi|Yəvūs]], die Stadt des [[Yevousi|Yəvūsī]]; ein Mann aus [[Lewi|Léwī]] kommt am Abend an ihr vorbei und weigert sich, dort zu schlafen, ==weil sie fremd ist==.
 
 Und als der Text sie zum ersten Mal nennt, heißt ihr König [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]] — ==„mein Herr ist **tsèdèq**“== (Josua 10:1). Die Genesis war schon in [[Shālém]] einem König namens [[Malkī-Tsèdèq]] begegnet. ==Der Text verbindet die beiden Namen nicht.== Er lässt sie einander antworten.
 
@@ -36,7 +36,7 @@ Und als der Text sie zum ersten Mal nennt, heißt ihr König [[ʾAdoni-Tsedeq|ʾ
 
 Und sie ist das Objekt eines Verbs, das man nicht erwartet hätte. Das steht in Jesaja 65:18 — „*ich* bōřéʾ *Yəřūshālayim zum Jubel*“, das *bāřāʾ* des ersten Verses des Korpus, dessen Subjekt allein **ʾĔlohīm** ist. ==Die Stadt wird orchestriert, wie es die **shāmayim** und die **ʾèřèts** wurden.==
 
-Das Exil lässt sie nicht vergessen: Es lässt zu ihr hinblicken. [[Dāniyyéʾl]] betet in [[Bāvèl]] dreimal am Tag, die Fenster geöffnet „*nach Yəřūshālayim hin*“ (Daniel 6:11 (6:10)). Das Aramäische dieses Buches schreibt ihren Namen *Yəřūshəlèm*.
+Das Exil lässt sie nicht vergessen: Es lässt zu ihr hinblicken. [[DāniyyÉʾl]] betet in [[Bāvèl]] dreimal am Tag, die Fenster geöffnet „*nach Yəřūshālayim hin*“ (Daniel 6:11 (6:10)). Das Aramäische dieses Buches schreibt ihren Namen *Yəřūshəlèm*.
 
 ## In den Bəsōřōth
 
@@ -80,3 +80,5 @@ Yeroushalayim · Yerushalaim
 3389 · יְרוּשָׁלַיִם
 G2419 · Ἰερουσαλήμ
 G2414 · Ἱεροσόλυμα
+
+Nature : lieu

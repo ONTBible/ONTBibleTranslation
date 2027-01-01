@@ -1,4 +1,4 @@
-# Yəʿīʾél of the family of ʾĂdonīqām
+# YəʿīʾÉl of the family of ʾĂdonīqām
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל): we do not know what this name means. It ends with **ʾÉl**, a name of God.
+(*YəʿīʾÉl* / יְעִיאֵל): we do not know what this name means. It ends with **ʾÉl**, a name of God.
 
 ## Three leaders for sixty men
 
-Usually, the list of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] gives only one leader per family. The family of [[ʾAdoniqam|ʾĂdonīqām]] has three, and the text takes care to announce it: “*these are their names*” (*Ezra* 8:13). Yəʿīʾél is named in the middle, between [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] and [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]].
+Usually, the list of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] gives only one leader per family. The family of [[ʾAdoniqam|ʾĂdonīqām]] has three, and the text takes care to announce it: “*these are their names*” (*Ezra* 8:13). YəʿīʾÉl is named in the middle, between [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] and [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh]].
 
 Their group is small: sixty men. No father is given for these three.
 
@@ -22,14 +22,14 @@ Their group is small: sixty men. No father is given for these three.
 
 Eight other people bear it.
 
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél of the family of Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, leader in the tribe of Řəʾūvén]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél, leader of the Ləwiyyim under Yoʾshiyyāhū]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél, descendant of ʾĔlītsāfān]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, son of Mattanyāh]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, son of Ḥōthām]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél, gatekeeper and lyre player]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, scribe of ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl of the family of Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, leader in the tribe of Řəʾūvén]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|YəʿīʾÉl, leader of the Ləwiyyim under YoʾshiYYāhū]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl, descendant of ʾĔlītsāfān]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl, son of MattanYāh]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, son of Ḥōthām]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|YəʿīʾÉl, gatekeeper and lyre player]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, scribe of ʿUzziYYāhū]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Eight other people bear it.
 — · יְעִיאֵל
 
 Several people bear this name; the number 3273 belongs to all of them.
+
+Nature : personne
